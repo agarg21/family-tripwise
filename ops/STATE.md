@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=3
-run: {id: 2026-12-23T08:03Z, started_at: 2026-12-23T08:03Z}
-last_public_release: 40bfbc59 12-23 Six Flags Great America Gold re-read (valid all 2027; renewal special 1/4); before: 25cff76c
+today: 2026-12-23 transactions=4
+run: none
+last_public_release: 820cbcd8 12-23 JetBlue bag card re-read (unchanged, to Jan 18); before: 40bfbc59
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 08Z run (Dec 23 ET) HOLD JetBlue live 820cbcd8: legal/fees re-read Dec 23, all bag prices and peak dates unchanged; card re-dated, shows to Jan 18. Persona 4.17, design 4.14, integrity PASS_WITH_P3 (P3s: 'fees checked Dec 23' wording, title is November framing). NEXT: G05 sweep after 06:00 ET.
 - 12-23 07Z run (Dec 23 ET) HOLD re-read live 40bfbc59: Six Flags Great America Season Passes (Dec 23): Gold now "Valid all 2027" (was 2026 & 2027), renewal special to 1/4 (Gold) and 1/3 (Prestige) (the watcher's 1/4), upgrade still ends 12/27 at $89; day ticket still "On Sale Soon". Persona 4.0 (clarity 4/5/4), design 4.14, integrity PASS_WITH_P3 (P3: parking row could say Dec 23; ended Silver page says 2026 and 2027 on its Nov 28 read). NEXT: G05 sweep after 06:00 ET.
 - 12-23 06Z run (Dec 23 ET) G16 FORECAST live 25cff76c: NWS copies issued Dec 22 for Orlando (Thu 70%, high 79; Fri high 53) and Chicago (Wed 90% storms, rain to snow showers; Thu 30% snow showers, high 27; Fri 38); lines run to Dec 24. SA: no current NWS copy, its line left after Dec 23. Persona 4.08/4.08, design 4.0, integrity PASS_WITH_P3 (P3: Chicago box 'today' wording, Orlando 'dry' vs showers to 1 a.m.). NEXT: G05 after 06:00 ET; forecast re-read Dec 24.
-- 12-23 05Z run (Dec 23 ET) G16 FORECAST live 9c5684f3: NWS re-read for NYC, DC, Boston (NYC 1-2 in. Thu, gusts 46 mph, flood watch; Boston 100% possibly heavy, gusts 47, Christmas Day 80% before noon; DC copy issued Dec 22: Fri sunny, high 42); lines run to Dec 24; NYC and Boston plans lead with the wet-day swap through Dec 24. Persona 4.03 (clarity ≥4), design 3.86 (D34), integrity PASS_WITH_P3 after 3 cycles. SD zoo re-read moved to Dec 28 (weekly limit). NEXT: Orlando, Chicago, SA forecast today; G05 after 06:00 ET.
