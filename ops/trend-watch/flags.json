@@ -2,40 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-dd5f16ac38",
-      "city": "San Antonio",
-      "title": "Holiday trash pickup shifts, free parking returns as San Antonio closes city offices",
-      "links": [
-        {
-          "outlet": "KENS 5 (local news)",
-          "url": "https://www.kens5.com/article/entertainment/events/holiday-trash-pickup-shifts-free-parking-returns-san-antonio-closes-city-offices-christmas-new-year-garbage-recycling-libraries-311-animal-care/273-db08c1c1-2164-4b27-b3be-5bb6f2d08a65",
-          "published": "2026-12-23T13:59Z"
-        }
-      ],
-      "first_seen": "2026-12-23T14:04Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "returns",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec. 24",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "returns"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-f777f863b6",
       "city": "New York City",
       "title": "After an 18-month hiatus, Harlem's Apollo Theater reveals its $80 million renovation before live shows return in spring 2027",

@@ -7153,7 +7153,7 @@
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m. The city says its garages are free from 5 p.m. on Thursdays."
+                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m. City garages, lots and meters are free on Dec 24 and 25, per the city's Dec 22 notice."
                 }
               ]
             },
@@ -7966,15 +7966,21 @@
             "text": "Ripley's Believe It or Not! on Alamo Plaza, 10 a.m. to 11 p.m. (doors close 10:30). Its site shows no prices until you pick tickets, so check there."
           },
           {
+            "label": "Free downtown parking",
+            "url": "https://www.sa.gov/Directory/News-Releases/City-Announces-Winter-Holiday-Schedule-of-City-Services-2026",
+            "link": "city's garages, lots and street meters",
+            "text": "the city's garages, lots and street meters are free on Thu, Dec 24, and Christmas Day, per its Dec 22 notice."
+          },
+          {
             "label": "Closed on Christmas Day",
-            "text": "the DoSeum children's museum (closed Dec 24 and 25), the Alamo church and the Missions."
+            "text": "the DoSeum children's museum (closed Dec 24 and 25), the Alamo church, the Missions, and the Market Square and La Villita shops."
           },
           {
             "label": "Not posted yet",
             "text": "SEA LIFE and LEGO Discovery Center at Rivercenter show no Christmas Day hours, so check their calendars."
           }
         ],
-        "sources_note": "from the places' own pages. A local guide, Incredible Texas (Dec 18), lists the same Tower hours",
+        "sources_note": "from the places' own pages; city parking notice Dec 23. A local guide, Incredible Texas (Dec 18), lists the same Tower hours",
         "sources": [
           {
             "label": "Tower of the Americas: hours and prices",
@@ -7995,6 +8001,10 @@
           {
             "label": "The DoSeum: hours and closures",
             "url": "https://www.thedoseum.org/hours-directions"
+          },
+          {
+            "label": "City of San Antonio: holiday services and free parking (Dec 22)",
+            "url": "https://www.sa.gov/Directory/News-Releases/City-Announces-Winter-Holiday-Schedule-of-City-Services-2026"
           },
           {
             "label": "Incredible Texas: open on Christmas Day in San Antonio (Dec 18)",
@@ -9793,6 +9803,10 @@
             "text": "the organizer suggests VIA buses, rideshare or a public garage, and says to check street closures first. VIA runs a Saturday schedule on Dec 31 and a Sunday schedule on Jan 1, so check your last bus home."
           },
           {
+            "label": "City parking",
+            "text": "event rates at city garages on Dec 31; the usual free Thursday-evening parking is off that day. On Jan 1, city garages, lots and meters are free, per the city's Dec 22 notice."
+          },
+          {
             "label": "Skating instead",
             "text": "Pearl Ice Rink is open 11 a.m. to 7 p.m. on Dec 31 and Jan 1, ≈ $80 for 4 plus tax."
           },
@@ -9866,9 +9880,13 @@
           {
             "label": "Fun 4 Alamo Kids, a local guide",
             "url": "https://fun4alamokids.com/Whats-Happening/New-Year-Events/"
+          },
+          {
+            "label": "City of San Antonio: holiday parking (Dec 22)",
+            "url": "https://www.sa.gov/Directory/News-Releases/City-Announces-Winter-Holiday-Schedule-of-City-Services-2026"
           }
         ],
-        "sources_note": "the noon parties, Hemisfair's guide and the local guides Dec 21, VIA Dec 20"
+        "sources_note": "the noon parties, Hemisfair's guide and the local guides Dec 21, VIA Dec 20, city parking Dec 23"
       },
       "christmas_dinner": {
         "row": {
