@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=17
-run: {id: 2026-12-23T23:04Z, started_at: 2026-12-23T23:04Z}
-last_public_release: 6a8682cf 12-23 SA NYE DoSeum row: adults and kids from 1 pay $25 (SA Report, news); before: c8c4df14 resort-status
+today: 2026-12-23 transactions=18
+run: none
+last_public_release: 3fd247f1 12-23 SA NYE DoSeum note leads with "$25 each, adults and kids from age 1" (SA Report); before: 6a8682cf
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 23Z run (Dec 23 ET) G16 P3 live 3fd247f1: SA Christmas NYE table DoSeum note now leads "$25 each, adults and kids from age 1 (San Antonio Report, Dec 23)"; read line names the SA Report. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/5/4), design 4.29. Ski tubing QA warnings (Windham Dec 26, Killington Dec 28) checked: both lines have `after` text, no action. NEXT: trend flag t-f0d3b57c69 (NYC Christmas Eve storm, CBS); HOLDS FORECAST Dec 24.
 - 12-23 22Z run (Dec 23 ET) G16 trend flags (2) dropped, no page change: Amtrak Floridian (Chicago-Miami, not an NYC trip; no train page), Dilley detention (off-topic). docs/research/trend-flags-2026-12-23-late.md. NEXT: G05 sweep and FORECAST Dec 24 after 06:00 ET; seo-qa Windham (Dec 26)/Killington (Dec 28) tubing re-reads.
 - 12-23 21Z run (Dec 23 ET) G16 trend flags (5) dropped, no page change: Fun Spot NYE fireworks/Old Town drone show only from WFTV (official Fun Spot page not surfaced; Old Town lists NYE 3 p.m.-midnight, no drone or $): HOLDS Dec 28; NJ storm emergency (not a page city); 3 Mommy Poppins roundups. docs/research/trend-flags-2026-12-23-evening.md.
-- 12-23 20Z run (Dec 23 ET) G16 trend flags, no page change: SeaWorld Orlando Ocean Discovery Days (Jan 9-24, news only) held to HOLDS Jan 5 for an official page; Chicago Christmas Eve store hours, Apollo reopening (spring 2027), John Oliver dropped. docs/research/trend-checks-2026-12-23-evening.md. HOLDS trimmed. NEXT: NJ storm emergency flag t-415f2ae44b vs NYC forecast line (NWS first); Fun Spot NYE t-468c918473; Mommy Poppins roundups (NYC t-029d89c3a7, Chicago t-3808f7a060, Orlando t-0d2668e03a), one per run; G05 Dec 24; FORECAST Dec 24.
