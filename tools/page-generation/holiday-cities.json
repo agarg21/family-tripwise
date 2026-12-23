@@ -13818,7 +13818,7 @@
           "label": "Dec 24 and 25",
           "in_days": true,
           "ids": [],
-          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday has no paid tickets if it's dry. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
+          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday looks wet, so swap in {link:mcny-gingerbread|the gingerbread show}, {cost:mcny-gingerbread}. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -21095,12 +21095,12 @@
           "why": [
             {
               "text": "no car needed. Thursday looks wet, so tickets come to ≈ $67 to $109 for 4 with a museum in place of skating (guides differ). If it stays dry, skating makes it ≈ $70 to $84 for 4. A burger lunch on Christmas Day adds ≈ $100 for 4. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
-              "until": "2026-12-23"
+              "until": "2026-12-24"
             },
             {
               "text": "no car needed. Both days, ≈ $70 to $84 for 4 in tickets (all for skating; guides differ), or ≈ $170 to $184 for 4 with a burger lunch on Christmas Day. If it rains Thursday, a museum in place of skating makes tickets ≈ $67 to $109 for 4. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
-              "from": "2026-12-24",
-              "until": "2026-12-24"
+              "from": "2026-12-25",
+              "until": "2026-12-25"
             }
           ],
           "until": "2026-12-24",
@@ -21206,13 +21206,7 @@
             {
               "row": "a museum if it rains (≈ $70 to $84 for skating if dry)",
               "text": "≈ $67 to $109 for 4 in tickets",
-              "until": "2026-12-23"
-            },
-            {
-              "row": "skating Dec 24 with rentals (≈ $67 to $109 for a museum if it rains)",
-              "text": "≈ $70 to $84 for 4 in tickets",
-              "until": "2026-12-24",
-              "from": "2026-12-24"
+              "until": "2026-12-24"
             }
           ]
         },

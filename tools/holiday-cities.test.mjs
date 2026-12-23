@@ -2589,10 +2589,10 @@ test("Boston, Dec 24 and 25 (read Dec 19): one order per day, totals follow the 
     assert.doesNotMatch(p, /\{|check live for prices|undefined|≈ \d/, d);
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(page(d).includes(`<article id="${id}"`), `${d}: ${id}`);
   }
-  for (const x of [skate, skate.map((n) => n + lunch), puppets]) assert.ok(plan("2026-12-24").includes(r(x)), String(x));
-  // Dec 21: rain is forecast for Dec 24, so the rain-day museum leads while the forecast shows; on Dec 24 itself skating leads again.
+  for (const x of [skate, puppets]) assert.ok(plan("2026-12-24").includes(r(x)), String(x));
+  // Dec 21: rain is forecast for Dec 24, so the rain-day museum leads while the forecast shows (Dec 23 re-read: through Dec 24 itself).
   assert.ok(planLine("boston", "2026-12-23").includes(`Dec 24 and 25, ${r(illusions)}, a museum if it rains (≈ $${skate[0]} to $${skate[1]} for skating if dry)`), planLine("boston", "2026-12-23"));
-  assert.ok(planLine("boston", "2026-12-24").includes(`Dec 24 and 25, ${r(skate)}`));
+  for (const d of ["2026-12-23", "2026-12-24"]) assert.ok(planLine("boston", d).includes(`Dec 24 and 25, ${r(illusions)}, a museum if it rains`), d);
   assert.match(page("2026-12-24"), /id="holiday-answer"[\s\S]*?<dl [^>]*><div><dt><a href="#dec-24-and-25">/);
   // Closed on Christmas Day, so not in that day's plan.
   assert.doesNotMatch(plan("2026-12-25"), /Thu|#frog-pond|#enchanted-village|#snowport|#holiday-sing-along|Pageant|Kids Activity Hour/);
