@@ -68,5 +68,4 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-22 | Epic ski passes: none posted (11-28); check again.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
 - 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's own 2026 page (only if search shows it): price, sold out? Chicken N Pickle adult $. SA kids guide + itinerary: Dec 31 'closed' could add the party.
-- 2026-12-23 | Six Flags Great America Gold page: terms quote 'renew 12/1-12/27'; watcher Dec 21 saw 1/4. Re-read season-passes (also the Dec 27 deadline).
 - 2026-12-26 | Boston ski (30cf2692): Blue Hills and Nashoba expected Dec 26 (OnTheSnow): re-read their own pages; hand statuses hide Dec 27-28. Blue Hills hours page may be last season's.
