@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-22 transactions=21
-run: none
+run: {id: 2026-12-23T03:05:16Z, started_at: 2026-12-23T03:05:16Z}
 last_public_release: 9eadc0a1 12-22 G16 Orlando lantern closure line re-read (zoo FAQ Dec 21: hopes to reopen around the new year, nights canceled through Dec 27); before: 07402ab4
 active: none
 
