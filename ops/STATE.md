@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=21
-run: {id: 2026-12-23T03:05:16Z, started_at: 2026-12-23T03:05:16Z}
-last_public_release: 9eadc0a1 12-22 G16 Orlando lantern closure line re-read (zoo FAQ Dec 21: hopes to reopen around the new year, nights canceled through Dec 27); before: 07402ab4
+today: 2026-12-22 transactions=22
+run: none
+last_public_release: 3e7e0be6 12-22 G13 rank 1 Chicago family hotels: answer-box Main catch + Example lines under 30 words; before: 9eadc0a1
 active: none
 
 ## Holds (what, unblock)
@@ -19,7 +19,7 @@ active: none
 - G05 sweep done Dec 22 (51969686), Dec 23 posts queued (3: SA Chicken N Pickle noon NYE, DC dinosaur skull, Epic passes). Next sweep Dec 23 after 06:00 ET (Dec 24 posts): Six Flags Great Adventure deal (re-read Dec 22, book by Dec 27) is eligible from Dec 24; SA Government Canyon hike and NYC Gantry (held) wait; SA noon balloon drop for Dec 28-30; Winter Park band parade (Dec 28, no price listed: not 'free') for Dec 27-28. First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md; upcoming event dates no longer read as last year's checks): work it from rank 1 (Chicago hotels: one July 23 fact, 2 long paragraphs). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md; upcoming event dates no longer read as last year's checks): rank 1 Chicago hotels long lines done 3e7e0be6 (its July 23 review themes need a re-sample run; P3s: Example "≈ $661" could be bold, "two-room" wraps); next rank 2 LV hotels (1 long line). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-22, collected 17:35Z (data to Dec 20); scoreboard refreshed 12-22 22Z. Compare collected_at too: a file can be re-collected under the same name. Every run whose claim sees a newer ops/gsc-snapshots/*.md updates this pointer AND the scoreboard numbers in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 03Z run (Dec 22 ET) G13 rank 1 live 3e7e0be6: Chicago family hotels answer box "Main catch" (36 to 29 words) and "Example" (31 to 27) now under 30 words, same facts. Persona 3.83 (clarity 4/5/4), design 4.0, integrity PASS_WITH_P3 ("from" kept on parking range after review). New trend flag (Rady Children's toy drive) left for next run. NEXT: that flag; G05 + FORECAST after 06:00 ET Dec 23.
 - 12-23 02Z run (Dec 22 ET) HOLDS Orlando lanterns re-read live 9eadc0a1: zoo FAQ (updated Dec 21) hopes to reopen around the new year, festival nights canceled through Dec 27; news line now says so (kept to Jan 3), NYE 'Off' line too. Persona 4.0 (clarity 4/5/4), design 4.0, integrity PASS_WITH_P3 after HOLDS fix. P3s: 'Off this year' label vs Dec 31 unconfirmed; paused.reason 'before Christmas' branch stale. NEXT: G05 Dec 23 after 06:00 ET; HOLDS FORECAST Dec 23.
 - 12-23 01Z run (Dec 22 ET) G16 trend flags dropped (2), no page change: San Antonio Report's 12 restaurants open Christmas Day (Dec 22) confirms our Dean's brunch line (7 a.m. to 3 p.m., $55 adult); the rest have no kids' price or are not downtown picks, and the page's dinner table (read Dec 18) already answers the question. Mount Sinai celebrity toy visit: children as the subject, no visitor action. NEXT: G05 Dec 23 after 06:00 ET; HOLDS FORECAST Dec 23.
-- 12-23 00Z run (Dec 22 ET) G16 trend flag (SA Christmas freeze) live 07402ab4: SA Christmas page forecast now NWS (read Dec 22, until Dec 23; docs/research/san-antonio-christmas-forecast-2026-12-22.md). Persona 4.0 (clarity 4/4/4), design 4.1, integrity PASS after a P2 fix (Fri-night 44 added to the record). 3 more flags dropped (NYC storm covered; SA camps; Amtrak Igloofest). NEXT: SA restaurants flag, Mount Sinai flag; G05 Dec 23; HOLDS FORECAST Dec 23 (now 6 cities incl. SA).
