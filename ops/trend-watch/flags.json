@@ -2,41 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-f777f863b6",
-      "city": "New York City",
-      "title": "After an 18-month hiatus, Harlem's Apollo Theater reveals its $80 million renovation before live shows return in spring 2027",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/apollo-theater-harlem-80-million-renovation-reopening/",
-          "published": "2026-12-23T14:40Z"
-        }
-      ],
-      "first_seen": "2026-12-23T15:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:festival"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": [
-          "place:harlem's apollo theater",
-          "price:$8"
-        ]
-      },
-      "matched_terms": [
-        "festival",
-        "instagram"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-029d89c3a7",
       "city": "New York City",
       "title": "Christmas Weekend 2026 in New York City: Top Things To Do with Kids",
@@ -115,39 +80,6 @@
       "priority": "normal"
     },
     {
-      "id": "t-1bf2d1a769",
-      "city": "Orlando",
-      "title": "Comic and late-night host John Oliver coming to the Dr. Phillips Center",
-      "links": [
-        {
-          "outlet": "Orlando Weekly",
-          "url": "https://www.orlandoweekly.com/arts/things-to-do/comic-and-late-night-host-john-oliver-coming-to-the-dr-phillips-center/",
-          "published": "2026-12-23T15:10Z"
-        }
-      ],
-      "first_seen": "2026-12-23T15:45Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:dr phillips center"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "first"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-0d2668e03a",
       "city": "Orlando",
       "title": "Christmas Weekend 2026 in Orlando Top Things To Do With Kids",
@@ -180,73 +112,6 @@
         "2026"
       ],
       "score": 8,
-      "priority": "normal"
-    },
-    {
-      "id": "t-db0b1cee5f",
-      "city": "Orlando",
-      "title": "SeaWorld Orlando launches Ocean Discovery Days with behind-the-scenes animal experiences",
-      "links": [
-        {
-          "outlet": "News 6 ClickOrlando (theme parks)",
-          "url": "https://www.clickorlando.com/theme-parks/2026/12/23/seaworld-orlando-launches-ocean-discovery-days-with-behind-the-scenes-animal-experiences/",
-          "published": "2026-12-23T16:01Z"
-        }
-      ],
-      "first_seen": "2026-12-23T17:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:families",
-          "topic:seaworld"
-        ],
-        "novelty": [
-          "launches",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": []
-      },
-      "matched_terms": [
-        "families",
-        "seaworld",
-        "launches"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
-      "id": "t-a25a7aaefc",
-      "city": "Chicago",
-      "title": "Last-minute holiday shopping? Here's what's open in Chicago on Christmas Eve",
-      "links": [
-        {
-          "outlet": "Secret Chicago",
-          "url": "https://secretchicago.com/whats-open-and-closed-on-christmas-eve-chicago-2026/",
-          "published": "2026-12-23T18:45Z"
-        }
-      ],
-      "first_seen": "2026-12-23T19:04Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:holiday,christmas"
-        ],
-        "novelty": [
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:christmas eve"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "christmas",
-        "first"
-      ],
-      "score": 7,
       "priority": "normal"
     }
   ],
