@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "la3bb4e5c8183": "2026-12-23T01:00Z",
-    "t47c67c3f32e5": "2026-12-23T01:00Z",
-    "lbab1df3fe54a": "2026-12-23T01:00Z",
-    "tc13970b8e08f": "2026-12-23T01:00Z",
-    "l3399797c9931": "2026-12-23T01:00Z",
-    "tf771e3933729": "2026-12-23T01:00Z",
     "lced0ab0be939": "2026-12-23T02:00Z",
     "t8644e1054422": "2026-12-23T02:00Z",
     "la53103857d5a": "2026-12-23T02:00Z",
@@ -542,9 +536,15 @@
     "l206e19a62144": "2026-12-28T00:00Z",
     "te0c239c388d4": "2026-12-28T00:00Z",
     "l1300eba0ee42": "2026-12-28T00:00Z",
-    "t4f7295df4224": "2026-12-28T00:00Z"
+    "t4f7295df4224": "2026-12-28T00:00Z",
+    "lf19e48b36886": "2026-12-28T01:00Z",
+    "t530a02fbe0a8": "2026-12-28T01:00Z",
+    "l6c6add6d1031": "2026-12-28T01:00Z",
+    "t433a69568841": "2026-12-28T01:00Z"
   },
   "recent": [
+    {"k":"f19e48b36886","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-family-left-without-christmas-gifts-after-water-main-break-floods-their-apartment","h":"San Diego family left without Christmas gifts after water main break floods their apartment","p":"2026-12-23T01:01Z","fs":"2026-12-23T01:04Z","t":"2026-12-23T01:01Z","s":6,"g":{"fit":["city:San Diego","family:family","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"6c6add6d1031","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/23/san-antonio-familys-community-work-to-be-featured-in-disney-parks-magical-christmas-day-parade/","h":"San Antonio family's community work to be featured in Disney Parks Magical Christmas Day Parade","p":"2026-12-23T00:59Z","fs":"2026-12-23T01:04Z","t":"2026-12-23T00:59Z","s":7,"g":{"fit":["city:San Antonio","family:family","topic:disney,christmas,parade"],"novelty":["published<24h"],"actionable":["place:parks magical christmas day parade"]},"e":["parks magical christmas day parade"],"f":"t-d2c6391d1a","pr":"normal"},
     {"k":"1300eba0ee42","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/this-little-underground/heres-a-festive-batch-of-undie-awards-recognizing-great-moments-in-orlando-music-from-2026/","h":"Here's a festive batch of Undie Awards, recognizing great moments in Orlando music from 2026","p":"2026-12-22T23:42Z","fs":"2026-12-23T00:04Z","t":"2026-12-22T23:42Z","s":6,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["first","2026","published<24h"],"actionable":[]}},
     {"k":"9a1efb5c7239","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/russell-wilson-nate-burleson-bring-toys-to-mount-sinai-childrens-hospital-in-nyc/","h":"Russell Wilson, Nate Burleson bring toys to Mount Sinai children's hospital in NYC","p":"2026-12-22T23:32Z","fs":"2026-12-23T00:04Z","t":"2026-12-22T23:32Z","s":8,"g":{"fit":["city:New York City","family:children's","topic:santa,holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-b256358ec7","pr":"normal"},
     {"k":"206e19a62144","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/high-school-basketball/2026/12/22/previewing-the-centralia-holiday-tournament","h":"Previewing the Centralia Holiday Tournament","p":"2026-12-22T23:15Z","fs":"2026-12-23T00:04Z","t":"2026-12-22T23:15Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -564,8 +564,6 @@
     {"k":"eeba27acd24f","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-county-facilities-some-parks-to-be-closed-on-christmas-day-2026","h":"San Diego County facilities, some parks, to be closed on Christmas Day","p":"2026-12-22T18:45Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:45Z","s":4,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"47e55318ea7f","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/food-drink/the-30-best-orlando-restaurants-to-take-out-of-town-visitors-to/","h":"The 30 best Orlando restaurants to take out-of-town visitors to","p":"2026-12-22T18:27Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:27Z","s":6,"g":{"fit":["city:Orlando","family:parents"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"5bc8d61b4b33","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-warmest-fall-late-first-freeze/","h":"NYC's first freeze of the year came 32 days late, just 2 days short of the 1998 record, while Philadelphia, Memphis and…","p":"2026-12-22T18:24Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:24Z","s":6,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["first","new","this year","published<24h"],"actionable":[]}},
-    {"k":"3a5353e9433a","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-emergency-management-monitoring-christmas-eve-storm-conditions/","h":"NYC Emergency Management monitoring Christmas Eve storm conditions","p":"2026-12-22T18:06Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:06Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-56e41b9759","pr":"normal"},
-    {"k":"b270f897c196","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/oviedo-neighborhood-must-see-holiday-light-tour/74771904","h":"This Oviedo neighborhood has a must-see holiday light tour","p":"2026-12-22T18:00Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T18:00Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,holiday lights,light display"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"a803d686b6bd","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/food/christmas-tamales-demand-preorders-delias-san-antonio/273-d47b1db8-0f8d-47fe-aa0d-380758363875","h":"'Christmas wouldn't be the same' | Tamales demand means long lines and preorders for one local shop","p":"2026-12-22T17:49Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:49Z","s":6,"g":{"fit":["city:San Antonio","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":[]},"b":["long lines","crowds"],"f":"t-6960ebcfae","pr":"normal"}
+    {"k":"3a5353e9433a","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-emergency-management-monitoring-christmas-eve-storm-conditions/","h":"NYC Emergency Management monitoring Christmas Eve storm conditions","p":"2026-12-22T18:06Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:06Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-56e41b9759","pr":"normal"}
   ]
 }

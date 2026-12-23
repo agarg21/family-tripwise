@@ -10,6 +10,11 @@
           "outlet": "San Antonio Report",
           "url": "https://sanantonioreport.org/twelve-san-antonio-restaurants-open-christmas-day-2026/",
           "published": "2026-12-22T22:43Z"
+        },
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/23/san-antonio-familys-community-work-to-be-featured-in-disney-parks-magical-christmas-day-parade/",
+          "published": "2026-12-23T00:59Z"
         }
       ],
       "first_seen": "2026-12-22T23:04Z",
@@ -23,7 +28,9 @@
           "2026",
           "published<24h"
         ],
-        "momentum": [],
+        "momentum": [
+          "outlets:2"
+        ],
         "actionable": [
           "date:december 22"
         ]
@@ -31,10 +38,14 @@
       "matched_terms": [
         "christmas",
         "first",
-        "2026"
+        "2026",
+        "family",
+        "disney",
+        "parade"
       ],
-      "score": 7,
-      "priority": "normal"
+      "score": 9,
+      "priority": "normal",
+      "updated_at": "2026-12-23T01:04Z"
     },
     {
       "id": "t-b256358ec7",
