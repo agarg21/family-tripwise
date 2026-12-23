@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l822937ca595e": "2026-12-23T20:00Z",
-    "t76f340af1465": "2026-12-23T20:00Z",
-    "l312a7f300154": "2026-12-23T20:00Z",
-    "t2e0ff7ba69bd": "2026-12-23T20:00Z",
-    "l670243a8d71b": "2026-12-23T20:00Z",
-    "t4014d71fa808": "2026-12-23T20:00Z",
-    "l56ec076449de": "2026-12-23T20:00Z",
-    "tf9282a83550f": "2026-12-23T20:00Z",
     "le7e07d402ce5": "2026-12-23T21:00Z",
     "tab0304dbebf8": "2026-12-23T21:00Z",
     "l236e4b829987": "2026-12-23T21:00Z",
@@ -594,9 +586,21 @@
     "l3e03d1a731f5": "2026-12-28T19:00Z",
     "tfa423b69d5ef": "2026-12-28T19:00Z",
     "lda3822de7bd2": "2026-12-28T19:00Z",
-    "tc3a2b6873d3c": "2026-12-28T19:00Z"
+    "tc3a2b6873d3c": "2026-12-28T19:00Z",
+    "l6f0de5677a4a": "2026-12-28T20:00Z",
+    "t87b545fdb31f": "2026-12-28T20:00Z",
+    "la2f92e98bfe9": "2026-12-28T20:00Z",
+    "tfcafc43d28ef": "2026-12-28T20:00Z",
+    "l49dd9d5e2f6b": "2026-12-28T20:00Z",
+    "tdec894bda192": "2026-12-28T20:00Z",
+    "laf515f1788a5": "2026-12-28T20:00Z",
+    "tf52b89b46fef": "2026-12-28T20:00Z"
   },
   "recent": [
+    {"k":"af515f1788a5","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/newspaper-delivery-driver-saves-toddler-wandering-callaghan-joshua-galvan-pinebrook-newspaper-driver-rescue-christmas-family/273-e3b85d4e-fe01-44b9-9fde-baeb1367f7f9","h":"'I scooped him up': Newspaper delivery driver saves toddler wandering on Callaghan Road","p":"2026-12-23T19:47Z","fs":"2026-12-23T20:04Z","t":"2026-12-23T19:47Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:toddler"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"6f0de5677a4a","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/busiest-travel-day-underway-across-tri-state-area/","h":"Busiest travel day underway across Tri-State Area","p":"2026-12-23T19:28Z","fs":"2026-12-23T20:04Z","t":"2026-12-23T19:28Z","s":6,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
+    {"k":"a2f92e98bfe9","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/new-jersey-to-be-under-state-of-emergency-ahead-of-christmas-eve-storm/","h":"New Jersey to be under state of emergency ahead of Christmas Eve storm","p":"2026-12-23T19:18Z","fs":"2026-12-23T20:04Z","t":"2026-12-23T19:18Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-415f2ae44b","pr":"normal"},
+    {"k":"49dd9d5e2f6b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/fun-spot-america-plans-new-years-eve-fireworks-orlando-drone-show-kissimmee/H7D5SDO6QZCSNGXRRZ5SKLFX6Q/","h":"Fun Spot America plans New Year's Eve fireworks in Orlando, drone show in Kissimmee","p":"2026-12-23T19:00Z","fs":"2026-12-23T20:04Z","t":"2026-12-23T19:00Z","s":7,"g":{"fit":["city:Orlando","topic:new year's eve,fireworks,drone show"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-468c918473","pr":"normal"},
     {"k":"d1f6e036c3ab","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/whats-open-and-closed-on-christmas-eve-chicago-2026/","h":"Last-minute holiday shopping? Here's what's open in Chicago on Christmas Eve","p":"2026-12-23T18:45Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:45Z","s":7,"g":{"fit":["city:Chicago","topic:holiday,christmas"],"novelty":["first","published<24h"],"actionable":["date:christmas eve"]},"f":"t-a25a7aaefc","pr":"normal"},
     {"k":"fd68e54b2812","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/bears/2026/12/23/bears-packers-rivalry-christmas-chicago-green-bay-caleb-williams-ben-johnson-matt-lafleur","h":"Do Packers still own Bears? The honest answer is yes — but Christmas is coming","p":"2026-12-23T18:33Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:33Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1352daf6f85c","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/sherrill-declares-state-of-emergency-as-nj-ny-brace-for-christmas-eve-storm","h":"Dreaming of a wet Christmas Eve: NJ, NY governors urge drivers to avoid Thursday storm","p":"2026-12-23T18:31Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:31Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:christmas,santa"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
@@ -611,10 +615,6 @@
     {"k":"d5eb3eb23427","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/weather-storm-christmas-even-preparations-ny-nj/","h":"Tri-State Area preparing for Christmas Eve storm, expected to bring heavy rain and strong winds","p":"2026-12-23T16:47Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T16:47Z","s":6,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"6bc2cfaaf933","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicago-worst-roads-pep-boys-2026/","h":"Chicago has some of the worst roads in America according to Pep Boys","p":"2026-12-23T16:30Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T16:30Z","s":4,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"aea6150f9f21","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/doctors-warning-about-tripledemic-risk-this-winter/","h":"Doctors warning about 'tripledemic' risk this winter","p":"2026-12-23T16:25Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T16:25Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"e731cc3dca6b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/central-florida-supermoon-peaks-wednesday-night/74782581","h":"Holiday supermoon set to grace the skies Wednesday night","p":"2026-12-23T16:02Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T16:02Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["date:wednesday"]}},
-    {"k":"7f15b3d5a8b5","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/23/seaworld-orlando-launches-ocean-discovery-days-with-behind-the-scenes-animal-experiences/","h":"SeaWorld Orlando launches Ocean Discovery Days with behind-the-scenes animal experiences","p":"2026-12-23T16:01Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T16:01Z","s":8,"g":{"fit":["city:Orlando","family:families","topic:seaworld"],"novelty":["launches","published<24h"],"actionable":[]},"f":"t-db0b1cee5f","pr":"normal"},
-    {"k":"92264444269a","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/transportation/2026/12/23/halsted-street-viaduct","h":"Halsted Street viaduct reopening on Christmas Eve after year of construction","p":"2026-12-23T15:59Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T15:59Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"a3135f32c2c7","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/ocala-police-operation-secret-santa-100-dollar-gifts/74782421","h":"Ocala officers surprise drivers with $100 Christmas gifts during traffic stops","p":"2026-12-23T15:56Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T15:56Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["price:$1"]}},
-    {"k":"9739d2b5928b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/publix-christmas-eve-christmas-day-hours-2026-central-florida/74782024","h":"Publix Christmas Eve, Christmas Day hours in Central Florida","p":"2026-12-23T15:31Z","fs":"2026-12-23T15:45Z","t":"2026-12-23T15:31Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}}
+    {"k":"e731cc3dca6b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/central-florida-supermoon-peaks-wednesday-night/74782581","h":"Holiday supermoon set to grace the skies Wednesday night","p":"2026-12-23T16:02Z","fs":"2026-12-23T17:04Z","t":"2026-12-23T16:02Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["date:wednesday"]}}
   ]
 }
