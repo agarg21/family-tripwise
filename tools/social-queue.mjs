@@ -236,7 +236,8 @@ function ssFields(check) {
   const unit = check.v2.spend_save.unit_short;
   return {
     ss: { without: r.without, with: r.with, save: r.save, pct: r.save_pct, unit, party: r.party, sample_month: r.sample_month ?? null },
-    save_line: `A family of 4 saves ≈ ${usdS(r.save)} (${r.save_pct}%) over ${unit}.`,
+    // Optional post.save_lead names the place first (persona P2 12-23: the hook needs the number and the place).
+    save_line: `${check.v2.post?.save_lead ? `${check.v2.post.save_lead}: a family of 4 saves` : "A family of 4 saves"} ≈ ${usdS(r.save)} (${r.save_pct}%) over ${unit}.`,
     ww_line: `Without the deal ≈ ${usdS(r.without)} · with it ≈ ${usdS(r.with)} (estimate${r.sample_month ? `, ${r.sample_month.slice(0, 3)} hotel price` : ""}).`,
     // Short, plain deadline for posts: never our listing date as if it were the company's deadline.
     deadline_line: check.deadline_stated === false ? "No buy-by date posted on the official page." : `Book by ${longDate(check.expires_on)}.`,
