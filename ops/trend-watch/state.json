@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l1880c71060fe": "2026-12-23T22:00Z",
-    "t15ce2263b252": "2026-12-23T22:00Z",
-    "l5b5f6cbcf47e": "2026-12-23T23:00Z",
-    "t5da3533b44b4": "2026-12-23T23:00Z",
-    "lbd75b6932f5e": "2026-12-23T23:00Z",
-    "t2bd8620145e6": "2026-12-23T23:00Z",
-    "l4dca2481f7fc": "2026-12-23T23:00Z",
-    "td7fc1d565527": "2026-12-23T23:00Z",
-    "lb58763ace1a4": "2026-12-23T23:00Z",
-    "t7842517fba54": "2026-12-23T23:00Z",
-    "lead8cb6f7d65": "2026-12-23T23:00Z",
-    "t6b98cb668371": "2026-12-23T23:00Z",
-    "l39aa7bcdc24f": "2026-12-23T23:00Z",
-    "t31bb1ad82906": "2026-12-23T23:00Z",
     "lf6d90b76f687": "2026-12-24T01:00Z",
     "t2c9caa4949a9": "2026-12-24T01:00Z",
     "l7181b900fb51": "2026-12-24T01:00Z",
@@ -596,9 +582,24 @@
     "l927343eb446b": "2026-12-28T21:00Z",
     "tc219a6c0dc04": "2026-12-28T21:00Z",
     "l569421d51533": "2026-12-28T21:00Z",
-    "t30f44a8752c0": "2026-12-28T21:00Z"
+    "t30f44a8752c0": "2026-12-28T21:00Z",
+    "lc61959da6a01": "2026-12-28T23:00Z",
+    "ta0d48e6a555f": "2026-12-28T23:00Z",
+    "la33d56c45fb2": "2026-12-28T23:00Z",
+    "t804f649f1c03": "2026-12-28T23:00Z",
+    "lb088f8879538": "2026-12-28T23:00Z",
+    "t4c20b9606830": "2026-12-28T23:00Z",
+    "l74bdc0ac2281": "2026-12-28T23:00Z",
+    "t50eca98b3adc": "2026-12-28T23:00Z",
+    "lc530399245bc": "2026-12-28T23:00Z",
+    "t75145a2d3953": "2026-12-28T23:00Z"
   },
   "recent": [
+    {"k":"c61959da6a01","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-metropolitan-area-prepares-for-christmas-eve-storm/","h":"NYC Metropolitan Area prepares for Christmas Eve storm","p":"2026-12-23T22:42Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:42Z","s":5,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"c530399245bc","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/christmas-eve-spacewalk-replace-failed-cooling-pump/74785481","h":"Space Station crew prepares for Christmas Eve spacewalk to replace failed cooling pump","p":"2026-12-23T22:34Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:34Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"b088f8879538","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/the-watchdogs/2026/12/23/severe-weather-christmas-eve-protect-yourself-storm-chaser-contractors","h":"With severe weather before Christmas Eve, here's how to protect yourself from 'storm chaser' contractors","p":"2026-12-23T22:24Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:24Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"a33d56c45fb2","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/holiday-travel-rush-is-underway-as-tri-state-prepares-for-christmas-eve-storm-team-coverage/","h":"Holiday travel rush is underway as Tri-State prepares for Christmas Eve storm | Team coverage","p":"2026-12-23T22:13Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:13Z","s":7,"g":{"fit":["city:New York City","topic:holiday,christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-f0d3b57c69","pr":"normal"},
+    {"k":"74bdc0ac2281","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/weather/2026/12/23/wet-christmas-eve-before-cold-arrives-christmas-day-in-central-florida/","h":"Wet Christmas Eve before cold arrives Christmas Day In Central Florida","p":"2026-12-23T21:17Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T21:17Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"e0f7ed53f27e","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/23/cold-weather-shelter-to-open-in-flagler-county-on-christmas-night/","h":"Cold weather shelter to open in Flagler County on Christmas night","p":"2026-12-23T20:47Z","fs":"2026-12-23T21:04Z","t":"2026-12-23T20:47Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["opening","published<24h"],"actionable":["place:fairground expo hall"]},"e":["fairground expo hall"]},
     {"k":"ff2ce5eb8b2b","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amtrak-floridian-train-nyc-to-florida-retiring-march-2027/","h":"Before it disappears in March 2027: This limited-edition 2,065-mile Amtrak train takes you from winter snow to Miami —…","p":"2026-12-23T20:40Z","fs":"2026-12-23T21:04Z","t":"2026-12-23T20:40Z","s":7,"g":{"fit":["city:New York City","topic:snow"],"novelty":["new","published<24h"],"actionable":["date:march 2"]},"f":"t-e38b69d453","pr":"normal"},
     {"k":"927343eb446b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/orlando-magic-players-treat-100-central-florida-children-holiday-shopping-spree/DLCGFH4OIZG7BMIXTTOYQN777M/","h":"Orlando Magic players treat 100 Central Florida children to holiday shopping spree","p":"2026-12-23T20:37Z","fs":"2026-12-23T21:04Z","t":"2026-12-23T20:37Z","s":6,"g":{"fit":["city:Orlando","family:children","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
@@ -611,11 +612,6 @@
     {"k":"fd68e54b2812","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/bears/2026/12/23/bears-packers-rivalry-christmas-chicago-green-bay-caleb-williams-ben-johnson-matt-lafleur","h":"Do Packers still own Bears? The honest answer is yes — but Christmas is coming","p":"2026-12-23T18:33Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:33Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"1352daf6f85c","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/sherrill-declares-state-of-emergency-as-nj-ny-brace-for-christmas-eve-storm","h":"Dreaming of a wet Christmas Eve: NJ, NY governors urge drivers to avoid Thursday storm","p":"2026-12-23T18:31Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:31Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:christmas,santa"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"8ca9f897e36c","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/23/holiday-hours-guide-christmas-eve-and-christmas-2026/","h":"Holiday hours guide: Christmas Eve and Christmas 2026","p":"2026-12-23T18:30Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:30Z","s":6,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday,christmas"],"novelty":["2026","published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"27f9acd77d9a","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/23/city-on-brink-of-default-as-latest-effort-to-pass-budget-fails-during-heated-meeting/","h":"City Shutdown Looms As Latest Effort To Pass Budget Fails","p":"2026-12-23T18:09Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:09Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["place:hall"]},"e":["hall"]},
-    {"k":"aa090cd3d3e1","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/23/ice-skating-in-south-texas-how-you-can-enjoy-a-winter-tradition/","h":"Ice skating in South Texas? How you can enjoy a winter tradition","p":"2026-12-23T18:05Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:05Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:kids","topic:ice skating,holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"9628728856e9","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/mount-sinai-kravis-childrens-hospital-nyc-former-nfl-pros-surprise/","h":"Former NFL pros surprise patients at Mount Sinai Kravis Children's Hospital in NYC","p":"2026-12-23T18:02Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:02Z","s":4,"g":{"fit":["city:New York City","family:children's"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"3e03d1a731f5","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/23/track-flight-delays-cancellations-out-of-san-antonio-international-airport-amid-busy-travel-week/","h":"Track flight delays, cancellations out of San Antonio International Airport amid busy travel week","p":"2026-12-23T17:59Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T17:59Z","s":4,"g":{"fit":["city:San Antonio","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"d8fde24244bc","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/23/winter-springs-officers-swap-speeding-tickets-for-gift-cards-in-holiday-surprise/","h":"Winter Springs officers swap speeding tickets for gift cards in holiday surprise","p":"2026-12-23T17:29Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T17:29Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["place:springs","price:tickets"]},"e":["springs"]},
-    {"k":"da3822de7bd2","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/corpus-christi-teen-builds-his-own-disney-themed-christmas-display-using-recycled-wood/503-2eb54490-8d6a-4038-9836-9c9cfbd7ab8b","h":"Corpus Christi teen builds his own Disney-themed Christmas display using recycled wood","p":"2026-12-23T17:27Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T17:27Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:disney,christmas"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"27f9acd77d9a","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/23/city-on-brink-of-default-as-latest-effort-to-pass-budget-fails-during-heated-meeting/","h":"City Shutdown Looms As Latest Effort To Pass Budget Fails","p":"2026-12-23T18:09Z","fs":"2026-12-23T19:04Z","t":"2026-12-23T18:09Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["place:hall"]},"e":["hall"]}
   ]
 }
