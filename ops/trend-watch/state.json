@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l0c2166afc2ce": "2026-12-23T00:00Z",
-    "te3c0345faee4": "2026-12-23T00:00Z",
-    "l1f253e3e1504": "2026-12-23T00:00Z",
-    "t5d374417ddf8": "2026-12-23T00:00Z",
-    "le36c1dc09f1f": "2026-12-23T00:00Z",
-    "td923f2bd3353": "2026-12-23T00:00Z",
-    "lfa3bf38ec2f6": "2026-12-23T00:00Z",
-    "tf8b7c1227938": "2026-12-23T00:00Z",
-    "l1e5b21e9d2ad": "2026-12-23T00:00Z",
-    "tea97ead7bf32": "2026-12-23T00:00Z",
     "la3bb4e5c8183": "2026-12-23T01:00Z",
     "t47c67c3f32e5": "2026-12-23T01:00Z",
     "lbab1df3fe54a": "2026-12-23T01:00Z",
@@ -546,9 +536,18 @@
     "l23fc604c47c6": "2026-12-27T23:00Z",
     "tb01b68485e04": "2026-12-27T23:00Z",
     "l809fd9064f3e": "2026-12-27T23:00Z",
-    "t8a0a2fbc0bdd": "2026-12-27T23:00Z"
+    "t8a0a2fbc0bdd": "2026-12-27T23:00Z",
+    "l9a1efb5c7239": "2026-12-28T00:00Z",
+    "tf206f1678c0f": "2026-12-28T00:00Z",
+    "l206e19a62144": "2026-12-28T00:00Z",
+    "te0c239c388d4": "2026-12-28T00:00Z",
+    "l1300eba0ee42": "2026-12-28T00:00Z",
+    "t4f7295df4224": "2026-12-28T00:00Z"
   },
   "recent": [
+    {"k":"1300eba0ee42","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/this-little-underground/heres-a-festive-batch-of-undie-awards-recognizing-great-moments-in-orlando-music-from-2026/","h":"Here's a festive batch of Undie Awards, recognizing great moments in Orlando music from 2026","p":"2026-12-22T23:42Z","fs":"2026-12-23T00:04Z","t":"2026-12-22T23:42Z","s":6,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["first","2026","published<24h"],"actionable":[]}},
+    {"k":"9a1efb5c7239","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/russell-wilson-nate-burleson-bring-toys-to-mount-sinai-childrens-hospital-in-nyc/","h":"Russell Wilson, Nate Burleson bring toys to Mount Sinai children's hospital in NYC","p":"2026-12-22T23:32Z","fs":"2026-12-23T00:04Z","t":"2026-12-22T23:32Z","s":8,"g":{"fit":["city:New York City","family:children's","topic:santa,holiday"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-b256358ec7","pr":"normal"},
+    {"k":"206e19a62144","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/high-school-basketball/2026/12/22/previewing-the-centralia-holiday-tournament","h":"Previewing the Centralia Holiday Tournament","p":"2026-12-22T23:15Z","fs":"2026-12-23T00:04Z","t":"2026-12-22T23:15Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"23fc604c47c6","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/cold-front-to-bring-christmas-freeze-to-san-antonio-and-the-hill-country/","h":"Cold front to bring Christmas freeze to San Antonio and the Hill Country","p":"2026-12-22T22:57Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:57Z","s":7,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","2026","published<24h"],"actionable":["date:tonight"]},"f":"t-10671ed962","pr":"normal"},
     {"k":"beacea52660b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/christmas-eve-storm-weather-new-york-new-jersey-preparations/","h":"Christmas Eve storm preparations underway in N.Y., N.J. communities","p":"2026-12-22T22:49Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:49Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]},"f":"t-efb00e6283","pr":"normal"},
     {"k":"809fd9064f3e","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/twelve-san-antonio-restaurants-open-christmas-day-2026/","h":"Here's 12 San Antonio restaurants open on Christmas Day","p":"2026-12-22T22:43Z","fs":"2026-12-22T23:04Z","t":"2026-12-22T22:43Z","s":7,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","2026","published<24h"],"actionable":["date:december 22"]},"f":"t-d2c6391d1a","pr":"normal"},
@@ -567,9 +566,6 @@
     {"k":"5bc8d61b4b33","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-warmest-fall-late-first-freeze/","h":"NYC's first freeze of the year came 32 days late, just 2 days short of the 1998 record, while Philadelphia, Memphis and…","p":"2026-12-22T18:24Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:24Z","s":6,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["first","new","this year","published<24h"],"actionable":[]}},
     {"k":"3a5353e9433a","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-emergency-management-monitoring-christmas-eve-storm-conditions/","h":"NYC Emergency Management monitoring Christmas Eve storm conditions","p":"2026-12-22T18:06Z","fs":"2026-12-22T19:04Z","t":"2026-12-22T18:06Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-56e41b9759","pr":"normal"},
     {"k":"b270f897c196","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/oviedo-neighborhood-must-see-holiday-light-tour/74771904","h":"This Oviedo neighborhood has a must-see holiday light tour","p":"2026-12-22T18:00Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T18:00Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,holiday lights,light display"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"a803d686b6bd","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/food/christmas-tamales-demand-preorders-delias-san-antonio/273-d47b1db8-0f8d-47fe-aa0d-380758363875","h":"'Christmas wouldn't be the same' | Tamales demand means long lines and preorders for one local shop","p":"2026-12-22T17:49Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:49Z","s":6,"g":{"fit":["city:San Antonio","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":[]},"b":["long lines","crowds"],"f":"t-6960ebcfae","pr":"normal"},
-    {"k":"96c2e88bd66a","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/queens-first-planetarium-astoria-largest-boys-and-girls-club/","h":"Queens' first-ever planetarium is coming to Astoria — inside a massive new community center with a 64-seat glowing sphe…","p":"2026-12-22T17:45Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:45Z","s":6,"g":{"fit":["city:New York City","topic:lights"],"novelty":["first ever","new","first","published<24h"],"actionable":[]}},
-    {"k":"f9e0931a641c","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/music/live-music-picks-previews/itll-be-a-night-for-the-naughty-when-bad-santa-and-the-angry-elves-play-conduit/","h":"It'll be a night for the naughty when Bad Santa and the Angry Elves play Conduit","p":"2026-12-22T17:35Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:35Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:santa"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"a7147f41fb41","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/things-to-do/a-very-broadway-christmas-vamps-into-the-dr-phillips-center/","h":"A Very Broadway Christmas vamps into the Dr. Phillips Center","p":"2026-12-22T17:31Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:31Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,santa,holiday"],"novelty":["this year","published<24h"],"actionable":["place:dr phillips center"]},"e":["dr phillips center"]}
+    {"k":"a803d686b6bd","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/food/christmas-tamales-demand-preorders-delias-san-antonio/273-d47b1db8-0f8d-47fe-aa0d-380758363875","h":"'Christmas wouldn't be the same' | Tamales demand means long lines and preorders for one local shop","p":"2026-12-22T17:49Z","fs":"2026-12-22T18:04Z","t":"2026-12-22T17:49Z","s":6,"g":{"fit":["city:San Antonio","family:families","topic:christmas"],"novelty":["published<24h"],"actionable":[]},"b":["long lines","crowds"],"f":"t-6960ebcfae","pr":"normal"}
   ]
 }
