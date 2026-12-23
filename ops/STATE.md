@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=7
-run: {id: 2026-12-23T12:04Z, started_at: 2026-12-23T12:04Z}
-last_public_release: 394627e4 12-23 G05 Dec 24 posts; before: 1e2d7f88
+today: 2026-12-23 transactions=8
+run: none
+last_public_release: 7fd70c71 12-23 G16 SD parade trolley stops; before: 394627e4
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 12Z run (Dec 23 ET) G16 trend flag (MTS) live 7fd70c71: SD Holiday Bowl Parade card names MTS trolley stops (parade page, mod. Nov 30) and the 2 p.m. Dec 28 game's extra Green Line trips (MTS game page Dec 22). No 2026 MTS Christmas release found (2024 one not used). Persona 3.83 (clarity 4/4/4), design 4.0, integrity PASS_WITH_P3. NEXT: Orlando trend flag t-1154ac4b2c (stormy Christmas Eve; Orlando forecast already live 25cff76c) or G16.
 - 12-23 11Z run (Dec 23 ET) G05 live 394627e4: Dec 24 posts (SFGA deal, Aurora lights re-read Dec 22 unchanged, Alamo Bowl rally); deal posts can open with the place (`post.save_lead`, persona P2). Persona 4.07 (c2, clarity 5/4/4), design 4.0, integrity PASS (c2). NEXT: G16 or Muse 12-23 review if posted.
 - 12-23 10Z run (Dec 23 ET) G16 live 1e2d7f88: SA ice! (JW Hill Country) card: buy 2 get 2 free, code BUY2GET2, online, buy by Dec 24 (ticket page Dec 23, offers copy Dec 21); blackout and visit dates unlisted; line drops Dec 25. Still no Dec 24-25 entry times or resort price. Persona 4.0 (cycle 2, clarity 4/4/4), design 4.0, integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
-- 12-23 09Z run (Dec 23 ET) G16 live b6aaf446: SD Lightscape card leads with the Botanic Garden hours page (as of Dec 22, no year): closed Dec 25, last entry 2 p.m. Dec 24, Lightscape not named; "(Dec 24-25: check)" on its dates; Christmas list names it. Zoo still no Dec 24/25 hours. Persona 3.67 (clarity 4/4/4), design 4.0 (cycle 2), integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
