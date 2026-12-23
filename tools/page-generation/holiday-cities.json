@@ -9218,7 +9218,13 @@
           ],
           "extra": "Tickets: check your date on the ticket calendar. Parking: the resort lists $29 a day self-park, $45 valet; if you are not staying there, parking is charged each time you enter.",
           "extra_stale": "Tickets and day parking; check both on the official ticket calendar and FAQ.",
-          "cost_note": "Buy ahead for a date and entry time; no box office on site. Bundles add tubing and other activities; no bundle prices were shown on Nov 9.",
+          "cost_note": [
+            {
+              "text": "Buy by Dec 24: buy 2 tickets, get 2 free with code BUY2GET2, online only. Blackout dates apply; the resort lists neither them nor which visit dates count, so check yours before paying.",
+              "until": "2026-12-24"
+            },
+            "Buy ahead for a date and entry time; no box office on site. Bundles add tubing and other activities; no bundle prices were shown on Nov 9."
+          ],
           "watch": "Dress kids warm under the parkas. Day tickets can’t be refunded, and there’s no re-entry. Resort address: 23808 Resort Pkwy.",
           "observed_on": "2026-12-14",
           "sources": [
@@ -9235,11 +9241,15 @@
               "url": "https://www.jwhillcountrychristmas.com/faq/ice"
             },
             {
-              "label": "Visitor FAQ (parking)",
+              "label": "Visitor FAQ (parking; read Dec 23)",
               "url": "https://www.jwhillcountrychristmas.com/faqs"
             },
             {
-              "label": "Tickets (free entry for 3 and under read Dec 15; entry times, box office, slides, refund and double-stroller rules read Nov 9)",
+              "label": "Offers (BUY2GET2 terms, copy Dec 21)",
+              "url": "https://www.jwhillcountrychristmas.com/offers"
+            },
+            {
+              "label": "Tickets (buy-2-get-2 line and no Dec 24-25 times read Dec 23; free entry for 3 and under read Dec 15; box office, slides, refund and double-stroller rules read Nov 9)",
               "url": "https://tickets.jwhillcountry.com/eventperformances.asp?evt=29"
             },
             {
