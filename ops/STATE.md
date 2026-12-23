@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-22 transactions=20
-run: {id: 2026-12-23T02:04Z, started_at: 2026-12-23T02:04Z}
-last_public_release: 07402ab4 12-22 G16 SA Christmas page forecast: NWS re-read Dec 22 (near-freezing Dec 24-25 mornings 34/32, sunny, highs 55/63), replacing KSAT; before: 5da1a8f7
+today: 2026-12-22 transactions=21
+run: none
+last_public_release: 9eadc0a1 12-22 G16 Orlando lantern closure line re-read (zoo FAQ Dec 21: hopes to reopen around the new year, nights canceled through Dec 27); before: 07402ab4
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 58 of 154 in 12-22 snapshot (28 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 02Z run (Dec 22 ET) HOLDS Orlando lanterns re-read live 9eadc0a1: zoo FAQ (updated Dec 21) hopes to reopen around the new year, festival nights canceled through Dec 27; news line now says so (kept to Jan 3), NYE 'Off' line too. Persona 4.0 (clarity 4/5/4), design 4.0, integrity PASS_WITH_P3 after HOLDS fix. P3s: 'Off this year' label vs Dec 31 unconfirmed; paused.reason 'before Christmas' branch stale. NEXT: G05 Dec 23 after 06:00 ET; HOLDS FORECAST Dec 23.
 - 12-23 01Z run (Dec 22 ET) G16 trend flags dropped (2), no page change: San Antonio Report's 12 restaurants open Christmas Day (Dec 22) confirms our Dean's brunch line (7 a.m. to 3 p.m., $55 adult); the rest have no kids' price or are not downtown picks, and the page's dinner table (read Dec 18) already answers the question. Mount Sinai celebrity toy visit: children as the subject, no visitor action. NEXT: G05 Dec 23 after 06:00 ET; HOLDS FORECAST Dec 23.
 - 12-23 00Z run (Dec 22 ET) G16 trend flag (SA Christmas freeze) live 07402ab4: SA Christmas page forecast now NWS (read Dec 22, until Dec 23; docs/research/san-antonio-christmas-forecast-2026-12-22.md). Persona 4.0 (clarity 4/4/4), design 4.1, integrity PASS after a P2 fix (Fri-night 44 added to the record). 3 more flags dropped (NYC storm covered; SA camps; Amtrak Igloofest). NEXT: SA restaurants flag, Mount Sinai flag; G05 Dec 23; HOLDS FORECAST Dec 23 (now 6 cities incl. SA).
-- 12-22 23Z run (Dec 22 ET) G09w Great Wolf flag ("GOVX Offer", "Savings for Those Who Serve.") closed, no page change: heroes page (official) has no GOVX text; Howling Heroes up to 40% off for ID.me-verified groups, no price or dates (docs/research/great-wolf-govx-flag-2026-12-22.md). NEXT: G05 Dec 23; HOLDS FORECAST Dec 23.
