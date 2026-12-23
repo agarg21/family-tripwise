@@ -37,6 +37,44 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-1154ac4b2c",
+      "city": "Orlando",
+      "title": "Stormy Christmas Eve ahead for Central Florida, with colder weather on Christmas Day",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/stormy-christmas-eve-ahead-central-florida-with-colder-weather-christmas-day/JVWYDC35CFBM3G6A2JIASC3USI/",
+          "published": "2026-12-23T09:26Z"
+        },
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/weather/2026/12/23/christmas-eve-cold-front-brings-severe-storm-threat-much-colder-christmas-day-to-central-florida/",
+          "published": "2026-12-23T11:21Z"
+        }
+      ],
+      "first_seen": "2026-12-23T12:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "christmas"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
