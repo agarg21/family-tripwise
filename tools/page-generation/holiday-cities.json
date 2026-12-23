@@ -9984,14 +9984,13 @@
         "lead_all_in": true
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Cold Christmas",
-        "box": "mornings near freezing on Dec 24 and 25, so pack coats. Tuesday, Dec 22, has a chance of strong to severe storms, KSAT TV says",
+        "read": "2026-12-22",
+        "until": "2026-12-23",
+        "label": "Near-freezing Christmas mornings",
+        "box": "Thu, Dec 24, and Christmas Day start near freezing (34 and 32 degrees), then sunny, highs 55 and 63, so pack coats",
         "link": "See the cold-weather plan",
-        "plan": "Both days, mornings near freezing in the city, milder afternoons. Christmas Day's high is in the 50s, so bring coats for the zoo lights after sunset.",
-        "source_name": "KSAT TV",
-        "source_url": "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/"
+        "plan": "Thursday, sunny, high near 55, then a freeze that night (about 32), so wear coats for the 6 p.m. boat ride. Christmas Day, sunny, high near 63, low near 44 that night.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=29.4252&lon=-98.4946"
       }
     },
     "washington-dc": {
