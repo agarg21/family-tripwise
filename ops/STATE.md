@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=15
-run: {id: 2026-12-23T21:04:28Z, started_at: 2026-12-23T21:04:28Z}
+today: 2026-12-23 transactions=16
+run: none
 last_public_release: 6a8682cf 12-23 SA NYE DoSeum row: adults and kids from 1 pay $25 (SA Report, news); before: c8c4df14 resort-status
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-23 21Z run (Dec 23 ET) G16 trend flags (5) dropped, no page change: Fun Spot NYE fireworks/Old Town drone show only from WFTV (official Fun Spot page not surfaced; Old Town lists NYE 3 p.m.-midnight, no drone or $): HOLDS Dec 28; NJ storm emergency (not a page city); 3 Mommy Poppins roundups. docs/research/trend-flags-2026-12-23-evening.md.
 - 12-23 20Z run (Dec 23 ET) G16 trend flags, no page change: SeaWorld Orlando Ocean Discovery Days (Jan 9-24, news only) held to HOLDS Jan 5 for an official page; Chicago Christmas Eve store hours, Apollo reopening (spring 2027), John Oliver dropped. docs/research/trend-checks-2026-12-23-evening.md. HOLDS trimmed. NEXT: NJ storm emergency flag t-415f2ae44b vs NYC forecast line (NWS first); Fun Spot NYE t-468c918473; Mommy Poppins roundups (NYC t-029d89c3a7, Chicago t-3808f7a060, Orlando t-0d2668e03a), one per run; G05 Dec 24; FORECAST Dec 24.
 - 12-23 19Z run (Dec 23 ET) G16 trend flag t-eaec15e2d2 live 6a8682cf: SA Christmas page NYE table, The DoSeum row now says adults and kids from age 1 each pay $25 (San Antonio Report, Dec 23, news; no 2026 museum page). Persona 4.25, design 4.0, integrity PASS_WITH_P3. Politics flag t-9635ee1acb dropped. NEXT: trend flags (Apollo spring 2027, John Oliver: likely drop; Mommy Poppins roundups: leads; SeaWorld Ocean Discovery Days; new t-a25a7aaefc); G05 Dec 24; FORECAST Dec 24.
-- 12-23 18Z run (Dec 23 ET) G09w Atlantis flags (2): /offers/holiday-savings read Dec 23 is now a 'Winter Offer' (up to 30% off 2+ nights, breakfast for two, $150 credit 4+ nights, book by Jan 22, stays Jan 3-Nov 21, 2027); still unpriced, so no page or post (D21/D22). docs/research/deal-checks-2026-12-23-atlantis-winter-offer.md. Flags deleted. GSC pointer + scoreboard to 12-23. NEXT: trend flags; G05 Dec 24; FORECAST Dec 24.

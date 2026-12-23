@@ -72,3 +72,4 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 
 - 2027-01-04 | G16 wrap-up (Muse 12-23 Q6): Christmas pages at pos ≤11 with 0 clicks (Orlando 0/104 pos 8.66, theme-park 0/49, SA 0/102): note in next season's holiday page plan as position-without-click evidence; no CTR claim (§6a).
 - 2027-01-05 | SeaWorld Orlando Ocean Discovery Days (trend t-db0b1cee5f; news only: Jan 9-10, 16-18, 23-24, 11-5, with admission): Orlando /this-week/ card only after seaworld.com names 2027 dates; moot after Jan 24.
+- 2026-12-28 | Orlando NYE (trend t-468c918473, WFTV Dec 23): Fun Spot fireworks + Old Town drone show only from news; funspotamerica.com NYE page not surfaced Dec 23; Old Town events page: NYE 3 p.m.-midnight, no drone/$. Card only after an official page names them.
