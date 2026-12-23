@@ -794,12 +794,18 @@ test("Black Friday soonest line counts unpriced sales with earlier posted deadli
   const real = JSON.parse(readFileSync(new URL("./page-generation/black-friday.json", import.meta.url), "utf8"));
   const day = "2026-12-01";
   const live = asOf(day);
-  const soonestLine = (season) => /<p class="bf-soonest"><strong>Earliest posted deadline:<\/strong>(.*?)<\/p>/.exec(blackFridayPage(live, day, season))?.[1] ?? "";
+  const soonestLine = (season) => /<p class="bf-soonest"><strong>Earliest priced deadline:<\/strong>(.*?)<\/p>/.exec(blackFridayPage(live, day, season))?.[1] ?? "";
   // Beaches (Dec 1), Westgate and Norwegian (posted Dec 1 deadlines) before LEGOLAND New York's Dec 2.
   assert.match(soonestLine(real), /LEGOLAND New York Resort<\/a>, book by December 2\. Three sales we can't price have earlier deadlines, today, December 1: <a href="#bf-unpriced-title">see below<\/a>\.$/);
   // A row with no posted deadline, or "no end date stated", is a listing horizon, not a deadline.
   const horizon = { ...real, unconfirmed: real.unconfirmed.map((u) => (u.list_until === day ? { ...u, deadline: /Westgate/.test(u.operator) ? undefined : "no end date stated" } : u)) };
   assert.match(soonestLine(horizon), /book by December 2\. One sale we can't price has an earlier deadline, today, December 1:/);
   // Next day the Dec 1 rows are gone and the line names no sooner sale.
-  assert.doesNotMatch(/<p class="bf-soonest"><strong>Earliest posted deadline:.*?<\/p>/.exec(blackFridayPage(asOf("2026-12-02"), "2026-12-02", real))?.[0] ?? "", /earlier deadline/);
+  // Muse 12-23 Q3: "posted" read as if may-end offers had no deadline. With an earlier unpriced sale named after it the label
+  // says "priced"; with none it says "firm" (the may-end offers before it post no firm date).
+  assert.doesNotMatch(blackFridayPage(live, day, real), /Earliest posted deadline/);
+  assert.match(blackFridayPage(asOf("2026-12-23"), "2026-12-23", real), /\(no firm end date posted\)\. <strong>Earliest firm deadline:<\/strong> <a href="\.\/six-flags-great-america-gold-pass-silver-price\.html">Six Flags Great America<\/a>, book by December 27\.<\/p>/);
+  const dec2 = /<p class="bf-soonest"><strong>Earliest firm deadline:.*?<\/p>/.exec(blackFridayPage(asOf("2026-12-02"), "2026-12-02", real))?.[0] ?? "";
+  assert.match(dec2, /LEGOLAND New York Resort<\/a>, book by December 2\.<\/p>$/);
+  assert.doesNotMatch(dec2, /earlier deadline/);
 });
