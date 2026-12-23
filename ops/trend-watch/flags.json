@@ -181,6 +181,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-b256358ec7",
+      "city": "New York City",
+      "title": "Russell Wilson, Nate Burleson bring toys to Mount Sinai children's hospital in NYC",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/russell-wilson-nate-burleson-bring-toys-to-mount-sinai-childrens-hospital-in-nyc/",
+          "published": "2026-12-22T23:32Z"
+        }
+      ],
+      "first_seen": "2026-12-23T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:children's",
+          "topic:santa,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "children's",
+        "santa",
+        "holiday",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
