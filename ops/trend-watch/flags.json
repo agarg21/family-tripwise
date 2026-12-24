@@ -174,6 +174,120 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-15e0962705",
+      "city": "San Antonio",
+      "title": "A wild Christmas deal: San Antonio Zoo offers $8 admission for holiday celebrations",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/wild-christmas-deal-san-antonio-zoo-offers-8-admission-holiday-celebrations-eve-day-discount-family-lights-congo-falls-tickets-december/273-093dc758-cd41-4697-9c81-d7d49837e591",
+          "published": "2026-12-24T14:33Z"
+        },
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/24/congo-falls-help-san-antonio-zoo-reach-1-million-visitors-early/",
+          "published": "2026-12-24T13:01Z"
+        }
+      ],
+      "first_seen": "2026-12-24T13:05Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:christmas,zoo,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2",
+          "buzz:crowds"
+        ],
+        "actionable": [
+          "date:christmas eve",
+          "place:san antonio zoo",
+          "price:$8"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "zoo",
+        "holiday",
+        "lights"
+      ],
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "id": "t-3808e39c61",
+      "city": "New York City",
+      "title": "Early Addition: The NYPL's white whale? Getting back its 1st edition of 'Moby-Dick'",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick",
+          "published": "2026-12-24T14:55Z"
+        }
+      ],
+      "first_seen": "2026-12-24T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holidays"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:october 24",
+          "place:york public library"
+        ]
+      },
+      "matched_terms": [
+        "holidays",
+        "new",
+        "2026"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-fde71e6f8f",
+      "city": "New York City",
+      "title": "Severe weather causing holiday travel headaches | Team coverage",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/severe-weather-causing-holiday-travel-headaches-team-coverage/",
+          "published": "2026-12-24T14:00Z"
+        }
+      ],
+      "first_seen": "2026-12-24T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
