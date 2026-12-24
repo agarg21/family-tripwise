@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-24 transactions=5
-run: none
+run: {id: 2026-12-24T11:04:42Z, started_at: 2026-12-24T11:04:42Z}
 last_public_release: e3f11f29 12-24 G16 Chicago ski prices re-read Dec 23 (unchanged), Grand Geneva Christmas hours, 0-lift hills read Closed (Wilmot); before: b3365e4e
 active: none
 
