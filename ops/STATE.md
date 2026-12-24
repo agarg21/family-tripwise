@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=8
-run: {id: 2026-12-24T15:04:35Z, started_at: 2026-12-24T15:04:35Z}
+today: 2026-12-24 transactions=9
+run: none
 last_public_release: 1cee361e 12-24 G05 Dec 25 posts (DC Kwanzaa, Winter Park bands, Hudson Yards); /this-week/ Winter Park credits Bungalower, Hudson Yards drops Dec 24 hours from Dec 25; before: e3f11f29
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 15Z run (Dec 24 ET) G16 normal trend flags dropped (5): NYC storm already live (NWS read Dec 24); NORAD Santa tracker, Orlando Wicked lottery, John Oliver, Texans-Eagles odds: no family trip action. No page change. NEXT: HOLDS due re-reads (SD zoo/Safari Dec 24+ hours, Birch $); G05 Dec 25 after 06:00 ET.
 - 12-24 14Z run (Dec 24 ET) G16 normal trend flags dropped (2): NYC Rockefeller tree + global displays (Secret NYC; tree card already live with Dec 24-25 and NYE hours); SA zoo 1 million visitors (KSAT milestone, no visitor action). No page change. NEXT: HOLDS due re-reads (SD zoo/Safari Dec 24+ hours, Birch $); G05 Dec 25 after 06:00 ET.
 - 12-24 13Z run (Dec 24 ET) G16 normal trend flag dropped: Orlando Christmas Eve storms (WFTV, News 6, WESH) already live on /holidays/orlando-christmas-with-kids.html ("Storms likely on Dec 24", NWS read Dec 23); NWS re-read got only stored Nov/Dec 7 copies, so no update. No page change. NEXT: HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
-- 12-24 12Z run (Dec 24 ET) G16 normal trend flags dropped (2): NYC Amtrak to Niagara Icewine Village (Ontario wine festival, outside our cities, passports); SA library genealogy center (retirees, no visitor action). No page change. NEXT: G16 HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
