@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-24 transactions=12
-run: {id: 2026-12-24T20:04:06Z, started_at: 2026-12-24T20:04:06Z}
+run: none
 last_public_release: 9fa5e0b9 12-24 G16 high trend flag: SA zoo Christmas Day $8 is Bexar County residents only (zoo offers page); SA Christmas page, itinerary, things-to-do show the visitor price; before: 1cee361e
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 20Z run (Dec 24 ET) G16 normal trend flags dropped (2): Orlando Sanford Christmas Eve bicycle giveaway (charity for local kids, no visitor action); Brevard church weather shelter (not family travel). Resort-status read already done today (18:44Z). No page change. NEXT: G05 Dec 25 after 06:00 ET; HOLDS due re-reads.
 - 12-24 19Z run (Dec 24 ET) G09w flags dropped (2): Club Med phone label only; SeaWorld Orlando "Buy 1 Day Get 2nd Day Free" flash sale unread (robots blocks parameter copies; offers page read Dec 22) -> HOLDS Dec 29. No page change. GSC 12-24 snapshot: 49 clicks / 12,275 impr. NEXT: Orlando bicycle giveaway trend flag (normal); G05 Dec 25 after 06:00 ET.
 - 12-24 18Z run (Dec 24 ET) G16 normal trend flags dropped (2): SA Food Bank wild-game donations (hunters, no family visitor action), DC Kalshi betting promo (not family travel). No page change. NEXT: resort-status dispatch after 18:30Z if no read today; HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
-- 12-24 17Z run (Dec 24 ET) Muse 12-24 answered (reviews/responses/2026-12-24-response.md); G16 normal flags dropped (4: NYPL Moby-Dick, NYC storm travel (already live), BLM toy giveaway, NYC sledding guide: no snow forecast). Forecast re-read for DC/Orlando: 4 MapClick views were stored copies (Sep-Dec 8), unused; HOLDS Dec 25 line stands. NEXT: HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
