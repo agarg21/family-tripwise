@@ -35,6 +35,40 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-6775fd975b",
+      "city": "Orlando",
+      "title": "Church in Brevard County opening inclement weather shelter tonight",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/24/church-in-brevard-county-opening-inclement-weather-shelter-tonight/",
+          "published": "2026-12-24T18:47Z"
+        }
+      ],
+      "first_seen": "2026-12-24T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "opening",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:tonight",
+          "place:titusville civic center"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "opening"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
