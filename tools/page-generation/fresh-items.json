@@ -1837,7 +1837,7 @@
       "when": "Monday, December 28, 2026, at 3:30 p.m. in downtown Winter Park, ending with a band show in Central Park.",
       "cost": "The city’s release lists no price and no tickets. It is a street parade.",
       "booking": "Nothing to book in the city’s release. Bungalower reports Park Avenue closes to cars from 2:30 to 6:30 p.m.; parking isn’t listed.",
-      "family": "College marching bands on Park Avenue ahead of the Pop-Tarts Bowl, then a band show in Central Park. Winter Park borders Orlando to the north. Bungalower says Oklahoma State and Clemson bring bands, cheerleaders and mascots.",
+      "family": "College marching bands march through downtown ahead of the Pop-Tarts Bowl, then play a show in Winter Park's Central Park. Winter Park borders Orlando to the north. Bungalower says Oklahoma State and Clemson bring bands, cheerleaders and mascots.",
       "official_url": "https://cityofwinterpark.org/docs/media/press-releases/city-generated/2026/city-announces-annual-holiday-events-lineup-2026-11-10.pdf",
       "source_label": "City of Winter Park holiday events release (Nov 10)",
       "credit": {
@@ -1850,9 +1850,9 @@
       "expires_on": "2026-12-28",
       "third_party": false,
       "post": {
-        "when": "Mon Dec 28, 3:30 p.m., Park Avenue, Winter Park (north of Orlando).",
+        "when": "Mon Dec 28, 3:30 p.m., downtown Winter Park (north of Orlando).",
         "cost": "No price or tickets listed by the city.",
-        "catch": "Park Avenue closes to cars 2:30-6:30 p.m. (Bungalower); no parking info."
+        "catch": "Park Avenue closes to cars 2:30-6:30 p.m., per local news site Bungalower. Parking isn't listed."
       }
     },
     {
@@ -2389,7 +2389,16 @@
         "cost": "Free carousel rides and free light show.",
         "catch": "Both are outdoors, so dress warm. 7 train to 34 St–Hudson Yards.",
         "chip": "The first light show is at 4 p.m., early enough for small kids."
-      }
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-25",
+          "when": "Carousel: closed December 25, then daily to December 30, 2026, noon to 7 p.m. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
+          "post": {
+            "when": "Carousel closed Dec 25, back Sat Dec 26, noon to 7 p.m., through Dec 30. Lights from 4 p.m. through Jan 7."
+          }
+        }
+      ]
     },
     {
       "id": "san-antonio-alamo-bowl-river-rally-2026",
