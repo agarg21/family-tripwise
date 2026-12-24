@@ -299,16 +299,15 @@
       "list_until": "2026-12-21"
     },
     {
-      "operator": "Norwegian Cruise Line: 50% off cruises, book by Dec 27",
+      "operator": "Norwegian Cruise Line: \"50% off\" sale, book by Dec 27",
       "deadline": "book by Sun Dec 27, 11:59 p.m. ET",
       "kind": "Cruise sale",
-      "text": "No fares are shown, and the terms don't say which fare the 50% comes off, so we can't say what a family of 4 saves. Sale: 50% off all cruises, booked Dec 22 to 27, 2026, on all sailings open for sale, for every guest in the cabin. The terms we read Dec 16 gave Dec 15 to 21; the same sale now runs to Dec 27. The catch: kids as guests 3 and 4 pay $0 fare only on select sailings, with guests 1 and 2 at full fare. It's unclear if the 50% off combines. Also by Dec 27, select sailings: onboard credit, not a fare discount, of $80 to $120 a cabin (inside to balcony, 6-9 nights). The $1,000 is The Haven, 10+ nights. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees, port charges and service charges for all 4.",
+      "text": "Advertised: 50% off all cruises, booked Dec 22 to 27, 2026, on all sailings open for sale, for every guest in the cabin. No fares are shown, and the terms don't say which fare the 50% comes off, so we can't say what a family of 4 saves. The catch: kids as guests 3 and 4 sail free only on select, unlisted sailings, with guests 1 and 2 at full fare. Unclear if that combines with the 50%. Same dates, select sailings: \"up to $1,000\" is onboard credit, not money off, and only The Haven, 10+ nights. Inside to balcony cabins get $80 to $120 for 6-9 nights. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees, port charges and service charges for all 4.",
       "lines": [
+        "Advertised: 50% off all cruises, booked Dec 22 to 27, 2026, on all sailings open for sale, for every guest in the cabin.",
         "No fares are shown, and the terms don't say which fare the 50% comes off, so we can't say what a family of 4 saves.",
-        "Sale: 50% off all cruises, booked Dec 22 to 27, 2026, on all sailings open for sale, for every guest in the cabin.",
-        "The terms we read Dec 16 gave Dec 15 to 21; the same sale now runs to Dec 27.",
-        "The catch: kids as guests 3 and 4 pay $0 fare only on select sailings, with guests 1 and 2 at full fare. It's unclear if the 50% off combines.",
-        "Also by Dec 27, select sailings: onboard credit, not a fare discount, of $80 to $120 a cabin (inside to balcony, 6-9 nights). The $1,000 is The Haven, 10+ nights.",
+        "The catch: kids as guests 3 and 4 sail free only on select, unlisted sailings, with guests 1 and 2 at full fare. Unclear if that combines with the 50%.",
+        "Same dates, select sailings: \"up to $1,000\" is onboard credit, not money off, and only The Haven, 10+ nights. Inside to balcony cabins get $80 to $120 for 6-9 nights.",
         "Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees, port charges and service charges for all 4."
       ],
       "source_label": "Norwegian promotion terms",

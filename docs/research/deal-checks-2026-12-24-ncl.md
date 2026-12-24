@@ -9,3 +9,4 @@ Read once on 2026-12-24 ~08:10Z (WebFetch served a stored copy retrieved 2026-12
 | same page, "3rd & 4th Guest Free (Kids Sail Free)" | Guests 3-4 sharing with guests 1-2 paying full fare; select sailings; dates change without notice; no deposit for guests 3-4; guests 5-8 prevailing fare; not Studio/Solo. | Unchanged. |
 
 Use: Black Friday page "Big sales we can't price yet" card (unpriced, page only, no post: no family-of-4 fare observed, D21/D22), observed Dec 24, listed to Dec 27. The Dec 16 card (to Dec 21) stays in black-friday.json for earlier-dated renders.
+Page wording (cycle 2, after persona P2s): title "\"50% off\" sale"; Dec 16 window history kept here only; "up to $1,000" explained as Haven 10+ nights onboard credit, inside-balcony $80-$120 for 6-9 nights.
