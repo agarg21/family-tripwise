@@ -41,20 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l5bd4cffddf4c": "2026-12-24T04:00Z",
-    "td2bacbd1df0a": "2026-12-24T04:00Z",
-    "l3de3a36cedec": "2026-12-24T04:00Z",
-    "t8004ed66827c": "2026-12-24T04:00Z",
-    "lc8b1ca27fd0d": "2026-12-24T04:00Z",
-    "t391532d9d29c": "2026-12-24T04:00Z",
-    "l32684a706d8f": "2026-12-24T04:00Z",
-    "t5302f4fd8cb1": "2026-12-24T04:00Z",
-    "lb644b5329b56": "2026-12-24T04:00Z",
-    "tef65a291ee39": "2026-12-24T04:00Z",
-    "l6f41d95f5990": "2026-12-24T04:00Z",
-    "t059532470c94": "2026-12-24T04:00Z",
-    "l5167a2a16bf8": "2026-12-24T04:00Z",
-    "tae13ce2ac812": "2026-12-24T04:00Z",
     "l3e0a85112f98": "2026-12-24T12:00Z",
     "tc7b343b391d4": "2026-12-24T12:00Z",
     "lee0afebd3ff7": "2026-12-24T12:00Z",
@@ -614,9 +600,17 @@
     "l36cc4fccd1ea": "2026-12-29T01:00Z",
     "td25ed062f705": "2026-12-29T01:00Z",
     "lf2c8bdbc59ff": "2026-12-29T01:00Z",
-    "t5d75c42421bf": "2026-12-29T01:00Z"
+    "t5d75c42421bf": "2026-12-29T01:00Z",
+    "lb2d2d1664169": "2026-12-29T06:00Z",
+    "t73a7e0957552": "2026-12-29T06:00Z",
+    "l19695e425566": "2026-12-29T06:00Z",
+    "t1b74b589e06e": "2026-12-29T06:00Z",
+    "l0d3605ba5ac3": "2026-12-29T06:00Z",
+    "t267a5a80db42": "2026-12-29T06:00Z"
   },
   "recent": [
+    {"k":"b2d2d1664169","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/tri-state-area-prepares-for-a-stormy-christmas-eve/","h":"Tri-State area prepares for a stormy Christmas Eve","p":"2026-12-24T05:05Z","fs":"2026-12-24T06:04Z","t":"2026-12-24T05:05Z","s":7,"g":{"fit":["city:New York City","topic:christmas,holiday"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-4c17e632c3","pr":"normal"},
+    {"k":"0d3605ba5ac3","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/traffic/westbound-i-64-lane-expected-reopen-in-the-new-year-rockslide/65-000a78a0-5e28-42ad-b87c-13efc782f5a7","h":"I-64 westbound lane expected to reopen in the new year","p":"2026-12-24T03:43Z","fs":"2026-12-24T06:04Z","t":"2026-12-24T03:43Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas,holiday"],"novelty":["new","published<24h"],"actionable":["date:dec. 28"]}},
     {"k":"21aac9be4a8c","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/24/gabriel-fluffy-iglesias-gives-back-to-san-antonio-reflects-on-turning-50-and-recent-health-scare/","h":"Gabriel 'Fluffy' Iglesias gives back to San Antonio, reflects on turning 50 and recent health scare","p":"2026-12-24T01:44Z","fs":"2026-12-24T01:53Z","t":"2026-12-24T01:44Z","s":4,"g":{"fit":["city:San Antonio","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"e4d6ff24d28c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-thursday-12242026/","h":"From Springlike warmth to wintry chill: Temperatures plummet more than 30-degrees","p":"2026-12-24T01:25Z","fs":"2026-12-24T01:53Z","t":"2026-12-24T01:25Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"36cc4fccd1ea","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/24/gifting-a-pet-for-christmas-reconsider-making-it-a-surprise/","h":"Gifting a pet for Christmas? Reconsider making it a surprise","p":"2026-12-24T01:21Z","fs":"2026-12-24T01:53Z","t":"2026-12-24T01:21Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","family:family","topic:christmas"],"novelty":["new","first","published<24h"],"actionable":[]},"f":"t-d80827fa88","pr":"normal"},
@@ -631,8 +625,6 @@
     {"k":"843f5ff81587","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/coney-islands-wonder-wheel-cross-lights-up-based-on-community-requests/","h":"Coney Island's Wonder Wheel cross lights up based on community requests","p":"2026-12-23T23:03Z","fs":"2026-12-24T00:04Z","t":"2026-12-23T23:03Z","s":7,"g":{"fit":["city:New York City","topic:lights"],"novelty":["new","published<24h"],"actionable":["place:coney island"]},"e":["coney island"],"f":"t-f84d17cef3","pr":"normal"},
     {"k":"4aecba6af2e1","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/consumers-using-ai-to-help-with-holiday-shopping/","h":"Consumers using AI to help with holiday shopping","p":"2026-12-23T23:02Z","fs":"2026-12-24T00:04Z","t":"2026-12-23T23:02Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"55cdd0991e17","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/stormy-weather-creates-messy-conditions-for-christmas-eve-in-new-york/","h":"Stormy weather creates messy conditions for Christmas Eve in New York","p":"2026-12-23T22:55Z","fs":"2026-12-24T00:04Z","t":"2026-12-23T22:55Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-eda0b819f3","pr":"normal"},
-    {"k":"c61959da6a01","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-metropolitan-area-prepares-for-christmas-eve-storm/","h":"NYC Metropolitan Area prepares for Christmas Eve storm","p":"2026-12-23T22:42Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:42Z","s":5,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"c530399245bc","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/christmas-eve-spacewalk-replace-failed-cooling-pump/74785481","h":"Space Station crew prepares for Christmas Eve spacewalk to replace failed cooling pump","p":"2026-12-23T22:34Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:34Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"b088f8879538","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/the-watchdogs/2026/12/23/severe-weather-christmas-eve-protect-yourself-storm-chaser-contractors","h":"With severe weather before Christmas Eve, here's how to protect yourself from 'storm chaser' contractors","p":"2026-12-23T22:24Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:24Z","s":4,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}}
+    {"k":"c61959da6a01","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-metropolitan-area-prepares-for-christmas-eve-storm/","h":"NYC Metropolitan Area prepares for Christmas Eve storm","p":"2026-12-23T22:42Z","fs":"2026-12-23T23:05Z","t":"2026-12-23T22:42Z","s":5,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}}
   ]
 }
