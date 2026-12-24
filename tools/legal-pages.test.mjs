@@ -85,6 +85,10 @@ test("privacy claim: analytics loads one named host, only on familytripwise.com 
       vm.runInNewContext(source, ctx);
       return { appended, ctx };
     };
+    // Sections many screens tall must still count (integrity P2 12-24): "on screen" is the middle half of the
+    // viewport, not a visible share of the section, which a 6-screen table never reaches.
+    assert.match(source, /rootMargin: "-25% 0px -25% 0px", threshold: 0/);
+    assert.doesNotMatch(source, /intersectionRatio/);
     const prod = run("familytripwise.com", false);
     assert.equal(prod.appended.length, 1);
     assert.equal(prod.appended[0].src, `https://${host}/gtag/js?id=G-NVMNHWJNWL`);

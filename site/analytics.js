@@ -2,7 +2,7 @@
 // Loads only on the production host and never under automation (navigator.webdriver), so local builds and
 // our Playwright checks do not count. Privacy page: site/privacy.html#analytics. Sends page views and
 // enhanced-measurement events (scrolls, outbound links, file downloads) plus one custom event,
-// section_time: seconds a page section was at least half on screen (or filled half the screen).
+// section_time: seconds a page section was in the middle half of the screen.
 // It reads nothing typed into the planning forms.
 (function () {
   "use strict";
@@ -67,11 +67,13 @@
         var it = null;
         for (var j = 0; j < items.length; j++) if (items[j].el === e.target) it = items[j];
         if (!it) return;
-        var vis = e.isIntersecting && (e.intersectionRatio >= 0.5 || e.intersectionRect.height >= 0.5 * window.innerHeight);
+        // On screen = the section reaches the middle half of the viewport (the rootMargin band below), so a
+        // short section counts when about half shows and a section many screens tall counts while you read it.
+        var vis = e.isIntersecting;
         if (vis && !it.on) { it.on = true; it.since = document.visibilityState === "visible" ? t : 0; }
         else if (!vis && it.on) { stop(it, t); it.on = false; }
       });
-    }, { threshold: [0, 0.25, 0.5, 0.75, 1] });
+    }, { rootMargin: "-25% 0px -25% 0px", threshold: 0 });
     items.forEach(function (it) { io.observe(it.el); });
 
     function flush() {
