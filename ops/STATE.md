@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=21
-run: {id: 2026-12-24T03:04Z, started_at: 2026-12-24T03:04Z}
-last_public_release: 3fd247f1 12-23 SA NYE DoSeum note leads with "$25 each, adults and kids from age 1" (SA Report); before: 6a8682cf
+today: 2026-12-23 transactions=22
+run: none
+last_public_release: 03825634 12-23 G13 rank 2 LV family hotels: answer-box basis line 39 to 30 words; before: 3fd247f1
 active: none
 
 ## Holds (what, unblock)
@@ -19,7 +19,7 @@ active: none
 - G05 sweep done Dec 23 (394627e4), Dec 24 posts queued (3: Six Flags GA Gold at Silver, Aurora lights, SA Alamo Bowl River Rally Dec 27). Next sweep Dec 24 after 06:00 ET (Dec 25 posts): SA noon balloon drop for Dec 28-30; Winter Park band parade (Dec 28, no price: not 'free') for Dec 27-28; SA Government Canyon hike and NYC Gantry (held) wait; River Rally read Dec 18 copy: re-read before Dec 26 if posted again. seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" will fail QA within 7 days (resort-facts Dec 26 or a re-read). Post P3s: SFGA "2026 visits may not count" unclear, no old Gold price; Aurora "open Dec 24-25" not stated by city. First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md; upcoming event dates no longer read as last year's checks): rank 1 Chicago hotels long lines done 3e7e0be6 (its July 23 review themes need a re-sample run; P3s: Example "≈ $661" could be bold, "two-room" wraps); next rank 2 LV hotels (1 long line). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md; upcoming event dates no longer read as last year's checks): rank 1 Chicago hotels long lines done 3e7e0be6 (its July 23 review themes need a re-sample run; P3s: Example "≈ $661" could be bold, "two-room" wraps); rank 2 LV hotels long line done 03825634 (P3s: 'Check live rates' link wraps 'your dates.' at 390; bullet parentheticals dense); next rank 3 DC rooms (2 long lines; its 3 Sept facts need re-reads). Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval. Rhea picks 12-07 rows 1-4 done (ops/runs; row 4 P2 follow-up in G19).
 - GSC: newest snapshot 12-23, collected 17:24Z (data to Dec 21); scoreboard refreshed 12-23 18Z. Compare collected_at too. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day (85451aba). Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 03Z run (Dec 23 ET) G13 rank 2 live 03825634: LV family hotels answer-box basis line 39 to 30 words ('Not shown: room type, taxes, fees, parking.'), test guards ≤30 words. Integrity FAIL (31 by audit count) -> PASS; persona 4.08 (clarity 4/5/4); design 4.0. No flags. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
 - 12-24 02Z run (Dec 23 ET) G16 trend flag t-d80827fa88 (KSAT pet-gift advice, San Antonio) dropped, no page change; HOLDS trimmed to 1.6 KB headroom. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
 - 12-24 01Z run (Dec 23 ET) G16 trend flags (4) dropped, no page change: Queens child transplant (blocker), Coney Island Wonder Wheel cross lights (unreadable, no outing), Christmas Eve storm (already on NYC page), Epic Universe robe shop Dec 24 (inside ticketed park, no plan change). docs/research/trend-flags-2026-12-24-evening.md. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
-- 12-24 00Z run (Dec 23 ET) G16 trend flag t-f0d3b57c69 (CBS NY Christmas Eve storm/travel rush) dropped, no page change: NYC Christmas page already has the Dec 23 NWS storm, flood watch and wind advisory. docs/research/trend-flags-2026-12-24-nyc-storm.md. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
