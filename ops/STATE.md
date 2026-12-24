@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-24 transactions=12
-run: {id: 2026-12-24T19:04:25Z, started_at: 2026-12-24T19:04:25Z}
+run: none
 last_public_release: 9fa5e0b9 12-24 G16 high trend flag: SA zoo Christmas Day $8 is Bexar County residents only (zoo offers page); SA Christmas page, itinerary, things-to-do show the visitor price; before: 1cee361e
 active: none
 
@@ -20,7 +20,7 @@ active: none
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md; upcoming event dates no longer read as last year's checks): rank 1 Chicago hotels long lines done 3e7e0be6 (its July 23 review themes need a re-sample run); rank 2 LV hotels long line done 03825634; rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91: catch 39->30 words; integrity PASS_WITH_P3 fixed, persona 4.08, design 3.86 FAIL: imagery 3, no first-screen photo on the shared rooms template, fix needs a 7-page batch approval; basis line also shared). Rank 4 SA hotels done 804cf6e4 (P3s ranks 1-4: ops/runs). Next rank 5 Chicago teens. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
-- GSC: newest snapshot 12-23, collected 17:24Z (data to Dec 21); scoreboard refreshed 12-23 18Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
+- GSC: newest snapshot 12-24, collected 17:18Z (data to Dec 22); scoreboard refreshed 12-24 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean: Dec 18, 20, 21, 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
 - PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
@@ -28,13 +28,13 @@ active: none
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 48 / 12,400 to Dec 21 (12-23 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-23: 165/190 priority | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 49 / 12,275 to Dec 22 (12-24 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-24: 166/190 priority | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
-| Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
+| Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 19Z run (Dec 24 ET) G09w flags dropped (2): Club Med phone label only; SeaWorld Orlando "Buy 1 Day Get 2nd Day Free" flash sale unread (robots blocks parameter copies; offers page read Dec 22) -> HOLDS Dec 29. No page change. GSC 12-24 snapshot: 49 clicks / 12,275 impr. NEXT: Orlando bicycle giveaway trend flag (normal); G05 Dec 25 after 06:00 ET.
 - 12-24 18Z run (Dec 24 ET) G16 normal trend flags dropped (2): SA Food Bank wild-game donations (hunters, no family visitor action), DC Kalshi betting promo (not family travel). No page change. NEXT: resort-status dispatch after 18:30Z if no read today; HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
 - 12-24 17Z run (Dec 24 ET) Muse 12-24 answered (reviews/responses/2026-12-24-response.md); G16 normal flags dropped (4: NYPL Moby-Dick, NYC storm travel (already live), BLM toy giveaway, NYC sledding guide: no snow forecast). Forecast re-read for DC/Orlando: 4 MapClick views were stored copies (Sep-Dec 8), unused; HOLDS Dec 25 line stands. NEXT: HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
-- 12-24 16Z run (Dec 24 ET) G16 HIGH trend flag (KENS 5: SA zoo $8): zoo offers page lists Dec 25 $8 for Bexar County residents only; released 9fa5e0b9 (3 SA pages: residents ≈ $32 for 4, others ≈ $108-$142; Dec 24 $8 not on any official page, not published). Integrity PASS_WITH_P3, persona 4.08, design 4.0. NEXT: normal flags (4 left); HOLDS due re-reads; G05 Dec 25 after 06:00 ET.
