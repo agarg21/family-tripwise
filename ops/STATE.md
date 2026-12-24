@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-23 transactions=20
-run: {id: 2026-12-24T02:04:15Z, started_at: 2026-12-24T02:04:15Z}
+today: 2026-12-23 transactions=21
+run: none
 last_public_release: 3fd247f1 12-23 SA NYE DoSeum note leads with "$25 each, adults and kids from age 1" (SA Report); before: 6a8682cf
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 02Z run (Dec 23 ET) G16 trend flag t-d80827fa88 (KSAT pet-gift advice, San Antonio) dropped, no page change; HOLDS trimmed to 1.6 KB headroom. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
 - 12-24 01Z run (Dec 23 ET) G16 trend flags (4) dropped, no page change: Queens child transplant (blocker), Coney Island Wonder Wheel cross lights (unreadable, no outing), Christmas Eve storm (already on NYC page), Epic Universe robe shop Dec 24 (inside ticketed park, no plan change). docs/research/trend-flags-2026-12-24-evening.md. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
 - 12-24 00Z run (Dec 23 ET) G16 trend flag t-f0d3b57c69 (CBS NY Christmas Eve storm/travel rush) dropped, no page change: NYC Christmas page already has the Dec 23 NWS storm, flood watch and wind advisory. docs/research/trend-flags-2026-12-24-nyc-storm.md. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
-- 12-23 23Z run (Dec 23 ET) G16 P3 live 3fd247f1: SA Christmas NYE table DoSeum note now leads "$25 each, adults and kids from age 1 (San Antonio Report, Dec 23)"; read line names the SA Report. Integrity PASS_WITH_P3, persona 4.08 (clarity 4/5/4), design 4.29. Ski tubing QA warnings (Windham Dec 26, Killington Dec 28) checked: both lines have `after` text, no action. NEXT: trend flag t-f0d3b57c69 (NYC Christmas Eve storm, CBS); HOLDS FORECAST Dec 24.
