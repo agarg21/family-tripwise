@@ -1,0 +1,96 @@
+// Google Analytics 4 for familytripwise.com (owner D69, 2026-12-24; docs/plan/analytics-2026-12.md).
+// Loads only on the production host and never under automation (navigator.webdriver), so local builds and
+// our Playwright checks do not count. Privacy page: site/privacy.html#analytics. Sends page views and
+// enhanced-measurement events (scrolls, outbound links, file downloads) plus one custom event,
+// section_time: seconds a page section was at least half on screen (or filled half the screen).
+// It reads nothing typed into the planning forms.
+(function () {
+  "use strict";
+  var ID = "G-NVMNHWJNWL";
+  var HOST = "familytripwise.com";
+  if (location.hostname !== HOST || navigator.webdriver) return;
+
+  // Page kind from the path (GA custom dimension page_type).
+  function pageType(path) {
+    if (path === "/" || path === "/index.html") return "home";
+    if (/^\/this-week\//.test(path)) return "this-week";
+    if (/^\/deals\//.test(path)) return "deal";
+    if (/^\/ski\/.+-conditions\.html$/.test(path)) return "resort";
+    if (/^\/ski\//.test(path)) return "ski";
+    if (/family-hotel-rooms/.test(path)) return "rooms";
+    if (/^\/holidays\/.*christmas/.test(path)) return "christmas";
+    if (/^\/holidays\//.test(path)) return "holiday";
+    if (/^\/where-to-stay\//.test(path)) return "hotel";
+    if (/^\/(things-to-do|family-itinerary)\//.test(path)) return "guide";
+    return "other";
+  }
+  var pt = pageType(location.pathname);
+  window.FT_PT = pt;
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag("js", new Date());
+  gtag("config", ID, { page_type: pt });
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+  document.head.appendChild(s);
+
+  // Section names: the answer box, sources panel and hero by role; other sections by their id or heading id,
+  // with the city slug and "-title" removed so the same section reads alike across cities.
+  var CITY = /^(new-york-city|nyc|chicago|orlando|san-diego|san-antonio|las-vegas|washington-dc|dc|boston|london|cancun|puerto-vallarta)-/;
+  function sectionName(el, i) {
+    var c = " " + (el.className || "") + " ";
+    if (/ answer-box /.test(c)) return "answer";
+    if (/ trust-panel /.test(c)) return "sources";
+    if (/ page-hero /.test(c)) return "hero";
+    var key = el.id || el.getAttribute("aria-labelledby") || el.getAttribute("aria-label") || "";
+    key = String(key).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").replace(CITY, "").replace(/-title$/, "");
+    return (key || "section-" + (i + 1)).slice(0, 40);
+  }
+
+  function track() {
+    if (!("IntersectionObserver" in window)) return;
+    var items = [];
+    var list = document.querySelectorAll("main > section");
+    for (var i = 0; i < list.length; i++) {
+      if (/(^| )media-section( |$)/.test(list[i].className || "")) continue;
+      items.push({ el: list[i], name: sectionName(list[i], i), on: false, since: 0, ms: 0, sent: 0 });
+    }
+    if (!items.length) return;
+    function now() { return Date.now(); }
+    function stop(it, t) { if (it.on && it.since) it.ms += t - it.since; it.since = 0; }
+    var io = new IntersectionObserver(function (entries) {
+      var t = now();
+      entries.forEach(function (e) {
+        var it = null;
+        for (var j = 0; j < items.length; j++) if (items[j].el === e.target) it = items[j];
+        if (!it) return;
+        var vis = e.isIntersecting && (e.intersectionRatio >= 0.5 || e.intersectionRect.height >= 0.5 * window.innerHeight);
+        if (vis && !it.on) { it.on = true; it.since = document.visibilityState === "visible" ? t : 0; }
+        else if (!vis && it.on) { stop(it, t); it.on = false; }
+      });
+    }, { threshold: [0, 0.25, 0.5, 0.75, 1] });
+    items.forEach(function (it) { io.observe(it.el); });
+
+    function flush() {
+      var t = now();
+      items.forEach(function (it) {
+        stop(it, t);
+        var secs = Math.round((it.ms - it.sent) / 1000);
+        if (secs >= 2) {
+          it.sent += secs * 1000;
+          gtag("event", "section_time", { section: it.name, seconds: secs, page_type: pt, transport_type: "beacon" });
+        }
+      });
+    }
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") flush();
+      else { var t = now(); items.forEach(function (it) { if (it.on && !it.since) it.since = t; }); }
+    });
+    window.addEventListener("pagehide", flush);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", track);
+  else track();
+})();

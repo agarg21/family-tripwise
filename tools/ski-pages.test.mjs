@@ -149,7 +149,7 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   assert.match(flat("2026-12-25"), /Christmas Day: Grand Geneva noon to 9 p\.m\. Alpine Valley usually noon to 10 p\.m\., not announced, so call\. Wilmot lists noon to 6 p\.m\.; check its lift page first/);
   assert.doesNotMatch(flat("2026-12-25"), /report shows Thursday \(Dec 24\) closed\)/);
   // A code read with 0 lifts turning is not "Open", even when one trail is listed (Wilmot, Dec 23: 0 of 12 lifts, 1 of 26 trails).
-  assert.match(day, /Closed, checked Dec 23: Wilmot Mountain/);
+  assert.match(day, /Closed, checked Dec 2[34]: Wilmot Mountain/); // daily code read (Dec 24 read also 0 lifts)
   assert.doesNotMatch(day, /Open, checked Dec 23\. 0 of 12 lifts/);
   assert.match(day, /Not open yet, checked Dec 21: Villa Olivia \(about Dec 26\)\. Date from OnTheSnow, a ski site; it can move/);
   assert.match(day, /Open Dec 20: beginner lift tickets for 4, Alpine Valley ?\$196/);

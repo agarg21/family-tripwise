@@ -3,7 +3,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
-import { embeddedHosts, fetchedHosts, privacyPage, termsPage, contactEmail } from "./page-generation/legal-pages.mjs";
+import { analyticsHosts, embeddedHosts, fetchedHosts, privacyPage, termsPage, contactEmail } from "./page-generation/legal-pages.mjs";
+import vm from "node:vm";
 
 const site = new URL("../site/", import.meta.url).pathname;
 function files(dir, out = []) {
@@ -39,10 +40,12 @@ test("both pages are in the sitemap, canonical, indexable and linked from every 
   }
 });
 
-test("privacy claim: the site sets no cookies or browser storage and runs no analytics or beacons", () => {
+test("privacy claim: the site's own code sets no cookies or browser storage; only site/analytics.js sets up analytics", () => {
   const fetchers = new Set(Object.values(fetchedHosts).flatMap((h) => h.scripts));
+  const analytics = new Set(Object.values(analyticsHosts).map((h) => h.script));
   for (const [path, source] of code) {
-    assert.doesNotMatch(source, /document\.cookie|localStorage|sessionStorage|indexedDB|sendBeacon|XMLHttpRequest|gtag\(|googletagmanager|google-analytics|plausible\.io|fbq\(|connect\.facebook\.net/, path);
+    assert.doesNotMatch(source, /document\.cookie|localStorage|sessionStorage|indexedDB|sendBeacon|XMLHttpRequest|google-analytics|plausible\.io|fbq\(|connect\.facebook\.net/, path);
+    if (!analytics.has(path)) assert.doesNotMatch(source, /gtag\(|googletagmanager/, `${path} sets up analytics outside analytics.js`);
     if (!fetchers.has(path)) assert.doesNotMatch(source, /\bfetch\s*\(/, `${path} makes a request the privacy policy does not name`);
   }
   for (const [path, page] of html) {
@@ -63,6 +66,47 @@ test("privacy claim: every script that requests data names only hosts the policy
       assert.match(source, /referrerPolicy: "no-referrer"/);
       assert.match(source, /cache: "no-store"/);
     }
+  }
+});
+
+test("privacy claim: analytics loads one named host, only on familytripwise.com and never under automation", () => {
+  const privacy = all["privacy.html"];
+  for (const [host, { anchor, script }] of Object.entries(analyticsHosts)) {
+    assert.match(privacy, new RegExp(`id="${anchor}"[^>]*>[^<]*(?:<[^>]+>[^<]*)*?${host.replaceAll(".", "\\.")}`), `policy paragraph ${anchor} names ${host}`);
+    const source = all[script];
+    assert.ok(source, `${script} exists`);
+    const hosts = [...new Set([...source.matchAll(/https?:\/\/[^"'\s`]+/g)].map((m) => new URL(m[0]).host))];
+    assert.deepEqual(hosts, [host]);
+    // Run the script against fake browsers: gtag loads only for the production host without webdriver.
+    const run = (hostname, webdriver, pathname = "/where-to-stay/chicago-family-hotels.html") => {
+      const appended = [];
+      const ctx = { location: { hostname, pathname }, navigator: { webdriver }, document: { readyState: "loading", head: { appendChild: (el) => appended.push(el) }, createElement: () => ({}), addEventListener() {} }, Date };
+      ctx.window = ctx;
+      vm.runInNewContext(source, ctx);
+      return { appended, ctx };
+    };
+    const prod = run("familytripwise.com", false);
+    assert.equal(prod.appended.length, 1);
+    assert.equal(prod.appended[0].src, `https://${host}/gtag/js?id=G-NVMNHWJNWL`);
+    assert.equal(prod.ctx.FT_PT, "hotel");
+    assert.ok(prod.ctx.dataLayer.some((a) => a[0] === "config" && a[1] === "G-NVMNHWJNWL"));
+    for (const [h, w] of [["familytripwise.com", true], ["localhost", false], ["127.0.0.1", false], ["agarg21.github.io", false]]) {
+      const r = run(h, w);
+      assert.equal(r.appended.length, 0, `${h} webdriver=${w} must not load analytics`);
+      assert.equal(r.ctx.dataLayer, undefined);
+    }
+    for (const [p, kind] of [["/", "home"], ["/ski/okemo-conditions.html", "resort"], ["/ski/index.html", "ski"], ["/where-to-stay/chicago-family-hotel-rooms.html", "rooms"], ["/holidays/orlando-christmas-with-kids.html", "christmas"], ["/deals/", "deal"], ["/this-week/", "this-week"], ["/things-to-do/chicago-with-kids.html", "guide"], ["/about.html", "other"]]) {
+      assert.equal(run("familytripwise.com", false, p).ctx.FT_PT, kind, p);
+    }
+  }
+  // Every page except redirect stubs links the script once, from <head>, relative to the page.
+  for (const [path, page] of html) {
+    const tags = page.match(/<script [^>]*data-site-analytics><\/script>/g) || [];
+    if (/http-equiv="refresh"/i.test(page)) { assert.equal(tags.length, 0, path); continue; }
+    assert.equal(tags.length, 1, `${path} analytics tag`);
+    const up = "../".repeat(path.split("/").length - 1) || "./";
+    assert.equal(tags[0], `<script src="${up}analytics.js" defer data-site-analytics></script>`, path);
+    assert.ok(page.indexOf(tags[0]) < page.indexOf("</head>"), `${path} tag in head`);
   }
 });
 

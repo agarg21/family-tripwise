@@ -23,7 +23,7 @@ test("twelve outings: each row opens a detail with dated sources",()=>{
   for(const r of activities)for(const s of r.sourceIds)assert.ok(sources[s]&&html.includes(sources[s]),s);
   for(const r of moreOutings){assert.ok(r.sources.length);for(const [label,url,on] of r.sources){assert.match(url,/^https:/);assert.match(on,/^2026-\d\d-\d\d$/);assert.ok(html.includes(`<a href="${url}">${label}</a>`));}}
   assert.equal((html.match(/role="region"/g)||[]).length,4);assert.equal((html.match(/tabindex="0"/g)||[]).length,4);
-  const external=[...html.matchAll(/<script[^>]*\ssrc="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(external,["../shared/orlando-admission-form.mjs"]);
+  const external=[...html.matchAll(/<script(?![^>]*data-site-analytics)[^>]*\ssrc="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(external,["../shared/orlando-admission-form.mjs"]);
 });
 test("rows run cheapest first and their sums match the posted unit prices",()=>{
   const low=c=>{const m=c.match(/\$([\d,.]+)/);return m?Number(m[1].replace(",","")):0;};
