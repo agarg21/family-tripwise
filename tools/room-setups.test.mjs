@@ -169,3 +169,11 @@ test("San Diego: Homewood Bayside's room types are not copied to other hotels, a
   assert.match(html, /no Google price for 4 at the LEGOLAND Hotel\. Castle Hotel prices are in our San Diego hotel list/);
   assert.doesNotMatch(html, /left blank rather than filled/);
 });
+
+test("Washington DC: the glance's main catch stays at 30 words or fewer and keeps the parking range (G13 audit 12-21)", () => {
+  const dc = loadRoomSetups("washington-dc-room-setups.json");
+  const words = `Main catch: ${dc.page.catch}`.split(/\s+/).filter(Boolean).length;
+  assert.ok(words <= 30, `DC main catch is ${words} words`);
+  for (const name of ["Pendry", "AKA", "Watergate"]) assert.match(dc.page.catch, new RegExp(name));
+  assert.match(dc.page.catch, /\$54–\$75 a day, some plus tax/);
+});
