@@ -43,6 +43,73 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-788587172f",
+      "city": "New York City",
+      "title": "NYC Rockefeller Center tree and global Christmas displays",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/nyc-rockefeller-center-tree-and-global-christmas-displays/",
+          "published": "2026-12-24T13:00Z"
+        }
+      ],
+      "first_seen": "2026-12-24T13:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:nyc rockefeller center"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-ec577a2600",
+      "city": "San Antonio",
+      "title": "Congo Falls help San Antonio Zoo reach 1 million visitors early",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/24/congo-falls-help-san-antonio-zoo-reach-1-million-visitors-early/",
+          "published": "2026-12-24T13:01Z"
+        }
+      ],
+      "first_seen": "2026-12-24T13:05Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:crowds"
+        ],
+        "actionable": [
+          "place:san antonio zoo"
+        ]
+      },
+      "matched_terms": [
+        "zoo",
+        "crowds"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
