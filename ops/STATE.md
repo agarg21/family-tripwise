@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-24 transactions=2
-run: none
+run: {id: 2026-12-24T07:04:17Z, started_at: 2026-12-24T07:04:17Z}
 last_public_release: 1b62f478 12-24 SC8 Grand Targhee cam tile: "Cam pictures not updating" since Dec 9 (snowcam check Dec 24; drops Jan 8); before: 804cf6e4
 active: none
 
