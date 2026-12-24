@@ -114,6 +114,75 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-76eb319fa8",
+      "city": "New York City",
+      "title": "Black Lives Matter organization gives out toys in holiday tradition spanning 2 boroughs",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/black-lives-matter-new-york-toy-giveaway/",
+          "published": "2026-12-24T15:21Z"
+        }
+      ],
+      "first_seen": "2026-12-24T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:children",
+          "topic:holiday,christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "children",
+        "holiday",
+        "christmas",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-ee60083dc4",
+      "city": "New York City",
+      "title": "Best Sledding Hills in NYC",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/ny-kids/best-sledding-hills-in-new-york-city",
+          "published": "2026-12-24T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-24T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:staten island"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
