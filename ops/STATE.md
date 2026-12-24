@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=2
-run: {id: 2026-12-24T07:04:17Z, started_at: 2026-12-24T07:04:17Z}
-last_public_release: 1b62f478 12-24 SC8 Grand Targhee cam tile: "Cam pictures not updating" since Dec 9 (snowcam check Dec 24; drops Jan 8); before: 804cf6e4
+today: 2026-12-24 transactions=3
+run: none
+last_public_release: f8f15308 12-24 G16 NYC + Boston NWS forecast re-read Dec 24, carried into Christmas Day (per-day box and plan lines); before: 1b62f478
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
-- 12-24 06Z run (Dec 24 ET) SC8 live 1b62f478: Grand Targhee cam tile + table say its public cam pictures haven't changed since Dec 9 (snowcam check Dec 24), only with no usable read, hidden after 14 days. Integrity FAIL (2 P2s) -> PASS_WITH_P3; persona 3.83 (clarity 4/4/4); design 4.0. NEXT: FORECAST re-read + G05 after 06:00 ET; 1 new trend flag.
-- 12-24 05Z run (Dec 24 ET) daily this-week refresh a8a5021b (expired Dec 21-23 items drop); G13 rank 4 live 804cf6e4: SA family hotels car-totals and trust lines ≤30 words; persona 4.17, design 4.0, integrity PASS_WITH_P3 (2 cycles: "if its fee is extra" ambiguous -> "with its hotel fee"). NWS re-read skipped: WebFetch served a Dec 23 05Z stored copy. NEXT: FORECAST re-read and G05 sweep after 06:00 ET.
-- 12-24 04Z run (Dec 23 ET) G13 rank 3 DC rooms catch line held on q/G13-dc-rooms: design avg 3.86 (imagery 3, pre-existing no first-screen photo). No release. NEXT: FORECAST re-read and G05 sweep after 06:00 ET Dec 24.
+- 12-24 07Z run (Dec 24 ET) G16 FORECAST + trend flag (CBS NY storm) live f8f15308: NWS NYC (issued 6:16 p.m. Dec 23) and Boston (1:09 a.m. Dec 24, metric view) re-read; both pages now carry the forecast through Christmas Day with per-day box and plan lines (`plan` may be dated parts). DC views stale copies (block leaves after Dec 24). Persona 4.17, design 4.0 (cycle 2), integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
+- 12-24 06Z run (Dec 24 ET) SC8 live 1b62f478: Grand Targhee cam tile says its cams stalled since Dec 9 (details ops/runs).
+- 12-24 05Z run (Dec 24 ET) this-week refresh a8a5021b; G13 rank 4 SA family hotels live 804cf6e4 (details ops/runs).
