@@ -1,50 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-ecb19902b5",
-      "city": "Orlando",
-      "title": "Severe storms and heavy rain expected across Central Florida this Christmas Eve",
-      "links": [
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/severe-storms-heavy-rain-expected-across-central-florida-this-christmas-eve/IM6KIM5ABFER7FHKEOJJPPLDZE/",
-          "published": "2026-12-24T09:44Z"
-        },
-        {
-          "outlet": "News 6 ClickOrlando (local news)",
-          "url": "https://www.clickorlando.com/weather/2026/12/24/christmas-eve-storms-to-bring-isolated-severe-weather-threat-dramatic-cooldown-to-central-florida/",
-          "published": "2026-12-24T11:28Z"
-        },
-        {
-          "outlet": "WESH 2 (local news)",
-          "url": "https://www.wesh.com/article/central-florida-christmas-eve-storms-christmas-day-cold-front-forecast/74789069",
-          "published": "2026-12-24T11:30Z"
-        }
-      ],
-      "first_seen": "2026-12-24T10:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:christmas"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "outlets:3"
-        ],
-        "actionable": [
-          "date:christmas eve"
-        ]
-      },
-      "matched_terms": [
-        "christmas"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
