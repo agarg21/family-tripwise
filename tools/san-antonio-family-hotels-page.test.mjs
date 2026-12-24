@@ -68,7 +68,7 @@ test("publishes one canonical 12-hotel San Antonio comparison", () => {
   }
   assert.doesNotMatch(html, /planning band|planning ceiling|planning range/);
   assert.doesNotMatch(html, /approximate total nightly price|rough total nightly price/);
-  assert.match(html, /Rooms, fees and pools checked:<\/strong> December 16, 2026 \(some from pages saved in September to early December; each card says which\)/);
+  assert.match(html, /Rooms, fees and pools checked:<\/strong> December 16, 2026 \(some from pages saved Sept\.–early Dec\.; see each card\)/);
   assert.match(html, /Online-review themes sampled:<\/strong> July 2026/);
   assert.equal((html.match(/class="hotel-facts-date"/g) || []).length, 12);
   assert.match(html, /Hyatt's page, last readable September 5, 2026/);
@@ -133,7 +133,7 @@ test("fees, parking and 2-night car totals come from one record", () => {
   const unpriced = pages.sanAntonioFamilyHotelPage("2027-01-15");
   assert.doesNotMatch(unpriced, /With car|2 nights with|lowest 2-night|Start here|sample weekend/i);
   assert.match(built, /studios have a kitchenette/);
-  assert.match(built, /Embassy Suites ≈\u00a0\$468 plus a daily fee Hilton does not price/);
+  assert.match(built, /Embassy Suites ≈\u00a0\$468 plus Hilton's unlisted fee; JW Marriott ≈\u00a0\$1,279 with its hotel fee\. Tax extra unless shown\./);
   // Crib pick: every hotel named as free says so in its own card; five say none are available.
   assert.equal((built.match(/cribs are not available|No cribs/g) || []).length, 5);
   assert.doesNotMatch(pages.sanAntonioFamilyHotelPage("2027-03-01"), /<th>Pool in winter/);
@@ -191,5 +191,15 @@ test("full generation is idempotent and leaves current output unchanged", () => 
     assert.deepEqual(changed, []);
   } finally {
     rmSync(temp, { recursive: true, force: true });
+  }
+});
+
+test("first-screen paragraphs stay at 30 words or fewer (G13 audit 12-21, rank 4)", async () => {
+  const { aboveFold, stripTags } = await import("./site-quality.mjs");
+  {
+    const html = readFileSync(pagePath, "utf8");
+    const fold = aboveFold(html).replace(/<details\b(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/gi, "");
+    const long = (fold.match(/<p\b[\s\S]*?<\/p>/gi) || []).map(p => stripTags(p).trim()).filter(t => t.split(/\s+/).filter(Boolean).length > 30);
+    assert.deepEqual(long, []);
   }
 });

@@ -2540,11 +2540,11 @@ ${city.glance(glanceHotels, [
           <li id="san-antonio-room-fit"><span class="pick-chip">5 or more</span> <span>Home2 studios or Embassy two-queen suites (6), or a two-bedroom villa at Wild Oak (8)</span></li>
         </ul>
         <p class="price-basis"><strong>Main catch:</strong> Downtown, parking is $43–$65 a night. Seven of the 12 also list a nightly hotel fee in dollars, about ${sanAntonioFeeRange}; Google may not include it.</p>${druryTotal && embassyTotal && jwTotal ? `
-        <p class="price-basis"><strong>2 nights with a car:</strong> Drury ${druryTotal}, Embassy Suites ${embassyTotal} plus a daily fee Hilton does not price, JW Marriott ${jwTotal} (if its hotel fee is extra). Estimates, before any tax not shown.</p>` : ""}
+        <p class="price-basis"><strong>2 nights with a car, estimates:</strong> Drury ${druryTotal}; Embassy Suites ${embassyTotal} plus Hilton's unlisted fee; JW Marriott ${jwTotal} with its hotel fee. Tax extra unless shown.</p>` : ""}
         <p class="price-basis">Not sure where to base? <a href="./san-antonio-with-kids.html">Compare San Antonio areas</a>.</p>
       </section>
       <section class="container trust-panel" aria-label="Information freshness">
-        <p><strong>Rooms, fees and pools checked:</strong> December 16, 2026 (some from pages saved in September to early December; each card says which). <strong>Online-review themes sampled:</strong> July 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
+        <p><strong>Rooms, fees and pools checked:</strong> December 16, 2026 (some from pages saved Sept.–early Dec.; see each card). <strong>Online-review themes sampled:</strong> July 2026. ${liveFour ? `<strong>Google family prices seen:</strong> ${sanAntonioSeenLong}.` : "No current family price shown."}</p>
       </section>
       <section id="hotel-comparison" class="band" data-glance-first>
         <div class="container">
