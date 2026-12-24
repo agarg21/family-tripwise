@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-24 transactions=4
-run: none
+run: {id: 2026-12-24T10:04:27Z, started_at: 2026-12-24T10:04:27Z}
 last_public_release: b3365e4e 12-24 G16 Black Friday page: Norwegian "50% off" + up-to-$1,000 credit card, book Dec 22-27 (unpriced, page only); before: f8f15308
 active: none
 
