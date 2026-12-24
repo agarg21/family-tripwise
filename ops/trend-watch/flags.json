@@ -38,6 +38,45 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-a2921a852b",
+      "city": "San Antonio",
+      "title": "Researchers and retirees dig up family roots at San Antonio Library's renovated genealogy center",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/researchers-retirees-family-roots-san-antonio-library-genealogy-center/",
+          "published": "2026-12-24T11:00Z"
+        }
+      ],
+      "first_seen": "2026-12-24T11:05Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family"
+        ],
+        "novelty": [
+          "is back",
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 24",
+          "place:san antonio library",
+          "price:$4"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "is back",
+        "first",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
