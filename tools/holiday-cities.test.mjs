@@ -3019,12 +3019,20 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
   assert.match(page("san-antonio", "2026-12-24"), /forecast read Dec&nbsp;23/);
   assert.match(page("san-antonio", "2026-12-24"), /No storm here, sunny through Christmas Day/);
   assert.doesNotMatch(page("san-antonio", "2026-12-25"), /forecast read|No storm here/);
-  // Dec 23 re-read: New York, Washington and Boston carry the forecast through Christmas Eve, then it leaves.
-  for (const slug of ["new-york-city", "washington-dc", "boston"]) {
-    assert.match(page(slug, "2026-12-24"), /forecast read Dec&nbsp;2[23]/, `${slug}: Christmas Eve keeps the Dec 22-23 read`);
-    assert.doesNotMatch(page(slug, "2026-12-25"), /as of Dec 2[123]|\d% chance|rain chance is|forecast read/, `${slug}: no old chance on Dec 25`);
+  // Dec 22 read: Washington carries the forecast through Christmas Eve, then it leaves.
+  assert.match(page("washington-dc", "2026-12-24"), /forecast read Dec&nbsp;22/);
+  assert.doesNotMatch(page("washington-dc", "2026-12-25"), /as of Dec 2[123]|\d% chance|rain chance is|forecast read/, "washington-dc: no old chance on Dec 25");
+  // Dec 24 re-read (NWS New York issued 6:16 p.m. Dec 23, Boston 1:09 a.m. Dec 24): both carry into Christmas Day, each day with its own box and plan line.
+  for (const slug of ["new-york-city", "boston"]) {
+    for (const day of ["2026-12-24", "2026-12-25"]) assert.match(page(slug, day), /forecast read Dec&nbsp;24/, `${slug} ${day}: the Dec 24 read shows`);
+    assert.doesNotMatch(page(slug, "2026-12-25"), /<strong>Forecast:<\/strong> Thursday|Check again the day before/, `${slug}: Thursday's plan line leaves on Christmas Day`);
+    assert.doesNotMatch(page(slug, "2026-12-24"), /as of Dec 23|forecast read Dec 23/, `${slug}: no Dec 23 read beside the Dec 24 one`);
+    assert.doesNotMatch(page(slug, "2026-12-26"), /forecast read|<strong>Forecast:/, `${slug}: gone after Christmas`);
   }
   assert.match(page("new-york-city", "2026-12-24"), /rain all day today \(100%\)/);
+  assert.match(page("new-york-city", "2026-12-25"), /30% chance of rain today, mixing with snow after 10\u00a0a\.m\./);
+  assert.match(page("new-york-city", "2026-12-25"), /<strong>Forecast:<\/strong> Christmas Day, a 30% chance of rain/);
+  assert.match(page("boston", "2026-12-25"), /rain mainly before noon today \(100%\)/);
   assert.match(page("washington-dc", "2026-12-23"), /likely Wed, Dec 23, mainly after 3 p\.m\./);
   // Boston: the rain-day cost sits beside the skating cost, and follows the two pages' own figures (museum $67 to $109, five days $157 to $166 more).
   assert.match(page("boston", "2026-12-23"), /Thursday looks wet, so tickets come to <strong[^>]*>≈\s\$67\sto\s\$109\sfor\s4<\/strong> with a museum/);
@@ -3037,6 +3045,7 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
   assert.match(dc("2026-12-24"), /all day today/);
   const bad = (patch) => validateForecast({ ...data.cities.boston, forecast: { ...data.cities.boston.forecast, ...patch } });
   assert.deepEqual(bad({}), []);
+  assert.match(bad({ plan: [{ text: "x", from: "2026-12-24", until: "2026-12-24" }] }).join(), /plan needs a line on every day/);
   assert.match(bad({ until: "2026-12-24", read: "2026-12-20" }).join(), /at most 2 days apart/);
   assert.match(bad({ box: [{ text: "x", until: "2026-12-21" }] }).join(), /every day it shows/);
   assert.match(bad({ source_url: "https://example.com/" }).join(), /National Weather Service page/);

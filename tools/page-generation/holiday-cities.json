@@ -17409,22 +17409,35 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-23",
-        "until": "2026-12-24",
-        "label": "Storm on Christmas Eve",
+        "read": "2026-12-24",
+        "until": "2026-12-25",
+        "label": "Storm on Christmas Eve, then clearing",
         "box": [
           {
-            "text": "rain from about 1 a.m. Thu, Dec 24, 1 to 2 inches that day, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m., then clearing",
-            "until": "2026-12-23"
-          },
-          {
-            "text": "rain all day today (100%), 1 to 2 inches, gusts to 46 mph (flood watch, wind advisory); Christmas Day: 30% chance of rain before 1 p.m., then clearing",
+            "text": "rain all day today (100%), gusts to 48 mph; wind advisory to 7 p.m., flood watch to 7 a.m. Friday. Christmas Day: 30% chance of rain mixing with snow after 10 a.m., then clearing",
             "from": "2026-12-24",
             "until": "2026-12-24"
+          },
+          {
+            "text": "30% chance of rain today, mixing with snow after 10 a.m., then clearing; cold, near 40 from 9 a.m., gusts to 32 mph",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
           }
         ],
-        "plan": "Thursday, rain (100% chance), 1 to 2 inches, gusts to about 46 mph: use the rain plan. A flood watch runs Wednesday 10 p.m. to Friday 7 a.m., so allow extra travel time. Christmas Day: 30% chance of rain before 1 p.m., then clearing, high near 43.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071"
+        "plan": [
+          {
+            "text": "Thursday, rain (100%), maybe thunder, 1 to 2 inches, gusts to about 48 mph: use the rain plan. Flood watch to 7 a.m. Friday, so allow extra travel time. Christmas Day: 30% chance of rain mixing with snow after 10 a.m., then clearing.",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "Christmas Day, a 30% chance of rain mixing with snow after 10 a.m., then clearing. Near 40 from 9 a.m., gusts to 32 mph: dress warm.",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071&lg=english&FcstType=text",
+        "link": "See the rain plan"
       }
     },
     "chicago": {
@@ -21170,7 +21183,7 @@
                   "at": "Rain?",
                   "text": [
                     {
-                      "text": "100% chance, possibly heavy, with gusts to about 47 mph, as of Dec 23, so expect to use the rain version.",
+                      "text": "100% chance, mainly after 9 a.m., with gusts to about 47 mph, as of Dec 24, so expect to use the rain version.",
                       "until": "2026-12-24"
                     },
                     "If it's wet, follow the \"Rain plan\" below. The outdoor stops here are for a dry day."
@@ -21248,7 +21261,7 @@
                   "text": [
                     "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston.",
                     {
-                      "text": "Thursday night has a 100% chance of rain, possibly heavy (forecast read Dec 23), and the lights may close in bad weather, so Friday looks better.",
+                      "text": "Thursday night has a 100% chance of rain, maybe thunder, over 1.5 inches possible (forecast read Dec 24), and the lights may close in bad weather, so Friday looks better.",
                       "until": "2026-12-24"
                     }
                   ]
@@ -23636,12 +23649,35 @@
       "table_wide_names": true,
       "sort_outside": true,
       "forecast": {
-        "read": "2026-12-23",
-        "until": "2026-12-24",
-        "label": "Rain on Christmas Eve",
-        "box": "100% on Thu, Dec 24, maybe heavy, gusts to 47 mph (flood watch, wind advisory), so swap skating for the Museum of Illusions. Christmas Day: 80% chance of rain, mainly before noon",
-        "plan": "Thursday, rain (100% chance), possibly heavy, gusts to about 47 mph: follow the rain plan. A flood watch runs from 1 a.m. Thursday to 10 a.m. Friday. Christmas Day (Friday), rain likely (80%), mainly before noon, high near 49.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.35866000000004&lon=-71.05673999999993"
+        "read": "2026-12-24",
+        "until": "2026-12-25",
+        "label": "Rain on Christmas Eve and Christmas morning",
+        "box": [
+          {
+            "text": "rain today, mainly after 9 a.m. (100%), gusts to about 47 mph, heavier tonight (flood watch, wind advisory): swap skating for the Museum of Illusions. Christmas Day: rain mainly before noon",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "rain mainly before noon today (100%), patchy fog before 11 a.m., high near 50, so save outdoor plans for the afternoon",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "plan": [
+          {
+            "text": "Thursday, rain (100%), mainly after 9 a.m., high near 64, gusts to about 47 mph; over 1.5 inches possible that night, maybe thunder. Flood watch and wind advisory. Christmas Day: rain mainly before noon, high near 50.",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "Christmas Day, rain mainly before noon (100%), about 0.4 to 0.8 inch, patchy fog before 11 a.m., high near 50. Mostly clear tonight, low near 30.",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.3587&lon=-71.0567&unit=1&lg=english&FcstType=text&TextType=1",
+        "link": "See the rain plan"
       }
     },
     "las-vegas": {

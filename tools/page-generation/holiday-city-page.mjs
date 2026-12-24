@@ -36,6 +36,8 @@ export function validateForecast(city) {
   if (!ISO.test(f.read ?? "") || !ISO.test(f.until ?? "") || f.until < f.read || ageDays(f.read, f.until) > MAX_FORECAST_AGE_DAYS) errors.push(`forecast: read and until must be dates at most ${MAX_FORECAST_AGE_DAYS} days apart`);
   if (!f.label || !f.box || !f.plan) errors.push("forecast: needs label, box and plan");
   if (Array.isArray(f.box) && [f.read, f.until].some((day) => !dated(f.box, day))) errors.push("forecast: box needs a line on every day it shows");
+  // plan may be dated parts too (12-24: the Dec 24 read carries New York and Boston into Christmas Day, so Thursday's plan must not show on Friday).
+  if (Array.isArray(f.plan) && [f.read, f.until].some((day) => !dated(f.plan, day))) errors.push("forecast: plan needs a line on every day it shows");
   // source_name: a named local weather desk, when the National Weather Service page could not be read (San Antonio 12-20).
   if (f.source_name ? !f.source_url?.startsWith(LOCAL_FORECASTS[f.source_name] ?? "-") : !/^https:\/\/forecast\.weather\.gov\//.test(f.source_url ?? "")) errors.push("forecast: source_url must be the National Weather Service page, or a page of the named source");
   if (city.picks.some((p) => p.in_days) && !city.picks.some((p) => p.in_days && RAIN_LINE.test((p.lines ?? []).map((x) => x.label).join("|")))) errors.push("forecast: needs a day plan with a rain line to link to");
@@ -758,7 +760,7 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const planList = (lines, rainId) => `<ul class="holiday-pick-lines">${lines.filter((x) => (x.steps ? !x.until || today <= x.until : copy(x.text))).map((x, i, shown) => planLine(x, i, shown, rainId)).join("")}</ul>`;
   const planFold = (p) => (p.fold_label ? `<details class="holiday-news-more"><summary>${e(p.fold_label)}</summary>${planList(p.lines.filter((x) => x.fold))}</details>` : "");
   // more: a second dated line under the intro, such as the total for a longer stay.
-  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${copy(p.more) ? `<p>${boldPrices(copy(p.more))}</p>` : ""}${p.in_days && forecastOn(city, today) ? `<p><strong>Forecast:</strong> ${e(city.forecast.plan)} (${forecastSource(city.forecast)}.) Check again the day before.</p>` : ""}${planList(p.lines.filter((x) => !x.fold), p.in_days && forecastOn(city, today))}${planFold(p)}</div>\n`;
+  const planBlock = (p) => `        <div class="holiday-plan${p.two_days ? " holiday-plan-two" : ""}"><h3 id="${planId(p)}">Plans for ${e(p.label)}</h3><p>${boldPrices(upper(copy(p.why)))}</p>${copy(p.more) ? `<p>${boldPrices(copy(p.more))}</p>` : ""}${p.in_days && forecastOn(city, today) ? `<p><strong>Forecast:</strong> ${e(dated(city.forecast.plan, today))} (${forecastSource(city.forecast)}.)${Array.isArray(city.forecast.plan) && today >= city.forecast.until ? "" : " Check again the day before."}</p>` : ""}${planList(p.lines.filter((x) => !x.fold), p.in_days && forecastOn(city, today))}${planFold(p)}</div>\n`;
   const picksAll = city.picks.filter((p) => (!p.until || today <= p.until) && !(p.from && today < p.from)).map((p) => {
     const list = p.ids.map(byId).filter((ev) => ev && !closedToday.has(ev.id) && (!p.sensory || today <= ev.sensory_until));
     if (p.lines) return { plan: planBlock(p), inDays: p.in_days };
