@@ -95,5 +95,10 @@
   ],
   "blocked": [],
   "notes": "Fetched pages were mostly summer pages; winter ticket and lesson prices not in text. Resort sits on the Wyoming side near Alta, with Idaho mailing address.",
-  "publish": true
+  "publish": true,
+  "cams_stalled": {
+    "since": "2026-12-09",
+    "checked": "2026-12-24",
+    "source": "snowcam operator, ops/data-requests.md SC8: summit, Colter, Dreamcatcher and snow-stick stills and the YouTube still have served one image each since Dec 9 about 18:45Z (origin Last-Modified checked 2026-12-24 05:30Z); live views play from a signed video player"
+  }
 }

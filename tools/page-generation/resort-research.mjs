@@ -60,6 +60,8 @@ export function validateResearch(rec) {
     if (a && (!a.text || !a.quote || !official(a.url, rec) || !ISO.test(a.observed_on ?? ""))) errors.push(`${k}: needs text, quote, https url and observed_on`);
     if (a && hasPrice(a.text)) errors.push(`${k} holds a price`);
   }
+  const st = rec?.cams_stalled;
+  if (st && (!ISO.test(st.since ?? "") || !ISO.test(st.checked ?? "") || st.since > st.checked || !st.source)) errors.push("cams_stalled: needs since <= checked (ISO) and source");
   if (rec?.ticket_alert && (!rec.ticket_alert.big || !ISO.test(rec.ticket_alert.until ?? ""))) errors.push("ticket_alert: needs big and an ISO until date");
   for (const f of rec?.facts ?? []) {
     const tag = `fact ${f.field}`;
