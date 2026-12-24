@@ -69,6 +69,41 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-a1891339c8",
+      "city": "Orlando",
+      "title": "Christmas Eve Bicycle Giveaway brings holiday cheer to Sanford children",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/24/christmas-eve-bicycle-giveaway-brings-holiday-cheer-to-sanford-children/",
+          "published": "2026-12-24T17:20Z"
+        }
+      ],
+      "first_seen": "2026-12-24T18:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:children",
+          "topic:christmas,holiday"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "children",
+        "christmas",
+        "holiday"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
