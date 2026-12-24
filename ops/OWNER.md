@@ -2,7 +2,7 @@
 Approved.
 
 ## Decisions
-- D1 Operating model: Approved: cloud task, hourly (owner 12-09: keep hourly), to 2027-01-15 17:00 ET; 1 txn/run; not owner's Mac.
+- D1 Operating model: Approved: cloud task, hourly (12-09), to 2027-01-15 17:00 ET; 1 txn/run; not owner's Mac.
 - D4 Batches: Approved: staleness sweep, nav, Coronado link, heroes, lodging readability; no URL/index changes.
 - D5 Byline Miles Rowan.
 - D7 Sources: Approved: official pages ≤1/URL/run and /week, robots.txt; any public site readable; no logins/forms/bypass.
@@ -21,13 +21,13 @@ Approved.
 - D25–D27: Approved: drop past-stay samples; unpriced page-only deal cards (no posts); 3rd FB post for late fast-lane deal.
 - D28 (11-02): Approved, standing: guide pages (not deals/posts/cards) ship on integrity + design pass, clarity ≥4 each, persona avg ≥3.5.
 - D30 Social (11-02): Approved: "for US families"; IG photo tag + 1 confirmed brand @mention; hashtags IG ≤5, Threads 1, FB 0; no auto follows/likes/comments.
-- D32 Growth (11-03): Approved: all in on durable holiday + Black Friday pages (new URLs, QUEUE G16). Not yet: newsletter, analytics, press, Pinterest.
+- D32 Growth (11-03): Approved: all in on durable holiday + Black Friday pages (new URLs, QUEUE G16). Not yet: newsletter, Pinterest.
 - D34 Holiday fast track (11-04): Approved for G16 pages/posts: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3; 4th cycle ok; design P2s fixed in 48 h.
 - D35–D43: Approved: shareability for deals/posts/cards only; G17; reels; LEGOLAND FL photo; O46–O50; Zernio stats; LV page.
 - D39 Hotel prices (11-05): Approved: no Tuesday samples; normal Fri–Sun weekend + Christmas/New Year weekend tables, dated (G18).
 - D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
 - D44 Review (11-11): Approved: review-2026-11-11.md is plan of record; backlog = QUEUE R1.
-- D45 (11-11): keep pace; 4 city ski pages; #15 no; no analytics.
+- D45 (11-11): keep pace; 4 city ski pages; #15 no.
 - D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off; Bing later; review deck.
 - D47–D49 (11-14/15): Approved: resort conditions pages; cam reads publish after an automated check.
 - D50–D52: Approved: no-offer brand pages use the guide bar; holiday Event markup fields; #12 shorten 10 pages, keep all facts.
@@ -36,9 +36,9 @@ Approved.
 - D55/D57 (11-25/26): every resort's status page daily to 04-15; counts by code.
 - D56 (11-26): Approved: R2 school breaks + DataForSEO; expand deals/snow; no local parent FB groups.
 - D58 (11-27): Approved: OWNER.md limit 4 KB -> 6 KB; Muse reviews answered daily (AGENTS).
-- D59 (11-27): Approved: ~55 more resort conditions pages (cam scan 11-27) as each resort passes the automated read check; snowcam code repo public, model and frames stay private.
-- D60 (11-28): Approved: room-setup pages (NYC model, where-to-stay/<city>-family-hotel-rooms.html) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC (FT-RES-199); only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
-- D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise existing pages first, highest impressions first; automate research/refreshes; logged experiments. Analytics still not approved.
+- D59 (11-27): Approved: ~55 more resort conditions pages as each resort passes the automated read check; snowcam code repo public, model and frames stay private.
+- D60 (11-28): Approved: room-setup pages (NYC model) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC; only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
+- D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise existing pages first, highest impressions first; automate research/refreshes; logged experiments.
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife+2 kids OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
 - D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
@@ -47,6 +47,7 @@ Approved.
 - D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
 - D67 (12-07): Approved: holiday study keeps dated past results.
 - D68 (12-07): Approved: picks 12-07 row 4 (ski title "Is <Resort> Open Today?", all pages).
+- D69 (12-24): Approved: GA4 like Conditions Now (property 571523088, G-NVMNHWJNWL); privacy page first; totals-only daily snapshot. Spec docs/plan/analytics-2026-12.md.
 
 ## Owner tasks
 - T4: Qwoted live 12-07. T5: cron token renewed 12-09 (to Mar 9, 2027).
