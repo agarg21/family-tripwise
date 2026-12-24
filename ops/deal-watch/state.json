@@ -94,11 +94,11 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "Choose Your Kind of Free Time",
-      "signal_hash": "aec43a94a7836bac139aabf79c203272",
-      "set_hash": "69e1612ba3b27276a5afc336347abdbb",
+      "signal_hash": "cd3c5372da18891366288d2563e38f9d",
+      "set_hash": "47fbeea76d24ba8f88d310db206f19ed",
       "signal": [
         "The Art of Free Time",
-        "Toll Free Number",
+        "Toll-Free:",
         "Enjoy up to 40% Off* December holidays and Spring 2027 escapes to the Caribbean, Mexico, and Canada.",
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
@@ -114,23 +114,26 @@
         "Book Summer 2027 and save more",
         "Cancel/modify free 61+ days prior"
       ],
-      "line_hashes": "ec53ad30 00c8d063 40ab5747 3fc99a7f ba3a339b 456e8de2 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "ec53ad30 7320e730 40ab5747 3fc99a7f ba3a339b 456e8de2 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-10T09:47:38.257Z"
+      "changed_at": "2026-12-24T18:55:40.736Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
       "source_sig": "af9196f0572b2541",
       "status": "ok",
       "headline": "SeaWorld Orlando Tickets & Admission",
-      "signal_hash": "db5fd75296f4dcf7900f8f4535d59981",
-      "set_hash": "a1a6fab33ba99262b1fb88cb1bcd6fc7",
+      "signal_hash": "5cff3f046066c7de7345de094b9bb0bf",
+      "set_hash": "3576d6d42307aa62287bdc5399822812",
       "signal": [
         "Holiday Sale",
         "Free Florida Teacher Card",
         "Free Preschool Card",
         "Total savings of",
         "The following may not be eligible and should be verified at Guest Relations: Promotional/discount tickets (group sales tickets) and promotional multi-day ticke…",
+        "Free 2nd Day Ticket",
+        "Flash Sale! Buy 1 Day Get 2nd Day Free!",
+        "Buy 1 Day Get 2nd Day Free!",
         "Holiday Sale! Tickets as low as $69.99",
         "Add All-Day Dining for $40 and eat all day during your visit.",
         "Tickets as low as $69.99",
@@ -160,9 +163,9 @@
         "Holiday Sale! Save Over 30%",
         "$52.25/day"
       ],
-      "line_hashes": "22283310 a5b02ddc 314eb380 b300b7c5 065d09ad c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
+      "line_hashes": "22283310 a5b02ddc 314eb380 b300b7c5 065d09ad b6f57536 937203ef 18244435 c65d66bd 958b1680 7ed8bd3a 168a2045 11dbf8ea f4ba6ec6 21df3c3f ad0b236c 3b5a4b3a ab21adb8 fba5d8e5 886fda0c 49464cbd 33000bfc 3e7f56bf f38939dd ed5d702c b2aa5369 22c205b5 5bf46ba0 b82e0435 a704b450 fd40c84b b16643a8 abbaaab5 6a6606a8 c64ddf39 b3503dcb 21878ed0 d16936ac 30a1f266 3fc9e308 7ec787ac 771e60ba 275c14e8 3f0c2ca3 2fcdbfb3 7664d055",
       "first_seen_at": "2026-10-29T18:59:51.741Z",
-      "changed_at": "2026-12-22T16:56:59.310Z"
+      "changed_at": "2026-12-24T18:55:41.837Z"
     },
     "seaworld-orlando-fun-card": {
       "url": "https://seaworld.com/orlando/tickets/fun-card/",
