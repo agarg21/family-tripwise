@@ -2710,7 +2710,7 @@ test("San Antonio, Dec 24 and 25 (read Dec 19): totals follow the cards and the 
     for (const [, id] of p.matchAll(/href="#([^"]+)"/g)) assert.ok(page(d).includes(`<article id="${id}"`), `${d}: ${id}`);
   }
   for (const x of [boat + zoo, boat + zoo + dean]) assert.ok(plan("2026-12-24").includes(`≈ $${x} for 4`), String(x));
-  assert.ok(plan("2026-12-24").includes(`Without the zoo&#39;s locals-day price, tickets come to <strong class="holiday-nowrap">≈ $${boat + ev["zoo-lights"].cost_low} to $${boat + ev["zoo-lights"].cost_high} for 4`));
+  assert.ok(plan("2026-12-24").includes(`at the zoo&#39;s price for Bexar County residents. For other visitors, tickets come to <strong class="holiday-nowrap">≈ $${boat + ev["zoo-lights"].cost_low} to $${boat + ev["zoo-lights"].cost_high} for 4`));
   // Lesser options fold under one line; the days, the rain plan and the free version stay open.
   const [openPart, folded] = plan("2026-12-24").split("<details");
   assert.match(folded, /More options[\s\S]*Cheaper meal[\s\S]*Rather skate\?[\s\S]*Staying to Dec 30\?[\s\S]*<\/details>/);

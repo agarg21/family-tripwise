@@ -6843,7 +6843,7 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate; the zoo drops to ≈ $32 on Christmas Day. Tax, fees or parking can add more.",
+          "text": "estimate; Christmas Day zoo ≈ $32 for Bexar County residents, ≈ $108 to $142 for others; fees extra.",
           "until": "2026-12-25"
         },
         {
@@ -6879,7 +6879,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4 (locals-day price)",
+          "note": "11 a.m. to 9 p.m.; ≈ $32 for 4 if you live in Bexar County, else ≈ $108 to $142",
           "from": "2026-12-15",
           "until": "2026-12-24",
           "days_link": true
@@ -6887,7 +6887,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4 (locals-day price)",
+          "note": "11 a.m. to 9 p.m.; ≈ $32 for 4 if you live in Bexar County, else ≈ $108 to $142",
           "from": "2026-12-25",
           "until": "2026-12-25",
           "days_link": true
@@ -7134,7 +7134,7 @@
           "two_days": true,
           "ids": [],
           "until": "2026-12-24",
-          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Without the zoo's locals-day price, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 20.",
+          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch, at the zoo's price for Bexar County residents. For other visitors, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 20.",
           "lines": [
             {
               "label": "Thu, Dec 24",
@@ -7166,7 +7166,7 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. With a 4-year-old, rest first and arrive about 4 p.m."
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: the zoo's $8 price is for Bexar County residents; others pay regular prices. With a 4-year-old, rest first and arrive about 4 p.m."
                 },
                 {
                   "at": "About 5:40 p.m.",
@@ -7253,7 +7253,7 @@
           "fold_label": "More options: a cheaper meal, skating, Thursday extras, staying longer",
           "bullet": [
             {
-              "row": "zoo (locals-day price) and a boat ride, or go free",
+              "row": "zoo and a boat at the Bexar County resident price (others ≈ $185 to $219), or go free",
               "text": "{cost:river-boat+zoo-lights@2026-12-25} in tickets, or free",
               "until": "2026-12-24"
             }
@@ -7276,7 +7276,7 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. Regular days are {cost:zoo-lights@2026-12-26}. With a 4-year-old, rest first and arrive about 4 p.m."
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: the zoo's $8 price is for Bexar County residents; others pay regular prices. Regular days are {cost:zoo-lights@2026-12-26}. With a 4-year-old, rest first and arrive about 4 p.m."
                 },
                 {
                   "at": "About 5:40 p.m.",
@@ -7820,7 +7820,7 @@
             "read": "2026-11-09",
             "dec24": "Santa photos until 5 p.m.; evening hours not posted",
             "dec25": "open",
-            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; billed as a locals day, buy online",
+            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; price for Bexar County residents, buy online",
             "dec25_pick": true
           },
           {
@@ -9007,11 +9007,11 @@
           "cost_read": "price checked Dec 15",
           "table_cost_note": [
             {
-              "text": "lights included; ≈ $32 on Christmas Day",
+              "text": "lights included; $8 on Christmas Day for Bexar County residents",
               "until": "2026-12-24"
             },
             {
-              "text": "Christmas Day only",
+              "text": "Bexar County residents only",
               "from": "2026-12-25",
               "until": "2026-12-25"
             },
@@ -9024,7 +9024,7 @@
           "kids": [
             "Zoo Lights is included with zoo admission; kids 2 and under get in free",
             {
-              "text": "Christmas Day, 11 a.m. to 9 p.m.: $8 a person. It's billed as a Community Locals Day, but the listing names no residency rule; buy online",
+              "text": "Christmas Day, 11 a.m. to 9 p.m.: $8 a person for Bexar County residents, per the zoo's offers page; buy online. Others pay regular prices",
               "stale": "Christmas Day, 11 a.m. to 9 p.m.: a Community Locals Day with a special price",
               "until": "2026-12-25"
             },
@@ -9059,6 +9059,11 @@
               "until": "2026-12-25"
             },
             {
+              "label": "Special offers: $8 days for Bexar County residents (read Dec 24)",
+              "url": "https://sazoo.org/special-offers/",
+              "until": "2026-12-25"
+            },
+            {
               "label": "Zoo FAQ, prices and strollers (read Dec 15)",
               "url": "https://sazoo.org/zoo-faqs/"
             },
@@ -9073,8 +9078,8 @@
               "from": "2026-12-25",
               "cost_low": 32,
               "cost_high": 32,
-              "cost_basis": "$8 each on Christmas Day, a Community Locals Day",
-              "cost_priced": "Christmas Day: $8 a person, sold online."
+              "cost_basis": "$8 each, Bexar County residents only; others pay regular prices",
+              "cost_priced": "Christmas Day: $8 a person for Bexar County residents, sold online; regular prices for others."
             },
             {
               "from": "2026-12-26",

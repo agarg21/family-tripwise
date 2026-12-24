@@ -54,7 +54,7 @@ export function renderSanAntonioHolidayHours(today = buildDay()) {
       ["2026-12-22", ["Tue Dec 22:", "pick the Alamo, or the zoo (check its hours). The DoSeum is closed, and the Witte may be too."]],
       ["2026-12-24", ["Thu Dec 24:", "pick the Alamo, the missions or the Botanical Garden, and go early: we couldn't confirm closing times. The DoSeum and the Witte are closed."]]
     ], today),
-    lead: today <= "2026-12-25" ? ["Open Christmas Day:", "the zoo, 11 to 9, $8 a person online. The museums, the Alamo and the missions close.", "More that's open Dec 24 and 25", "../holidays/san-antonio-christmas-with-kids.html#holiday-xmas-title"] : undefined,
+    lead: today <= "2026-12-25" ? ["Open Christmas Day:", "the zoo, 11 to 9, $8 a person online for Bexar County residents, regular prices for others. The museums, the Alamo and the missions close.", "More that's open Dec 24 and 25", "../holidays/san-antonio-christmas-with-kids.html#holiday-xmas-title"] : undefined,
     rows: sanAntonioHolidayVenues(today),
     notConfirmed: `${today <= "2027-01-01" ? "whether The DoSeum opens Jan 1 (it has posted no 2027 dates), " : ""}the zoo's daily hours${early.length ? "," : " and"} Six Flags and SeaWorld hours${early.length ? `, and any early closing on ${early.join(" and ")} not shown here` : ""}. Check their pages first.`,
     read: "Official pages read Dec 15 to 17, 2026.",
