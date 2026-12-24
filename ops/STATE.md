@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=3
-run: {id: 2026-12-24T08:04:19Z, started_at: 2026-12-24T08:04:19Z}
-last_public_release: f8f15308 12-24 G16 NYC + Boston NWS forecast re-read Dec 24, carried into Christmas Day (per-day box and plan lines); before: 1b62f478
+today: 2026-12-24 transactions=4
+run: none
+last_public_release: b3365e4e 12-24 G16 Black Friday page: Norwegian "50% off" + up-to-$1,000 credit card, book Dec 22-27 (unpriced, page only); before: f8f15308
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 08Z run (Dec 24 ET) G16 NCL terms re-read (HOLDS) live b3365e4e: 50% off rerun Dec 22-27 + "up to $1,000" is onboard credit (family cabin $80-$120, 6-9 nights); unpriced card on the Black Friday page to Dec 27. Integrity PASS_WITH_P3 (c3), persona 3.7, design 3.86. NEXT: G05 sweep after 06:00 ET.
 - 12-24 07Z run (Dec 24 ET) G16 FORECAST + trend flag (CBS NY storm) live f8f15308: NWS NYC (issued 6:16 p.m. Dec 23) and Boston (1:09 a.m. Dec 24, metric view) re-read; both pages now carry the forecast through Christmas Day with per-day box and plan lines (`plan` may be dated parts). DC views stale copies (block leaves after Dec 24). Persona 4.17, design 4.0 (cycle 2), integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
 - 12-24 06Z run (Dec 24 ET) SC8 live 1b62f478: Grand Targhee cam tile says its cams stalled since Dec 9 (details ops/runs).
-- 12-24 05Z run (Dec 24 ET) this-week refresh a8a5021b; G13 rank 4 SA family hotels live 804cf6e4 (details ops/runs).
