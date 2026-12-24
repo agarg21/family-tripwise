@@ -1,6 +1,45 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-1651f7df9d",
+      "city": "New York City",
+      "title": "A $68 Amtrak train from NYC reaches Canada's free-entry Icewine Village with private snow globes and fireworks this January",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/niagara-icewine-festival-village-amtrak-train-nyc/",
+          "published": "2026-12-24T09:50Z"
+        }
+      ],
+      "first_seen": "2026-12-24T10:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:free entry,snow,fireworks"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:instagram"
+        ],
+        "actionable": [
+          "date:january 23",
+          "place:icewine village",
+          "price:$6"
+        ]
+      },
+      "matched_terms": [
+        "free entry",
+        "snow",
+        "fireworks",
+        "instagram"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
