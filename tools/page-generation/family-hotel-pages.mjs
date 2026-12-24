@@ -1178,7 +1178,7 @@ ${holidayTable(hotels, set, heading, friLabel, satLabel, today).replace(/^ *<h3>
 const lasVegasSeen = "Dec 2";
 const lasVegasSeenLong = "December 2, 2026";
 const lasVegasSearches = [..."abcdefgh".split(""), "retry"].flatMap((part) => readReceipt(`dataforseo-g18-lv-${part}-2026-12-02.json`).searches);
-const lasVegasCity = weekendCity({ key: "las-vegas", searches: lasVegasSearches, seen: lasVegasSeen, seenLong: lasVegasSeenLong, likeForLike: true, noPriceText: "Google listed this hotel with no price for Friday or Saturday night.", feesNotShown: "Room type, taxes, resort fees and parking not shown; they can add to the nightly price." });
+const lasVegasCity = weekendCity({ key: "las-vegas", searches: lasVegasSearches, seen: lasVegasSeen, seenLong: lasVegasSeenLong, likeForLike: true, noPriceText: "Google listed this hotel with no price for Friday or Saturday night.", feesNotShown: "Not shown: room type, taxes, fees, parking." });
 const lasVegasPriceBasisFor = (today = q18Today) => {
   const live = lasVegasFamilyHotels.some((hotel) => lasVegasCity.setPrice(hotel, "weekend", today)?.any);
   const four = live
