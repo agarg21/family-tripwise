@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-24 transactions=4
-run: {id: 2026-12-24T09:04:24Z, started_at: 2026-12-24T09:04:24Z}
+run: none
 last_public_release: b3365e4e 12-24 G16 Black Friday page: Norwegian "50% off" + up-to-$1,000 credit card, book Dec 22-27 (unpriced, page only); before: f8f15308
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 64 of 159 in 12-23 snapshot (29 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-24 09Z run (Dec 24 ET) HOLDS Wollman record lesson closed, no page change: Time Out (Dec 17) links only a Guinness sign-up page (unread here); rink and Parks sites have no event page. NEXT: G05 sweep after 06:00 ET.
 - 12-24 08Z run (Dec 24 ET) G16 NCL terms re-read (HOLDS) live b3365e4e: 50% off rerun Dec 22-27 + "up to $1,000" is onboard credit (family cabin $80-$120, 6-9 nights); unpriced card on the Black Friday page to Dec 27. Integrity PASS_WITH_P3 (c3), persona 3.7, design 3.86. NEXT: G05 sweep after 06:00 ET.
 - 12-24 07Z run (Dec 24 ET) G16 FORECAST + trend flag live f8f15308: NWS NYC/Boston forecast carried through Christmas Day (details ops/runs).
-- 12-24 06Z run (Dec 24 ET) SC8 live 1b62f478: Grand Targhee cam tile says its cams stalled since Dec 9 (details ops/runs).

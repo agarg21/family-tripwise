@@ -54,7 +54,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-02 | LEGOLAND passes page (pass-prices.json, read Dec 16): CA/FL sale and $99/$89 tickets end Jan 3, then the page shows pass price only; re-read the 3 pass, deals and tickets pages Jan 2-4, NY again by Jan 15. Also read: blocked dates, parking $, water park in day tickets and in CA's cheapest pass.
 - 2026-12-31 | NCL: "50% off" + up-to-$1,000 credit card (Dec 22-27, b3365e4e) drops after Dec 27 by itself; terms read Dec 24: next read from Dec 31, only on a watcher flag; card stays unpriced without a fare for 4.
 - 2026-12-24 | Disney Cruise free WDW tickets (news; book by Jan 6): offer page error Dec 17; try once more; card needs a fare for 4.
-- 2026-12-24 | NYC Wollman record skating lesson (Secret NYC: Jan 9, free, 10+): search once more for an official page; card only then.
 - 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-30 | DC itinerary Dec 31 Metro: may add 'free from 8 p.m.' (Metro, Dec 20).
 - 2027-01-10 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): no end date; re-read offer + ticket-price pages by Jan 14, then extend past Jan 15 or let it drop (the Black Friday page then needs A5). P3s: under-3 rule, link as a button, $654 line in the post.
