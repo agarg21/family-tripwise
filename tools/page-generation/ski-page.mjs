@@ -41,7 +41,8 @@ export function hillStatus(h, today, reads = codeReads()) {
   const count = r && [["lifts", "lifts"], ["trails", "runs"]].find(([k]) => Array.isArray(r[k]) && r[k][1] > 0);
   if (count && r.read_et.date > s.read && r.read_et.date <= today) {
     const [k, word] = count;
-    const open = ["lifts", "trails"].some((x) => Array.isArray(r[x]) && r[x][0] > 0);
+    // The shown count decides: a hill with 0 lifts turning is not open, even if its report lists a trail (Wilmot, Dec 23: 0 of 12 lifts, 1 of 26 trails).
+    const open = r[k][0] > 0;
     out = { open, read: r.read_et.date, note: `${r[k][0]} of ${r[k][1]} ${word} open`, projected: open ? null : out.projected, alert: out.alert, ...(out.forecaster ? { forecaster: out.forecaster } : {}), ...(s.open && !open ? { closed: true } : {}) };
   }
   // Once the expected day arrives and nothing newer says it opened, say it was expected, never a bare "not open".
