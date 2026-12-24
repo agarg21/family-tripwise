@@ -139,6 +139,75 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-9553363448",
+      "city": "San Antonio",
+      "title": "San Antonio Food Bank seeks wild game hunters to donate elk, deer meat",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/san-antonio-food-bank-volunteers-wild-game-hunters/",
+          "published": "2026-12-24T17:00Z"
+        }
+      ],
+      "first_seen": "2026-12-24T17:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:families"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 24"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-eb9c907f04",
+      "city": "Washington DC",
+      "title": "Kalshi Promo Code WCPVIP: Get $55 Bonus for NFL Christmas Games (Dec. 24)",
+      "links": [
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800311/kalshi-promo-code-wcpvip-55-bonus-nfl-christmas-december-24-2026/",
+          "published": "2026-12-24T17:00Z"
+        }
+      ],
+      "first_seen": "2026-12-24T17:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 24",
+          "price:$5"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
