@@ -36,5 +36,5 @@ active: none
 
 ## Last run (keep newest 3; older in ops/runs)
 - 12-24 08Z run (Dec 24 ET) G16 NCL terms re-read (HOLDS) live b3365e4e: 50% off rerun Dec 22-27 + "up to $1,000" is onboard credit (family cabin $80-$120, 6-9 nights); unpriced card on the Black Friday page to Dec 27. Integrity PASS_WITH_P3 (c3), persona 3.7, design 3.86. NEXT: G05 sweep after 06:00 ET.
-- 12-24 07Z run (Dec 24 ET) G16 FORECAST + trend flag (CBS NY storm) live f8f15308: NWS NYC (issued 6:16 p.m. Dec 23) and Boston (1:09 a.m. Dec 24, metric view) re-read; both pages now carry the forecast through Christmas Day with per-day box and plan lines (`plan` may be dated parts). DC views stale copies (block leaves after Dec 24). Persona 4.17, design 4.0 (cycle 2), integrity PASS_WITH_P3. NEXT: G05 sweep after 06:00 ET.
+- 12-24 07Z run (Dec 24 ET) G16 FORECAST + trend flag live f8f15308: NWS NYC/Boston forecast carried through Christmas Day (details ops/runs).
 - 12-24 06Z run (Dec 24 ET) SC8 live 1b62f478: Grand Targhee cam tile says its cams stalled since Dec 9 (details ops/runs).
