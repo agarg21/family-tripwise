@@ -67,8 +67,8 @@
         var it = null;
         for (var j = 0; j < items.length; j++) if (items[j].el === e.target) it = items[j];
         if (!it) return;
-        // On screen = the section reaches the middle half of the viewport (the rootMargin band below), so a
-        // short section counts when about half shows and a section many screens tall counts while you read it.
+        // On screen = any part of the section is in the middle half of the viewport (the rootMargin band below),
+        // so a section many screens tall counts while you read it; neighbours can overlap briefly at the band's edges.
         var vis = e.isIntersecting;
         if (vis && !it.on) { it.on = true; it.since = document.visibilityState === "visible" ? t : 0; }
         else if (!vis && it.on) { stop(it, t); it.on = false; }
