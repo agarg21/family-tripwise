@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-25 transactions=1
-run: {id: 2026-12-25T07:04:38Z, started_at: 2026-12-25T07:04:38Z}
-last_public_release: bcfcef55 12-25 G16 EPCOT ≈ $806 for 2 adults + 2 kids (Orlando Christmas, /this-week/; was "up to $816", 4 adults); before: 1909c15c
+today: 2026-12-25 transactions=2
+run: none
+last_public_release: 7eaea5f3 12-25 G16 NYC ski page: Mountain Creek status from its own pages (Dec 23 report all lifts closed; overdue OnTheSnow Dec 24 date gone); before: bcfcef55
 active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js tag + section_time), next: release blocked 12-24 21Z by auto mode on the push to main (owner OK needed to release site-wide tag; then merge origin/main, tests, push, verify release.json + privacy page + tag live); step 4 ga-snapshot after first live day}
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 07Z run (Dec 25 ET) G16 holds: Mountain Creek status on the NYC ski page now from its own pages (Dec 23 report: 0 of 9 lifts, snowmaking; opening 'coming soon'), pick line matched. Integrity PASS_WITH_P3, persona 3.92 (clarity 4 each, cycle 2), design 4.0. 7eaea5f3 live. Busch Tampa Fun Card unchanged, still ends Dec 25 (drops; re-read Jan 1).
 - 12-25 06Z run (Dec 25 ET) G16: 2 trend flags dropped (NYC storm already on the page; SA crime story), no page change. G21 still waits for the owner's OK.
 - 12-25 05Z run (Dec 25 ET) G16: EPCOT family figure fixed to ≈ $806 (2 adults + 2 kids, $204/$199, news sites; Rope Drop Planner now cited) on Orlando Christmas + /this-week/, matching the theme-park page. Integrity PASS_WITH_P3 (cycle 2), persona 3.83 (clarity 4 each), design 4.0. bcfcef55 live. NWS Dec 25 re-reads: stored copies only, no forecast change.
-- 12-25 04Z run (Dec 24 ET) LIVE DEFECT: deploys red since 12-24 18:44Z (ski-pages test pinned Wilmot 'Closed, checked Dec 23'; daily read moved it to Dec 24); test now takes the date from resort-status.json. Same release: G13 audit rank 6/10 rooms price basis line to ≤30 words (NYC, LV), 3 reviews pass (persona NYC 4.0, LV 3.83). 1909c15c live.
