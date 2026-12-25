@@ -41,16 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l2fd1f62cac54": "2026-12-25T03:00Z",
-    "t238a77caced3": "2026-12-25T03:00Z",
-    "ld9be76bddeb7": "2026-12-25T03:00Z",
-    "tc2bd81136e26": "2026-12-25T03:00Z",
-    "la71263614cb2": "2026-12-25T03:00Z",
-    "t17d25c883cce": "2026-12-25T03:00Z",
-    "l2d0c7c062d8b": "2026-12-25T03:00Z",
-    "t7f999c93a083": "2026-12-25T03:00Z",
-    "l4269ce391a37": "2026-12-25T03:00Z",
-    "t1f4e9f3c3825": "2026-12-25T03:00Z",
     "l878f802c7f80": "2026-12-25T07:00Z",
     "t708262e0ce59": "2026-12-25T07:00Z",
     "l8212b6301068": "2026-12-25T07:00Z",
@@ -706,17 +696,28 @@
     "l1631e5ef0ed2": "2026-12-30T00:00Z",
     "t7d9c1e6d2432": "2026-12-30T00:00Z",
     "ld1b74a8f023b": "2026-12-30T01:00Z",
-    "t4594873c8f80": "2026-12-30T01:00Z"
+    "t4594873c8f80": "2026-12-30T01:00Z",
+    "lb794e8e26ab9": "2026-12-30T05:00Z",
+    "t3af8e83301ca": "2026-12-30T05:00Z",
+    "la4b32ce3a4bd": "2026-12-30T05:00Z",
+    "t2efd97682d73": "2026-12-30T05:00Z",
+    "le57ab3b1000a": "2026-12-30T05:00Z",
+    "t7f06fbad11eb": "2026-12-30T05:00Z",
+    "lbd70b8c30690": "2026-12-30T05:00Z",
+    "tbeb05f60bef9": "2026-12-30T05:00Z",
+    "l247a064a7689": "2026-12-30T05:00Z",
+    "t7427af57aa06": "2026-12-30T05:00Z",
+    "ld61afd49fc0f": "2026-12-30T05:00Z",
+    "tb7256e4c8e68": "2026-12-30T05:00Z"
   },
   "recent": [
+    {"k":"b794e8e26ab9","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/updates-on-christmas-eve-storm-across-tri-state-area/","h":"Updates on Christmas Eve storm across Tri-State area","p":"2026-12-25T04:41Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T04:41Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-20c1895d45","pr":"normal"},
+    {"k":"a4b32ce3a4bd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/worshippers-from-across-the-world-celebrate-christmas-eve-mass-at-st-patricks-cathedral/","h":"Worshippers from across the world celebrate Christmas Eve mass at St. Patrick's Cathedral","p":"2026-12-25T04:27Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T04:27Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"d61afd49fc0f","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/he-deserves-to-be-remembered-family-of-san-antonio-man-murdered-outside-west-side-apartment-renews-plea-for-justice/273-8641db01-3388-4952-ba8f-32755fd9884f","h":"'He deserves to be remembered': Family of San Antonio man murdered outside west-side apartment renews plea for justice","p":"2026-12-25T04:22Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T04:22Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["new","published<24h"],"actionable":["price:$1"]},"f":"t-3c78a31182","pr":"normal"},
+    {"k":"bd70b8c30690","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/25/oviedo-resident-sees-floodwaters-recede-but-christmas-eve-rain-brings-another-setback/","h":"Oviedo resident sees floodwaters recede, but Christmas Eve rain brings another setback","p":"2026-12-25T03:53Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T03:53Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"e57ab3b1000a","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/homepage-showcase/holiday-cheer-meets-king-tides-along-oceanside-coast-on-christmas-eve","h":"Holiday cheer meets king tides along Oceanside coast on Christmas Eve","p":"2026-12-25T01:54Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T01:54Z","s":6,"g":{"fit":["city:San Diego (local outlet)","family:families","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"247a064a7689","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/25/last-minute-shoppers-pack-north-star-mall-on-christmas-eve/","h":"Last-minute shoppers pack North Star Mall on Christmas Eve","p":"2026-12-25T01:14Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T01:14Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas,santa"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:north star mall"]},"e":["north star mall"]},
     {"k":"d1b74a8f023b","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/olearys-public-house-stays-open-on-christmas-for-bears-packers-showdown/","h":"O'Leary's Public House stays open on Christmas for Bears-Packers showdown","p":"2026-12-25T00:23Z","fs":"2026-12-25T01:04Z","t":"2026-12-25T00:23Z","s":7,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:december 25"]},"f":"t-496ebfb152","pr":"normal"},
-    {"k":"1631e5ef0ed2","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/24/recent-dui-arrests-raise-concerns-about-drunk-driving-during-the-holidays/","h":"Recent DUI arrests raise concerns about drunk driving during the holidays","p":"2026-12-24T23:58Z","fs":"2026-12-25T00:04Z","t":"2026-12-24T23:58Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"8f3287b064d5","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/sports/reinforcements-on-the-way-thieneman-clears-concussion-protocol-loveland-activated-for-bears-packers-on-christmas/","h":"Reinforcements on the way: Thieneman clears concussion protocol, Loveland activated for Bears-Packers on Christmas","p":"2026-12-24T23:50Z","fs":"2026-12-25T00:04Z","t":"2026-12-24T23:50Z","s":7,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["announced","published<24h"],"actionable":["date:thursday"]},"f":"t-af10a7a79c","pr":"normal"},
-    {"k":"9a07aa09f9f0","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/last-minute-shoppers-scramble-through-chicagos-frigid-temperatures/","h":"Last-minute shoppers scramble through Chicago's frigid temperatures","p":"2026-12-24T23:20Z","fs":"2026-12-25T00:04Z","t":"2026-12-24T23:20Z","s":5,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"4ef9afed92e7","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-ice-skating-rinks-and-dangerous-icy-park-bridges/","h":"NYC ice skating rinks and dangerous icy park bridges","p":"2026-12-24T22:54Z","fs":"2026-12-24T23:04Z","t":"2026-12-24T22:54Z","s":6,"g":{"fit":["city:New York City","topic:ice skating"],"novelty":["first","published<24h"],"actionable":[]}},
-    {"k":"cc5107cf94a4","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/orlando-international-airport-ground-stop-thunderstorms/74791807","h":"Ground stop issued for Orlando International Airport due to thunderstorms","p":"2026-12-24T22:45Z","fs":"2026-12-24T23:04Z","t":"2026-12-24T22:45Z","s":5,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"7768ea0c8676","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/deltona-theater-prepares-for-a-busy-christmas-day/74791461","h":"Deltona theater prepares for a busy Christmas Day","p":"2026-12-24T22:30Z","fs":"2026-12-24T23:04Z","t":"2026-12-24T22:30Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"946abfd4c8d6","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/orange-county-bakery-busy-before-christmas/74791439","h":"Orange County bakery busy before Christmas holiday","p":"2026-12-24T22:15Z","fs":"2026-12-24T23:04Z","t":"2026-12-24T22:15Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:christmas eve"]},"b":["packed"]},
-    {"k":"6962c7e2317c","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record","h":"Wettest. Christmas. Eve. Ever: NYC shatters rainfall record","p":"2026-12-24T22:13Z","fs":"2026-12-24T23:04Z","t":"2026-12-24T22:13Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["2026","published<24h"],"actionable":["date:dec. 24","place:times square"]},"e":["times square","central park"],"f":"t-e15f6a2459","pr":"normal"}
+    {"k":"1631e5ef0ed2","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/24/recent-dui-arrests-raise-concerns-about-drunk-driving-during-the-holidays/","h":"Recent DUI arrests raise concerns about drunk driving during the holidays","p":"2026-12-24T23:58Z","fs":"2026-12-25T00:04Z","t":"2026-12-24T23:58Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
