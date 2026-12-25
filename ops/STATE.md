@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=2
-run: none
+run: {id: 2026-12-25T08:04:15Z, started_at: 2026-12-25T08:04:15Z}
 last_public_release: 7eaea5f3 12-25 G16 NYC ski page: Mountain Creek status from its own pages (Dec 23 report all lifts closed; overdue OnTheSnow Dec 24 date gone); before: bcfcef55
 active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js tag + section_time), next: release blocked 12-24 21Z by auto mode on the push to main (owner OK needed to release site-wide tag; then merge origin/main, tests, push, verify release.json + privacy page + tag live); step 4 ga-snapshot after first live day}
 
