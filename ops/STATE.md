@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=3
-run: none
+run: {id: 2026-12-25T11:04Z, started_at: 2026-12-25T11:04Z}
 last_public_release: 27bf4389 12-25 G21 analytics live: privacy page, GA4 tag on all pages (prod host only, not under webdriver), Consent Mode no EU/UK cookies, section_time; before: 7eaea5f3
 active: none
 
