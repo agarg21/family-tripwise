@@ -1,6 +1,50 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-e5c0ce6588",
+      "city": "New York City",
+      "title": "New York City's New Year's Eve Guide 2026 for Families: Kid-Friendly Events, Fireworks, and More",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-new-years-eve-celebrations-fireworks-nyc",
+          "published": "2026-12-25T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-25T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "kid friendly",
+        "kids",
+        "family friendly",
+        "family",
+        "new year's eve",
+        "fireworks",
+        "new",
+        "2026"
+      ],
+      "score": 10,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
