@@ -5163,7 +5163,7 @@
           "end_on": "2026-12-30",
           "table_when": "Daily to Dec 30",
           "outside_price": "≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites",
-          "cost_priced": "Two independent Disney news sites list one-day EPCOT tickets at $204 for adults for each day from Dec 24 to 30, before tax (posted Nov 20 and 21); a third (updated Dec 18) lists ages 3 to 9 at $5 less, $199. Two adults and two kids at those prices is about $806. We have no current price for earlier dates.",
+          "cost_priced": "Two independent Disney news sites list one-day EPCOT tickets at $204 for adults for each day from Dec 24 to 30, before tax (posted Nov 20 and 21); Rope Drop Planner (updated Dec 18, read Dec 19) lists ages 3 to 9 at $5 less, $199. Two adults and two kids at those prices is about $806. We have no current price for earlier dates.",
           "cost_note": "The festival and the Candlelight show come with a park ticket. Some ticket types also need a park reservation, Disney says.",
           "kids": [
             "Candlelight Processional, a Christmas show with a celebrity narrator; the 4:45 p.m. show suits early bedtimes",
@@ -5202,6 +5202,10 @@
             {
               "label": "The WDW Expert (read Dec 16)",
               "url": "https://thewdwexpert.com/news_article/disney-world-raises-christmas-week-2026-ticket-prices-at-all-four-theme-parks/"
+            },
+            {
+              "label": "Kids 3 to 9 pay $5 less: Rope Drop Planner (read Dec 19)",
+              "url": "https://ropedropplanner.com/wdw/ticket-prices"
             }
           ]
         },
