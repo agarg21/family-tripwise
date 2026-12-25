@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=7
-run: none
+run: {id: 2026-12-25T21:04:06Z, started_at: 2026-12-25T21:04:06Z}
 last_public_release: f579fd90 12-25 G16 Boston First Night P3s: card bullets in time order (4 p.m. mosaics, 6 procession, 7 fireworks), NYE row + sources read Dec 25; before: 4562f214
 active: none
 
