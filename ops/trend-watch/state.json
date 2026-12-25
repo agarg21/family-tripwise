@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l878f802c7f80": "2026-12-25T07:00Z",
-    "t708262e0ce59": "2026-12-25T07:00Z",
-    "l8212b6301068": "2026-12-25T07:00Z",
-    "taa73fa1e12bf": "2026-12-25T07:00Z",
     "l164c43ad4c8c": "2026-12-25T15:00Z",
     "tbf16abf40fbb": "2026-12-25T15:00Z",
     "l7183899553e2": "2026-12-25T15:00Z",
@@ -708,16 +704,20 @@
     "l247a064a7689": "2026-12-30T05:00Z",
     "t7427af57aa06": "2026-12-30T05:00Z",
     "ld61afd49fc0f": "2026-12-30T05:00Z",
-    "tb7256e4c8e68": "2026-12-30T05:00Z"
+    "tb7256e4c8e68": "2026-12-30T05:00Z",
+    "l99ee94abd221": "2026-12-30T08:00Z",
+    "tb3cca7676917": "2026-12-30T08:00Z",
+    "l2f1a00a3411e": "2026-12-30T08:00Z",
+    "t0d2f61acdfdf": "2026-12-30T08:00Z"
   },
   "recent": [
+    {"k":"99ee94abd221","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/aztecs-fans-bring-the-holiday-spirit-to-mcgregors-for-hawaii-bowl","h":"Aztecs fans bring the holiday spirit to McGregor's for Hawaii Bowl","p":"2026-12-25T06:44Z","fs":"2026-12-25T08:56Z","t":"2026-12-25T06:44Z","s":4,"g":{"fit":["city:San Diego (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"b794e8e26ab9","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/updates-on-christmas-eve-storm-across-tri-state-area/","h":"Updates on Christmas Eve storm across Tri-State area","p":"2026-12-25T04:41Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T04:41Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]},"f":"t-20c1895d45","pr":"normal"},
     {"k":"a4b32ce3a4bd","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/worshippers-from-across-the-world-celebrate-christmas-eve-mass-at-st-patricks-cathedral/","h":"Worshippers from across the world celebrate Christmas Eve mass at St. Patrick's Cathedral","p":"2026-12-25T04:27Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T04:27Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"d61afd49fc0f","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/crime/he-deserves-to-be-remembered-family-of-san-antonio-man-murdered-outside-west-side-apartment-renews-plea-for-justice/273-8641db01-3388-4952-ba8f-32755fd9884f","h":"'He deserves to be remembered': Family of San Antonio man murdered outside west-side apartment renews plea for justice","p":"2026-12-25T04:22Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T04:22Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["new","published<24h"],"actionable":["price:$1"]},"f":"t-3c78a31182","pr":"normal"},
     {"k":"bd70b8c30690","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/25/oviedo-resident-sees-floodwaters-recede-but-christmas-eve-rain-brings-another-setback/","h":"Oviedo resident sees floodwaters recede, but Christmas Eve rain brings another setback","p":"2026-12-25T03:53Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T03:53Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"e57ab3b1000a","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/homepage-showcase/holiday-cheer-meets-king-tides-along-oceanside-coast-on-christmas-eve","h":"Holiday cheer meets king tides along Oceanside coast on Christmas Eve","p":"2026-12-25T01:54Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T01:54Z","s":6,"g":{"fit":["city:San Diego (local outlet)","family:families","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"247a064a7689","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/25/last-minute-shoppers-pack-north-star-mall-on-christmas-eve/","h":"Last-minute shoppers pack North Star Mall on Christmas Eve","p":"2026-12-25T01:14Z","fs":"2026-12-25T05:04Z","t":"2026-12-25T01:14Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas,santa"],"novelty":["published<24h"],"actionable":["date:christmas eve","place:north star mall"]},"e":["north star mall"]},
-    {"k":"d1b74a8f023b","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/olearys-public-house-stays-open-on-christmas-for-bears-packers-showdown/","h":"O'Leary's Public House stays open on Christmas for Bears-Packers showdown","p":"2026-12-25T00:23Z","fs":"2026-12-25T01:04Z","t":"2026-12-25T00:23Z","s":7,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:december 25"]},"f":"t-496ebfb152","pr":"normal"},
-    {"k":"1631e5ef0ed2","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/24/recent-dui-arrests-raise-concerns-about-drunk-driving-during-the-holidays/","h":"Recent DUI arrests raise concerns about drunk driving during the holidays","p":"2026-12-24T23:58Z","fs":"2026-12-25T00:04Z","t":"2026-12-24T23:58Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:holidays"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"d1b74a8f023b","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/olearys-public-house-stays-open-on-christmas-for-bears-packers-showdown/","h":"O'Leary's Public House stays open on Christmas for Bears-Packers showdown","p":"2026-12-25T00:23Z","fs":"2026-12-25T01:04Z","t":"2026-12-25T00:23Z","s":7,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:december 25"]},"f":"t-496ebfb152","pr":"normal"}
   ]
 }

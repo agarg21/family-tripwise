@@ -1,6 +1,41 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-d29998642d",
+      "city": "Washington DC",
+      "title": "NFL Predictions Today: Prediction Market Odds & Picks on Kalshi and Polymarket (Week 16, 2026)",
+      "links": [
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800143/nfl-predictions-today-prediction-markets/",
+          "published": "2026-12-24T14:00Z"
+        }
+      ],
+      "first_seen": "2026-12-25T08:56Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:today",
+          "place:prediction market"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
