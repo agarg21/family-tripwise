@@ -22693,17 +22693,18 @@
           "id": "first-night",
           "name": "First Night Boston",
           "place": "Copley Square, Boston Common and the Inner Harbor",
-          "dates": "New Year's Eve, Thu Dec 31: fireworks over Boston Common at 7 p.m., harbor fireworks at midnight",
+          "dates": "New Year's Eve, Thu Dec 31, from about 4 p.m. to the midnight harbor fireworks",
           "table_when": "New Year's Eve, Dec 31",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": true,
-          "cost_note": "Free: the organizer says no purchase is required for any First Night event.",
+          "cost_note": "No purchase is required for any First Night event, the organizer says.",
           "kids": [
-            "The 7 p.m. show is the Mugar Family Fireworks, right after the procession",
-            "Free performances; indoor shows may fill up, first come, first served",
-            "Procession at 6 p.m. from Copley Square to Boston Common; anyone can walk along behind it to the Common",
-            "Free ice sculptures in Copley Square on Dec 31 (may stay Jan 1 if the weather holds); lit mosaics on Boston Common from about 4 p.m."
+            "Free ice sculptures in Copley Square on Dec 31, no time posted (may stay Jan 1 if the weather holds)",
+            "About 4 p.m.: mosaics on Boston Common light up",
+            "6 p.m.: procession from Copley Square to Boston Common; anyone can walk along behind it",
+            "7 p.m.: the Mugar Family Fireworks over the Common, right after the procession",
+            "Performances are free; indoor shows may fill up, first come, first served"
           ],
           "extra": "Getting there and food.",
           "watch": "Midnight fireworks are over the Inner Harbor, late for small kids. The full schedule is linked from the organizer's schedule page.",
@@ -23437,7 +23438,7 @@
             "id": "first-night",
             "name": "First Night early fireworks",
             "place": "Boston Common",
-            "when": "Fireworks 7 p.m., after a procession",
+            "when": "Fireworks 7 p.m., after a 6 p.m. procession; mosaics lit from about 4 p.m.",
             "cost": "Free",
             "note": "no ticket needed"
           },
@@ -23495,8 +23496,16 @@
             "url": "https://www.discoveryacton.org/events-programs/bessies-rockin-noon-years-eve-3"
           },
           {
-            "label": "First Night (read Dec 11)",
-            "url": "https://www.firstnightboston.org/fireworks/"
+            "label": "First Night: plan your visit (read Dec 25)",
+            "url": "https://www.firstnightboston.org/visit/"
+          },
+          {
+            "label": "First Night ice sculptures and mosaics (read Dec 25)",
+            "url": "https://www.firstnightboston.org/sculptures/"
+          },
+          {
+            "label": "First Night procession (read Dec 25)",
+            "url": "https://www.firstnightboston.org/procession/"
           },
           {
             "label": "Boston Children's Museum event page (read Dec 11)",
