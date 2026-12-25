@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=3
-run: {id: 2026-12-25T09:04Z, started_at: 2026-12-25T09:04Z}
+run: none
 last_public_release: 27bf4389 12-25 G21 analytics live: privacy page, GA4 tag on all pages (prod host only, not under webdriver), Consent Mode no EU/UK cookies, section_time; before: 7eaea5f3
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 09Z run (Dec 25 ET) G16: trend flag dropped (DC NFL prediction-market odds; betting, not family), no page change. NEXT: G05 sweep after 06:00 ET; G21 step 4 from Dec 26.
 - 12-25 08Z run (Dec 25 ET) G21 analytics released 27bf4389 (owner D69 yes 12-25): step 2a Consent Mode (EU/EEA/UK/CH cookieless, ads denied), privacy wording; integrity FAIL (EU line understated pings) -> PASS_WITH_P3; tests, seo-qa, browser-check --all 166 pages 0 problems; release.json + privacy + tag verified live. NEXT: G21 step 4 ga-snapshot from Dec 26; G05 sweep after 06:00 ET.
 - 12-25 07Z run (Dec 25 ET) G16 holds: Mountain Creek status on the NYC ski page now from its own pages (Dec 23 report: 0 of 9 lifts, snowmaking; opening 'coming soon'), pick line matched. Integrity PASS_WITH_P3, persona 3.92 (clarity 4 each, cycle 2), design 4.0. 7eaea5f3 live. Busch Tampa Fun Card unchanged, still ends Dec 25 (drops; re-read Jan 1).
-- 12-25 06Z run (Dec 25 ET) G16: 2 trend flags dropped (NYC storm already on the page; SA crime story), no page change. G21 still waits for the owner's OK.
