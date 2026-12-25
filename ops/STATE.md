@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=7
-run: {id: 2026-12-25T19:04Z, started_at: 2026-12-25T19:04Z}
+run: none
 last_public_release: f579fd90 12-25 G16 Boston First Night P3s: card bullets in time order (4 p.m. mosaics, 6 procession, 7 fireworks), NYE row + sources read Dec 25; before: 4562f214
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 19Z run (Dec 25 ET) HOLDS: LEGOLAND CA Kids' NYE time re-read on legoland.com (blog Dec 5 copy; event page stored Oct 25): still no official time, SD table keeps 'per a local guide' (docs/research/legoland-ca-kids-nye-2026-12-25.md). No page change. GSC pointer/scoreboard to 12-25 snapshot. Other due HOLDS lines are unread-source notes with no new lead. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-25 18Z run (Dec 25 ET) G16 Boston First Night P3s live f579fd90: bullets in time order, sculptures "no time posted", NYE row adds procession/mosaics, NYE sources /visit/ /sculptures/ /procession/ (Dec 25). Boston Children's Museum NYE page still Dec 31, 2025: "Not confirmed" kept. Reviews: integrity PASS_WITH_P3, persona 4.17, design 4.0. NEXT: HOLDS due items; G05 Dec 26; G21 step 4 from Dec 26.
 - 12-25 17Z run (Dec 25 ET) G16: NYC NYE trend flag (Mommy Poppins, Dec 21 update) dropped, no page change: the NYC page's NYE table already has its picks; new NYPL noon parties (125th St, Tremont) unreadable on nypl.org and the 125th St location page says the branch is closed for renovation, so the 'Not confirmed' line stays. NEXT: HOLDS due items; G05 Dec 26; G21 step 4 from Dec 26.
-- 12-25 16Z run (Dec 25 ET) Muse 12-25 answered (reviews/responses/2026-12-25-response.md): no site change; claim rule now skips ops-only deploys; unindexed list no longer carried; STATE/HOLDS trimmed. NEXT: HOLDS due items; G05 Dec 26; G21 step 4 from Dec 26.
