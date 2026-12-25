@@ -6,7 +6,7 @@ Why: Search Console shows Google search clicks only. Direct, AI-assistant, socia
 
 ## Done by the owner session (owner's Chrome, 2026-12-24)
 
-- GA4 property `familytripwise.com`, id 571523088, under the owner's existing GA account a421716932 (named "Conditions Now"; account-level optional data sharing already off). New York time, USD, industry Travel, small business.
+- GA4 property `familytripwise.com`, id 571523088, under the owner's existing GA account a421716932 (renamed "Apoorva Garg sites" 2026-12-25, was "Conditions Now"; it also holds conditionsnow.com; account-level optional data sharing already off). New York time, USD, industry Travel, small business.
 - Web stream 16621648339, https://familytripwise.com, measurement ID `G-NVMNHWJNWL` (public by design). Enhanced measurement on: page views, scrolls, outbound clicks, site search, video, file downloads, form interactions.
 - Viewer access for the read-only service account family-tripwise-gsc-reader (same one as the Search Console snapshot; no notification email).
 - Custom definitions: dimensions `section`, `page_type` (event scope); metric `seconds` (standard).
