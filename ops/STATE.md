@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=18
-run: none
+today: 2026-12-25 transactions=0
+run: {id: 2026-12-25T05:04Z, started_at: 2026-12-25T05:04Z}
 last_public_release: 1909c15c 12-25 G13 rooms basis line ≤30 words (NYC, LV) + red deploy fixed (Wilmot ski test pinned Dec 23; deploys red since 12-24 18:44Z); before: 9fa5e0b9
 active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js tag + section_time), next: release blocked 12-24 21Z by auto mode on the push to main (owner OK needed to release site-wide tag; then merge origin/main, tests, push, verify release.json + privacy page + tag live); step 4 ga-snapshot after first live day}
 
