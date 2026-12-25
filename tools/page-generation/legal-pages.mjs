@@ -75,7 +75,7 @@ export function privacyPage() {
   const body = [
     section("privacy-summary", "The short version", [
       "Family Tripwise is a set of static web pages. There are no accounts, sign-ups, comments or newsletters on this site, and no ads.",
-      `We use Google Analytics to count visits and see which parts of our pages help. It sets Google Analytics cookies; see <a href="#analytics">Analytics</a> below for what it records and how to opt out.`,
+      `We use Google Analytics to count visits and see which parts of our pages help. It sets Google Analytics cookies (not in the EU or UK); see <a href="#analytics">Analytics</a> below for what it records and how to opt out.`,
       "The planning calculators on some guides (for example, budget and room-fit forms) run entirely in your browser. What you type into them is not sent to us or saved."
     ]),
     section("hosting", "Hosting", [
@@ -90,8 +90,8 @@ export function privacyPage() {
     ]),
     section("analytics", "Analytics", [
       { id: "analytics-what", html: `We use Google Analytics (from www.googletagmanager.com) to count visits and see which parts of our pages help families. It sets Google Analytics cookies (named _ga and _ga_ followed by our ID) in your browser.` },
-      { id: "analytics-eu-uk", html: `In the EU, the UK, Iceland, Liechtenstein, Norway and Switzerland it sets no Google Analytics cookies: Google gets only a cookieless count of the visit.` },
-      "It records the pages you view, how far you scroll, taps on links to official or booking sites, file downloads such as our CSV tables, when a planning form is first used, and how many seconds a page section is on screen. Google adds your rough location (city or region) and device type.",
+      { id: "analytics-eu-uk", html: `In the EU, the UK, Iceland, Liechtenstein, Norway and Switzerland it sets no Google Analytics cookies: Google still gets the pages and events listed below, but without cookies, so your visits are not linked together.` },
+      "It records the pages you view, how far you scroll, taps on links to official or booking sites, file downloads such as our CSV tables, when a planning form is first used or submitted (not what you type), and how many seconds a page section is on screen. Google adds your rough location (city or region) and device type.",
       "Nothing you type into our planning calculators is sent. We run no ads, do not sell or share this data, look at totals and never try to identify you. We publish daily totals only, such as visits by source and top pages.",
       `To opt out, use <a href="${gaOptOut}">Google's opt-out browser add-on</a> or block the script. Google handles the data under the <a href="${googlePrivacy}">Google Privacy Policy</a> (<a href="${gaPrivacy}">how Google Analytics protects data</a>).`
     ]),
