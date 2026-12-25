@@ -68,7 +68,7 @@
           "why": "6 and under ski free with an adult Access Ticket. Ages 7+ can take the $139.99 + tax Go Package (ticket and rental).",
           "dated": {
             "until": "2026-12-27",
-            "text": "Not open yet on Dec 20, OnTheSnow says."
+            "text": "Not open yet: its Dec 23 report had all lifts closed."
           }
         },
         {
@@ -341,6 +341,18 @@
               "url": "https://www.onthesnow.com/new-jersey/open-resorts",
               "read": "2026-12-20",
               "status": true
+            },
+            {
+              "label": "Mountain Creek mountain report",
+              "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview/",
+              "read": "2026-12-24",
+              "status": true
+            },
+            {
+              "label": "Mountain Creek winter overview",
+              "url": "https://mountaincreek.com/skiing-riding/overview/",
+              "read": "2026-12-25",
+              "status": true
             }
           ],
           "card_figure": {
@@ -350,9 +362,8 @@
           "table_detail": "Saturday: $119.99 each for ages 7+; the 5-year-old skis free.",
           "status": {
             "open": false,
-            "read": "2026-12-20",
-            "by": "OnTheSnow",
-            "projected": "2026-12-24"
+            "read": "2026-12-25",
+            "note": "Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way; its winter page still says opening day is coming soon"
           },
           "book": {
             "label": "Mountain Creek day tickets",
