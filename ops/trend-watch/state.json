@@ -736,14 +736,29 @@
     "l688c07915096": "2026-12-30T16:00Z",
     "te00c3ef798cf": "2026-12-30T16:00Z",
     "l202ae94409cf": "2026-12-30T16:00Z",
-    "t187b1438624b": "2026-12-30T16:00Z"
+    "t187b1438624b": "2026-12-30T16:00Z",
+    "l5344d6e80483": "2026-12-30T19:00Z",
+    "t0534f26e432c": "2026-12-30T19:00Z",
+    "l079c5e528ce7": "2026-12-30T19:00Z",
+    "t473a286dc42f": "2026-12-30T19:00Z",
+    "l3b0c8be5f416": "2026-12-30T19:00Z",
+    "t5e792849fd58": "2026-12-30T19:00Z",
+    "lbd97cf2ab272": "2026-12-30T19:00Z",
+    "t9151835c6eff": "2026-12-30T19:00Z",
+    "l0a0e9996ec62": "2026-12-30T19:00Z",
+    "tfe94a1e1218d": "2026-12-30T19:00Z",
+    "lc93c397e4791": "2026-12-30T19:00Z",
+    "te88c50089d4e": "2026-12-30T19:00Z",
+    "l74307d1ed39c": "2026-12-30T19:00Z",
+    "t597ceb121425": "2026-12-30T19:00Z",
+    "l70ecd223e4ac": "2026-12-30T19:00Z",
+    "tc7f0b06aa454": "2026-12-30T19:00Z"
   },
   "recent": [
-    {"k":"049b45fa9cbe","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/tiny-babies-big-christmas-love-mission-trail-nurses-create-special-nicu-photo-shoots-newborns-holiday-photos-families-southside/273-c806ce8d-cbc5-4a80-98e1-5098546ce545","h":"Tiny babies, big Christmas love: Mission Trail nurses create special NICU photo shoots","p":"2026-12-25T15:34Z","fs":"2026-12-25T16:04Z","t":"2026-12-25T15:34Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:families","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"13490ca382a8","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/sanford-volunteers-deliver-christmas-meals-to-seniors/74793987","h":"Volunteers deliver meals, gifts to Seminole County seniors on Christmas Day","p":"2026-12-25T15:03Z","fs":"2026-12-25T16:04Z","t":"2026-12-25T15:03Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"5bfc4439215a","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/christmas-day-mostly-sunny-breezy/","h":"Christmas Day: Mostly sunny, breezy","p":"2026-12-25T15:00Z","fs":"2026-12-25T16:04Z","t":"2026-12-25T15:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"688c07915096","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/deck-doors-sodalis-windcrest-residents-turn-hallways-holiday-showcases-christmas-decorations-apartments-reindeer-creativity/273-9a245213-289d-44af-b175-8ce5991431e5","h":"Deck the doors! Seniors at Sodalis Windcrest turn hallways into holiday showcases","p":"2026-12-25T14:51Z","fs":"2026-12-25T16:04Z","t":"2026-12-25T14:51Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","family:family","topic:holiday,santa"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"202ae94409cf","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/hot-meal-holiday-kindness-faith-kitchen-plans-1200-plus-christmas-meals-homelessness-breakfast-lunch-dinner-donations-volunteers/273-7a9a69e5-626e-4e3f-a551-ce1c0c99e4e8","h":"A hot meal and holiday kindness: Faith Kitchen plans 1,200-plus Christmas meals","p":"2026-12-25T14:41Z","fs":"2026-12-25T16:04Z","t":"2026-12-25T14:41Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"1c351429cd20","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/experts-from-morton-arboretum-share-christmas-tree-disposal-tips/","h":"Experts from Morton Arboretum share Christmas tree disposal tips","p":"2026-12-25T14:40Z","fs":"2026-12-25T16:04Z","t":"2026-12-25T14:40Z","s":4,"g":{"fit":["city:Chicago","topic:christmas,holidays"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"c93c397e4791","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/25/guide-to-2027-epcot-international-festival-of-the-arts-disney-lorcana-broadway-food-studios/","h":"Guide to 2027 EPCOT International Festival of the Arts: Disney Lorcana, Broadway, food studios","p":"2026-12-25T18:51Z","fs":"2026-12-25T19:05Z","t":"2026-12-25T18:51Z","s":6,"g":{"fit":["city:Orlando","topic:festival,disney"],"novelty":["published<24h"],"actionable":["date:jan. 15","place:epcot international festival"]},"d":1,"e":["epcot international festival"]},
+    {"k":"3b0c8be5f416","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/bears/2026/12/25/bears-fans-gather-for-christmas-tailgate-at-soldier-field-ahead-of-packers-showdown","h":"Bears fans gather for Christmas tailgate at Soldier Field ahead of Packers showdown","p":"2026-12-25T17:58Z","fs":"2026-12-25T19:05Z","t":"2026-12-25T17:58Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"74307d1ed39c","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/25/meals-on-wheels-brightens-christmas-for-hundreds-of-seminole-county-seniors/","h":"Meals on Wheels brightens Christmas for hundreds of Seminole County seniors","p":"2026-12-25T17:33Z","fs":"2026-12-25T19:05Z","t":"2026-12-25T17:33Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"70ecd223e4ac","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/pets/forgotten-friends/jakes-family-left-him-behind-a-year-later-hes-still-ready-to-be-someones-best-friend-forgotten-friends/273-c3cf5901-6008-4838-b2da-89691c271f36","h":"Jake's family left him behind. A year later, he's still ready to be someone's best friend | Forgotten Friends","p":"2026-12-25T16:55Z","fs":"2026-12-25T19:05Z","t":"2026-12-25T16:55Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"bd97cf2ab272","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/bears/2026/12/25/bears-packers-inactives-secondary-looking-relatively-solid-for-christmas-day-game","h":"Bears-Packers inactives: Secondary looking relatively solid for Christmas Day game","p":"2026-12-25T16:33Z","fs":"2026-12-25T19:05Z","t":"2026-12-25T16:33Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
