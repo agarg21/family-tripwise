@@ -2,14 +2,13 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-26 | FORECAST: Dec 25 05Z re-read of DC, Chicago, Orlando got only stored NWS copies (Dec 22, Dec 24 3:46 a.m., Dec 7/13): nothing published. On Dec 26 drop every `forecast` block (holiday-cities.json) in one release.
-- 2026-11-28 | CO/UT re-reads (Vail, Keystone, Heavenly, Copper, Crested Butte, Snowbird) ride resort-facts (G19). Alta tickets: unread
+- 2026-12-26 | FORECAST: all 6 blocks (NYC/Boston until Dec 25; DC, Chicago, Orlando, SA until Dec 24; SA not re-read Dec 25) stop showing from the Dec 26 00:17 ET build. Delete them from holiday-cities.json in the next holiday-cities release (data cleanup only).
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
 - 2026-12-26 | RC terms: re-read from Dec 26 (last Dec 19: 60% off 2nd guest + free 3rd/4th still to Jan 4; Dash For Deals Dec 17-21 not listed: no fares, per-cabin basis unread).
 - 2026-12-23 | Springs Preserve (LV) deal check: read no /events/ page (robots.txt); build only if the tickets page states the offer.
 - 2026-12-26 | Six Flags daily-tickets pages: find by search or leave the dated prices (WebFetch asks permission).
-- 2026-12-25 | Holiday city pages unread (christmas-days-parks-2026-12-21.md). Dec 25 only: SD Swiss Winter Village; SA ice! times; LV Enchant, Nutcracker $. Boston: Edaville Dec 26/27 sell-outs, First Night (re-read Dec 25), Snowport + ZooLights $ only from news. DC: ice! no $; rink Fri-Sat times. After Dec 25 keep only Boston, DC.
+- 2026-12-26 | Holiday city pages unread (christmas-days-parks-2026-12-21.md). Boston: Edaville Dec 26/27 sell-outs, First Night (re-read Dec 25), Snowport + ZooLights $ only from news. DC: ice! no $; rink Fri-Sat times.
 - 2026-12-27 | Orlando lanterns PAUSED (FAQ Dec 21: reopen around the new year, canceled through Dec 27; news line to Jan 3). Re-read FAQ + home Dec 27-28, ~Jan 2 if shut. Reopened: re-read dates/$, drop `paused` + news line, fix NYE 'Off' line.
 - 2026-12-26 | Theme-park Christmas page (theme-parks-christmas-prices-2026-12-21.md; SFGA Dec 24/25 from 2 guides + Disney sell-outs re-read Dec 22): SWO event page from Dec 26; BGW any-day $69.99 hides after Dec 29; re-read SWO/BGW/Tampa offers from Dec 29. Universal $ leave after Dec 31.
 - 2026-11-28 | Ski unread: Killington day $; Stratton reader denied (11-26, season line kept); Holiday Valley opening page while code shows 0 lifts; Deer Valley ticket $ JS-only; Epic passes none (11-28).
