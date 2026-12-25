@@ -33,6 +33,39 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-496ebfb152",
+      "city": "Chicago",
+      "title": "O'Leary's Public House stays open on Christmas for Bears-Packers showdown",
+      "links": [
+        {
+          "outlet": "WGN-TV (Chicago news)",
+          "url": "https://wgntv.com/news/chicago-news/olearys-public-house-stays-open-on-christmas-for-bears-packers-showdown/",
+          "published": "2026-12-25T00:23Z"
+        }
+      ],
+      "first_seen": "2026-12-25T01:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 25"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
