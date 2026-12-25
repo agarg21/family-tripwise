@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=6
-run: {id: 2026-12-25T15:09Z, started_at: 2026-12-25T15:09Z}
+run: none
 last_public_release: 4562f214 12-25 G16 Boston First Night: procession from Copley Square (re-read Dec 25), ice sculptures + mosaics line; before: 78a1b9cb
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 15Z run (Dec 25 ET) G16: 2 trend flags dropped, no page change. Chicago NYE (Mommy Poppins, Dec 25): page table already has Kohl, Wonder Works, Lincoln Park $5, CCM, ZooLights, Navy Pier; new leads (free Franklin Park Drop & Pop, MLK Park skate/bowl) had no official page found. DC flag: betting odds, noise. NEXT: HOLDS due items; G05 Dec 26; G21 step 4 from Dec 26.
 - 12-25 14Z run (Dec 25 ET) G16: trend flag dropped (SA: De'Aaron Fox grocery gifts for chosen families; charity, not an outing), no page change. NEXT: HOLDS due items; G05 Dec 26; G21 step 4 from Dec 26.
 - 12-25 13Z run (Dec 25 ET) G16 released 4562f214: Boston Christmas page First Night card, procession now Copley Square to Boston Common at 6 p.m. (official /procession/, was City Hall Plaza from an undated /parade/ page); free Copley ice sculptures, Common mosaics from ~4 p.m. Integrity PASS_WITH_P3, persona 4.17, design 4.0. NEXT: trend flag (SA, normal: De'Aaron Fox grocery gift, likely not a family outing); G05 Dec 26; G21 step 4 from Dec 26.
-- 12-25 12Z run (Dec 25 ET) G16 released 78a1b9cb: NYC Christmas page NYE table, CMOM ball drops now from the museum's own page (Thu Dec 31, noon and 1 p.m., ~30 min); "included with admission" kept as local guide. LEGOLAND CA NYE time still unposted; NYPL Noon Year pages client_error. Integrity PASS_WITH_P3 (cycle 2), persona 4.0, design 4.0. Rehearsals +2/+7/+8 clean. NEXT: G05 Dec 26; G21 step 4 from Dec 26.
