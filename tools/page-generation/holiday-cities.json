@@ -22702,7 +22702,8 @@
           "kids": [
             "The 7 p.m. show is the Mugar Family Fireworks, right after the procession",
             "Free performances; indoor shows may fill up, first come, first served",
-            "Procession at 6 p.m. from City Hall Plaza to Boston Common (the parade page shows no year)"
+            "Procession at 6 p.m. from Copley Square to Boston Common; anyone can walk along behind it to the fireworks",
+            "Free ice sculptures in Copley Square on Dec 31 (may stay Jan 1 if the weather holds); lit mosaics on Boston Common from about 4 p.m."
           ],
           "extra": "Getting there and food.",
           "watch": "Midnight fireworks are over the Inner Harbor, late for small kids. The full schedule is linked from the organizer's schedule page.",
@@ -22712,19 +22713,27 @@
               "url": "https://www.firstnightboston.org"
             },
             {
-              "label": "First Night fireworks",
+              "label": "First Night fireworks (read Dec 11)",
               "url": "https://www.firstnightboston.org/fireworks/"
+            },
+            {
+              "label": "First Night: plan your visit (fireworks times)",
+              "url": "https://www.firstnightboston.org/visit/"
             },
             {
               "label": "First Night schedule",
               "url": "https://www.firstnightboston.org/schedule/"
             },
             {
-              "label": "First Night parade (stored copy, date not known)",
-              "url": "https://www.firstnightboston.org/parade/"
+              "label": "First Night procession (read Dec 25)",
+              "url": "https://www.firstnightboston.org/procession/"
+            },
+            {
+              "label": "First Night ice sculptures (read Dec 25)",
+              "url": "https://www.firstnightboston.org/sculptures/"
             }
           ],
-          "observed_on": "2026-12-11",
+          "observed_on": "2026-12-25",
           "answer_when": "New Year's Eve",
           "table_place": "Copley Square, Boston Common and the harbor"
         },

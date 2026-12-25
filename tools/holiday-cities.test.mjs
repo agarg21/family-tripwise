@@ -1465,7 +1465,7 @@ test("Boston Dec 14-15 reads: free and priced outings, Christmas days by day, pa
   for (const d of ["2026-12-28", "2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Edaville|Snowport/, d);
   for (const d of ["2027-01-04", "2027-01-15"]) assert.doesNotMatch(page(d), /Enchanted Village|La Salette/, d);
   assert.doesNotMatch(page("2026-12-20").replace(/(?:read|checked|price on|read Dec 14 to) Dec 1[89]\b|\(Dec 18\)/gi, ""), /is sold out|are sold out|Dec 1[89]\b|selling out/); // our own check dates are not event dates
-  for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d);
+  for (const d of ["2026-12-26", "2026-12-27"]) assert.doesNotMatch(page(d).replace(/(?:read|checked) Dec 2[0-5]\b/gi, ""), /Christmas Eve|Christmas Day|Dec 2[0-5]\b/, d); // our own check dates are not event dates
   assert.doesNotMatch(card("holiday-pops-kids", "2026-12-21"), /Dec 19|Dec 20/);
   for (const id of ["edaville", "sowa-market", "snowport"]) assert.equal(card(id, "2026-12-28"), "", id);
 });
