@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-25 transactions=5
-run: {id: 2026-12-25T13:04Z, started_at: 2026-12-25T13:04Z}
-last_public_release: 78a1b9cb 12-25 G16 NYC NYE: CMOM ball drop times from the museum (noon, 1 p.m.); before: d43d8d40
+today: 2026-12-25 transactions=6
+run: none
+last_public_release: 4562f214 12-25 G16 Boston First Night: procession from Copley Square (re-read Dec 25), ice sculptures + mosaics line; before: 78a1b9cb
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 13Z run (Dec 25 ET) G16 released 4562f214: Boston Christmas page First Night card, procession now Copley Square to Boston Common at 6 p.m. (official /procession/, was City Hall Plaza from an undated /parade/ page); free Copley ice sculptures, Common mosaics from ~4 p.m. Integrity PASS_WITH_P3, persona 4.17, design 4.0. NEXT: trend flag (SA, normal: De'Aaron Fox grocery gift, likely not a family outing); G05 Dec 26; G21 step 4 from Dec 26.
 - 12-25 12Z run (Dec 25 ET) G16 released 78a1b9cb: NYC Christmas page NYE table, CMOM ball drops now from the museum's own page (Thu Dec 31, noon and 1 p.m., ~30 min); "included with admission" kept as local guide. LEGOLAND CA NYE time still unposted; NYPL Noon Year pages client_error. Integrity PASS_WITH_P3 (cycle 2), persona 4.0, design 4.0. Rehearsals +2/+7/+8 clean. NEXT: G05 Dec 26; G21 step 4 from Dec 26.
 - 12-25 11Z run (Dec 25 ET) G05 sweep released d43d8d40: Dec 26 queue (Boston libraries, Obama Center, Sunset Walk); Sunset Walk page now requires an Eventbrite RSVP, fixed on /this-week/ and the Orlando Christmas page. Integrity PASS_WITH_P3, persona 4.20 (cycle 2; EPCOT dropped at 3.53), design 4.0. NEXT: G21 step 4 from Dec 26; G05 Dec 26.
-- 12-25 09Z run (Dec 25 ET) G16: trend flag dropped (DC NFL prediction-market odds; betting, not family), no page change. NEXT: G05 sweep after 06:00 ET; G21 step 4 from Dec 26.
