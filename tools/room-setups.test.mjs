@@ -32,7 +32,12 @@ test("page: one section per setup, one card per hotel, plain labels and no stale
   assert.ok(title.length <= 60, title);
   for (const key of Object.keys(data.setups)) assert.match(html, new RegExp(`<section id="${key}">`));
   for (const h of data.hotels) assert.match(html, new RegExp(`<section id="${h.id}" class="london-room">`));
-  assert.match(html, /Cheapest room for 4 at the \d+ hotels Google priced/);
+  assert.match(html, /Cheapest 4-person room at \d+ hotels Google priced both nights/);
+  // G13 audit 12-21: the basis line sits on the first screen, so it keeps to 30 words.
+  for (const day of ["2026-11-28", "2026-12-24"]) {
+    const basis = roomSetupsPage(data, day).match(/<p class="price-basis">([^<]*)<\/p>/)[1];
+    assert.ok(basis.split(/\s+/).filter(Boolean).length <= 30, `price basis line within 30 words on ${day}: ${basis}`);
+  }
   assert.match(html, /A family reported:/);
   assert.match(html, /<section id="booked">/);
   const later = roomSetupsPage(data, "2027-01-15");
@@ -95,7 +100,7 @@ test("Las Vegas: newest search wins, fees and parking sit by the price, winter p
   assert.match(text("2026-12-16"), /Hotel fee \+ parking/);
   assert.match(text("2026-12-16"), /Winter pools:/);
   assert.match(text("2026-12-16"), /≈\u00a0\$67 extra/, "fee plus parking is added up");
-  assert.match(text("2026-12-16"), /at the 3 hotels Google priced for both nights, seen Nov 29, 2026/);
+  assert.match(text("2026-12-16"), /Cheapest 4-person room at 3 hotels Google priced both nights, seen Nov 29, 2026\. Estimate, maybe not the family room; taxes, hotel fees may be extra/);
   assert.doesNotMatch(text("2026-12-16"), /Bunk beds\s+1 hotel\s*, from/, "no hotel price posing as the bunk suite's price");
   assert.match(text("2026-12-16"), /main pool closed until January 1, 2027/);
   assert.doesNotMatch(text("2027-01-01"), /main pool closed until January 1/);
