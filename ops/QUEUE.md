@@ -8,7 +8,7 @@ No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-l
 
 ## G21 Analytics (owner D69, 12-24: take before G16, one-time)
 open · M · owner: D69 Approved · gate: none
-Steps 1-3 built on q/G21 (integrity PASS_WITH_P3; P3: no retention line until the owner records it); release waits for owner OK (auto mode blocked the push to main 12-24). Spec docs/plan/analytics-2026-12.md: 1) privacy page first; 2) GA4 tag G-NVMNHWJNWL in the shared head (prod host only, not under webdriver); 3) section_time tracker ported from cam-conditions-site; 4) daily totals-only ga-snapshot (property 571523088, existing GSC secret). Property, stream, Viewer and custom definitions already set up.
+Steps 1-3 built on q/G21 (integrity PASS_WITH_P3; retention now in spec: events 2 months, users 14 months); add spec step 2a (no cookies for EU/UK, owner 12-25); release waits for owner OK (auto mode blocked the push to main 12-24). Spec docs/plan/analytics-2026-12.md: 1) privacy page first; 2) GA4 tag G-NVMNHWJNWL in the shared head (prod host only, not under webdriver); 3) section_time tracker ported from cam-conditions-site; 4) daily totals-only ga-snapshot (property 571523088, existing GSC secret). Property, stream, Viewer and custom definitions already set up.
 
 ## R2 School breaks (D56; owner session; operator skips)
 Spring-break deals page + CPS breaks: parked until January.
