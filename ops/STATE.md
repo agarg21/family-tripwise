@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=17
-run: {id: 2026-12-25T04:05:07Z, started_at: 2026-12-25T04:05:07Z}
-last_public_release: 9fa5e0b9 12-24 G16 high trend flag: SA zoo Christmas Day $8 is Bexar County residents only (zoo offers page); SA Christmas page, itinerary, things-to-do show the visitor price; before: 1cee361e
+today: 2026-12-24 transactions=18
+run: none
+last_public_release: 1909c15c 12-25 G13 rooms basis line ≤30 words (NYC, LV) + red deploy fixed (Wilmot ski test pinned Dec 23; deploys red since 12-24 18:44Z); before: 9fa5e0b9
 active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js tag + section_time), next: release blocked 12-24 21Z by auto mode on the push to main (owner OK needed to release site-wide tag; then merge origin/main, tests, push, verify release.json + privacy page + tag live); step 4 ga-snapshot after first live day}
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 04Z run (Dec 24 ET) LIVE DEFECT: deploys red since 12-24 18:44Z (ski-pages test pinned Wilmot 'Closed, checked Dec 23'; daily read moved it to Dec 24); test now takes the date from resort-status.json. Same release: G13 audit rank 6/10 rooms price basis line to ≤30 words (NYC, LV), 3 reviews pass (persona NYC 4.0, LV 3.83). 1909c15c live.
 - 12-25 03Z run (Dec 24 ET) G13 rank 5 Chicago teens: Griffin MSI official pages still show no general admission price (read Dec 24), page unchanged; Illinois free days Jan 2027 noted as a lead. G21 still waits for owner OK to push.
 - 12-25 02Z run (Dec 24 ET) G16 normal trend flag dropped: Chicago pub open Christmas for Bears-Packers (WGN), not a family outing. G21 still waits for owner OK to push.
-- 12-25 01Z run (Dec 24 ET) G16 normal trend flag dropped: Chicago Bears-Packers Christmas roster news (WGN), no family action. G21 still waits for owner OK to push.
