@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=14
-run: {id: 2026-12-25T01:04Z, started_at: 2026-12-25T01:04Z}
+today: 2026-12-24 transactions=15
+run: none
 last_public_release: 9fa5e0b9 12-24 G16 high trend flag: SA zoo Christmas Day $8 is Bexar County residents only (zoo offers page); SA Christmas page, itinerary, things-to-do show the visitor price; before: 1cee361e
 active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js tag + section_time), next: release blocked 12-24 21Z by auto mode on the push to main (owner OK needed to release site-wide tag; then merge origin/main, tests, push, verify release.json + privacy page + tag live); step 4 ga-snapshot after first live day}
 
@@ -35,6 +35,6 @@ active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 01Z run (Dec 24 ET) G16 normal trend flag dropped: Chicago Bears-Packers Christmas roster news (WGN), no family action. G21 still waits for owner OK to push.
 - 12-25 00Z run (Dec 24 ET) G16 normal trend flag dropped: NYC "wettest Christmas Eve ever" (Gothamist). NYC Christmas page already shows the storm (NWS read Dec 24) and its dated lines switch to the Christmas Day forecast on Dec 25. G21 still waits for owner OK to push.
 - 12-24 23Z run (Dec 24 ET) G16 deal leads closed: Disney Cruise WDW-ticket offer page errored again (2nd), dropped, no card; Beaches Gift the Caribbean sale unchanged (no book-by/window/rate for 4), Winter Splash sale lead held to Jan 4. City ski re-prices sequenced after the Dec 26 artifact (DC, LV) and Dec 28 (Boston). G21 still waits for owner OK to push.
-- 12-24 22Z run (Dec 24 ET) G16 normal flag dropped: Orlando 'top-5 coldest Christmas' (News 6). Page already says Christmas Day high near 52, coats (NWS read Dec 23); NWS Orlando pages unreadable (3 fail, 2 stored copies Dec 22/Nov 11), so no change; Dec 25 re-read per HOLDS. G21 still waits for owner OK to push.
