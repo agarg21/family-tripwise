@@ -6421,10 +6421,10 @@
           {
             "name": "Old Town fireworks",
             "place": "Old Town, Kissimmee",
-            "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida",
-            "when": "Fireworks at midnight; music from 6 p.m.",
+            "url": "https://www.myoldtownusa.com/events/new-years-eve-old-town",
+            "when": "3 p.m. to midnight; fireworks at midnight",
             "cost": "Free",
-            "note": "rides extra; late for small kids"
+            "note": "Fun Spot's free drone show with Old Town just before midnight; rides extra; late for small kids"
           },
           {
             "id": "seaworld-christmas",
@@ -6506,7 +6506,11 @@
             "url": "https://florida-support.legoland.com/hc/en-us/articles/23777751138973-What-is-Kids-New-Year-s-Eve-at-LEGOLAND-Florida-Resort"
           },
           {
-            "label": "Experience Kissimmee (Old Town)",
+            "label": "Old Town event page (hours, read Dec 25)",
+            "url": "https://www.myoldtownusa.com/events/new-years-eve-old-town"
+          },
+          {
+            "label": "Experience Kissimmee (Old Town fireworks, Fun Spot drone show, read Dec 25)",
             "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida"
           },
           {

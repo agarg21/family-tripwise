@@ -261,7 +261,8 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   // Build day moved to Dec 25: Mountain Creek's status is now read on its own pages that day (validation rejects a read after the build day).
   const day = flat("2026-12-25");
   assert.match(day, /Open, checked Dec 20–21: Big SNOW American Dream , Belleayre and Camelback/);
-  assert.match(day, /Closed, checked Dec 24: Hunter Mountain/);
+  // Daily code reads move this date (resort-status.json; the Dec 25 read also had 0 of 12 lifts).
+  assert.match(day, /Closed, checked Dec 2[45]: Hunter Mountain/);
   assert.match(day, /Not open yet, checked Dec 20–25: Thunder Ridge \(about Dec 26\), Mount Peter \(about Dec 26\) and Mountain Creek \. Dates, and some statuses, from OnTheSnow/);
   // Its own report replaces the overdue OnTheSnow date (12-25 re-read).
   assert.match(day, /Not open yet, checked Dec 25\. Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way/);
