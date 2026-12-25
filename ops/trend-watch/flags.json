@@ -35,6 +35,43 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-eeb763b209",
+      "city": "Orlando",
+      "title": "Universal Orlando's Mardi Gras 2027 brings international flavors, parade fun",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (theme parks)",
+          "url": "https://www.clickorlando.com/theme-parks/2026/12/25/universal-orlandos-mardi-gras-2027-brings-international-flavors-parade-fun/",
+          "published": "2026-12-25T20:24Z"
+        }
+      ],
+      "first_seen": "2026-12-25T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:universal,parade,theme park"
+        ],
+        "novelty": [
+          "returning",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:feb. 6",
+          "place:universal studios",
+          "price:admission"
+        ]
+      },
+      "matched_terms": [
+        "universal",
+        "parade",
+        "theme park",
+        "returning"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [

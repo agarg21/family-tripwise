@@ -758,12 +758,16 @@
     "l201ec2c77e78": "2026-12-30T20:00Z",
     "t66a49441b473": "2026-12-30T20:00Z",
     "la4ef5f4249d2": "2026-12-30T20:00Z",
-    "t1d559bfe50c8": "2026-12-30T20:00Z"
+    "t1d559bfe50c8": "2026-12-30T20:00Z",
+    "l74d87097c8e8": "2026-12-30T21:00Z",
+    "t60335754dda9": "2026-12-30T21:00Z",
+    "lf997f0dab6bb": "2026-12-30T21:00Z",
+    "t137c38b07b10": "2026-12-30T21:00Z"
   },
   "recent": [
+    {"k":"f997f0dab6bb","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/cold-weather-shelters-open-christmas/74794559","h":"Cold weather shelters open on Christmas","p":"2026-12-25T20:32Z","fs":"2026-12-25T21:04Z","t":"2026-12-25T20:32Z","s":4,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"74d87097c8e8","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/25/universal-orlandos-mardi-gras-2027-brings-international-flavors-parade-fun/","h":"Universal Orlando's Mardi Gras 2027 brings international flavors, parade fun","p":"2026-12-25T20:24Z","fs":"2026-12-25T21:04Z","t":"2026-12-25T20:24Z","s":9,"g":{"fit":["city:Orlando","topic:universal,parade,theme park"],"novelty":["returning","published<24h"],"actionable":["date:feb. 6","place:universal studios","price:admission"]},"e":["universal studios"],"f":"t-eeb763b209","pr":"normal"},
     {"k":"a4ef5f4249d2","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/25/we-got-to-take-care-of-our-own-orlando-restaurant-owner-gives-away-hundreds-of-free-meals-on-christmas/","h":"'We got to take care of our own:' Orlando restaurant owner gives away hundreds of free meals on Christmas","p":"2026-12-25T19:50Z","fs":"2026-12-25T20:04Z","t":"2026-12-25T19:50Z","s":8,"g":{"fit":["city:Orlando","family:family","topic:christmas,holiday"],"novelty":["published<24h"],"actionable":["date:thursday","price:free"]},"f":"t-4ea0a3a19f","pr":"normal"},
-    {"k":"fe48fa514eea","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/chicago/2026/12/25/cook-county-jail-archbishop-blase-cupich-christmas-mass","h":"Cardinal Blase Cupich delivers Christmas Mass for Cook County Jail detainees","p":"2026-12-25T19:24Z","fs":"2026-12-25T20:04Z","t":"2026-12-25T19:24Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"201ec2c77e78","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/cancer-survivor-visits-safari-park-temecula/","h":"Temecula teen cancer survivor visits animals at Safari Park that helped her heal","p":"2026-12-25T19:19Z","fs":"2026-12-25T20:04Z","t":"2026-12-25T19:19Z","s":5,"g":{"fit":["city:San Diego","topic:zoo"],"novelty":["published<24h"],"actionable":["place:safari park"]},"e":["safari park","san diego zoo safari park"]},
-    {"k":"c93c397e4791","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/25/guide-to-2027-epcot-international-festival-of-the-arts-disney-lorcana-broadway-food-studios/","h":"Guide to 2027 EPCOT International Festival of the Arts: Disney Lorcana, Broadway, food studios","p":"2026-12-25T18:51Z","fs":"2026-12-25T19:05Z","t":"2026-12-25T18:51Z","s":6,"g":{"fit":["city:Orlando","topic:festival,disney"],"novelty":["published<24h"],"actionable":["date:jan. 15","place:epcot international festival"]},"d":1,"e":["epcot international festival"]}
+    {"k":"fe48fa514eea","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/chicago/2026/12/25/cook-county-jail-archbishop-blase-cupich-christmas-mass","h":"Cardinal Blase Cupich delivers Christmas Mass for Cook County Jail detainees","p":"2026-12-25T19:24Z","fs":"2026-12-25T20:04Z","t":"2026-12-25T19:24Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
