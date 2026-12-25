@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=8
-run: {id: 2026-12-25T22:03Z, started_at: 2026-12-25T22:03Z}
+run: none
 last_public_release: f579fd90 12-25 G16 Boston First Night P3s: card bullets in time order (4 p.m. mosaics, 6 procession, 7 fireworks), NYE row + sources read Dec 25; before: 4562f214
 active: none
 
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 22Z run (Dec 25 ET) G16: Universal Orlando Mardi Gras 2027 trend flag (News 6, starts Feb 6) dropped to a HOLDS lead (Jan 5): a February event has no fit on the Christmas pages; official event page found, not read. No page change. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-25 21Z run (Dec 25 ET) G16: Orlando trend flag dropped (News 6: restaurant owner gives free Christmas Day meals), no page change: a one-day charity giveaway already under way, not a family outing to plan. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-25 20Z run (Dec 25 ET) G16: Orlando NYE trend flag (Mommy Poppins) dropped, no page change: its picks are already in the Orlando NYE table; Old Town 'drone show' is Fun Spot's (Experience Kissimmee); ICON Park drop is midnight-only. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
-- 12-25 19Z run (Dec 25 ET) HOLDS: LEGOLAND CA Kids' NYE time re-read on legoland.com (blog Dec 5 copy; event page stored Oct 25): still no official time, SD table keeps 'per a local guide' (docs/research/legoland-ca-kids-nye-2026-12-25.md). No page change. GSC pointer/scoreboard to 12-25 snapshot. Other due HOLDS lines are unread-source notes with no new lead. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
