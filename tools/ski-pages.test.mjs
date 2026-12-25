@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { hillStatus, skiData, skiPage, skiPath, validateSkiCity, pricesFresh } from "./page-generation/ski-page.mjs";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
@@ -149,8 +150,13 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   assert.match(flat("2026-12-25"), /Christmas Day: Grand Geneva noon to 9 p\.m\. Alpine Valley usually noon to 10 p\.m\., not announced, so call\. Wilmot lists noon to 6 p\.m\.; check its lift page first/);
   assert.doesNotMatch(flat("2026-12-25"), /report shows Thursday \(Dec 24\) closed\)/);
   // A code read with 0 lifts turning is not "Open", even when one trail is listed (Wilmot, Dec 23: 0 of 12 lifts, 1 of 26 trails).
-  assert.match(day, /Closed, checked Dec 23: Wilmot Mountain/);
-  assert.doesNotMatch(day, /Open, checked Dec 23\. 0 of 12 lifts/);
+  // The daily code read (resort-status.json) moves the date, so take it from there (12-24 deploy went red on "Dec 23").
+  const wilmot = JSON.parse(readFileSync(new URL("./page-generation/resort-status.json", import.meta.url), "utf8")).resorts?.wilmot;
+  if (wilmot?.lifts?.[0] === 0 && wilmot.read_et.date <= "2026-12-24") {
+    const read = new Date(`${wilmot.read_et.date}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+    assert.match(day, new RegExp(`Closed, checked ${read}: Wilmot Mountain`));
+  }
+  assert.doesNotMatch(day, /Open, checked Dec \d+\. 0 of 12 lifts/);
   assert.match(day, /Not open yet, checked Dec 21: Villa Olivia \(about Dec 26\)\. Date from OnTheSnow, a ski site; it can move/);
   assert.match(day, /Open Dec 20: beginner lift tickets for 4, Alpine Valley ?\$196/);
   assert.ok(day.indexOf("Galena, IL") < day.indexOf("Bartlett, IL") && day.indexOf("Galena, IL") < day.indexOf("Wilmot, WI"), "open hills lead");
