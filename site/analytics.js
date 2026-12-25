@@ -30,6 +30,13 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = gtag;
+  // Consent Mode defaults (owner 2026-12-25, spec step 2a): no analytics cookies for visitors in the EU, EEA, UK and
+  // Switzerland (cookieless pings only, no banner anywhere); ads storage denied everywhere (we run no ads).
+  // Both defaults must run before config.
+  var NO_COOKIES = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT",
+    "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"];
+  gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", region: NO_COOKIES });
+  gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
   gtag("js", new Date());
   gtag("config", ID, { page_type: pt });
   var s = document.createElement("script");

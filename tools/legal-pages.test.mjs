@@ -94,6 +94,21 @@ test("privacy claim: analytics loads one named host, only on familytripwise.com 
     assert.equal(prod.appended[0].src, `https://${host}/gtag/js?id=G-NVMNHWJNWL`);
     assert.equal(prod.ctx.FT_PT, "hotel");
     assert.ok(prod.ctx.dataLayer.some((a) => a[0] === "config" && a[1] === "G-NVMNHWJNWL"));
+    // Owner 12-25 (spec step 2a): consent defaults run before config; EU/EEA/UK/CH get no analytics cookies,
+    // everyone else analytics only; ads storage denied everywhere.
+    const calls = prod.ctx.dataLayer.map((a) => Array.from(a));
+    const cfg = calls.findIndex((a) => a[0] === "config");
+    const consent = calls.map((a, i) => [a, i]).filter(([a]) => a[0] === "consent" && a[1] === "default");
+    assert.equal(consent.length, 2);
+    for (const [, i] of consent) assert.ok(i < cfg, "consent default before config");
+    const [eu, rest] = consent.map(([a]) => a[2]);
+    const EEA_UK_CH = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH".split(" ");
+    assert.deepEqual([...eu.region].sort(), [...EEA_UK_CH].sort());
+    assert.equal(eu.analytics_storage, "denied");
+    assert.equal(rest.region, undefined);
+    assert.equal(rest.analytics_storage, "granted");
+    for (const c of [eu, rest]) for (const k of ["ad_storage", "ad_user_data", "ad_personalization"]) assert.equal(c[k], "denied", k);
+    assert.match(privacy, /id="analytics-eu-uk"[^>]*>In the EU, the UK, Iceland, Liechtenstein, Norway and Switzerland it sets no Google Analytics cookies/);
     for (const [h, w] of [["familytripwise.com", true], ["localhost", false], ["127.0.0.1", false], ["agarg21.github.io", false]]) {
       const r = run(h, w);
       assert.equal(r.appended.length, 0, `${h} webdriver=${w} must not load analytics`);
