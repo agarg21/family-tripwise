@@ -3312,7 +3312,7 @@
             },
             {
               "label": "Want a theme park?",
-              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven (check the drive), {cost:legoland-bricktacular} online, or {link:seaworld-christmas|SeaWorld} (check its dates), {cost:seaworld-christmas} on its lowest-price days; parking and any tax are extra. {link:epcot-festival|EPCOT} runs up to ≈ $816 for 4 before tax, per independent news sites."
+              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven (check the drive), {cost:legoland-bricktacular} online, or {link:seaworld-christmas|SeaWorld} (check its dates), {cost:seaworld-christmas} on its lowest-price days; parking and any tax are extra. {link:epcot-festival|EPCOT} runs ≈ $806 for 4 before tax, per independent news sites."
             },
             {
               "label": "Getting there",
@@ -3561,7 +3561,7 @@
           "ids": [
             "epcot-festival"
           ],
-          "why": "A 4:45 p.m. Christmas show and Santa through Dec 24. EPCOT day tickets: up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites.",
+          "why": "A 4:45 p.m. Christmas show and Santa through Dec 24. EPCOT day tickets: ≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites.",
           "from": "2026-12-03",
           "until": "2026-12-22"
         },
@@ -3580,7 +3580,7 @@
               "from": "2026-12-25",
               "until": "2026-12-30"
             },
-            "EPCOT day tickets: up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites."
+            "EPCOT day tickets: ≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites."
           ],
           "from": "2026-12-23",
           "until": "2026-12-30"
@@ -5162,8 +5162,8 @@
           "start_on": "2026-11-27",
           "end_on": "2026-12-30",
           "table_when": "Daily to Dec 30",
-          "outside_price": "up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites",
-          "cost_priced": "Two independent Disney news sites list adult one-day EPCOT tickets at $204 for each day from Dec 24 to 30, before tax (posted Nov 20 and 21). Four at that price is about $816; tickets for ages 3 to 9 cost a little less. We have no current price for earlier dates.",
+          "outside_price": "≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites",
+          "cost_priced": "Two independent Disney news sites list one-day EPCOT tickets at $204 for adults for each day from Dec 24 to 30, before tax (posted Nov 20 and 21); a third (updated Dec 18) lists ages 3 to 9 at $5 less, $199. Two adults and two kids at those prices is about $806. We have no current price for earlier dates.",
           "cost_note": "The festival and the Candlelight show come with a park ticket. Some ticket types also need a park reservation, Disney says.",
           "kids": [
             "Candlelight Processional, a Christmas show with a celebrity narrator; the 4:45 p.m. show suits early bedtimes",
