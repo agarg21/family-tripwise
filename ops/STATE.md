@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=4
-run: none
+run: {id: 2026-12-25T12:04Z, started_at: 2026-12-25T12:04Z}
 last_public_release: d43d8d40 12-25 G05 sweep: Dec 26 posts; Sunset Walk Noon Year RSVP line (this-week, Orlando Christmas); before: 27bf4389
 active: none
 
