@@ -12,3 +12,5 @@ Compared with the Orlando Christmas page's New Year's Eve table (`new_years` in 
 | Launch Orlando noon balloon drop, Kings $35, Osceola libraries | No official page surfaced in search | Not built |
 
 Decision: flag dropped, no page change.
+
+Update (23Z, Dec 25): row changed after all (reviewer P3 from 20Z): Old Town row now links the official event page, shows "3 p.m. to midnight; fireworks at midnight" (hours official; fireworks and Free per Experience Kissimmee) and names Fun Spot's free drone show with Old Town; "music from 6 p.m." dropped.
