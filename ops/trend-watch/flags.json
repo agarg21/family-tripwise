@@ -2,46 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-135f8424b3",
-      "city": "Orlando",
-      "title": "New Year's Eve in Orlando with Kids: Best Events & Early Countdowns for 2026",
-      "links": [
-        {
-          "outlet": "Mommy Poppins",
-          "url": "https://mommypoppins.com/things-to-do-on-new-years-eve-in-orlando-with-kids",
-          "published": "2026-12-25T00:00Z"
-        }
-      ],
-      "first_seen": "2026-12-25T19:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:kids",
-          "topic:new year's eve,fireworks"
-        ],
-        "novelty": [
-          "new",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve"
-        ]
-      },
-      "matched_terms": [
-        "kids",
-        "family friendly",
-        "tweens",
-        "new year's eve",
-        "fireworks",
-        "new",
-        "2026"
-      ],
-      "score": 9,
-      "priority": "normal"
-    },
-    {
       "id": "t-4ea0a3a19f",
       "city": "Orlando",
       "title": "'We got to take care of our own:' Orlando restaurant owner gives away hundreds of free meals on Christmas",
