@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-25 transactions=4
-run: {id: 2026-12-25T12:04Z, started_at: 2026-12-25T12:04Z}
-last_public_release: d43d8d40 12-25 G05 sweep: Dec 26 posts; Sunset Walk Noon Year RSVP line (this-week, Orlando Christmas); before: 27bf4389
+today: 2026-12-25 transactions=5
+run: none
+last_public_release: 78a1b9cb 12-25 G16 NYC NYE: CMOM ball drop times from the museum (noon, 1 p.m.); before: d43d8d40
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 12Z run (Dec 25 ET) G16 released 78a1b9cb: NYC Christmas page NYE table, CMOM ball drops now from the museum's own page (Thu Dec 31, noon and 1 p.m., ~30 min); "included with admission" kept as local guide. LEGOLAND CA NYE time still unposted; NYPL Noon Year pages client_error. Integrity PASS_WITH_P3 (cycle 2), persona 4.0, design 4.0. Rehearsals +2/+7/+8 clean. NEXT: G05 Dec 26; G21 step 4 from Dec 26.
 - 12-25 11Z run (Dec 25 ET) G05 sweep released d43d8d40: Dec 26 queue (Boston libraries, Obama Center, Sunset Walk); Sunset Walk page now requires an Eventbrite RSVP, fixed on /this-week/ and the Orlando Christmas page. Integrity PASS_WITH_P3, persona 4.20 (cycle 2; EPCOT dropped at 3.53), design 4.0. NEXT: G21 step 4 from Dec 26; G05 Dec 26.
 - 12-25 09Z run (Dec 25 ET) G16: trend flag dropped (DC NFL prediction-market odds; betting, not family), no page change. NEXT: G05 sweep after 06:00 ET; G21 step 4 from Dec 26.
-- 12-25 08Z run (Dec 25 ET) G21 analytics released 27bf4389 (owner D69 yes 12-25): step 2a Consent Mode (EU/EEA/UK/CH cookieless, ads denied), privacy wording; integrity FAIL (EU line understated pings) -> PASS_WITH_P3; tests, seo-qa, browser-check --all 166 pages 0 problems; release.json + privacy + tag verified live. NEXT: G21 step 4 ga-snapshot from Dec 26; G05 sweep after 06:00 ET.
