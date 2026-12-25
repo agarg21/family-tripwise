@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-e15f6a2459",
-      "city": "New York City",
-      "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
-      "links": [
-        {
-          "outlet": "Gothamist",
-          "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
-          "published": "2026-12-24T22:13Z"
-        }
-      ],
-      "first_seen": "2026-12-24T23:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:christmas"
-        ],
-        "novelty": [
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec. 24",
-          "place:times square"
-        ]
-      },
-      "matched_terms": [
-        "christmas",
-        "2026"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
