@@ -724,15 +724,35 @@
     "l6a55885d1e2a": "2026-12-30T13:00Z",
     "ta7da90152c82": "2026-12-30T13:00Z",
     "lba373528b87b": "2026-12-30T13:00Z",
-    "td48be43055c7": "2026-12-30T13:00Z"
+    "td48be43055c7": "2026-12-30T13:00Z",
+    "l9f419986f8df": "2026-12-30T14:00Z",
+    "taff2e0bf74bf": "2026-12-30T14:00Z",
+    "l2de0250c1eba": "2026-12-30T14:00Z",
+    "t27cc9d597af6": "2026-12-30T14:00Z",
+    "l4e8f2368d48e": "2026-12-30T14:00Z",
+    "t400f249b7d95": "2026-12-30T14:00Z",
+    "lade9d53a7a1b": "2026-12-30T14:00Z",
+    "tcabb1670a629": "2026-12-30T14:00Z",
+    "lfd40d66521b9": "2026-12-30T14:00Z",
+    "tde0a949c2317": "2026-12-30T14:00Z",
+    "lf2f17ce4ac2b": "2026-12-30T14:00Z",
+    "t8489eca1be48": "2026-12-30T14:00Z",
+    "l5326f50b32c8": "2026-12-30T14:00Z",
+    "t83f09d0b3c22": "2026-12-30T14:00Z",
+    "l6b4f4c220504": "2026-12-30T14:00Z",
+    "tc811091b425a": "2026-12-30T14:00Z",
+    "l9a9cf4d2848a": "2026-12-30T14:00Z",
+    "t2fe0395303fd": "2026-12-30T14:00Z",
+    "l8574d629247e": "2026-12-30T14:00Z",
+    "tb03e211a40f6": "2026-12-30T14:00Z",
+    "l2b0129b4f24d": "2026-12-30T14:00Z",
+    "t03b951417dac": "2026-12-30T14:00Z"
   },
   "recent": [
-    {"k":"9c3aef8388b5","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/deaaron-fox-delivers-holiday-assists-35000-grocery-surprise-gifts-san-antonio-families-spurs-charity-christmas-youth-donations/273-83533298-fafc-41ff-a516-37279e978b79","h":"De'Aaron Fox delivers holiday assists with $35,000 grocery surprise and gifts for San Antonio families","p":"2026-12-25T12:58Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T12:58Z","s":7,"g":{"fit":["city:San Antonio","family:families","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["price:$3"]},"f":"t-19d93627b1","pr":"normal"},
-    {"k":"6a55885d1e2a","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/traffic/beltway-inner-loop-downed-tree/65-68407183-ca3e-4105-94a5-dc5ed9f2d31f","h":"Downed tree blocks Beltway Inner Loop lanes, forces detours","p":"2026-12-25T12:49Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T12:49Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"d781c4d52a72","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message","h":"Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message","p":"2026-12-25T12:21Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T12:21Z","s":5,"g":{"fit":["city:San Diego (local outlet)","family:children","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"ba373528b87b","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/local/maryland/prince-georges-county/fort-washington-water-main-break-boil-advisory/65-db3902b2-e1d2-43fa-86fa-7205aef07856","h":"Nearly 4,000 Prince George's County residents under boil water advisory after water main break","p":"2026-12-25T12:14Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T12:14Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"66bf94489227","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/letters-to-the-editor/2026/12/25/imperfect-christmas-trees-life-santa-claus-christmas-jesus-judaism-christianity-islam","h":"Imperfect Christmas trees a reminder not to let the perfect ruin the good","p":"2026-12-25T12:00Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T12:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"4df3662794fb","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/weather/2026/12/25/top-5-coldest-christmas-afternoons-as-temperatures-remain-frigid/","h":"Top 5 coldest Christmas afternoons today as temperatures remain frigid","p":"2026-12-25T11:17Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T11:17Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:today"]}},
-    {"k":"c9dd6ed27007","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/christmas-day-weather-will-feature-mostly-cloudy-skies-breezy-conditions/ORXZ7P4UQZGRTICC2HD7O6FCPA/","h":"Christmas day weather will feature mostly cloudy skies and breezy conditions","p":"2026-12-25T11:00Z","fs":"2026-12-25T13:05Z","t":"2026-12-25T11:00Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}}
+    {"k":"ade9d53a7a1b","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/christmas-welcome-kerrville-volunteers-rescue-puppies-found-beneath-abandoned-home-old-harper-road-animal-welfare-holiday/273-51cc18d6-ff18-4de2-a1b4-cdfe09660f03","h":"A warm Christmas welcome: Kerrville volunteers rescue puppies found beneath abandoned home","p":"2026-12-25T14:04Z","fs":"2026-12-25T14:04Z","t":"2026-12-25T14:04Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
+    {"k":"fd40d66521b9","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800387/kalshi-promo-code-wcpvip-55-bonus-nfl-christmas-day-december-25-2026/","h":"Kalshi Promo Code WCPVIP: Get $55 Bonus for NFL Christmas Day (Dec. 25)","p":"2026-12-25T14:00Z","fs":"2026-12-25T14:04Z","t":"2026-12-25T14:00Z","s":5,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:dec. 25","price:$5"]}},
+    {"k":"f2f17ce4ac2b","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800386/polymarket-promo-code-wcpvip-70-bonus-bills-vs-broncos-december-25-2026/","h":"Polymarket Promo Code WCPVIP: Get Up to $70 Bonus for Bills vs. Broncos (Dec. 25)","p":"2026-12-25T14:00Z","fs":"2026-12-25T14:04Z","t":"2026-12-25T14:00Z","s":5,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":["date:dec. 25","price:$7"]}},
+    {"k":"5326f50b32c8","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800168/nuggets-vs-warriors-prediction-market-odds-december-25-2026/","h":"Nuggets vs Warriors Prediction: Prediction Market Odds & Pick (Dec 25, 2026)","p":"2026-12-25T14:00Z","fs":"2026-12-25T14:04Z","t":"2026-12-25T14:00Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["2026","published<24h"],"actionable":["date:dec 25","place:prediction market"]},"e":["prediction market","chase center"],"f":"t-015a4346b3","pr":"normal"},
+    {"k":"6b4f4c220504","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800166/76ers-vs-lakers-prediction-market-odds-december-25-2026/","h":"76ers vs Lakers Prediction: Prediction Market Odds & Pick (Dec 25, 2026)","p":"2026-12-25T14:00Z","fs":"2026-12-25T14:04Z","t":"2026-12-25T14:00Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["this season","2026","published<24h"],"actionable":["date:dec 25","place:prediction market"]},"e":["prediction market"],"f":"t-015a4346b3","pr":"normal"}
   ]
 }

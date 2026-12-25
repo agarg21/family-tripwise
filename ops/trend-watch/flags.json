@@ -1,6 +1,103 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-9abd58890e",
+      "city": "Chicago",
+      "title": "Chicago New Year's Eve Guide 2026 for Families: Kid-Friendly Events, Fireworks & More",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/chicago-kids/new-years-eve-celebrations-for-chicago-kids",
+          "published": "2026-12-25T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-25T14:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:families",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "kid friendly",
+        "kids",
+        "kids'",
+        "new year's eve",
+        "fireworks",
+        "new",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-015a4346b3",
+      "city": "Washington DC",
+      "title": "Nuggets vs Warriors Prediction: Prediction Market Odds & Pick (Dec 25, 2026)",
+      "links": [
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800168/nuggets-vs-warriors-prediction-market-odds-december-25-2026/",
+          "published": "2026-12-25T14:00Z"
+        },
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800166/76ers-vs-lakers-prediction-market-odds-december-25-2026/",
+          "published": "2026-12-25T14:00Z"
+        },
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800165/heat-vs-celtics-prediction-market-odds-december-25-2026/",
+          "published": "2026-12-25T14:00Z"
+        },
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800134/rams-vs-seahawks-prediction-market-odds-december-25-2026/",
+          "published": "2026-12-25T14:00Z"
+        },
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800133/bills-vs-broncos-prediction-market-odds-december-25-2026/",
+          "published": "2026-12-25T14:00Z"
+        }
+      ],
+      "first_seen": "2026-12-25T14:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec 25",
+          "place:prediction market"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "2026",
+        "this season"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
