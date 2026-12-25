@@ -28,7 +28,7 @@ Approved.
 - D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
 - D44 Review (11-11): Approved: review-2026-11-11.md is plan of record; backlog = QUEUE R1.
 - D45 (11-11): keep pace; 4 city ski pages; #15 no.
-- D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off; Bing later; review deck.
+- D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off; Bing later.
 - D47–D49 (11-14/15): Approved: resort conditions pages; cam reads publish after an automated check.
 - D50–D52: Approved: no-offer brand pages use the guide bar; holiday Event markup fields; #12 shorten 10 pages, keep all facts.
 - D53 (11-24): Approved: ended deals link what's on now; recurring-deal pages (RC/NCL/MSC/Great Wolf); #12 layout-only, D39 re-reads queued; NYC hotels 4th design round. Holidays first.
