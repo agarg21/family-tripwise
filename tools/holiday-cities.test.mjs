@@ -1570,7 +1570,9 @@ test("New Year's Eve tables (read Dec 16): NYC and Orlando countdowns and costs,
   const n = section(nyc("2026-12-16"));
   assert.match(n, /noon and 2 p\.m\.[^]*≈ \$40[^]*Museum of Manhattan[^]*≈ \$68[^]*Gowanus[^]*Free[^]*fireworks at midnight[^]*Free/);
   assert.equal(4 * 17, 68);
-  assert.match(n, /\$17 each online; \$72 at the door/); // 4 x $18
+  assert.match(n, /\$17 each online or \$18 at the door/); // 4 x $17 = $68
+  assert.match(n, /about 30 minutes each \(museum, Dec 25\)/); // CMOM event page, read Dec 25
+  assert.match(n, /included with admission, per a local guide/); // official page lists no price
   const o = section(orl("2026-12-16"));
   assert.match(o, /confetti at noon[^]*Free[^]*1 and 3 p\.m\.[^]*≈ \$124[^]*ends with a countdown[^]*≈ \$102[^]*ball drop at 7 p\.m\.[^]*≈ \$45[^]*fireworks 7 p\.m\.[^]*≈ \$276[^]*Old Town[^]*Free[^]*SeaWorld[^]*≈ \$280/);
   assert.equal(2 * 29 + 2 * 22, 102);

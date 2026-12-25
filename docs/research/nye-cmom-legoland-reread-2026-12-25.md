@@ -8,3 +8,5 @@
 | nypl.org/events/programs/2026/12/31/noon-years-eve and .../noon-years-eve-party | client_error (not retried) | NYPL "Not confirmed" line unchanged |
 
 Page change: NYC Christmas page New Year's Eve table, CMOM row now cites the museum's own times (noon and 1 p.m., about 30 minutes each); Mommy Poppins source replaced by the official event page.
+
+Review fixes (same day): "included with admission" kept, labelled as Mommy Poppins (local guide), since the museum's event page lists no price; it has a "Buy Tickets" link whose target (general admission or an event ticket) was not checked: record on the next re-read.

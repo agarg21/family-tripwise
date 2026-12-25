@@ -17038,9 +17038,9 @@
             "name": "Children's Museum ball drops",
             "place": "Children's Museum of Manhattan, Upper West Side",
             "url": "https://cmom.org/visit/",
-            "when": "Ball drops at noon and 1 p.m., about 30 minutes each (museum's event page, read Dec 25); open 10 a.m. to 4 p.m.",
+            "when": "Ball drops at noon and 1 p.m., about 30 minutes each (museum, Dec 25); open 10 a.m. to 4 p.m.",
             "cost": "≈ $68",
-            "note": "admission, $17 each online; $72 at the door; under 12 months free"
+            "note": "admission, $17 each online or $18 at the door; under 12 months free; included with admission, per a local guide (the museum's page lists no price)"
           },
           {
             "name": "Balloon drop and cider toast",
@@ -17062,7 +17062,7 @@
         "tips": [
           {
             "label": "Our New Year's Eve pick for under 6",
-            "text": "the Staten Island noon party. The museum itself posts the countdown times, and it's a midday outing. Allow extra travel time from Manhattan."
+            "text": "the Staten Island noon party: ≈ $40 for 4, and over by 2:30 p.m. Allow extra travel time from Manhattan."
           },
           {
             "label": "Our New Year's Eve pick for older kids",
@@ -17094,6 +17094,10 @@
           {
             "label": "Children's Museum of Manhattan ball drop page (read Dec 25)",
             "url": "https://cmom.org/event/cmoms-annual-new-years-eve-ball-drop/"
+          },
+          {
+            "label": "Mommy Poppins, a local guide (included with admission)",
+            "url": "https://mommypoppins.com/new-york-city-kids/event/events/cmoms-annual-new-years-eve-ball-drop"
           },
           {
             "label": "Threes Brewing event page",
