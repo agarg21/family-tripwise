@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-24 transactions=16
-run: {id: 2026-12-25T03:04Z, started_at: 2026-12-25T03:04Z}
+today: 2026-12-24 transactions=17
+run: none
 last_public_release: 9fa5e0b9 12-24 G16 high trend flag: SA zoo Christmas Day $8 is Bexar County residents only (zoo offers page); SA Christmas page, itinerary, things-to-do show the visitor price; before: 1cee361e
 active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js tag + section_time), next: release blocked 12-24 21Z by auto mode on the push to main (owner OK needed to release site-wide tag; then merge origin/main, tests, push, verify release.json + privacy page + tag live); step 4 ga-snapshot after first live day}
 
@@ -19,7 +19,7 @@ active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js
 - G05 sweep done Dec 24 (1cee361e), Dec 25 posts queued (3: DC Kwanzaa, Winter Park bands Dec 28, Hudson Yards; SF Great America skipped: $69 comparison from Dec 5). Next sweep Dec 25 after 06:00 ET (Dec 26 posts): SA noon balloon drop for Dec 28-30; SA Government Canyon hike and NYC Gantry (held) wait; River Rally read Dec 18 copy: re-read before Dec 26 if posted again. seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). Post P3s: Kwanzaa 'register; first come' reads contradictory, 'noon to 2' (tours at 2); Winter Park Good-to-know 4 lines on the card. First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): rank 1 Chicago hotels long lines done 3e7e0be6 (its July 23 review themes need a re-sample run); rank 2 LV hotels long line done 03825634; rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91: catch 39->30 words; integrity PASS_WITH_P3 fixed, persona 4.08, design 3.86 FAIL: imagery 3, no first-screen photo on the shared rooms template, fix needs a 7-page batch approval; basis line also shared). Rank 4 SA hotels done 804cf6e4 (P3s ranks 1-4: ops/runs). Next rank 5 Chicago teens. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): rank 1 Chicago hotels long lines done 3e7e0be6 (its July 23 review themes need a re-sample run); rank 2 LV hotels long line done 03825634; rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91: catch 39->30 words; integrity PASS_WITH_P3 fixed, persona 4.08, design 3.86 FAIL: imagery 3, no first-screen photo on the shared rooms template, fix needs a 7-page batch approval; basis line also shared). Rank 4 SA hotels done 804cf6e4 (P3s ranks 1-4: ops/runs). Rank 5 Chicago teens 12-24: Griffin still no official $ (docs/research/chicago-teens-griffin-price-2026-12-24.md), no change; lead: IL free days Jan. Next rank 6 NYC rooms. Open re-reads: hotel pages' July facts from Dec 15; Coronado beach, SeaWorld SD offers, Springs Preserve, FL pass page from Dec 16. SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
 - GSC: newest snapshot 12-24, collected 17:18Z (data to Dec 22); scoreboard refreshed 12-24 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
@@ -35,6 +35,6 @@ active: {id: G21, branch: q/G21 (3c72dac5; steps 1-3: privacy page, analytics.js
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 160 in 12-24 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-25 03Z run (Dec 24 ET) G13 rank 5 Chicago teens: Griffin MSI official pages still show no general admission price (read Dec 24), page unchanged; Illinois free days Jan 2027 noted as a lead. G21 still waits for owner OK to push.
 - 12-25 02Z run (Dec 24 ET) G16 normal trend flag dropped: Chicago pub open Christmas for Bears-Packers (WGN), not a family outing. G21 still waits for owner OK to push.
 - 12-25 01Z run (Dec 24 ET) G16 normal trend flag dropped: Chicago Bears-Packers Christmas roster news (WGN), no family action. G21 still waits for owner OK to push.
-- 12-25 00Z run (Dec 24 ET) G16 normal trend flag dropped: NYC "wettest Christmas Eve ever" (Gothamist). NYC Christmas page already shows the storm (NWS read Dec 24) and its dated lines switch to the Christmas Day forecast on Dec 25. G21 still waits for owner OK to push.
