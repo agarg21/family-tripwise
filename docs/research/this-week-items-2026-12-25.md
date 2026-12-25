@@ -14,6 +14,6 @@ EPCOT ticket figure (≈ $806 for 2 adults + 2 kids, Dec 24-30) stays a dated th
 
 ## Dec 26 queue (ops/social-queue/2026-12-26.json)
 - Boston library noon countdowns (Dec 31), Obama Presidential Center holiday afternoons (to Dec 31), Sunset Walk Noon Year kids' party (Dec 31; RSVP line new).
-- Skipped: Six Flags Great America Gold-at-Silver (its "without" side is the $69 day ticket from Dec 5; HOLDS keeps it unposted). Disneyland SoCal resident tickets (posted Dec 19 on Facebook and Threads; valid to May 27, so the two Facebook slots go to the dated events).
+- Skipped: Six Flags Great America Gold-at-Silver (its "without" side is the $69 day ticket from Dec 5; STATE keeps it unposted). Disneyland SoCal resident tickets (posted Dec 19 on Facebook and Threads; valid to May 27, so the two Facebook slots go to the dated events).
 - EPCOT skipped after persona review (3.53): its ticket price is only from independent news sites, with no 1-day basis on the post. Festival ends Dec 30; not re-queued.
 - No reels (D46). /this-week/ and the Orlando Christmas page change only for the Sunset Walk RSVP line.
