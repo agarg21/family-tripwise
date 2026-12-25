@@ -2,41 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-4ea0a3a19f",
-      "city": "Orlando",
-      "title": "'We got to take care of our own:' Orlando restaurant owner gives away hundreds of free meals on Christmas",
-      "links": [
-        {
-          "outlet": "News 6 ClickOrlando (local news)",
-          "url": "https://www.clickorlando.com/news/local/2026/12/25/we-got-to-take-care-of-our-own-orlando-restaurant-owner-gives-away-hundreds-of-free-meals-on-christmas/",
-          "published": "2026-12-25T19:50Z"
-        }
-      ],
-      "first_seen": "2026-12-25T20:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:family",
-          "topic:christmas,holiday"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:thursday",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "family",
-        "christmas",
-        "holiday"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-eeb763b209",
       "city": "Orlando",
       "title": "Universal Orlando's Mardi Gras 2027 brings international flavors, parade fun",
