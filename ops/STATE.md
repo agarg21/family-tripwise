@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=14
-run: none
+run: {id: 2026-12-26T21:03:48Z, started_at: 2026-12-26T21:03:48Z}
 last_public_release: 44ed5633 12-26 G19 Dec 26 resort-facts artifact (783 facts re-dated; Windham tubing Dec 30; Deer Valley sold out Dec 27-Jan 2; ended lines out); before: 968270fd
 active: none
 
