@@ -276,9 +276,12 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   // Build day moved to Dec 25: Mountain Creek's status is now read on its own pages that day (validation rejects a read after the build day).
   const day = flat("2026-12-25");
   // 12-26 re-read (OnTheSnow, Dec 25 state): Belleayre open, Camelback "temporarily closed", new dates for Mount Peter and Mountain Creek.
-  assert.match(day, /Open, checked Dec 21–25: Big SNOW American Dream and Belleayre/);
-  // Daily code reads move this date (resort-status.json; the Dec 25 read also had 0 of 12 lifts).
-  assert.match(day, /Closed for now, checked Dec 2[45]: Camelback and Hunter Mountain/);
+  // Daily code reads replace older ones (resort-status.json), so a past day rendered later shows the hand read again:
+  // Hunter's Dec 25 read (0 of 12 lifts) gave way to Dec 26 (2 of 12 open). Check the open list on Dec 26, the day of that read,
+  // allowing the hand read (open Dec 20) once a newer code read lands; Hunter's daily-count switching is tested below with fixed reads.
+  const dec26 = flat("2026-12-26");
+  assert.match(dec26, /Open, checked Dec 2[01]–2[56]: Big SNOW American Dream\s?, Belleayre and Hunter Mountain/);
+  assert.match(dec26, /Closed for now, checked Dec 25: Camelback Not open yet/);
   assert.match(day, /Not open yet, checked Dec 25: Mount Peter \(about Dec 31\), Mountain Creek \(about Dec 31\) and Thunder Ridge \. Dates, and some statuses, from OnTheSnow/);
   // Its own report replaces the overdue OnTheSnow date (12-25 re-read).
   assert.match(day, /Not open yet, checked Dec 25\. Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way/);
