@@ -1,6 +1,74 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-e8b9f563f6",
+      "city": "San Antonio",
+      "title": "San Antonio family seeks information on driver after Christmas Eve hit-and-run on west side",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/crime/san-antonio-family-seeks-information-on-driver-after-christmas-eve-hit-and-run-on-west-side/273-048b49bd-af4f-4358-95e6-b71bbf50df08",
+          "published": "2026-12-26T04:32Z"
+        }
+      ],
+      "first_seen": "2026-12-26T05:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "christmas"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-c74a082b8c",
+      "city": "San Antonio",
+      "title": "Fireworks fly off the shelves in San Antonio area ahead of New Year's Eve celebrations",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/fireworks-fly-off-the-shelves-in-san-antonio-area-ahead-of-new-years-eve-celebrations/273-bab974b6-0d95-4fde-b311-d856d06d3b8a",
+          "published": "2026-12-26T04:29Z"
+        }
+      ],
+      "first_seen": "2026-12-26T05:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:fireworks,new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "fireworks",
+        "new year's eve",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
