@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=6
-run: none
+run: {id: 2026-12-26T11:04:06Z, started_at: 2026-12-26T11:04:06Z}
 last_public_release: 29ca2d63 12-26 G16 Boston Greenway Ferris wheel holiday hours (daily to Jan 3, noon to 8/9) + optional Tue Dec 29 stop; before: e2cd81c1
 active: none
 
