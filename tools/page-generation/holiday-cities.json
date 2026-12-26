@@ -4857,15 +4857,24 @@
           "cost_high": 280,
           "cost_from": true,
           "cost_basis": "from $69.99 each online, lowest day price listed; parking, tax and fees extra",
-          "cost_read": "price checked Dec 15",
+          "cost_read": "price checked Dec 22",
           "kids": [
             "New: Miracles, a nighttime orca show, back for the first time since 2019; times on the park's show schedule",
             "Meet Santa, Rudolph and Bumble",
             "Sesame Street Christmas Parade",
             "Many shows indoors, rain or shine",
             {
+              "text": "Kwanzaa kinara lightings nightly, Dec 26 to Jan 1",
+              "until": "2027-01-01"
+            },
+            {
               "text": "Dec 31: midnight fireworks, included with admission",
               "until": "2026-12-31"
+            },
+            {
+              "text": "Three Kings Celebration from Jan 2: special shows and extended lights",
+              "from": "2027-01-02",
+              "until": "2027-01-04"
             }
           ],
           "extra": "Parking, tax and fees. Dinner with Santa (select nights; park ticket needed): $44 per adult, $19.99 per kid age 3 to 9, under 3 free; about $128 for 2 adults + 2 kids before tax (estimate).",
@@ -4873,16 +4882,16 @@
           "extra_observed_on": "2026-12-13",
           "cost_note": "Included with park admission. Your date can cost more. Ages 2 and under are free.",
           "watch": [
-            "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
+            "Fireworks at park close, nightly until Jan 1. Ice show: select dates to Jan 4 on the event page (read Dec 26); the FAQ said Jan 5 (read Dec 15).",
             {
               "text": "Dec 31: the midnight fireworks are included with admission; DJs play 8:30 p.m. to 12:30 a.m. (Sesame Street Land to 11 p.m.). Reserved seats for the 11:30 p.m. ice show and the fireworks cost extra per guest age 3 and up (non-refundable).",
               "until": "2026-12-31"
             }
           ],
-          "observed_on": "2026-12-15",
+          "observed_on": "2026-12-26",
           "sources": [
             {
-              "label": "SeaWorld event page (read Dec 15)",
+              "label": "SeaWorld event page (read Dec 26)",
               "url": "https://seaworld.com/orlando/events/christmas-celebration/"
             },
             {
@@ -4890,7 +4899,7 @@
               "url": "https://seaworld.com/orlando/events/christmas-celebration/shows/"
             },
             {
-              "label": "SeaWorld ticket offers (read Dec 15)",
+              "label": "SeaWorld ticket offers (read Dec 22)",
               "url": "https://seaworld.com/orlando/limited-time-offers/"
             },
             {

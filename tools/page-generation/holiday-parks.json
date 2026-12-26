@@ -298,6 +298,15 @@
         {
           "text": "Fireworks at park close, nightly until Jan 1",
           "until": "2027-01-01"
+        },
+        {
+          "text": "Kwanzaa kinara lightings nightly, Dec 26 to Jan 1",
+          "until": "2027-01-01"
+        },
+        {
+          "text": "Three Kings Celebration from Jan 2: special shows and extended lights",
+          "from": "2027-01-02",
+          "until": "2027-01-04"
         }
       ],
       "extra": "Parking. Dinner with Santa, ≈ $128 for our family of 4 ($44 per adult, $19.99 ages 3 to 9, read Dec 13), on select nights.",
@@ -307,9 +316,9 @@
       "price_source_label": "SeaWorld Orlando limited-time offers page",
       "price_source_url": "https://seaworld.com/orlando/limited-time-offers/",
       "price_observed_on": "2026-12-22",
-      "observed_on": "2026-12-15",
+      "observed_on": "2026-12-26",
       "pass_check": "seaworld-orlando-2027-fun-card",
-      "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5.",
+      "date_note": "Ice show: select dates to Jan 4 on the event page (read Dec 26); the FAQ said Jan 5 (read Dec 15).",
       "xmas": {
         "confirm": true,
         "note": "Hours are from Thrill Data, an independent tracker.",
