@@ -2120,7 +2120,7 @@
             "liberty",
             "whitetail"
           ],
-          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 19."
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 25."
         },
         {
           "label": "Cheap night on the slopes",
@@ -2196,6 +2196,12 @@
               "url": "https://bryceresort.com/mountain-info/hours",
               "read": "2026-12-19",
               "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
+              "read": "2026-12-25",
+              "status": true
             }
           ],
           "card_figure": {
@@ -2205,8 +2211,9 @@
           "table_detail": "$571 with rentals and helmets; 5 and under free",
           "status": {
             "open": true,
-            "read": "2026-12-19",
-            "note": "Opened Dec 19: two intermediate trails and both beginner areas with carpet lifts; no beginner trail from the top"
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "4 of 12 runs open"
           },
           "dated": [
             {
@@ -2289,13 +2296,13 @@
             {
               "label": "Hours",
               "url": "https://www.massresort.com/plan-your-visit/hours/",
-              "read": "2026-12-19",
+              "read": "2026-12-25",
               "status": true
             },
             {
               "label": "OnTheSnow open status",
               "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -2305,13 +2312,11 @@
           },
           "table_detail": "If your 5-year-old skis free; from $512 with rentals",
           "status": {
-            "open": true,
-            "read": "2026-12-19",
-            "note": "Opened Dec 19 with limited terrain",
-            "alert": {
-              "until": "2026-12-24",
-              "text": "may close Wed–Thu"
-            }
+            "open": false,
+            "closed": true,
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "Listed as temporarily closed, 0 of 23 runs open"
           },
           "dated": [
             {
@@ -2402,7 +2407,7 @@
             {
               "label": "OnTheSnow open status and expected dates",
               "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -2417,7 +2422,7 @@
             "read": "2026-12-19",
             "feed": "wisp",
             "note": "0 of 33 runs open; it was still making snow",
-            "projected": "2027-01-02"
+            "projected": "2026-12-28"
           },
           "dated": [
             {
@@ -2556,7 +2561,7 @@
             {
               "label": "OnTheSnow open status and expected dates",
               "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -2569,7 +2574,7 @@
             "read": "2026-12-19",
             "feed": "liberty",
             "note": "0 of 7 lifts open",
-            "projected": "2026-12-26"
+            "projected": "2027-01-01"
           }
         },
         {
@@ -2614,7 +2619,7 @@
             {
               "label": "OnTheSnow open status and expected dates",
               "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -2626,10 +2631,10 @@
           "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12",
           "status": {
             "open": false,
-            "read": "2026-12-19",
+            "read": "2026-12-25",
             "by": "OnTheSnow",
             "note": "We couldn't read its own lift count",
-            "projected": "2026-12-31"
+            "projected": "2026-12-26"
           },
           "read_note": "Whitetail's is from Dec 13."
         }

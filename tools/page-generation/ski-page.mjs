@@ -36,7 +36,7 @@ export const pricesFresh = (city, today = easternDate()) => ageDays(city.observe
 export function hillStatus(h, today, reads = codeReads()) {
   const s = h.status;
   if (!s) return null;
-  let out = { open: s.open, read: s.read, by: s.by, note: s.note, projected: s.projected && s.projected > today ? s.projected : null, alert: inSeason(s.alert, today) ? s.alert.text : null, ...(s.word ? { word: s.word } : {}), ...(s.projected_by ? { forecaster: s.projected_by } : {}) };
+  let out = { open: s.open, read: s.read, by: s.by, note: s.note, projected: s.projected && s.projected > today ? s.projected : null, alert: inSeason(s.alert, today) ? s.alert.text : null, ...(s.word ? { word: s.word } : {}), ...(s.closed ? { closed: true } : {}), ...(s.projected_by ? { forecaster: s.projected_by } : {}) };
   const r = s.feed ? reads[s.feed] : null;
   const count = r && [["lifts", "lifts"], ["trails", "runs"]].find(([k]) => Array.isArray(r[k]) && r[k][1] > 0);
   if (count && r.read_et.date > s.read && r.read_et.date <= today) {
@@ -89,6 +89,8 @@ export function validateSkiCity(city) {
     if (h.status) {
       const s = h.status;
       if (typeof s.open !== "boolean" || !ISO.test(s.read ?? "") || (s.projected && (s.open || !ISO.test(s.projected)))) errors.push(`${h.id}: status`);
+      // A hand-read "closed" is a hill that had opened and is shut for now (Massanutten, Dec 25: "Temporarily closed").
+      if (s.closed !== undefined && (s.closed !== true || s.open || s.projected)) errors.push(`${h.id}: status closed`);
       if (s.alert && (!ISO.test(s.alert.until ?? "") || !s.alert.text || hasPrice(s.alert.text))) errors.push(`${h.id}: status alert`);
       if (hasPrice(s.note) || hasPrice(s.projected_by)) errors.push(`${h.id}: status note holds a price`);
     }
