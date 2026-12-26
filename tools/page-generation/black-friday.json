@@ -172,8 +172,26 @@
       ],
       "source_label": "Royal Caribbean promotion terms",
       "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions",
-      "observed_on": "2026-12-11",
+      "observed_on": "2026-12-26",
       "list_until": "2027-01-04"
+    },
+    {
+      "operator": "Royal Caribbean Dash For Deals, cruises",
+      "deadline": "book Dec 22 to 28, 2026",
+      "kind": "Cruise sale",
+      "text": "Book Dec 22 to 28 for cruises leaving Dec 23 or later. Instant savings per cabin, not per person: $225 Inside or Ocean View, $300 Balcony, $850 Suite on 6+ nights; $125, $200 and $400 on 5 nights or less. The terms say it combines with the free 3rd and 4th fares and the 60% off the 2nd guest (the Dec 8 to Jan 4 sale); confirm when booking. The free 3rd and 4th fares skip sailings Dec 17, 2026 to Jan 4, 2027, spring break and summer. Not with Crown & Anchor member discounts. Taxes, fees and port costs apply to all 4 guests. Eligible ports and ships not listed. No fares shown, so we can't total it.",
+      "lines": [
+        "Book Dec 22 to 28 for cruises leaving Dec 23 or later.",
+        "Instant savings per cabin, not per person: $225 Inside or Ocean View, $300 Balcony, $850 Suite on 6+ nights.",
+        "On 5 nights or less: $125 Inside or Ocean View, $200 Balcony, $400 Suite. Not with Crown & Anchor member discounts.",
+        "The terms say it combines with the free 3rd and 4th fares and the 60% off the 2nd guest (Dec 8 to Jan 4 sale); confirm when booking.",
+        "The free 3rd and 4th fares skip sailings Dec 17, 2026 to Jan 4, 2027, spring break and summer.",
+        "Taxes, fees and port costs apply to all 4 guests. Eligible ports and ships not listed. No fares shown, so we can't total it."
+      ],
+      "source_label": "Royal Caribbean promotion terms",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions",
+      "observed_on": "2026-12-26",
+      "list_until": "2026-12-28"
     },
     {
       "operator": "Royal Caribbean Last Chance sale, cruises",
