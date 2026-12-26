@@ -22696,15 +22696,20 @@
           "watch": "The skating rink is synthetic, not ice. Trains are first come, first served.",
           "sources": [
             {
-              "label": "Edaville home page",
+              "label": "Edaville home page (read Dec 25)",
               "url": "https://www.edaville.com/"
             },
             {
-              "label": "Edaville: plan your visit",
+              "label": "Edaville tickets (read Dec 25)",
+              "url": "https://tickets.edaville.com/wonderland"
+            },
+            {
+              "label": "Edaville: plan your visit (read Dec 15)",
               "url": "https://www.edaville.com/plan-your-visit"
             }
           ],
-          "observed_on": "2026-12-25",
+          "observed_on": "2026-12-15",
+          "price_observed_on": "2026-12-25",
           "table_place": "Carver, south of Boston"
         },
         {
