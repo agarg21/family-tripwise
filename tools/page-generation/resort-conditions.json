@@ -571,7 +571,7 @@
         "tubing": {
           "label": "Windham snow tubing",
           "url": "https://www.windhammountainclub.com/tubing-park/",
-          "read": "2026-12-19"
+          "read": "2026-12-26"
         }
       },
       "status_note": "Windham's snow report showed 0 of 9 lifts and 0 of 54 trails open",
@@ -586,7 +586,7 @@
         "text": "Windham's snow report says Wooly Bear will be open for beginners and F lift will serve advanced terrain only.",
         "when": "Sat, Dec 19, 8 a.m. to 4 p.m.: Wooly Bear for beginners, F lift for advanced only"
       },
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "table_rows": {
         "Tubing": {
           "ages": "Any age; must sit up alone",
@@ -690,6 +690,18 @@
           "source": "tickets"
         },
         {
+          "label": "Snow tubing, Dec 28 to Jan 2 (1-hour session)",
+          "value": "$23 age 17 and under, $27 adults 18+ (opening day not confirmed)",
+          "source": "tubing",
+          "until": "2027-01-02"
+        },
+        {
+          "label": "Snow tubing, Jan 3 (1-hour session)",
+          "value": "$20 age 17 and under, $24 adults 18+",
+          "source": "tubing",
+          "until": "2027-01-03"
+        },
+        {
           "label": "Snow tubing, age 17 and under (1-hour session)",
           "value": "$25 regular dates, $29 peak dates",
           "source": "tubing"
@@ -710,9 +722,9 @@
       "backup": [
         "Snowmaking: Killington started making snow on Oct 17 with 165 snow guns on five trails, two weeks earlier than last year, it said.",
         {
-          "text": "Snow tubing: on Dec 19 Killington set the tubing park to open Mon, Dec 28, conditions permitting; its Dec 26 page lists tubing prices from Dec 28 but no opening date. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift.",
+          "text": "Snow tubing: on Dec 19 Killington set the tubing park to open Mon, Dec 28, conditions permitting; its Dec 26 page lists tubing prices from Dec 28 but gives no opening date. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. The page calls the park lift-served.",
           "until": "2026-12-28",
-          "after": "Snow tubing: the tubing park was set to open Mon, Dec 28, conditions permitting (read Dec 19), so check that it's running. It runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift."
+          "after": "Snow tubing: the tubing park was set to open Mon, Dec 28, conditions permitting (read Dec 19), so check that it is running. It runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. The page calls the park lift-served (read Dec 26)."
         },
         "Weather: lift tickets can be cancelled until 10 a.m. on the day, for a credit voucher."
       ],
@@ -733,7 +745,7 @@
         "tubing": {
           "label": "Killington snow tubing",
           "url": "https://killington.com/snow-tubing",
-          "read": "2026-12-19"
+          "read": "2026-12-26"
         },
         "childcare": {
           "label": "Killington child care",
@@ -765,11 +777,11 @@
         "first-visit",
         "tubing"
       ],
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "table_rows": {
         "Tubing": {
-          "price": "$25 kid, $30 adult ($29 and $34 peak); set to open Dec 28, conditions permitting (read Dec 19)",
-          "until": "2026-12-28"
+          "price": "Dec 28 to Jan 2: kid $23, adult $27; opening day not confirmed. Other dates: kid $25 ($29 peak), adult $30 ($34 peak). Read Dec 26",
+          "until": "2027-01-02"
         }
       }
     },
@@ -1614,7 +1626,7 @@
           "source": "tickets"
         },
         {
-          "label": "Thursday lift ticket (select dates)",
+          "label": "Thursday lift ticket",
           "value": "$89",
           "source": "tickets"
         },
@@ -1707,7 +1719,7 @@
         }
       },
       "status_page": "https://www.winterparkresort.com/the-mountain/mountain-report",
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "bogus-basin": {
       "name": "Bogus Basin",

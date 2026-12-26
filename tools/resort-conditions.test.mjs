@@ -160,7 +160,7 @@ test("Windham: public tickets, under-7 and tubing prices dated, posted opening d
   assert.doesNotMatch(html, /too old to show/);
   // Snow report updated Dec 18, 11:02 p.m.: "We will be opening tomorrow, December 19, 2026" (was tentative until then).
   assert.match(html, /Not open yet\s+Opens Sat, Dec 19, 8 a\.m\. to 4 p\.m\.: Wooly Bear for beginners, F lift for advanced only/);
-  assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Dec 19/);
+  assert.match(html, /Kids&#39; ticket and tubing prices on Windham Mountain's pages, read Dec 26/);
   assert.match(html, /\$45 a ticket/);
   assert.match(html, /\$55 a ticket \(one rider\) for a 2-hour session/);
   assert.match(html, /open to the public/);
@@ -297,8 +297,13 @@ test("Killington: opening day lead, kids 6 and under free, tubing prices dated, 
   assert.match(html, /\$25 regular dates, \$29 peak dates/);
   assert.match(html, /\$30 regular dates, \$34 peak dates/);
   assert.doesNotMatch(html, /our sum|same day \$/, "figures the Dec 19 read no longer shows are gone");
-  assert.match(html, /on Dec 19 Killington set the tubing park to open Mon, Dec 28, conditions permitting; its Dec 26 page lists tubing prices from Dec 28 but no opening date/);
+  assert.match(html, /on Dec 19 Killington set the tubing park to open Mon, Dec 28, conditions permitting; its Dec 26 page lists tubing prices from Dec 28 but gives no opening date/);
+  assert.doesNotMatch(html, /remains closed/, "a site-wide alert, not a tubing fact (integrity P2 12-26)");
+  assert.doesNotMatch(html, /walk back up/, "Dec 26 page: lift-served");
+  assert.match(visible(resortPage("killington", resortData(), "2026-12-26")), /Snow tubing, Dec 28 to Jan 2 \(1-hour session\):\s+\$23 age 17 and under, \$27 adults 18\+/);
   assert.match(visible(resortPage("killington", resortData(), "2026-12-29")), /was set to open Mon, Dec 28, conditions permitting \(read Dec 19\)/);
+  assert.doesNotMatch(visible(resortPage("killington", resortData(), "2027-01-03")), /Dec 28 to Jan 2/, "the holiday-week tubing price leaves after Jan 2");
+  assert.doesNotMatch(visible(resortPage("killington", resortData(), "2027-01-04")), /Snow tubing, Jan 3/);
   assert.match(html, /Ages 4 to 6|ages 4 to 6/);
   assert.doesNotMatch(visible(resortPage("killington", resortData(), "2026-11-19")), /Not open yet/);
   assert.doesNotMatch(visible(resortPage("killington", resortData(), dayPricesHide("killington"))), /\$\d/);
@@ -1112,8 +1117,8 @@ test("a count the resort's page prints shows once its known total is on file; a 
 test("dated table rows, ticket lines and prices leave on their day (persona P2 12-19)", () => {
   const data = resortData();
   const page = (slug, day) => visible(resortPage(slug, data, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} }));
-  assert.match(page("killington", "2026-12-28"), /set to open Dec 28, conditions permitting/);
-  assert.doesNotMatch(page("killington", "2026-12-29"), /set to open Dec 28, conditions permitting/);
+  assert.match(page("killington", "2027-01-02"), /Dec 28 to Jan 2: kid \$23, adult \$27; opening day not confirmed/);
+  assert.doesNotMatch(page("killington", "2027-01-03"), /kid \$23, adult \$27/);
   assert.match(page("deer-valley", "2027-01-02"), /\$470 Dec 26 to Jan 2/);
   assert.doesNotMatch(page("deer-valley", "2027-01-03"), /\$470 Dec 26 to Jan 2/);
   assert.match(page("jay-peak", "2026-12-24"), /\$369 plus tax, if you buy by Dec 24/);
