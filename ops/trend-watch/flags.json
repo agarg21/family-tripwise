@@ -1,6 +1,73 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-0fbc768623",
+      "city": "New York City",
+      "title": "More rain expected in NYC on Sunday and Monday",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/more-rain-expected-in-nyc-on-sunday-and-monday",
+          "published": "2026-12-26T18:09Z"
+        }
+      ],
+      "first_seen": "2026-12-26T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:sunday"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-67febad636",
+      "city": "Orlando",
+      "title": "Volusia County Animal Services urges families to microchip pets received during holidays",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/volusia-county-animal-services-urges-families-microchip-pets-received-during-holidays/LAGBG555MJF3JJ56ZM6IJE2XJQ/",
+          "published": "2026-12-26T18:07Z"
+        }
+      ],
+      "first_seen": "2026-12-26T19:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "family:families",
+          "topic:holidays"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "families",
+        "holidays",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
