@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=10
-run: {id: 2026-12-26T15:05:14Z, started_at: 2026-12-26T15:05:14Z}
-last_public_release: e1e64df9 12-26 G16 ski status re-read Chicago + DC (OnTheSnow Dec 26: Villa Olivia about Dec 31, Grand Geneva closed for now, Whitetail no date; open-hill leads); before: 71ad2cec
+today: 2026-12-26 transactions=11
+run: none
+last_public_release: c80b1cb5 12-26 G16 Chicago NYE table order (11:15 dance party above noon Lincoln Park party); before: e1e64df9
 active: none
 
 ## Holds (what, unblock)
@@ -36,6 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 15Z run (Dec 26 ET) G16 Chicago NYE table, live c80b1cb5: 11:15 a.m. CCM dance party row now above the noon Lincoln Park party (caption "earliest celebration first"); no facts changed; test pins order. Reviews: integrity PASS, persona 4.25, design 4.0. P3: Lincoln Park/Kohl time cells don't show their celebration time. NEXT: resort-facts artifact (cron 15:23Z); SA trend flag t-db7d3419b9 (normal).
 - 12-26 14Z run (Dec 26 ET) G16 ski statuses, live e1e64df9: Villa Olivia and Whitetail were 'expected Dec 26'; OnTheSnow Dec 26: Villa Olivia about Dec 31, Whitetail no date (its hours page: announcement coming), Grand Geneva temp. closed (caveats on 2 picks), all 6 DC hills Dec 26; leads 'Alpine Valley/Bryce, open Dec 26'. Reviews: integrity PASS (c3), persona Chicago 4.0 (c2) DC 4.0 (c3), design 4.0. NEXT: G05 Dec 27 sweep after 06:00 ET Dec 27; resort-facts artifact (cron 15:23Z).
 - 12-26 13Z run (Dec 26 ET) G19 extractor fix a69c73af (tools only, no page change): resort-facts-fetch keeps bare age bands as "label | 6-12" and "label | 6-12 | $89"; never joins two age bands; cap 160->180 lines/page; new test file. Integrity PASS_WITH_P3 (P3s fixed). Lands before the 15:23Z Sat cron. NEXT: resort-facts artifact after 15:23Z; Sat resort-status after 18:30Z.
-- 12-26 12Z run (Dec 26 ET) G16 Edaville re-read (HOLDS), live 71ad2cec: Dec 25 copies, Dec 26/27 not sold out, First-Class tickets left, $38.15 GA unchanged; card keeps Dec 15 for un-re-read facts, per-source read dates. Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.17, design 4.29. NEXT: resort-facts artifact after 15:23Z; Sat resort-status after 18:30Z.
