@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=16
-run: {id: 2026-12-26T23:04Z, started_at: 2026-12-26T23:04Z}
-last_public_release: 25db6fa9 12-26 G16 NYC Dec 26-30 plan: dated NWS lines Sun (dry by day) and Mon (rain all day, flood watch); before: c6eae7cc 
+today: 2026-12-26 transactions=17
+run: none
+last_public_release: ffd9a9f1 12-26 G19 Winter Park tubing sold out through Jan 3 (kids table, plan, backup; switch back Jan 4); before: 25db6fa9
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-26 23Z run (Dec 26 ET) G19 Winter Park tubing: page said "sold out through Jan 3, 2027" (Dec 26 artifact); kids-table row, plan line and backup bullet say so, each switches back Jan 4 (rehearsal +9 clean). kidsTable keeps a topic with a table_rows entry. Integrity PASS (c2), persona 3.92 -> 4.0, design 4.0. ffd9a9f1 live. Trend flags pets/laundromat/Bears dropped (no family-trip job); NYC Times Square NYE deck flag (t-31ae2e38d9) left.
 - 12-26 22Z run (Dec 26 ET) G16 trend flag NYC rain verified on NWS (read Dec 26): NYC Dec 26-30 plan Sunday step "dry by day, rain from about 10 p.m." (hides after Dec 27), Monday 5 p.m. step "rain all day, 1-2 in., gusts 49 mph, flood watch; take the subway" (hides after Dec 28). {url:} tokens now allow query strings. Integrity PASS_WITH_P3, persona 4.17, design 4.14; 25db6fa9 live. Flags left: Orlando pets, SA laundromat, + 1 new (t-04ae8d396c).
-- 12-26 21Z run (Dec 26 ET) G19: Windham, Killington, Winter Park price lists re-read from the Dec 26 artifact; Killington adds Dec 28-Jan 2 tubing $23 kid/$27 adult (Jan 3 $20/$24), opening day not confirmed, park lift-served. Integrity FAIL c1 (P2: 'remains closed' was a site-wide alert) -> PASS_WITH_P3; persona 3.58 -> 3.67; design 4.0. c6eae7cc live. Trend flags (NYC rain, Orlando pets, SA laundromat) left, one per run. LV 'until Jan 1' warnings: rehearsal +2/+4/+6 clean.

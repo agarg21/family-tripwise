@@ -3,6 +3,7 @@ Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subjec
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
 - 2026-12-26 | FORECAST: 6 ended blocks (hidden) leave holiday-cities.json in its next release.
+- 2026-12-27 | Ski unread + ski P3s (moved 12-26 23Z): list in ops/runs/2026-12.md (12-26 23Z); one per run.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2027-01-02 | G19 West: Telluride still "target Dec 11" on Dec 26 (no opening confirmed); Stevens Nordic TBD; Alyeska unread: re-read with the Jan 2 artifact.
 - 2027-01-02 | RC terms: re-read Dec 26 (e2cd81c1: Dash For Deals book Dec 22-28 per cabin, carded to Dec 28; BOGO60 + free 3rd/4th to Jan 4 unchanged; Caribbean Kicker basis unstated). Re-read for the post-Jan 4 offers.
@@ -10,7 +11,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-26 | Holiday city pages unread (christmas-days-parks-2026-12-21.md). Boston: Edaville re-read Dec 26 (71ad2cec), First Night (re-read Dec 25), Snowport + ZooLights $ only from news. DC: ice! no $; rink Fri-Sat times.
 - 2026-12-27 | Orlando lanterns PAUSED (FAQ Dec 21: reopen around the new year, canceled through Dec 27; news line to Jan 3). Re-read FAQ + home Dec 27-28, ~Jan 2 if shut. Reopened: re-read dates/$, drop `paused` + news line, fix NYE 'Off' line.
 - 2026-12-26 | Theme-park Christmas page (theme-parks-christmas-prices-2026-12-21.md; SFGA Dec 24/25 from 2 guides + Disney sell-outs re-read Dec 22): SWO event page re-read Dec 26 (bcb1e475: Kwanzaa to Jan 1, Three Kings Jan 2-4, ice show Jan 4 vs FAQ Jan 5); BGW any-day $69.99 hides after Dec 29; re-read SWO/BGW/Tampa offers from Dec 29. Universal $ leave after Dec 31.
-- 2026-11-28 | Ski unread: Killington day $; Stratton reader denied (11-26, season line kept); Holiday Valley opening page while code shows 0 lifts; Deer Valley ticket $ JS-only; Epic passes none (11-28).
 - 2027-01-04 | Orlando Science Center Cosmic Concerts (WFTV: Sat Jan 16, 6:30, 8, 9:30 p.m.; not under 12): osc.org page still showed fall dates Dec 20; card for teens only once its page says 2027.
 - 2027-02-01 | SA kids: Morgan's closed Nov 2-Feb 26, reopens Feb 27 (park-hours list read Dec 6, live 9d8f1be4; /calendar/ fetch not granted); re-read before reopening. SA teens: Holiday in the Park line drops by Jan 5.
 - 2026-12-20 | Boston: rink $ from guides ($10/$12; frogpond site unreadable). Museum of Illusions $ from 2 undated guides ($67-$109): use its ticket page if readable.
@@ -40,7 +40,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-27 | City ski $ hide 30 days after read (Boston, DC, LV: Jan 13-14; Chicago: Jan 22). Re-price one city per run (model: chicago-ski-lift-prices-2026-12-23.md); DC and LV after the Dec 26 resort-facts artifact, Boston from Dec 28 (Wachusett Polar Kids + rental $ "coming soon" Dec 21).
 - 2027-01-08 | LV ski page (8ac2bb59): By Jan 9: drop the passed Lee Canyon session dates (Jan 9/10). Date-priced stores return no text (no retry).
 - 2027-01-02 | Windham tubing now Dec 30 (read Dec 26), Killington Dec 28 date is Dec 19's (Dec 26 page: prices from Dec 28, no date; "walk back up" line vs "lift-served"): re-read with the Jan 2 artifact. Winter Park Feb 28 book-by not in Dec 26 text (hand line read Dec 13).
-- 2026-12-26 | Ski P3s: Jackson Hole parking $ is last winter's; Jay Peak holiday kid price unread; Mt Bachelor childcare "daily from Dec 4"; Timberline off-peak junior $; Snowbird age band 13-64. Mount Snow parking quote: use "Free Parking" wording.
 - 2026-12-28 | NYC Christmas page: Harry Potter forest prices (feverup.com/m/746151, read Dec 21; page said sale ended Dec 20 but still 20% off) hide after Dec 27: re-read from Dec 28 (docs/research/nyc-hp-forest-reread-2026-12-22.md). Lightscape and lanterns Dec 24/25 not stated; macys.com unreadable.
 - 2027-01-03 | LV itinerary (f7efc1ed): Bellagio garden after its Jan 2 display end; hotel line drops itself by Jan 15; re-read Dec 15 pool line late Feb; Shark Reef price is for a late-Dec date.
 - 2027-01-02 | LV hotels page (4e9e0972): re-read tahitivillage.com pool-lazy-river (main pool due back Jan 1; hotels + stay pages say "ask" from Jan 1). Winter pool wording drops itself Mar 1; re-read Cancun Resort, Excalibur, NYNY, Vdara pool dates late Feb.
