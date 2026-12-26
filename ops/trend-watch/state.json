@@ -41,30 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l63f14418718b": "2026-12-26T20:00Z",
-    "t3b2511ac3965": "2026-12-26T20:00Z",
-    "l3bd89acf2906": "2026-12-26T20:00Z",
-    "t40d2b585268e": "2026-12-26T20:00Z",
-    "le8edee18bf04": "2026-12-26T20:00Z",
-    "te601be42214c": "2026-12-26T20:00Z",
-    "ld73fdb1598fb": "2026-12-26T20:00Z",
-    "t2199d365528d": "2026-12-26T20:00Z",
-    "l3b173de2f03a": "2026-12-26T20:00Z",
-    "te20f70ee0611": "2026-12-26T20:00Z",
-    "l977400083f43": "2026-12-26T20:00Z",
-    "tbcda5e080780": "2026-12-26T20:00Z",
-    "l5f1e9ea12e26": "2026-12-26T21:00Z",
-    "t34f80d78d203": "2026-12-26T21:00Z",
-    "le8ca301ad755": "2026-12-26T21:00Z",
-    "tc6a65aeb721b": "2026-12-26T21:00Z",
-    "l659a56e1c113": "2026-12-26T21:00Z",
-    "t1b74662daacd": "2026-12-26T21:00Z",
-    "ld852bd618117": "2026-12-26T21:00Z",
-    "tc1b99368a685": "2026-12-26T21:00Z",
-    "lfbabbeadd6c7": "2026-12-26T21:00Z",
-    "t43326d09a9fe": "2026-12-26T21:00Z",
-    "la83a6136fd50": "2026-12-26T21:00Z",
-    "t63417f4128dd": "2026-12-26T21:00Z",
     "la78707fdf3fe": "2026-12-26T22:00Z",
     "ta79580c9e980": "2026-12-26T22:00Z",
     "lfc8c7a8f5df1": "2026-12-26T22:00Z",
@@ -724,16 +700,21 @@
     "l888ba78266fa": "2026-12-31T19:00Z",
     "tda54d7d91947": "2026-12-31T19:00Z",
     "l4257f294bf0b": "2026-12-31T19:00Z",
-    "tc7a1129f122f": "2026-12-31T19:00Z"
+    "tc7a1129f122f": "2026-12-31T19:00Z",
+    "l877356caf8c6": "2026-12-31T21:00Z",
+    "tbf2e90791943": "2026-12-31T21:00Z",
+    "lc584e2fa86e3": "2026-12-31T21:00Z",
+    "tabf0d1dfb53b": "2026-12-31T21:00Z"
   },
   "recent": [
+    {"k":"c584e2fa86e3","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/literacy-and-laundry-spinxpress-early-learning-skills-families/","h":"Literacy and laundry: SpinXpress learning spaces give families tools and time to build early learning skills","p":"2026-12-26T20:00Z","fs":"2026-12-26T21:04Z","t":"2026-12-26T20:00Z","s":7,"g":{"fit":["city:San Antonio","family:families"],"novelty":["first","2026","published<24h"],"actionable":["date:december 26"]},"f":"t-ce0c2f1642","pr":"normal"},
+    {"k":"877356caf8c6","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/26/volusia-county-leaders-have-a-few-tips-about-new-gifts-this-holiday-season/","h":"Volusia County leaders have a few tips about new gifts this holiday season","p":"2026-12-26T19:21Z","fs":"2026-12-26T21:04Z","t":"2026-12-26T19:21Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,christmas"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"4d5df0056f48","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/more-rain-expected-in-nyc-on-sunday-and-monday","h":"More rain expected in NYC on Sunday and Monday","p":"2026-12-26T18:09Z","fs":"2026-12-26T19:04Z","t":"2026-12-26T18:09Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:sunday"]},"f":"t-0fbc768623","pr":"normal"},
     {"k":"4257f294bf0b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/volusia-county-animal-services-urges-families-microchip-pets-received-during-holidays/LAGBG555MJF3JJ56ZM6IJE2XJQ/","h":"Volusia County Animal Services urges families to microchip pets received during holidays","p":"2026-12-26T18:07Z","fs":"2026-12-26T19:04Z","t":"2026-12-26T18:07Z","s":7,"g":{"fit":["city:Orlando (local outlet)","family:families","topic:holidays"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-67febad636","pr":"normal"},
     {"k":"cfba94b7705c","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve","h":"Elusive Arctic seabird found in Brooklyn on Christmas Eve","p":"2026-12-26T17:13Z","fs":"2026-12-26T19:04Z","t":"2026-12-26T17:13Z","s":5,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"328a0b5559f7","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/family-friendly-movie-night-markets-free-san-antonio-brooks/","h":"Free, family-friendly movie night and market thrives on the South Side","p":"2026-12-26T15:00Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T15:00Z","s":9,"g":{"fit":["city:San Antonio","family:family friendly"],"novelty":["first","2026","published<24h"],"actionable":["date:december 26","place:greenline park","price:free"]},"e":["greenline park"],"f":"t-db7d3419b9","pr":"normal"},
     {"k":"e2dc8f2f985d","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/high-school-basketball/2026/12/26/michael-obriens-holiday-tournament-notebook-for-dec-26-2026","h":"Michael O'Brien's holiday tournament notebook for Dec. 26, 2026","p":"2026-12-26T14:28Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T14:28Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["2026","published<24h"],"actionable":["date:dec. 26"]}},
     {"k":"5a5971bd5ee4","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/dry-air-settles-into-central-florida-after-chilly-christmas-period/ONQ3YOIAPNDYTON3VALFH4K7LQ/","h":"Dry air settles into Central Florida after a chilly Christmas period","p":"2026-12-26T13:11Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T13:11Z","s":4,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"007814f75836","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/traffic/busy-post-christmas-travel-weekend-expected-on-chicagoland-roadways/","h":"Busy post-Christmas travel weekend expected on Chicagoland roadways","p":"2026-12-26T12:47Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T12:47Z","s":5,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":["date:dec. 23"]}},
-    {"k":"690de24c31e2","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/photography/2026/12/26/how-we-photographed-the-best-dressed-seniors-chicago-housing-authority-gala","h":"How we photographed the best dressed seniors at one of Chicago's most lit holiday parties","p":"2026-12-26T12:00Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T12:00Z","s":4,"g":{"fit":["city:Chicago","topic:holiday"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"007814f75836","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/traffic/busy-post-christmas-travel-weekend-expected-on-chicagoland-roadways/","h":"Busy post-Christmas travel weekend expected on Chicagoland roadways","p":"2026-12-26T12:47Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T12:47Z","s":5,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":["date:dec. 23"]}}
   ]
 }
