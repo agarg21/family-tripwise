@@ -57,8 +57,8 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-10 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): no end date; re-read offer + ticket-price pages by Jan 14, then extend past Jan 15 or let it drop (the Black Friday page then needs A5). P3s: under-3 rule, link as a button, $654 line in the post.
 - 2026-12-30 | Boston Dec 26-30: Disney On Ice $ leaves the page after Dec 29 (check it did). Greenway wheel hours read Dec 26 (29ca2d63).
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
-- 2027-01-01 | DC ski (99ba3d22, dc-ski-status-2026-12-26.md): hand statuses (read Dec 25) vanish Jan 2: re-read OnTheSnow + Bryce/Massanutten; Whitetail due Dec 26, Wisp Dec 28.
-- 2026-12-28 | Chicago ski page (f03b9d12): hand reads leave Dec 27-28; re-read the 5 hills' reports (Villa Olivia opened?).
+- 2026-12-28 | DC ski (e1e64df9, chicago-dc-ski-status-2026-12-26.md): all 6 hand statuses OnTheSnow Dec 26 (vanish Jan 3; lead 'Bryce, open Dec 26' to Dec 28): re-read open-resorts; Wisp due Dec 28, Whitetail no date.
+- 2026-12-28 | Chicago ski page (e1e64df9): OnTheSnow Dec 26 statuses (Grand Geneva temp. closed, caveats on 2 picks to Jan 1; Villa Olivia about Dec 31); lead 'open Dec 26' ends Dec 27. Re-read hills' own reports (Grand Geneva reopened?).
 - 2026-12-28 | NYC tubing page (eb7f5e46, docs/research/nyc-tubing-christmas-week-2026-12-21.md): hand statuses leave Dec 29; re-read 8 parks Dec 28 (Blue, Camelback, Campgaw open?), Mount Peter shop past Jan 3.
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
