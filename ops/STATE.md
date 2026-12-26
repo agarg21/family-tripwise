@@ -2,12 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=0
-run: {id: 2026-12-26T05:04:02Z, started_at: 2026-12-26T05:04:02Z}
+today: 2026-12-26 transactions=1
+run: none
 last_public_release: e7229740 12-26 Orlando NYE: Magic Kingdom Dec 31 sell-out dated "News sites said Dec 3" (was present tense); before: 6d69a432
 active: none
 
 ## Holds (what, unblock)
+- GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s left: section names only pattern-checked; no --validate-existing step; privacy summary "(not in the EU or UK)" omits IS/LI/NO/CH.
 - D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release and `git diff <last> <sha> -- site/` is non-empty (owner-session releases skip STATE), record it in the claim commit. An ops-only deploy (no site/ diff) is not a public release.
@@ -35,6 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 05Z run (Dec 26 ET) G21 step 4 done (7e87f436): tools/ga-snapshot.mjs + ga-snapshot.yml (written fresh; cam repo out of scope); dispatched run 51901373519 wrote ops/ga-snapshots/2026-12-26.md (Dec 25: 29 sessions, Direct 12, social 9). Integrity PASS_WITH_P3 (cycle 2; P2 minute grouping fixed). trend-watch added 2 flags (f1fe4472). NEXT: G16 trend flags; G05 Dec 26 after 06:00 ET.
 - 12-26 04Z run (Dec 25 ET) G16 Orlando NYE Magic Kingdom line (live e7229740): Dec 31 sell-out now dated to the Dec 3 news reports on the Orlando page (3 lines) and the theme-park page's Dec 26-31 line; web search found no re-release. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-26 03Z run (Dec 25 ET) G16 Orlando NYE wording (live 6d69a432): EPCOT row drops the 19-day-old "tickets still on sale Dec 7" for "check that Dec 31 tickets are still on sale"; Disney bullet names whose tickets sold out. Boston NYE reorder (P3 from 02Z) rejected by integrity: library times are start times, all three noon rows tie, old order kept. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
-- 12-26 02Z run (Dec 25 ET) G16 Orlando NYE table order (live 5adc458d): EPCOT row moved below Boxi/LEGOLAND 7 p.m. and leads with its 11:54 p.m. fireworks; Old Town note "Old Town rides extra" (integrity cycle-1 P2 caught an unsourced "Fun Spot rides extra"). NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
