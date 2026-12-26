@@ -33,28 +33,28 @@
    "text": "Youth tickets are ages 6 to 12.",
    "quote": "Youth: Ages 6-12",
    "url": "https://www.wintergreenresort.com/lift-tickets/",
-   "observed_on": "2026-12-19"
+   "observed_on": "2026-12-26"
   },
   {
    "field": "kids_ski_free",
    "text": "Children 5 and under ski free with a ticketed adult, one child per ticketed adult.",
    "quote": "Children: 5 & Under Ski FREE when accompanied by a ticketed adult.One child per ticketed adult.",
    "url": "https://www.wintergreenresort.com/lift-tickets/",
-   "observed_on": "2026-12-19"
+   "observed_on": "2026-12-26"
   },
   {
    "field": "lesson_ages",
    "text": "Group lessons require participants to be at least 8 years old.",
    "quote": "The minimum age for participants is 8 years old, and we will group each lesson by age.",
    "url": "https://www.wintergreenresort.com/lessons/",
-   "observed_on": "2026-12-19"
+   "observed_on": "2026-12-26"
   },
   {
    "field": "lesson_ages",
    "text": "Early Bird private lessons require children to be at least 6 years old.",
    "quote": "Requirements: Children must be at least 6 years old.",
    "url": "https://www.wintergreenresort.com/lessons/",
-   "observed_on": "2026-12-19"
+   "observed_on": "2026-12-26"
   },
   {
    "field": "season_pass",
@@ -89,7 +89,7 @@
    "text": "Wintergreen has a Learning Area for beginners, visible on its mountain cam.",
    "quote": "You can watch skiers swoosh down Dobie trail and beginners at the Learning Area during the winter.",
    "url": "https://www.wintergreenresort.com/mountain-report-cams/",
-   "observed_on": "2026-12-19"
+   "observed_on": "2026-12-26"
   }
  ],
  "publish": true,

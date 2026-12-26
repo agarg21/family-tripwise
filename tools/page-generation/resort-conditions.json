@@ -529,9 +529,9 @@
       ],
       "backup": [
         {
-          "text": "Snow tubing: Windham's tubing park is now set to open Dec 26, tentatively, a week later than planned (read Dec 19). It runs Saturdays, Sundays and holiday periods, in 2-hour sessions. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
-          "until": "2026-12-26",
-          "after": "Snow tubing: Windham's tubing park was set to open Dec 26, tentatively (read Dec 19), so check that it's running. It runs Saturdays, Sundays and holiday periods, in 2-hour sessions. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
+          "text": "Snow tubing: Windham's tubing park is now set to open Dec 30, tentatively, after two delays (read Dec 26). It runs Saturdays, Sundays and holiday periods, in 2-hour sessions. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather.",
+          "until": "2026-12-30",
+          "after": "Snow tubing: Windham's tubing park was set to open Dec 30, tentatively (read Dec 26), so check that it's running. It runs Saturdays, Sundays and holiday periods, in 2-hour sessions. There's no age or height limit, but each rider must sit up alone in their own tube. Book ahead; it depends on the weather."
         }
       ],
       "backup_sources": [
@@ -590,8 +590,8 @@
       "table_rows": {
         "Tubing": {
           "ages": "Any age; must sit up alone",
-          "price": "$55 for 2 hours; tentatively opens Dec 26",
-          "until": "2026-12-26"
+          "price": "$55 for 2 hours; tentatively opens Dec 30",
+          "until": "2026-12-30"
         }
       }
     },
@@ -710,7 +710,7 @@
       "backup": [
         "Snowmaking: Killington started making snow on Oct 17 with 165 snow guns on five trails, two weeks earlier than last year, it said.",
         {
-          "text": "Snow tubing: the tubing park is now set to open Mon, Dec 28, conditions permitting; a lack of natural snow pushed it back. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift.",
+          "text": "Snow tubing: on Dec 19 Killington set the tubing park to open Mon, Dec 28, conditions permitting; its Dec 26 page lists tubing prices from Dec 28 but no opening date. After that it runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift.",
           "until": "2026-12-28",
           "after": "Snow tubing: the tubing park was set to open Mon, Dec 28, conditions permitting (read Dec 19), so check that it's running. It runs Fridays to Sundays plus some holiday dates. Book ahead: each 1-hour session has limited tickets. Riders may have to walk back up until there's enough snow for the tubing lift."
         },
@@ -768,7 +768,7 @@
       "prices_read": "2026-12-19",
       "table_rows": {
         "Tubing": {
-          "price": "$25 kid, $30 adult ($29 and $34 peak); set to open Dec 28, conditions permitting",
+          "price": "$25 kid, $30 adult ($29 and $34 peak); set to open Dec 28, conditions permitting (read Dec 19)",
           "until": "2026-12-28"
         }
       }
