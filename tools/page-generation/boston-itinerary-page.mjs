@@ -1,6 +1,6 @@
 // Boston itinerary with kids (Q15b). Every venue fact below was read on the official page
 // named in `source` on that venue's `checkedOn` (or the extra source's own date); see
-// docs/research/boston-itinerary-facts-2026-12-05.md (earlier reads: -2026-11-21, -2026-11-07, -2026-11-09 MoS FAQ, -2026-10-27 first read).
+// docs/research/boston-itinerary-facts-2026-12-05.md; Aquarium ticket prices: docs/research/boston-aquarium-prices-2026-12-25.md (earlier reads: -2026-11-21, -2026-11-07, -2026-11-09 MoS FAQ, -2026-10-27 first read).
 // Rest blocks and day shapes are Family Tripwise planning estimates, not route or timing claims.
 import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
@@ -50,13 +50,15 @@ export const bostonVenues = [
     source: "https://www.neaq.org/visit/",
     checkedOn: "2026-12-17",
     extraSource: ["https://www.neaq.org/visit/frequently-asked-questions/", "Aquarium FAQs", "2026-12-05"],
+    priceSource: ["https://www.neaq.org/visit/tickets/", "Ticket prices", "2026-12-25"],
     hours: "Weekdays 9 a.m.–5 p.m.; Saturday and Sunday 9 a.m.–6 p.m. Holidays and school breaks can differ, so check hours for your trip. Last entry is 1 hour 20 minutes before closing.",
-    entry: "Timed tickets; buy ahead to guarantee entry, as weekends and holidays often sell out. Prices are not shown on its visit pages; check its ticket site for your date.",
+    entry: "Adult $39.95, child 3–11 $30.95, senior 60+ $37.95, 2 and under free; a film adds $5 each. Its ticket page lists no fees and no different prices by date. Timed tickets: buy ahead, as weekends and holidays often sell out.",
     rules: [
       "You may leave and come back in; you may be asked to show your ticket. The FAQ states no time limit.",
       "Strollers are allowed but the Aquarium strongly recommends leaving them at home or in the car; it has none to borrow or rent and no place to check them. Lockers $5 small, $7 large.",
       "Bring your own food to the blue picnic tables outside; no eating in the exhibit areas.",
-      "Tickets are non-refundable."
+      "Tickets are non-refundable.",
+      "New England residents: $5 off, its ticket page says (not on summer weekends and holidays)."
     ]
   },
   {
@@ -132,7 +134,7 @@ const swaps = [
 ];
 
 export function bostonVenueCard(venue) {
-  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...(venue.extraSource ? [venue.extraSource] : [])];
+  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean)];
   const sameDate = sources.every(([, , on]) => on === bostonItineraryCheckedOn);
   const label = sameDate
     ? `Official fact, checked ${checkedLabel}: ${sources.map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(" · ")}`
@@ -169,7 +171,7 @@ function bostonItineraryPageBody() {
       <section id="boston-itinerary-answer" class="container answer-box" aria-label="Short answer">
         <p><strong>The plan:</strong> Day 1 Museum of Science, Day 2 Children's Museum (or the Aquarium on a Tuesday), Day 3 USS Constitution.</p>
         <p><strong>Main catch:</strong> the Children's Museum is closed Tuesdays and the ship opens Wednesday–Sunday only; leave strollers behind for the ship and, the Aquarium advises, its exhibits.</p>
-        <p><strong>Cost estimate, 2 adults and kids 4 and 8:</strong> ≈ $218 for two museums: Museum of Science $122 ($33 adult / $28 age 3–11) and Children's Museum $96 ($24 each from age 1). The ship is free; its museum suggests $15 a person. Aquarium prices: check its ticket site.</p>
+        <p><strong>Cost estimate, 2 adults and kids 4 and 8:</strong> ≈ $218 for two museums: Museum of Science $122 and Children's Museum $96. Swap in the Aquarium (≈ $142) for the Children's Museum: ≈ $264. Tickets only; the ship is free.</p>
       </section>
 ${heroPhotoSection("boston-museum-of-science-t-rex")}
 ${renderBostonHolidayHours()}      <section class="container page-section">
@@ -203,7 +205,7 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
         </div>
       </section>
       <section class="container trust-panel" aria-label="Review status">
-        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17.</p>
+        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17; Aquarium prices: December 25.</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
       </section>
       <section class="container page-section" id="boston-transit">
@@ -243,7 +245,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function bostonItineraryMaintenance(today) {
-  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...(venue.extraSource ? [[venue.extraSource[0], venue.extraSource[2]]] : [])]), [bostonTransit.source, bostonItineraryCheckedOn]];
+  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn]];
   return {
     page_url: `https://familytripwise.com/${bostonItineraryPath}`,
     model_path: "tools/page-generation/boston-itinerary-page.mjs",
@@ -251,7 +253,7 @@ export function bostonItineraryMaintenance(today) {
     automatic_fact_renewal: false,
     evidence_state: today < "2026-10-27" ? "not-yet-observed-at-report-date" : "dated-records-available",
     official: official.map(([url, on]) => ({ url, checked_on: on, freshness: ageState(on, 14, today) })),
-    limitation: "Dated official hours, ticket and transit rules; day shapes and rest blocks are planning estimates, not tested routes, queues or firsthand experience. Aquarium prices and MBTA adult fares were not observed."
+    limitation: "Dated official hours, ticket and transit rules; day shapes and rest blocks are planning estimates, not tested routes, queues or firsthand experience. MBTA adult fares were not observed."
   };
 }
 
