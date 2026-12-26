@@ -7,7 +7,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
 - 2027-01-02 | RC terms: re-read Dec 26 (e2cd81c1: Dash For Deals book Dec 22-28 per cabin, carded to Dec 28; BOGO60 + free 3rd/4th to Jan 4 unchanged; Caribbean Kicker basis unstated). Re-read for the post-Jan 4 offers.
 - 2026-12-23 | Springs Preserve (LV) deal check: read no /events/ page (robots.txt); build only if the tickets page states the offer.
-- 2026-12-26 | Six Flags daily-tickets pages: find by search or leave the dated prices (WebFetch asks permission).
 - 2026-12-26 | Holiday city pages unread (christmas-days-parks-2026-12-21.md). Boston: Edaville re-read Dec 26 (71ad2cec), First Night (re-read Dec 25), Snowport + ZooLights $ only from news. DC: ice! no $; rink Fri-Sat times.
 - 2026-12-27 | Orlando lanterns PAUSED (FAQ Dec 21: reopen around the new year, canceled through Dec 27; news line to Jan 3). Re-read FAQ + home Dec 27-28, ~Jan 2 if shut. Reopened: re-read dates/$, drop `paused` + news line, fix NYE 'Off' line.
 - 2026-12-26 | Theme-park Christmas page (theme-parks-christmas-prices-2026-12-21.md; SFGA Dec 24/25 from 2 guides + Disney sell-outs re-read Dec 22): SWO event page re-read Dec 26 (bcb1e475: Kwanzaa to Jan 1, Three Kings Jan 2-4, ice show Jan 4 vs FAQ Jan 5); BGW any-day $69.99 hides after Dec 29; re-read SWO/BGW/Tampa offers from Dec 29. Universal $ leave after Dec 31.
@@ -30,15 +29,13 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-27 | Orlando NYE (feb4e685): re-check Magic Kingdom Dec 30 and EPCOT Dec 31 one-day sell-outs (news sites; EPCOT 'on sale Dec 7').
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
 - 2026-12-28 | Universal Epic passes (live ac589198; research universal-epic-pass-*-2026-12-2[12].md; WESH Dec 22 agrees): re-read Universal's pass page + FAQ for its own sale notice, Bronze and VB prices; /this-week/ card drops after Jan 3; Orlando #park-day block has no expiry ('begin January 4' stale after it).
-- 2026-12-21 | Fun Card re-lists (SD 65a5f33f, SA pass, BGW): re-read only if a sale is likely.
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
 - 2026-12-18 | Club Med (q/G09w-clubmed, persona 3.4): release if O56 yes, rebuild from deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page: Jan 4); moot after Jan 5.
-- 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm read Dec 20: still no day price, so no post ($69 kept dated Dec 5).
+- 2026-12-28 | Six Flags Gold-at-Silver (GAd, FT, GAm) book by Dec 27: check the 3 deal pages and the Black Friday page show it ended, then delete. Daily $ stay dated (FT $35 Dec 11, GAm $69 Dec 5); no post.
 - 2027-01-02 | NYC Grand Central Holiday Train Show (/this-week/ item, read Dec 6): expires Jan 3; re-read from Jan 2, extend toward Feb 21 if listed.
 - 2027-01-04 | Beaches: Gift the Caribbean sale unchanged Dec 24 (no book-by/window/family rate); read /winter-splash-registration/ ("up to $1,400 credit", title only) as the next sale; card needs a rate for 4.
 - 2026-12-30 | Orlando kids: Leu 'Free on Jan 4' (table) and 'Next listed free day: January 4' (details) are hand-typed: re-read leugardens.org Admission-Hours and set the next one before Jan 4.
 - 2027-01-01 | Busch Gardens Tampa Fun Card: Dec 25 re-read unchanged ($104.99, banner file still 'endsdic25'), so it drops after Dec 25. Re-read Fun Card page from Jan 1, offers page from Dec 29: relist only on a new posted sale/end date; update `ages_short` by hand. Free 2027 FL Preschool Card 'coming soon': look from Jan 4.
-- 2026-12-28 | Home hero: swap the Black Friday link once the BF page lists no open offer (3 Six Flags passes end Dec 27).
 - 2026-12-28 | NYC ski page (59ca73ca, boston-nyc-ski-status-2026-12-26.md): re-read Big SNOW by Dec 28 (Dec 21 read hides Dec 29; lead names it to Jan 1); Camelback closed for now, Mount Peter + Mountain Creek about Dec 31, Thunder Ridge no date (OnTheSnow skireport). Prices hide Jan 14.
 - 2026-12-27 | City ski $ hide 30 days after read (Boston, DC, LV: Jan 13-14; Chicago: Jan 22). Re-price one city per run (model: chicago-ski-lift-prices-2026-12-23.md); DC and LV after the Dec 26 resort-facts artifact, Boston from Dec 28 (Wachusett Polar Kids + rental $ "coming soon" Dec 21).
 - 2027-01-08 | LV ski page (8ac2bb59): By Jan 9: drop the passed Lee Canyon session dates (Jan 9/10). Date-priced stores return no text (no retry).
@@ -54,7 +51,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | NCL: "50% off" + up-to-$1,000 credit card (Dec 22-27, b3365e4e) drops after Dec 27 by itself; terms read Dec 24: next read from Dec 31, only on a watcher flag; card stays unpriced without a fare for 4.
 - 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-30 | DC itinerary Dec 31 Metro: may add 'free from 8 p.m.' (Metro, Dec 20).
-- 2027-01-10 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): no end date; re-read offer + ticket-price pages by Jan 14, then extend past Jan 15 or let it drop (the Black Friday page then needs A5). P3s: under-3 rule, link as a button, $654 line in the post.
+- 2027-01-10 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): no end date; re-read offer + ticket-price pages by Jan 14, then extend past Jan 15 or let it drop (the Black Friday page then needs A5; home has no BF link since 12-26). P3s: under-3 rule, link as a button, $654 line in the post.
 - 2026-12-30 | Boston Dec 26-30: Disney On Ice $ leaves the page after Dec 29 (check it did). Greenway wheel hours read Dec 26 (29ca2d63).
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2026-12-28 | DC ski (e1e64df9, chicago-dc-ski-status-2026-12-26.md): all 6 hand statuses OnTheSnow Dec 26 (vanish Jan 3; lead 'Bryce, open Dec 26' to Dec 28): re-read open-resorts; Wisp due Dec 28, Whitetail no date.
