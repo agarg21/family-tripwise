@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=15
-run: none
+run: {id: 2026-12-26T22:04:07Z, started_at: 2026-12-26T22:04:07Z}
 last_public_release: c6eae7cc 12-26 G19 Windham/Killington/Winter Park price lists re-read Dec 26 (Killington holiday-week tubing $23/$27 Dec 28-Jan 2); before: 44ed5633
 active: none
 
