@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=4
-run: none
+run: {id: 2026-12-26T09:04Z, started_at: 2026-12-26T09:04Z}
 last_public_release: bcb1e475 12-26 G16 SeaWorld Orlando Christmas re-read (Kwanzaa nightly Dec 26-Jan 1, Three Kings from Jan 2, ice-show date conflict dated; Orlando price line Dec 22) on theme-park + Orlando Christmas pages; before: 59ca73ca
 active: none
 
