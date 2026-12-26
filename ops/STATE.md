@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=4
-run: {id: 2026-12-26T09:04Z, started_at: 2026-12-26T09:04Z}
-last_public_release: bcb1e475 12-26 G16 SeaWorld Orlando Christmas re-read (Kwanzaa nightly Dec 26-Jan 1, Three Kings from Jan 2, ice-show date conflict dated; Orlando price line Dec 22) on theme-park + Orlando Christmas pages; before: 59ca73ca
+today: 2026-12-26 transactions=5
+run: none
+last_public_release: e2cd81c1 12-26 G16 Royal Caribbean terms re-read: Dash For Deals (book Dec 22-28, per cabin) card on the Black Friday page, RC card checked Dec 26; before: bcb1e475
 active: none
 
 ## Holds (what, unblock)
@@ -36,6 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 09Z run (Dec 26 ET) G16 RC terms re-read (HOLDS), live e2cd81c1: new unpriced Dash For Deals card (per cabin, to Dec 28), RC card dated Dec 26. Reviews: integrity PASS_WITH_P3, persona 4.27, design 4.14. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
 - 12-26 08Z run (Dec 26 ET) G16 SeaWorld Orlando Christmas event page re-read (HOLDS), live bcb1e475 on 2 pages. Reviews: integrity PASS_WITH_P3 (P3 price_observed_on fixed), persona 4.0, design 4.0. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
 - 12-26 07Z run (Dec 26 ET) G19 Boston+NYC ski open-or-closed re-read, live 59ca73ca. Claim commit also carried the daily this-week refresh. Reviews: integrity PASS_WITH_P3 (cycle 3), persona 4.0 both pages (cycle 3), design 4.0. NEXT: HOLDS due re-reads; G05 sweep after 06:00 ET.
-- 12-26 06Z run (Dec 26 ET) G19 DC ski statuses (live 99ba3d22): HOLDS re-read; OnTheSnow Dec 25: Bryce open 4/12, Massanutten temporarily closed, Whitetail due Dec 26, Wisp Dec 28, Liberty Jan 1; hand status can say closed; DC label "Closed for now". Reviews: integrity PASS_WITH_P3, persona 3.75 (clarity 4x3), design 4.0. Trend flags dropped: SA hit-and-run (crime), SA fireworks sales (no trip action; NYE fireworks already on page). NEXT: G05 Dec 26 after 06:00 ET.

@@ -2,10 +2,10 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-26 | FORECAST: all 6 blocks ended (Dec 24/25) and no longer show; delete them from holiday-cities.json in the next holiday-cities release.
+- 2026-12-26 | FORECAST: 6 ended blocks (hidden) leave holiday-cities.json in its next release.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
-- 2026-12-26 | RC terms: re-read from Dec 26 (last Dec 19: 60% off 2nd guest + free 3rd/4th still to Jan 4; Dash For Deals Dec 17-21 not listed: no fares, per-cabin basis unread).
+- 2027-01-02 | RC terms: re-read Dec 26 (e2cd81c1: Dash For Deals book Dec 22-28 per cabin, carded to Dec 28; BOGO60 + free 3rd/4th to Jan 4 unchanged; Caribbean Kicker basis unstated). Re-read for the post-Jan 4 offers.
 - 2026-12-23 | Springs Preserve (LV) deal check: read no /events/ page (robots.txt); build only if the tickets page states the offer.
 - 2026-12-26 | Six Flags daily-tickets pages: find by search or leave the dated prices (WebFetch asks permission).
 - 2026-12-26 | Holiday city pages unread (christmas-days-parks-2026-12-21.md). Boston: Edaville Dec 26/27 sell-outs, First Night (re-read Dec 25), Snowport + ZooLights $ only from news. DC: ice! no $; rink Fri-Sat times.
@@ -30,7 +30,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-27 | Orlando NYE (feb4e685): re-check Magic Kingdom Dec 30 and EPCOT Dec 31 one-day sell-outs (news sites; EPCOT 'on sale Dec 7').
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
 - 2026-12-28 | Universal Epic passes (live ac589198; research universal-epic-pass-*-2026-12-2[12].md; WESH Dec 22 agrees): re-read Universal's pass page + FAQ for its own sale notice, Bronze and VB prices; /this-week/ card drops after Jan 3; Orlando #park-day block has no expiry ('begin January 4' stale after it).
-- 2026-12-21 | SeaWorld SD Fun Card (65a5f33f) drops after Dec 25; re-read only if a sale is likely. SA pass (Nov 29), BGW Fun Card (Nov 20): same re-list pattern.
+- 2026-12-21 | Fun Card re-lists (SD 65a5f33f, SA pass, BGW): re-read only if a sale is likely.
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
 - 2026-12-18 | Club Med (q/G09w-clubmed, persona 3.4): release if O56 yes, rebuild from deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page: Jan 4); moot after Jan 5.
 - 2026-12-19 | Six Flags Gold-at-Silver: all 3 (GAd, FT, GAm) book by Dec 27. Daily pages: FT $35 read Dec 11 (from Dec 18), GAm read Dec 20: still no day price, so no post ($69 kept dated Dec 5).
