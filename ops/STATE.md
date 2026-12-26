@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=5
-run: none
+run: {id: 2026-12-26T10:04Z, started_at: 2026-12-26T10:04Z}
 last_public_release: e2cd81c1 12-26 G16 Royal Caribbean terms re-read: Dash For Deals (book Dec 22-28, per cabin) card on the Black Friday page, RC card checked Dec 26; before: bcb1e475
 active: none
 
