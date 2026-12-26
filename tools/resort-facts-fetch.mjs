@@ -47,18 +47,30 @@ export function pickLinks(links, max = 9) {
 }
 // A bare price line ("$89") is useless without its label on the line above ("Adult (13-64)"), so such pairs are
 // also kept as "label | price" (" | " marks the page's line break; owner D64: family-of-4 ticket totals).
+// Bare age bands ("6-12", "5+", "0-4") are too short or too plain to pass FACT_LINE, which hid ages that pages
+// put on their own line (Winter Park, Dec 2026); they are kept with the label above ("Child | 6-12"), and a
+// price under a short label keeps the line above that too ("Child | 6-12 | $89"). " | " only means "the next line
+// on the page": in grid layouts a pair can join the wrong label ("Teen | 6-12"), so read what an age or price
+// belongs to on the page itself before quoting it. Two age bands in a row are never joined.
+const PRICE = /\$\s?\d/;
+export const AGE_BAND = /^(ages?\s*)?(\d{1,2}\s?(-|–|—|to)\s?\d{1,2}\+?|\d{1,2}\s?\+|(under|up to)\s\d{1,2})(\s?(yrs?|years?))?$/i;
 export function factLines(text) {
   const seen = new Set();
   const all = text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const label = (l) => l && l.length <= 80 && !PRICE.test(l);
   const out = [];
   all.forEach((l, i) => {
     if (l.length >= 4 && l.length <= 400 && FACT_LINE.test(l)) out.push(l);
-    if (/\$\s?\d/.test(l) && l.length <= 40 && i > 0) {
+    if (AGE_BAND.test(l) && i > 0 && label(all[i - 1]) && !AGE_BAND.test(all[i - 1])) out.push(`${all[i - 1]} | ${l}`);
+    if (PRICE.test(l) && l.length <= 40 && i > 0) {
       const prev = all[i - 1];
-      if (prev.length <= 80 && !/\$\s?\d/.test(prev)) out.push(`${prev} | ${l}`);
+      if (label(prev)) {
+        out.push(`${prev} | ${l}`);
+        if (prev.length <= 12 && i > 1 && label(all[i - 2]) && !AGE_BAND.test(all[i - 2])) out.push(`${all[i - 2]} | ${prev} | ${l}`);
+      }
     }
   });
-  return out.filter((l) => !seen.has(l) && seen.add(l)).slice(0, 160);
+  return out.filter((l) => !seen.has(l) && seen.add(l)).slice(0, 180);
 }
 
 async function readResort(r, ctx, log) {
