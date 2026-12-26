@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=11
-run: {id: 2026-12-26T17:04:03Z, started_at: 2026-12-26T17:04:03Z}
+today: 2026-12-26 transactions=12
+run: none
 last_public_release: c80b1cb5 12-26 G16 Chicago NYE table order (11:15 dance party above noon Lincoln Park party); before: e1e64df9
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-26 17Z run (Dec 26 ET) G16 trend flag t-db7d3419b9 dropped: SA Brooks movie night market ended Dec 11 for the season, resumes about March; no page change. resort-facts cron not yet run at 17:10Z. NEXT: resort-facts artifact when it lands; resort-status dispatch after 18:30Z if no read today.
 - 12-26 16Z run (Dec 26 ET) Muse 12-26 answered (reviews/responses/2026-12-26-response.md), no site change: HOLDS 88.9% (3 lines gone: home has no BF link), STATE trimmed (Last run keeps 2); Dec 27 rollover rehearsed clean; new owner ask A8 (Sunset Walk Dec 22 posts reply, by Dec 30). NEXT: resort-facts artifact (cron 15:23Z); SA trend flag t-db7d3419b9.
-- 12-26 15Z run (Dec 26 ET) G16 Chicago NYE table, live c80b1cb5: 11:15 a.m. CCM dance party row now above the noon Lincoln Park party (caption "earliest celebration first"); no facts changed; test pins order. Reviews: integrity PASS, persona 4.25, design 4.0. P3: Lincoln Park/Kohl time cells don't show their celebration time. NEXT: resort-facts artifact (cron 15:23Z); SA trend flag t-db7d3419b9 (normal).
