@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=12
-run: {id: 2026-12-26T19:04:13Z, started_at: 2026-12-26T19:04:13Z}
-last_public_release: c80b1cb5 12-26 G16 Chicago NYE table order (11:15 dance party above noon Lincoln Park party); before: e1e64df9
+today: 2026-12-26 transactions=13
+run: none
+last_public_release: 968270fd 12-26 deploy red fixed (NYC ski test replayed Dec 25 with the Dec 26 Hunter read; test-only, deploy dispatched, live); before: c80b1cb5
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-26 19Z run (Dec 26 ET) live defect: deploy 18:44Z red (ski-pages test rendered Dec 25 with today's Hunter read, 2 of 12 lifts open, so Hunter fell back to its Dec 20 hand read). Test now checks the Dec 26 render; integrity PASS_WITH_P3; 968270fd deployed, NYC ski page live with Hunter open Dec 26. Resort-status already read today (18:41Z). NEXT: resort-facts artifact; G05 sweep Dec 27 after 06:00 ET.
 - 12-26 18Z run (Dec 26 ET) Boston Children's Museum Dec 31/Jan 1 hours re-read: still no 2026 holiday hours (visit list is 2024's; web store client_error); no page change, HOLDS line to Dec 30. Nothing else actionable (no flags; resort-facts cron not run by 18:05Z; picks row waits for A7). NEXT: resort-status dispatch (first run 18:30-20:29Z if no read today); resort-facts artifact.
-- 12-26 17Z run (Dec 26 ET) G16 trend flag t-db7d3419b9 dropped: SA Brooks movie night market ended Dec 11 for the season, resumes about March; no page change. resort-facts cron not yet run at 17:10Z. NEXT: resort-facts artifact when it lands; resort-status dispatch after 18:30Z if no read today.
