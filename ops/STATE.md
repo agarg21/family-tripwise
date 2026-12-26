@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-25 transactions=12
-run: none
+run: {id: 2026-12-26T04:04Z, started_at: 2026-12-26T04:04Z}
 last_public_release: 6d69a432 12-26 Orlando NYE: EPCOT note "check that Dec 31 tickets are still on sale"; Disney bullet "when its one-day tickets are sold out"; before: 5adc458d
 active: none
 
