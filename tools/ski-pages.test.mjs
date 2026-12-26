@@ -246,7 +246,7 @@ test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christ
   // A hand-read "closed" (Massanutten, OnTheSnow Dec 25: temporarily closed) says Closed, never "not open yet".
   const mass = hillStatus(hill("massanutten"), "2026-12-26", {});
   assert.ok(!mass.open && mass.closed);
-  assert.match(flat("2026-12-26"), /Closed, checked Dec 25: Massanutten and Wintergreen/);
+  assert.match(flat("2026-12-26"), /Closed for now, checked Dec 25: Massanutten and Wintergreen/);
   assert.match(flat("2026-12-26"), /Whitetail \(was expected about Dec 26\)/);
   // A newer code read replaces it, both ways; an older or uncounted one does not.
   const read = (date, lifts) => ({ liberty: { read_et: { date }, ...(lifts ? { lifts } : {}) } });

@@ -2034,6 +2034,7 @@
       "place": "Washington, DC",
       "short": "DC",
       "party": "2 adults + 2 kids, ages 5 and 8",
+      "closed_label": "Closed for now",
       "observed_on": "2026-12-14",
       "hero_slug": "whitetail-base-area-2026",
       "hero_alt": "Skiers and snowboarders at the base of Whitetail Resort, with chairlifts and runs behind, on a partly cloudy day",
@@ -2120,7 +2121,8 @@
             "liberty",
             "whitetail"
           ],
-          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 25."
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 25.",
+          "until": "2027-01-01"
         },
         {
           "label": "Cheap night on the slopes",
