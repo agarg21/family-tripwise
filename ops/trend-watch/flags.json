@@ -66,6 +66,43 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-ce0c2f1642",
+      "city": "San Antonio",
+      "title": "Literacy and laundry: SpinXpress learning spaces give families tools and time to build early learning skills",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/literacy-and-laundry-spinxpress-early-learning-skills-families/",
+          "published": "2026-12-26T20:00Z"
+        }
+      ],
+      "first_seen": "2026-12-26T21:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:families"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 26"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "parents",
+        "children",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
