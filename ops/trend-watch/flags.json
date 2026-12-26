@@ -1,6 +1,44 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-db7d3419b9",
+      "city": "San Antonio",
+      "title": "Free, family-friendly movie night and market thrives on the South Side",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/family-friendly-movie-night-markets-free-san-antonio-brooks/",
+          "published": "2026-12-26T15:00Z"
+        }
+      ],
+      "first_seen": "2026-12-26T15:05Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family friendly"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 26",
+          "place:greenline park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "first",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
