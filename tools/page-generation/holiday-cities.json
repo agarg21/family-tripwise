@@ -21489,7 +21489,7 @@
               "label": "Big day, one ticket",
               "text": [
                 {
-                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Neither day was marked sold out on Dec 15, but earlier dates were, so book ahead.",
+                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Neither day was sold out when we checked Dec 25, and First-Class tickets were still left. Book ahead.",
                   "until": "2026-12-26"
                 },
                 {
@@ -22704,7 +22704,7 @@
               "url": "https://www.edaville.com/plan-your-visit"
             }
           ],
-          "observed_on": "2026-12-15",
+          "observed_on": "2026-12-25",
           "table_place": "Carver, south of Boston"
         },
         {
