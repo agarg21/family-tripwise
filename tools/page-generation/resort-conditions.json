@@ -1653,7 +1653,7 @@
       "table_rows": {
         "Tubing": {
           "ages": "All ages, 36 in. or taller",
-          "price": "Sold out through Jan 3 (read Dec 26)",
+          "price": "Sold out through Jan 3 (read Dec\u00a026)",
           "until": "2027-01-03"
         }
       },
@@ -1666,7 +1666,11 @@
       ],
       "backup": [
         "Winter Park runs lifts \"subject to weather and conditions\"; check its mountain report before you drive up.",
-        "Tubing is the non-ski option on the pages we read (see its tubing page); night tubing runs in 5 to 7pm time slots on the dates it lists.",
+        {
+          "text": "Tubing is the non-ski option on the pages we read (see its tubing page), but it is sold out through Jan 3 (read Dec 26); ask at the hill about cancellations.",
+          "until": "2027-01-03",
+          "after": "Tubing is the non-ski option on the pages we read (see its tubing page); night tubing tickets are sold in 5 to 7pm time slots on available dates."
+        },
         "We didn't find a weather refund policy for tickets or lessons on the pages we read; ask before you book."
       ],
       "backup_sources": [

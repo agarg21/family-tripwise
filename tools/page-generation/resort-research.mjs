@@ -244,7 +244,7 @@ export function kidsTable(items, rows = {}) {
   const byTopic = new Map();
   for (const it of items) {
     const a = agesIn(it.text), p = it.price === false ? "" : pricesIn(kidPriceText(it.text));
-    // A dated hand row (`table_rows`) keeps its topic even when the text has no ages or prices (Winter Park tubing sold out, 12-26).
+    // A hand row (`table_rows`, dated or not) keeps its topic even when the text has no ages or prices (Winter Park tubing sold out, 12-26).
     if (!a && !p && !it.short && !rows[it.label]) continue;
     const row = byTopic.get(it.label) ?? { ages: [], prices: [], short: [] };
     if (a) row.ages.push(a);
