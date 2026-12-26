@@ -252,16 +252,17 @@ test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christ
   const mass = hillStatus(hill("massanutten"), "2026-12-26", {});
   assert.ok(!mass.open && mass.closed);
   // Wintergreen follows its daily code read, so its date can differ.
-  assert.match(flat("2026-12-26"), /Closed for now, checked Dec 2[56](?:–26)?: Massanutten and Wintergreen/);
+  assert.match(flat("2026-12-26"), /Closed for now, checked Dec 26: Massanutten and Wintergreen/);
   assert.doesNotMatch(flat("2026-12-27"), /was expected/);
   // A newer code read replaces it, both ways; an older or uncounted one does not.
   const read = (date, lifts) => ({ liberty: { read_et: { date }, ...(lifts ? { lifts } : {}) } });
-  assert.deepEqual(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23", [3, 7])), { open: true, read: "2026-12-23", note: "3 of 7 lifts open", projected: null, alert: null });
-  assert.equal(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23", [0, 7])).projected, "2027-01-01");
-  assert.equal(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23")).read, "2026-12-19");
-  assert.equal(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-18", [3, 7])).open, false);
+  // Hand read moved to Dec 26 (OnTheSnow), so the code reads here move with it.
+  assert.deepEqual(hillStatus(hill("liberty"), "2026-12-28", read("2026-12-27", [3, 7])), { open: true, read: "2026-12-27", note: "3 of 7 lifts open", projected: null, alert: null });
+  assert.equal(hillStatus(hill("liberty"), "2026-12-28", read("2026-12-27", [0, 7])).projected, "2027-01-01");
+  assert.equal(hillStatus(hill("liberty"), "2026-12-28", read("2026-12-27")).read, "2026-12-26");
+  assert.equal(hillStatus(hill("liberty"), "2026-12-28", read("2026-12-25", [3, 7])).open, false);
   // A hill that had opened and later reads 0 is "closed", never "not open yet".
-  const shut = hillStatus(hill("wintergreen"), "2026-12-22", { wintergreen: { read_et: { date: "2026-12-22" }, trails: [0, 28] } });
+  const shut = hillStatus(hill("wintergreen"), "2026-12-28", { wintergreen: { read_et: { date: "2026-12-27" }, trails: [0, 28] } });
   assert.ok(!shut.open && shut.closed);
   assert.doesNotMatch(flat("2026-12-26"), /Wisp's, from Nov 24/);
 });

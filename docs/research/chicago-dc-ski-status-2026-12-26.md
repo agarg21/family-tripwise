@@ -19,3 +19,4 @@ Why: both pages said "was expected about Dec 26" from today (Villa Olivia, White
 | OnTheSnow mid-atlantic/projected-openings | stored copy Oct 23 | stale (Whitetail Dec 12) | not used |
 
 Page change: Chicago and DC hill statuses read Dec 26 by OnTheSnow (labelled); Villa Olivia about Dec 31; Grand Geneva "Closed for now"; Whitetail no expected date; Chicago lead label "Open Dec 26". Chestnut's bunny-slope alert now says "on Dec 20".
+Review cycle 2 (persona): Wisp, Liberty and Wintergreen hand statuses also take the same Dec 26 OnTheSnow read (Wisp about Dec 28, Liberty about Jan 1, Wintergreen temporarily closed); a newer daily code read still replaces them. Massanutten's "0 of 23 runs" (Dec 25 detail) dropped: the Dec 26 read only says "Temporarily closed".

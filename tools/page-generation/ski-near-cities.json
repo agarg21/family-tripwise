@@ -2374,7 +2374,7 @@
             "closed": true,
             "read": "2026-12-26",
             "by": "OnTheSnow",
-            "note": "Listed as temporarily closed, 0 of 23 runs open"
+            "note": "Listed as temporarily closed"
           },
           "dated": [
             {
@@ -2464,8 +2464,8 @@
             },
             {
               "label": "OnTheSnow open status and expected dates",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-25",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2477,10 +2477,10 @@
           "table_detail": "Outside holiday dates; 5 and under free; includes a $5 card. Rentals extra",
           "status": {
             "open": false,
-            "read": "2026-12-19",
+            "read": "2026-12-26",
             "feed": "wisp",
-            "note": "0 of 33 runs open; it was still making snow",
-            "projected": "2026-12-28"
+            "projected": "2026-12-28",
+            "by": "OnTheSnow"
           },
           "dated": [
             {
@@ -2555,6 +2555,12 @@
               "url": "https://www.wintergreenresort.com/event/christmasnewyearseve/",
               "read": "2026-12-19",
               "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-26",
+              "status": true
             }
           ],
           "card_figure": {
@@ -2562,10 +2568,12 @@
             "small": "per child aged 5–12, full Saturday program with lunch; lift ticket and gear extra"
           },
           "status": {
-            "open": true,
-            "read": "2026-12-19",
+            "open": false,
+            "closed": true,
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
             "feed": "wintergreen",
-            "note": "Opened Dec 19 with 4 of 28 runs"
+            "note": "Listed as temporarily closed"
           },
           "dated": [
             {
@@ -2618,8 +2626,8 @@
             },
             {
               "label": "OnTheSnow open status and expected dates",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-25",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2629,10 +2637,10 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-19",
+            "read": "2026-12-26",
             "feed": "liberty",
-            "note": "0 of 7 lifts open",
-            "projected": "2027-01-01"
+            "projected": "2027-01-01",
+            "by": "OnTheSnow"
           }
         },
         {
@@ -2807,7 +2815,8 @@
         "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
         "hill": "bryce",
         "read": "2026-12-13"
-      }
+      },
+      "trust": "prices and rules come from each hill's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow, a ski site. We haven't skied these hills; snow, crowds and safety aren't covered."
     },
     "las-vegas": {
       "place": "Las Vegas",
