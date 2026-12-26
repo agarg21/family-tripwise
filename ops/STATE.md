@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=13
-run: none
+run: {id: 2026-12-26T20:04:12Z, started_at: 2026-12-26T20:04:12Z}
 last_public_release: 968270fd 12-26 deploy red fixed (NYC ski test replayed Dec 25 with the Dec 26 Hunter read; test-only, deploy dispatched, live); before: c80b1cb5
 active: none
 
