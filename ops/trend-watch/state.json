@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "la78707fdf3fe": "2026-12-26T22:00Z",
-    "ta79580c9e980": "2026-12-26T22:00Z",
-    "lfc8c7a8f5df1": "2026-12-26T22:00Z",
-    "tc83b1b9019d2": "2026-12-26T22:00Z",
-    "lb8e0a04af992": "2026-12-26T22:00Z",
-    "ta5892518b23f": "2026-12-26T22:00Z",
-    "le9b673e141cf": "2026-12-26T22:00Z",
-    "td82f345eec30": "2026-12-26T22:00Z",
     "ld49c2659f693": "2026-12-26T23:00Z",
     "t5fce2c9260d6": "2026-12-26T23:00Z",
     "l2a6606a4412e": "2026-12-26T23:00Z",
@@ -704,17 +696,25 @@
     "l877356caf8c6": "2026-12-31T21:00Z",
     "tbf2e90791943": "2026-12-31T21:00Z",
     "lc584e2fa86e3": "2026-12-31T21:00Z",
-    "tabf0d1dfb53b": "2026-12-31T21:00Z"
+    "tabf0d1dfb53b": "2026-12-31T21:00Z",
+    "lbb90e68b4b13": "2026-12-31T22:00Z",
+    "t258f611f0463": "2026-12-31T22:00Z",
+    "l9fccd4cb185b": "2026-12-31T22:00Z",
+    "t3ba86b51b095": "2026-12-31T22:00Z",
+    "lb8e0a04af992": "2026-12-31T22:00Z",
+    "ta5892518b23f": "2026-12-31T22:00Z",
+    "l737a87b6386f": "2026-12-31T22:00Z",
+    "t80380e9b1b05": "2026-12-31T22:00Z"
   },
   "recent": [
+    {"k":"bb90e68b4b13","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/photography/2026/12/26/annual-kwanzaa-celebration-kicks-off-at-malcolm-x-college","h":"Annual Kwanzaa celebration kicks off at Malcolm X College","p":"2026-12-26T22:00Z","fs":"2026-12-26T22:04Z","t":"2026-12-26T22:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:kwanzaa"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"737a87b6386f","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/community/boil-water-advisory-lifted-prince-georges-county-how-to-make-sure-your-water-is-safe-how-to-flush-pipes-clean-water/65-d847c2d2-4931-43b4-b0ce-bc81c0537040","h":"Boil Water Advisory lifted in Prince George's County: How to make sure your water is safe","p":"2026-12-26T21:54Z","fs":"2026-12-26T22:04Z","t":"2026-12-26T21:54Z","s":3,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"9fccd4cb185b","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/sports/bears-think-logan-jones-will-improve-after-making-a-couple-of-errant-snaps-in-his-1st-nfl-start/","h":"Bears think Logan Jones will improve after making a couple of errant snaps in his 1st NFL start","p":"2026-12-26T21:45Z","fs":"2026-12-26T22:04Z","t":"2026-12-26T21:45Z","s":7,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["first","published<24h"],"actionable":["date:friday"]},"f":"t-04ae8d396c","pr":"normal"},
     {"k":"c584e2fa86e3","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/literacy-and-laundry-spinxpress-early-learning-skills-families/","h":"Literacy and laundry: SpinXpress learning spaces give families tools and time to build early learning skills","p":"2026-12-26T20:00Z","fs":"2026-12-26T21:04Z","t":"2026-12-26T20:00Z","s":7,"g":{"fit":["city:San Antonio","family:families"],"novelty":["first","2026","published<24h"],"actionable":["date:december 26"]},"f":"t-ce0c2f1642","pr":"normal"},
     {"k":"877356caf8c6","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/26/volusia-county-leaders-have-a-few-tips-about-new-gifts-this-holiday-season/","h":"Volusia County leaders have a few tips about new gifts this holiday season","p":"2026-12-26T19:21Z","fs":"2026-12-26T21:04Z","t":"2026-12-26T19:21Z","s":5,"g":{"fit":["city:Orlando (local outlet)","topic:holiday,christmas"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"4d5df0056f48","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/more-rain-expected-in-nyc-on-sunday-and-monday","h":"More rain expected in NYC on Sunday and Monday","p":"2026-12-26T18:09Z","fs":"2026-12-26T19:04Z","t":"2026-12-26T18:09Z","s":7,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:sunday"]},"f":"t-0fbc768623","pr":"normal"},
     {"k":"4257f294bf0b","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/volusia-county-animal-services-urges-families-microchip-pets-received-during-holidays/LAGBG555MJF3JJ56ZM6IJE2XJQ/","h":"Volusia County Animal Services urges families to microchip pets received during holidays","p":"2026-12-26T18:07Z","fs":"2026-12-26T19:04Z","t":"2026-12-26T18:07Z","s":7,"g":{"fit":["city:Orlando (local outlet)","family:families","topic:holidays"],"novelty":["new","published<24h"],"actionable":[]},"f":"t-67febad636","pr":"normal"},
     {"k":"cfba94b7705c","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/elusive-arctic-seabird-found-in-brooklyn-on-christmas-eve","h":"Elusive Arctic seabird found in Brooklyn on Christmas Eve","p":"2026-12-26T17:13Z","fs":"2026-12-26T19:04Z","t":"2026-12-26T17:13Z","s":5,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":["date:christmas eve"]}},
-    {"k":"328a0b5559f7","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/family-friendly-movie-night-markets-free-san-antonio-brooks/","h":"Free, family-friendly movie night and market thrives on the South Side","p":"2026-12-26T15:00Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T15:00Z","s":9,"g":{"fit":["city:San Antonio","family:family friendly"],"novelty":["first","2026","published<24h"],"actionable":["date:december 26","place:greenline park","price:free"]},"e":["greenline park"],"f":"t-db7d3419b9","pr":"normal"},
-    {"k":"e2dc8f2f985d","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/high-school-basketball/2026/12/26/michael-obriens-holiday-tournament-notebook-for-dec-26-2026","h":"Michael O'Brien's holiday tournament notebook for Dec. 26, 2026","p":"2026-12-26T14:28Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T14:28Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["2026","published<24h"],"actionable":["date:dec. 26"]}},
-    {"k":"5a5971bd5ee4","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/dry-air-settles-into-central-florida-after-chilly-christmas-period/ONQ3YOIAPNDYTON3VALFH4K7LQ/","h":"Dry air settles into Central Florida after a chilly Christmas period","p":"2026-12-26T13:11Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T13:11Z","s":4,"g":{"fit":["city:Orlando","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"007814f75836","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/traffic/busy-post-christmas-travel-weekend-expected-on-chicagoland-roadways/","h":"Busy post-Christmas travel weekend expected on Chicagoland roadways","p":"2026-12-26T12:47Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T12:47Z","s":5,"g":{"fit":["city:Chicago","topic:christmas"],"novelty":["published<24h"],"actionable":["date:dec. 23"]}}
+    {"k":"328a0b5559f7","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/family-friendly-movie-night-markets-free-san-antonio-brooks/","h":"Free, family-friendly movie night and market thrives on the South Side","p":"2026-12-26T15:00Z","fs":"2026-12-26T15:05Z","t":"2026-12-26T15:00Z","s":9,"g":{"fit":["city:San Antonio","family:family friendly"],"novelty":["first","2026","published<24h"],"actionable":["date:december 26","place:greenline park","price:free"]},"e":["greenline park"],"f":"t-db7d3419b9","pr":"normal"}
   ]
 }
