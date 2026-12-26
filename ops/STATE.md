@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=6
-run: {id: 2026-12-26T11:04:06Z, started_at: 2026-12-26T11:04:06Z}
-last_public_release: 29ca2d63 12-26 G16 Boston Greenway Ferris wheel holiday hours (daily to Jan 3, noon to 8/9) + optional Tue Dec 29 stop; before: e2cd81c1
+today: 2026-12-26 transactions=7
+run: none
+last_public_release: 62bc3621 12-26 G05 Dec 27 posts (Government Canyon New Year's Day hike, Disneyland SoCal re-share) + /this-week/ hike tip; before: 29ca2d63
 active: none
 
 ## Holds (what, unblock)
@@ -17,7 +17,7 @@ active: none
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14`.
 - Muse 12-11..12-24 answered (reviews/responses/; A3-A7/O55 open; O56 only Club Med, to Jan 5 (yes by Jan 4)). Unindexed list: rebuild from the newest snapshot each time, never carry it here: `node -e 'for(const u of require("./ops/gsc-snapshots/<date>.json").gsc.priority_inspection.urls)if(!u.indexed)console.log(u.url)'`. Size rule: holds-due prints headroom; a file under 10% left is trimmed in that run's ops commit (OWNER exempt until O55). Until O55: no new OWNER lines; owner asks go in that day's response "Asks".
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
-- G05 sweep done Dec 25 (d43d8d40): Dec 26 posts queued (Boston library noon countdowns, Obama Center, Sunset Walk Noon Year re-share with new Eventbrite RSVP line); skipped GAm Gold-at-Silver ($69 from Dec 5), Disneyland resident (posted Dec 19), EPCOT (persona 3.53: price only third-party). Next sweep Dec 26 after 06:00 ET (Dec 27 posts): SA noon balloon drop for Dec 28-30; SA Government Canyon hike and NYC Gantry (held) wait; River Rally re-read if posted again. Dec 22 Sunset Walk posts said "no sign-up" (now RSVP required): correcting them is an owner call (in a response Ask). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
+- G05 sweep done Dec 26 (62bc3621): Dec 27 posts = Government Canyon NYD hike (first post) + Disneyland SoCal resident re-share; 16 skips with reasons in the queue. Next sweep Dec 27 after 06:00 ET (Dec 28 posts): Chicken N Pickle SA noon balloon drop re-share (Dec 28-30); Gantry still held for sign-up; DC Meadowlark Kids Night Jan 2 after a re-read. Dec 22 Sunset Walk posts said "no sign-up" (now RSVP required): correcting them is an owner call (in a response Ask). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 19 artifact processed 12-19 (8928763e); next cron Sat Dec 26. 21 resorts' hand prices were re-read Dec 19 and hide Jan 19.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91: catch 39->30 words; integrity PASS_WITH_P3 fixed, persona 4.08, design 3.86 FAIL: imagery 3, no first-screen photo on the shared rooms template, fix needs a 7-page batch approval; basis line also shared). Rank 5 Chicago teens: Griffin no official $, lead IL free days Jan. Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
@@ -36,6 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 11Z run (Dec 26 ET) G05 sweep, live 62bc3621: Dec 27 queue = Government Canyon NYD hike + Disneyland SoCal re-share; hike tip now says what to do (also on /this-week/). Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.0 post / 4.25 page, design 4.0. NEXT: resort-facts artifact after 15:23Z; Sat resort-status after 18:30Z.
 - 12-26 10Z run (Dec 26 ET) G16 Boston Greenway wheel hours re-read (HOLDS), live 29ca2d63: open daily Dec 26-Jan 3 (Sun-Thu noon-8, Fri-Sat noon-9); Tue Dec 29 optional stop (≈ $16 for 4, not in total). Reviews: integrity PASS_WITH_P3 (fixed), persona 4.42, design 4.0. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
 - 12-26 09Z run (Dec 26 ET) G16 RC terms re-read (HOLDS), live e2cd81c1: new unpriced Dash For Deals card (per cabin, to Dec 28), RC card dated Dec 26. Reviews: integrity PASS_WITH_P3, persona 4.27, design 4.14. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
-- 12-26 08Z run (Dec 26 ET) G16 SeaWorld Orlando Christmas event page re-read (HOLDS), live bcb1e475 on 2 pages. Reviews: integrity PASS_WITH_P3 (P3 price_observed_on fixed), persona 4.0, design 4.0. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
