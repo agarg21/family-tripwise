@@ -1608,8 +1608,10 @@
         },
         {
           "label": "Tubing",
-          "text": "The Coca-Cola Tubing Hill sits behind the Vintage Hotel, a Cabriolet ride from the Village. Riders must be 36 inches or taller, each with a ticket. Its page still showed last season's night dates when we read it; check hours live.",
-          "source": "tubing"
+          "text": "Sold out through Jan 3, 2027, Winter Park's tubing page said on Dec 26; it suggests asking at the Tubing Hill about cancellations. The hill sits behind the Vintage Hotel, a Cabriolet ride from the Village. Riders 36 inches or taller, each with a ticket.",
+          "source": "tubing",
+          "until": "2027-01-03",
+          "after": "The Coca-Cola Tubing Hill sits behind the Vintage Hotel, a Cabriolet ride from the Village. Riders must be 36 inches or taller, each with a ticket. It sells out at holidays, so book ahead; tickets cancel free up to 8 days before."
         },
         {
           "label": "Childcare",
@@ -1648,6 +1650,13 @@
       ],
       "price_basis": "Ticket prices are adult only, as listed on Winter Park's lift ticket page; no child ticket price is posted. Parking rates are \"subject to change\"; the garage is free from 3pm. The train page doesn't say whether its lowest fare is one way or per child.",
       "unpriced": "Winter Park's pages post adult ticket prices only, with no child ticket or kids lesson prices, so we can't sum a family-of-4 day; check live.",
+      "table_rows": {
+        "Tubing": {
+          "ages": "All ages, 36 in. or taller",
+          "price": "Sold out through Jan 3 (read Dec 26)",
+          "until": "2027-01-03"
+        }
+      },
       "getting_heading": "Getting there from Denver",
       "getting_there": [
         "Car: I-70 west, then US 40. Winter Park lists 75 miles from the Denver metro and 90 from Denver International Airport, with no drive time; it links to CDOT for road conditions.",
@@ -1657,7 +1666,7 @@
       ],
       "backup": [
         "Winter Park runs lifts \"subject to weather and conditions\"; check its mountain report before you drive up.",
-        "Tubing is the non-ski option on the pages we read (see its tubing page); night tubing is \"weather and conditions permitting\".",
+        "Tubing is the non-ski option on the pages we read (see its tubing page); night tubing runs in 5 to 7pm time slots on the dates it lists.",
         "We didn't find a weather refund policy for tickets or lessons on the pages we read; ask before you book."
       ],
       "backup_sources": [
@@ -1694,7 +1703,8 @@
         },
         "tubing": {
           "label": "Winter Park tubing hill",
-          "url": "https://www.winterparkresort.com/plan-your-trip/tickets-and-passes/coca-cola-tubing-hill"
+          "url": "https://www.winterparkresort.com/plan-your-trip/tickets-and-passes/coca-cola-tubing-hill",
+          "read": "2026-12-26"
         },
         "getting-here": {
           "label": "Winter Park resort parking",
