@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=7
-run: none
+run: {id: 2026-12-26T12:04:13Z, started_at: 2026-12-26T12:04:13Z}
 last_public_release: 62bc3621 12-26 G05 Dec 27 posts (Government Canyon New Year's Day hike, Disneyland SoCal re-share) + /this-week/ hike tip; before: 29ca2d63
 active: none
 
