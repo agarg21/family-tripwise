@@ -144,11 +144,15 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   const flat = (day) => visible(skiPage("chicago", data, day)).replace(/\s+/g, " ");
   assert.ok(chi.hills.every((h) => h.status), "every hill says open or not");
   const day = flat("2026-12-24");
-  assert.match(day, /Open, checked Dec 20–23: Alpine Valley ?, The Mountain Top at Grand Geneva \(its report shows Thursday \(Dec 24\) closed\)/);
+  // 12-26 status re-read (OnTheSnow, Dec 26): hand reads are now dated after Dec 24, so status lines are checked from Dec 26.
+  const now = flat("2026-12-26");
+  assert.match(now, /Open, checked Dec 2[56]–?2?6?: Alpine Valley ?, Chestnut \(bunny slope lift closed on Dec 20\)/);
+  assert.match(now, /Closed for now, checked Dec 26: The Mountain Top at Grand Geneva/);
+  assert.match(now, /Not open yet, checked Dec 26: Villa Olivia \(about Dec 31\)\. Dates, and some statuses, from OnTheSnow/);
+  assert.match(now, /Open Dec 26: beginner lift tickets for 4, Alpine Valley ?\$196/);
   // Dec 23 re-read: the report and the ticket page disagree on Dec 24; both give Dec 25 noon to 9.
   assert.match(day, /Christmas Eve: [^.]*\. Grand Geneva(?:'|&#39;)s Dec 23 report shows it closed, though its ticket page lists 9 to 4, so call\. Wilmot lists 9 to 4, but its lift page showed 0 of 12 lifts open on Dec 23, so check it/);
   assert.match(flat("2026-12-25"), /Christmas Day: Grand Geneva noon to 9 p\.m\. Alpine Valley usually noon to 10 p\.m\., not announced, so call\. Wilmot lists noon to 6 p\.m\.; check its lift page first/);
-  assert.doesNotMatch(flat("2026-12-25"), /report shows Thursday \(Dec 24\) closed\)/);
   // A code read with 0 lifts turning is not "Open", even when one trail is listed (Wilmot, Dec 23: 0 of 12 lifts, 1 of 26 trails).
   // The daily code read (resort-status.json) moves the date, so take it from there (12-24 deploy went red on "Dec 23").
   const wilmot = JSON.parse(readFileSync(new URL("./page-generation/resort-status.json", import.meta.url), "utf8")).resorts?.wilmot;
@@ -157,17 +161,16 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
     assert.match(day, new RegExp(`Closed, checked ${read}: Wilmot Mountain`));
   }
   assert.doesNotMatch(day, /Open, checked Dec \d+\. 0 of 12 lifts/);
-  assert.match(day, /Not open yet, checked Dec 21: Villa Olivia \(about Dec 26\)\. Date from OnTheSnow, a ski site; it can move/);
-  assert.match(day, /Open Dec 20: beginner lift tickets for 4, Alpine Valley ?\$196/);
-  assert.ok(day.indexOf("Galena, IL") < day.indexOf("Bartlett, IL") && day.indexOf("Galena, IL") < day.indexOf("Wilmot, WI"), "open hills lead");
+  assert.ok(now.indexOf("Galena, IL") < now.indexOf("Bartlett, IL"), "open hills lead");
   // The lead is the beginner-area total: 3 x $56 and one half price.
   assert.equal(chi.answer_now.figure, `$${3 * 56 + 28}`);
   // Christmas lines leave after Christmas Day; the expected day turns into "was expected".
   assert.match(flat("2026-12-25"), /Christmas Day: .*Wilmot lists noon to 6/);
   const after = flat("2026-12-26");
   assert.doesNotMatch(after, /Christmas Eve|Christmas Day|Thursday and Friday closed|Dec 24\) closed/);
-  assert.match(after, /Villa Olivia \(was expected about Dec 26\)/);
-  assert.doesNotMatch(flat("2026-12-28"), /Open Dec 20|This week with a beginner|bunny slope/);
+  assert.doesNotMatch(after, /was expected/);
+  assert.match(flat("2027-01-01"), /Villa Olivia \(was expected about Dec 31\)/);
+  assert.doesNotMatch(flat("2026-12-28"), /Open Dec 2[06]|This week with a beginner|bunny slope/);
   // Hand reads age out, so the table never promises an open-first order; Alpine's hours keep their caveat.
   for (const d of ["2026-12-24", "2026-12-28", "2026-12-29"]) assert.doesNotMatch(flat(d), /Open hills first/);
   assert.match(after, /New Year(?:'|&#39;)s Eve and Day: 9 a\.m\. to 10 p\.m\., usual hours, not announced/);
@@ -237,17 +240,19 @@ test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christ
   assert.doesNotMatch(jan, /any day to Jan 3|to Jan 4|OnTheSnow expects|New Year's Eve: |Christmas week/);
   assert.ok(jan.includes("From $288 for 4, Saturday"));
   // A hand-read status shows for a week; a passed expected date drops.
-  assert.equal(hillStatus(hill("bryce"), "2027-01-01", {}).open, true);
-  assert.equal(hillStatus(hill("bryce"), "2027-01-02", {}), null);
+  // 12-26 re-read (OnTheSnow, Dec 26): Bryce open, Massanutten closed, Whitetail "opening date to come".
+  assert.equal(hillStatus(hill("bryce"), "2027-01-02", {}).open, true);
+  assert.equal(hillStatus(hill("bryce"), "2027-01-03", {}), null);
   assert.equal(hillStatus(hill("liberty"), "2026-12-26", {}).projected, "2027-01-01");
-  assert.equal(hillStatus(hill("whitetail"), "2026-12-25", {}).projected, "2026-12-26");
+  // No expected date any more: no "about" date and never "was expected".
   assert.equal(hillStatus(hill("whitetail"), "2026-12-26", {}).projected, null);
-  assert.equal(hillStatus(hill("whitetail"), "2026-12-26", {}).overdue, "2026-12-26");
+  assert.equal(hillStatus(hill("whitetail"), "2026-12-27", {}).overdue, undefined);
   // A hand-read "closed" (Massanutten, OnTheSnow Dec 25: temporarily closed) says Closed, never "not open yet".
   const mass = hillStatus(hill("massanutten"), "2026-12-26", {});
   assert.ok(!mass.open && mass.closed);
-  assert.match(flat("2026-12-26"), /Closed for now, checked Dec 25: Massanutten and Wintergreen/);
-  assert.match(flat("2026-12-26"), /Whitetail \(was expected about Dec 26\)/);
+  // Wintergreen follows its daily code read, so its date can differ.
+  assert.match(flat("2026-12-26"), /Closed for now, checked Dec 2[56](?:–26)?: Massanutten and Wintergreen/);
+  assert.doesNotMatch(flat("2026-12-27"), /was expected/);
   // A newer code read replaces it, both ways; an older or uncounted one does not.
   const read = (date, lifts) => ({ liberty: { read_et: { date }, ...(lifts ? { lifts } : {}) } });
   assert.deepEqual(hillStatus(hill("liberty"), "2026-12-24", read("2026-12-23", [3, 7])), { open: true, read: "2026-12-23", note: "3 of 7 lifts open", projected: null, alert: null });

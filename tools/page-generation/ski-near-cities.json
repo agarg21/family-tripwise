@@ -1610,8 +1610,9 @@
           },
           "status": {
             "open": true,
-            "read": "2026-12-20",
-            "note": "Its undated report, in a Dec 20 copy, listed 10 of 15 lifts and 15 of 22 trails, on soft, wet machine-made snow"
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
+            "note": "15 of 21 runs open"
           },
           "dated": [
             {
@@ -1700,13 +1701,11 @@
           },
           "table_detail": "$575 with rentals (helmets not listed)",
           "status": {
-            "open": true,
-            "read": "2026-12-23",
-            "note": "Its Dec 23 report listed 3 of 6 lifts and 6 of 20 runs",
-            "alert": {
-              "until": "2026-12-24",
-              "text": "its report shows Thursday (Dec 24) closed"
-            }
+            "open": false,
+            "closed": true,
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
+            "note": "Listed as temporarily closed"
           },
           "dated": [
             {
@@ -1787,11 +1786,12 @@
           "table_detail": "The 5-year-old is free; that child's rental price isn't listed",
           "status": {
             "open": true,
-            "read": "2026-12-20",
-            "note": "Its report listed 3 lifts and 7 runs, with the bunny slope lift closed",
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
+            "note": "7 of 18 runs open",
             "alert": {
               "until": "2026-12-27",
-              "text": "bunny slope lift closed"
+              "text": "bunny slope lift closed on Dec 20"
             }
           },
           "dated": [
@@ -1878,9 +1878,10 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-21",
-            "note": "Its site says the opening is delayed by weather",
-            "projected": "2026-12-26"
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
+            "note": "Its own site said on Dec 21 that the opening is delayed by weather",
+            "projected": "2026-12-31"
           },
           "dated": [
             {
@@ -2051,7 +2052,7 @@
       "open_first": true,
       "answer_now": {
         "until": "2026-12-27",
-        "label": "Open Dec 20: beginner lift tickets for 4, Alpine Valley",
+        "label": "Open Dec 26: beginner lift tickets for 4, Alpine Valley",
         "figure": "$196",
         "basis": "About $627 with rentals, helmets, lessons (confirm lesson price). Whole hill: $287. Estimate for Dec 23–27, read Dec 23.",
         "hill": "alpine-valley"
@@ -2060,7 +2061,8 @@
         "until": "2027-01-03",
         "text": "Lift tickets for a Saturday; the three priced hills charge the same every day Dec 26 to Jan 3."
       },
-      "trust": "prices and rules come from each hill's own pages, read on the date shown; Villa Olivia's expected opening date comes from OnTheSnow, a ski site. We haven't skied these hills, and we don't check snow, crowds or safety ourselves."
+      "trust": "prices and rules come from each hill's own pages, read on the date shown; Villa Olivia's expected opening date comes from OnTheSnow, a ski site. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
+      "closed_label": "Closed for now"
     },
     "washington-dc": {
       "place": "Washington, DC",
@@ -2245,7 +2247,7 @@
           "table_detail": "$571 with rentals and helmets; 5 and under free",
           "status": {
             "open": true,
-            "read": "2026-12-25",
+            "read": "2026-12-26",
             "by": "OnTheSnow",
             "note": "4 of 12 runs open"
           },
@@ -2348,7 +2350,7 @@
           "status": {
             "open": false,
             "closed": true,
-            "read": "2026-12-25",
+            "read": "2026-12-26",
             "by": "OnTheSnow",
             "note": "Listed as temporarily closed, 0 of 23 runs open"
           },
@@ -2665,10 +2667,9 @@
           "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12",
           "status": {
             "open": false,
-            "read": "2026-12-25",
+            "read": "2026-12-26",
             "by": "OnTheSnow",
-            "note": "We couldn't read its own lift count",
-            "projected": "2026-12-26"
+            "note": "No opening date yet; its own hours page says an opening-day announcement is coming"
           },
           "read_note": "Whitetail's is from Dec 13."
         }
