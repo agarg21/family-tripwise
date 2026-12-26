@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=8
-run: {id: 2026-12-26T13:04:35Z, started_at: 2026-12-26T13:04:35Z}
+today: 2026-12-26 transactions=9
+run: none
 last_public_release: 71ad2cec 12-26 G16 Edaville re-read (Boston Christmas: Dec 26/27 not sold out Dec 25, First-Class left; price checked Dec 25); before: 62bc3621
 active: none
 
@@ -36,6 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 13Z run (Dec 26 ET) G19 extractor fix a69c73af (tools only, no page change): resort-facts-fetch keeps bare age bands as "label | 6-12" and "label | 6-12 | $89"; never joins two age bands; cap 160->180 lines/page; new test file. Integrity PASS_WITH_P3 (P3s fixed). Lands before the 15:23Z Sat cron. NEXT: resort-facts artifact after 15:23Z; Sat resort-status after 18:30Z.
 - 12-26 12Z run (Dec 26 ET) G16 Edaville re-read (HOLDS), live 71ad2cec: Dec 25 copies, Dec 26/27 not sold out, First-Class tickets left, $38.15 GA unchanged; card keeps Dec 15 for un-re-read facts, per-source read dates. Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.17, design 4.29. NEXT: resort-facts artifact after 15:23Z; Sat resort-status after 18:30Z.
 - 12-26 11Z run (Dec 26 ET) G05 sweep, live 62bc3621: Dec 27 queue = Government Canyon NYD hike + Disneyland SoCal re-share; hike tip now says what to do (also on /this-week/). Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.0 post / 4.25 page, design 4.0. NEXT: resort-facts artifact after 15:23Z; Sat resort-status after 18:30Z.
-- 12-26 10Z run (Dec 26 ET) G16 Boston Greenway wheel hours re-read (HOLDS), live 29ca2d63: open daily Dec 26-Jan 3 (Sun-Thu noon-8, Fri-Sat noon-9); Tue Dec 29 optional stop (≈ $16 for 4, not in total). Reviews: integrity PASS_WITH_P3 (fixed), persona 4.42, design 4.0. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
