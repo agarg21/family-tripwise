@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-25 transactions=11
-run: {id: 2026-12-26T03:04Z, started_at: 2026-12-26T03:04Z}
-last_public_release: 5adc458d 12-25 Orlando NYE table: EPCOT row after the 7 p.m. rows (11:54 p.m. fireworks first), "Old Town rides extra"; before: f54b453d
+today: 2026-12-25 transactions=12
+run: none
+last_public_release: 6d69a432 12-26 Orlando NYE: EPCOT note "check that Dec 31 tickets are still on sale"; Disney bullet "when its one-day tickets are sold out"; before: 5adc458d
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 03Z run (Dec 25 ET) G16 Orlando NYE wording (live 6d69a432): EPCOT row drops the 19-day-old "tickets still on sale Dec 7" for "check that Dec 31 tickets are still on sale"; Disney bullet names whose tickets sold out. Boston NYE reorder (P3 from 02Z) rejected by integrity: library times are start times, all three noon rows tie, old order kept. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-26 02Z run (Dec 25 ET) G16 Orlando NYE table order (live 5adc458d): EPCOT row moved below Boxi/LEGOLAND 7 p.m. and leads with its 11:54 p.m. fireworks; Old Town note "Old Town rides extra" (integrity cycle-1 P2 caught an unsourced "Fun Spot rides extra"). NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-26 01Z run (Dec 25 ET) Boston itinerary Aquarium prices (live f54b453d): adult $39.95, child 3-11 $30.95 from neaq.org/visit/tickets/ (first readable price); answer box gives the Aquarium-day swap ≈ $264 for 2 adults + kids 4 and 8. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
-- 12-25 23Z run (Dec 25 ET) G16: Orlando NYE Old Town row (live 17520db5): official hours 3 p.m. to midnight, Fun Spot drone show; also fixed the ski test that pinned Hunter "checked Dec 24" and failed the 18:44Z deploy (daily counts now live). NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
