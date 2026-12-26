@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=10
-run: none
+run: {id: 2026-12-26T15:05:14Z, started_at: 2026-12-26T15:05:14Z}
 last_public_release: e1e64df9 12-26 G16 ski status re-read Chicago + DC (OnTheSnow Dec 26: Villa Olivia about Dec 31, Grand Geneva closed for now, Whitetail no date; open-hill leads); before: 71ad2cec
 active: none
 
