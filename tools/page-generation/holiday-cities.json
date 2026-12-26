@@ -20506,20 +20506,20 @@
             "note": "$30 each, adults too; members $15; $10 with Museums for All"
           },
           {
-            "name": "New Year's Eve at Noon party",
-            "place": "Lincoln Park Cultural Center, 2045 N. Lincoln Park West",
-            "url": "https://www.chicagoparkdistrict.com/events/new-years-eve-noon-party-lincoln-0",
-            "when": "10:30 a.m. to noon",
-            "cost": "≈ $20",
-            "note": "$5 each; adults and kids must all register; hot chocolate extra"
-          },
-          {
             "id": "ccm-winter-weeks",
             "name": "Winter Celebration Dance Party",
             "place": "Chicago Children's Museum, Navy Pier",
             "when": "Dance party 11:15 a.m.; open 10 a.m. to 2 p.m.",
             "card_cost": true,
             "note": "museum admission; lower price with Illinois ID"
+          },
+          {
+            "name": "New Year's Eve at Noon party",
+            "place": "Lincoln Park Cultural Center, 2045 N. Lincoln Park West",
+            "url": "https://www.chicagoparkdistrict.com/events/new-years-eve-noon-party-lincoln-0",
+            "when": "10:30 a.m. to noon",
+            "cost": "≈ $20",
+            "note": "$5 each; adults and kids must all register; hot chocolate extra"
           },
           {
             "id": "zoolights",

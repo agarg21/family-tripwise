@@ -1519,7 +1519,8 @@ test("New Year's Eve tables (read Dec 16): Boston and Chicago noon countdowns an
   assert.match(b, /Bessie(&#39;|')s[^]*≈ \$76[^]*Library noon countdowns[^]*Free[^]*High Street Place[^]*≈ \$30[^]*Fireworks 7 p\.m\.[^]*Free[^]*Midnight/);
   assert.equal(2 * 15, 30); // two adults; the venue says kids are included
   const c = section(chi("2026-12-16"));
-  assert.match(c, /Glenview[^]*≈ \$144[^]*Oak Park[^]*≈ \$120[^]*≈ \$20[^]*11:15 a\.m\.[^]*≈ \$84 to \$100[^]*ZooLights[^]*≈ \$28 to \$48[^]*Navy Pier[^]*Free/);
+  // Dec 26: earliest celebration first, so the 11:15 a.m. dance party sits above the noon Lincoln Park party.
+  assert.match(c, /Glenview[^]*≈ \$144[^]*Oak Park[^]*≈ \$120[^]*11:15 a\.m\.[^]*≈ \$84 to \$100[^]*Lincoln Park Cultural Center[^]*≈ \$20[^]*ZooLights[^]*≈ \$28 to \$48[^]*Navy Pier[^]*Free/);
   assert.equal(4 * 36, 144);
   assert.equal(4 * 30, 120);
   assert.equal(4 * 5, 20);
