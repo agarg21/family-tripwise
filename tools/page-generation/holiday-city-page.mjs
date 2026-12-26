@@ -676,8 +676,8 @@ const withMeals = (text, city, today) => text.replace(MEAL_TOKEN, (_, name, ids,
 const sumOf = (list, key) => list.reduce((n, ev) => n + ev[key], 0);
 // {link:id|words}: a second outing named in a highlight or pick links to its card while that card is on the page.
 const LINK_TOKEN = /\{link:([a-z0-9-]+)\|([^{}|]+)\}/g;
-// {url:https://...|words}: an official page for a place with no card of its own (San Antonio 12-19: the Alamo, the Witte).
-const URL_TOKEN = /\{url:(https:\/\/[a-z0-9./_-]+)\|([^{}|]+)\}/gi;
+// {url:https://...|words}: an official page for a place with no card of its own (San Antonio 12-19: the Alamo, the Witte). Query strings allowed (12-26: the NWS point forecast); & arrives escaped as &amp;.
+const URL_TOKEN = /\{url:(https:\/\/[a-z0-9./_?=&;-]+)\|([^{}|]+)\}/gi;
 const withLinks = (html, byId) => html.replace(LINK_TOKEN, (_, id, words) => (byId(id) ? `<a href="#${id}">${words}</a>` : words)).replace(URL_TOKEN, '<a href="$1">$2</a>');
 const highlightOn = (h, today) => today <= h.until && !(h.from && today < h.from);
 export function holidayCityPage(slug, data = holidayCitiesData(), today = easternDate()) {

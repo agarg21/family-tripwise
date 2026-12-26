@@ -14137,7 +14137,13 @@
               "steps": [
                 {
                   "at": "10 a.m. or noon",
-                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St. Weather permitting, so check first."
+                  "text": [
+                    "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St. Weather permitting, so check first.",
+                    {
+                      "text": "The forecast is dry by day, high near 49, with rain from about 10 p.m. ({url:https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071&lg=english&FcstType=text|National Weather Service}, read Dec 26).",
+                      "until": "2026-12-27"
+                    }
+                  ]
                 },
                 {
                   "at": "Then",
@@ -14155,7 +14161,13 @@
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes."
+                  "text": [
+                    "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes.",
+                    {
+                      "text": "Monday's forecast is rain all day (100%), 1 to 2 inches, gusts to 49 mph, with a flood watch ({url:https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071&lg=english&FcstType=text|National Weather Service}, read Dec 26). Take the subway, not the mile walk.",
+                      "until": "2026-12-28"
+                    }
+                  ]
                 }
               ]
             },

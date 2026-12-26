@@ -2991,7 +2991,7 @@ test("forecast (Dec 20): six cities open the answer box with a dated weather lin
     assert.match(html.slice(html.indexOf('id="holiday-answer"')), new RegExp(`<ul>\\s*<li><strong>${f.label}:</strong>[^<]*<a href="#rain-plan">${f.link ?? "See the Dec 24 and 25 rain plan"}</a> \\(forecast read Dec&nbsp;\\d+\\)</li>`));
     assert.match(html, new RegExp(`<strong>Forecast:</strong>[^]*?${f.source_name ?? "National Weather Service"}</a>, read `));
     const after = new Date(Date.parse(f.until) + 864e5).toISOString().slice(0, 10);
-    assert.doesNotMatch(page(slug, after), /National Weather Service|<strong>Forecast:|id="rain-plan"|forecast read/, `${slug}: a forecast older than its limit never shows`);
+    assert.doesNotMatch(page(slug, after), /National Weather Service<\/a>, read Dec&nbsp;|<strong>Forecast:|id="rain-plan"|forecast read/, `${slug}: a forecast older than its limit never shows`);
   }
   assert.doesNotMatch(page("san-diego", "2026-12-21"), /id="rain-plan"|National Weather Service/);
   const answer = (day) => page("chicago", day).match(/Rain Dec 23, freezing Dec 24:<\/strong>[^<]*/)[0];
@@ -3130,4 +3130,14 @@ test("paid_fold: Orlando's long Christmas lists fold the dearer rows under one n
   assert.doesNotMatch(holidayCityPage("orlando", copy, "2026-12-21"), /holiday-day-fold/);
   const city = data.cities.orlando;
   for (const bad of [3, 7.5, "7"]) assert.match(validateChristmasDays({ ...city, christmas_days: { ...city.christmas_days, paid_fold: bad } }).join(), /paid_fold/);
+});
+
+test("NYC Dec 26 to 30 plan (12-26): dated NWS lines for Sunday and Monday leave after their day", () => {
+  const data = holidayCitiesData();
+  const plan = (day) => holidayCityPage("new-york-city", data, day).split('id="dec-26-to-30"')[1].split("</div>")[0];
+  assert.match(plan("2026-12-26"), /dry by day, high near 49, with rain from about 10&nbsp;p\.m\. \(<a href="https:\/\/forecast\.weather\.gov\/MapClick\.php\?lat=40\.7146&amp;lon=-74\.0071[^"]*">National Weather Service<\/a>, read Dec 26\)/);
+  assert.match(plan("2026-12-27"), /Monday&#39;s forecast is rain all day \(100%\), 1 to 2 inches, gusts to 49 mph, with a flood watch/);
+  assert.doesNotMatch(plan("2026-12-28"), /dry by day/);
+  assert.match(plan("2026-12-28"), /Take the subway, not the mile walk\./);
+  assert.doesNotMatch(plan("2026-12-29"), /National Weather Service|mile walk/);
 });
