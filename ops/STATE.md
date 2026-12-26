@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=3
-run: none
+run: {id: 2026-12-26T08:04Z, started_at: 2026-12-26T08:04Z}
 last_public_release: 59ca73ca 12-26 G19 Boston+NYC ski: Dec 25 open-or-closed re-read (Pats Peak/Belleayre open; Wachusett, Camelback "Closed for now"; Mount Peter/Mountain Creek about Dec 31); holiday-week leads Pats Peak $329, Thunder Ridge $283; before: 99ba3d22
 active: none
 
