@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=14
-run: {id: 2026-12-26T21:03:48Z, started_at: 2026-12-26T21:03:48Z}
-last_public_release: 44ed5633 12-26 G19 Dec 26 resort-facts artifact (783 facts re-dated; Windham tubing Dec 30; Deer Valley sold out Dec 27-Jan 2; ended lines out); before: 968270fd
+today: 2026-12-26 transactions=15
+run: none
+last_public_release: c6eae7cc 12-26 G19 Windham/Killington/Winter Park price lists re-read Dec 26 (Killington holiday-week tubing $23/$27 Dec 28-Jan 2); before: 44ed5633
 active: none
 
 ## Holds (what, unblock)
@@ -19,7 +19,7 @@ active: none
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
 - G05 sweep done Dec 26 (62bc3621): Dec 27 posts = Government Canyon NYD hike (first post) + Disneyland SoCal resident re-share; 16 skips with reasons in the queue. Next sweep Dec 27 after 06:00 ET (Dec 28 posts): Chicken N Pickle SA noon balloon drop re-share (Dec 28-30); Gantry still held for sign-up; DC Meadowlark Kids Night Jan 2 after a re-read. Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
-- resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) not re-read: they hide Jan 19, re-read with the Jan 2 artifact.
+- resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) hide Jan 19: Windham, Killington, Winter Park re-read Dec 26 (c6eae7cc); the other 24 can be re-dated from the same artifact (run 51997319322) after checking each figure, 3 pages per release (or a D4 staleness batch). Killington 'remains closed' line on every page is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
 - GSC: newest snapshot 12-25, collected 17:15Z (data to Dec 23); scoreboard refreshed 12-25 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-26 21Z run (Dec 26 ET) G19: Windham, Killington, Winter Park price lists re-read from the Dec 26 artifact; Killington adds Dec 28-Jan 2 tubing $23 kid/$27 adult (Jan 3 $20/$24), opening day not confirmed, park lift-served. Integrity FAIL c1 (P2: 'remains closed' was a site-wide alert) -> PASS_WITH_P3; persona 3.58 -> 3.67; design 4.0. c6eae7cc live. Trend flags (NYC rain, Orlando pets, SA laundromat) left, one per run. LV 'until Jan 1' warnings: rehearsal +2/+4/+6 clean.
 - 12-26 20Z run (Dec 26 ET) G19: Dec 26 resort-facts artifact processed; 783 facts re-dated, 9 re-quoted or removed (Windham tubing Dec 30, Deer Valley sold out Dec 27-Jan 2, Snow Trails opens Dec 27, ended deals). Integrity PASS_WITH_P3, persona 3.83 PASS (guide), design 4.0 PASS; 44ed5633 live. NEXT: seo-qa warns LV pages fail Jan 1 (Tahiti Village pool "until Jan 1"): fix before then; G05 sweep Dec 27.
-- 12-26 19Z run (Dec 26 ET) live defect: deploy 18:44Z red (ski-pages test rendered Dec 25 with today's Hunter read, 2 of 12 lifts open, so Hunter fell back to its Dec 20 hand read). Test now checks the Dec 26 render; integrity PASS_WITH_P3; 968270fd deployed, NYC ski page live with Hunter open Dec 26. Resort-status already read today (18:41Z). NEXT: resort-facts artifact; G05 sweep Dec 27 after 06:00 ET.
