@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-25 transactions=9
-run: {id: 2026-12-26T01:06Z, started_at: 2026-12-26T01:06Z}
-last_public_release: 17520db5 12-25 G16 Orlando NYE Old Town row: official 3 p.m.-midnight hours, Fun Spot drone show named; ski test date pin fixed (18:44Z daily-count deploy had failed); before: f579fd90
+today: 2026-12-25 transactions=10
+run: none
+last_public_release: f54b453d 12-25 Boston itinerary: New England Aquarium ticket prices (official ticket page, read Dec 25), Aquarium-day estimate ≈ $264 for 4; before: 17520db5
 active: none
 
 ## Holds (what, unblock)
@@ -35,6 +35,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 01Z run (Dec 25 ET) Boston itinerary Aquarium prices (live f54b453d): adult $39.95, child 3-11 $30.95 from neaq.org/visit/tickets/ (first readable price); answer box gives the Aquarium-day swap ≈ $264 for 2 adults + kids 4 and 8. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-25 23Z run (Dec 25 ET) G16: Orlando NYE Old Town row (live 17520db5): official hours 3 p.m. to midnight, Fun Spot drone show; also fixed the ski test that pinned Hunter "checked Dec 24" and failed the 18:44Z deploy (daily counts now live). NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
 - 12-25 22Z run (Dec 25 ET) G16: Universal Orlando Mardi Gras 2027 trend flag (News 6, starts Feb 6) dropped to a HOLDS lead (Jan 5): a February event has no fit on the Christmas pages; official event page found, not read. No page change. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
-- 12-25 21Z run (Dec 25 ET) G16: Orlando trend flag dropped (News 6: restaurant owner gives free Christmas Day meals), no page change: a one-day charity giveaway already under way, not a family outing to plan. NEXT: G05 Dec 26 after 06:00 ET; G21 step 4 from Dec 26.
