@@ -1587,7 +1587,7 @@ test("New Year's Eve tables (read Dec 16): NYC and Orlando countdowns and costs,
   assert.equal(o.match(/<tr><th scope="row">/g).length, 9);
   assert.match(orl("2026-12-30"), /Nine ideas from free[^]*<strong>Disney fireworks before bedtime:<\/strong> Magic Kingdom on Wed Dec 30, 6:30 p\.m\.[^<]*≈&nbsp;\$846[^<]*per news sites/);
   assert.doesNotMatch(orl("2026-12-31"), /before bedtime|Wed Dec 30/);
-  assert.match(orl("2026-12-31"), /News sites say Magic Kingdom(&#39;|')s one-day tickets for today are sold out/);
+  assert.match(orl("2026-12-31"), /News sites said Dec 3 that Magic Kingdom(&#39;|')s one-day tickets for today had sold out/);
   for (const page of [nyc, orl]) {
     const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');
     assert.equal(order(page("2026-12-25")), false);
