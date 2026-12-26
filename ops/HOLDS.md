@@ -2,7 +2,7 @@
 Format: `- <act-from date ET or "owner"> | <what; unblock>`. One line per subject; overwrite.
 Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: change its date. Owner lines belong to an owner session.
 
-- 2026-12-26 | FORECAST: all 6 blocks (NYC/Boston until Dec 25; DC, Chicago, Orlando, SA until Dec 24; SA not re-read Dec 25) stop showing from the Dec 26 00:17 ET build. Delete them from holiday-cities.json in the next holiday-cities release (data cleanup only).
+- 2026-12-26 | FORECAST: all 6 blocks ended (Dec 24/25) and no longer show; delete them from holiday-cities.json in the next holiday-cities release.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2026-12-26 | G19 West: Stevens Pass Nordic Center dates TBD; Alyeska unread. Telluride: its page still says "target Dec 11" (no opening confirmed); re-read with the Dec 26 artifact.
 - 2026-12-26 | RC terms: re-read from Dec 26 (last Dec 19: 60% off 2nd guest + free 3rd/4th still to Jan 4; Dash For Deals Dec 17-21 not listed: no fares, per-cabin basis unread).
@@ -39,7 +39,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-30 | Orlando kids: Leu 'Free on Jan 4' (table) and 'Next listed free day: January 4' (details) are hand-typed: re-read leugardens.org Admission-Hours and set the next one before Jan 4.
 - 2027-01-01 | Busch Gardens Tampa Fun Card: Dec 25 re-read unchanged ($104.99, banner file still 'endsdic25'), so it drops after Dec 25. Re-read Fun Card page from Jan 1, offers page from Dec 29: relist only on a new posted sale/end date; update `ages_short` by hand. Free 2027 FL Preschool Card 'coming soon': look from Jan 4.
 - 2026-12-28 | Home hero: swap the Black Friday link once the BF page lists no open offer (3 Six Flags passes end Dec 27).
-- 2026-12-26 | NYC ski page (62b35f47, nyc-ski-open-status-2026-12-21.md): hand open/closed reads leave Dec 28. By Dec 27 re-read OnTheSnow (NY, NJ, PA) and the hills' own reports (from Dec 28; Mountain Creek from Dec 25): Mountain Creek expected Dec 24, Thunder Ridge and Mount Peter Dec 26; update `status`. All prices there hide Jan 14.
+- 2026-12-28 | NYC ski page (59ca73ca, boston-nyc-ski-status-2026-12-26.md): re-read Big SNOW by Dec 28 (Dec 21 read hides Dec 29; lead names it to Jan 1); Camelback closed for now, Mount Peter + Mountain Creek about Dec 31, Thunder Ridge no date (OnTheSnow skireport). Prices hide Jan 14.
 - 2026-12-27 | City ski $ hide 30 days after read (Boston, DC, LV: Jan 13-14; Chicago: Jan 22). Re-price one city per run (model: chicago-ski-lift-prices-2026-12-23.md); DC and LV after the Dec 26 resort-facts artifact, Boston from Dec 28 (Wachusett Polar Kids + rental $ "coming soon" Dec 21).
 - 2027-01-08 | LV ski page (8ac2bb59): By Jan 9: drop the passed Lee Canyon session dates (Jan 9/10). Date-priced stores return no text (no retry).
 - 2026-12-26 | Windham adult / ages 7+ price: calendar we can't read; $45 (6 and under) only. Tubing tentatively Dec 26, Killington tubing Dec 28: re-read with the Dec 26 artifact (lines turn to past tense by themselves).
@@ -63,7 +63,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
 - 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's own 2026 page (only if search shows it): price, sold out? Chicken N Pickle adult $. SA kids guide + itinerary: Dec 31 'closed' could add the party.
-- 2026-12-26 | Boston ski (30cf2692): Blue Hills and Nashoba expected Dec 26 (OnTheSnow): re-read their own pages; hand statuses hide Dec 27-28. Blue Hills hours page may be last season's.
+- 2026-12-27 | Boston ski (59ca73ca, docs/research/boston-nyc-ski-status-2026-12-26.md): Wachusett "Closed for now" (shut Dec 24-25 for rain, own report planned reopen Dec 26): re-read its snow report from Dec 27; Blue Hills, Nashoba no date (OnTheSnow). Hand statuses (Dec 25) hide Jan 2; Pats Peak $329 lead ends Jan 1.
 
 - 2027-01-04 | G16 wrap-up (Muse 12-23 Q6): Christmas pages at pos ≤11 with 0 clicks (Orlando 0/104 pos 8.66, theme-park 0/49, SA 0/102): note in next season's holiday page plan as position-without-click evidence; no CTR claim (§6a).
 - 2027-01-05 | SeaWorld Orlando Ocean Discovery Days (trend t-db0b1cee5f; news only: Jan 9-10, 16-18, 23-24, 11-5, with admission): Orlando /this-week/ card only after seaworld.com names 2027 dates; moot after Jan 24.
