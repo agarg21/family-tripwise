@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=12
-run: {id: 2026-12-26T18:04:04Z, started_at: 2026-12-26T18:04:04Z}
+run: none
 last_public_release: c80b1cb5 12-26 G16 Chicago NYE table order (11:15 dance party above noon Lincoln Park party); before: e1e64df9
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-26 18Z run (Dec 26 ET) Boston Children's Museum Dec 31/Jan 1 hours re-read: still no 2026 holiday hours (visit list is 2024's; web store client_error); no page change, HOLDS line to Dec 30. Nothing else actionable (no flags; resort-facts cron not run by 18:05Z; picks row waits for A7). NEXT: resort-status dispatch (first run 18:30-20:29Z if no read today); resort-facts artifact.
 - 12-26 17Z run (Dec 26 ET) G16 trend flag t-db7d3419b9 dropped: SA Brooks movie night market ended Dec 11 for the season, resumes about March; no page change. resort-facts cron not yet run at 17:10Z. NEXT: resort-facts artifact when it lands; resort-status dispatch after 18:30Z if no read today.
-- 12-26 16Z run (Dec 26 ET) Muse 12-26 answered (reviews/responses/2026-12-26-response.md), no site change: HOLDS 88.9% (3 lines gone: home has no BF link), STATE trimmed (Last run keeps 2); Dec 27 rollover rehearsed clean; new owner ask A8 (Sunset Walk Dec 22 posts reply, by Dec 30). NEXT: resort-facts artifact (cron 15:23Z); SA trend flag t-db7d3419b9.
