@@ -73,7 +73,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
-    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-25" : slug === "chicago" ? "2026-12-24" : slug === "boston" ? "2026-12-25" : slug === "las-vegas" ? "2026-12-21" : day));
+    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-26" : slug === "chicago" ? "2026-12-26" : slug === "boston" ? "2026-12-25" : slug === "las-vegas" ? "2026-12-21" : day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
   // Chicago's everyday answer returns after Dec 27.
@@ -82,7 +82,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const t = words(skiPage("new-york-city", tubing, tubing.cities["new-york-city"].observed_on));
   assert.ok(t > 0 && t <= 30, `NYC tubing: ${t} words`);
   // Grand Geneva's $306 includes the 5.5% tax: (2 × $100 + $75 + $15) × 1.055 = $305.95.
-  assert.match(visible(skiPage("chicago", skiData(), "2026-12-24")), /\$306[\s\S]*with 5\.5% tax/);
+  assert.match(visible(skiPage("chicago", skiData(), "2026-12-26")), /\$306[\s\S]*with 5\.5% tax/);
 });
 
 test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices for 30 days, then none", () => {
@@ -115,8 +115,8 @@ test("G16 row 12: Boston family-of-4 totals match the posted ticket prices and h
 
 test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after 30 days, and dated lines drop", () => {
   const data = skiData();
-  // The build day is never before the newest read; prices were re-read Dec 23 (unchanged from Dec 14).
-  const on = visible(skiPage("chicago", data, "2026-12-24"));
+  // The build day is never before the newest read (statuses Dec 26); prices were re-read Dec 23 (unchanged from Dec 14).
+  const on = visible(skiPage("chicago", data, "2026-12-26"));
   const totals = {
     "Alpine Valley all area": 3 * 82 + 82 / 2, "Alpine Valley beginner area": 3 * 56 + 56 / 2, "Alpine Valley with rentals": 3 * 82 + 41 + 3 * 53 + 27, "Alpine Valley beginner day, all in": 3 * 56 + 28 + 3 * 53 + 27 + 3 * 15 + 2 * 100,
     "Grand Geneva": Math.round((2 * 100 + 75 + 15) * 1.055), "Grand Geneva 3-9 p.m.": Math.round((2 * 75 + 55 + 15) * 1.055), "Grand Geneva with rentals": Math.round((2 * 100 + 75 + 60 + 3 * 70) * 1.055),
@@ -131,7 +131,7 @@ test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after
   assert.ok(edge.includes("$287") && !edge.includes("$45 online"));
   assert.ok(visible(skiPage("chicago", data, "2027-01-22")).includes("$287"));
   // Dec 23 re-read: the lessons table carries the new read date, and Alpine Valley's lesson page now matches its ticket page.
-  const lessons = visible(skiPage("chicago", data, "2026-12-24").match(/<section id="lessons"[\s\S]*?<\/section>/)[0]);
+  const lessons = visible(skiPage("chicago", data, "2026-12-26").match(/<section id="lessons"[\s\S]*?<\/section>/)[0]);
   assert.match(lessons, /read Dec 23/);
   assert.doesNotMatch(lessons, /read Dec 14|differ from the ticket page/);
   // The Dec 14 planned-opening line is gone.
@@ -143,36 +143,35 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   const chi = data.cities.chicago;
   const flat = (day) => visible(skiPage("chicago", data, day)).replace(/\s+/g, " ");
   assert.ok(chi.hills.every((h) => h.status), "every hill says open or not");
-  const day = flat("2026-12-24");
-  // 12-26 status re-read (OnTheSnow, Dec 26): hand reads are now dated after Dec 24, so status lines are checked from Dec 26.
+  // 12-26 status re-read (OnTheSnow, Dec 26): a build before a read throws, so the page is built from Dec 26; the
+  // Christmas Eve and Day lines (to Dec 24 and Dec 25) can no longer render and are only checked as gone.
   const now = flat("2026-12-26");
-  assert.match(now, /Open, checked Dec 2[56]–?2?6?: Alpine Valley ?, Chestnut \(bunny slope lift closed on Dec 20\)/);
+  const day = now;
+  assert.match(now, /Open, checked Dec (?:25–26|26): Alpine Valley ?, Chestnut ?(?:,| and) Wilmot Mountain/);
+  assert.doesNotMatch(now, /bunny slope|copy from Dec 20/);
+  assert.match(now, /First lesson at age 3: .*Listed as temporarily closed on Dec 26 \(OnTheSnow\); check it is open first/);
+  assert.match(now, /Not open yet on Dec 26; OnTheSnow expects about Dec 31/);
   assert.match(now, /Closed for now, checked Dec 26: The Mountain Top at Grand Geneva/);
   assert.match(now, /Not open yet, checked Dec 26: Villa Olivia \(about Dec 31\)\. Dates, and some statuses, from OnTheSnow/);
-  assert.match(now, /Open Dec 26: beginner lift tickets for 4, Alpine Valley ?\$196/);
-  // Dec 23 re-read: the report and the ticket page disagree on Dec 24; both give Dec 25 noon to 9.
-  assert.match(day, /Christmas Eve: [^.]*\. Grand Geneva(?:'|&#39;)s Dec 23 report shows it closed, though its ticket page lists 9 to 4, so call\. Wilmot lists 9 to 4, but its lift page showed 0 of 12 lifts open on Dec 23, so check it/);
-  assert.match(flat("2026-12-25"), /Christmas Day: Grand Geneva noon to 9 p\.m\. Alpine Valley usually noon to 10 p\.m\., not announced, so call\. Wilmot lists noon to 6 p\.m\.; check its lift page first/);
+  assert.match(now, /Alpine Valley, open Dec 26: beginner tickets for 4 ?\$196/);
   // A code read with 0 lifts turning is not "Open", even when one trail is listed (Wilmot, Dec 23: 0 of 12 lifts, 1 of 26 trails).
   // The daily code read (resort-status.json) moves the date, so take it from there (12-24 deploy went red on "Dec 23").
   const wilmot = JSON.parse(readFileSync(new URL("./page-generation/resort-status.json", import.meta.url), "utf8")).resorts?.wilmot;
-  if (wilmot?.lifts?.[0] === 0 && wilmot.read_et.date <= "2026-12-24") {
+  if (wilmot?.lifts?.[0] === 0 && wilmot.read_et.date <= "2026-12-26") {
     const read = new Date(`${wilmot.read_et.date}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-    assert.match(day, new RegExp(`Closed, checked ${read}: Wilmot Mountain`));
+    assert.match(day, new RegExp(`Closed for now, checked [^:]*${read}[^:]*: [^.]*Wilmot Mountain`));
   }
   assert.doesNotMatch(day, /Open, checked Dec \d+\. 0 of 12 lifts/);
-  assert.ok(now.indexOf("Galena, IL") < now.indexOf("Bartlett, IL"), "open hills lead");
+  assert.ok(now.indexOf("Galena, IL") < now.indexOf("Bartlett, IL") && now.indexOf("Galena, IL") < now.indexOf("Wilmot, WI"), "open hills lead");
   // The lead is the beginner-area total: 3 x $56 and one half price.
   assert.equal(chi.answer_now.figure, `$${3 * 56 + 28}`);
-  // Christmas lines leave after Christmas Day; the expected day turns into "was expected".
-  assert.match(flat("2026-12-25"), /Christmas Day: .*Wilmot lists noon to 6/);
   const after = flat("2026-12-26");
   assert.doesNotMatch(after, /Christmas Eve|Christmas Day|Thursday and Friday closed|Dec 24\) closed/);
   assert.doesNotMatch(after, /was expected/);
   assert.match(flat("2027-01-01"), /Villa Olivia \(was expected about Dec 31\)/);
-  assert.doesNotMatch(flat("2026-12-28"), /Open Dec 2[06]|This week with a beginner|bunny slope/);
+  assert.doesNotMatch(flat("2026-12-28"), /open Dec 26|Open Dec 20|This week with a beginner|bunny slope/);
   // Hand reads age out, so the table never promises an open-first order; Alpine's hours keep their caveat.
-  for (const d of ["2026-12-24", "2026-12-28", "2026-12-29"]) assert.doesNotMatch(flat(d), /Open hills first/);
+  for (const d of ["2026-12-26", "2026-12-28", "2026-12-29"]) assert.doesNotMatch(flat(d), /Open hills first/);
   assert.match(after, /New Year(?:'|&#39;)s Eve and Day: 9 a\.m\. to 10 p\.m\., usual hours, not announced/);
   assert.match(flat("2026-12-28"), /First ski Saturday for 4: Alpine Valley beginner area \$196/);
   assert.doesNotMatch(flat("2027-01-05"), /checked Dec|Check first|was expected|every day Dec 26/);
@@ -180,9 +179,9 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
 
 test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 days, and dated lines drop", () => {
   const data = skiData();
-  // Build day moved to Dec 25 (12-26 status re-read; a build before a read throws). Wisp's day-price total
+  // Build day moved to Dec 26 (12-26 status re-reads; a build before a read throws). Wisp's day-price total
   // ($332, read Nov 24) hid on Dec 25, so only its hiding is checked below.
-  const on = visible(skiPage("washington-dc", data, "2026-12-25"));
+  const on = visible(skiPage("washington-dc", data, "2026-12-26"));
   const totals = {
     Bryce: 2 * 102 + 87, "Bryce with rentals": 2 * 102 + 87 + 4 * 70,
     Massanutten: 2 * 99 + 90, "Massanutten, 5-year-old pays": 2 * 99 + 2 * 90, "Massanutten holidays": 2 * 112 + 102, "Bryce, kids in lessons": 2 * 102 + 2 * 70 + 260 + 275, "Massanutten with rentals": 2 * 99 + 90 + 2 * 57 + 2 * 55,
@@ -195,7 +194,7 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   // The four-pack sale ends Dec 17 (its line left the data Dec 19).
   assert.doesNotMatch(on, /\$319/);
   // Each figure hides 30 days after its own read: Wisp's day prices Nov 24, Whitetail's and the picks' Dec 13.
-  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-25")), /\$332/);
+  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-26")), /\$332/);
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2027-01-13")), /\$49|\$19\b|\$14\b|\$879/);
 });
 
@@ -228,11 +227,13 @@ test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christ
   const dc = data.cities["washington-dc"];
   const flat = (day) => visible(skiPage("washington-dc", data, day)).replace(/\s+/g, " ");
   const hill = (id) => dc.hills.find((h) => h.id === id);
-  // Build day moved from Dec 20 to Dec 25 (12-26 status re-read). The 40% sale (to Dec 20) can no longer render.
-  const day = flat("2026-12-25");
+  // Build day moved from Dec 20 to Dec 25, then Dec 26 (12-26 status re-reads). The 40% sale (to Dec 20) and the
+  // Christmas Day line (to Dec 25) can no longer render; the second is checked as gone below.
+  const day = flat("2026-12-26");
+  assert.match(day, /Bryce, open Dec 26: tickets for 4, any day to Jan 3/);
+  assert.doesNotMatch(day, /Past the bunny slope|Christmas week with a beginner/);
   assert.match(day, /any day to Jan 3/);
   assert.ok(day.includes(`From $${2 * 112 + 102} for 4, to Jan 4`) && day.includes(`from $${2 * 112 + 102 + 2 * 57 + 2 * 55} with rentals`));
-  assert.match(day, /Christmas Day: Bryce plans to ski 11 a\.m\. to 7 p\.m\./);
   assert.doesNotMatch(day, /40% off/);
   assert.doesNotMatch(flat("2026-12-26"), /Christmas Day:|Dec 23–24|may close/);
   const jan = flat("2027-01-05");

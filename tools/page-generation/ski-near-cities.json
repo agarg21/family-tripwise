@@ -1474,7 +1474,7 @@
             "alpine-valley"
           ],
           "why": "Its report, in a copy from Dec 20, had five of six carpet lifts running, on soft, wet snow. Check it again that morning. Chestnut's had the bunny slope lift closed.",
-          "until": "2026-12-26"
+          "until": "2026-12-25"
         },
         {
           "label": "One beginner day with gear and lessons",
@@ -1490,8 +1490,8 @@
           ],
           "why": "$400 for both kids, gear included, over three days.",
           "dated": {
-            "until": "2026-12-28",
-            "text": "Not open yet on Dec 21, so confirm the class dates first."
+            "until": "2026-12-31",
+            "text": "Not open yet on Dec 26; OnTheSnow expects about Dec 31, so confirm the class dates first."
           }
         },
         {
@@ -1499,7 +1499,11 @@
           "ids": [
             "grand-geneva"
           ],
-          "why": "Snow Cubs takes ages 3–6 for 90 minutes: $150 with lift ticket, rental and lesson."
+          "why": "Snow Cubs takes ages 3–6 for 90 minutes: $150 with lift ticket, rental and lesson.",
+          "dated": {
+            "until": "2027-01-01",
+            "text": "Listed as temporarily closed on Dec 26 (OnTheSnow); check it is open first."
+          }
         },
         {
           "label": "Lowest whole-hill Saturday, of the 3 hills we could price",
@@ -1515,7 +1519,11 @@
             "grand-geneva",
             "alpine-valley"
           ],
-          "why": "Grand Geneva from 3 to 9 p.m. on a Saturday is $232 for four with tax. Alpine Valley's 2–10 p.m. ticket is the same price as its daytime one."
+          "why": "Grand Geneva from 3 to 9 p.m. on a Saturday is $232 for four with tax. Alpine Valley's 2–10 p.m. ticket is the same price as its daytime one.",
+          "dated": {
+            "until": "2027-01-01",
+            "text": "Grand Geneva was listed as temporarily closed on Dec 26 (OnTheSnow); check it is open first."
+          }
         },
         {
           "label": "Epic Pass families",
@@ -1601,6 +1609,12 @@
               "label": "Hours",
               "url": "https://www.alpinevalleyresort.com/hours-2/",
               "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -1693,6 +1707,12 @@
               "url": "https://www.grandgeneva.com/ski-snow-sports",
               "read": "2026-12-23",
               "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-26",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1777,6 +1797,12 @@
               "url": "https://www.chestnutmtn.com/slope-report/",
               "read": "2026-12-20",
               "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-26",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1788,11 +1814,7 @@
             "open": true,
             "read": "2026-12-26",
             "by": "OnTheSnow",
-            "note": "7 of 18 runs open",
-            "alert": {
-              "until": "2026-12-27",
-              "text": "bunny slope lift closed on Dec 20"
-            }
+            "note": "7 of 18 runs open"
           },
           "dated": [
             {
@@ -1866,9 +1888,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Chicago",
-              "url": "https://www.onthesnow.com/chicago/projected-openings",
-              "read": "2026-12-21",
+              "label": "OnTheSnow open status and expected date",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2052,7 +2074,7 @@
       "open_first": true,
       "answer_now": {
         "until": "2026-12-27",
-        "label": "Open Dec 26: beginner lift tickets for 4, Alpine Valley",
+        "label": "Alpine Valley, open Dec 26: beginner tickets for 4",
         "figure": "$196",
         "basis": "About $627 with rentals, helmets, lessons (confirm lesson price). Whole hill: $287. Estimate for Dec 23–27, read Dec 23.",
         "hill": "alpine-valley"
@@ -2061,7 +2083,7 @@
         "until": "2027-01-03",
         "text": "Lift tickets for a Saturday; the three priced hills charge the same every day Dec 26 to Jan 3."
       },
-      "trust": "prices and rules come from each hill's own pages, read on the date shown; Villa Olivia's expected opening date comes from OnTheSnow, a ski site. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
+      "trust": "prices and rules come from each hill's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow, a ski site. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
       "closed_label": "Closed for now"
     },
     "washington-dc": {
@@ -2089,7 +2111,7 @@
         {
           "label": "Past the bunny slope",
           "text": "Bryce had no beginner trail open from the top on Dec 19",
-          "until": "2026-12-26"
+          "until": "2026-12-25"
         },
         {
           "label": "Christmas Day",
@@ -2114,7 +2136,7 @@
             "bryce"
           ],
           "why": "On Dec 19 both carpet-lift beginner areas were open, but no beginner trail from the top, so a child past the bunny slope had little to ski.",
-          "until": "2026-12-26"
+          "until": "2026-12-25"
         },
         {
           "label": "First Saturday, both kids in lessons",
@@ -2155,7 +2177,7 @@
             "liberty",
             "whitetail"
           ],
-          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 25.",
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 26.",
           "until": "2027-01-01"
         },
         {
@@ -2235,8 +2257,8 @@
             },
             {
               "label": "OnTheSnow open status",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-25",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2337,8 +2359,8 @@
             },
             {
               "label": "OnTheSnow open status",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-25",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2654,8 +2676,14 @@
             },
             {
               "label": "OnTheSnow open status and expected dates",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-25",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-26",
+              "status": true
+            },
+            {
+              "label": "Whitetail hours",
+              "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2771,6 +2799,14 @@
       "table_note_holiday": {
         "until": "2027-01-04",
         "text": "Bryce and Massanutten show their holiday prices while those last."
+      },
+      "answer_now": {
+        "until": "2026-12-28",
+        "label": "Bryce, open Dec 26: tickets for 4, any day to Jan 3",
+        "figure": "$291",
+        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
+        "hill": "bryce",
+        "read": "2026-12-13"
       }
     },
     "las-vegas": {
