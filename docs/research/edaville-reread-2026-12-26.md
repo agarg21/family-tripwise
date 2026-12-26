@@ -1,6 +1,6 @@
 # Edaville Winter Wonderland re-read (2026-12-26)
 
-Read Dec 26 (stored copies dated Dec 25 UTC). Previous read: Dec 15 (docs/research/christmas-days-parks-2026-12-21.md and holiday-cities.json).
+Read Dec 26 (stored copies dated Dec 25 UTC). Previous read: Dec 15 (docs/research/boston-christmas-reread-2026-12-15.md).
 
 | Source | Observed value | Change vs Dec 15 |
 |---|---|---|
