@@ -73,7 +73,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
-    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-25" : slug === "chicago" ? "2026-12-24" : slug === "boston" || slug === "las-vegas" ? "2026-12-21" : day));
+    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-25" : slug === "chicago" ? "2026-12-24" : slug === "boston" ? "2026-12-25" : slug === "las-vegas" ? "2026-12-21" : day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
   // Chicago's everyday answer returns after Dec 27.
@@ -105,7 +105,7 @@ test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices 
 
 test("G16 row 12: Boston family-of-4 totals match the posted ticket prices and hide after 30 days", () => {
   const data = skiData();
-  const on = visible(skiPage("boston", data, "2026-12-21"));
+  const on = visible(skiPage("boston", data, "2026-12-25"));
   const totals = { "Blue Hills": 3 * 62 + 30, Nashoba: 3 * 80 + 39, Wachusett: 2 * 75 + 70 + 25, "Wachusett twilight": 2 * 58 + 52 + 25, "Pats Peak": 2 * 105 + 95 + 24, "Pats Peak Mon–Thu": 2 * 76 + 66 };
   for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
   assert.doesNotMatch(on, /not posted yet/);
@@ -268,10 +268,11 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   assert.ok(ny.hills.every((h) => h.status), "every hill says open or not");
   // Build day moved to Dec 25: Mountain Creek's status is now read on its own pages that day (validation rejects a read after the build day).
   const day = flat("2026-12-25");
-  assert.match(day, /Open, checked Dec 20–21: Big SNOW American Dream , Belleayre and Camelback/);
+  // 12-26 re-read (OnTheSnow, Dec 25 state): Belleayre open, Camelback "temporarily closed", new dates for Mount Peter and Mountain Creek.
+  assert.match(day, /Open, checked Dec 21–25: Big SNOW American Dream and Belleayre/);
   // Daily code reads move this date (resort-status.json; the Dec 25 read also had 0 of 12 lifts).
-  assert.match(day, /Closed, checked Dec 2[45]: Hunter Mountain/);
-  assert.match(day, /Not open yet, checked Dec 20–25: Thunder Ridge \(about Dec 26\), Mount Peter \(about Dec 26\) and Mountain Creek \. Dates, and some statuses, from OnTheSnow/);
+  assert.match(day, /Closed for now, checked Dec 2[45]: Camelback and Hunter Mountain/);
+  assert.match(day, /Not open yet, checked Dec 25: Mount Peter \(about Dec 31\), Mountain Creek \(about Dec 31\) and Thunder Ridge \. Dates, and some statuses, from OnTheSnow/);
   // Its own report replaces the overdue OnTheSnow date (12-25 re-read).
   assert.match(day, /Not open yet, checked Dec 25\. Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way/);
   assert.doesNotMatch(day, /Mountain Creek \(was expected/);
@@ -280,39 +281,54 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   assert.doesNotMatch(day, /not open Dec 14|opening date as of Dec|stay tuned/, "the Dec 14 lines are gone");
   // Open hills lead the table, and the figure matches the open hill's own card.
   assert.ok(day.indexOf("East Rutherford, NJ") < day.indexOf("Patterson, NY"));
-  assert.ok(ny.answer_now.figure.startsWith(hill("big-snow").card_figure.figure));
-  // Its price is for a non-holiday weekday, so the lead ends Dec 24.
-  assert.doesNotMatch(flat("2026-12-25"), /Open now and priced/);
+  // Dec 26 to Jan 1 the lead is the cheapest holiday-week price (Thunder Ridge uses weekend prices in holiday weeks), saying it was not open and which hills were.
+  assert.ok(ny.answer_now.figure.startsWith(hill("thunder-ridge").card_figure.figure));
+  assert.doesNotMatch(flat("2026-12-25"), /Open now and priced|Dec 26–Jan 1, cheapest/);
+  // Each open hill keeps its own check date (a date passing never renews Big SNOW's Dec 21 read).
+  assert.match(flat("2026-12-26"), /Dec 26–Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 25 \$283 \$86 adult, \$76 age 8, \$35 age 5; estimate, rentals extra\. Open when checked: Belleayre Dec 25, Big SNOW Dec 21; no holiday price posted\./);
+  assert.match(flat("2027-01-02"), /Cheapest Saturday we could price for 4: Thunder Ridge \$283/);
   // Hand reads age out after a week; those hills are named instead of vanishing.
-  const reads = flat("2026-12-28");
-  assert.match(reads, /Check first, no read this week:[^.]*Belleayre[^.]*Camelback/);
-  assert.match(reads, /Cheapest Saturday we could price for 4: Thunder Ridge \$283/);
+  const reads = flat("2026-12-29");
+  assert.match(reads, /Check first, no read this week: Big SNOW American Dream/);
+  assert.match(reads, /Closed for now, checked Dec 25: Camelback/);
+  assert.match(reads, /Dec 26–Jan 1, cheapest we priced for 4: Thunder Ridge/);
   assert.doesNotMatch(reads, /None of the three|Not open yet on Dec 20|Not open yet: its Dec 23|This week, outdoors|tubing was closed|Open now and priced/);
   assert.doesNotMatch(flat("2026-12-26"), /Christmas Day: |Christmas Eve: /);
   assert.doesNotMatch(flat("2027-01-05"), /checked Dec|Check first|was expected|Christmas Eve/);
-  assert.equal(hillStatus(hill("camelback"), "2026-12-28", {}), null, "a hand read shows for a week");
+  assert.equal(hillStatus(hill("camelback"), "2027-01-02", {}), null, "a hand read shows for a week");
+  assert.ok(hillStatus(hill("camelback"), "2027-01-01", {}).closed);
   // Hunter follows the daily lift count.
   const later = hillStatus(hill("hunter"), "2026-12-24", { "hunter-mountain": { read_et: { date: "2026-12-23" }, lifts: [7, 12] } });
   assert.deepEqual([later.open, later.read, later.note], [true, "2026-12-23", "7 of 12 lifts open"]);
 });
 
 test("G16 (12-22): Boston Christmas week leads with open hills, then the everyday answer", () => {
-  const dec22 = skiPage("boston", skiData(), "2026-12-22");
-  assert.match(dec22, /Mon–Thu to Dec 24: Pats Peak/);
-  assert.match(dec22, /Open, checked Dec 20–21/);
-  assert.match(dec22, /Not open yet, checked Dec 21/);
+  // Build day moved to Dec 25: the 12-26 status sources are dated Dec 25 (a build before a read throws).
+  const dec22 = skiPage("boston", skiData(), "2026-12-25");
   assert.match(dec22, /Christmas Day: 4 p\.m\. to 9:30 p\.m\./);
-  // Open hills lead the table.
-  const table = dec22.slice(dec22.indexOf("ski-table-title"), dec22.indexOf("</table>"));
-  assert.ok(table.indexOf("#wachusett") < table.indexOf("#blue-hills") && table.indexOf("#pats-peak") < table.indexOf("#nashoba"));
+  // Pats Peak, open when checked Dec 25, leads with its holiday all-day price through Jan 1, then the everyday answer returns.
+  assert.match(dec22, /Open Dec 25, holiday prices: Pats Peak, NH, all day for 4/);
+  assert.match(skiPage("boston", skiData(), "2027-01-02"), /Cheapest daytime Saturday for 4[\s\S]{0,400}check it has opened/);
+  // 12-26 re-read (Dec 25 state): Pats Peak open (OnTheSnow), Wachusett shut Dec 24-25 for rain (its own report), Blue Hills and Nashoba with no date.
   const dec26 = skiPage("boston", skiData(), "2026-12-26");
+  const flat26 = visible(dec26).replace(/\s+/g, " ");
+  assert.match(flat26, /Open, checked Dec 25: Pats Peak/);
+  assert.match(flat26, /Closed for now, checked Dec 25: Wachusett Mountain/);
+  assert.match(flat26, /Not open yet, checked Dec 25: Blue Hills Ski Area and Nashoba Valley Ski Area/);
+  assert.match(flat26, /shut Dec 24 and 25 for rain and reopen Dec 26/);
+  assert.match(flat26, /Wachusett Mountain \(its report planned to reopen Dec 26; check first\)/);
+  assert.doesNotMatch(visible(skiPage("boston", skiData(), "2026-12-27")), /planned to reopen Dec 26; check first/);
+  assert.doesNotMatch(flat26, /was expected about Dec 26/);
+  // Open hills lead the table.
+  const table = dec26.slice(dec26.indexOf("ski-table-title"), dec26.indexOf("</table>"));
+  assert.ok(table.indexOf("#pats-peak") < table.indexOf("#blue-hills") && table.indexOf("#pats-peak") < table.indexOf("#nashoba"));
   assert.doesNotMatch(dec26, /to Dec 24: Pats Peak/);
   assert.doesNotMatch(dec22, /school-break days: 8 a.m. to 9:30/);
   assert.match(dec26, /school-break days: 8 a.m. to 9:30/);
   assert.doesNotMatch(dec26, /Christmas Day: 4 p\.m\./);
   assert.match(dec26, /charge Saturday prices every day Dec 26 to Jan 1/);
   // Hand reads age out after a week, so nothing claims a hill is open on stale reads.
-  assert.doesNotMatch(skiPage("boston", skiData(), "2026-12-29"), /Open, checked Dec 2[01]/);
+  assert.doesNotMatch(skiPage("boston", skiData(), "2027-01-02"), /Open, checked Dec 2[015]/);
 });
 
 test("G16 (12-22): Las Vegas says both hills are open in Christmas week, with holiday hours", () => {

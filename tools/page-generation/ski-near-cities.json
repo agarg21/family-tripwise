@@ -51,7 +51,7 @@
             "camelback"
           ],
           "why": "On Dec 20 Belleayre listed two learning areas open, with thin and bare patches; Camelback had one easiest run and thin cover. Belleayre lists kids' group lessons on weekends and daily Dec 26 to Jan 1, so ask about Dec 21–24.",
-          "until": "2026-12-26"
+          "until": "2026-12-25"
         },
         {
           "label": "Under 6, first time on snow",
@@ -163,8 +163,8 @@
             },
             {
               "label": "OnTheSnow, New York",
-              "url": "https://www.onthesnow.com/new-york/open-resorts",
-              "read": "2026-12-20",
+              "url": "https://www.onthesnow.com/new-york/skireport",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -175,9 +175,9 @@
           "table_detail": "Saturday: $86 adult, $76 ages 6–12, $35 ages 5 and under.",
           "status": {
             "open": false,
-            "read": "2026-12-21",
-            "note": "Its hours page gives no opening date",
-            "projected": "2026-12-26"
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "OnTheSnow lists 0 of 6 lifts and no opening date"
           },
           "dated": [
             {
@@ -248,8 +248,8 @@
             },
             {
               "label": "OnTheSnow, New York",
-              "url": "https://www.onthesnow.com/new-york/open-resorts",
-              "read": "2026-12-20",
+              "url": "https://www.onthesnow.com/new-york/skireport",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -260,10 +260,10 @@
           "table_detail": "Saturday: $89 adult, $85 ages 5–11.",
           "status": {
             "open": false,
-            "read": "2026-12-20",
+            "read": "2026-12-25",
             "by": "OnTheSnow",
-            "note": "Its own report, dated Dec 14, had every ski trail closed",
-            "projected": "2026-12-26"
+            "note": "0 of 7 lifts open",
+            "projected": "2026-12-31"
           },
           "dated": [
             {
@@ -337,9 +337,9 @@
               "read": "2026-12-14"
             },
             {
-              "label": "OnTheSnow, New Jersey",
-              "url": "https://www.onthesnow.com/new-jersey/open-resorts",
-              "read": "2026-12-20",
+              "label": "OnTheSnow, Mid-Atlantic",
+              "url": "https://www.onthesnow.com/mid-atlantic/skireport",
+              "read": "2026-12-25",
               "status": true
             },
             {
@@ -363,7 +363,8 @@
           "status": {
             "open": false,
             "read": "2026-12-25",
-            "note": "Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way; its winter page still says opening day is coming soon"
+            "note": "Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way; its winter page still says opening day is coming soon",
+            "projected": "2026-12-31"
           },
           "book": {
             "label": "Mountain Creek day tickets",
@@ -495,6 +496,12 @@
               "url": "https://www.belleayre.com/mountain/conditions/",
               "read": "2026-12-20",
               "status": true
+            },
+            {
+              "label": "OnTheSnow, New York",
+              "url": "https://www.onthesnow.com/new-york/skireport",
+              "read": "2026-12-25",
+              "status": true
             }
           ],
           "card_figure": {
@@ -504,8 +511,9 @@
           "table_detail": "It says booking earlier costs less.",
           "status": {
             "open": true,
-            "read": "2026-12-20",
-            "note": "Its Dec 20 morning report listed 5 of 7 lifts, 11 of 62 trails and two learning areas; it warned of thin and bare patches"
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "3 of 8 lifts and 10 of 62 runs open"
           },
           "book": {
             "label": "Tickets for your date",
@@ -558,6 +566,12 @@
               "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
               "read": "2026-12-20",
               "status": true
+            },
+            {
+              "label": "OnTheSnow, Mid-Atlantic",
+              "url": "https://www.onthesnow.com/mid-atlantic/skireport",
+              "read": "2026-12-25",
+              "status": true
             }
           ],
           "card_figure": {
@@ -566,9 +580,11 @@
           },
           "table_detail": "Prices show only when you book.",
           "status": {
-            "open": true,
-            "read": "2026-12-20",
-            "note": "Opened Dec 20 with 2 lifts and 4 trails, one of them easiest; it warned of thin cover"
+            "open": false,
+            "closed": true,
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "Listed as temporarily closed, 0 of 12 lifts open"
           },
           "dated": [
             {
@@ -756,13 +772,15 @@
       "open_first": true,
       "picks_note": "Our picks from the hills' published details, not from a visit. We don't check snow ourselves: any snow note is the hill's own, on its date. See its snow report before you go.",
       "answer_now": {
-        "until": "2026-12-24",
-        "label": "Open now and priced for 4: Big SNOW, indoors",
-        "figure": "$324.96 + tax",
-        "basis": "Two hours with rentals, non-holiday weekday; estimate. Its page doesn't say which price applies Dec 21–24, so check your date.",
-        "hill": "big-snow"
+        "until": "2027-01-01",
+        "label": "Dec 26–Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 25",
+        "figure": "$283",
+        "basis": "$86 adult, $76 age 8, $35 age 5; estimate, rentals extra. Open when checked: Belleayre Dec 25, Big SNOW Dec 21; no holiday price posted.",
+        "hill": "thunder-ridge",
+        "from": "2026-12-26"
       },
-      "trust": "prices and rules come from each hill's and pass's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow. We haven't skied these hills, and we don't check snow, crowds or safety ourselves."
+      "trust": "prices and rules come from each hill's and pass's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
+      "closed_label": "Closed for now"
     },
     "boston": {
       "place": "Boston",
@@ -776,7 +794,7 @@
       "answer": {
         "label": "Cheapest daytime Saturday for 4, full‑mountain tickets: Blue Hills",
         "figure": "$216",
-        "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate, rentals extra, read Dec 14.",
+        "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate; rentals extra; check it has opened.",
         "hill": "blue-hills"
       },
       "bullets": [
@@ -925,9 +943,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Boston",
-              "url": "https://www.onthesnow.com/boston/projected-openings",
-              "read": "2026-12-21",
+              "label": "OnTheSnow, Massachusetts",
+              "url": "https://www.onthesnow.com/massachusetts/skireport",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -937,10 +955,9 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-21",
+            "read": "2026-12-25",
             "by": "OnTheSnow",
-            "note": "Its own conditions page still showed last March's report",
-            "projected": "2026-12-26"
+            "note": "OnTheSnow lists 0 of 4 lifts and no opening date"
           },
           "dated": [
             {
@@ -1024,9 +1041,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Boston",
-              "url": "https://www.onthesnow.com/boston/projected-openings",
-              "read": "2026-12-21",
+              "label": "OnTheSnow, Massachusetts",
+              "url": "https://www.onthesnow.com/massachusetts/skireport",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -1036,10 +1053,9 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-21",
+            "read": "2026-12-25",
             "by": "OnTheSnow",
-            "note": "Its hours page listed every day closed, and says early-season hours vary before Dec 25",
-            "projected": "2026-12-26"
+            "note": "OnTheSnow lists 0 of 10 lifts and no opening date"
           },
           "dated": [
             {
@@ -1101,13 +1117,19 @@
             {
               "label": "Snow report",
               "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
-              "read": "2026-12-20",
+              "read": "2026-12-25",
               "status": true
             },
             {
               "label": "Hours",
               "url": "https://www.wachusett.com/the-mountain/your-visit/hours/",
               "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow, Wachusett",
+              "url": "https://www.onthesnow.com/massachusetts/wachusett-mountain-ski-area/skireport",
+              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -1150,9 +1172,15 @@
             ]
           ],
           "status": {
-            "open": true,
-            "read": "2026-12-20",
-            "note": "Its Sunday, Dec 20 report listed 3 of 3 lifts and 4 trails open on early-season snow, 1 to 3 in. deep; snow guns may run on open trails"
+            "open": false,
+            "closed": true,
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "Listed as temporarily closed, 0 of 8 lifts open; its own report, dated Dec 23, said it would shut Dec 24 and 25 for rain and reopen Dec 26",
+            "alert": {
+              "until": "2026-12-26",
+              "text": "its report planned to reopen Dec 26; check first"
+            }
           },
           "dated": [
             {
@@ -1257,6 +1285,12 @@
               "url": "https://www.patspeak.com/the-mountain/mountain-info/lift-operating-hours/",
               "read": "2026-12-21",
               "status": true
+            },
+            {
+              "label": "OnTheSnow, New England",
+              "url": "https://www.onthesnow.com/new-england/skireport",
+              "read": "2026-12-25",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1265,12 +1299,9 @@
           },
           "status": {
             "open": true,
-            "read": "2026-12-21",
-            "note": "Its snow report page says it is open 9 a.m. to 4 p.m. through Dec 24; its lift and trail counts didn't load for us",
-            "alert": {
-              "until": "2026-12-25",
-              "text": "closed Christmas Day"
-            }
+            "read": "2026-12-25",
+            "by": "OnTheSnow",
+            "note": "5 of 11 lifts and 5 of 28 runs open"
           },
           "dated": [
             {
@@ -1380,16 +1411,17 @@
       },
       "open_first": true,
       "answer_now": {
-        "until": "2026-12-24",
-        "label": "Mon–Thu to Dec 24: Pats Peak, NH, tickets for 4 online",
-        "figure": "$218",
-        "basis": "$76 per adult, $66 age 8, age 5 free. Estimate, rentals extra, read Dec 14.",
+        "until": "2027-01-01",
+        "label": "Open Dec 25, holiday prices: Pats Peak, NH, all day for 4",
+        "figure": "$329",
+        "basis": "$105 per adult, $95 age 8, $24 age 5. Estimate, rentals extra, read Dec 14.",
         "hill": "pats-peak"
       },
       "table_note_holiday": {
         "until": "2027-01-01",
         "text": "Rentals extra; sessions differ in length. Blue Hills, Wachusett and Pats Peak charge Saturday prices every day Dec 26 to Jan 1."
-      }
+      },
+      "closed_label": "Closed for now"
     },
     "chicago": {
       "place": "Chicago",
