@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=5
-run: {id: 2026-12-26T10:04Z, started_at: 2026-12-26T10:04Z}
-last_public_release: e2cd81c1 12-26 G16 Royal Caribbean terms re-read: Dash For Deals (book Dec 22-28, per cabin) card on the Black Friday page, RC card checked Dec 26; before: bcb1e475
+today: 2026-12-26 transactions=6
+run: none
+last_public_release: 29ca2d63 12-26 G16 Boston Greenway Ferris wheel holiday hours (daily to Jan 3, noon to 8/9) + optional Tue Dec 29 stop; before: e2cd81c1
 active: none
 
 ## Holds (what, unblock)
@@ -36,6 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 3; older in ops/runs)
+- 12-26 10Z run (Dec 26 ET) G16 Boston Greenway wheel hours re-read (HOLDS), live 29ca2d63: open daily Dec 26-Jan 3 (Sun-Thu noon-8, Fri-Sat noon-9); Tue Dec 29 optional stop (≈ $16 for 4, not in total). Reviews: integrity PASS_WITH_P3 (fixed), persona 4.42, design 4.0. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
 - 12-26 09Z run (Dec 26 ET) G16 RC terms re-read (HOLDS), live e2cd81c1: new unpriced Dash For Deals card (per cabin, to Dec 28), RC card dated Dec 26. Reviews: integrity PASS_WITH_P3, persona 4.27, design 4.14. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
 - 12-26 08Z run (Dec 26 ET) G16 SeaWorld Orlando Christmas event page re-read (HOLDS), live bcb1e475 on 2 pages. Reviews: integrity PASS_WITH_P3 (P3 price_observed_on fixed), persona 4.0, design 4.0. NEXT: G05 sweep after 06:00 ET; resort-facts artifact after 15:23Z.
-- 12-26 07Z run (Dec 26 ET) G19 Boston+NYC ski open-or-closed re-read, live 59ca73ca. Claim commit also carried the daily this-week refresh. Reviews: integrity PASS_WITH_P3 (cycle 3), persona 4.0 both pages (cycle 3), design 4.0. NEXT: HOLDS due re-reads; G05 sweep after 06:00 ET.

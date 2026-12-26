@@ -55,7 +55,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-30 | DC itinerary Dec 31 Metro: may add 'free from 8 p.m.' (Metro, Dec 20).
 - 2027-01-10 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): no end date; re-read offer + ticket-price pages by Jan 14, then extend past Jan 15 or let it drop (the Black Friday page then needs A5). P3s: under-3 rule, link as a button, $654 line in the post.
-- 2026-12-26 | Boston Dec 26-30 (9113c582): Greenway wheel hours for Dec 28-30 not posted Dec 18; re-read, update the plan. Disney On Ice $ leaves the page after Dec 29.
+- 2026-12-30 | Boston Dec 26-30: Disney On Ice $ leaves the page after Dec 29 (check it did). Greenway wheel hours read Dec 26 (29ca2d63).
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2027-01-01 | DC ski (99ba3d22, dc-ski-status-2026-12-26.md): hand statuses (read Dec 25) vanish Jan 2: re-read OnTheSnow + Bryce/Massanutten; Whitetail due Dec 26, Wisp Dec 28.
 - 2026-12-28 | Chicago ski page (f03b9d12): hand reads leave Dec 27-28; re-read the 5 hills' reports (Villa Olivia opened?).
