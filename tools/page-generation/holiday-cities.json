@@ -21402,7 +21402,7 @@
                 },
                 {
                   "at": "From noon",
-                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, less than a mile away. Buy tickets at the carousel booth. It also runs Sunday, noon to 8."
+                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, less than a mile away. Buy tickets at the carousel booth. It runs daily to Jan 3."
                 }
               ]
             },
@@ -21453,6 +21453,10 @@
                 {
                   "at": "Around lunch",
                   "text": "{link:quincy-market-tree|Quincy Market's Christmas tree}, free and a short walk away, with food nearby. It's prettier after dark if you can come back."
+                },
+                {
+                  "at": "After lunch",
+                  "text": "if the kids want a ride, {link:greenway-ferris-wheel|the Greenway Ferris wheel} is close by, noon to 8 p.m., {cost:greenway-ferris-wheel}, not in our total."
                 }
               ]
             },
@@ -22792,22 +22796,10 @@
           "name": "Frostival Ferris Wheel on the Greenway",
           "place": "Rose Kennedy Greenway, by the Greenway Carousel, downtown Boston",
           "dates": [
-            "Thu 3 to 8 p.m., Fri and Sat noon to 9 p.m., Sun noon to 8 p.m.",
-            {
-              "text": "Usually closed Mon to Wed, but the Greenway says it will post extra hours for Dec 28 to 30; check its calendar.",
-              "until": "2026-12-30"
-            }
+            "Open daily to Jan 3: Sun to Thu noon to 8 p.m., Fri and Sat noon to 9 p.m."
           ],
           "table_when": [
-            {
-              "text": "Thu to Sun; Dec 28 to 30, check hours",
-              "until": "2026-12-30"
-            },
-            {
-              "text": "Thu to Sun",
-              "from": "2026-12-31",
-              "until": "2027-01-03"
-            }
+            "Daily to Jan 3, from noon"
           ],
           "start_on": "2026-12-03",
           "end_on": "2027-01-03",
@@ -22822,10 +22814,10 @@
           ],
           "extra": "The carousel next door has its own tickets.",
           "watch": "The page warns that the ground can be slippery as you get off.",
-          "observed_on": "2026-12-18",
+          "observed_on": "2026-12-25",
           "sources": [
             {
-              "label": "The Greenway: Ferris wheel (price, hours, rules)",
+              "label": "The Greenway: Ferris wheel (price, holiday hours, rules)",
               "url": "https://www.rosekennedygreenway.org/ferris-wheel"
             },
             {
