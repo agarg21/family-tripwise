@@ -257,8 +257,10 @@
         },
         {
           "label": "Parking",
-          "text": "Free in Lot D, the Tiered Lots and Lot E (overflow on busy days); paid preferred parking sits closest to the slopes. A free MOOver shuttle runs to the Clocktower in the main base area.",
-          "source": "getting-here"
+          "text": "Free all day in Lot D, the Tiered Lots and Lot E (overflow), a 5-minute walk. Closer lots charge on weekends and Dec 28-Jan 1, Jan 18 and Feb 15-19 (pay in the Passport Parking app); every lot is free after 1 p.m. A car with 4 or more people parks free in the Lower Carinthia carpool lot on those days. A free MOOver shuttle runs to the Clocktower.",
+          "until": "2027-01-01",
+          "after": "Free all day in Lot D, the Tiered Lots and Lot E (overflow), a 5-minute walk. Closer lots charge on weekends, Jan 18 and Feb 15-19 (pay in the Passport Parking app); every lot is free after 1 p.m. A car with 4 or more people parks free in the Lower Carinthia carpool lot on those days. A free MOOver shuttle runs to the Clocktower.",
+          "source": "parking"
         }
       ],
       "prices": [
@@ -301,6 +303,11 @@
         "getting-here": {
           "label": "Getting to Mount Snow",
           "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/getting-here.aspx"
+        },
+        "parking": {
+          "label": "Mount Snow parking",
+          "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/getting-here.aspx",
+          "read": "2026-12-26"
         },
         "mountain-info": {
           "label": "Mount Snow mountain info",
