@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=0
-run: {id: 2026-12-27T05:04:09Z, started_at: 2026-12-27T05:04:09Z}
-last_public_release: 1c2dea4a 12-26 G22 in_app tag on page_view (D70) + privacy line; before: 02dc9535
+today: 2026-12-27 transactions=1
+run: none
+last_public_release: b96a6f86 12-27 G19 DC ski prices re-read Dec 26 (hide Jan 26); before: 1c2dea4a
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 05Z run (Dec 27 ET) daily refresh 9507f021; G19 DC ski prices re-read Dec 26 (Dec 26 artifact + 4 WebFetch copies; figures unchanged, hide Jan 26; Massanutten 7-12 group price added). Integrity PASS_WITH_P3, persona 4.08, design 4.14. b96a6f86 live (release.json + page checked). Orlando lanterns FAQ waits to Dec 29 (weekly rule); NYE sell-outs: no change.
 - 12-27 04Z run (Dec 26 ET) G22 (D70): analytics.js sends in_app (app name only; Instagram before Facebook) on config; ga-snapshot splits Direct by in_app; privacy line. Integrity PASS_WITH_P3 (2 P3s fixed); persona/design not required (text-only privacy line, as G21). 1c2dea4a live (analytics.js + privacy checked).
-- 12-27 03Z run (Dec 26 ET) G16 trend flag t-9bf5a0a711 (WGN: Pullman holiday train display) dropped: WGN, NPS event pages and friendsofpullman.com all unreadable; readable pages stale (2024 dates). No page change; no transaction.
