@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=19
-run: {id: 2026-12-27T03:04Z, started_at: 2026-12-27T03:04Z}
+run: none
 last_public_release: 02dc9535 12-27 G16 SD Kwanzaa nights at WorldBeat Center (free, Dec 26-30); before: 4156da9c
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 03Z run (Dec 26 ET) G16 trend flag t-9bf5a0a711 (WGN: Pullman holiday train display) dropped: WGN, NPS event pages and friendsofpullman.com all unreadable; readable pages stale (2024 dates). No page change; no transaction.
 - 12-27 02Z run (Dec 26 ET) G16 trend flag t-99f6d9a2db (FOX 5: WorldBeat kids' Kwanzaa camp): camp was Dec 26 only (past); built the free nightly Kwanzaa celebration Dec 26-30 (WorldBeat pages read Dec 26) as a SD card, table row and news line; drops after Dec 30. Integrity FAIL c1 (unread FOX 5 cited) -> PASS_WITH_P3; persona 3.83 -> 3.92; design 4.14. 02dc9535 live. Left: Chicago Pullman train display flag (t-9bf5a0a711).
-- 12-27 01Z run (Dec 26 ET) G19 hand price lists: Okemo, Mount Snow, Sugarbush, Stratton, Heavenly re-checked figure by figure in the Dec 26 artifact; prices_read Dec 26 (hide Jan 26). Heavenly "no refunds for weather or illness" (Nov 17) not on the Dec 26 page: now "ill child won't be admitted". Integrity FAIL c1 -> PASS_WITH_P3; persona 4.0; design 4.1. 4156da9c live. New trend flag SD WorldBeat Kwanzaa kids camp (t-99f6d9a2db) left.
