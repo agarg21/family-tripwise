@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=12
-run: {id: 2026-12-27T19:04:02Z, started_at: 2026-12-27T19:04:02Z}
-last_public_release: 94a58a23 12-27 G19 ski snippets: ticket $ promised only when shown (73 pages); before: 157611c0
+today: 2026-12-27 transactions=13
+run: none
+last_public_release: 5dceefcf 12-27 G19 kids' ticket ages 5-12 on 5 Vail Resorts pages + Chicago test fix (main deploy was red since d92f64d8); before: 94a58a23
 active: none
 
 ## Holds (what, unblock)
@@ -21,7 +21,7 @@ active: none
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) hide Jan 19: Windham, Killington, Winter Park (c6eae7cc), Okemo, Mount Snow, Sugarbush, Stratton, Heavenly (4156da9c), Jay Peak, Stowe, Seven Springs, Bogus Basin (08acfc8b), Holiday Valley, Mt Bachelor, Snowbird (54a7ab95), Breckenridge, Park City, Vail (0581ffa2) re-read Dec 26; Northstar peak list and Crested Butte getting-here page not in the text; Copper, Telluride, Jackson Hole (3ede0157), Timberline, Wolf Creek, Deer Valley (1ba7d67f), Crested Butte, Northstar, Stevens Pass (401c1d57) done Dec 27: no hand list left at Dec 19 (all hide Jan 26). Killington 'remains closed' line on every page is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
-- GSC: newest snapshot 12-26, collected 16:27Z (data to Dec 24: 45 clicks / 12,532 impr., 165/190 priority indexed); scoreboard refreshed 12-25 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
+- GSC: newest snapshot 12-27, collected 16:58Z (data to Dec 25: 43 clicks / 12,883 impr., 162/190 priority indexed); scoreboard refreshed 12-25 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
 - PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-27 17Z run (Dec 27 ET) NYC ski prices re-read (live 157611c0): 9 official pages, figures unchanged, dated Dec 26 (hide Jan 25); Big SNOW holiday dates + 3-visit sale; Belleayre/SKI NY wording to the read. Integrity PASS (2nd cycle); persona 3.67; design 4.0. Trend flags closed: Mommy Poppins DC + Orlando free-January lists (evergreen, no new event). Lantern FAQ re-read moved to Dec 29 (weekly rule; read Dec 22). NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
 - 12-27 18Z run (Dec 27 ET) ski snippets (live 94a58a23): meta/og on 73 resort pages promised adult and kid ticket $ beside "Day prices not listed" (persona P2, Park City); now "links to its own cams and lift ticket page"; one-price cards "the lift ticket prices it lists". Integrity PASS c2, persona 3.83, design 4.0. Lock not claimed (missed; no conflict). NEXT: resort-status after 18:30Z; G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
+- 12-27 19Z run (Dec 27 ET) kids' ticket ages (live 5dceefcf): Heavenly, Liberty, Seven Springs, Beaver Creek, Crested Butte showed kids' tickets 0-12 (a second age picker on the Vail Resorts home page); now 5-12 from the lift-ticket picker (Dec 26 artifact); validator rejects that quote. Main deploy was red since 18:44Z (Chicago test pinned 'Dec 25-26|26'; Wilmot's Dec 27 read): fixed. Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: trend flag t-38f6188f7a (Mommy Poppins Chicago January list); G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
