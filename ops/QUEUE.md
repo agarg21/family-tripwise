@@ -6,11 +6,18 @@ G16 first (owner 11-24: holidays first), then R1, then G items; Q items only for
 open · L · owner: D32 Approved · gate: none; before G15/D23
 No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar: docs/plan/holiday-calendar-2026.md; if nothing higher is due, take the earliest open row past its watch-from and mark it there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. Step 3 left: a second photo; Orlando fold P3s: summary 5 lines on phones (names plain); 'from' covers 2 unpriced shows; a pick past paid_fold could fold 1 row. (d) `christmas_open` (c5a3d534) leaves after Dec 25. `forecast` lines live in 6 cities (HOLDS). P3s: weather line above the date rows on phones; forecast paragraphs to 30 words; one name for rain plans; 'More options' line 16 px with a 44 px tap area; SA rain pick order (aquarium first). NYC tubing: a photo that shows tubing; shorter cards.
 
-## R2 School breaks (D56; owner session; operator skips)
-Spring-break deals page + CPS breaks: parked until January.
+## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
+open · L · owner: D71 Approved · gate: none
+docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one per run, same rules and reviews as G16. Sprint (docs/plan/sprint-2027-01.md) wants rows 1, 2 and 5 by Jan 10. Seasonal URLs stay live with dated results (lifecycle section).
+
+## G24 AI-assistant visibility on-page (owner D71)
+open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
+Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
+
+## R2 School breaks (D56): moved into G23 (seasonal-calendar-2027.md), 12-27.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 build only)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK.
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
@@ -68,7 +75,7 @@ No reels (D46). Beaches page only. Blocked (no unchanged retry): margaritavillea
 
 ## NOT NOW (do not select; the site itself is not frozen)
 - G12 flight costs: waits for the SERPAPI_API_KEY (T3).
-- Newsletter (owner 11-03: too early), analytics (revisit when G16 pages launch), press pitches (after G16 pages), Pinterest (later), YouTube, TikTok.
+- Newsletter (owner 11-03: too early), Pinterest (later), YouTube, TikTok.
 - Offline CLIs, source-governance pilot, evidence-batch tooling.
 - New micro-calculators that only multiply typed numbers.
 - Community drafts, outreach, monetization (need owner approval).

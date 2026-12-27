@@ -2,7 +2,7 @@
 Approved.
 
 ## Decisions
-- D1 Operating model: Approved: cloud task, hourly (12-09), to 2027-01-15 17:00 ET; 1 txn/run; not owner's Mac.
+- D1 Operating model: Approved: cloud task, hourly (12-09), no end date (12-27 "We will keep running"); 1 txn/run; not owner's Mac.
 - D4 Batches: Approved: staleness sweep, nav, heroes, lodging readability; no URL/index changes.
 - D5 Byline Miles Rowan.
 - D7 Sources: Approved: official pages ≤1/URL/run and /week, robots.txt; any public site readable; no logins/forms/bypass.
@@ -28,16 +28,16 @@ Approved.
 - D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
 - D44 Review (11-11): Approved: review-2026-11-11.md is plan of record; backlog = QUEUE R1.
 - D45 (11-11): keep pace; 4 city ski pages; #15 no.
-- D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off; Bing later.
+- D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off.
 - D47–D49 (11-14/15): Approved: resort conditions pages; cam reads publish after an automated check.
 - D50–D52: Approved: no-offer brand pages use the guide bar; holiday Event markup fields; #12 shorten 10 pages, keep all facts.
-- D53 (11-24): Approved: ended deals link what's on now; recurring-deal pages (RC/NCL/MSC/Great Wolf); #12 layout-only, D39 re-reads queued; NYC hotels 4th design round. Holidays first.
+- D53 (11-24): Approved: ended deals link what's on now; recurring-deal pages (RC/NCL/MSC/Great Wolf); #12 layout-only, D39 re-reads queued.
 - D54 (11-25): Approved: ski city pages; shortlist resorts as cams allow; NYC snow tubing; NYE page per holiday city.
 - D55/D57 (11-25/26): every resort's status page daily to 04-15; counts by code.
 - D56 (11-26): Approved: R2 school breaks + DataForSEO; expand deals/snow; no local parent FB groups.
 - D58 (11-27): Approved: OWNER.md limit 4 KB -> 6 KB; Muse reviews answered daily (AGENTS).
 - D59 (11-27): Approved: ~55 more resort conditions pages as each resort passes the automated read check.
-- D60 (11-28): Approved: room-setup pages (NYC model) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC; only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
+- D60 (11-28): Approved: room-setup pages (NYC model) per city; only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
 - D62 (11-29): Approved: quality program Dec-Feb: raise existing pages first, highest impressions first; automate research/refreshes; logged experiments.
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife+2 kids OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
 - D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
@@ -48,6 +48,7 @@ Approved.
 - D67 (12-07): Approved: holiday study keeps dated past results.
 - D68 (12-07): Approved: picks 12-07 row 4 (ski title "Is <Resort> Open Today?", all pages).
 - D69 (12-24): Approved: GA4 like Conditions Now; privacy page first; totals-only daily snapshot. 12-25 "Yes": release (no EU/UK cookies). Spec docs/plan/analytics-2026-12.md.
+- D71 (12-27): Approved: sprint mode, docs/plan/sprint-2027-01.md (seasonal calendar, keep seasonal URLs, links, analytics, AI).
 - D70 (12-26): owner "Yes, let's add tag": in_app tag on page_view like Conditions Now (spec step 2b). Post links already carry utm.
 
 ## Owner tasks
