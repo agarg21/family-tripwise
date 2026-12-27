@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=10
-run: {id: 2026-12-27T16:06Z, started_at: 2026-12-27T16:06Z}
+run: none
 last_public_release: 401c1d57 12-27 G19 price lists batch 8 (Crested Butte, Northstar, Stevens Pass); before: 1ba7d67f
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-27 15Z run (Dec 27 ET) G19 ski price lists batch 8 (live 401c1d57): Crested Butte, Northstar, Stevens Pass re-read in the Dec 26 artifact (prices_read Dec 26). Northstar basis fixed: carpool-free is Village View only (Preferred lot charges regardless); 1pm time gone; peak lists = Nov 17 reads 'through Jan 3'. Trend flag Orlando Fringe closed (no family content). Integrity PASS_WITH_P3; persona 3.83; design 3.86 -> 4.0. NEXT: seo-qa warns LV stay page Tahiti Village pool notice ends Jan 1 (fix before it blocks); trend flags NYC Amtrak winter festival (normal), DC NBA (false positive); G05 Dec 28 after 06:00 ET.
-- 12-27 14Z run (Dec 27 ET) G19 ski price lists batch 7 (live 1ba7d67f): Timberline, Wolf Creek, Deer Valley checked in the Dec 26 artifact; prices_read Dec 26 (hide Jan 26). Wolf Creek: peak days through Jan 2 (snow report Dec 26, line hides after Jan 2), lifts 8:30am, status_read Dec 26. Integrity FAIL c1 -> PASS_WITH_P3; persona 3.67; design 3.86 -> 4.0. NEXT: trend flag (Orlando Fringe, normal) or G05 Dec 28 after 06:00 ET; 3 price lists left (hide Jan 19).
+- 12-27 15Z run (Dec 27 ET) G19 ski price lists batch 8 (live 401c1d57): Crested Butte, Northstar, Stevens Pass re-read in the Dec 26 artifact (prices_read Dec 26). Northstar basis fixed: carpool-free is Village View only (Preferred lot charges regardless); 1pm time gone; peak lists = Nov 17 reads 'through Jan 3'. Trend flag Orlando Fringe closed (no family content). Integrity PASS_WITH_P3; persona 3.83; design 3.86 -> 4.0. NEXT: done in 16Z run.
+- 12-27 16Z run (Dec 27 ET) no page change: LV Tahiti Village 'closed until Jan 1' seo-qa warning is moot (generator already switches to 'ask if reopened' from Jan 1; rollover rehearsal +5/+6 days clean; resort pool page unreadable, aquatics copy is Oct 20, so no new fact). Trend flags dropped as off-fit: NYC Amtrak to Newport RI winter festival (out of area), DC NBA prediction odds. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ re-price from Dec 28; ski P3s (ops/runs 12-26 23Z).
