@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=17
-run: none
+run: {id: 2026-12-27T01:04Z, started_at: 2026-12-27T01:04Z}
 last_public_release: ffd9a9f1 12-26 G19 Winter Park tubing sold out through Jan 3 (kids table, plan, backup; switch back Jan 4); before: 25db6fa9
 active: none
 
