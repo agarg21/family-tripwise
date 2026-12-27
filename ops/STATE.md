@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=14
+today: 2026-12-27 transactions=15
 run: none
-last_public_release: 64c060b9 12-27 G16 trend: Chicago Illinois-resident free days (Shedd 17 Jan dates, Field Jan 6/13/20) on /this-week/; before: 5dceefcf
+last_public_release: 64f2ea91 12-27 G19 Mount Snow parking: paid lots and days, Upper Carinthia daily, free after 1 p.m., 4+ carpool lot (read Dec 26); before: 64c060b9
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-27 20Z run (Dec 27 ET) trend flag t-38f6188f7a (live 64c060b9): /this-week/ Chicago card: Shedd free for Illinois residents on 17 January dates (incl. Sat-Sun Jan 16-17), Field Museum Wed Jan 6/13/20; ID, book ahead, Shedd $5 online fee (free by phone); Griffin MSI lists no 2027 dates. Integrity FAIL c1 (P2 'Adults show ID') PASS c2; persona 3.83 (D34); design 4.14. Next flag t-6d10d46a82 (Orlando airport crowds). NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
 - 12-27 21Z run (Dec 27 ET) no page change: trend flag t-6d10d46a82 (News 6: MCO holiday crowds, weather delays) dropped as off-fit: one-day news, no event, price or family job; MCO newsroom search showed no 2026 holiday release (2022 and older only); article fetch not granted (no retry). No flags left. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
+- 12-27 22Z run (Dec 27 ET) G19 Mount Snow parking (live 64f2ea91): P3 from ops/runs 12-26 23Z; row from the Dec 26 artifact: free lots D/Tiered/E, Lots B/C/Sundance/Carinthia charge weekends + Dec 28-Jan 1, Jan 18, Feb 15-19; Upper Carinthia daily; fees not listed; free after 1 p.m.; 4+ carpool free (after-text from Jan 2). Integrity FAIL c1 (Upper Carinthia daily) -> PASS_WITH_P3; persona 3.58 -> 3.83; design 4.1. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
