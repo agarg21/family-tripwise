@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-99f6d9a2db",
+      "city": "San Diego",
+      "title": "New kids camp joins WorldBeat Cultural Center's annual Kwanzaa festivities",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/worldbeat-cultural-center-kwanzaa-celebration/",
+          "published": "2026-12-27T00:55Z"
+        }
+      ],
+      "first_seen": "2026-12-27T01:05Z",
+      "signals": {
+        "fit": [
+          "city:San Diego (local outlet)",
+          "family:kids",
+          "topic:kwanzaa"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 30",
+          "place:worldbeat cultural center"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "kwanzaa",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
