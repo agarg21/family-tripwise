@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=1
-run: none
+run: {id: 2026-12-27T06:04:31Z, started_at: 2026-12-27T06:04:31Z}
 last_public_release: b96a6f86 12-27 G19 DC ski prices re-read Dec 26 (hide Jan 26); before: 1c2dea4a
 active: none
 
