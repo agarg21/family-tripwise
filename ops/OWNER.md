@@ -36,18 +36,19 @@ Approved.
 - D55/D57 (11-25/26): every resort's status page daily to 04-15; counts by code.
 - D56 (11-26): Approved: R2 school breaks + DataForSEO; expand deals/snow; no local parent FB groups.
 - D58 (11-27): Approved: OWNER.md limit 4 KB -> 6 KB; Muse reviews answered daily (AGENTS).
-- D59 (11-27): Approved: ~55 more resort conditions pages as each resort passes the automated read check; snowcam code repo public, model and frames stay private.
+- D59 (11-27): Approved: ~55 more resort conditions pages as each resort passes the automated read check.
 - D60 (11-28): Approved: room-setup pages (NYC model) per city in demand order Chicago, Orlando, Las Vegas, San Diego, Boston, DC; only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
-- D62 (11-29): Approved: quality program Dec-Feb (docs/plan/quality-program-2026-12.md): raise existing pages first, highest impressions first; automate research/refreshes; logged experiments.
+- D62 (11-29): Approved: quality program Dec-Feb: raise existing pages first, highest impressions first; automate research/refreshes; logged experiments.
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife+2 kids OK; no current employer). Approved: ski data automation (status fields, weekly kids' facts and deals, family-of-4 ticket prices) on outside timers.
 - D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
-- D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block (spec in resort-conditions-pages.md).
+- D61 (11-29): Approved: NWS snow forecast on live resort conditions pages from the snowcam feed `forecast` block.
 - D62 (11-29): Approved: snowcam operator owns resort conditions data; this operator owns the pages (AGENTS.md Ski data).
 - D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
 - D67 (12-07): Approved: holiday study keeps dated past results.
 - D68 (12-07): Approved: picks 12-07 row 4 (ski title "Is <Resort> Open Today?", all pages).
-- D69 (12-24): Approved: GA4 like Conditions Now (property 571523088, G-NVMNHWJNWL); privacy page first; totals-only daily snapshot. 12-25 "Yes": release (no EU/UK cookies). Spec docs/plan/analytics-2026-12.md.
+- D69 (12-24): Approved: GA4 like Conditions Now; privacy page first; totals-only daily snapshot. 12-25 "Yes": release (no EU/UK cookies). Spec docs/plan/analytics-2026-12.md.
+- D70 (12-26): owner "Yes, let's add tag": in_app tag on page_view like Conditions Now (spec step 2b). Post links already carry utm.
 
 ## Owner tasks
 - T4: Qwoted live 12-07. T5: cron token renewed 12-09 (to Mar 9, 2027).
