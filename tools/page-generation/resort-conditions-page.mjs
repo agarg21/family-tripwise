@@ -107,13 +107,27 @@ export function conditionsTitle(name) {
 }
 
 /** Answer first ("Is X open today?"), then the most useful facts that fit in 155 characters (Rhea picks 12-07 row 3). */
-export function conditionsMeta(name, kidsBits) {
+// Prices are promised only when the page shows them (persona P2 12-27, Park City: the snippet promised adult and kid
+// lift ticket prices while the page said "Day prices not listed"); otherwise the snippet offers the ticket page link.
+export function conditionsMeta(name, kidsBits, ticketPricesShown = true) {
   const kids = kidsBits ? "kids' lesson ages, " : "";
-  const options = [
-    `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}adult and kid lift ticket prices, and links to its own cams.`,
-    `Is ${name} open today? Our dated webcam read, snow forecast, ${kids}adult and kid lift ticket prices and its own cams.`
+  // "partial": the card shows only an adult or only a kid price (integrity P3 12-27: Windham, Greek Peak, Jackson Hole).
+  const what = ticketPricesShown === "partial" ? "the lift ticket prices it lists" : "adult and kid lift ticket prices";
+  const options = ticketPricesShown ? [
+    `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}${what}, and links to its own cams.`,
+    `Is ${name} open today? Our dated webcam read, snow forecast, ${kids}${what} and its own cams.`
+  ] : [
+    `Is ${name} open today? Our dated webcam read, the snow forecast, ${kids}and links to its own cams and lift ticket page.`,
+    `Is ${name} open today? Our dated webcam read, snow forecast, ${kids}and links to its cams and ticket page.`
   ];
   return options.find((o) => [...o].length <= META_MAX) ?? capMeta(options.at(-1));
+}
+
+/** What the page's lift ticket card shows: true (adult and kid prices), "partial" (one says "Not listed") or false. */
+export function ticketSnippet(body) {
+  const card = body.match(/<div class="spend-save ski-cost"[\s\S]*?<\/div>\s*<\/div>/)?.[0];
+  if (!card) return false;
+  return /<strong>Not listed<\/strong>/.test(card) ? "partial" : true;
 }
 
 export function resortZone(r) {
@@ -941,7 +955,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${e(conditionsTitle(r.name))}</title>
-    <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : conditionsMeta(r.name, kidsBits))}">
+    <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : conditionsMeta(r.name, kidsBits, ticketSnippet(body)))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>

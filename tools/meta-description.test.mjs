@@ -31,6 +31,29 @@ test("conditions meta answers 'is it open' first and stays within the cap for lo
   }
 });
 
+test("conditions meta promises lift ticket prices only when the page shows them", () => {
+  for (const name of ["Park City", "Boston Mills Brandywine", "Jack Frost Big Boulder"]) {
+    const m = conditionsMeta(name, "kids' lesson ages, ", false);
+    assert.match(m, new RegExp(`^Is ${name} open today\\?`));
+    assert.doesNotMatch(m, /prices/);
+    assert.match(m, /ticket page/);
+    assert.ok(len(m) <= META_MAX, m);
+  }
+  assert.match(conditionsMeta("Snowbird", "", true), /adult and kid lift ticket prices/);
+  assert.match(conditionsMeta("Windham", "", "partial"), /the lift ticket prices it lists/);
+});
+
+test("resort pages that show no day ticket prices don't promise them in the snippet", () => {
+  const dir = new URL("../site/ski/", import.meta.url).pathname;
+  for (const n of readdirSync(dir).filter((f) => f.endsWith("-conditions.html"))) {
+    const html = readFileSync(join(dir, n), "utf8");
+    const meta = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "";
+    if (/Day prices not listed/.test(html)) assert.doesNotMatch(meta, /ticket prices/, n);
+    const card = html.match(/<div class="spend-save ski-cost"[\s\S]*?<\/div>\s*<\/div>/)?.[0] ?? "";
+    if (/<strong>Not listed<\/strong>/.test(card)) assert.doesNotMatch(meta, /adult and kid/, n);
+  }
+});
+
 test("deal meta always keeps the deadline or ended line", () => {
   const m = dealMeta("Cruise line: family cruises from Florida", "y ".repeat(90), "This offer ended October 31, 2026.");
   assert.ok(len(m) <= META_MAX);
