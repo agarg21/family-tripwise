@@ -28,7 +28,7 @@ Same artifact (run 51997319322). Each figure checked on its own source page, wit
 | Mount Snow | childcare | "Ages 18 months to 4 years"; "Full Day \| $199"; "Half Day \| $135"; half day "only available for ages 3 and 4 and must be paired with a morning Ski School lesson"; >48 h full refund, one lesson day "50% of the cost" | same |
 | Sugarbush | lift-tickets | "starting at just \| $133"; SugarXpress card "$6", replacement "$6" | same |
 | Stratton | childcare | "Daily Child Care \| $209"; "Peak Pricing \| $279"; "Ski or Snowboard Lesson Add-On \| $81"; lessons "Friday-Sunday for children over 2"; "Winter 26-27" | same |
-| Heavenly | childcare / getting-here | "Infant/Toddler (6 weeks - 30 months) ... Full Day \| $260"; "Preschool (2.5 – 6 years) ... $235"; "$75 fee per reservation" inside 48 h; "parking during peak periods will cost $20 for 3 or fewer people. For 4+, it will be free"; free after 11:30am weekends/peak; 2025/2026 Cal Lodge line still on the page | same |
+| Heavenly | childcare / getting-here | "If your child is ill, they will not be admitted" (the Nov 17 "no refunds for weather or illness" clause is not in the Dec 26 text: replaced with this line); "Infant/Toddler (6 weeks - 30 months) ... Full Day \| $260"; "Preschool (2.5 – 6 years) ... $235"; "$75 fee per reservation" inside 48 h; "parking during peak periods will cost $20 for 3 or fewer people. For 4+, it will be free"; free after 11:30am weekends/peak; 2025/2026 Cal Lodge line still on the page | same |
 
 prices_read -> 2026-12-26 for these five (prices now hide from Jan 26 instead of Jan 19). Visible change only on Okemo and Heavenly (the price list summary date); Mount Snow, Sugarbush and Stratton show their prices through research facts already re-dated Dec 26.
 
