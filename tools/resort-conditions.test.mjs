@@ -805,8 +805,8 @@ test("Holiday Valley: new tentative opening Dec 4 (re-read Dec 3), first-screen 
   assert.match(page, /\$120[\s\S]*\$95[\s\S]*doesn(&#39;|')t post junior ages/);
   assert.match(page, /lists no time from New York City/);
   assert.doesNotMatch(page, /before any tax/);
-  assert.match(visible(resortPage("holiday-valley", data, "2027-01-18")), /\$120[\s\S]*Read\s*Dec\s19/);
-  assert.doesNotMatch(visible(resortPage("holiday-valley", data, "2027-01-19")), /\$\d/);
+  assert.match(visible(resortPage("holiday-valley", data, "2027-01-25")), /\$120[\s\S]*Read\s*Dec\s26/);
+  assert.doesNotMatch(visible(resortPage("holiday-valley", data, "2027-01-26")), /\$\d/);
 });
 
 test("cam read times use the resort's own clock (persona P2): Vail in MT, Heavenly in PT, Okemo stays ET", async () => {

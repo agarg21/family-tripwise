@@ -51,3 +51,24 @@ Same artifact (run 51997319322). The artifact keeps only lines with a fact keywo
 | Bogus Basin | mogul-mouse | "Lesson Only \| $349", "Lesson Package \| $539", "Package includes a session of 4 lessons, unlimited equipment use, and child winter season pass" | same. "Non-refundable" (Nov 17) not in the read: shown as "Its Mogul Mouse page said in November" |
 
 prices_read -> 2026-12-26 for these four (hide Jan 26 instead of Jan 19). 15 lists left at Dec 19 (Northstar plus 14).
+
+## Fourth batch (operator 2026-12-27 10Z): Holiday Valley, Mt Bachelor, Snowbird
+
+Same artifact (run 51997319322, pages read 2026-12-26 ~19:30Z). Each figure checked on its own source page; the artifact dedupes repeated lines, so a label is accepted only where its own line survives (positional order of the price lines checked against the label lines). Crested Butte skipped: its getting-here page (the $30 garage) is not in the artifact.
+
+| Resort | Source | Observed Dec 26 | Change vs Dec 19 |
+|---|---|---|---|
+| Holiday Valley | lift-tickets | "Weekend / Holiday 8-Hour" Adult $115, Junior $89; "Weekend / Holiday All Day" $120/$95; "Weekend Night 3:30 - 10PM" $53/$43; weekday 8-hour $96/$77, all day $100/$81; "$5 fee for RFID Card ... onetime fee"; no junior ages, no tax line | same; night label now "Weekend night ticket, 3:30 to 10 p.m." (the page also lists "Weekday Night 3:30PM - Close", its price line is deduped, so not published) |
+| Holiday Valley | cubs-lessons | "Cubs \| Ages 4 - 5 \| $141"; "Cubs – 2-hour lesson, 8-hour lift ticket, 8-hour rental" | same |
+| Holiday Valley | mountain-adventures | Half Day ages 6-11 $141, Full Day $237; "Full day – 5-hour lesson, 8-hour all area lift ticket, 8-hour rental, lunch" | same |
+| Holiday Valley | rentals-repairs | "Jr. rentals are for children ages 11 and under"; adult block 8 Hour $48 (adult label positional: the block before "Junior Ski Rental"), "Junior Ski Rental" 8 Hour $42 | same; helmet $15 dropped: no helmet label in the text (a $12/$15/$12/$16 block sits under "Junior Snowboard Rental") |
+| Holiday Valley | day-care | drop-in ages 6 months to 5 years, "Saturdays from 8:30am to 3:30pm"; Half Day $72, Full Day $168 | same |
+| Holiday Valley | tubing | "Must Be Purchased In Advance Online"; Thu $25, Fri $42, Sat 10AM-5:30PM $37, Sat 5:30-9PM $42* (extra $5 for the LED light show), Sun $37; Li'l Tubers "For children under 42' tall", 2 Hour Session $15, bought "in person at the Tubing Park" | label now "online, by day and time" ("big hill" not in the text) |
+| Mt Bachelor | ksf-tickets | rates "valid from December 4, 2026 through April 18, 2027"; adult full day $164 / $174 / $194 / $224 by tier (Tier 4 Holiday); teen 13-18 from $124; youth 6-12 $104 to $137; "day-of online are $25 less than the window rates"; free 5 & under, child ticket from a window; Tier 1 "Early season and most Monday - Thursday" | same (tier dates not in the text: still "last read Nov 17") |
+| Mt Bachelor | mountain-rippers | ages 4-6, half day "STARTING AT $199", full day "$279"; lift ticket, rentals with helmet; full day includes lunch, half day "lunch add-on available" | same |
+| Mt Bachelor | daycare | ages 6 weeks to 10 years; half day starting at $124, full day $134; tiered rate calendar; half-day lunch both "NOT offered for Half-Day sessions" and "available ... for an extra charge" | the Dec 19 "$12" boxed lunch is not in the text: page now states both lines, price not shown |
+| Snowbird | tickets | full day starting at $195, half day $166; Youth (7-12) $117 / $99; "6 & Under Lift Ticket FREE", still need a ticket; online 2+ weeks ahead "save up to 15%"; dates "Dec. 21 - 23; Feb. 16 - 17 & Fri - Sun from Dec. 11 - April 4" survive only under a "Holiday:" label, so peak/holiday labels stay "last read Nov 17"; non-refundable; adult label of the first block is positional (no "Adult" line) | adult age band "13-64" not in the text (dropped); "Chickadee lift only $42" dropped: its label line is cut (only "Full Day Lift Tickets \| $42") |
+| Snowbird | youth-lessons | Youth Lessons ages 5-15 "$300-$330" (lift ticket, lesson and lunch; 9:30 am to 3 pm); Chickadee ages 3-4 "$330 - $363" (2 hours with an instructor, Chickadee lift ticket, lunch and snacks); "Late Check-Out \| $65" to 4:30 pm | off-peak/peak labels not in the text: values now "$300 to $330, by date", "$330 to $363, by date" |
+| Snowbird | parking-overview | "Paid parking reservations begin at $30 and vary by date and lot" | same |
+
+Pages: prices_read -> 2026-12-26 for all three (hide Jan 26). 12 lists left at Dec 19 (Northstar + 11).

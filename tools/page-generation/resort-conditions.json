@@ -3123,21 +3123,21 @@
       ],
       "price_heading": "Ticket, lesson and parking prices",
       "price_meta": "lift ticket and lesson prices",
-      "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak and holiday dates were last read Nov 17: peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than these starting-at prices. No tax line on the page. Lesson peak dates, also last read Nov 17: Dec 21-Jan 4, Feb 11-21, Mar 11-28; per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
+      "price_basis": "From Snowbird's winter lift ticket, youth lesson and parking pages. Ticket prices are starting-at prices for buying online 2 or more weeks ahead (up to 15% less than the window, whose prices aren't listed) and rise with demand. Peak and holiday dates were last read Nov 17: peak dates include every Fri-Sun from Dec 11 to Apr 4, plus Dec 21-23 and Feb 16-17; holidays are Dec 24-Jan 1, Jan 16-17 and Feb 13-15. So a weekend day likely costs more than these starting-at prices. No tax line on the page. Lesson prices vary by date (peak dates last read Nov 17: Dec 21-Jan 4, Feb 11-21, Mar 11-28); per child not stated; later pick-up to 4:30pm adds $65. Tickets are non-refundable.",
       "prices": [
         {
-          "label": "Full-day ticket, starting at: adult 13-64 / youth 7-12",
-          "value": "$195 / $117 (half day $166 / $99; Chickadee lift only $42)",
+          "label": "Full-day ticket, starting at: adult / youth 7-12",
+          "value": "$195 / $117 (half day $166 / $99)",
           "source": "tickets"
         },
         {
           "label": "Youth lesson, ages 5-15, full day with lunch and lift ticket",
-          "value": "$300 off-peak, $330 peak",
+          "value": "$300 to $330, by date",
           "source": "first-timers"
         },
         {
           "label": "Chickadee lesson, ages 3-4, 2 hours with an instructor, lunch, Chickadee lift ticket",
-          "value": "$330 off-peak, $363 peak",
+          "value": "$330 to $363, by date",
           "source": "first-timers"
         },
         {
@@ -3228,7 +3228,7 @@
         "short": "Starting-at online price, 2+ weeks ahead",
         "young_label": "6 and under"
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "alta": {
       "name": "Alta",
@@ -3689,7 +3689,7 @@
       ],
       "price_heading": "Ticket, lesson and childcare prices",
       "price_meta": "lift ticket and lesson prices",
-      "price_basis": "From Mt Bachelor's window-rate table, read on its Kids Ski Free page, valid Dec 4, 2026 to Apr 18, 2027. Tier dates were last read Nov 17: Tier 1 is early season and most Monday-Thursday dates, Tier 2 most Fridays, Tier 3 most Saturdays and Sundays; holiday Tier 4 is Dec 26-31, Jan 17-18 and Feb 14-15. The page says single-day tickets bought online on the day cost $25 less than the window. No tax line. Mountain Rippers and childcare prices are \"starting at\"; the pages don't say per child. A boxed lunch on a half day of childcare is $12; full days include it. The Kids Ski Free add-on price isn't shown.",
+      "price_basis": "From Mt Bachelor's window-rate table, read on its Kids Ski Free page, valid Dec 4, 2026 to Apr 18, 2027. Tier dates were last read Nov 17: Tier 1 is early season and most Monday-Thursday dates, Tier 2 most Fridays, Tier 3 most Saturdays and Sundays; holiday Tier 4 is Dec 26-31, Jan 17-18 and Feb 14-15 (Tier 4 is the top of each range); check live. The page says single-day tickets bought online on the day cost $25 less than the window. No tax line. Mountain Rippers and childcare prices are \"starting at\"; the pages don't say per child. Full days of childcare include lunch; for half days the page says both that lunch isn't offered and that it can be added for an extra charge (price not shown). The Kids Ski Free add-on price isn't shown.",
       "prices": [
         {
           "label": "Full-day ticket, adult 19-64 / youth 6-12",
@@ -3790,7 +3790,7 @@
         "short": "Posted table price; varies by date",
         "young_label": "5 and under"
       },
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "status_note": "Mt Bachelor says it is open daily, weather and conditions permitting",
       "status_read": "2026-12-19"
     },
@@ -5077,7 +5077,7 @@
           "source": "tickets"
         },
         {
-          "label": "Night ticket: adult / junior (weekend 3:30 to 10 p.m.; weekday hours not stated)",
+          "label": "Weekend night ticket, 3:30 to 10 p.m.: adult / junior",
           "value": "$53 / $43",
           "source": "tickets"
         },
@@ -5093,7 +5093,7 @@
         },
         {
           "label": "Junior rentals, ages 11 and under (8 hours)",
-          "value": "$42 ($48 adult); helmet $15",
+          "value": "$42 ($48 adult)",
           "source": "rentals"
         },
         {
@@ -5102,7 +5102,7 @@
           "source": "childcare"
         },
         {
-          "label": "Snow tubing big hill, 42 in. and up, online, per time block",
+          "label": "Snow tubing, online, by day and time",
           "value": "$25 Thu, $42 Fri, $37 Sat to 5:30 p.m., $42 Sat evening (light show), $37 Sun",
           "source": "tubing"
         },
@@ -5189,7 +5189,7 @@
         "kid_label": "Junior",
         "basis": "weekend"
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     }
   }
 }
