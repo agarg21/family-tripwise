@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=15
-run: {id: 2026-12-27T23:04:12Z, started_at: 2026-12-27T23:04:12Z}
-last_public_release: 64f2ea91 12-27 G19 Mount Snow parking: paid lots and days, Upper Carinthia daily, free after 1 p.m., 4+ carpool lot (read Dec 26); before: 64c060b9
+today: 2026-12-27 transactions=16
+run: none
+last_public_release: 9cb317fc 12-27 G19 kids' lift ticket ages on Mount Snow, Wilmot, Keystone (adult-only line fixed); before: 64f2ea91
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 23Z run (Dec 27 ET) G19 kids' ticket ages, live 9cb317fc: Mount Snow and Wilmot showed only the adult band under "Kids' tickets" (child fact text had numbers its quote lacked, so numbersBacked dropped it); Keystone showed no kid age. Facts split child/adult (Dec 26 artifact quotes), under-band gap stated; test pins it. 9 more resorts still drop their kid age (QUEUE G19). Reviews: integrity PASS_WITH_P3, persona 3.92, design 4.0.
 - 12-27 21Z run (Dec 27 ET) no page change: trend flag t-6d10d46a82 (News 6: MCO holiday crowds, weather delays) dropped as off-fit: one-day news, no event, price or family job; MCO newsroom search showed no 2026 holiday release (2022 and older only); article fetch not granted (no retry). No flags left. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
-- 12-27 22Z run (Dec 27 ET) G19 Mount Snow parking (live 64f2ea91): P3 from ops/runs 12-26 23Z; row from the Dec 26 artifact: free lots D/Tiered/E, Lots B/C/Sundance/Carinthia charge weekends + Dec 28-Jan 1, Jan 18, Feb 15-19; Upper Carinthia daily; fees not listed; free after 1 p.m.; 4+ carpool free (after-text from Jan 2). Integrity FAIL c1 (Upper Carinthia daily) -> PASS_WITH_P3; persona 3.58 -> 3.83; design 4.1. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
