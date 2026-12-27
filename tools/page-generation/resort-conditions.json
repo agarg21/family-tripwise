@@ -3895,7 +3895,7 @@
       ],
       "price_heading": "Ticket and Kids Club prices",
       "price_meta": "lift ticket and Kids Club prices",
-      "price_basis": "From Timberline's lift tickets page. Peak is Saturdays and Sundays from opening day to Mar 29, plus Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is all other days. The page says online tickets go on sale once all lifts are open, with discounted tickets on arrival when fewer than four lifts run. It doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
+      "price_basis": "From Timberline's lift tickets page. Peak is Saturdays and Sundays from opening day to Mar 29, plus Nov 23-27, Dec 21-Jan 1, Jan 18 and Feb 15; off-peak is all other days. Tickets don't need to be bought ahead, Timberline says. It doesn't label the table with a season. Full-day tickets run 9am to close. No tax line. Kids Club prices don't say per child.",
       "prices": [
         {
           "label": "Full-day ticket, adult / junior 7-12 / teen 13-18",
@@ -3994,7 +3994,7 @@
         "basis": "peak day",
         "free_note": "with an adult ticket"
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "heavenly": {
       "name": "Heavenly",
@@ -4794,7 +4794,7 @@
         "deals": {
           "label": "Wolf Creek events and deals",
           "url": "https://wolfcreekski.com/events-and-deals/",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         "season": {
           "label": "Wolf Creek snow report",
@@ -4815,7 +4815,7 @@
         "now": "Peak price Dec 20 to 23, its snow report says: $110 adult, $57 kid. Dec 26 to 31 were also listed as peak when we read the calendar on Nov 17.",
         "basis": "regular day"
       },
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "status_read": "2026-12-19"
     },
     "deer-valley": {
@@ -4922,7 +4922,7 @@
           "source": "tickets"
         }
       ],
-      "price_basis": "From Deer Valley's 26/27 rate tables; the date bands below were read Nov 18. The childcare table names no unit. Lesson page high dates: Dec 18-25, Jan 15-18, Feb 5-10; holiday: Dec 26-Jan 2, Feb 11-20, Mar 6-Apr 3. The childcare page lists no dates for its rates. Cancel before 5pm two days ahead for a full refund; the day before, lessons keep $150 per child per day and childcare $50; on the day, no refund.",
+      "price_basis": "From Deer Valley's 26/27 rate tables. The childcare table names no unit. Lesson page holiday dates: Dec 26-Jan 2, Feb 11-20, Mar 6-Apr 3; high dates (read Nov 18): Dec 18-25, Jan 15-18, Feb 5-10. The childcare page lists no dates for its rates. Cancel before 5pm two days ahead for a full refund; after that, group lessons keep $150 and childcare $50 (per child per day on our November read); on the day, no refund.",
       "unpriced": "Deer Valley's pages we could read show childcare, lesson and Learning Area prices but no daily lift ticket price, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Salt Lake City",
       "getting_there": [
@@ -4964,7 +4964,7 @@
         "tickets": {
           "label": "Deer Valley lift tickets",
           "url": "https://www.deervalley.com/plan-your-trip/tickets-and-passes/lift-tickets",
-          "read": "2026-11-14"
+          "read": "2026-12-26"
         },
         "getting-here": {
           "label": "Getting to Deer Valley",
@@ -4985,7 +4985,7 @@
         }
       },
       "meta_description": "Is Deer Valley open today? Our dated cam reads, the ski-only rule, childcare from 2 months and 2026-27 childcare and kids' lesson prices, from its pages.",
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "table_rows": {
         "Lessons": {
           "ages": "3, 4, 5–6, 7–12",

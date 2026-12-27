@@ -1123,7 +1123,7 @@ test("dated table rows, ticket lines and prices leave on their day (persona P2 1
   assert.doesNotMatch(page("deer-valley", "2027-01-03"), /\$470 Dec 26 to Jan 2/);
   assert.match(page("jay-peak", "2026-12-24"), /\$369 plus tax, if you buy by Dec 24/);
   assert.doesNotMatch(page("jay-peak", "2026-12-25"), /\$369/);
-  assert.doesNotMatch(page("deer-valley", "2027-01-19"), /\$\d/, "a table row never outlives the 30-day price limit");
+  assert.doesNotMatch(page("deer-valley", "2027-01-26"), /\$\d/, "a table row never outlives the 30-day price limit"); // prices_read Dec 26 (was Dec 19 -> Jan 19)
 });
 
 test("SC3: NOAA's last-24-hours line shows only where the resort gave no number today, is labelled, and expires", async () => {
