@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=10
-run: none
+run: {id: 2026-12-27T17:05Z, started_at: 2026-12-27T17:05Z}
 last_public_release: 401c1d57 12-27 G19 price lists batch 8 (Crested Butte, Northstar, Stevens Pass); before: 1ba7d67f
 active: none
 
