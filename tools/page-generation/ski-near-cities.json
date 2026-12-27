@@ -2091,7 +2091,7 @@
       "short": "DC",
       "party": "2 adults + 2 kids, ages 5 and 8",
       "closed_label": "Closed for now",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-26",
       "hero_slug": "whitetail-base-area-2026",
       "hero_alt": "Skiers and snowboarders at the base of Whitetail Resort, with chairlifts and runs behind, on a partly cloudy day",
       "hero_place": "The base area at Whitetail Resort, Mercersburg, Pennsylvania, January 2026.",
@@ -2099,9 +2099,9 @@
       "answer": {
         "label": "Saturday lift tickets for 4: Bryce, VA",
         "figure": "$291",
-        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
+        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 26.",
         "hill": "bryce",
-        "read": "2026-12-13",
+        "read": "2026-12-26",
         "holiday": {
           "until": "2027-01-03",
           "label": "Lift tickets for 4 at Bryce, any day to Jan 3"
@@ -2144,7 +2144,7 @@
             "bryce"
           ],
           "why": "About $879 for 4: two adult tickets and rentals $344, one-on-one lessons with ticket and gear $260 (age 5) and $275 (age 8). Parents' lessons extra.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         {
           "label": "Drop the kids off for a full Saturday",
@@ -2161,7 +2161,7 @@
             "massanutten"
           ],
           "why": "Wintergreen: two hours with lift ticket, $219 on a Saturday. Massanutten: one hour one-on-one, $140, ticket and gear extra.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         {
           "label": "Free first lessons, ages 8 and up",
@@ -2169,7 +2169,7 @@
             "wisp"
           ],
           "why": "Three lessons with ticket and rentals; first-timer parents can join. Start Jan 4 to Feb 28; not Saturdays, Jan 17 or Feb 14. Refundable $29 deposit each time.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         {
           "label": "Shortest drive",
@@ -2188,7 +2188,7 @@
             "whitetail"
           ],
           "why": "Wisp: Wednesdays from January, not holidays, $19 adults, $14 ages 6–12 online. Wintergreen: Thursdays, $29 and $19. Whitetail: Sundays from 3 p.m., $49.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         }
       ],
       "hills": [
@@ -2231,12 +2231,12 @@
             {
               "label": "Bryce ski rates",
               "url": "https://bryceresort.com/winter/ski-and-snowboard",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Bryce lessons",
               "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Conditions",
@@ -2247,7 +2247,7 @@
             {
               "label": "Directions",
               "url": "https://bryceresort.com/information/directions",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Hours",
@@ -2334,22 +2334,22 @@
             {
               "label": "Massanutten hours and rates",
               "url": "https://www.massresort.com/snow-sports/hours-rates/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Massanutten home page",
               "url": "https://www.massresort.com/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Lessons",
               "url": "https://www.massresort.com/snow-sports/ski-lessons/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Directions",
               "url": "https://www.massresort.com/plan-your-visit/directions/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Hours",
@@ -2427,7 +2427,7 @@
               "$5"
             ]
           ],
-          "price_note": "On Dec 13 its page listed the same adult amounts, but we last confirmed which days they cover on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
+          "price_note": "On Dec 26 its page listed the same amounts without saying which days they cover; we last confirmed that on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
           "table_price": "$332 for 4, Saturday",
           "sources": [
             {
@@ -2438,17 +2438,17 @@
             {
               "label": "Wisp lessons",
               "url": "https://www.wispresort.com/winterlessons/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Downhill Deals",
               "url": "https://www.wispresort.com/downhill-deals/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Free learn-to-ski program",
               "url": "https://www.wispresort.com/aces-free-learn-to-ski-snowboard-program/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Mountain report",
@@ -2522,7 +2522,7 @@
             {
               "label": "Wintergreen kids' programs",
               "url": "https://www.wintergreenresort.com/Kids-Ski-Programs/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Four-pack",
@@ -2532,12 +2532,12 @@
             {
               "label": "Lift tickets",
               "url": "https://www.wintergreenresort.com/lift-tickets/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Special offers",
               "url": "https://www.wintergreenresort.com/activity/special-offers/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Shuttle",
@@ -2601,12 +2601,12 @@
             {
               "label": "Liberty lessons",
               "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Getting to Liberty",
               "url": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/getting-here.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Know before you go",
@@ -2670,17 +2670,17 @@
             {
               "label": "Whitetail lessons",
               "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Whitetail snow report (Sunday night offer)",
               "url": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Getting to Whitetail",
               "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/getting-here.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "OnTheSnow open status and expected dates",
@@ -2699,15 +2699,13 @@
             "figure": "$49",
             "small": "per person, Sunday night lift ticket bought online; check Saturday prices"
           },
-          "read": "2026-12-13",
           "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12",
           "status": {
             "open": false,
             "read": "2026-12-26",
             "by": "OnTheSnow",
             "note": "No opening date yet; its own hours page says an opening-day announcement is coming"
-          },
-          "read_note": "Whitetail's is from Dec 13."
+          }
         }
       ],
       "table_note": "Saturday prices are outside holiday dates: in January, the 9th, 23rd and 30th.",
@@ -2720,7 +2718,7 @@
             "youngest": "Ages 4½–7, one-on-one, 90 minutes",
             "price": "$260",
             "detail": "Ticket, gear and helmet included. First-timers 8 and up: $275.",
-            "read": "2026-12-13",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons"
@@ -2731,7 +2729,7 @@
             "youngest": "Ages 5–12, Wisp Kids, full day",
             "price": "$299",
             "detail": "Ticket, gear, helmet and lunch included; tax extra. Friday to Sunday; holidays $339.",
-            "read": "2026-12-14",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.wispresort.com/winterlessons/"
@@ -2742,7 +2740,7 @@
             "youngest": "Ages 5–12, full Saturday with lunch",
             "price": "$234",
             "detail": "Ticket and gear $29 each. Ages 3–4: two hours with lift ticket, $219.",
-            "read": "2026-12-14",
+            "read": "2026-12-26",
             "source": {
               "label": "Kids' programs",
               "url": "https://www.wintergreenresort.com/Kids-Ski-Programs/"
@@ -2752,8 +2750,8 @@
             "hill": "massanutten",
             "youngest": "Ages 3–6, one-on-one only, 1 hour",
             "price": "$140",
-            "detail": "Group lessons start at age 7.",
-            "read": "2026-12-13",
+            "detail": "Group lessons for ages 7–12: 2 hours with a beginner-area lift ticket, $160 on weekends and holidays, $145 on weekdays (rentals not listed).",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.massresort.com/snow-sports/ski-lessons/"
@@ -2764,7 +2762,7 @@
             "youngest": "Groups for age 3, ages 4–6 and ages 7–12",
             "price": "Check its site",
             "detail": "We couldn't read its lesson prices.",
-            "read": "2026-12-13",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons.aspx"
@@ -2775,7 +2773,7 @@
             "youngest": "Groups for age 3, ages 4–6 and ages 7–12",
             "price": "Check its site",
             "detail": "We couldn't read its lesson prices.",
-            "read": "2026-12-13",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons.aspx"
@@ -2812,9 +2810,9 @@
         "until": "2026-12-28",
         "label": "Bryce, open Dec 26: tickets for 4, any day to Jan 3",
         "figure": "$291",
-        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
+        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 26.",
         "hill": "bryce",
-        "read": "2026-12-13"
+        "read": "2026-12-26"
       },
       "trust": "prices and rules come from each hill's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow, a ski site. We haven't skied these hills; snow, crowds and safety aren't covered."
     },

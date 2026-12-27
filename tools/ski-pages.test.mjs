@@ -189,13 +189,16 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
   };
   for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
   assert.equal(data.cities["washington-dc"].lessons.rows.length, data.cities["washington-dc"].hills.length);
-  const late = visible(skiPage("washington-dc", data, "2027-01-14"));
+  // Prices re-read Dec 26 (dc-ski-lift-prices-2026-12-26.md): still shown Jan 14, gone after 30 days.
+  assert.match(visible(skiPage("washington-dc", data, "2027-01-14")), /\$291/);
+  const late = visible(skiPage("washington-dc", data, "2027-01-26"));
   assert.doesNotMatch(late, /\$\d/);
   // The four-pack sale ends Dec 17 (its line left the data Dec 19).
   assert.doesNotMatch(on, /\$319/);
-  // Each figure hides 30 days after its own read: Wisp's day prices Nov 24, Whitetail's and the picks' Dec 13.
+  // Each figure hides 30 days after its own read: Wisp's day prices Nov 24, Whitetail's and the picks' Dec 26.
   assert.doesNotMatch(visible(skiPage("washington-dc", data, "2026-12-26")), /\$332/);
-  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2027-01-13")), /\$49|\$19\b|\$14\b|\$879/);
+  assert.match(visible(skiPage("washington-dc", data, "2027-01-25")), /\$879/);
+  assert.doesNotMatch(visible(skiPage("washington-dc", data, "2027-01-26")), /\$49|\$19\b|\$14\b|\$879/);
 });
 
 test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 30 days, and dated lines drop", () => {
