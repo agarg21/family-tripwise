@@ -702,40 +702,29 @@
       "id": "dc-meadowlark-winter-walk-2026",
       "type": "event",
       "city": "Washington, DC",
-      "title": "Meadowlark Winter Walk of Lights near DC: kids 2 to 12 free Dec 14 and Jan 2",
-      "when": "To January 3, 2027 at Meadowlark Botanical Gardens, Vienna, Virginia, 5 to 10 p.m.; last entry 9:30 p.m. Kids Nights left: Monday, December 14 and Saturday, January 2 (the page gives no year; we read these as this season).",
-      "cost": "Per ticket, before tax and fees: December 4 to 31 online only, $23 on NOVA Parks' ticket page but $24 on its event page; January 1 to 3, $19 online or $24 at the door. No separate child price is listed. On Kids Nights, one free ticket for a child 2 to 12 with each paying guest. Two adults and two kids 2 to 12: $46 to $48 on December 14 or $38 on January 2, against $92 to $96 or $76 if all four paid (estimate, before tax and fees).",
-      "booking": "Buy online: no door tickets December 4 to 31. For Kids Nights, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought.",
-      "family": "The half-mile paved trail is wheelchair and stroller accessible. Hot drinks and marshmallow roasting for s'mores are on site. The pages do not say whether children under 2 need a ticket.",
+      "title": "Meadowlark Winter Walk of Lights near DC: kids 2 to 12 free on Saturday, January 2",
+      "when": "To January 3, 2027 at Meadowlark Botanical Gardens, Vienna, Virginia, 5 to 10 p.m.; last entry 9:30 p.m. Last Kids Night: Saturday, January 2 (the page gives no year; we read it as this season).",
+      "cost": "Per ticket, before tax and fees: to December 31 online only, $23 on NOVA Parks' ticket page but $24 on its event page; January 1 to 3, $19 online or $24 at the door. No separate child price is listed. On the January 2 Kids Night, one free ticket for a child 2 to 12 with each paying guest: two adults and two kids 2 to 12 pay $38, against $76 if all four paid. Other dates to December 31: $92 to $96 for four (estimates, before tax and fees).",
+      "booking": "Buy online: no door tickets December 4 to 31. For the January 2 Kids Night, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought, except ticket cost (not fees) if NOVA Parks cancels a night for severe weather; rebook online before 2 p.m. on the ticket date.",
+      "family": "Paved, stroller- and wheelchair-accessible trail, half a mile to 0.6 mile long (NOVA Parks gives both); strollers recommended. Hot drinks and make-your-own s'mores on site; no outside food. Open rain or snow. The pages do not say whether children under 2 need a ticket.",
       "official_url": "https://www.novaparks.com/facility/winter-walk-of-lights",
-      "source_label": "NOVA Parks Winter Walk of Lights pages (special nights, tickets, event page)",
-      "observed_on": "2026-12-09",
+      "source_label": "NOVA Parks Winter Walk of Lights pages (special nights, tickets, event page, rules and FAQs)",
+      "observed_on": "2026-12-26",
       "starts_on": "2026-11-11",
       "sort_on": "2026-11-11",
       "expires_on": "2027-01-02",
       "third_party": false,
       "post": {
-        "when": "Dec 14 and Jan 2, in Vienna, VA. Only Jan 2 is a weekend.",
-        "cost": "Kids free: 2 adults + 2 kids pay $46-$48 Dec 14 (usually $92-$96), $38 Jan 2 (usually $76). Est., +tax/fees.",
-        "catch": "One free kid per paying guest, added online. No refunds.",
-        "top_cost": "Kids Nights: $46-$48 for 2 adults + 2 kids 2 to 12 on Dec 14, $38 on Jan 2 (est., before tax and fees)."
+        "when": "Jan 2 is the last Kids Night. Lights to Jan 3, from 5 p.m., Vienna, VA.",
+        "cost": "2 adults + 2 kids 2-12: about $38 Sat Jan 2 vs $76 if all paid (save $38). Dec 28-31: $92-$96. Plus tax/fees.",
+        "catch": "Add one free kid per paying guest online. No refunds unless weather cancels.",
+        "top_cost": "$38 for 2 adults + 2 kids 2-12 on Jan 2 vs $76 if all paid; $92-$96 to Dec 31 (estimates, before tax/fees)."
       },
       "changes": [
         {
-          "from_on": "2026-12-15",
-          "title": "Meadowlark Winter Walk of Lights near DC: kids 2 to 12 free on Saturday, January 2",
-          "when": "To January 3, 2027 at Meadowlark Botanical Gardens, Vienna, Virginia, 5 to 10 p.m.; last entry 9:30 p.m. Last Kids Night: Saturday, January 2 (the page gives no year; we read it as this season).",
-          "cost": "Per ticket, before tax and fees: to December 31 online only, $23 on NOVA Parks' ticket page but $24 on its event page; January 1 to 3, $19 online or $24 at the door. No separate child price is listed. On the January 2 Kids Night, one free ticket for a child 2 to 12 with each paying guest: two adults and two kids 2 to 12 pay $38, against $76 if all four paid. Other dates to December 31: $92 to $96 for four (estimates, before tax and fees).",
-          "post": {
-            "when": "Jan 2 is the last Kids Night. Lights to Jan 3, from 5 p.m., in Vienna, VA.",
-            "cost": "2 adults + 2 kids 2-12: $38 on Jan 2 (usually $76); $92 to $96 to Dec 31. Est., +tax/fees.",
-            "top_cost": "$38 for 2 adults + 2 kids 2 to 12 on Jan 2; $92 to $96 to Dec 31 (est., before tax and fees)."
-          }
-        },
-        {
           "from_on": "2027-01-01",
           "cost": "Per ticket, before tax and fees: $19 online or $24 at the door to January 3. No separate child price is listed. On the January 2 Kids Night, one free ticket for a child 2 to 12 with each paying guest: two adults and two kids 2 to 12 pay $38, against $76 if all four paid (estimates, before tax and fees).",
-          "booking": "Buy online for the lower price. For the Kids Night, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought.",
+          "booking": "Buy online for the lower price. For the Kids Night, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought, except ticket cost (not fees) if NOVA Parks cancels a night for severe weather; rebook online before 2 p.m. on the ticket date.",
           "post": {
             "cost": "2 adults + 2 kids 2-12: $38 on Jan 2, $76 on other days (online, est., +tax/fees).",
             "top_cost": "$38 for 2 adults + 2 kids 2 to 12 on Jan 2, $76 on other days (online, est., before tax and fees)."
