@@ -1,46 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-f488041463",
-      "city": "San Diego",
-      "title": "Duke and Arizona visit USS Midway ahead of Holiday Bowl",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/sports/duke-arizona-visit-uss-midway/",
-          "published": "2026-12-27T05:17Z"
-        },
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/sports/duke-arizona-holiday-bowl/",
-          "published": "2026-12-27T00:45Z"
-        }
-      ],
-      "first_seen": "2026-12-27T01:05Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "topic:holiday,museum"
-        ],
-        "novelty": [
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:snapdragon stadium"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "museum",
-        "2026"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
