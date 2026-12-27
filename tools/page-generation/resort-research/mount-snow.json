@@ -38,14 +38,14 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Child lift tickets are ages 7-17; adult tickets are ages 18-64; seniors 65+.",
+      "text": "Child lift tickets are ages 7 to 17; the page we read lists no ticket for kids under 7, so check its ticket page.",
       "quote": "Child (Ages 7 - 17)",
       "url": "https://www.mountsnow.com/",
       "observed_on": "2026-12-26"
     },
     {
       "field": "child_ticket_ages",
-      "text": "Adult lift ticket age group is 18 to 64.",
+      "text": "Adult lift tickets are ages 18 to 64.",
       "quote": "Adult (Ages 18 - 64)",
       "url": "https://www.mountsnow.com/",
       "observed_on": "2026-12-26"

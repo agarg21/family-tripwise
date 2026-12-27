@@ -27,14 +27,14 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Child lift tickets are ages 5-12; adult/teen tickets ages 13-64; seniors 65+.",
+      "text": "Child lift tickets are ages 5 to 12; the page we read lists no ticket for kids under 5, so check its ticket page.",
       "quote": "Child (Ages 5 - 12)",
       "url": "https://www.wilmotmountain.com/",
       "observed_on": "2026-12-26"
     },
     {
       "field": "child_ticket_ages",
-      "text": "Adult lift ticket age group is 13 to 64.",
+      "text": "Adult lift tickets are ages 13 to 64.",
       "quote": "Adult (Ages 13 - 64)",
       "url": "https://www.wilmotmountain.com/",
       "observed_on": "2026-12-26"

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { namedDates, shownFacts, numbersBacked, familyCost, validateResearch, researchOnlySlugs, researchFor, usableFacts, kidsFacts } from "./page-generation/resort-research.mjs";
+import { namedDates, shownFacts, numbersBacked, familyCost, validateResearch, researchOnlySlugs, researchFor, usableFacts, kidsFacts, researchSlugs, agesIn } from "./page-generation/resort-research.mjs";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const fact = (field, text, quote = text, extra = {}) => ({ field, text, quote, url: "https://example.com/p", observed_on: "2026-11-29", ...extra });
@@ -150,6 +150,20 @@ test("SC8 stalled cams: Grand Targhee says its cam pictures stopped changing, da
   assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2026-12-24", last, now)), /haven't changed since/);
   // Other resorts never get the line.
   assert.doesNotMatch(visible(resortPage("okemo", undefined, "2026-12-24", feed, now)), /haven't changed since/);
+});
+
+test("Kids' tickets never shows only an adult age band (Mount Snow, Wilmot, Dec 27)", () => {
+  // A text with numbers its quote lacks is dropped by numbersBacked, so a kid band written with the adult and senior
+  // bands vanished and the adult-only line was left under "Kids' tickets".
+  for (const slug of researchSlugs()) {
+    const ages = usableFacts(researchFor(slug)).filter((f) => f.field === "child_ticket_ages");
+    if (!ages.length) continue;
+    assert.ok(agesIn(ages[0].text) || /\bfree\b|under|kids?\b|child|junior|youth/i.test(ages[0].text) && !/^adult/i.test(ages[0].text), `${slug}: first kids' ticket line has no kid age: ${ages[0].text}`);
+  }
+  for (const slug of ["mount-snow", "wilmot", "keystone"]) {
+    const ages = usableFacts(researchFor(slug)).filter((f) => f.field === "child_ticket_ages").map((f) => f.text);
+    assert.match(ages[0], /^Child lift tickets are ages \d+ to \d+; the page we read lists no ticket for kids under \d+, so check its ticket page\.$/, slug);
+  }
 });
 
 test("a Vail-style second age picker is not a lift ticket age band (Dec 26 read)", () => {
