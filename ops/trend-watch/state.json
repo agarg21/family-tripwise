@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l45bc45c951a9": "2026-12-27T16:00Z",
-    "t73176449f3fe": "2026-12-27T16:00Z",
-    "lb1bb6cf1a4b5": "2026-12-27T16:00Z",
-    "td0493c16028f": "2026-12-27T16:00Z",
-    "l38d2ff5ad528": "2026-12-27T16:00Z",
-    "tb36b86f2e20b": "2026-12-27T16:00Z",
-    "l8aff327b4dd0": "2026-12-27T16:00Z",
-    "tcbb8d562382a": "2026-12-27T16:00Z",
-    "l8dfef119f425": "2026-12-27T16:00Z",
-    "t4131663f42e4": "2026-12-27T16:00Z",
-    "l6e831cb2c3ec": "2026-12-27T16:00Z",
-    "t49e6f2d2b4a6": "2026-12-27T16:00Z",
     "labf1d2f8bb1b": "2026-12-27T17:00Z",
     "t45440ea72745": "2026-12-27T17:00Z",
     "l0bcb0514651e": "2026-12-27T17:00Z",
@@ -664,7 +652,13 @@
     "l33c1bbf2f85e": "2027-01-01T15:00Z",
     "t33dc84e753ce": "2027-01-01T15:00Z",
     "lca165780b68d": "2027-01-01T15:00Z",
-    "t60760dbdb788": "2027-01-01T15:00Z"
+    "t60760dbdb788": "2027-01-01T15:00Z",
+    "lbb945eae9e96": "2027-01-01T16:00Z",
+    "t47452f180a0b": "2027-01-01T16:00Z",
+    "le0832ef52969": "2027-01-01T16:00Z",
+    "t46f15d34bb4e": "2027-01-01T16:00Z",
+    "la50be62ebe96": "2027-01-01T16:00Z",
+    "t40b68a32fed2": "2027-01-01T16:00Z"
   },
   "recent": [
     {"k":"0f8b720726dd","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amtrak-nyc-newport-winter-festival-rhode-island-train/","h":"This 3-hour Amtrak train from Manhattan takes you near New England's largest winter festival from $18 one-way, with 150…","p":"2026-12-27T14:40Z","fs":"2026-12-27T15:04Z","t":"2026-12-27T14:40Z","s":8,"g":{"fit":["city:New York City","topic:festival"],"novelty":["new","published<24h"],"actionable":["place:ice festival","price:$1"]},"b":["instagram"],"e":["ice festival"],"f":"t-a3864e7f63","pr":"normal"},
