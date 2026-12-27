@@ -5,7 +5,7 @@
       "place": "New York City",
       "short": "NYC",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-26",
       "hero_slug": "hunter-kaatskill-flyer-lift",
       "hero_alt": "Skiers at the base of the Kaatskill Flyer chairlift at Hunter Mountain on a winter day",
       "hero_place": "The Kaatskill Flyer chairlift at Hunter Mountain, New York, December 2021.",
@@ -148,7 +148,7 @@
             {
               "label": "Lift tickets",
               "url": "https://thunderridgeski.com/plan-your-trip/lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Directions",
@@ -222,13 +222,13 @@
               "$65"
             ]
           ],
-          "price_note": "2026–27 rates. Weekend prices also apply Dec 26–Jan 1, Jan 16–18 and Feb 13–21. Rentals and helmets cost extra, with no price on its ticket page; Tiny Tot tickets are sold in person only.",
+          "price_note": "2026–27 rates. Weekend prices also apply Dec 26–Jan 1, Jan 16–18 and Feb 13–21. Rentals and helmets cost extra, with no price on its ticket page; its Dec 14 page said Tiny Tot tickets are sold in person only.",
           "table_price": "$348",
           "sources": [
             {
               "label": "Mount Peter rates and pricing",
               "url": "https://mtpeter.com/rates-pricing/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Mount Peter lessons",
@@ -314,12 +314,12 @@
             {
               "label": "Mountain Creek day tickets and parking",
               "url": "https://mountaincreek.com/skiing-riding/tickets-passes/day-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Go Package",
               "url": "https://mountaincreek.com/skiing-riding/lessons-camps/get-going/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Mountain Creek lessons and camps",
@@ -395,13 +395,13 @@
               "$149.99 + tax"
             ]
           ],
-          "price_note": "The page names no season, and says Saturday, Sunday and holiday prices differ from these but doesn't show them, or say whether Dec 21–24 counts as holiday. Tickets are sold in advance only. Gloves are $12 extra.",
+          "price_note": "No season named. Weekend and holiday prices (holidays Dec 24–Jan 1, Jan 17–20, Feb 14–21) aren’t shown. Sold in advance only; gloves $12. 3-visit card (one person, 2 hours a visit): sale price $129.99 + tax.",
           "table_price": "$324.96 + tax",
           "sources": [
             {
               "label": "Big SNOW SNOW Day packages",
               "url": "https://www.bigsnowamericandream.com/snow-day-packages/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Children's programs",
@@ -427,7 +427,7 @@
           ],
           "card_figure": {
             "figure": "$324.96",
-            "small": "+ tax, family of 4, 2 hours with rentals on a non-holiday weekday, estimate; weekends cost a different price, not on its page"
+            "small": "+ tax, family of 4, 2 hours with rentals on a non-holiday weekday, estimate; weekend and holiday prices (Dec 24–Jan 1 too) differ, not on its page"
           },
           "table_detail": "Non-holiday weekday, 2 hours with rentals. Weekend price not on its page.",
           "status": {
@@ -468,18 +468,18 @@
             "Kidscamp group lessons for ages 4–12 on weekends and daily Dec 26 to Jan 1, none Dec 25; ask about Dec 21–24 (lesson page, read Dec 14)"
           ],
           "price_rows": [],
-          "price_note": "2026–27 tickets are on sale, but its page shows no prices, only a link to the store. It says the earlier you buy, the better the price, and adds a card fee unless you reload a SKI3 card.",
+          "price_note": "2026–27 tickets are on sale, but its page shows no prices, only a link to the store. It says prices vary, weekend and holiday tickets must be bought online ahead, and a $5 card fee applies unless you reload a SKI3 card.",
           "table_price": "Not on its page",
           "sources": [
             {
               "label": "Belleayre lift tickets",
               "url": "https://www.belleayre.com/tickets/lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "SKI NY Kids Passport",
               "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Belleayre kids group lessons",
@@ -508,7 +508,7 @@
             "text": "Not on its page",
             "small": "prices show only in its online store"
           },
-          "table_detail": "It says booking earlier costs less.",
+          "table_detail": "Prices show only in its store; weekends and holidays online ahead.",
           "status": {
             "open": true,
             "read": "2026-12-25",
@@ -538,7 +538,7 @@
             {
               "label": "Camelback lift tickets",
               "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Snow tubing",
@@ -623,7 +623,7 @@
             {
               "label": "SKI NY Kids Passport",
               "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Hunter directions",
@@ -666,7 +666,7 @@
           "gives": "Free lift tickets with a paying adult, up to 2 uses at each participating hill, Dec 1, 2026 to June 30, 2027. No rentals or lessons.",
           "fee_priced": "$45 processing fee (its page says per application; its FAQ says per child), no refunds.",
           "how": "Apply at app.junipass.com with a photo and proof of grade.",
-          "limits": "Near NYC: Belleayre any day (parent's ticket from its website, or a season pass); Thunder Ridge, Plattekill not in holiday periods; Windham, Big SNOW, Mountain Creek non-holiday weekdays only (last two: arrange ahead). Hunter doesn't take it.",
+          "limits": "Near NYC: Belleayre any day, holidays included (parent needs a ticket or season pass); Thunder Ridge, Plattekill not in holiday periods; Windham, Big SNOW, Mountain Creek non-holiday weekdays only (Big SNOW: contact it ahead). Hunter doesn't take it.",
           "source": {
             "label": "SKI NY Kids Passport",
             "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/"
