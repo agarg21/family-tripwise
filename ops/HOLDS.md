@@ -59,7 +59,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-28 | NYC First Day walk (Jan 1, hunterspointparks.org/events, read Dec 21): when sign-up opens, update the /this-week/ card and post it by Dec 31. DC rink: Dec 29-30 opening unclear (notice says Tue 28, Wed 29).
 - 2026-12-28 | SA New Year's Eve (18ac061c): The DoSeum's own 2026 page (only if search shows it): price, sold out? Chicken N Pickle adult $. SA kids guide + itinerary: Dec 31 'closed' could add the party.
-- 2026-12-27 | Boston ski (59ca73ca, docs/research/boston-nyc-ski-status-2026-12-26.md): Wachusett "Closed for now" (shut Dec 24-25 for rain, own report planned reopen Dec 26): re-read its snow report from Dec 27; Blue Hills, Nashoba no date (OnTheSnow). Hand statuses (Dec 25) hide Jan 2; Pats Peak $329 lead ends Jan 1.
+- 2027-01-02 | Boston ski statuses (fc4c4177, docs/research/boston-ski-status-2026-12-27.md): Wachusett reopened Dec 26 (own report, 3/8 lifts), Pats Peak open, Blue Hills + Nashoba no date (OnTheSnow Boston list). Hand statuses (Dec 26) hide Jan 3: re-read by Jan 2. Pats Peak $329 lead ends Jan 1.
 
 - 2027-01-04 | G16 wrap-up (Muse 12-23 Q6): Christmas pages at pos ≤11 with 0 clicks (Orlando 0/104 pos 8.66, theme-park 0/49, SA 0/102): note in next season's holiday page plan as position-without-click evidence; no CTR claim (§6a).
 - 2027-01-05 | SeaWorld Orlando Ocean Discovery Days (trend t-db0b1cee5f; news only: Jan 9-10, 16-18, 23-24, 11-5, with admission): Orlando /this-week/ card only after seaworld.com names 2027 dates; moot after Jan 24.
