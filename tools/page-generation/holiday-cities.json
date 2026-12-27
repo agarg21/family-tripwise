@@ -1027,6 +1027,44 @@
           }
         },
         {
+          "id": "worldbeat-kwanzaa",
+          "name": "Kwanzaa nights at the WorldBeat Center",
+          "place": "WorldBeat Center, 2100 Park Blvd, San Diego",
+          "table_place": "WorldBeat Center, Park Blvd",
+          "dates": "Nightly Sat Dec 26 to Wed Dec 30, 2026: Dec 26 doors 6:30 p.m. (to 9:30); Dec 27 to 30, 6 to 9 p.m.",
+          "table_when": "Nightly to Dec 30, 6 to 9 p.m.",
+          "answer_when": "nightly to Dec 30",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-30",
+          "free": true,
+          "free_note": "RSVP online",
+          "cost_note": "The center says \"All events are free, family-friendly, and open to the public.\" It asks you to RSVP ahead on Humanitix.",
+          "kids": [
+            "African drumming, music and a candle lighting each night, one of Kwanzaa's seven principles a night",
+            "A shared Karamu meal (black-eyed peas, gumbo, corn muffins); the page doesn't say if food costs extra",
+            "Runs to 9 p.m., so come at the start with small kids"
+          ],
+          "extra_label": "Getting there",
+          "extra": "No parking or stroller notes are posted.",
+          "watch": "The page lists no ages and no kids-only activity on these nights. Its kids' Kwanzaa camp was Sat Dec 26 only.",
+          "observed_on": "2026-12-26",
+          "sources": [
+            {
+              "label": "WorldBeat Center Kwanzaa page (read Dec 26)",
+              "url": "https://www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/"
+            },
+            {
+              "label": "WorldBeat Center events list (read Dec 26)",
+              "url": "https://www.worldbeatcenter.org/events/"
+            }
+          ],
+          "event_markup": {
+            "street": "2100 Park Blvd",
+            "locality": "San Diego",
+            "region": "CA"
+          }
+        },
+        {
           "id": "north-pole-limited",
           "name": "North Pole Limited train",
           "place": "Campo Depot, east San Diego County",
@@ -2535,6 +2573,20 @@
           "name": "Holiday Bowl Parade",
           "text": "Mon Dec 28 at 8 a.m. on the downtown bayfront: giant balloons, floats and bands. Watching from the street is free.",
           "href": "#holiday-bowl-parade"
+        },
+        {
+          "from": "2026-12-26",
+          "until": "2026-12-26",
+          "name": "Free nightly to Dec 30: Kwanzaa nights at the WorldBeat Center",
+          "text": "Drumming, music and a candle lighting. Tonight from 6:30 p.m.; Dec 27 to 30, 6 to 9 p.m. Free and family-friendly; RSVP online.",
+          "href": "#worldbeat-kwanzaa"
+        },
+        {
+          "from": "2026-12-27",
+          "until": "2026-12-30",
+          "name": "Free nightly to Dec 30: Kwanzaa nights at the WorldBeat Center",
+          "text": "Drumming, music and a candle lighting, 6 to 9 p.m. Free and family-friendly; RSVP online.",
+          "href": "#worldbeat-kwanzaa"
         },
         {
           "from": "2026-12-19",

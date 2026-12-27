@@ -810,7 +810,7 @@ test("San Diego: KPBS prices for the three shows with no official price are labe
   assert.match(late, /lowest on Nov 13 \(≈ \$236 for 4\)/);
   // Third-party figures sit in price order with the rest (table and cards).
   const order = [...holidayCityPage("san-diego", undefined, "2026-12-17").matchAll(/<article id="([^"]+)"[\s\S]*?holiday-card-glance"><strong>[^<]*?(Free|\$\d+)/g)].map((m) => (m[2] === "Free" ? 0 : Number(m[2].slice(1))));
-  assert.equal(order.length, 23); // four added Dec 18, Old Town Dec 19
+  assert.equal(order.length, 24); // four added Dec 18, Old Town Dec 19, WorldBeat Kwanzaa Dec 26
   assert.deepEqual(order, [...order].sort((a, b) => a - b));
   assert.match(on(undefined, "coastal-christmas", "2026-12-17"), /on select nights, plus fees/);
   // The range at the top stays built from official prices only.
