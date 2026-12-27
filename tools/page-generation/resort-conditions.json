@@ -257,9 +257,9 @@
         },
         {
           "label": "Parking",
-          "text": "Free all day in Lot D, the Tiered Lots and Lot E (overflow), a 5-minute walk. Closer lots charge on weekends and Dec 28-Jan 1, Jan 18 and Feb 15-19 (pay in the Passport Parking app); every lot is free after 1 p.m. A car with 4 or more people parks free in the Lower Carinthia carpool lot on those days. A free MOOver shuttle runs to the Clocktower.",
+          "text": "Free every day: Lot D, the Tiered Lots and Lot E (overflow on busy days), each about a 5-minute walk to the slopes or main base. Lots B, C, Sundance and Carinthia charge on weekends and Dec 28-Jan 1, Jan 18 and Feb 15-19, 2027; slopeside Upper Carinthia charges every day. Fees not listed: pay in the Passport Parking app. Every lot is free after 1 p.m. A car with 4 or more people parks free in the Lower Carinthia carpool lot on weekends and holidays. A free MOOver shuttle runs to the Clocktower.",
           "until": "2027-01-01",
-          "after": "Free all day in Lot D, the Tiered Lots and Lot E (overflow), a 5-minute walk. Closer lots charge on weekends, Jan 18 and Feb 15-19 (pay in the Passport Parking app); every lot is free after 1 p.m. A car with 4 or more people parks free in the Lower Carinthia carpool lot on those days. A free MOOver shuttle runs to the Clocktower.",
+          "after": "Free every day: Lot D, the Tiered Lots and Lot E (overflow on busy days), each about a 5-minute walk to the slopes or main base. Lots B, C, Sundance and Carinthia charge on weekends and Jan 18 and Feb 15-19, 2027; slopeside Upper Carinthia charges every day. Fees not listed: pay in the Passport Parking app. Every lot is free after 1 p.m. A car with 4 or more people parks free in the Lower Carinthia carpool lot on weekends and holidays. A free MOOver shuttle runs to the Clocktower.",
           "source": "parking"
         }
       ],
