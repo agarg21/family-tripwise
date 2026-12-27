@@ -943,9 +943,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Massachusetts",
-              "url": "https://www.onthesnow.com/massachusetts/skireport",
-              "read": "2026-12-25",
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/skireport",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -955,7 +955,7 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-25",
+            "read": "2026-12-26",
             "by": "OnTheSnow",
             "note": "OnTheSnow lists 0 of 4 lifts and no opening date"
           },
@@ -1041,9 +1041,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Massachusetts",
-              "url": "https://www.onthesnow.com/massachusetts/skireport",
-              "read": "2026-12-25",
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/skireport",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -1053,7 +1053,7 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-25",
+            "read": "2026-12-26",
             "by": "OnTheSnow",
             "note": "OnTheSnow lists 0 of 10 lifts and no opening date"
           },
@@ -1117,19 +1117,13 @@
             {
               "label": "Snow report",
               "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
-              "read": "2026-12-25",
+              "read": "2026-12-26",
               "status": true
             },
             {
               "label": "Hours",
               "url": "https://www.wachusett.com/the-mountain/your-visit/hours/",
               "read": "2026-12-21",
-              "status": true
-            },
-            {
-              "label": "OnTheSnow, Wachusett",
-              "url": "https://www.onthesnow.com/massachusetts/wachusett-mountain-ski-area/skireport",
-              "read": "2026-12-25",
               "status": true
             }
           ],
@@ -1172,15 +1166,10 @@
             ]
           ],
           "status": {
-            "open": false,
-            "closed": true,
-            "read": "2026-12-25",
-            "by": "OnTheSnow",
-            "note": "Listed as temporarily closed, 0 of 8 lifts open; its own report, dated Dec 23, said it would shut Dec 24 and 25 for rain and reopen Dec 26",
-            "alert": {
-              "until": "2026-12-26",
-              "text": "its report planned to reopen Dec 26; check first"
-            }
+            "open": true,
+            "read": "2026-12-26",
+            "by": "its own snow report",
+            "note": "Reopened Dec 26 after closing Dec 24 and 25 for rain: 3 of 8 lifts and 3 of 27 trails open"
           },
           "dated": [
             {
@@ -1287,9 +1276,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, New England",
-              "url": "https://www.onthesnow.com/new-england/skireport",
-              "read": "2026-12-25",
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/skireport",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -1299,9 +1288,9 @@
           },
           "status": {
             "open": true,
-            "read": "2026-12-25",
+            "read": "2026-12-26",
             "by": "OnTheSnow",
-            "note": "5 of 11 lifts and 5 of 28 runs open"
+            "note": "6 of 11 lifts and 9 of 28 runs open"
           },
           "dated": [
             {
@@ -1412,7 +1401,7 @@
       "open_first": true,
       "answer_now": {
         "until": "2027-01-01",
-        "label": "Open Dec 25, holiday prices: Pats Peak, NH, all day for 4",
+        "label": "Open Dec 26, holiday prices: Pats Peak, NH, all day for 4",
         "figure": "$329",
         "basis": "$105 per adult, $95 age 8, $24 age 5. Estimate, rentals extra, read Dec 14.",
         "hill": "pats-peak"
