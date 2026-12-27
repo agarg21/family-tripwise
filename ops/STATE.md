@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=1
-run: {id: 2026-12-27T06:04:31Z, started_at: 2026-12-27T06:04:31Z}
-last_public_release: b96a6f86 12-27 G19 DC ski prices re-read Dec 26 (hide Jan 26); before: 1c2dea4a
+today: 2026-12-27 transactions=2
+run: none
+last_public_release: f26131a2 12-27 G19 Las Vegas ski prices re-read Dec 26 (hide Jan 26); before: b96a6f86
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 06Z run (Dec 27 ET) G19 LV ski prices re-read (live f26131a2): Lee Canyon by WebFetch, Brian Head from the Dec 26 artifact + WebFetch; figures unchanged ($160/$280/$184), hide Jan 26. Stale 'tubing open as of Dec 18' replaced by posted tubing hours; night skiing 4-8 Fri/Sat; ticket-window day-pass line removed (not found). Reviews: integrity PASS_WITH_P3, persona 4.06, design 4.0. NEXT: trend flag t-f488041463 (USS Midway, normal); G05 sweep after 06:00 ET.
 - 12-27 05Z run (Dec 27 ET) daily refresh 9507f021; G19 DC ski prices re-read Dec 26 (Dec 26 artifact + 4 WebFetch copies; figures unchanged, hide Jan 26; Massanutten 7-12 group price added). Integrity PASS_WITH_P3, persona 4.08, design 4.14. b96a6f86 live (release.json + page checked). Orlando lanterns FAQ waits to Dec 29 (weekly rule); NYE sell-outs: no change.
-- 12-27 04Z run (Dec 26 ET) G22 (D70): analytics.js sends in_app (app name only; Instagram before Facebook) on config; ga-snapshot splits Direct by in_app; privacy line. Integrity PASS_WITH_P3 (2 P3s fixed); persona/design not required (text-only privacy line, as G21). 1c2dea4a live (analytics.js + privacy checked).
