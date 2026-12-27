@@ -2946,7 +2946,7 @@
       ],
       "price_heading": "Parking price",
       "price_meta": "parking price",
-      "price_basis": "Heated day parking at the Mountaineer Square garage, as listed on Crested Butte's getting-here page with no season dates beside it. The Main Lot is listed as free for summer 2026 only; winter terms aren't posted. Read Nov 17, 2026.",
+      "price_basis": "Heated day parking at the Mountaineer Square garage, as listed on Crested Butte's getting-here page with no season dates beside it. The Main Lot is listed as free for summer 2026 only; winter terms aren't posted. Read Dec 26, 2026.",
       "prices": [
         {
           "label": "Mountaineer Square garage, day",
@@ -3025,7 +3025,7 @@
           "url": "https://www.skicb.com/plan-your-trip/lift-access/tickets.aspx"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "snowbird": {
       "name": "Snowbird",
@@ -4385,7 +4385,7 @@
         },
         {
           "label": "Parking",
-          "text": "Castle Peak lots are free every day, with a free shuttle. The Preferred lot charges every day; Village View charges only on weekends and peak days. 4 or more in one car park free with a reservation (parknorthstar.com).",
+          "text": "Castle Peak lots are free every day, with a free shuttle. The Preferred lot charges every day; Village View charges only on weekends and peak days, and 4 or more in one car park there free with a carpool reservation (parknorthstar.com).",
           "source": "getting-here"
         }
       ],
@@ -4393,7 +4393,7 @@
       "price_meta": "parking prices",
       "prices": [
         {
-          "label": "Preferred Paid Lot by the Village, Monday to Friday (per car)",
+          "label": "Preferred Paid Lot by the Village, Monday to Friday, non-peak (per car)",
           "value": "$25",
           "source": "getting-here"
         },
@@ -4408,7 +4408,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "From Northstar's getting-here page for the 2026/27 winter. Castle Peak lots are free every day. Cars with 4 or more people park free in the paid lots with a carpool reservation. Peak days include Dec 12-13, Dec 19-31 and Jan 1-3 (full list on Northstar's page). The page gives two free-after times for Village View (11:30am and 1pm), so check your reservation.",
+      "price_basis": "From Northstar's getting-here page for the 2026/27 winter. Castle Peak lots are free every day. Village View is free for cars with 4 or more people (carpool reservation) and free after 11:30am; the Preferred lot charges however many are in the car. Peak days on Northstar's list as we read it Nov 17 run through Jan 3 (full list on Northstar's page).",
       "unpriced": "Northstar's pages we could read show parking prices but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Reno, Sacramento and the Bay Area",
       "getting_there": [
@@ -4485,7 +4485,7 @@
         }
       },
       "meta_description": "Is Northstar open today? A link to its own webcams, our dated cam reads, kids' lesson ages and parking prices, from Northstar's own pages.",
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "stevens-pass": {
       "name": "Stevens Pass",
@@ -4584,7 +4584,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "2026/27 season. Non-peak days are free. Peak days include Dec 19-20 and Dec 26-Jan 3 (full list on Stevens Pass' page).",
+      "price_basis": "2026/27 season. Non-peak days are free. Peak days on Stevens Pass' list as we read it Nov 17 run through Jan 3, then Jan 16-18 and Feb 13-15 (full list on its page). A $50 no-show fee may apply to a reservation.",
       "unpriced": "Stevens Pass' pages we could read show a parking price but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Seattle and Wenatchee",
       "getting_there": [
@@ -4647,7 +4647,7 @@
         }
       },
       "meta_description": "Is Stevens Pass open today? A link to its own webcams, its lift count, season dates and hours, kids' lesson ages and parking rules, from its own pages.",
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "wolf-creek": {
       "name": "Wolf Creek",

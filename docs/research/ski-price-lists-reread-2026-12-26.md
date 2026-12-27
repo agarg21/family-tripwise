@@ -126,3 +126,17 @@ Same artifact (run 51997319322, read 2026-12-26 ~19:30Z). Each figure checked on
 Pages: prices_read -> 2026-12-26 for all three (hide Jan 26). 3 lists left at Dec 19 (hide Jan 19): Crested Butte (getting-here page not in the artifact), Northstar and Stevens Pass (peak-day lists not in the Dec 26 text; parking $ are).
 
 Review fixes (14Z run): Wolf Creek snow report (Dec 26 text, line 13) says "Lift tickets are at Peak Rates today through January 2nd: $110 Adults, $80 Seniors, $57 Children" and line 12 "All lifts are operating from 8:30 a.m. to 4:00 p.m.": the ticket card now says "Regular-day price; peak days $110 adult, $57 kid" with a dated line "Peak days run through Jan 2" (hides after Jan 2; replaces the stale "Dec 20 to 23" line), and the hours line/status note say 8:30am (snow report read Dec 19 -> Dec 26). Local Appreciation months ("Nov 2026-Apr 2027") not in the Dec 26 text: now "2026-2027 season". Timberline "off-peak price for ages 7-12 wasn't in our Dec 26 read (one $101 shown)". Deer Valley 12 months-12 years $225/$230 and Timberline Kids Club columns are by position (the reader prints repeated values once).
+
+## Eighth batch (operator 2026-12-27 15Z): Crested Butte, Northstar, Stevens Pass
+
+Same artifact (run 51997319322, read 2026-12-26 ~19:30Z). Each figure checked on its own source page, with the line it sits in.
+
+| Resort | Source | Observed Dec 26 | Change vs Dec 19 |
+|---|---|---|---|
+| Crested Butte | getting-here | "The Lodge at Mountaineer Square offers heated day parking for $30 per vehicle"; Main Lot "Free parking during Summer 2026"; two free town-managed lots (Snowmass Road; Treasury and Gothic) | $ same. The page is in this artifact (it was missing earlier); basis "Read Nov 17" -> "Read Dec 26" |
+| Northstar | getting-here | Preferred Paid "$25 Monday – Friday and $50 on weekends and peak periods, regardless of how many people"; Village View "free for vehicles with 4+ occupants and $20 for vehicles with 3 or fewer", reservations "between 7am – 11:30am", "After 11:30am ... free"; Castle Peak "free every day"; "No overnight parking" | $ same. "We define peak periods as:" then no dates: peak list shown as our Nov 17 read (through Jan 3; past dates dropped). The 1pm free-after time is gone from the text (11:30am only): basis now "Village View is free after 11:30am" |
+| Stevens Pass | getting-here-and-parking | "PAID PARKING RESERVATION \| $20 per vehicle + taxes & fees"; "Free: Carpools (4+ people or a single adult with two kids 12 and under)"; reservations before 10 a.m. on peak days, "arrive after 2 p.m." without one; "A $50 no-show fee may be enforced" | $ same. the peak lists print only the past "November 28-29" and "November 27-29 (if the resort is open)"; the rest did not come through in the extract: peak list shown as our Nov 17 read (through Jan 3, Jan 16-18, Feb 13-15; past dates dropped). Adds the $50 no-show line |
+
+Review (15Z): integrity PASS_WITH_P3 (peak ranges now "through Jan 3"; Stevens extract note corrected); Northstar $25 row labelled non-peak (persona P3). Left (P3, pre-existing): Northstar "Lower Village Lots ... complimentary after 3pm each day" (Dec 26 line 54) not on the page.
+
+Pages: prices_read -> 2026-12-26 for all three (hide Jan 26). No hand price list is left at the Dec 19 read.

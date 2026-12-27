@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-5dfb293b9f",
-      "city": "Orlando",
-      "title": "Get a Taste of Orlando Fringe at the Winter Mini-Fest Teaser Show",
-      "links": [
-        {
-          "outlet": "Bungalower",
-          "url": "https://bungalower.com/2026/12/27/get-a-taste-of-orlando-fringe-at-the-winter-mini-fest-teaser-show/",
-          "published": "2026-12-27T13:23Z"
-        }
-      ],
-      "first_seen": "2026-12-27T14:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:family",
-          "topic:festival"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:wednesday",
-          "place:loch haven park"
-        ]
-      },
-      "matched_terms": [
-        "family",
-        "festival"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
