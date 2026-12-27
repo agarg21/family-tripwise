@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=13
-run: {id: 2026-12-27T20:04Z, started_at: 2026-12-27T20:04Z}
-last_public_release: 5dceefcf 12-27 G19 kids' ticket ages 5-12 on 5 Vail Resorts pages + Chicago test fix (main deploy was red since d92f64d8); before: 94a58a23
+today: 2026-12-27 transactions=14
+run: none
+last_public_release: 64c060b9 12-27 G16 trend: Chicago Illinois-resident free days (Shedd 17 Jan dates, Field Jan 6/13/20) on /this-week/; before: 5dceefcf
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-27 18Z run (Dec 27 ET) ski snippets (live 94a58a23): meta/og on 73 resort pages promised adult and kid ticket $ beside "Day prices not listed" (persona P2, Park City); now "links to its own cams and lift ticket page"; one-price cards "the lift ticket prices it lists". Integrity PASS c2, persona 3.83, design 4.0. Lock not claimed (missed; no conflict). NEXT: resort-status after 18:30Z; G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
 - 12-27 19Z run (Dec 27 ET) kids' ticket ages (live 5dceefcf): Heavenly, Liberty, Seven Springs, Beaver Creek, Crested Butte showed kids' tickets 0-12 (a second age picker on the Vail Resorts home page); now 5-12 from the lift-ticket picker (Dec 26 artifact); validator rejects that quote. Main deploy was red since 18:44Z (Chicago test pinned 'Dec 25-26|26'; Wilmot's Dec 27 read): fixed. Integrity PASS_WITH_P3, persona 3.75, design 4.0. NEXT: trend flag t-38f6188f7a (Mommy Poppins Chicago January list); G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
+- 12-27 20Z run (Dec 27 ET) trend flag t-38f6188f7a (live 64c060b9): /this-week/ Chicago card: Shedd free for Illinois residents on 17 January dates (incl. Sat-Sun Jan 16-17), Field Museum Wed Jan 6/13/20; ID, book ahead, Shedd $5 online fee (free by phone); Griffin MSI lists no 2027 dates. Integrity FAIL c1 (P2 'Adults show ID') PASS c2; persona 3.83 (D34); design 4.14. Next flag t-6d10d46a82 (Orlando airport crowds). NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
