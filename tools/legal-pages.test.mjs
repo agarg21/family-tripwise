@@ -114,6 +114,32 @@ test("privacy claim: analytics loads one named host, only on familytripwise.com 
       assert.equal(r.appended.length, 0, `${h} webdriver=${w} must not load analytics`);
       assert.equal(r.ctx.dataLayer, undefined);
     }
+    // Owner D70 (12-26): page views carry in_app, the app's name only (Instagram before Facebook), never the user agent.
+    const runUA = (ua) => {
+      const ctx = { location: { hostname: "familytripwise.com", pathname: "/" }, navigator: { webdriver: false, userAgent: ua }, document: { readyState: "loading", head: { appendChild() {} }, createElement: () => ({}), addEventListener() {} }, Date };
+      ctx.window = ctx;
+      vm.runInNewContext(source, ctx);
+      return ctx;
+    };
+    for (const [ua, app] of [
+      ["Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148 Instagram 300.0.0 (iPhone14,2; FBAV/1.0)", "instagram"],
+      ["Mozilla/5.0 (iPhone) Mobile/15E148 [FBAN/FBIOS;FBAV/440.0.0]", "facebook"],
+      ["Mozilla/5.0 (Linux; Android 14; wv) Chrome/120 Mobile Safari/537.36 [FB_IAB/FB4A;FBAV/440.0]", "facebook"],
+      ["Mozilla/5.0 (iPhone) Mobile/15E148 Reddit/Version 2024.1/Build 1", "reddit"],
+      ["Mozilla/5.0 (iPhone) Mobile/15E148 Safari Line/13.0.0", "line"],
+      ["Mozilla/5.0 (iPhone) Mobile/15E148 Snapchat/12.0", "snapchat"],
+      ["Mozilla/5.0 (iPhone) AppleWebKit/605.1.15 GSA/300.0 Mobile/15E148 Safari/604.1", "google_app"],
+      ["Mozilla/5.0 (iPhone) Mobile/15E148 WhatsApp/2.24", "whatsapp"],
+      ["Mozilla/5.0 (Macintosh) AppleWebKit/605.1.15 Version/17.0 Safari/605.1.15", "none"],
+      [undefined, "none"],
+    ]) {
+      const ctx = runUA(ua);
+      assert.equal(ctx.FT_IN_APP, app, String(ua));
+      const cfgCall = ctx.dataLayer.map((a) => Array.from(a)).find((a) => a[0] === "config");
+      assert.deepEqual(Object.keys(cfgCall[2]).sort(), ["in_app", "page_type"]);
+      assert.equal(cfgCall[2].in_app, app);
+    }
+    assert.match(privacy, /id="analytics-in-app"[^>]*>It also notes whether a page opened inside an app's own browser/);
     for (const [p, kind] of [["/", "home"], ["/ski/okemo-conditions.html", "resort"], ["/ski/index.html", "ski"], ["/where-to-stay/chicago-family-hotel-rooms.html", "rooms"], ["/holidays/orlando-christmas-with-kids.html", "christmas"], ["/deals/", "deal"], ["/this-week/", "this-week"], ["/things-to-do/chicago-with-kids.html", "guide"], ["/about.html", "other"]]) {
       assert.equal(run("familytripwise.com", false, p).ctx.FT_PT, kind, p);
     }

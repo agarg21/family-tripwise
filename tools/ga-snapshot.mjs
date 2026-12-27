@@ -141,6 +141,19 @@ export function foldSections(rows) {
   return [...map.values()].sort((a, b) => b.seconds - a.seconds || a.section.localeCompare(b.section));
 }
 
+// The app names site/analytics.js sends as in_app (owner D70); "(not set)" (hits from before the tag, Dec 27) is
+// "not set", anything else (a spoofed hit) "other".
+export const IN_APP = new Set(["instagram", "facebook", "reddit", "line", "snapchat", "google_app", "whatsapp", "none"]);
+export function foldInApp(rows) {
+  const map = new Map();
+  for (const row of rows) {
+    const raw = row["customEvent:in_app"];
+    const app = IN_APP.has(raw) ? raw : raw === "(not set)" || raw === "" ? "not set" : "other";
+    map.set(app, (map.get(app) ?? 0) + row.sessions);
+  }
+  return [...map].map(([app, sessions]) => ({ app, sessions })).sort((a, b) => b.sessions - a.sessions || a.app.localeCompare(b.app));
+}
+
 export async function publishedPaths() {
   const sitemap = await readFile(join(rootDir, "site", "sitemap.xml"), "utf8");
   const paths = new Set([...sitemap.matchAll(/<loc>https:\/\/familytripwise\.com([^<]*)<\/loc>/g)].map((m) => normalizePath(m[1].trim() || "/")));
@@ -168,6 +181,13 @@ export function renderMarkdown(s) {
     "| Channel | Sessions | Engaged | Under 2 s |",
     "|---|---:|---:|---:|",
     ...s.channels.map((c) => `| ${c.channel} | ${fmt(c.sessions)} | ${fmt(c.engaged)} | ${fmt(c.short)} (${pct(c.short, c.sessions)}) |`),
+    "",
+    "## Direct sessions by in-app browser (in_app, owner D70)",
+    ...(s.direct_in_app === null || s.direct_in_app === undefined
+      ? ["Not available from the API this run."]
+      : !s.direct_in_app.length
+        ? ["No Direct sessions."]
+        : ["Sessions GA counts as Direct, split by the app whose own browser opened the page (none = a normal browser; not set = before the tag, Dec 27; a session can count under two values).", "", "| In-app browser | Sessions |", "|---|---:|", ...s.direct_in_app.map((r) => `| ${r.app} | ${fmt(r.sessions)} |`)]),
     "",
     `## Top pages (${TOP_PAGES} by views)`,
     "| Page | Views | Engaged seconds |",
@@ -243,6 +263,15 @@ export async function collect({ credentials, now = new Date(), allowedPaths }) {
   const channels = channelRows
     .map((r) => ({ channel: r.sessionDefaultChannelGroup || "Unassigned", sessions: r.sessions, engaged: r.engagedSessions, short: Math.min(short.get(r.sessionDefaultChannelGroup || "Unassigned")?.short ?? 0, r.sessions) }))
     .sort((a, b) => b.sessions - a.sessions || a.channel.localeCompare(b.channel));
+  let directInApp = null;
+  try {
+    directInApp = foldInApp(await allRows(token, {
+      dateRanges: range,
+      dimensionFilter: { filter: { fieldName: "sessionDefaultChannelGroup", stringFilter: { value: "Direct" } } },
+    }, ["customEvent:in_app"], ["sessions"]));
+  } catch (error) {
+    console.warn(`In-app report unavailable: ${error.message.slice(0, 200)}`);
+  }
   const pages = foldPages(await allRows(token, { dateRanges: range }, ["pagePath"], ["screenPageViews", "userEngagementDuration"]), allowedPaths);
   let sections = null;
   try {
@@ -258,7 +287,7 @@ export async function collect({ credentials, now = new Date(), allowedPaths }) {
     dimensionFilter: { filter: { fieldName: "eventName", inListFilter: { values: ["click", "file_download", "scroll"] } } },
   }, ["eventName"], ["eventCount"]);
   const events = ["click", "file_download", "scroll"].map((name) => ({ name, count: eventRows.find((r) => r.eventName === name)?.eventCount ?? 0 }));
-  return { date: easternDate(now), collected_at: now.toISOString().slice(0, 16) + "Z", window, totals, channels, pages, sections, events };
+  return { date: easternDate(now), collected_at: now.toISOString().slice(0, 16) + "Z", window, totals, channels, direct_in_app: directInApp, pages, sections, events };
 }
 
 async function main() {

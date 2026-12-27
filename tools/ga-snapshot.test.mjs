@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
-import { GA_START, PAGE_TYPES, PROPERTY, foldPages, foldSections, normalizePath, publishedPaths, renderMarkdown, rowsOf, shortSessionsByChannel, snapshotWindow, validateMarkdown } from "./ga-snapshot.mjs";
+import { GA_START, PAGE_TYPES, PROPERTY, IN_APP, foldInApp, foldPages, foldSections, normalizePath, publishedPaths, renderMarkdown, rowsOf, shortSessionsByChannel, snapshotWindow, validateMarkdown } from "./ga-snapshot.mjs";
 
 test("reads the familytripwise.com property from the tag's first live day", () => {
   assert.equal(PROPERTY, "properties/571523088");
@@ -73,6 +73,16 @@ test("rendered snapshot passes the public boundary; ids and unpublished paths fa
   const text = renderMarkdown(snap);
   assert.ok(validateMarkdown(text, allowed));
   assert.match(text, /\| Direct \| 3 \| 1 \| 2 \(67%\) \|/);
+  assert.match(text, /Not available from the API this run\./);
+  // Owner D70: Direct split by in_app, app names only; the app list matches the tag's.
+  const apps = new Set([...tag.slice(tag.indexOf("function inApp"), tag.indexOf("var app = inApp")).matchAll(/return "([a-z_]+)";/g)].map((m) => m[1]));
+  assert.deepEqual([...apps].sort(), [...IN_APP].sort());
+  const folded = foldInApp([{ "customEvent:in_app": "facebook", sessions: 2 }, { "customEvent:in_app": "(not set)", sessions: 5 }, { "customEvent:in_app": "Mozilla/5.0 x", sessions: 1 }, { "customEvent:in_app": "none", sessions: 2 }]);
+  assert.deepEqual(folded, [{ app: "not set", sessions: 5 }, { app: "facebook", sessions: 2 }, { app: "none", sessions: 2 }, { app: "other", sessions: 1 }]);
+  const withApps = renderMarkdown({ ...snap, direct_in_app: folded });
+  assert.ok(validateMarkdown(withApps, allowed));
+  assert.match(withApps, /\| facebook \| 2 \|/);
+  assert.doesNotMatch(withApps, /Mozilla/);
   assert.throws(() => validateMarkdown(text.replace("| / |", "| /not-a-page.html |"), allowed), /unpublished/);
   assert.throws(() => validateMarkdown(`${text}\nclient_id 123`, allowed), /id or credential/);
 });

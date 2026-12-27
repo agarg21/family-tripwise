@@ -2,7 +2,8 @@
 // Loads only on the production host and never under automation (navigator.webdriver), so local builds and
 // our Playwright checks do not count. Privacy page: site/privacy.html#analytics. Sends page views and
 // enhanced-measurement events (scrolls, outbound links, file downloads) plus one custom event,
-// section_time: seconds a page section was in the middle half of the screen.
+// section_time: seconds a page section was in the middle half of the screen. Page views carry page_type and
+// in_app (which app's own browser opened the page, by name only).
 // It reads nothing typed into the planning forms.
 (function () {
   "use strict";
@@ -27,6 +28,22 @@
   var pt = pageType(location.pathname);
   window.FT_PT = pt;
 
+  // In-app browser (owner D70, 2026-12-26; GA custom dimension in_app): the app's name only, never the user agent.
+  // Instagram's agent can also carry FBAV, so it is tested before Facebook.
+  function inApp(ua) {
+    ua = String(ua || "");
+    if (/Instagram/.test(ua)) return "instagram";
+    if (/FBAN|FBAV/.test(ua)) return "facebook";
+    if (/Reddit/i.test(ua)) return "reddit";
+    if (/ Line\//.test(ua)) return "line";
+    if (/Snapchat/.test(ua)) return "snapchat";
+    if (/GSA\//.test(ua)) return "google_app";
+    if (/WhatsApp/.test(ua)) return "whatsapp";
+    return "none";
+  }
+  var app = inApp(navigator.userAgent);
+  window.FT_IN_APP = app;
+
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = gtag;
@@ -38,7 +55,7 @@
   gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", region: NO_COOKIES });
   gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
   gtag("js", new Date());
-  gtag("config", ID, { page_type: pt });
+  gtag("config", ID, { page_type: pt, in_app: app });
   var s = document.createElement("script");
   s.async = true;
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
