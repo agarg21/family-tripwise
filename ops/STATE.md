@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=15
-run: none
+run: {id: 2026-12-27T23:04:12Z, started_at: 2026-12-27T23:04:12Z}
 last_public_release: 64f2ea91 12-27 G19 Mount Snow parking: paid lots and days, Upper Carinthia daily, free after 1 p.m., 4+ carpool lot (read Dec 26); before: 64c060b9
 active: none
 
