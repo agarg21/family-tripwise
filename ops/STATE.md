@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=10
-run: {id: 2026-12-27T17:05Z, started_at: 2026-12-27T17:05Z}
-last_public_release: 401c1d57 12-27 G19 price lists batch 8 (Crested Butte, Northstar, Stevens Pass); before: 1ba7d67f
+today: 2026-12-27 transactions=11
+run: none
+last_public_release: 157611c0 12-27 G16 NYC ski prices re-read (dated Dec 26); before: 401c1d57
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-27 15Z run (Dec 27 ET) G19 ski price lists batch 8 (live 401c1d57): Crested Butte, Northstar, Stevens Pass re-read in the Dec 26 artifact (prices_read Dec 26). Northstar basis fixed: carpool-free is Village View only (Preferred lot charges regardless); 1pm time gone; peak lists = Nov 17 reads 'through Jan 3'. Trend flag Orlando Fringe closed (no family content). Integrity PASS_WITH_P3; persona 3.83; design 3.86 -> 4.0. NEXT: done in 16Z run.
 - 12-27 16Z run (Dec 27 ET) no page change: LV Tahiti Village 'closed until Jan 1' seo-qa warning is moot (generator already switches to 'ask if reopened' from Jan 1; rollover rehearsal +5/+6 days clean; resort pool page unreadable, aquatics copy is Oct 20, so no new fact). Trend flags dropped as off-fit: NYC Amtrak to Newport RI winter festival (out of area), DC NBA prediction odds. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ re-price from Dec 28; ski P3s (ops/runs 12-26 23Z).
+- 12-27 17Z run (Dec 27 ET) NYC ski prices re-read (live 157611c0): 9 official pages, figures unchanged, dated Dec 26 (hide Jan 25); Big SNOW holiday dates + 3-visit sale; Belleayre/SKI NY wording to the read. Integrity PASS (2nd cycle); persona 3.67; design 4.0. Trend flags closed: Mommy Poppins DC + Orlando free-January lists (evergreen, no new event). Lantern FAQ re-read moved to Dec 29 (weekly rule; read Dec 22). NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
