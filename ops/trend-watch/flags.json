@@ -1,41 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-6d10d46a82",
-      "city": "Orlando",
-      "title": "Holiday travel crowds build at Orlando International Airport as weather delays some flights",
-      "links": [
-        {
-          "outlet": "News 6 ClickOrlando (local news)",
-          "url": "https://www.clickorlando.com/news/local/2026/12/27/holiday-travel-crowds-build-at-orlando-international-airport-as-weather-delays-some-flights/",
-          "published": "2026-12-27T19:55Z"
-        }
-      ],
-      "first_seen": "2026-12-27T20:04Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "topic:holiday"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:crowds"
-        ],
-        "actionable": [
-          "date:sunday"
-        ]
-      },
-      "matched_terms": [
-        "holiday",
-        "crowds"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
