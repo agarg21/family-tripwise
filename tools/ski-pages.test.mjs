@@ -73,7 +73,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
-    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-26" : slug === "chicago" ? "2026-12-26" : slug === "boston" ? "2026-12-25" : slug === "las-vegas" ? "2026-12-21" : day));
+    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-26" : slug === "chicago" ? "2026-12-26" : slug === "boston" ? "2026-12-25" : slug === "las-vegas" ? "2026-12-27" : day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
   // Chicago's everyday answer returns after Dec 27.
@@ -203,7 +203,8 @@ test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 d
 
 test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 30 days, and dated lines drop", () => {
   const data = skiData();
-  const on = visible(skiPage("las-vegas", data, "2026-12-21"));
+  // Prices re-read Dec 26 (las-vegas-ski-lift-prices-2026-12-26.md); build day Dec 27.
+  const on = visible(skiPage("las-vegas", data, "2026-12-27"));
   const totals = { "Lee Canyon lowest first day": 2 * 9 + 4 * 10 + 2 * 12 + 2 * 39, "Lee Canyon top lesson price": 2 * 9 + 4 * 10 + 2 * 12 + 2 * 99, "Brian Head walk-up gear": 2 * 46 + 2 * 35 + 2 * 11 };
   for (const [name, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${name}: $${sum}`);
   assert.equal(data.cities["las-vegas"].lessons.rows.length, data.cities["las-vegas"].hills.length);
@@ -211,18 +212,26 @@ test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-26")), /Christmas week/);
   // The open line (read Dec 21) ages out after a week.
   assert.doesNotMatch(visible(skiPage("las-vegas", data, "2026-12-29")), /22 of 34/);
-  // Brian Head's snow report (read Dec 18) says tubing is open: no planned-opening wording on any day.
-  for (const day of ["2026-12-21", "2026-12-22", "2027-01-14"]) {
-    assert.match(visible(skiPage("las-vegas", data, day)), /open as of Dec 18, its snow report says/);
+  // Brian Head's Dec 26 snow report no longer has the Dec 18 "tubing open" line: the page gives posted tubing hours instead.
+  for (const day of ["2026-12-27", "2027-01-14"]) {
+    assert.match(visible(skiPage("las-vegas", data, day)), /10 a\.m\. to 4 p\.m\., later on Fridays, Saturdays and holidays/);
+    assert.doesNotMatch(visible(skiPage("las-vegas", data, day)), /open as of Dec 18|ticket window also has a free/);
     assert.doesNotMatch(visible(skiPage("las-vegas", data, day)), /planned to open|Check that (it|tubing) has opened/);
   }
   // A status read may be newer than the price reads, but only when marked, and never after the build day.
   const brian = data.cities["las-vegas"].hills.find((h) => h.id === "brian-head");
-  assert.throws(() => skiPage("las-vegas", data, "2026-12-17"), /after today/);
-  delete brian.sources.find((x) => x.status).status;
-  assert.throws(() => skiPage("las-vegas", data, "2026-12-18"), /source read/);
-  brian.sources.find((x) => x.label === "Snow report").status = true;
-  assert.doesNotMatch(visible(skiPage("las-vegas", data, "2027-01-14")), /\$\d/);
+  assert.throws(() => skiPage("las-vegas", data, "2026-12-25"), /after today/);
+  const report = brian.sources.find((x) => x.label === "Snow report");
+  const was = report.read;
+  report.read = "2026-12-27";
+  delete report.status;
+  assert.throws(() => skiPage("las-vegas", data, "2026-12-27"), /source read/);
+  report.status = true;
+  assert.doesNotThrow(() => skiPage("las-vegas", data, "2026-12-27"));
+  report.read = was;
+  // Each price hides 30 days after its Dec 26 read.
+  assert.match(visible(skiPage("las-vegas", data, "2027-01-25")), /\$160/);
+  assert.doesNotMatch(visible(skiPage("las-vegas", data, "2027-01-26")), /\$\d/);
 });
 
 test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christmas week, then leave", () => {
@@ -345,7 +354,8 @@ test("G16 (12-22): Boston Christmas week leads with open hills, then the everyda
 });
 
 test("G16 (12-22): Las Vegas says both hills are open in Christmas week, with holiday hours", () => {
-  const dec22 = skiPage("las-vegas", skiData(), "2026-12-22");
+  // Build day moved from Dec 22 to Dec 27 (prices re-read Dec 26).
+  const dec22 = skiPage("las-vegas", skiData(), "2026-12-27");
   assert.match(dec22, /Open, checked Dec 21/);
   assert.match(dec22, /22 of 34 trails open/);
   assert.match(dec22, /holidays included, 9 a\.m\. to 4 p\.m\./);
