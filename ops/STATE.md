@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=6
-run: {id: 2026-12-27T12:04:22Z, started_at: 2026-12-27T12:04:22Z}
-last_public_release: 9b5593cb 12-27 G05 sweep (Meadowlark re-read; Dec 28 queue); before: 54a7ab95
+today: 2026-12-27 transactions=7
+run: none
+last_public_release: 0581ffa2 12-27 G19 price lists batch 5 (Breckenridge, Park City, Vail); before: 9b5593cb
 active: none
 
 ## Holds (what, unblock)
@@ -19,7 +19,7 @@ active: none
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
 - G05 sweep done Dec 27 (9b5593cb): Dec 28 post = Meadowlark last Kids Night Jan 2 (re-read Dec 26-27); Chicken N Pickle re-share held (persona 3.5: no adult $; re-read allowed from Dec 28, post only if adult $ or booking shows). Next sweep Dec 28 after 06:00 ET (Dec 29 posts); Gantry still held for sign-up. Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
-- resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) hide Jan 19: Windham, Killington, Winter Park (c6eae7cc), Okemo, Mount Snow, Sugarbush, Stratton, Heavenly (4156da9c), Jay Peak, Stowe, Seven Springs, Bogus Basin (08acfc8b), Holiday Valley, Mt Bachelor, Snowbird (54a7ab95) re-read Dec 26; Northstar peak list and Crested Butte getting-here page not in the text; the other 10 can be re-dated from the same artifact (run 51997319322) after checking each figure (caveat lines without a fact keyword are not in it: date them "said in November"), 3 pages per release (or a D4 staleness batch). Killington 'remains closed' line on every page is a site-wide alert, not tubing.
+- resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) hide Jan 19: Windham, Killington, Winter Park (c6eae7cc), Okemo, Mount Snow, Sugarbush, Stratton, Heavenly (4156da9c), Jay Peak, Stowe, Seven Springs, Bogus Basin (08acfc8b), Holiday Valley, Mt Bachelor, Snowbird (54a7ab95), Breckenridge, Park City, Vail (0581ffa2) re-read Dec 26; Northstar peak list and Crested Butte getting-here page not in the text; the other 9 (Copper, Telluride, Crested Butte, Jackson Hole, Timberline, Northstar, Stevens Pass, Wolf Creek, Deer Valley) can be re-dated from the same artifact (run 51997319322) after checking each figure (caveat lines without a fact keyword are not in it: date them "said in November"), 3 pages per release (or a D4 staleness batch). Killington 'remains closed' line on every page is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
 - GSC: newest snapshot 12-26, collected 16:27Z (data to Dec 24: 45 clicks / 12,532 impr., 165/190 priority indexed); scoreboard refreshed 12-25 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 12Z run (Dec 27 ET) G19 ski price lists batch 5 (live 0581ffa2): Breckenridge, Park City, Vail checked in the Dec 26 artifact; prices_read Dec 26 (hide Jan 26). Vail basis drops TBD dates, 3pm free entry, West Vail (not in text); label 'Vail Village garage'. Integrity PASS_WITH_P3; persona 3.92; design 4.0. NEXT: G05 Dec 28 after 06:00 ET; 9 price lists left (hide Jan 19).
 - 12-27 11Z run (Dec 27 ET) G05 sweep (live 9b5593cb): Meadowlark Winter Walk re-read (facility + ticket pages live Dec 27, event + rules copies Dec 26); record re-dated Dec 26, Dec 15 change folded in, weather-refund/rebook line added. Dec 28 queue: Meadowlark only ($38 2+2 Jan 2 vs $76). Integrity FAIL c1 (P2 read dates) -> PASS_WITH_P3; persona 4.0 -> 4.2; Chicken N Pickle 3.5 skipped; design 4.0. NEXT: G16/G19 per run order; G05 Dec 28 after 06:00 ET.
-- 12-27 10Z run (Dec 27 ET) G19 ski price lists batch 4 (live 54a7ab95): Holiday Valley, Mt Bachelor, Snowbird checked line by line in the Dec 26 artifact; prices_read Dec 26 (hide Jan 26). Dropped unconfirmable labels (HV helmet $15, Snowbird Chickadee $42 + adult 13-64, Bachelor $12 half-day lunch). Integrity FAIL x2 (P2 peak-date label; 'this week' phrase) -> PASS_WITH_P3; persona 3.75 -> 3.83; design 4.0. NEXT: G05 sweep after 06:00 ET.
