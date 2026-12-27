@@ -2,8 +2,8 @@
 // Loads only on the production host and never under automation (navigator.webdriver), so local builds and
 // our Playwright checks do not count. Privacy page: site/privacy.html#analytics. Sends page views and
 // enhanced-measurement events (scrolls, outbound links, file downloads) plus one custom event,
-// section_time: seconds a page section was in the middle half of the screen. Page views carry page_type and
-// in_app (which app's own browser opened the page, by name only).
+// section_time: seconds a page section was in the middle half of the screen. Events carry page_type and
+// in_app (set in config: which app's own browser opened the page, by name only).
 // It reads nothing typed into the planning forms.
 (function () {
   "use strict";
