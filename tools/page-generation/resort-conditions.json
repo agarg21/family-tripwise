@@ -2043,7 +2043,7 @@
           "url": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "park-city": {
       "name": "Park City",
@@ -2174,7 +2174,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "Childcare rates are the winter session table, paid daily, so read them per child per day; the page doesn't say whether the extended-day fee is per day. Parking rates are per car per day; Park City's page gives noon or 1pm for the reservation cut-off (read Dec 5).",
+      "price_basis": "Childcare rates are the winter session table, paid daily, so read them per child per day; the page doesn't say whether the extended-day fee is per day. Parking rates are per car per day; Park City's page gives noon or 1pm for the reservation cut-off.",
       "unpriced": "Park City's pages we could read show childcare and parking rates but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Salt Lake City",
       "getting_there": [
@@ -2230,7 +2230,7 @@
           "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "vail": {
       "name": "Vail",
@@ -2308,17 +2308,17 @@
       "price_meta": "parking prices",
       "prices": [
         {
-          "label": "Vail Village or Lionshead garage, non-peak day",
+          "label": "Vail Village garage, non-peak day",
           "value": "$10 an hour, up to $30",
           "source": "getting-here"
         },
         {
-          "label": "Vail Village or Lionshead garage, peak day",
+          "label": "Vail Village garage, peak day",
           "value": "$10 an hour, up to $50",
           "source": "getting-here"
         }
       ],
-      "price_basis": "Garage rates are as listed for winter on Vail's getting-here page, which says the winter rate dates are still \"TBD\" and doesn't say which days are peak. Entry after 3pm is free, and the town's Frontage Road and West Vail lots are free 7am to 11pm.",
+      "price_basis": "Winter garage rates as listed on Vail's getting-here page, which doesn't say which days are peak. The Lionshead garage had the same rates on our November read. The town's free satellite lots, served by its free buses, are open 7am to 11pm; Frontage Road is used only when the other lots fill.",
       "unpriced": "Vail's pages we could read show parking rates but no lift ticket or lesson prices, so we can't sum a family-of-4 day; check live.",
       "getting_heading": "Getting there from Denver",
       "getting_there": [
@@ -2379,7 +2379,7 @@
           "url": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "keystone": {
       "name": "Keystone",

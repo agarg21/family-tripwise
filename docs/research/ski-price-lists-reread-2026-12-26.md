@@ -72,3 +72,18 @@ Same artifact (run 51997319322, pages read 2026-12-26 ~19:30Z). Each figure chec
 | Snowbird | parking-overview | "Paid parking reservations begin at $30 and vary by date and lot" | same |
 
 Pages: prices_read -> 2026-12-26 for all three (hide Jan 26). 12 lists left at Dec 19 (Northstar + 11).
+
+## Fifth batch (operator 2026-12-27 12Z): Breckenridge, Park City, Vail
+
+Same artifact (run 51997319322, read 2026-12-26 ~19:30Z). Each figure checked on its own source page, with the line it sits in. Ticket pages for all three are robots-disallowed (not read).
+
+| Resort | Source | Observed Dec 26 | Change vs Dec 19 |
+|---|---|---|---|
+| Breckenridge | childcare | Table open Nov 21-Apr 4 (Peak 8, matched by its dates to the Nov 17 read; no site heading in the text): Infant (6-24 months) $250, $265, $260, $275; PreK (2-4 yrs) $235, $250, $245, $255; column labels Off Peak Advance Reservation / Off Peak Walk up / Peak Advance Reservation (flattened one cell off, as on Nov 17) | same |
+| Breckenridge | childcare | Table open Dec 19-Mar 28 (Beaver Run, matched by dates): $245, $250 shown; the extractor drops lines identical to Peak 8's ($235, $255 and the infant rows), consistent with the Nov 17 full read | same |
+| Breckenridge | childcare | "less than 48 hour notice will result in a full day program charge per child"; no peak dates listed | same |
+| Park City | childcare | Nov 20-Apr 11, 6 weeks-23 months "8:30 AM - 4:30 PM \| $238", "12:30 PM - 4:30 PM \| $208"; 2-6 years $233 / $203; "Additional $45 to extend your day to 7:30 AM – 5:30 PM"; "Payment will be taken daily" | same |
+| Park City | getting-here | "Paid Reservation Parking - $29*: December 14 – April 3" (FAQ says paid from 12/5); garage "Paid Reservation Parking - $50*"; Canyons Village Parking Structure "A daily rate of $29", "Free parking after 12 p.m."; reservations 8:30 am-12:00 pm, and "between 8:30 am and 1:00 pm" for lesson parking; the page also still carries construction text (Canyons Village Garage "scheduled to open in mid December", surface lots 2-4 free meanwhile) next to the $29 structure rate: check at the next read | same; the noon/1pm cut-off line is now dated Dec 26 (was "read Dec 5") |
+| Vail | getting-here | Winter Parking Rates, Daytime: "Non-Peak: \| $10/hour (up to $30)", "Peak: \| $10/hour (up to $50)", under the Vail Village garage; Lionshead garage heading with no rate lines (identical lines are dropped by the extractor) | rates same. Not in the Dec 26 text: winter dates "TBD", "free entry 3pm-4am", West Vail lot: dropped from the basis. Label now "Vail Village garage"; basis says Lionshead had the same rates on the Nov 17 read. Free satellite lots "7 a.m. to 11 p.m.", Frontage Road "overflow parking only when all other lots are filled" |
+
+Pages: prices_read -> 2026-12-26 for all three (hide Jan 26). Vail's hand price list does not render (its research-record cost card leads), so its page HTML does not change. 9 lists left at Dec 19 (hide Jan 19): Copper Mountain, Telluride, Crested Butte, Jackson Hole, Timberline, Northstar, Stevens Pass, Wolf Creek, Deer Valley.
