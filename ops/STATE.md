@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=12
-run: none
+run: {id: 2026-12-27T19:04:02Z, started_at: 2026-12-27T19:04:02Z}
 last_public_release: 94a58a23 12-27 G19 ski snippets: ticket $ promised only when shown (73 pages); before: 157611c0
 active: none
 
