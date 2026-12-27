@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=7
-run: none
+run: {id: 2026-12-27T13:04:17Z, started_at: 2026-12-27T13:04:17Z}
 last_public_release: 0581ffa2 12-27 G19 price lists batch 5 (Breckenridge, Park City, Vail); before: 9b5593cb
 active: none
 
