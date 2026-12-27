@@ -32,4 +32,22 @@ Same artifact (run 51997319322). Each figure checked on its own source page, wit
 
 prices_read -> 2026-12-26 for these five (prices now hide from Jan 26 instead of Jan 19). Visible change only on Okemo and Heavenly (the price list summary date); Mount Snow, Sugarbush and Stratton show their prices through research facts already re-dated Dec 26.
 
-Not re-dated: Northstar (the peak-day list "Dec 12-13, Dec 19-31, Jan 1-3" and the 1 pm free-after time are not in the text read Dec 26; parking $25/$50/$20 are). Left at Dec 19 with the other 19.
+Not re-dated: Northstar (the peak-day list "Dec 12-13, Dec 19-31, Jan 1-3" and the 1 pm free-after time are not in the text read Dec 26; parking $25/$50/$20 are). Left at Dec 19 with the other 19 (batch 3 below).
+
+## Third batch (operator 2026-12-27 09Z): Jay Peak, Stowe, Seven Springs, Bogus Basin
+
+Same artifact (run 51997319322). The artifact keeps only lines with a fact keyword (tools/resort-facts-fetch.mjs FACT_LINE), so a caveat line with no keyword can be absent without having left the page; such caveats now say when we read them.
+
+| Resort | Source | Observed Dec 26 | Change vs Dec 19 |
+|---|---|---|---|
+| Jay Peak | 202627-lift-tickets | Online: "Adult (19-64) \| $105", "$125", "$129"; "Junior (6-18) \| $83", "$102" (third column not in the text); "Toddler \| (5 & under)* \| $50"; "*Toddler tickets are offered at the same rate both online and at the window". Window: adult "$125", "$145", "$149"; junior "$103", "$122" | same; holiday junior and weekend/holiday toddler still not separable, so the "weren't in our read" lines move to Dec 26. A third unlabelled grid ($108/$128/$131, $95/$114/$117) is not published |
+| Jay Peak | kids-group-programs | "$209 (3 hour lesson starting at 8:45a)", "$219", "Lunch Add-On: \| $55", "$264", "$284", "$329"; rentals "$40 (Mon-Fri) / $43 (Sat-Sun) / $47 (Holiday)" | same |
+| Jay Peak | childcare | "Ages 6 weeks to 4 years \| $195", "$150"; "$50 fee for cancellations or changes 14 to 30 days before arrival" | same |
+| Jay Peak | waterpark/rates | "Ages 15+ \| $45", "Ages 4-14 \| $32" (advance); holidays $50 / $37 | same |
+| Stowe | cubs-care-information | "Daily Rate: \| $270-285"; "1/2 days on Sunday mornings from 8:30-12:30 for $200"; ages 24 months through 5 years | same. "Peak rates may apply" (Nov 16) has no keyword, so not in the read: shown as "Stowe said in November" |
+| Stowe | getting-here | "pay to park during peak times: Friday through Sunday and Holiday periods from December 26th to April 4th. Carpooling is free with 4 or more"; "$30 per space, per day"; free Monday-Thursday (non-holiday) | same (parking line now "read Dec 26") |
+| Seven Springs | getting-here | "Blitzen Lot – Preferred, Paid Parking"; "Friday - Sunday and Peak Days: \| $30 per day"; North, Northeast, East lots "FREE", free shuttle | same $; the Nov 17 "limited, first come first served" line is not in the read, so the basis now says only what Dec 26 shows |
+| Bogus Basin | alpine-group-lessons | No "Terrain Based Learning" lesson in the read (a "2-hour Session" / "First Turns Ticket" $15 sits there; not published), so the $59 price label drops TBL (the Nov 17 lesson-length line stays dated Nov 17). Learn to Ski 4-6 "$59", 7+ "$59" (lift add-on $0, rental $30); Next Steps "(Ages 4-6 Ski only) \| $79", "(Ages 7+ Ski or Snowboard) \| $79"; "Lift Ticket Add-On \| (Ages 7-12) \| $25", "Lift Ticket Add-On \| (Ages 13+) \| $40"; "Rental Add-On \| (Ages 4-6) \| $35", "Rental Add-On \| (Ages 7-12) \| $35", "Rental Add-On \| (Ages 13+) \| $40"; the ages 4-6 Next Steps lift line is "( \| Ages 4-6) \| $5" with its label cut | **corrected**: our "$35 (ages 4 to 6)" lift add-on is the rental add-on. Now: lift add-on $25 (7-12), $40 (13+); rental add-on $35 (4-12), $40 (13+). The $5 ages 4-6 lift figure is not published (label cut) |
+| Bogus Basin | mogul-mouse | "Lesson Only \| $349", "Lesson Package \| $539", "Package includes a session of 4 lessons, unlimited equipment use, and child winter season pass" | same. "Non-refundable" (Nov 17) not in the read: shown as "In November it said" |
+
+prices_read -> 2026-12-26 for these four (hide Jan 26 instead of Jan 19). 15 lists left at Dec 19 (Northstar plus 14).

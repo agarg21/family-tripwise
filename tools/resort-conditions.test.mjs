@@ -328,9 +328,9 @@ test("Jay Peak: public opening Nov 28 with a passholder day, family-of-4 ticket 
   assert.match(closed, /Not open to the public today\s*Opens to everyone Sat, Nov 28/);
   assert.doesNotMatch(closed, /Open to passholders today|No lifts open/, "a 0-lift read on the passholder day adds no count line");
   assert.match(visible(resortPage("jay-peak", data, "2026-11-16")), /One-day lift ticket, per person[\s\S]*\$125[\s\S]*\$102[\s\S]*\$50/);
-  // Prices re-read Dec 19 carry that date and hide 30 days after it, not after the Nov 16 record date.
-  assert.match(visible(resortPage("jay-peak", data, "2027-01-18")), /\$125[\s\S]*\$102[\s\S]*Read\s*Dec\s19/);
-  assert.doesNotMatch(visible(resortPage("jay-peak", data, "2027-01-19")), /\$\d/);
+  // Prices re-read Dec 26 carry that date and hide 30 days after it, not after the Nov 16 record date.
+  assert.match(visible(resortPage("jay-peak", data, "2027-01-25")), /\$125[\s\S]*\$102[\s\S]*Read\s*Dec\s26/);
+  assert.doesNotMatch(visible(resortPage("jay-peak", data, "2027-01-26")), /\$\d/);
   assert.doesNotMatch(visible(resortPage("jay-peak", data, "2026-12-19")), /Early-season tickets/, "the early-season price ended");
 });
 

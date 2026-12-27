@@ -855,7 +855,7 @@
         },
         {
           "label": "Day ticket, age 5 and under",
-          "value": "$50 midweek (weekend and holiday prices weren't in our Dec 19 read)",
+          "value": "$50 midweek (weekend and holiday prices weren't in our Dec 26 read)",
           "source": "tickets"
         },
         {
@@ -958,14 +958,14 @@
         "young_ages": "5 and under",
         "when": "Weekend day ticket bought online ahead (Fri–Sun), before 6% tax; the 5-and-under price is midweek",
         "other": "Midweek $105 adult, $83 kid, $50 age 5 and under; holidays $129 adult. The window costs more: $145 adult, $122 kid on a weekend.",
-        "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 19 read; check Jay Peak's ticket page. Holiday dates were read Nov 16.",
+        "note": "The holiday price for ages 6–18 and the weekend and holiday prices for age 5 and under weren't in our Dec 26 read; check Jay Peak's ticket page. Holiday dates were read Nov 16.",
         "short": "Weekend, online ahead, before 6% tax; holidays Dec 25–Jan 3: adult $129",
         "young_label": "5 and under, midweek",
         "basis": "weekend",
         "now": "4-pack of one-day tickets to share: $369 plus tax, if you buy by Dec 24. The lines we read list no excluded dates; check before you buy.",
         "now_until": "2026-12-24"
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "stowe": {
       "name": "Stowe",
@@ -1030,7 +1030,7 @@
       "prices": [
         {
           "label": "Cubs Child Care, ages 24 months-5 years",
-          "value": "$270 to $285 a day; Sunday half day $200 (peak rates may apply)",
+          "value": "$270 to $285 a day; Sunday half day $200 (Stowe said in November that peak rates may apply)",
           "source": "childcare"
         },
         {
@@ -1094,11 +1094,11 @@
         "getting-here-dec": {
           "label": "Stowe getting here and parking",
           "url": "https://www.stowe.com/explore-the-resort/about-the-resort/getting-here",
-          "read": "2026-12-19"
+          "read": "2026-12-26"
         }
       },
       "cams_from_feed": true,
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "table_rows": {
         "Childcare": {
           "price": "$270 to $285 a day; Sunday half day $200"
@@ -1488,7 +1488,7 @@
           "source": "getting-here"
         }
       ],
-      "price_basis": "From Seven Springs' Getting Here page: Blitzen spaces are limited, first come first served.",
+      "price_basis": "From Seven Springs' Getting Here page: Blitzen is the preferred, paid lot; the North, Northeast and East lots are free, with free shuttles.",
       "unpriced": "Seven Springs' info pages we read post no day lift ticket or lesson prices (it points to buying online ahead as the best way to save), so we can't sum a family-of-4 day; check live.",
       "getting_there": [
         "Car: take the Pennsylvania Turnpike to exit 91 (Donegal) or 110 (Somerset); from Somerset and points east, stay on County Line Road. Seven Springs says to avoid Triple Creek Road and Pritts Distillery Road (no winter maintenance). (It posts no drive time from New York City.)",
@@ -1549,7 +1549,7 @@
       "trails_total": 47,
       "status_page": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
       "getting_heading": "Getting there by car",
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "winter-park": {
       "name": "Winter Park",
@@ -1808,13 +1808,13 @@
       "price_meta": "lesson prices",
       "prices": [
         {
-          "label": "Kids daily group lesson (Learn to Ski or Ride, or Terrain Based Learning)",
+          "label": "Kids daily group lesson (Learn to Ski or Ride)",
           "value": "$59 per child",
           "source": "first-timers"
         },
         {
           "label": "Kids Next Steps daily lesson",
-          "value": "$79 per child, plus a lift ticket add-on: $35 (ages 4 to 6), $25 (7 to 12), $40 (13+)",
+          "value": "$79 per child, plus a lift ticket add-on: $25 (ages 7 to 12), $40 (13+); rental add-on $35 (ages 4 to 12), $40 (13+)",
           "source": "first-timers"
         },
         {
@@ -1823,7 +1823,7 @@
           "source": "mogul-mouse"
         }
       ],
-      "price_basis": "From Bogus Basin's group lesson pages. Mogul Mouse fees are non-refundable. Day lift ticket prices are not shown on the pages we could read.",
+      "price_basis": "From Bogus Basin's group lesson pages. In November it said Mogul Mouse fees are non-refundable. Day lift ticket prices are not shown on the pages we could read.",
       "unpriced": "Bogus Basin's pages we could read show no day lift ticket prices, so we can't sum a family-of-4 day; check its ticket shop.",
       "getting_heading": "Getting there from Boise",
       "getting_there": [
@@ -1894,7 +1894,7 @@
           "read": "2026-12-19"
         }
       },
-      "prices_read": "2026-12-19",
+      "prices_read": "2026-12-26",
       "status_note": "Bogus Basin's conditions page says \"the whole mountain is now open\"",
       "status_read": "2026-12-19"
     },
