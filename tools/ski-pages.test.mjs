@@ -149,7 +149,7 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   const day = now;
   // Wilmot's daily code read lands after Dec 26 from Dec 27 on, so a Dec 26 build falls back to its Dec 20 hand read
   // ("checked Dec 20–26"; 12-27 deploy red on the fixed "25–26|26").
-  assert.match(now, /Open, checked Dec (?:\d{1,2}–)?26: Alpine Valley ?, Chestnut ?(?:,| and) Wilmot Mountain/);
+  assert.match(now, /Open, checked Dec (?:20–|25–)?26: Alpine Valley ?, Chestnut ?(?:,| and) Wilmot Mountain/);
   assert.doesNotMatch(now, /bunny slope|copy from Dec 20/);
   assert.match(now, /First lesson at age 3: .*Listed as temporarily closed on Dec 26 \(OnTheSnow\); check it is open first/);
   assert.match(now, /Not open yet on Dec 26; OnTheSnow expects about Dec 31/);
