@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=11
+today: 2026-12-27 transactions=12
 run: none
-last_public_release: 157611c0 12-27 G16 NYC ski prices re-read (dated Dec 26); before: 401c1d57
+last_public_release: 94a58a23 12-27 G19 ski snippets: ticket $ promised only when shown (73 pages); before: 157611c0
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-27 16Z run (Dec 27 ET) no page change: LV Tahiti Village 'closed until Jan 1' seo-qa warning is moot (generator already switches to 'ask if reopened' from Jan 1; rollover rehearsal +5/+6 days clean; resort pool page unreadable, aquatics copy is Oct 20, so no new fact). Trend flags dropped as off-fit: NYC Amtrak to Newport RI winter festival (out of area), DC NBA prediction odds. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ re-price from Dec 28; ski P3s (ops/runs 12-26 23Z).
 - 12-27 17Z run (Dec 27 ET) NYC ski prices re-read (live 157611c0): 9 official pages, figures unchanged, dated Dec 26 (hide Jan 25); Big SNOW holiday dates + 3-visit sale; Belleayre/SKI NY wording to the read. Integrity PASS (2nd cycle); persona 3.67; design 4.0. Trend flags closed: Mommy Poppins DC + Orlando free-January lists (evergreen, no new event). Lantern FAQ re-read moved to Dec 29 (weekly rule; read Dec 22). NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
+- 12-27 18Z run (Dec 27 ET) ski snippets (live 94a58a23): meta/og on 73 resort pages promised adult and kid ticket $ beside "Day prices not listed" (persona P2, Park City); now "links to its own cams and lift ticket page"; one-price cards "the lift ticket prices it lists". Integrity PASS c2, persona 3.83, design 4.0. Lock not claimed (missed; no conflict). NEXT: resort-status after 18:30Z; G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
