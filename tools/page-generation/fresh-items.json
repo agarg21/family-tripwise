@@ -2148,6 +2148,68 @@
       }
     },
     {
+      "id": "chicago-illinois-free-museum-days-2027",
+      "type": "event",
+      "city": "Chicago",
+      "title": "Shedd Aquarium and Field Museum: free January days for Illinois residents",
+      "when": "Shedd Aquarium: free on 17 January days, 9 a.m. to 5 p.m.: Jan 4, 6-8, 11, 13-15, 27-28; to 9 p.m. on Jan 5, 12, 18-19 and 26; to 7 p.m. on Jan 16-17 (a weekend). Field Museum: Wednesdays Jan 6, 13 and 20, 9 a.m. to 5 p.m. (last entry 4 p.m.).",
+      "cost": "Free for Illinois residents, adults and kids. Shedd's free hours include all exhibits and the seasonal stingray touch; Shedd adds a $5 fee per online order, none if you book by phone. Field Museum's free days are general admission; its page does not mention special exhibitions. Neither page mentions parking; we did not check it.",
+      "booking": "Book ahead: Shedd recommends reservations (phone 312-939-2438, 9 a.m. to 4 p.m. Chicago time); walk-up spots usually sell out. Field Museum strongly recommends booking online. Bring an Illinois driver's license or state ID; Field also takes a photo ID plus a lease, utility bill or library card.",
+      "family": "Shedd and the Field sit next to each other on the Museum Campus, so one free day can cover both on Jan 6 or 13. Shedd's only weekend free days are Sat Jan 16 and Sun Jan 17. The Griffin Museum of Science and Industry listed no 2027 free days when we checked; its free entry skips the dome theater and ticketed exhibits.",
+      "official_url": "https://www.sheddaquarium.org/plan-a-visit/get-tickets/discounts-and-free-hours/illinois-resident-free-hours",
+      "source_label": "Shedd Aquarium, Illinois resident free hours",
+      "more_sources": [
+        {
+          "label": "Field Museum free Wednesdays",
+          "url": "https://www.fieldmuseum.org/our-events/free-wednesdays"
+        },
+        {
+          "label": "Field Museum, Jan 20 free day",
+          "url": "https://www.fieldmuseum.org/our-events/free-wednesdays/illinois-free-wednesday-2027-01-20",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "label": "Griffin MSI free-day tickets",
+          "url": "https://msichicago.org/visit/tickets/illinois-free-day-ticket"
+        }
+      ],
+      "observed_on": "2026-12-27",
+      "starts_on": "2027-01-04",
+      "sort_on": "2027-01-04",
+      "expires_on": "2027-01-28",
+      "third_party": false,
+      "post": {
+        "when": "Shedd: 17 dates, Jan 4-28 (incl. Sat-Sun Jan 16-17). Field: Wed Jan 6, 13, 20.",
+        "cost": "Free for Illinois residents, kids too. Shedd: $5 per online order; free by phone.",
+        "catch": "Bring an Illinois ID and book ahead: Shedd walk-ups usually sell out.",
+        "chip": "Shedd and the Field are next door: do both free on Jan 6 or Jan 13."
+      },
+      "changes": [
+        {
+          "from_on": "2027-01-14",
+          "title": "Shedd Aquarium and Field Museum: last free January days for Illinois residents",
+          "when": "Shedd Aquarium: Jan 14-15 and 27-28, 9 a.m. to 5 p.m.; Jan 16-17 (a weekend) to 7 p.m.; Jan 18-19 and 26 to 9 p.m. Field Museum: Wednesday, Jan 20, 9 a.m. to 5 p.m. (last entry 4 p.m.).",
+          "family": "Shedd and the Field sit next to each other on the Museum Campus. Shedd's only weekend free days are Sat Jan 16 and Sun Jan 17. The Griffin Museum of Science and Industry listed no 2027 free days when we checked; its free entry skips the dome theater and ticketed exhibits.",
+          "post": {
+            "when": "Shedd: Jan 14-19 and 26-28 (incl. Sat-Sun Jan 16-17). Field: Wed Jan 20.",
+            "chip": "Shedd's weekend free days, Jan 16-17, run to 7 p.m."
+          }
+        },
+        {
+          "from_on": "2027-01-21",
+          "title": "Shedd Aquarium: last free January days for Illinois residents",
+          "when": "Shedd Aquarium: Jan 26 to 9 p.m.; Jan 27-28, 9 a.m. to 5 p.m. The Field Museum's January free Wednesdays have passed.",
+          "family": "Shedd's January free days are weekdays now; Jan 26 runs to 9 p.m. The Griffin Museum of Science and Industry listed no 2027 free days when we checked.",
+          "post": {
+            "when": "Shedd: Jan 26 (to 9 p.m.), Jan 27-28.",
+            "chip": "Jan 26 runs to 9 p.m. if school days are busy."
+          },
+          "cost": "Free for Illinois residents, adults and kids. Shedd's free hours include all exhibits and the seasonal stingray touch; Shedd adds a $5 fee per online order, none if you book by phone. Shedd's page does not mention parking; we did not check it.",
+          "booking": "Book ahead: Shedd recommends reservations (phone 312-939-2438, 9 a.m. to 4 p.m. Chicago time); walk-up spots usually sell out. Bring an Illinois driver's license or state ID."
+        }
+      ]
+    },
+    {
       "id": "san-diego-cabrillo-national-parks-free-days-2027",
       "type": "news",
       "city": "San Diego",
