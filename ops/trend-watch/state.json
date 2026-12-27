@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lca5d98870542": "2026-12-27T20:00Z",
-    "tfb1b1d4653cb": "2026-12-27T20:00Z",
-    "l01f5e03fa64d": "2026-12-27T20:00Z",
-    "tbb303f3a7d6e": "2026-12-27T20:00Z",
-    "le34730fe0720": "2026-12-27T20:00Z",
-    "td478f8de016f": "2026-12-27T20:00Z",
     "l7bf87fd207d2": "2026-12-27T22:00Z",
     "te5c7e4bc88ad": "2026-12-27T22:00Z",
     "lc829984b2262": "2026-12-27T22:00Z",
@@ -626,9 +620,15 @@
     "l3b5cefb713f6": "2027-01-01T19:00Z",
     "tcb7c1809df1e": "2027-01-01T19:00Z",
     "l208c918d9195": "2027-01-01T19:00Z",
-    "tad553768113f": "2027-01-01T19:00Z"
+    "tad553768113f": "2027-01-01T19:00Z",
+    "lda71c75f530f": "2027-01-01T20:00Z",
+    "t4a6bc21cab93": "2027-01-01T20:00Z",
+    "l51b9cbec77a6": "2027-01-01T20:00Z",
+    "tf8d90aa8ec2a": "2027-01-01T20:00Z"
   },
   "recent": [
+    {"k":"da71c75f530f","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/27/holiday-travel-crowds-build-at-orlando-international-airport-as-weather-delays-some-flights/","h":"Holiday travel crowds build at Orlando International Airport as weather delays some flights","p":"2026-12-27T19:55Z","fs":"2026-12-27T20:04Z","t":"2026-12-27T19:55Z","s":5,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday"]},"b":["crowds"],"f":"t-6d10d46a82","pr":"normal"},
+    {"k":"51b9cbec77a6","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/community/arlington-pizza-shop-hosts-blood-drive-between-christmas-and-new-years/65-f9f0027e-7755-4f78-8942-efc2a5f6ac87","h":"Arlington pizza shop hosts blood drive between Christmas and New Year's","p":"2026-12-27T19:52Z","fs":"2026-12-27T20:04Z","t":"2026-12-27T19:52Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:monday"]}},
     {"k":"208c918d9195","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/national/2026/12/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week/","h":"Powerful nor'easter poised to strike 14-state region to start year's final week","p":"2026-12-27T18:06Z","fs":"2026-12-27T19:04Z","t":"2026-12-27T18:06Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:holiday"],"novelty":["returning","published<24h"],"actionable":["date:monday"]}},
     {"k":"0f8b720726dd","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amtrak-nyc-newport-winter-festival-rhode-island-train/","h":"This 3-hour Amtrak train from Manhattan takes you near New England's largest winter festival from $18 one-way, with 150…","p":"2026-12-27T14:40Z","fs":"2026-12-27T15:04Z","t":"2026-12-27T14:40Z","s":8,"g":{"fit":["city:New York City","topic:festival"],"novelty":["new","published<24h"],"actionable":["place:ice festival","price:$1"]},"b":["instagram"],"e":["ice festival"],"f":"t-a3864e7f63","pr":"normal"},
     {"k":"ca165780b68d","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800323/timberwolves-vs-warriors-prediction-market-odds-december-27-2026/","h":"Timberwolves vs Warriors Prediction: Prediction Market Odds & Pick (Dec 27, 2026)","p":"2026-12-27T14:07Z","fs":"2026-12-27T15:04Z","t":"2026-12-27T14:07Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["2026","published<24h"],"actionable":["date:dec 27","place:prediction market"]},"e":["prediction market","chase center"],"f":"t-db045b3b5e","pr":"normal"},
@@ -641,7 +641,6 @@
     {"k":"4eff4c4c7b97","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/27/dont-leave-gift-boxes-on-the-curb-this-holiday-season-bcso-says/","h":"Don't leave gift boxes on the curb this holiday season, BCSO says","p":"2026-12-27T02:15Z","fs":"2026-12-27T06:04Z","t":"2026-12-27T02:15Z","s":5,"g":{"fit":["city:San Antonio (local outlet)","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"3a2e88a3f845","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/features/holiday-train-display-at-pullman-national-historical-park/","h":"Holiday train display offers free family fun at Pullman National Historical Park","p":"2026-12-27T01:59Z","fs":"2026-12-27T02:04Z","t":"2026-12-27T01:59Z","s":9,"g":{"fit":["city:Chicago","family:family","topic:holiday"],"novelty":["published<24h"],"actionable":["date:this weekend","place:pullman national historical park","price:free"]},"e":["pullman national historical park"],"f":"t-9bf5a0a711","pr":"normal"},
     {"k":"33c1bbf2f85e","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/weather/chicago-weather-sunday-12272026/","h":"Sunday forecast: Morning lake-effect rain/snow showers clear, leading to mild late December day around Chicagoland","p":"2026-12-27T01:07Z","fs":"2026-12-27T15:04Z","t":"2026-12-27T01:07Z","s":5,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
-    {"k":"6085b3474785","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/worldbeat-cultural-center-kwanzaa-celebration/","h":"New kids camp joins WorldBeat Cultural Center's annual Kwanzaa festivities","p":"2026-12-27T00:55Z","fs":"2026-12-27T01:05Z","t":"2026-12-27T00:55Z","s":9,"g":{"fit":["city:San Diego (local outlet)","family:kids","topic:kwanzaa"],"novelty":["new","published<24h"],"actionable":["date:december 30","place:worldbeat cultural center"]},"e":["worldbeat cultural center"],"f":"t-99f6d9a2db","pr":"normal"},
-    {"k":"3b5cefb713f6","c":"Chicago","o":"mommypoppins.com","n":"Mommy Poppins","u":"https://mommypoppins.com/chicago-kids/free-activities/20-free-things-to-do-in-january-with-chicago-kids","h":"Top Free Things To Do with Kids in Chicago in January 2027, According to Mommy Poppins Editors","p":"2026-12-27T00:00Z","fs":"2026-12-27T19:04Z","t":"2026-12-27T00:00Z","s":7,"g":{"fit":["city:Chicago","family:kids","topic:kwanzaa,ice skating,holiday"],"novelty":["published<24h"],"actionable":["price:free"]},"f":"t-38f6188f7a","pr":"normal"}
+    {"k":"6085b3474785","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego/worldbeat-cultural-center-kwanzaa-celebration/","h":"New kids camp joins WorldBeat Cultural Center's annual Kwanzaa festivities","p":"2026-12-27T00:55Z","fs":"2026-12-27T01:05Z","t":"2026-12-27T00:55Z","s":9,"g":{"fit":["city:San Diego (local outlet)","family:kids","topic:kwanzaa"],"novelty":["new","published<24h"],"actionable":["date:december 30","place:worldbeat cultural center"]},"e":["worldbeat cultural center"],"f":"t-99f6d9a2db","pr":"normal"}
   ]
 }
