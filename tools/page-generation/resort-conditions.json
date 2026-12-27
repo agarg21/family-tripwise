@@ -2593,7 +2593,7 @@
         },
         {
           "label": "Lift tickets",
-          "text": "Copper's ticket page shows no standard day-ticket price, only its Play Forever Thursdays ticket (price below; read Nov 28). Kids 4 and under ski free; buy at least 1 day ahead for the online price. Tickets are non-refundable.",
+          "text": "Copper's ticket page shows no standard day-ticket price, only its Play Forever Thursdays and Green Acres tickets (prices below; read Dec 26). Kids 4 and under ski free; buy at least 1 day ahead for the online price. Tickets are non-refundable.",
           "source": "tickets"
         },
         {
@@ -2609,7 +2609,7 @@
       ],
       "price_heading": "Lesson and ticket prices",
       "price_meta": "lesson and ticket prices",
-      "price_basis": "Lesson prices are Copper's full-day youth group table and include tax; it doesn't say \"per child\". Ages 3 to 5 include a lift ticket, lunch and snacks; 6 to 17 lunch and snacks only. Ticket prices include tax and surcharge, Copper says.",
+      "price_basis": "Lesson prices are Copper's full-day youth group table and include tax and surcharge; it doesn't say \"per child\". Ages 3 to 5 include a lift ticket; 6 to 17 include lunch and snacks. Copper said in November that ticket prices include tax and surcharge; a one-time $5 Copper Card fee is added to any new ticket.",
       "prices": [
         {
           "label": "Kids' group lesson, full day, booked 7+ days ahead",
@@ -2617,8 +2617,8 @@
           "source": "first-timers"
         },
         {
-          "label": "Kids' group lesson, full day, walk-up",
-          "value": "$429 (booked within 7 days; walk-up space not guaranteed, Copper says)",
+          "label": "Kids' group lesson, full day, booked under 7 days ahead",
+          "value": "$429 (walk-up space not guaranteed, Copper says)",
           "source": "first-timers"
         },
         {
@@ -2627,12 +2627,12 @@
           "source": "first-timers"
         },
         {
-          "label": "Play Forever Thursdays day ticket (one person, select Thursdays Jan 7 to Apr 8, online ahead only; ages not stated)",
+          "label": "Play Forever Thursdays day ticket (one person; ages not stated; Copper said in November: select Thursdays Jan 7 to Apr 8, online ahead only)",
           "value": "$99",
           "source": "tickets"
         },
         {
-          "label": "Green Acres learning area ticket (that area only)",
+          "label": "Green Acres lift ticket",
           "value": "$55 (unit not stated)",
           "source": "tickets"
         },
@@ -2680,7 +2680,7 @@
         "tickets": {
           "label": "Copper lift tickets",
           "url": "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/",
-          "read": "2026-11-28"
+          "read": "2026-12-26"
         },
         "childcare": {
           "label": "Copper Mountain Sprouts Academy",
@@ -2709,7 +2709,7 @@
           "read": "2026-12-19"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "telluride": {
       "name": "Telluride",
@@ -2789,11 +2789,16 @@
       ],
       "price_heading": "Lesson, nursery and parking prices",
       "price_meta": "lesson and nursery prices",
-      "price_basis": "From Telluride's 2026-27 ski school page, regular season. The tables don't state a unit (we assume per child, per day; check live). Parking is from the travel page, rates for Nov 26, 2026 to Apr 4, 2027.",
+      "price_basis": "From Telluride's ski school page, regular-season rates (the early-season rates ran Dec 5 to 17). The tables don't state a unit (we assume per child, per day; check live). Parking is from the travel page, rates for Nov 26, 2026 to Apr 4, 2027.",
       "prices": [
         {
           "label": "Otters lesson and lift ticket, ages 3 to 4",
           "value": "$420 regular season",
+          "source": "first-timers"
+        },
+        {
+          "label": "Bears lesson only, ages 5 to 6",
+          "value": "$400 regular season (its lesson-and-lift price is not in our Dec 26 read; check live)",
           "source": "first-timers"
         },
         {
@@ -2803,7 +2808,7 @@
         },
         {
           "label": "Nursery full day",
-          "value": "Infant $350, toddler $340",
+          "value": "Toddler $340 regular season (infant $350 on our November read; check live)",
           "source": "first-timers"
         },
         {
@@ -2866,7 +2871,7 @@
           "read": "2026-12-19"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "crested-butte": {
       "name": "Crested Butte",
@@ -3514,21 +3519,21 @@
       ],
       "price_heading": "Ticket, lesson, nanny and parking prices",
       "price_meta": "ticket, lesson and parking prices",
-      "price_basis": "From Jackson Hole's lift ticket, kids' lesson and parking pages. The adult ticket is a starting-at price on select dates; tiers are limited and prices change with dates and demand. No youth or teen ticket price is posted. Lesson and nanny prices don't say per day; the page's price table is headed 2026-27. Parking prices and peak dates are posted for last winter (through Mar 22, 2026); this winter's may differ. No tax line on the pages.",
+      "price_basis": "From Jackson Hole's lift ticket, kids' lesson and parking pages. The adult ticket is a starting-at price; non-peak periods are cheaper, Jackson Hole says. No youth (5 to 12) or teen (13 to 18) ticket price is posted. Lessons don't include lift tickets or rentals; lesson and nanny prices don't say per day. Parking peak days this winter: Dec 26 to 31, Jan 16 to 17, Feb 12 to 15, and weekends Jan 2 to Mar 21. No tax line on the pages.",
       "prices": [
         {
-          "label": "Family of 4 with 2 kids 4 and under, one full day",
+          "label": "Family of 4 with 2 kids 4 and under, one non-peak day",
           "value": "from $170 (our estimate: 2 adult tickets at the starting price, kids free)",
           "source": "tickets"
         },
         {
           "label": "Adult single-day ticket, starting at",
-          "value": "$85 (multi-day from $60 a day)",
+          "value": "$85 (multi-day tickets starting at $60)",
           "source": "tickets"
         },
         {
           "label": "Kids' group lessons: Pioneers 3-4, Rough Riders 5-7, Explorers 8-14",
-          "value": "$275-$449 per person (per day not stated)",
+          "value": "$275-$449 (unit not stated)",
           "source": "first-timers"
         },
         {
@@ -3537,8 +3542,8 @@
           "source": "first-timers"
         },
         {
-          "label": "Base, Mid and Upper Village lots, 6:30am-1pm (last winter's posted rates)",
-          "value": "$35, $45 on peak dates ($10 from 1pm to 3pm)",
+          "label": "Village lots, 6:30am-1pm",
+          "value": "$35, $45 on peak days ($10 from 1pm to 3pm); the Ranch lot is $18, $25 peak, free with 4+ in the car",
           "source": "parking"
         }
       ],
@@ -3604,7 +3609,7 @@
           "url": "https://www.jacksonhole.com/live-mountain-cams"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "mt-bachelor": {
       "name": "Mt Bachelor",
