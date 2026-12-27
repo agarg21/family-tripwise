@@ -151,3 +151,10 @@ test("SC8 stalled cams: Grand Targhee says its cam pictures stopped changing, da
   // Other resorts never get the line.
   assert.doesNotMatch(visible(resortPage("okemo", undefined, "2026-12-24", feed, now)), /haven't changed since/);
 });
+
+test("a Vail-style second age picker is not a lift ticket age band (Dec 26 read)", () => {
+  const rec = { slug: "x", name: "X", town: "T", observed_on: "2026-12-26", facts: [{ field: "child_ticket_ages", text: "X lists children ages 0 to 12 as one group.", quote: "Children (Ages 0-12)", url: "https://x.com/", observed_on: "2026-12-26" }] };
+  assert.ok(validateResearch(rec).some((e) => /not the lift ticket age picker/.test(e)));
+  rec.facts[0] = { ...rec.facts[0], text: "X lists a child ticket age group of ages 5 to 12.", quote: "Child (Ages 5 - 12)" };
+  assert.ok(!validateResearch(rec).some((e) => /age picker/.test(e)));
+});

@@ -27,8 +27,8 @@
  "facts": [
   {
    "field": "child_ticket_ages",
-   "text": "Beaver Creek lift tickets list children as ages 0 to 12.",
-   "quote": "Children (Ages 0-12)",
+   "text": "Beaver Creek lists a child ticket age group of ages 5 to 12.",
+   "quote": "Child (Ages 5 - 12)",
    "url": "https://www.beavercreek.com/",
    "observed_on": "2026-12-26"
   },

@@ -71,6 +71,9 @@ export function validateResearch(rec) {
     if (hasPrice(f.text) && !f.price_basis) errors.push(`${tag}: price needs price_basis`);
     // A dollar figure on the page must be in the quote (no arithmetic or rounding of our own).
     for (const m of String(f.text).match(/\$\d{1,3}(?:,\d{3})+(?:\.\d+)?|\$\d+(?:\.\d+)?/g) ?? []) if (!String(f.quote).replace(/\s/g, "").includes(m.replace(/\s/g, ""))) errors.push(`${tag}: ${m} not in quote`);
+    // Vail Resorts home pages list "Children (Ages 0-12)" in a second age picker after the lift-ticket one
+    // (which says "Child (Ages 5 - 12)"); it is not a lift ticket age band (Dec 26 read, 5 resorts).
+    if (f.field === "child_ticket_ages" && /children \(ages 0\s*-\s*12\)/i.test(String(f.quote))) errors.push(`${tag}: "Children (Ages 0-12)" is not the lift ticket age picker`);
   }
   return errors;
 }
