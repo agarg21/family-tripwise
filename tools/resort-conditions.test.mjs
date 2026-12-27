@@ -76,8 +76,8 @@ test("reads go stale after 90 minutes and hide after 6 hours", () => {
 test("childcare prices hide 30 days after the read", () => {
   const r = okemo();
   assert.match(visible(resortPage("okemo", resortData(), r.observed_on)), /\$210 a full day/);
-  assert.match(visible(resortPage("okemo", resortData(), "2027-01-18")), /\$210 a full day/, "a Dec 19 re-read shows for 30 days");
-  assert.equal(dayPricesHide("okemo"), "2027-01-19");
+  assert.match(visible(resortPage("okemo", resortData(), "2027-01-25")), /\$210 a full day/, "a Dec 26 re-read shows for 30 days");
+  assert.equal(dayPricesHide("okemo"), "2027-01-26");
   assert.doesNotMatch(visible(resortPage("okemo", resortData(), dayPricesHide("okemo"))), /\$\d/);
 });
 

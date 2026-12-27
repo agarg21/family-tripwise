@@ -183,7 +183,7 @@
           "url": "https://www.okemo.com/policies?tc_1=5"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "mount-snow": {
       "name": "Mount Snow",
@@ -323,7 +323,7 @@
           "url": "https://www.mountsnow.com/policies.aspx"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "hunter-mountain": {
       "name": "Hunter Mountain",
@@ -1240,7 +1240,7 @@
         }
       },
       "cams_from_feed": true,
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "stratton": {
       "name": "Stratton",
@@ -1408,7 +1408,7 @@
         "when": "Sat, Dec 5 (new date, can change with weather)",
         "target": true
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "seven-springs": {
       "name": "Seven Springs",
@@ -4152,7 +4152,7 @@
           "url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx"
         }
       },
-      "prices_read": "2026-12-19"
+      "prices_read": "2026-12-26"
     },
     "kirkwood": {
       "name": "Kirkwood",
