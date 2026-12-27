@@ -1,43 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-31ae2e38d9",
-      "city": "New York City",
-      "title": "Times Square New Year's Eve Ball viewing deck video",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/times-square-new-years-eve-ball-viewing-deck-video/",
-          "published": "2026-12-26T22:54Z"
-        }
-      ],
-      "first_seen": "2026-12-26T23:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve",
-          "place:times square"
-        ]
-      },
-      "matched_terms": [
-        "new year's eve",
-        "new",
-        "first"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

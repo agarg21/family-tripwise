@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-26 transactions=17
-run: {id: 2026-12-27T00:04Z, started_at: 2026-12-27T00:04Z}
+run: none
 last_public_release: ffd9a9f1 12-26 G19 Winter Park tubing sold out through Jan 3 (kids table, plan, backup; switch back Jan 4); before: 25db6fa9
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 00Z run (Dec 26 ET) G16 trend flag NYC Times Square NYE deck video (t-31ae2e38d9) dropped: Secret NYC video only, no new fact; One Times Square already on the NYC Christmas page (venue read Dec 18). No flags left.
 - 12-26 23Z run (Dec 26 ET) G19 Winter Park tubing: page said "sold out through Jan 3, 2027" (Dec 26 artifact); kids-table row, plan line and backup bullet say so, each switches back Jan 4 (rehearsal +9 clean). kidsTable keeps a topic with a table_rows entry. Integrity PASS (c2), persona 3.92 -> 4.0, design 4.0. ffd9a9f1 live. Trend flags pets/laundromat/Bears dropped (no family-trip job); NYC Times Square NYE deck flag (t-31ae2e38d9) left.
-- 12-26 22Z run (Dec 26 ET) G16 trend flag NYC rain verified on NWS (read Dec 26): NYC Dec 26-30 plan Sunday step "dry by day, rain from about 10 p.m." (hides after Dec 27), Monday 5 p.m. step "rain all day, 1-2 in., gusts 49 mph, flood watch; take the subway" (hides after Dec 28). {url:} tokens now allow query strings. Integrity PASS_WITH_P3, persona 4.17, design 4.14; 25db6fa9 live. Flags left: Orlando pets, SA laundromat, + 1 new (t-04ae8d396c).
