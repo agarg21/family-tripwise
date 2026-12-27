@@ -3988,7 +3988,7 @@
         "young": "Free",
         "young_ages": "6 and under with an adult ticket",
         "when": "Peak day (weekends from opening day to Mar 29, and holiday periods), posted table price",
-        "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket. The off-peak price for ages 7–12 wasn't in our Dec 19 read.",
+        "other": "Off-peak $129 adult; teens 13–18 $149 peak, $112 off-peak. Kids 6 and under are free with the purchase of an adult ticket. The off-peak price for ages 7–12 wasn't in our Dec 26 read (one $101 shown).",
         "short": "Peak day: weekends, and daily Dec 21 to Jan 1; 6 and under free with an adult ticket",
         "young_label": "6 and under",
         "basis": "peak day",
@@ -4661,7 +4661,7 @@
       "cam_page": "https://wolfcreekski.com/webcams/",
       "status_page": "https://wolfcreekski.com/wcs-snow-report/",
       "opening": null,
-      "status_note": "Wolf Creek's snow report says it is 100% open, 7 days a week, with all lifts running 9am to 4pm",
+      "status_note": "Wolf Creek's snow report says it is 100% open, 7 days a week, with all lifts running 8:30am to 4pm",
       "cams_note": "The 3 Wolf Creek cam views our reader uses, in our own descriptive words",
       "cams": [
         {
@@ -4685,7 +4685,7 @@
       "plan": [
         {
           "label": "Season and hours",
-          "text": "Wolf Creek says it is 100% open, 7 days a week, with all lifts 9am to 4pm. US 160 is open to Pagosa Springs and South Fork. The ticket office opens 8:15am.",
+          "text": "Wolf Creek says it is 100% open, 7 days a week, with all lifts 8:30am to 4pm. US 160 is open to Pagosa Springs and South Fork. The ticket office opens 8:15am.",
           "source": "season"
         },
         {
@@ -4724,7 +4724,7 @@
         },
         {
           "label": "Local Appreciation Days, adult / child",
-          "value": "$73 / $36 (select days, Nov 2026-Apr 2027; the page we read doesn't list which)",
+          "value": "$73 / $36 (select days in the 2026-2027 season; the page we read doesn't list which)",
           "source": "deals"
         },
         {
@@ -4799,7 +4799,7 @@
         "season": {
           "label": "Wolf Creek snow report",
           "url": "https://wolfcreekski.com/wcs-snow-report/",
-          "read": "2026-12-19"
+          "read": "2026-12-26"
         }
       },
       "meta_description": "Is Wolf Creek open today? Our dated cam reads, kids' lesson ages and adult and kid lift ticket prices, from its pages.",
@@ -4810,13 +4810,14 @@
         "young": "$6",
         "young_ages": "5 and under",
         "when": "All-day ticket on a regular day, posted price",
-        "short": "Regular day; Dec 20–23 is peak: $110 adult, $57 kid",
+        "short": "Regular-day price; peak days $110 adult, $57 kid",
         "young_label": "5 and under",
-        "now": "Peak price Dec 20 to 23, its snow report says: $110 adult, $57 kid. Dec 26 to 31 were also listed as peak when we read the calendar on Nov 17.",
+        "now": "Peak days run through Jan 2, Wolf Creek's snow report said on Dec 26.",
+        "now_until": "2027-01-02",
         "basis": "regular day"
       },
       "prices_read": "2026-12-26",
-      "status_read": "2026-12-19"
+      "status_read": "2026-12-26"
     },
     "deer-valley": {
       "name": "Deer Valley",

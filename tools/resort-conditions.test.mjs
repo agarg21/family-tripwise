@@ -742,8 +742,8 @@ test("Wolf Creek: 100% open note, pass road open, lessons from 5, no childcare n
 test("Wolf Creek's dated status note drops a week after the read", () => {
   const data = resortData();
   const tile = (day) => visible(resortPage("wolf-creek", data, day, null, new Date(`${day}T20:00:00Z`), { resorts: {} })).match(/Is it open[\s\S]*?New snow coming/)[0];
-  assert.match(tile("2026-12-26"), /100% open[\s\S]*Dec\s19/);
-  assert.doesNotMatch(tile("2026-12-27"), /100% open/);
+  assert.match(tile("2027-01-02"), /100% open[\s\S]*Dec\s26/); // status_read Dec 26 (was Dec 19: shown Dec 26, gone Dec 27)
+  assert.doesNotMatch(tile("2027-01-03"), /100% open/);
 });
 
 test("Deer Valley: countdown opening (neutral target), ski only, childcare from 2 months, 26/27 childcare and lesson prices, no ticket sum, no NYC lines", () => {
