@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=14
-run: none
+run: {id: 2026-12-27T21:04Z, started_at: 2026-12-27T21:04Z}
 last_public_release: 64c060b9 12-27 G16 trend: Chicago Illinois-resident free days (Shedd 17 Jan dates, Field Jan 6/13/20) on /this-week/; before: 5dceefcf
 active: none
 
