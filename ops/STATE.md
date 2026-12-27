@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); ends 2027-01-15 17:00 America/New_York (extended by owner 2026-10-28)
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-26 transactions=17
-run: {id: 2026-12-27T01:04Z, started_at: 2026-12-27T01:04Z}
-last_public_release: ffd9a9f1 12-26 G19 Winter Park tubing sold out through Jan 3 (kids table, plan, backup; switch back Jan 4); before: 25db6fa9
+today: 2026-12-26 transactions=18
+run: none
+last_public_release: 4156da9c 12-27 G19 price lists re-read: Okemo, Heavenly (+ Mount Snow, Sugarbush, Stratton data); before: ffd9a9f1
 active: none
 
 ## Holds (what, unblock)
@@ -19,7 +19,7 @@ active: none
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
 - G05 sweep done Dec 26 (62bc3621): Dec 27 posts = Government Canyon NYD hike (first post) + Disneyland SoCal resident re-share; 16 skips with reasons in the queue. Next sweep Dec 27 after 06:00 ET (Dec 28 posts): Chicken N Pickle SA noon balloon drop re-share (Dec 28-30); Gantry still held for sign-up; DC Meadowlark Kids Night Jan 2 after a re-read. Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
-- resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) hide Jan 19: Windham, Killington, Winter Park re-read Dec 26 (c6eae7cc); the other 24 can be re-dated from the same artifact (run 51997319322) after checking each figure, 3 pages per release (or a D4 staleness batch). Killington 'remains closed' line on every page is a site-wide alert, not tubing.
+- resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. Hand price lists (read Dec 19) hide Jan 19: Windham, Killington, Winter Park (c6eae7cc), Okemo, Mount Snow, Sugarbush, Stratton, Heavenly (4156da9c) re-read Dec 26; Northstar peak list not in the text; the other 18 can be re-dated from the same artifact (run 51997319322) after checking each figure, 3 pages per release (or a D4 staleness batch). Killington 'remains closed' line on every page is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
 - GSC: newest snapshot 12-25, collected 17:15Z (data to Dec 23); scoreboard refreshed 12-25 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-27 01Z run (Dec 26 ET) G19 hand price lists: Okemo, Mount Snow, Sugarbush, Stratton, Heavenly re-checked figure by figure in the Dec 26 artifact; prices_read Dec 26 (hide Jan 26). Heavenly "no refunds for weather or illness" (Nov 17) not on the Dec 26 page: now "ill child won't be admitted". Integrity FAIL c1 -> PASS_WITH_P3; persona 4.0; design 4.1. 4156da9c live. New trend flag SD WorldBeat Kwanzaa kids camp (t-99f6d9a2db) left.
 - 12-27 00Z run (Dec 26 ET) G16 trend flag NYC Times Square NYE deck video (t-31ae2e38d9) dropped: Secret NYC video only, no new fact; One Times Square already on the NYC Christmas page (venue read Dec 18). No flags left.
-- 12-26 23Z run (Dec 26 ET) G19 Winter Park tubing: page said "sold out through Jan 3, 2027" (Dec 26 artifact); kids-table row, plan line and backup bullet say so, each switches back Jan 4 (rehearsal +9 clean). kidsTable keeps a topic with a table_rows entry. Integrity PASS (c2), persona 3.92 -> 4.0, design 4.0. ffd9a9f1 live. Trend flags pets/laundromat/Bears dropped (no family-trip job); NYC Times Square NYE deck flag (t-31ae2e38d9) left.
