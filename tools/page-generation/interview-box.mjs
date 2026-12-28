@@ -38,6 +38,9 @@ export const interviewPages = {
   "where-to-stay/chicago-family-hotel-rooms.html": { city: "chicago", before: '<section id="by-room"' }
 };
 
+// The deploy sets FT_INTERVIEW_FORM_CLOSED=1 when tools/interview-form-check.mjs reads the form as closed.
+export const formClosedAtBuild = () => process.env.FT_INTERVIEW_FORM_CLOSED === "1";
+
 export function interviewBoxOn(today, box = interviewBox) {
   return Boolean(box.enabled && !box.form_closed && today <= box.until);
 }
@@ -57,9 +60,9 @@ export function interviewBoxHtml(cityKey, { wrap = false, depth = "../" } = {}, 
   return `<section class="${wrap ? "container " : ""}interview-section" id="parent-interviews" aria-labelledby="parent-interviews-title">
         <div class="interview-box">
           <h2 id="parent-interviews-title">Planning a trip to ${name} with kids?</h2>
-          <p>We're talking with 5 parents about how they choose a hotel. 15&#8209;minute video chat, $10 gift card as thanks.</p>
-          <p><a class="interview-button" href="${href}" target="_blank" rel="noopener">Tell us about your trip</a></p>
-          <p class="interview-small">Open until ${untilText(box)}. Run by Family Tripwise. We use your email only to set up the call. <a href="${depth}privacy.html#parent-interviews">Privacy</a></p>
+          <p>We'd like to talk with 5 parents about how they choose a hotel. 15&#8209;minute video chat, $10 gift card as thanks. Still choosing or already booked: both welcome.</p>
+          <p><a class="interview-button" href="${href}" target="_blank" rel="noopener">Tell us about your trip<span class="visually-hidden"> (opens a Google Form in a new tab)</span></a></p>
+          <p class="interview-small">Open until ${untilText(box)}. Run by Family Tripwise. Opens a short Google Form; we use your answers only to set up the call and send the gift card. <a href="${depth}privacy.html#parent-interviews">How we handle your answers</a></p>
         </div>
       </section>
 `;
@@ -68,7 +71,7 @@ export function interviewBoxHtml(cityKey, { wrap = false, depth = "../" } = {}, 
 // Adds the box to a listed page's HTML (once). Unlisted pages, or the box switched off, return the HTML unchanged.
 export function withInterviewBox(path, html, today = process.env.FT_BUILD_DATE || easternDate()) {
   const page = interviewPages[path];
-  if (!page || !interviewBoxOn(today)) return html;
+  if (!page || !interviewBoxOn(today) || formClosedAtBuild()) return html;
   // `before` may list fallbacks (a section that leaves on a date); the first one present is used.
   const before = [page.before].flat().find((a) => html.includes(a));
   const at = before ? html.indexOf(before) : -1;

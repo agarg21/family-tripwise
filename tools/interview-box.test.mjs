@@ -3,7 +3,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { interviewBox, interviewPages, interviewBoxOn, interviewFormUrl, withInterviewBox } from "./page-generation/interview-box.mjs";
+import { interviewBox, interviewPages, interviewBoxOn, interviewFormUrl, withInterviewBox, formClosedAtBuild } from "./page-generation/interview-box.mjs";
+import { formSaysClosed } from "./interview-form-check.mjs";
 
 const site = (p) => readFileSync(new URL(`../site/${p}`, import.meta.url), "utf8");
 
@@ -15,7 +16,9 @@ test("interview box: switches off on the end date's next day, when closed or dis
   const html = `<main><section id="by-room"></section></main>`;
   assert.equal(withInterviewBox("where-to-stay/orlando-family-hotel-rooms.html", html, "2027-02-01"), html);
   assert.equal(withInterviewBox("where-to-stay/boston-family-hotel-rooms.html", html, "2026-12-28"), html);
-  assert.match(withInterviewBox("where-to-stay/orlando-family-hotel-rooms.html", html, "2026-12-28"), /id="parent-interviews"[\s\S]*<section id="by-room">/);
+  if (!formClosedAtBuild()) assert.match(withInterviewBox("where-to-stay/orlando-family-hotel-rooms.html", html, "2026-12-28"), /id="parent-interviews"[\s\S]*<section id="by-room">/);
+  assert.equal(formSaysClosed("<div>This form is no longer accepting responses.</div>"), true);
+  assert.equal(formSaysClosed("<form>Tell us about your trip</form>"), false);
 });
 
 test("interview box: form link prefills the city and tags the campaign", () => {
@@ -25,14 +28,14 @@ test("interview box: form link prefills the city and tags the campaign", () => {
 
 test("interview box: built pages carry it once, below the page top, and no other page does", () => {
   const today = process.env.FT_BUILD_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
-  const on = interviewBoxOn(today);
+  const on = interviewBoxOn(today) && !formClosedAtBuild();
   for (const path of Object.keys(interviewPages)) {
     const html = site(path);
     const count = (html.match(/id="parent-interviews"/g) || []).length;
     assert.equal(count, on ? 1 : 0, `${path} interview box count`);
     if (!on) continue;
     assert.ok(html.indexOf('id="parent-interviews"') > html.indexOf("<h2"), `${path}: box comes after the first section heading`);
-    assert.match(html, /target="_blank" rel="noopener">Tell us about your trip<\/a>/);
+    assert.match(html, /target="_blank" rel="noopener">Tell us about your trip<span class="visually-hidden"> \(opens a Google Form in a new tab\)<\/span><\/a>/);
     assert.match(html, /href="\.\.\/privacy\.html#parent-interviews"/);
   }
   for (const file of readdirSync(new URL("../site/where-to-stay/", import.meta.url))) {

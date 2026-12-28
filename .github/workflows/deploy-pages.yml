@@ -39,7 +39,10 @@ jobs:
       - name: Rebuild for today (drops expired items, ended deals and past hotel prices on every page)
         # The full build first, then the daily refresh: the order the operator tests. With the daily refresh alone,
         # six city hotel pages would keep holiday prices past their drop date and fail the tests below (rehearsed 2026-12-16).
+        # Parent interview box (owner D75): dropped from the build once the Google Form says it is closed.
         run: |
+          export FT_INTERVIEW_FORM_CLOSED="$(node tools/interview-form-check.mjs)"
+          echo "FT_INTERVIEW_FORM_CLOSED=$FT_INTERVIEW_FORM_CLOSED" >> "$GITHUB_ENV"
           node tools/generate-pages.mjs
           node tools/this-week.mjs
 
