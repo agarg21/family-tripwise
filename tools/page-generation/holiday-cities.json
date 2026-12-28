@@ -15608,33 +15608,19 @@
           "table_name": "Harry Potter Forbidden Forest",
           "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
           "table_place": "Yorktown Heights, NY, outside the city",
-          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 21, so check before planning on Christmas.",
+          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m.",
           "table_when": "Now to Jan 3, evenings",
           "answer_when": "now to Jan 3, evenings",
           "start_on": "2026-12-04",
           "end_on": "2027-01-03",
           "free": false,
-          "cost_low": 128,
-          "cost_high": 128,
-          "cost_basis": "4 Family Bundle tickets at the $31.92 sale price (at most 2 adults); the sale may end any time",
-          "table_cost_note": "sale price, may end any time; parking $15 online",
+          "cost_low": 160,
+          "cost_high": 160,
+          "cost_basis": "4 Family Bundle tickets at the $39.90 regular price (at most 2 adults); no booking fees",
+          "table_cost_note": "regular price; parking $15 online",
           "cost_priced": [
-            "On Dec 21 the ticket page showed the Family Bundle at $31.92 a person (at least 4 tickets, at most 2 adults), adults $37.52 and children under 16 $30.32, all marked 20% off. The same page says that offer was valid until Sun Dec 20, so the sale may end any time. It says no booking fees.",
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $32 on most nights (Dec 22-23, 27-31) and $38 on Sat Dec 26; none shown for Dec 24-25 or January.",
-              "from": "2026-12-21",
-              "until": "2026-12-23"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $38 on Sat Dec 26 and $32 on Dec 27-31; none shown for Christmas Day or January.",
-              "from": "2026-12-24",
-              "until": "2026-12-26"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $32 on Dec 27-31; none shown for January.",
-              "from": "2026-12-27",
-              "until": "2026-12-27"
-            }
+            "Regular prices on the ticket page on Dec 27: Family Bundle $39.90 a person (at least 4 tickets, at most 2 adults), adults $46.90, children under 16 $37.90. No booking fees. Its calendar prices vary by night (Sat Dec 26 cost more on Dec 21) and showed none for January, so some nights may cost more.",
+            "That day it also showed a 30% sale (Family Bundle $27.93, about $112 for 4) that it said ended Sun Dec 27. Check live in case a new sale starts."
           ],
           "cost_note": "Entry is by timed ticket booked online; the organiser's page urges booking before times sell out.",
           "kids": [
@@ -15648,7 +15634,7 @@
           "observed_on": "2026-12-04",
           "sources": [
             {
-              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 21)",
+              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 27)",
               "url": "https://feverup.com/m/746151"
             },
             {
@@ -15669,9 +15655,7 @@
             }
           ],
           "extra_stale": "Parking (cheaper booked online ahead), food and drinks.",
-          "cost_from": true,
-          "price_observed_on": "2026-12-21",
-          "price_until": "2026-12-27"
+          "price_observed_on": "2026-12-27"
         },
         {
           "id": "westchester-winter-wonderland",
