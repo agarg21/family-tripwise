@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=13
-run: {id: 2026-12-28T16:04:49Z, started_at: 2026-12-28T16:04:49Z}
-last_public_release: 33e279f3 12-28 G16 Universal Epic passes cite Universal's own sale notice (read Dec 27); before: 40cde620 (NYC ski statuses)
+today: 2026-12-28 transactions=14
+run: none
+last_public_release: 91455bf5 12-28 G16 Disneyland resident ticket re-read Dec 27 (unchanged); before: 33e279f3 (Universal passes)
 active: none
 
 ## Holds (what, unblock)
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 16Z run (Dec 28 ET): Muse 12-28 answered (reviews/responses/2026-12-28-response.md; no site change needed; QUEUE/HOLDS trimmed to ~85%; O55 found closed, STATE fixed; A8 last-call notification sent). Disneyland resident ticket re-read Dec 27, unchanged (live 91455bf5); weekly re-reads while it is the sole open deal. NEXT: Dec 29 HOLDS (G05 sweep for Dec 30 posts, BGW/Tampa offers, Orlando lanterns); D72 build.
 - 12-28 15Z run (Dec 28 ET): D79 lane A decision: SeaWorld Orlando read Dec 28 (Flash Sale 2 visits $69.99 to Dec 29, not built; Fun Card $104.99 still on sale): refresh the Fun Card check Dec 30 from this read (HOLDS), which also unblocks D80. NEXT: G05 Dec 29 sweep; D72 build.
-- 12-28 14Z run (Dec 28 ET): NYC nor'easter flag t-fb4a6e94ae dropped (NWS OKX read 14Z: High Wind Warning to 7 p.m. Dec 28, Flood Watch to 7 a.m. Dec 29; Tue partly sunny, so Dec 29-31 outdoor items unaffected). D80 past-deals list built and HELD (persona 3.93; top of /deals/ has only the SoCal resident deal). NEXT: daily deal lane A (a real deal for non-SoCal families also unblocks D80); D72 build; G05 Dec 29.

@@ -48,7 +48,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | NCL: "50% off" + up-to-$1,000 credit card (Dec 22-27, b3365e4e) drops after Dec 27 by itself; terms read Dec 24: next read from Dec 31, only on a watcher flag; card stays unpriced without a fare for 4.
 - 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-30 | DC itinerary Dec 31 Metro: may add 'free from 8 p.m.' (Metro, Dec 20).
-- 2026-12-29 | Disneyland resident ticket (b2415cbe, offer read Dec 18, prices Dec 17): sole open deal, so re-read offer + ticket-price pages weekly (Muse 12-28 Q4; next due now), extend past Jan 15 or let it drop (Black Friday page then needs A5). P3s: ops/runs 12-28 16Z.
+- 2027-01-03 | Disneyland resident ticket (offer + ticket prices re-read Dec 27, 91455bf5; parking/hotel offer Dec 18, blog Dec 17): sole open deal, so re-read weekly (Muse 12-28 Q4); next read decides listing past Jan 15 (else Black Friday page needs A5). P3s: ops/runs 12-28 16Z.
 - 2026-12-30 | Boston Dec 26-30: Disney On Ice $ leaves the page after Dec 29 (check it did). Greenway wheel hours read Dec 26 (29ca2d63).
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2026-12-31 | Chicago + DC ski (da4fec47, chicago-dc-ski-status-2026-12-28.md): hand statuses OnTheSnow Dec 28 (vanish Jan 5; leads to Jan 3): re-read open-resorts lists Dec 31 (Villa Olivia due Dec 31, Liberty Jan 1, Whitetail no date).
