@@ -67,8 +67,8 @@
           ],
           "why": "6 and under ski free with an adult Access Ticket. Ages 7+ can take the $139.99 + tax Go Package (ticket and rental).",
           "dated": {
-            "until": "2026-12-27",
-            "text": "Not open yet: its Dec 23 report had all lifts closed."
+            "until": "2026-12-31",
+            "text": "Not open yet on Dec 28; OnTheSnow expects about Dec 31."
           }
         },
         {
@@ -87,8 +87,8 @@
           "why": "$283 in lift tickets for the four of you, against $348 at Mount Peter and $359.97 + fees at Mountain Creek.",
           "price_pick": true,
           "dated": {
-            "until": "2026-12-27",
-            "text": "None of the three was open on Dec 20."
+            "until": "2027-01-01",
+            "text": "None of the three was open on Dec 28; OnTheSnow expects Mount Peter and Mountain Creek about Dec 31."
           }
         },
         {
@@ -164,7 +164,7 @@
             {
               "label": "OnTheSnow, New York",
               "url": "https://www.onthesnow.com/new-york/skireport",
-              "read": "2026-12-25",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -175,7 +175,7 @@
           "table_detail": "Saturday: $86 adult, $76 ages 6–12, $35 ages 5 and under.",
           "status": {
             "open": false,
-            "read": "2026-12-25",
+            "read": "2026-12-28",
             "by": "OnTheSnow",
             "note": "OnTheSnow lists 0 of 6 lifts and no opening date"
           },
@@ -249,7 +249,7 @@
             {
               "label": "OnTheSnow, New York",
               "url": "https://www.onthesnow.com/new-york/skireport",
-              "read": "2026-12-25",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -260,7 +260,7 @@
           "table_detail": "Saturday: $89 adult, $85 ages 5–11.",
           "status": {
             "open": false,
-            "read": "2026-12-25",
+            "read": "2026-12-28",
             "by": "OnTheSnow",
             "note": "0 of 7 lifts open",
             "projected": "2026-12-31"
@@ -339,7 +339,7 @@
             {
               "label": "OnTheSnow, Mid-Atlantic",
               "url": "https://www.onthesnow.com/mid-atlantic/skireport",
-              "read": "2026-12-25",
+              "read": "2026-12-28",
               "status": true
             },
             {
@@ -362,8 +362,9 @@
           "table_detail": "Saturday: $119.99 each for ages 7+; the 5-year-old skis free.",
           "status": {
             "open": false,
-            "read": "2026-12-25",
-            "note": "Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way; its winter page still says opening day is coming soon",
+            "read": "2026-12-28",
+            "by": "OnTheSnow",
+            "note": "0 of 9 lifts open",
             "projected": "2026-12-31"
           },
           "book": {
@@ -421,7 +422,7 @@
             {
               "label": "Hours",
               "url": "https://www.bigsnowamericandream.com/hours-directions/",
-              "read": "2026-12-21",
+              "read": "2026-12-27",
               "status": true
             }
           ],
@@ -432,7 +433,7 @@
           "table_detail": "Non-holiday weekday, 2 hours with rentals. Weekend price not on its page.",
           "status": {
             "open": true,
-            "read": "2026-12-21",
+            "read": "2026-12-27",
             "note": "Indoor slope"
           },
           "dated": [
@@ -500,7 +501,7 @@
             {
               "label": "OnTheSnow, New York",
               "url": "https://www.onthesnow.com/new-york/skireport",
-              "read": "2026-12-25",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -511,9 +512,9 @@
           "table_detail": "Prices show only in its store; weekends and holidays online ahead.",
           "status": {
             "open": true,
-            "read": "2026-12-25",
+            "read": "2026-12-28",
             "by": "OnTheSnow",
-            "note": "3 of 8 lifts and 10 of 62 runs open"
+            "note": "4 of 8 lifts and 14 of 62 runs open"
           },
           "book": {
             "label": "Tickets for your date",
@@ -570,7 +571,7 @@
             {
               "label": "OnTheSnow, Mid-Atlantic",
               "url": "https://www.onthesnow.com/mid-atlantic/skireport",
-              "read": "2026-12-25",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -580,11 +581,10 @@
           },
           "table_detail": "Prices show only when you book.",
           "status": {
-            "open": false,
-            "closed": true,
-            "read": "2026-12-25",
+            "open": true,
+            "read": "2026-12-28",
             "by": "OnTheSnow",
-            "note": "Listed as temporarily closed, 0 of 12 lifts open"
+            "note": "Listed open again: 2 of 12 lifts and 8 of 46 runs. Its own Dec 27 report had snow tubing still closed"
           },
           "dated": [
             {
@@ -773,11 +773,11 @@
       "picks_note": "Our picks from the hills' published details, not from a visit. We don't check snow ourselves: any snow note is the hill's own, on its date. See its snow report before you go.",
       "answer_now": {
         "until": "2027-01-01",
-        "label": "Dec 26–Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 25",
+        "label": "To Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 28",
         "figure": "$283",
-        "basis": "$86 adult, $76 age 8, $35 age 5; estimate, rentals extra. Open when checked: Belleayre Dec 25, Big SNOW Dec 21; no holiday price posted.",
+        "basis": "$86 adult, $76 age 8, $35 age 5; estimate, rentals extra. Open when checked Dec 27–28: Belleayre, Camelback, Hunter, Big SNOW; no holiday price posted.",
         "hill": "thunder-ridge",
-        "from": "2026-12-26"
+        "from": "2026-12-28"
       },
       "trust": "prices and rules come from each hill's and pass's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
       "closed_label": "Closed for now"

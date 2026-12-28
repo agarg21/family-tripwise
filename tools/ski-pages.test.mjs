@@ -14,7 +14,8 @@ test("NYC ski page shows dated prices while fresh and none once the read is over
   const data = skiData();
   const city = data.cities["new-york-city"];
   // Build day moved to Dec 26 (12-27 re-read: prices dated Dec 26; a build before observed_on throws). Same figures as the Dec 14 read.
-  const freshDay = "2026-12-26";
+  // 12-28: statuses re-read Dec 28 (a build before a read throws), so the build day is Dec 28.
+  const freshDay = "2026-12-28";
   const html = skiPage("new-york-city", data, freshDay);
   assert.ok(pricesFresh(city, freshDay));
   for (const x of ["$283", "$348", "$359.97", "$89", "$99.99", "$45 processing fee", "Family of 4: 2 adults + 2 kids, ages 5 and 8"]) assert.ok(html.includes(x), x);
@@ -47,7 +48,7 @@ test("NYC family-of-4 Saturday totals are the sums of the posted tickets (2 adul
 });
 
 test("a hill without readable prices shows none, and last season's stay off", () => {
-  const html = visible(skiPage("new-york-city", skiData(), "2026-12-26"));
+  const html = visible(skiPage("new-york-city", skiData(), "2026-12-28"));
   assert.match(html, /Belleayre[\s\S]*Not on its page/);
   for (const id of ["belleayre", "camelback", "hunter"]) assert.deepEqual(skiData().cities["new-york-city"].hills.find((h) => h.id === id).price_rows, [], id);
   assert.doesNotMatch(html, /\$82|\$72\b/, "Thunder Ridge's 2025-26 rates stay off the page");
@@ -89,7 +90,7 @@ test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices 
   const data = skiData();
   const city = data.cities["new-york-city"];
   assert.equal(city.lessons.rows.length, city.hills.length, "one lesson row per hill");
-  const on = visible(skiPage("new-york-city", data, "2026-12-26"));
+  const on = visible(skiPage("new-york-city", data, "2026-12-28"));
   assert.match(on, /Kids' ski lessons by hill/);
   assert.match(on, /Belleayre[\s\S]*Lesson page\s*, read Dec 14[\s\S]*Ages 4–6[\s\S]*\$139 online/);
   assert.match(on, /Thunder Ridge[\s\S]*\$75 weekends, \$55 midweek/);
@@ -293,37 +294,30 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   assert.ok(ny.hills.every((h) => h.status), "every hill says open or not");
   // Build day moved to Dec 25: Mountain Creek's status is now read on its own pages that day (validation rejects a read after the build day).
   // 12-27: build day moved to Dec 26 (prices re-read, dated Dec 26); the Christmas Day line (until Dec 25) can no longer be rendered, its drop is checked below.
-  const day = flat("2026-12-26");
-  // 12-26 re-read (OnTheSnow, Dec 25 state): Belleayre open, Camelback "temporarily closed", new dates for Mount Peter and Mountain Creek.
-  // Daily code reads replace older ones (resort-status.json), so a past day rendered later shows the hand read again:
-  // Hunter's Dec 25 read (0 of 12 lifts) gave way to Dec 26 (2 of 12 open). Check the open list on Dec 26, the day of that read,
-  // allowing the hand read (open Dec 20) once a newer code read lands; Hunter's daily-count switching is tested below with fixed reads.
-  const dec26 = flat("2026-12-26");
-  assert.match(dec26, /Open, checked Dec 2[01]–2[56]: Big SNOW American Dream\s?, Belleayre and Hunter Mountain/);
-  assert.match(dec26, /Closed for now, checked Dec 25: Camelback Not open yet/);
-  assert.match(day, /Not open yet, checked Dec 25: Mount Peter \(about Dec 31\), Mountain Creek \(about Dec 31\) and Thunder Ridge \. Dates, and some statuses, from OnTheSnow/);
-  // Its own report replaces the overdue OnTheSnow date (12-25 re-read).
-  assert.match(day, /Not open yet, checked Dec 25\. Its own report, dated Dec 23, had all 9 lifts closed with snowmaking under way/);
-  assert.doesNotMatch(day, /Mountain Creek \(was expected/);
-  assert.match(day, /Under 6, outdoors:[^.]*Mountain Creek[\s\S]{0,400}Not open yet: its Dec 23 report had all lifts closed\./, "the pick says the same as the card");
-  assert.doesNotMatch(day, /not open Dec 14|opening date as of Dec|stay tuned/, "the Dec 14 lines are gone");
+  // 12-28 re-read (OnTheSnow NY + Mid-Atlantic, Dec 28; Big SNOW hours page, copy Dec 27): Camelback open again,
+  // Belleayre 4 of 8 lifts, Mount Peter and Mountain Creek about Dec 31, Thunder Ridge no date. Build day Dec 28.
+  const day = flat("2026-12-28");
+  assert.match(day, /Open, checked Dec 27–28: Big SNOW American Dream\s?, Belleayre\s?, Camelback and Hunter Mountain/);
+  assert.match(day, /Not open yet, checked Dec 28: Mount Peter \(about Dec 31\), Mountain Creek \(about Dec 31\) and Thunder Ridge \. Dates, and some statuses, from OnTheSnow/);
+  assert.match(day, /Open, checked Dec 27\. Indoor slope\. [\s\S]{0,400}Dec 26–30: 9 a\.m\. to 9 p\.m\.; Dec 31: 10 a\.m\. to 6 p\.m\./);
+  assert.match(day, /Under 6, outdoors:[^.]*Mountain Creek[\s\S]{0,400}Not open yet on Dec 28; OnTheSnow expects about Dec 31\./, "the pick says the same as the card");
+  assert.doesNotMatch(day, /not open Dec 14|opening date as of Dec|stay tuned|Dec 23 report|temporarily closed|not open Dec 25/, "older lines are gone");
   // Open hills lead the table, and the figure matches the open hill's own card.
   assert.ok(day.indexOf("East Rutherford, NJ") < day.indexOf("Patterson, NY"));
-  // Dec 26 to Jan 1 the lead is the cheapest holiday-week price (Thunder Ridge uses weekend prices in holiday weeks), saying it was not open and which hills were.
+  // To Jan 1 the lead is the cheapest holiday-week price (Thunder Ridge uses weekend prices in holiday weeks), saying it was not open and which hills were.
   assert.ok(ny.answer_now.figure.startsWith(hill("thunder-ridge").card_figure.figure));
-  // Each open hill keeps its own check date (a date passing never renews Big SNOW's Dec 21 read).
-  assert.match(flat("2026-12-26"), /Dec 26–Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 25 \$283 \$86 adult, \$76 age 8, \$35 age 5; estimate, rentals extra\. Open when checked: Belleayre Dec 25, Big SNOW Dec 21; no holiday price posted\./);
+  assert.match(day, /To Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 28 \$283 \$86 adult, \$76 age 8, \$35 age 5; estimate, rentals extra\. Open when checked Dec 27–28: Belleayre, Camelback, Hunter, Big SNOW; no holiday price posted\./);
   assert.match(flat("2027-01-02"), /Cheapest Saturday we could price for 4: Thunder Ridge \$283/);
+  assert.doesNotMatch(flat("2027-01-02"), /Not open yet on Dec 28|None of the three was open on Dec 28/);
   // Hand reads age out after a week; those hills are named instead of vanishing.
-  const reads = flat("2026-12-29");
-  assert.match(reads, /Check first, no read this week: Big SNOW American Dream/);
-  assert.match(reads, /Closed for now, checked Dec 25: Camelback/);
-  assert.match(reads, /Dec 26–Jan 1, cheapest we priced for 4: Thunder Ridge/);
-  assert.doesNotMatch(reads, /None of the three|Not open yet on Dec 20|Not open yet: its Dec 23|This week, outdoors|tubing was closed|Open now and priced/);
-  assert.doesNotMatch(flat("2026-12-26"), /Christmas Day: |Christmas Eve: /);
-  assert.doesNotMatch(flat("2027-01-05"), /checked Dec|Check first|was expected|Christmas Eve/);
-  assert.equal(hillStatus(hill("camelback"), "2027-01-02", {}), null, "a hand read shows for a week");
-  assert.ok(hillStatus(hill("camelback"), "2027-01-01", {}).closed);
+  const reads = flat("2027-01-01");
+  assert.match(reads, /To Jan 1, cheapest we priced for 4: Thunder Ridge/);
+  assert.doesNotMatch(reads, /Not open yet on Dec 28;|This week, outdoors|tubing was closed|Open now and priced/);
+  assert.match(flat("2027-01-04"), /Check first, no read this week: Big SNOW American Dream/);
+  assert.doesNotMatch(day, /Christmas Day: |Christmas Eve: /);
+  assert.doesNotMatch(flat("2027-01-05"), /checked Dec|was expected|Christmas Eve/);
+  assert.equal(hillStatus(hill("camelback"), "2027-01-05", {}), null, "a hand read shows for a week");
+  assert.ok(hillStatus(hill("camelback"), "2027-01-04", {}).open);
   // Hunter follows the daily lift count.
   const later = hillStatus(hill("hunter"), "2026-12-24", { "hunter-mountain": { read_et: { date: "2026-12-23" }, lifts: [7, 12] } });
   assert.deepEqual([later.open, later.read, later.note], [true, "2026-12-23", "7 of 12 lifts open"]);
