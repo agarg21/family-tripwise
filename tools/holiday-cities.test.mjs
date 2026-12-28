@@ -902,11 +902,19 @@ test("a sale price hides after price_until with its own reason", () => {
 test("source line drops the card-wide 'unless noted' date when every source carries its own read date (P3 12-01)", () => {
   const html = holidayCityPage("san-diego", data, "2026-12-01");
   const jb = html.match(/<article id="jungle-bells"[\s\S]*?<\/article>/)[0];
-  assert.match(jb, /Zoo hours and parking \(read Dec 21\)<\/a> · <a [^>]*>KPBS listing: zoo hours \(read Dec 19\)<\/a><\/p>/);
+  assert.match(jb, /Zoo hours \(read Dec 27\) and parking \(read Dec 21\)<\/a> · <a [^>]*>KPBS listing: zoo hours \(read Dec 19\)<\/a><\/p>/);
   assert.doesNotMatch(jb, /unless noted/);
   // A card with an undated source keeps the suffix.
   const mixed = sd.events.find((ev) => !ev.sources.every((s) => /\(read /.test(s.label)));
   if (mixed) assert.match(html.match(new RegExp(`<article id="${mixed.id}"[\\s\\S]*?</article>`))[0], /unless noted\)<\/p>/);
+});
+
+test("Jungle Bells card shows the zoo's own Dec 25 to Jan 3 hours from Dec 27 (read Dec 27 ET) instead of the KPBS listing", () => {
+  const jb = (day) => holidayCityPage("san-diego", holidayCitiesData(), day).match(/<article id="jungle-bells"[\s\S]*?<\/article>/)[0];
+  assert.match(jb("2026-12-28"), /Zoo hours: 9 a\.m\. to 8 p\.m\. through Jan 3, per the zoo(&#39;|')s page read Dec 27\./);
+  assert.doesNotMatch(jb("2026-12-28"), /KPBS, the local public radio station, lists/);
+  assert.match(jb("2026-12-24"), /KPBS, the local public radio station, lists/);
+  assert.doesNotMatch(jb("2026-12-24"), /through Jan 3, per the zoo/);
 });
 
 test("stepped dated parts show one at a time and never list nights already past", () => {

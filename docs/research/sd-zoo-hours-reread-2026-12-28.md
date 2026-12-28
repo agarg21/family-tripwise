@@ -10,3 +10,6 @@ Official page read once (weekly limit: previous read Dec 21). Stored copy retrie
 Used on: the San Diego holiday hours box (things-to-do kids and toddlers, itinerary), via tools/page-generation/san-diego-winter-hours.mjs. The zoo row now reads "9 to 8" with the dated basis; "Not confirmed" keeps SeaWorld and any Dec 31 early closing at the museums or aquarium (not confirmed for them in the Dec 17 read).
 
 Not re-read this run: Safari Park visit page (not in the hours box); SD Christmas page zoo card keeps its Dec 21 line (ended Dec 23), a 4th page left out to stay within three public pages.
+
+Follow-up (same day): the SD Christmas page's Jungle Bells card now shows "Zoo hours: 9 a.m. to 8 p.m. through Jan 3, per the zoo's page read Dec 27." from Dec 27 (replaces the KPBS-listing line, which now ends Dec 24).
+The two Dec 29 and Jan 2 plan lines now credit the zoo's page (read Dec 27) for the 9 a.m. opening instead of KPBS; the card's source label reads "Zoo hours (read Dec 27) and parking (read Dec 21)".

@@ -347,7 +347,7 @@
               "steps": [
                 {
                   "at": "Early afternoon",
-                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. It opens at 9 a.m., per KPBS radio, so go earlier if your kids can last to the lights."
+                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. It opens at 9 a.m., per the zoo's page (read Dec 27), so go earlier if your kids can last to the lights."
                 },
                 {
                   "at": "5 p.m.",
@@ -438,7 +438,7 @@
               "steps": [
                 {
                   "at": "Early afternoon",
-                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. An afternoon start helps kids last until the lights. It opens at 9 a.m., per KPBS radio."
+                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. An afternoon start helps kids last until the lights. It opens at 9 a.m., per the zoo's page (read Dec 27)."
                 },
                 {
                   "at": "5 p.m.",
@@ -1614,6 +1614,11 @@
               "until": "2026-12-23"
             },
             {
+              "text": "Zoo hours: 9 a.m. to 8 p.m. through Jan 3, per the zoo's page read Dec 27.",
+              "from": "2026-12-27",
+              "until": "2027-01-03"
+            },
+            {
               "text": "Santa is also there on Nov 27 to 29 and some December weekends, noon to 4 or 6 p.m.",
               "until": "2026-11-29"
             },
@@ -1644,7 +1649,7 @@
             {
               "text": "KPBS, the local public radio station, lists the zoo open 9 a.m. to 8 p.m. on Jungle Bells days, which leave out Dec 24.",
               "from": "2026-12-24",
-              "until": "2027-01-03"
+              "until": "2026-12-24"
             },
             {
               "text": "The zoo's own site showed no hours for Christmas Eve or Christmas Day.",
@@ -1663,7 +1668,7 @@
               "url": "https://zoo.sandiegozoo.org/tickets"
             },
             {
-              "label": "Zoo hours and parking (read Dec 21)",
+              "label": "Zoo hours (read Dec 27) and parking (read Dec 21)",
               "url": "https://zoo.sandiegozoo.org/plan-your-visit"
             },
             {
