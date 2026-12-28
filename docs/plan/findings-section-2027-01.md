@@ -18,7 +18,11 @@ Not a blog and not news. No posting schedule. A finding is published only when i
 
 Headline finding → what most people assume, against what we saw → one chart → "what to do about it" in 2-3 bullets → short note in the owner's own words (he writes or approves it; never drafted as his without that) → table → CSV and reuse-with-credit line → how we checked, sample and limits → what we don't know.
 
-## Build (operator, after the deal reality check and Black Friday pages are live)
+## Order change (owner session, 2026-12-28)
+
+The owner expected the first finding to sit in this section; it went live under /deals/ because the D72 plan was written before D74. So: build the hub now, before the Black Friday page; every new finding, Black Friday passes included, is published under /findings/. Moving the live page (/deals/holiday-family-travel-deals-checked.html) needs its own Approved row in ops/OWNER.md (URL change): do not move it without one. Until then the hub links to it where it is. Bring that page up to this plan's bar in the same transaction: lead with the surprise (13 of 32 offers, every cruise included, had no price a family could see), the page order above and the curiosity check, recorded in the run notes.
+
+## Build (operator; hub first, see the order change above)
 
 - Hub at /findings/, titled "What we found": one card per finding with the headline number, one line and the date checked. Newest or most surprising first; no empty slots, no "coming soon".
 - Existing pages keep their URLs; the hub links to them. New findings go under /findings/ unless they fit an existing section better.
