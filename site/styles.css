@@ -3850,7 +3850,7 @@ main:has(#san-diego-family-constraint-router) > :is(.page-section, .band) { padd
 .interview-button:hover, .interview-button:focus-visible { background: var(--c-teal-900); color: var(--c-surface); }
 @media (max-width: 479px) { .interview-box { padding: var(--s-4); } }
 /* Page link colors (.dc-page a, .orlando-page a) and page h2 sizes must not reach the box (design review 12-28). */
-#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin: 0 0 var(--s-2); }
+section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin: 0 0 var(--s-2); }
 #parent-interviews .interview-button, #parent-interviews .interview-button:hover, #parent-interviews .interview-button:focus-visible { color: var(--c-surface); }
 #parent-interviews .interview-button:hover, #parent-interviews .interview-button:focus-visible { background: var(--c-teal-900); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
