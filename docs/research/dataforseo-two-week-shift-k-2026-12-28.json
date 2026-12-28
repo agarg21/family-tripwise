@@ -1,0 +1,1241 @@
+{
+  "schema_version": 1,
+  "kind": "hotel-prices",
+  "action": "G23",
+  "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+  "collected_at": "2026-12-28T11:24:51.161Z",
+  "provider": "DataForSEO Google Hotels",
+  "endpoint": "business_data/google/hotel_searches/live",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 11.958360000000004
+  },
+  "calls": [
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-02-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-02-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-03-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-03-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-04-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-04-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-05-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-05-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    }
+  ],
+  "searches": [
+    {
+      "label": "sd-02-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "San Diego Mission Bay Resort",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:24:57 +00:00",
+      "match": "Mission Bay",
+      "matched": [
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 465,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 465,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-02-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "San Diego Mission Bay Resort",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:02 +00:00",
+      "match": "Mission Bay",
+      "matched": [
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 488,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 488,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-03-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Hyatt Regency Mission Bay Spa and Marina",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:07 +00:00",
+      "match": "Hyatt Regency",
+      "matched": [
+        {
+          "title": "Hyatt Regency Mission Bay Spa and Marina",
+          "stars": 4,
+          "is_paid": false,
+          "price": 402,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Hyatt Regency Mission Bay Spa and Marina",
+          "stars": 4,
+          "is_paid": false,
+          "price": 402,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Bahia Resort Hotel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 296,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "26% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Catamaran Resort Hotel and Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 311,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "24% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 465,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Dana on Mission Bay",
+          "stars": 3,
+          "is_paid": false,
+          "price": 295,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Paradise Point Resort & Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 440,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Wyndham Garden San Diego near SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 242,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Alcala Hotel Mission Valley",
+          "stars": 0,
+          "is_paid": false,
+          "price": 140,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "37% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Ocean Villa Inn",
+          "stars": 2,
+          "is_paid": false,
+          "price": 180,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Heritage Inn San Diego",
+          "stars": 2,
+          "is_paid": false,
+          "price": 109,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "30% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Wayfarer San Diego",
+          "stars": 4,
+          "is_paid": false,
+          "price": 407,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Crowne Plaza San Diego - Mission Valley by IHG",
+          "stars": 4,
+          "is_paid": false,
+          "price": 268,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Samesun Ocean Beach - San Diego",
+          "stars": 3,
+          "is_paid": false,
+          "price": 196,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Best Western San Diego Pacific Beach/Mission Bay",
+          "stars": 3,
+          "is_paid": false,
+          "price": 261,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "California Dreams Hostel - Ocean Beach",
+          "stars": 0,
+          "is_paid": false,
+          "price": 176,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Hilton Garden Inn San Diego Old Town/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 342,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Inn at Sunset Cliffs",
+          "stars": 3,
+          "is_paid": false,
+          "price": 350,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "25% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "ITH San Diego Mission Beach Backpacker Hostel",
+          "stars": 2,
+          "is_paid": false,
+          "price": 265,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-03-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Hyatt Regency Mission Bay Spa and Marina",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:21 +00:00",
+      "match": "Hyatt Regency",
+      "matched": [
+        {
+          "title": "Hyatt Regency Mission Bay Spa and Marina",
+          "stars": 4,
+          "is_paid": false,
+          "price": 479,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Hyatt Regency Mission Bay Spa and Marina",
+          "stars": 4,
+          "is_paid": false,
+          "price": 479,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Bahia Resort Hotel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 316,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Catamaran Resort Hotel and Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 311,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 488,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Dana on Mission Bay",
+          "stars": 3,
+          "is_paid": false,
+          "price": 315,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Paradise Point Resort & Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 492,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Ocean Villa Inn",
+          "stars": 2,
+          "is_paid": false,
+          "price": 150,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Best Western San Diego Pacific Beach/Mission Bay",
+          "stars": 3,
+          "is_paid": false,
+          "price": 189,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Wyndham Garden San Diego near SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 211,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Sheraton San Diego Resort",
+          "stars": 4,
+          "is_paid": false,
+          "price": 285,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Crowne Plaza San Diego - Mission Valley by IHG",
+          "stars": 4,
+          "is_paid": false,
+          "price": 221,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Alcala Hotel Mission Valley",
+          "stars": 0,
+          "is_paid": false,
+          "price": 140,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Wayfarer San Diego",
+          "stars": 4,
+          "is_paid": false,
+          "price": 407,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Hilton Garden Inn San Diego Old Town/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 290,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Samesun Ocean Beach - San Diego",
+          "stars": 3,
+          "is_paid": false,
+          "price": 202,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Inn at Sunset Cliffs",
+          "stars": 3,
+          "is_paid": false,
+          "price": 299,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "36% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Heritage Inn San Diego",
+          "stars": 2,
+          "is_paid": false,
+          "price": 109,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "La Quinta Inn & Suites by Wyndham San Diego Mission Bay",
+          "stars": 3,
+          "is_paid": false,
+          "price": 180,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-04-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Paradise Point Resort & Spa San Diego",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:27 +00:00",
+      "match": "Paradise Point",
+      "matched": [],
+      "results": [],
+      "matched_count": 0
+    },
+    {
+      "label": "sd-04-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Paradise Point Resort & Spa San Diego",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:32 +00:00",
+      "match": "Paradise Point",
+      "matched": [],
+      "results": [],
+      "matched_count": 0
+    },
+    {
+      "label": "sd-05-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Catamaran Resort Hotel and Spa San Diego",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:38 +00:00",
+      "match": "Catamaran",
+      "matched": [
+        {
+          "title": "Catamaran Resort Hotel and Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 311,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "24% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Catamaran Resort Hotel and Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 311,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "24% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Bahia Resort Hotel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 296,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "26% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Paradise Point Resort & Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 440,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Heritage Inn San Diego",
+          "stars": 2,
+          "is_paid": false,
+          "price": 109,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "California Dreams Hostel - Ocean Beach",
+          "stars": 0,
+          "is_paid": false,
+          "price": 176,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Surfer Beach Hotel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 240,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "22% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "ITH San Diego Beach Bungalow Surf Hostel",
+          "stars": 2,
+          "is_paid": false,
+          "price": 232,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Wayfarer San Diego",
+          "stars": 4,
+          "is_paid": false,
+          "price": 407,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Samesun Ocean Beach - San Diego",
+          "stars": 3,
+          "is_paid": false,
+          "price": 196,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Alcala Hotel Mission Valley",
+          "stars": 0,
+          "is_paid": false,
+          "price": 140,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "37% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Mission Bay Motel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 200,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "California Dreams Hostel",
+          "stars": 2,
+          "is_paid": false,
+          "price": 167,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Motel 6 San Diego, CA - Hotel Circle - Mission Valley",
+          "stars": 3,
+          "is_paid": false,
+          "price": 134,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "19% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Hyatt Regency Mission Bay Spa and Marina",
+          "stars": 4,
+          "is_paid": false,
+          "price": 402,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "The Beach Cottages",
+          "stars": 3,
+          "is_paid": false,
+          "price": 314,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Americas Best Value Inn - Loma Lodge",
+          "stars": 2,
+          "is_paid": false,
+          "price": 142,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "31% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Ocean Villa Inn",
+          "stars": 2,
+          "is_paid": false,
+          "price": 180,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Wyndham Garden San Diego near SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 242,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-05-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Catamaran Resort Hotel and Spa San Diego",
+      "location": {
+        "location_coordinate": "32.7780,-117.2250"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:25:42 +00:00",
+      "match": "Catamaran",
+      "matched": [
+        {
+          "title": "Catamaran Resort Hotel and Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 311,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Catamaran Resort Hotel and Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 311,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Bahia Resort Hotel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 316,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Paradise Point Resort & Spa",
+          "stars": 4,
+          "is_paid": false,
+          "price": 492,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Surfer Beach Hotel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 203,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "31% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Inn at Sunset Cliffs",
+          "stars": 3,
+          "is_paid": false,
+          "price": 299,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "36% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Wayfarer San Diego",
+          "stars": 4,
+          "is_paid": false,
+          "price": 407,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Beach Cottages",
+          "stars": 3,
+          "is_paid": false,
+          "price": 256,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Ocean Villa Inn",
+          "stars": 2,
+          "is_paid": false,
+          "price": 150,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "TOWER23 Hotel",
+          "stars": 4,
+          "is_paid": false,
+          "price": 428,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "19% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "California Dreams Hostel - Ocean Beach",
+          "stars": 0,
+          "is_paid": false,
+          "price": 176,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "ITH San Diego Beach Bungalow Surf Hostel",
+          "stars": 2,
+          "is_paid": false,
+          "price": 237,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "San Diego Mission Bay Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 488,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Wyndham Garden San Diego near SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 211,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Hyatt Regency Mission Bay Spa and Marina",
+          "stars": 4,
+          "is_paid": false,
+          "price": 479,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Samesun Ocean Beach - San Diego",
+          "stars": 3,
+          "is_paid": false,
+          "price": 202,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Mission Bay Motel",
+          "stars": 3,
+          "is_paid": false,
+          "price": 195,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Heritage Inn San Diego",
+          "stars": 2,
+          "is_paid": false,
+          "price": 109,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "The Alcala Hotel Mission Valley",
+          "stars": 0,
+          "is_paid": false,
+          "price": 140,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    }
+  ],
+  "limitations": [
+    "Google Hotels listing prices collected by DataForSEO for the stated party and dates; not booking quotes and not checked on the hotel's own site",
+    "The provider does not state whether price is per night or for the whole stay; compare a 1-night and a multi-night search of the same hotel before using it",
+    "Taxes, resort fees and other mandatory charges may or may not be included; treat them as unknown",
+    "Null prices (provider 0, read by us as no price shown) are unknown, not free; a listing can change within minutes",
+    "discount_text and price_without_discount are Google's own comparisons, not verified savings; never publish them as a deal's savings",
+    "matched rows are a title substring match: use a figure only when exactly one unpaid row matches the named hotel",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "total_cost_usd": 0.032,
+  "completed_at": "2026-12-28T11:25:43.043Z"
+}
