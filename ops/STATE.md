@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=2
+today: 2026-12-28 transactions=3
 run: {id: 2026-12-28T06:04:07Z, started_at: 2026-12-28T06:04:07Z}
-last_public_release: ba57f1b3 12-28 PICKS 12-28 row 1: LV rooms page says "family suites" (title, meta, lead, 2 headings); before: 695ef793 (G19 Timberline dedupe)
+last_public_release: 6d2039e0 12-28 G16 NYC tubing holiday-week statuses (re-read Dec 27-28); before: ba57f1b3 (LV rooms "family suites")
 active: none
 
 ## Holds (what, unblock)

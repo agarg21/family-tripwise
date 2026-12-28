@@ -54,7 +54,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2026-12-28 | DC ski (e1e64df9, chicago-dc-ski-status-2026-12-26.md): all 6 hand statuses OnTheSnow Dec 26 (vanish Jan 3; lead 'Bryce, open Dec 26' to Dec 28): re-read open-resorts; Wisp due Dec 28, Whitetail no date.
 - 2026-12-28 | Chicago ski page (e1e64df9): OnTheSnow Dec 26 statuses (Grand Geneva temp. closed, caveats on 2 picks to Jan 1; Villa Olivia about Dec 31); lead 'open Dec 26' ends Dec 27. Re-read hills' own reports (Grand Geneva reopened?).
-- 2026-12-28 | NYC tubing page (eb7f5e46, docs/research/nyc-tubing-christmas-week-2026-12-21.md): hand statuses leave Dec 29; re-read 8 parks Dec 28 (Blue, Camelback, Campgaw open?), Mount Peter shop past Jan 3.
+- 2027-01-03 | NYC tubing page (6d2039e0, nyc-tubing-status-reread-2026-12-28.md): Dec 27-28 statuses leave Jan 4-5; re-read parks from Jan 3 (Shawnee back Dec 31? others opened?); prices hide Jan 20.
 - 2026-12-31 | Jan 1 to 3 plans (NYC, DC, SD; 0ff86307): AMNH, Met, zoo prices hold to Jan 3; plans leave Jan 4. Typed prices: MoMA $60, Fleet $110, SD zoo parking $16, DC zoo parking.
 - 2026-12-29 | NYC First Day walk (Jan 1): events list (copy Dec 27 23:39Z, read Dec 28) still "Stay tuned for an Eventbrite signup!"; card says copy Dec 20. When sign-up opens, update the /this-week/ card (post by Dec 31). DC rink: Dec 29-30 opening unclear.
 - 2026-12-30 | SA NYE (18ac061c): DoSeum search Dec 28 shows only 2022-2025 pages (no 2026): no card. Chicken N Pickle adult $. SA guides: Dec 31 'closed' could add the party.
