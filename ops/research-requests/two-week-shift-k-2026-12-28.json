@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "sd-02-peak",
+   "keyword": "San Diego Mission Bay Resort",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Mission Bay"
+  },
+  {
+   "label": "sd-02-later",
+   "keyword": "San Diego Mission Bay Resort",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Mission Bay"
+  },
+  {
+   "label": "sd-03-peak",
+   "keyword": "Hyatt Regency Mission Bay Spa and Marina",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Regency"
+  },
+  {
+   "label": "sd-03-later",
+   "keyword": "Hyatt Regency Mission Bay Spa and Marina",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Regency"
+  },
+  {
+   "label": "sd-04-peak",
+   "keyword": "Paradise Point Resort & Spa San Diego",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Paradise Point"
+  },
+  {
+   "label": "sd-04-later",
+   "keyword": "Paradise Point Resort & Spa San Diego",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Paradise Point"
+  },
+  {
+   "label": "sd-05-peak",
+   "keyword": "Catamaran Resort Hotel and Spa San Diego",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Catamaran"
+  },
+  {
+   "label": "sd-05-later",
+   "keyword": "Catamaran Resort Hotel and Spa San Diego",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Catamaran"
+  }
+ ]
+}

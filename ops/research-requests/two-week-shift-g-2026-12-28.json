@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "bos-11-peak",
+   "keyword": "Omni Boston Hotel at the Seaport",
+   "location_coordinate": "42.3460,-71.0400",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Omni"
+  },
+  {
+   "label": "bos-11-later",
+   "keyword": "Omni Boston Hotel at the Seaport",
+   "location_coordinate": "42.3460,-71.0400",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Omni"
+  },
+  {
+   "label": "bos-12-peak",
+   "keyword": "Hilton Boston Park Plaza",
+   "location_coordinate": "42.3506,-71.0690",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Park Plaza"
+  },
+  {
+   "label": "bos-12-later",
+   "keyword": "Hilton Boston Park Plaza",
+   "location_coordinate": "42.3506,-71.0690",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Park Plaza"
+  },
+  {
+   "label": "bos-13-peak",
+   "keyword": "The Langham Boston",
+   "location_coordinate": "42.3563,-71.0553",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Langham"
+  },
+  {
+   "label": "bos-13-later",
+   "keyword": "The Langham Boston",
+   "location_coordinate": "42.3563,-71.0553",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Langham"
+  },
+  {
+   "label": "bos-14-peak",
+   "keyword": "Residence Inn Marriott Boston Fenway Brookline Avenue hotel",
+   "location_coordinate": "42.3455,-71.1003",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Residence Inn"
+  },
+  {
+   "label": "bos-14-later",
+   "keyword": "Residence Inn Marriott Boston Fenway Brookline Avenue hotel",
+   "location_coordinate": "42.3455,-71.1003",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Residence Inn"
+  }
+ ]
+}

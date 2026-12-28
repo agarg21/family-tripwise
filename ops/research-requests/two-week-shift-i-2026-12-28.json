@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "orl-05-peak",
+   "keyword": "Margaritaville Resort Orlando",
+   "location_coordinate": "28.3365,-81.5968",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Margaritaville Resort Orlando"
+  },
+  {
+   "label": "orl-05-later",
+   "keyword": "Margaritaville Resort Orlando",
+   "location_coordinate": "28.3365,-81.5968",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Margaritaville Resort Orlando"
+  },
+  {
+   "label": "orl-06-peak",
+   "keyword": "Residence Inn Orlando at SeaWorld",
+   "location_coordinate": "28.4075,-81.4580",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Residence Inn"
+  },
+  {
+   "label": "orl-06-later",
+   "keyword": "Residence Inn Orlando at SeaWorld",
+   "location_coordinate": "28.4075,-81.4580",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Residence Inn"
+  },
+  {
+   "label": "orl-07-peak",
+   "keyword": "Hyatt House Across from Universal Orlando Resort",
+   "location_coordinate": "28.4686,-81.4570",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt House"
+  },
+  {
+   "label": "orl-07-later",
+   "keyword": "Hyatt House Across from Universal Orlando Resort",
+   "location_coordinate": "28.4686,-81.4570",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt House"
+  },
+  {
+   "label": "orl-08-peak",
+   "keyword": "Marriott's Cypress Harbour Villas",
+   "location_coordinate": "28.4005,-81.4560",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Cypress Harbour"
+  },
+  {
+   "label": "orl-08-later",
+   "keyword": "Marriott's Cypress Harbour Villas",
+   "location_coordinate": "28.4005,-81.4560",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Cypress Harbour"
+  }
+ ]
+}

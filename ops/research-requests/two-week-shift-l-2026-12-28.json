@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "sd-06-peak",
+   "keyword": "Loews Coronado Bay Resort",
+   "location_coordinate": "32.6280,-117.1370",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Loews"
+  },
+  {
+   "label": "sd-06-later",
+   "keyword": "Loews Coronado Bay Resort",
+   "location_coordinate": "32.6280,-117.1370",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Loews"
+  },
+  {
+   "label": "sd-07-peak",
+   "keyword": "Hotel del Coronado",
+   "location_coordinate": "32.6810,-117.1780",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "del Coronado"
+  },
+  {
+   "label": "sd-07-later",
+   "keyword": "Hotel del Coronado",
+   "location_coordinate": "32.6810,-117.1780",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "del Coronado"
+  },
+  {
+   "label": "sd-08-peak",
+   "keyword": "The Dana on Mission Bay",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Dana"
+  },
+  {
+   "label": "sd-08-later",
+   "keyword": "The Dana on Mission Bay",
+   "location_coordinate": "32.7780,-117.2250",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Dana"
+  },
+  {
+   "label": "sd-09-peak",
+   "keyword": "Manchester Grand Hyatt San Diego",
+   "location_coordinate": "32.7100,-117.1650",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Manchester"
+  },
+  {
+   "label": "sd-09-later",
+   "keyword": "Manchester Grand Hyatt San Diego",
+   "location_coordinate": "32.7100,-117.1650",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Manchester"
+  }
+ ]
+}

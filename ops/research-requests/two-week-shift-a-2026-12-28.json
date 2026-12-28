@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "nyc-01-peak",
+   "keyword": "Hotel Beacon New York",
+   "location_coordinate": "40.7805,-73.9810",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Beacon"
+  },
+  {
+   "label": "nyc-01-later",
+   "keyword": "Hotel Beacon New York",
+   "location_coordinate": "40.7805,-73.9810",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Beacon"
+  },
+  {
+   "label": "nyc-02-peak",
+   "keyword": "TRYP by Wyndham New York City Times Square Midtown",
+   "location_coordinate": "40.7590,-73.9845",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "TRYP"
+  },
+  {
+   "label": "nyc-02-later",
+   "keyword": "TRYP by Wyndham New York City Times Square Midtown",
+   "location_coordinate": "40.7590,-73.9845",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "TRYP"
+  },
+  {
+   "label": "nyc-03-peak",
+   "keyword": "New York Marriott Marquis",
+   "location_coordinate": "40.7590,-73.9845",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Marquis"
+  },
+  {
+   "label": "nyc-03-later",
+   "keyword": "New York Marriott Marquis",
+   "location_coordinate": "40.7590,-73.9845",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Marquis"
+  },
+  {
+   "label": "nyc-04-peak",
+   "keyword": "Conrad New York Downtown",
+   "location_coordinate": "40.7150,-74.0150",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Conrad"
+  },
+  {
+   "label": "nyc-04-later",
+   "keyword": "Conrad New York Downtown",
+   "location_coordinate": "40.7150,-74.0150",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Conrad"
+  }
+ ]
+}

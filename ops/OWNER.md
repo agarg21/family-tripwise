@@ -41,6 +41,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D74 (12-27): Approved: docs/plan/findings-section-2027-01.md.
 - D75 (12-27): Approved: parent interview box, 5 cities (docs/plan/parent-interviews-2026-12.md; G25).
 - D77 (12-27): Approved: wave-season deals now: one verified deal check a day + watch-list refresh (docs/plan/wave-season-deals-2027.md; G23 row 7).
+- D78 (12-28): Approved: findings routine + two-week price check (≤$2 of D8), docs/plan/findings-routine-2027-01.md.
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
