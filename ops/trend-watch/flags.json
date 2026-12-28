@@ -2,42 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-23b81b3e36",
-      "city": "New York City",
-      "title": "NY's new social media rules for teens take effect Jan. 25. Here's what to know.",
-      "links": [
-        {
-          "outlet": "Gothamist",
-          "url": "https://gothamist.com/news/nys-new-social-media-rules-for-teens-take-effect-jan-25-heres-what-to-know",
-          "published": "2026-12-28T16:00Z"
-        }
-      ],
-      "first_seen": "2026-12-28T16:05Z",
-      "signals": {
-        "fit": [
-          "city:New York City (local outlet)",
-          "family:for teens"
-        ],
-        "novelty": [
-          "new",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:jan. 25",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "for teens",
-        "new",
-        "2026"
-      ],
-      "score": 7,
-      "priority": "normal"
-    },
-    {
       "id": "t-8d97364700",
       "city": "Orlando",
       "title": "Four Orlando destinations offer family and late-night New Year's Eve events",
@@ -144,83 +108,6 @@
         "new"
       ],
       "score": 7,
-      "priority": "normal"
-    },
-    {
-      "id": "t-947fc74e91",
-      "city": "San Antonio",
-      "title": "Brad Williams bringing his feel-good comedy to the Majestic on New Year's Eve",
-      "links": [
-        {
-          "outlet": "San Antonio Current",
-          "url": "https://www.sacurrent.com/arts/things-to-do/brad-williams-bringing-his-feel-good-comedy-to-the-majestic-on-new-years-eve/",
-          "published": "2026-12-28T15:56Z"
-        }
-      ],
-      "first_seen": "2026-12-28T16:05Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "returns",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve",
-          "place:majestic theatre"
-        ]
-      },
-      "matched_terms": [
-        "new year's eve",
-        "new",
-        "returns"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
-      "id": "t-402746b1c0",
-      "city": "Washington DC",
-      "title": "This Thursday, Dec. 31, kids can celebrate New Year's Eve at noon at the National Building Museum: storytime, party hats and roller skating for $12 a child",
-      "links": [
-        {
-          "outlet": "Secret DC",
-          "url": "https://secretdc.com/nbm-noon-years-eve/",
-          "published": "2026-12-28T15:08Z"
-        }
-      ],
-      "first_seen": "2026-12-28T16:05Z",
-      "signals": {
-        "fit": [
-          "city:Washington DC (local outlet)",
-          "family:kids",
-          "topic:new year's eve,museum"
-        ],
-        "novelty": [
-          "new",
-          "first",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:thursday",
-          "place:national building museum",
-          "price:$1"
-        ]
-      },
-      "matched_terms": [
-        "kids",
-        "child",
-        "new year's eve",
-        "museum",
-        "new",
-        "first"
-      ],
-      "score": 10,
       "priority": "normal"
     },
     {
