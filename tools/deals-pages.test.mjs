@@ -193,12 +193,12 @@ test("a listing date that is not a stated deadline reads 'Listed until' on the h
   assert.equal(sw.deadline_stated, false, "SeaWorld states no purchase deadline");
   // A v2 page's chip and link preview say "No end date posted", unless the check carries a "May end" flag.
   const open = checks.find((c) => c.id === "disneyland-southern-california-resident-tickets");
-  const live = dealCheckPage([open], { ...open, expires_on: "2026-12-31" }, open.observed_on);
+  const live = dealCheckPage([open], { ...open, expires_on: "2026-12-31" }, open.score.scored_on);
   assert.match(live, /<li>No end date posted<\/li>/);
   assert.doesNotMatch(live.slice(0, live.indexOf("<main")), /Listed until/);
-  const flagged = { ...open, expires_on: "2026-12-25", hub_deadline: "may end Dec 25", v2: { ...open.v2, saver_flag: "May end Dec 25" } };
-  assert.match(dealCheckPage([flagged], flagged, open.observed_on), /<li>May end Dec 25 \(not confirmed\)<\/li>/);
-  for (const eligibility of ["Local residents", `${"Very ".repeat(10)}local residents only`]) assert.ok(validateDealChecks([{ ...open, v2: { ...open.v2, eligibility } }], { today: open.observed_on }).some((p) => /eligibility must be/.test(p)));
+  const flagged = { ...open, expires_on: "2027-01-10", hub_deadline: "may end Jan 10", v2: { ...open.v2, saver_flag: "May end Jan 10" } };
+  assert.match(dealCheckPage([flagged], flagged, open.score.scored_on), /<li>May end Jan 10 \(not confirmed\)<\/li>/);
+  for (const eligibility of ["Local residents", `${"Very ".repeat(10)}local residents only`]) assert.ok(validateDealChecks([{ ...open, v2: { ...open.v2, eligibility } }], { today: open.score.scored_on }).some((p) => /eligibility must be/.test(p)));
 });
 
 test("an ended check whose date was never a stated deadline says we stopped listing it, not that the offer ended", () => {

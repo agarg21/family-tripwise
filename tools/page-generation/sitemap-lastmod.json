@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "27015cdcd7423c5baf3ce75ebd9804ee40f7eef2c271420ae5cc1f53ebbf9035",
+      "sha256": "253187004ba23bb60b6b070b7dd3aed9bc338e44962147f60001a1ca796fa881",
       "lastmod": "2026-12-28"
     },
     "about.html": {
@@ -30,11 +30,11 @@
       "lastmod": "2026-12-28"
     },
     "deals/index.html": {
-      "sha256": "faff0523763f03ebe43e5b89094ad3939b37c82d183fc2585e5136788175ed0b",
+      "sha256": "0907ec560d98ea20aa401a29730b54d7ad02ffbe5cd198d49e52aba7ae49b2e7",
       "lastmod": "2026-12-28"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "aec45431276cca537af7ad2d454f688c6caa84b79f83c11c2d259832c0ba1638",
+      "sha256": "7500659b060c172edb7bbcee5ca80ca01fe7f466b917a083a0bb1e1e6628ec09",
       "lastmod": "2026-12-28"
     },
     "deals/seaworld-passes.html": {
@@ -62,7 +62,7 @@
       "lastmod": "2026-12-28"
     },
     "deals/disneyland-southern-california-resident-tickets.html": {
-      "sha256": "f4c77a46fe8063cd35a5db9152b5d025b10d2a4a2ed46f6fabc1a4b45d85cf32",
+      "sha256": "c00822df902684098bb09a948153e4714278c7deaed58d35a95b0141bf21f446",
       "lastmod": "2026-12-28"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
