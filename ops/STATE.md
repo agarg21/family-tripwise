@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=8
-run: none
+run: {id: 2026-12-28T11:04Z, started_at: 2026-12-28T11:04Z}
 last_public_release: ee296515 12-28 G16 Boston ski prices re-read Dec 27-28 + Dec 28 rain pause (Wachusett, Pats Peak); before: 7a0ab723 (SD Christmas zoo hours)
 active: none
 
