@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=15
-run: {id: 2026-12-28T18:04Z, started_at: 2026-12-28T18:04Z}
-last_public_release: bd921d21 12-28 G16 DC Noon Year's Eve Bash ≈ $54 for 4 (Secret DC Dec 28 + museum prices); before: 91455bf5 (Disneyland re-read)
+today: 2026-12-28 transactions=16
+run: none
+last_public_release: 4b1a32ba 12-28 G16 Orlando NYE: Caribe Royale "Cheers to Noon" tip (official hours, WFTV details); before: bd921d21 (DC Noon Year's Eve)
 active: none
 
 ## Holds (what, unblock)
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 18Z run (Dec 28 ET): G16 Orlando NYE table, live 4b1a32ba: "Also at noon" tip for Caribe Royale Cheers to Noon (11-2, official page Dec 28; DJ/crafts per WFTV; no price posted). SeaWorld SA NYE page re-read Dec 28: unchanged (9:15 p.m., VIP $109.99/$49.99). Flags t-8d97364700, t-982639f1fc cleared; resort-status.yml dispatched 18:30Z (no Dec 28 read). NEXT: flags Brightline NYE, Rosca de Reyes, Kerrville, NYC snow; LV stay page "fails QA within 7 days" (Tahiti pool Jan 1); Dec 29 HOLDS; D72 build.
 - 12-28 17Z run (Dec 28 ET): G16 DC New Year's Eve table, live bd921d21: Building Museum Noon Year's Eve Bash now ≈ $54 for 4 (2 x $15 + 2 x $12 with skating, Secret DC Dec 28; museum posts the same prices), storytime 11; was "≈ $20 to $60". Trend flags t-402746b1c0 done, t-23b81b3e36 (teen social rules) and t-947fc74e91 (comedy) dropped on title. NEXT: trend flags Orlando NYE, SeaWorld SA early fireworks, Kerrville festival; Dec 29 HOLDS; D72 build.
-- 12-28 16Z run (Dec 28 ET): Muse 12-28 answered (reviews/responses/2026-12-28-response.md; no site change needed; QUEUE/HOLDS trimmed to ~85%; O55 found closed, STATE fixed; A8 last-call notification sent). Disneyland resident ticket re-read Dec 27, unchanged (live 91455bf5); weekly re-reads while it is the sole open deal. NEXT: Dec 29 HOLDS (G05 sweep for Dec 30 posts, BGW/Tampa offers, Orlando lanterns); D72 build.
