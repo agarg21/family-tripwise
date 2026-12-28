@@ -38,6 +38,6 @@ When a site's published price or date disagrees with our own dated read of the o
 - Report the median change per city, and how many rose and fell. Fewer than 10 usable pairs in a city: no headline for that city.
 - Limits: listed prices on one day, not booking quotes; taxes and fees unknown; Feb 12-14 is also Valentine's weekend, so the change can't be credited to school break alone.
 
-## Pitch hold (owner session, 2026-12-28)
+## No pitches for the deal reality check (owner session, 2026-12-28)
 
-Do not draft or send pitches for the deal reality check yet: its headline and possibly its URL are about to change. The hold ends when the owner session removes this section or emails Rhea the final link.
+Do not draft or send pitches for /deals/holiday-family-travel-deals-checked.html. It is a record of checked offers, not a finding, and one claim on it is being corrected. The first finding to pitch will be named here with its final link.
