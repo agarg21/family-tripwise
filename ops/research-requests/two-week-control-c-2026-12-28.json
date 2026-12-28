@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift control weekends (owner D78), added after the first read: is Feb 26-28 itself unusual in Boston and Orlando?",
+ "hotel_searches": [
+  {
+   "label": "bos-09-jan29",
+   "keyword": "Boston Marriott Long Wharf",
+   "location_coordinate": "42.3600,-71.0500",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Long Wharf"
+  },
+  {
+   "label": "bos-09-mar05",
+   "keyword": "Boston Marriott Long Wharf",
+   "location_coordinate": "42.3600,-71.0500",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Long Wharf"
+  },
+  {
+   "label": "bos-10-jan29",
+   "keyword": "Hyatt Regency Boston Harbor",
+   "location_coordinate": "42.3610,-71.0230",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Regency Boston Harbor"
+  },
+  {
+   "label": "bos-10-mar05",
+   "keyword": "Hyatt Regency Boston Harbor",
+   "location_coordinate": "42.3610,-71.0230",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Regency Boston Harbor"
+  },
+  {
+   "label": "bos-11-jan29",
+   "keyword": "Omni Boston Hotel at the Seaport",
+   "location_coordinate": "42.3460,-71.0400",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Omni"
+  },
+  {
+   "label": "bos-11-mar05",
+   "keyword": "Omni Boston Hotel at the Seaport",
+   "location_coordinate": "42.3460,-71.0400",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Omni"
+  },
+  {
+   "label": "bos-13-jan29",
+   "keyword": "The Langham Boston",
+   "location_coordinate": "42.3563,-71.0553",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Langham"
+  },
+  {
+   "label": "bos-13-mar05",
+   "keyword": "The Langham Boston",
+   "location_coordinate": "42.3563,-71.0553",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Langham"
+  }
+ ]
+}

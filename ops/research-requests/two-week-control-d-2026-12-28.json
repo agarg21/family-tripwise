@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift control weekends (owner D78), added after the first read: is Feb 26-28 itself unusual in Boston and Orlando?",
+ "hotel_searches": [
+  {
+   "label": "orl-01-jan29",
+   "keyword": "Universal's Cabana Bay Beach Resort",
+   "location_coordinate": "28.4608,-81.4706",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Cabana Bay"
+  },
+  {
+   "label": "orl-01-mar05",
+   "keyword": "Universal's Cabana Bay Beach Resort",
+   "location_coordinate": "28.4608,-81.4706",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Cabana Bay"
+  },
+  {
+   "label": "orl-02-jan29",
+   "keyword": "Disney's Art of Animation Resort",
+   "location_coordinate": "28.3525,-81.5470",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Art of Animation"
+  },
+  {
+   "label": "orl-02-mar05",
+   "keyword": "Disney's Art of Animation Resort",
+   "location_coordinate": "28.3525,-81.5470",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Art of Animation"
+  },
+  {
+   "label": "orl-03-jan29",
+   "keyword": "Holiday Inn Resort Orlando Suites Waterpark",
+   "location_coordinate": "28.3530,-81.4950",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Holiday Inn"
+  },
+  {
+   "label": "orl-03-mar05",
+   "keyword": "Holiday Inn Resort Orlando Suites Waterpark",
+   "location_coordinate": "28.3530,-81.4950",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Holiday Inn"
+  },
+  {
+   "label": "orl-04-jan29",
+   "keyword": "Universal Endless Summer Resort Dockside Inn and Suites",
+   "location_coordinate": "28.4631,-81.4655",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Dockside"
+  },
+  {
+   "label": "orl-04-mar05",
+   "keyword": "Universal Endless Summer Resort Dockside Inn and Suites",
+   "location_coordinate": "28.4631,-81.4655",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Dockside"
+  }
+ ]
+}
