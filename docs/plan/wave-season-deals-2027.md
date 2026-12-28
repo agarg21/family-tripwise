@@ -44,6 +44,10 @@ Rules for B:
 - No "without" figure → no saving claimed, no deal post (D21/D22). It may still ship as a labelled cost example ("a 4-day Bahamas cruise in February break ≈ $800 for 4, before tips and flights") on the February-break or cruise page.
 - Report after the first released example or 3 failed tries: did the page open, was a "without" price found, is it worth extending to Norwegian and Margaritaville at Sea.
 
+## Past deals list on /deals/ (owner D80, 2026-12-28)
+
+Ended deal pages keep their URL and "Ended" label but /deals/ does not link to them. Add a collapsed "Past deals we checked" list at the bottom of /deals/, above "How we check": one row per ended check from deal-checks.json (company, offer, dates it ran, what it saved a family of 4 or "couldn't be priced"), newest first, each linking to its page, grouped by year once there are two. Generated from `expires_on`, so a deal moves there by itself. Do not change canonicals, the sitemap (D46) or indexability, and never word an ended offer as if it were still open. One transaction, normal QA and three reviews.
+
 ## Success bar (review Jan 11 with the sprint)
 
 - At least 7 new verified deal checks by Jan 10, at least 4 of them real deals (≥5% for a family of 4).
