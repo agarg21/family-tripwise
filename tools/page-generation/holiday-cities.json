@@ -6525,6 +6525,11 @@
             "text": "Magic Kingdom on Wed Dec 30, 6:30 p.m. Same show as Dec 31, whose one-day tickets sold out (news, Dec 3). ≈ $846 for 4 before tax, all per news sites. Check that Dec 30 is still on sale."
           },
           {
+            "label": "Also at noon",
+            "text": "Caribe Royale resort's Cheers to Noon, 11 a.m. to 2 p.m.: a DJ, crafts and a noon countdown, per WFTV (Dec 28). The resort posts no price or rule for non-guests, so call first.",
+            "until": "2026-12-31"
+          },
+          {
             "label": "Also free",
             "text": "a family DJ party at the Frontyard Holiday Festival downtown, 6 to 10 p.m. per Visit Orlando's guide or 5 to 9 p.m. per Gotta Go Orlando. Check the hours first."
           },
@@ -6538,7 +6543,7 @@
           }
         ],
         "read": "2026-12-16",
-        "sources_note": "Disney and Universal times and prices Dec 19; Old Town Dec 25",
+        "sources_note": "Disney and Universal times and prices Dec 19; Old Town Dec 25; Caribe Royale Dec 28",
         "sources": [
           {
             "label": "Sunset Walk",
@@ -6619,6 +6624,14 @@
           {
             "label": "Disney fireworks page (names both parks, no times; read Dec 19)",
             "url": "https://disneyworld.disney.go.com/entertainment/fireworks/"
+          },
+          {
+            "label": "Caribe Royale holiday events (Cheers to Noon, read Dec 28)",
+            "url": "https://www.cariberoyale.com/holiday-events-orlando"
+          },
+          {
+            "label": "WFTV, Dec 28 (Caribe Royale party details)",
+            "url": "https://www.wftv.com/news/local/four-orlando-destinations-offer-family-late-night-new-years-eve-events/UTLAWE2LWRA55ANPH27BHGGVBU/"
           }
         ]
       },

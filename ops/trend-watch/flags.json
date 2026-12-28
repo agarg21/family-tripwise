@@ -2,41 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-8d97364700",
-      "city": "Orlando",
-      "title": "Four Orlando destinations offer family and late-night New Year's Eve events",
-      "links": [
-        {
-          "outlet": "WFTV 9 (local news)",
-          "url": "https://www.wftv.com/news/local/four-orlando-destinations-offer-family-late-night-new-years-eve-events/UTLAWE2LWRA55ANPH27BHGGVBU/",
-          "published": "2026-12-28T15:55Z"
-        }
-      ],
-      "first_seen": "2026-12-28T16:05Z",
-      "signals": {
-        "fit": [
-          "city:Orlando",
-          "family:family",
-          "topic:new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve"
-        ]
-      },
-      "matched_terms": [
-        "family",
-        "new year's eve",
-        "new"
-      ],
-      "score": 9,
-      "priority": "normal"
-    },
-    {
       "id": "t-6a778a5744",
       "city": "San Antonio",
       "title": "Hear ye, hear ye! Kerrville Renaissance Festival returns for three weekends of family fun",
@@ -73,41 +38,6 @@
         "opens"
       ],
       "score": 10,
-      "priority": "normal"
-    },
-    {
-      "id": "t-982639f1fc",
-      "city": "San Antonio",
-      "title": "Fireworks before bedtime: SeaWorld San Antonio plans early New Year's Eve celebration",
-      "links": [
-        {
-          "outlet": "KENS 5 (local news)",
-          "url": "https://www.kens5.com/article/news/local/fireworks-before-bedtime-seaworld-san-antonio-plans-early-new-years-eve-celebration-december-countdown-lakeside-buffet-holiday-tickets/273-df15e959-a25a-4d41-bb19-77ebf5448181",
-          "published": "2026-12-28T15:28Z"
-        }
-      ],
-      "first_seen": "2026-12-28T16:05Z",
-      "signals": {
-        "fit": [
-          "city:San Antonio",
-          "topic:fireworks,seaworld,new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new year's eve"
-        ]
-      },
-      "matched_terms": [
-        "fireworks",
-        "seaworld",
-        "new year's eve",
-        "new"
-      ],
-      "score": 7,
       "priority": "normal"
     },
     {
