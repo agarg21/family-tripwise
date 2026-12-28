@@ -11,6 +11,7 @@ Why: Search Console shows Google search clicks only. Direct, AI-assistant, socia
 - Viewer access for the read-only service account family-tripwise-gsc-reader (same one as the Search Console snapshot; no notification email).
 - Custom definitions: dimensions `section`, `page_type` (event scope); metric `seconds` (standard).
 - Not set: Google Ads links, Google signals, BigQuery, Microsoft Clarity or any session recording.
+- Search Console link (2026-12-27, owner "go for it"): familytripwise.com Domain property linked to stream 16621648339; conditionsnow.com linked the same day. GA now has Search Console query and landing-page reports joined to engagement.
 - Data retention (checked 2026-12-25): event data 2 months, user data 14 months (GA defaults; reports use aggregated data and are not limited by this).
 
 ## Operator build (QUEUE G21), in this order
