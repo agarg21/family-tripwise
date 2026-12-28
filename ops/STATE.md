@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=3
-run: {id: 2026-12-28T07:04:24Z, started_at: 2026-12-28T07:04:24Z}
-last_public_release: 6d2039e0 12-28 G16 NYC tubing holiday-week statuses (re-read Dec 27-28); before: ba57f1b3 (LV rooms "family suites")
+today: 2026-12-28 transactions=4
+run: none
+last_public_release: da4fec47 12-28 G16 Chicago + DC ski holiday-week statuses (OnTheSnow Dec 28); before: 6d2039e0 (NYC tubing)
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 07Z run (Dec 28 ET): da4fec47 G16 Chicago + DC ski statuses re-read Dec 28 (Grand Geneva, Massanutten open again; Wisp, Wintergreen open; leads to Jan 3; persona 3.67, design 4.0, integrity PASS_WITH_P3). Rehearsal +4/+6 clean. NEXT: trend flag t-09f25b2b87 (normal); G05 sweep after 06:00 ET (Dec 29 posts); D72 build.
 - 12-28 06Z run (Dec 28 ET): 6d2039e0 G16 NYC tubing page holiday-week statuses re-read Dec 27-28 (Mount Peter closed Dec 28-29, most Dec 30-31 sessions sold out; Shawnee closed to Dec 30; Blue NYE party; persona 3.92, design 4.0, integrity PASS_WITH_P3 c2). NYC ski Big SNOW status update held (4 tests pin Dec 26; HOLDS line). NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D72 deal reality check build.
-- 12-28 05Z run (Dec 28 ET): ba57f1b3 picks 12-28 row 1, LV rooms page says "family suites" (persona 3.75, design 4.0, integrity PASS_WITH_P3 c2 after meta length fix). D77 Dec 28: LEGOLAND FL 2nd-day-free and Carnival 3rd/4th-free read, unpriced: no card (docs/research/deal-checks-2026-12-28-d77-legoland-carnival.md). Six Flags Gold-at-Silver rollover verified live (ended; BF page shows Disneyland). G16 NYE holds re-checked, no change. NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D77 still wants a priced deal (try Atlantis/RC hubs from Jan 2).
