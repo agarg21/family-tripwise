@@ -32,7 +32,7 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Child lift tickets are ages 5 to 12; the page we read lists no ticket for kids under 5, so check its ticket page.",
+      "text": "Child lift tickets are ages 5 to 12. Under 5: no ticket listed on the page we read; ask the resort.",
       "quote": "Child (Ages 5 - 12)",
       "url": "https://www.bmbw.com/",
       "observed_on": "2026-12-26"
