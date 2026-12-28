@@ -1,4 +1,4 @@
-# Parent interview sign-up box (owner D72, 2026-12-27)
+# Parent interview sign-up box (owner D75, 2026-12-27; first numbered D72, renumbered because D72 is the deal reality check)
 
 Goal: talk to 5 parents who are choosing, or just chose, a family hotel. The site's own hotel pages reach them while they decide. Owner: "On our website, we should put a small hook - 15 minute chat, $10 thank-you thing - let it accept few entries ... we can put this on 5 cities? Lets do it."
 

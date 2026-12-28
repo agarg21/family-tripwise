@@ -1,6 +1,6 @@
 # QUEUE (work top to bottom; at most 15 items; finished items move to ops/runs as one line)
 Format: status · size (S ≤1 run, M 1–2, L 2–3) · owner · gate.
-G16 first (owner 11-24: holidays first), then R1, then G items; Q items only for live-site defects. Research: docs/research/growth-*-2026-10-28.md.
+NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 2) G25 interview box (owner wants it this week); 3) R3 builds in order: deal reality check (D72), Black Friday passes (D73), then /findings/ hub (D74); 4) G23 rows past watch-from (row 1 from Jan 2); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects. Research: docs/research/growth-*-2026-10-28.md.
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
@@ -14,14 +14,14 @@ docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one 
 open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
 Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
 
-## G25 Parent interview box on 10 hotel pages (owner D72, 12-27)
-open · S · owner: D72 Approved · gate: privacy page line first (same release is fine)
+## G25 Parent interview box on 10 hotel pages (owner D75, 12-27)
+open · S · owner: D75 Approved · gate: privacy page line first (same release is fine)
 Spec docs/plan/parent-interviews-2026-12.md: box after the first hotel list on <city>-family-hotels and <city>-family-hotel-rooms for NYC, Orlando, LV, DC, Chicago; form link with prefilled city + utm; GA click event; drops after 2027-01-31 or when the form says closed. Owner wants it live this week (families are booking Feb/spring break now). Normal QA, persona (guide bar) and design reviews.
 
 ## R2 School breaks (D56): moved into G23 (seasonal-calendar-2027.md), 12-27.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1: build docs/plan/deal-reality-check-2027-01.md now (owner D72), before G23. Then docs/plan/black-friday-pass-prices-2027-01.md (owner D73). When both are live: /findings/ hub, docs/plan/findings-section-2027-01.md (owner D74); its bar and curiosity check apply to all three pages.
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1: build docs/plan/deal-reality-check-2027-01.md (owner D72). Then docs/plan/black-friday-pass-prices-2027-01.md (owner D73). When both are live: /findings/ hub, docs/plan/findings-section-2027-01.md (owner D74); its bar and curiosity check apply to all three pages.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
