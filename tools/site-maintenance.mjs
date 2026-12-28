@@ -33,6 +33,7 @@ import { holidayCityUrls } from "./page-generation/holiday-city-page.mjs";
 import { skiUrls } from "./page-generation/ski-page.mjs";
 import { resortUrls } from "./page-generation/resort-conditions-page.mjs";
 import { holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page.mjs";
+import { dealRealityUrl } from "./page-generation/deal-reality-check-page.mjs";
 import { roomSetupsUrls } from "./page-generation/room-setups-page.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
@@ -96,6 +97,8 @@ export async function maintenanceReport({ root = ROOT, today = easternDate() } =
   // /deals/ checks carry observed_on and expires_on; ended checks leave the hub daily (tools/this-week.mjs).
   // Ended checks leave the sitemap (OWNER D46 #5): the group is the deal URLs the sitemap lists.
   groups["deal-checks-daily-expiry"] = allDealUrls().filter(url => urls.includes(url));
+  // R3 L1 (D72): the holiday deals finding is built from the same checks; each row's open/ended status follows its end date daily.
+  groups["deal-checks-daily-expiry"].push(dealRealityUrl);
   // Theme park Christmas events: each park carries observed dates; ended parks drop and old prices show "check live" daily (tools/this-week.mjs).
   groups["holiday-parks-daily-expiry"] = [holidayParksUrl, ...holidayCityUrls(), ...skiUrls(), ...resortUrls()];
   // R1 step 6: holiday hotel study; each weekend leaves 7 days before it starts (tools/this-week.mjs re-renders daily).

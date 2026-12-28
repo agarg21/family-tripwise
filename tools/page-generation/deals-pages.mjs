@@ -771,7 +771,8 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <div class="home-chips">${PASS_BRANDS.map((b) => `<a class="home-chip" href="./${e(b.slug)}.html">${e(b.name)}</a>`).join("")}</div>
 ${today <= CHRISTMAS_UNTIL ? `        <h3 class="hub-links-title">Christmas with kids</h3>
         <div class="home-chips">${holidayGuides.map(([path, label]) => `<a class="home-chip" href="../${path}">${e(label)}</a>`).join("")}<a class="home-chip" href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices</a></div>
-` : ""}        <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
+` : ""}        <p class="fresh-guide-link">What we found this holiday season: <a href="./holiday-family-travel-deals-checked.html">which holiday deals saved a family of 4</a>.</p>
+        <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
       </section>${others}
 ${trustPanel}
     </main>`;
@@ -1398,6 +1399,7 @@ ${waitRisk ? `          <li><strong>Waiting can cost you.</strong> ${e(waitRisk)
           <li><strong>Add what the headline leaves out:</strong> taxes, resort fees, parking and required tips.</li>
           <li><strong>Read the book-by and travel dates,</strong> including blackout dates around school holidays.</li>
         </ol>
+        <p>We did this for every holiday offer we checked this season: <a href="./holiday-family-travel-deals-checked.html">which holiday deals saved a family of 4</a>.</p>
       </section>
 ${unpricedCount ? `      <section class="container page-section" aria-labelledby="bf-unpriced-title">
         <h2 id="bf-unpriced-title">Big sales we can't price yet (${unpricedCount})</h2>

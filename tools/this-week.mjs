@@ -12,6 +12,7 @@ import { writeHolidayCityPages } from "./page-generation/holiday-city-page.mjs";
 import { writeSkiPages } from "./page-generation/ski-page.mjs";
 import { writeResortPages } from "./page-generation/resort-conditions-page.mjs";
 import { writeHolidayHotelStudyPage } from "./page-generation/holiday-hotel-study-page.mjs";
+import { writeDealRealityPage } from "./page-generation/deal-reality-check-page.mjs";
 import { writeCancunResortPage } from "./page-generation/cancun-resort-page.mjs";
 import { writePuertoVallartaFamilyResortsPage } from "./page-generation/puerto-vallarta-family-resorts-page.mjs";
 import { writeBostonFamilyHotelsPage } from "./page-generation/boston-family-hotels-page.mjs";
@@ -56,6 +57,12 @@ writeSkiPages((path, contents) => {
 }, today);
 // G19: resort conditions pages: opening-day line, next tubing dates and childcare prices change by date.
 writeResortPages((path, contents) => {
+  const full = join(siteDir, path);
+  mkdirSync(dirname(full), { recursive: true });
+  writeFileSync(full, contents);
+}, today);
+// R3 L1 (D72): holiday deals checked; a check's open/ended status follows its own end date.
+writeDealRealityPage((path, contents) => {
   const full = join(siteDir, path);
   mkdirSync(dirname(full), { recursive: true });
   writeFileSync(full, contents);
