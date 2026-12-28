@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=17
-run: {id: 2026-12-28T02:04:04Z, started_at: 2026-12-28T02:04:04Z}
-last_public_release: c711bc17 12-27 G19 kids' ticket ages on Bear Creek, Boston Mills Brandywine, Jack Frost; before: 9cb317fc
+today: 2026-12-27 transactions=18
+run: none
+last_public_release: 04c6dfa0 12-27 G25 parent interview box on 10 hotel pages + privacy section; before: c711bc17
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 02Z run (Dec 27 ET) G25 interview box live 04c6dfa0: 10 hotel/rooms pages (NYC, Orlando, LV, DC, Chicago) + privacy 'Parent interviews' section; drops after Jan 31 or when deploy's form check (tools/interview-form-check.mjs) reads closed. Reviews: integrity PASS_WITH_P3 c2, persona 3.67 (guide bar), design 4.14 c2. NEXT: G16 (NOW 1), D77 deals.
 - 12-28 01Z run (Dec 27 ET) Muse 12-27 answered (reviews/responses/2026-12-27-response.md), no site change: QUEUE 94.5%->86.4% and STATE resort-facts line moved to ops/runs; asks line names A8 (Dec 30). Terry Peak re-indexed (churn). NEXT: Dec 28 G05 sweep after 06:00 ET; Dec 28 HOLDS deletions; Six Flags->Disneyland rollover check.
-- 12-28 00Z run (Dec 27 ET) G19 kids' ticket ages batch 2, live c711bc17: Bear Creek (youth 6-18), Boston Mills Brandywine and Jack Frost (child 5-12, 'Under 5: no ticket listed ...; ask the resort'); kid band had been hidden by numbersBacked. Reviews: integrity PASS_WITH_P3, persona 3.92 -> 4.00, design 4.0. Attitash held (its fix creates a new page).

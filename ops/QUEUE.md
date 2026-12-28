@@ -1,6 +1,6 @@
 # QUEUE (work top to bottom; at most 15 items; finished items move to ops/runs as one line)
 Format: status · size (S ≤1 run, M 1–2, L 2–3) · owner · gate.
-NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 1b) deals (D77, docs/plan/wave-season-deals-2027.md): first the watch-list refresh, then each day one new verified deal check (G09/G11 rules) before the items below; 2) G25 interview box (owner wants it this week); 3) R3 builds in order: deal reality check (D72), Black Friday passes (D73), then /findings/ hub (D74); 4) G23 rows past watch-from (row 1 from Jan 2); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects. Research: docs/research/growth-*-2026-10-28.md.
+NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 1b) deals (D77, docs/plan/wave-season-deals-2027.md): first the watch-list refresh, then each day one new verified deal check (G09/G11 rules) before the items below; 2) G25 interview box: live 12-27 (04c6dfa0); 3) R3 builds in order: deal reality check (D72), Black Friday passes (D73), then /findings/ hub (D74); 4) G23 rows past watch-from (row 1 from Jan 2); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects. Research: docs/research/growth-*-2026-10-28.md.
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
@@ -13,10 +13,6 @@ docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one 
 ## G24 AI-assistant visibility on-page (owner D71)
 open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
 Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
-
-## G25 Parent interview box on 10 hotel pages (owner D75, 12-27)
-open · S · owner: D75 Approved · gate: privacy page line first (same release is fine)
-Spec docs/plan/parent-interviews-2026-12.md: box after the first hotel list on <city>-family-hotels and <city>-family-hotel-rooms for NYC, Orlando, LV, DC, Chicago; form link with prefilled city + utm; GA click event; drops after 2027-01-31 or when the form says closed. Owner wants it live this week (families are booking Feb/spring break now). Normal QA, persona (guide bar) and design reviews.
 
 ## R2 School breaks (D56): moved into G23 (seasonal-calendar-2027.md), 12-27.
 
