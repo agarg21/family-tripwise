@@ -1,9 +1,13 @@
+import { withInterviewBox } from "./interview-box.mjs";
 import { readFileSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
 import { sanDiegoCurrentFeeNote, sanDiegoCurrentRoomNote } from "./san-diego-hotel-evidence.mjs";
 import { googleHotelSample, googleOneNight, liveSample, dropDate, readReceipt, dollars, kidsText, stayRange, shortRangeCompact, shortSeen, seenText, stayEstimate } from "./google-hotel-samples.mjs";
 import { weekendPrice, weekendLive } from "./weekend-hotel-samples.mjs";
 import { easternDate } from "./sitemap.mjs";
+
+// Parent interview box (owner D75): pageShell returns HTML; test shells return an object with the HTML in .body.
+const withBox = (path, page, today) => typeof page === "string" ? withInterviewBox(path, page, today) : { ...page, body: withInterviewBox(path, page.body, today) };
 
 export function createFamilyHotelPages({ esc, pageShell }) {
   const money = (value) => `$${value.toLocaleString("en-US")}`;
@@ -3134,14 +3138,14 @@ ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(h
     }),
     sanDiegoFamilyHotelPage,
     sanDiegoHotelComparisonCsv,
-    lasVegasFamilyHotelPage,
+    lasVegasFamilyHotelPage: (today) => withBox("where-to-stay/las-vegas-family-hotels.html", lasVegasFamilyHotelPage(today), today),
     lasVegasFact: lvFact,
     lasVegasBasics,
     sanAntonioBasics,
     lasVegasHotelComparisonCsv,
-    chicagoFamilyHotelPage,
+    chicagoFamilyHotelPage: (today) => withBox("where-to-stay/chicago-family-hotels.html", chicagoFamilyHotelPage(today), today),
     chicagoHotelComparisonCsv,
-    newYorkCityFamilyHotelPage,
+    newYorkCityFamilyHotelPage: (today) => withBox("where-to-stay/new-york-city-family-hotels.html", newYorkCityFamilyHotelPage(today), today),
     newYorkCityHotelComparisonCsv,
     sanAntonioFamilyHotelPage,
     sanAntonioStayAreaHotels,

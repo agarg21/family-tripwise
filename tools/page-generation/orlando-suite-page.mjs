@@ -1,3 +1,4 @@
+import { withInterviewBox } from "./interview-box.mjs";
 import { readFileSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
 import { checkedOn, pageUpdatedOn, sources, suites } from "./orlando-suite-data.mjs";
@@ -162,7 +163,7 @@ const waterPolicy = suite => {
   return `\n            <div data-water-policy="${e(suite.id)}"><dt>Ride heights &amp; session cost</dt><dd><ul>${policy.rides.map(ride => `<li>${e(ride.name)}: published minimum ${ride.minimumInches} inches.</li>`).join("")}</ul><p>${e(policy.costConflict)} ${cite(suite.waterSource, "IHG fee inclusions")} ${cite(policy.source, "Waterpark FAQ")}</p><p>${e(policy.limitation)} Policy observed ${e(policy.checkedOn)}; check current terms before booking.</p></dd></div>`;
 };
 export function orlandoSuitePage(today = orlandoToday()) {
-  return addHolidayLink(orlandoSuitePageBody(today), orlandoPath);
+  return withInterviewBox(orlandoPath, addHolidayLink(orlandoSuitePageBody(today), orlandoPath), today);
 }
 
 function orlandoSuitePageBody(today) {

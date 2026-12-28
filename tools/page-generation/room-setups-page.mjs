@@ -7,6 +7,7 @@
 // city's stated weekend (`weekend`; receipts in `page.price_receipts`). Google does not say which room it
 // priced, so the price is the cheapest room Google showed for 4, not necessarily the family room on the card. Prices drop
 // 7 days before the first night (tools/this-week.mjs re-renders the page daily).
+import { withInterviewBox } from "./interview-box.mjs";
 import { readFileSync, existsSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
@@ -177,6 +178,10 @@ const readRange = (data) => {
   return first && first < data.read_on ? first : null;
 };
 export function roomSetupsPage(data, today = process.env.FT_BUILD_DATE || easternDate()) {
+  return withInterviewBox(data.path, roomSetupsPageBody(data, today), today);
+}
+
+function roomSetupsPageBody(data, today) {
   validateRoomSetups(data);
   const early = readRange(data), booking = data.hotels.some((h) => sourcesOf(h).some((s) => s?.kind === "booking"));
   const where = booking ? "on each hotel's page or a named booking site" : "on each hotel's own page";

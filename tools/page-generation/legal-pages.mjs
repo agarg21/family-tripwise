@@ -6,9 +6,9 @@ import { siteHeader, siteFooter } from "./site-chrome.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 
-// Each page keeps its own date: privacy changed 2026-12-24 (Google Analytics, owner D69; before: 2026-11-15 snowcam feed, O53); terms 2026-10-28.
+// Each page keeps its own date: privacy changed 2026-12-27 (parent interview form, owner D75); before: 2026-12-24 (Google Analytics, owner D69; before: 2026-11-15 snowcam feed, O53); terms 2026-10-28.
 export const legalUpdatedDates = {
-  "privacy.html": ["December 26, 2026", "2026-12-26"],
+  "privacy.html": ["December 27, 2026", "2026-12-27"],
   "terms.html": ["October 28, 2026", "2026-10-28"]
 };
 export const contactEmail = "hello@familytripwise.com";
@@ -74,7 +74,7 @@ ${paragraphs.map((p) => (typeof p === "string" ? `        <p>${p}</p>` : `      
 export function privacyPage() {
   const body = [
     section("privacy-summary", "The short version", [
-      "Family Tripwise is a set of static web pages. There are no accounts, sign-ups, comments or newsletters on this site, and no ads.",
+      `Family Tripwise is a set of static web pages. There are no accounts, comments or newsletters on this site, and no ads. The only sign-up is the optional <a href="#parent-interviews">parent interview form</a> below.`,
       `We use Google Analytics to count visits and see which parts of our pages help. It sets Google Analytics cookies (not in the EU or UK); see <a href="#analytics">Analytics</a> below for what it records and how to opt out.`,
       "The planning calculators on some guides (for example, budget and room-fit forms) run entirely in your browser. What you type into them is not sent to us or saved."
     ]),
@@ -96,6 +96,10 @@ export function privacyPage() {
       "Nothing you type into our planning calculators is sent. We run no ads, do not sell or share this data, look at totals and never try to identify you. We publish daily totals only, such as visits by source and top pages.",
       `To opt out, use <a href="${gaOptOut}">Google's opt-out browser add-on</a> or block the script. Google handles the data under the <a href="${googlePrivacy}">Google Privacy Policy</a> (<a href="${gaPrivacy}">how Google Analytics protects data</a>).`
     ]),
+    section("parent-interviews", "Parent interviews (until January 2027)", [
+      { id: "interview-form", html: `A few of our hotel pages link to a Google Form where parents can offer a 15-minute video call about how they choose a hotel. It asks for your email, first name, city, trip dates, who is going, where you are with booking, and your OK to be contacted. Google hosts the form under the <a href="${googlePrivacy}">Google Privacy Policy</a>; our pages send nothing to it until you open it.` },
+      `We use your answers only to set up the call and send the $10 gift card thank-you. We never share them. We delete the responses when the research ends (by March 31, 2027), or sooner if you email ${mail}.`
+    ]),
     section("search-data", "Search performance data", [
       "We use Google Search Console to see how our pages appear in Google Search: aggregate counts of searches, impressions and clicks per page. It does not tell us who you are, and we publish only aggregated, page-level summaries in our public project repository."
     ]),
@@ -107,7 +111,7 @@ export function privacyPage() {
       "We do not collect, store or sell information about people who follow, like, comment on or message our accounts. If you interact with us on a platform, that platform's own privacy policy applies, and we may read and reply to your comment or message there."
     ]),
     section("data-deletion", "Data deletion requests", [
-      "Family Tripwise does not store personal data from its website, its social media apps or the platforms it posts to, so in most cases there is nothing of yours to delete. Google Analytics data is kept by Google; we look at totals and never try to identify you.",
+      "Family Tripwise does not store personal data from its website, its social media apps or the platforms it posts to, apart from parent interview form answers (see above), so in most cases there is nothing of yours to delete. Google Analytics data is kept by Google; we look at totals and never try to identify you.",
       `If you have emailed us, or believe we hold any information about you, email ${mail} with the subject "Data deletion request". We will delete what we hold (for example, your emails to us) and confirm by email when it is done. Comments or messages you left on a social platform can be deleted by you on that platform.`
     ]),
     section("children", "Children", [

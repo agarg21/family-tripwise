@@ -18,8 +18,8 @@
       "lastmod": "2026-11-29"
     },
     "privacy.html": {
-      "sha256": "2f629099c8ba7431277c838ec44fff769840bee764d4e82e2e9b8abde29d1cc5",
-      "lastmod": "2026-12-26"
+      "sha256": "ecedc7fbdbe075d23b8f3d112412a08eb27fa946f5c5905446e95d2462e8a717",
+      "lastmod": "2026-12-27"
     },
     "terms.html": {
       "sha256": "06359675bd82d9872c701c292c994f93147abe8f25f3b02d4c32b2a925b16f30",
@@ -490,16 +490,16 @@
       "lastmod": "2026-12-25"
     },
     "where-to-stay/orlando-family-hotels.html": {
-      "sha256": "e3d345074e4352a72a397bafa576bee8e3b2e8824d70f7feee9e3418466d6bbb",
-      "lastmod": "2026-12-25"
+      "sha256": "a65018904d498d152927dfedd902830786aea7bbaf023888cbc0709f7e849bb8",
+      "lastmod": "2026-12-27"
     },
     "things-to-do/orlando-with-kids.html": {
       "sha256": "81b1a6697b85153e91433049e1dba61ce1be33c94805f1e66ab1eca815d67bf5",
       "lastmod": "2026-12-26"
     },
     "where-to-stay/washington-dc-family-hotels.html": {
-      "sha256": "ac6697a7906a3e0e1e679c70da75bf7718a094eea074e14460a862b50739b9b2",
-      "lastmod": "2026-12-25"
+      "sha256": "82a87158fdaab11d75167b89554e6ef88c320eb514857cb7f85a5468ceace586",
+      "lastmod": "2026-12-27"
     },
     "family-itinerary/washington-dc-with-kids.html": {
       "sha256": "1866e2e1dcc08360ac39f8eeca64679d972e8f9484c4e865112a4c06c08afeca",
@@ -526,32 +526,32 @@
       "lastmod": "2026-12-25"
     },
     "where-to-stay/las-vegas-family-hotels.html": {
-      "sha256": "d2d0ec1bd60abd0eadcf181df16eed1b04d8898633eb7352fb159b768b3fe2c9",
-      "lastmod": "2026-12-25"
+      "sha256": "049a0e49cce266b4e1f4f4764a598ff062037458aa12d37bb6c74dd11839ae63",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/chicago-family-hotels.html": {
-      "sha256": "de765fdd7ae85a37ce406dbf5a928a615b0104497c1f61425d0f97675e520a91",
-      "lastmod": "2026-12-25"
+      "sha256": "8044976c18716a96e203102317ed63fdf5582344c376ace57529af14a1c00fe1",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/new-york-city-family-hotels.html": {
-      "sha256": "a540311fcb4b4b870900f12fd06e0b83230e9bde16d1982c9d2e87e8b5dcb860",
-      "lastmod": "2026-12-25"
+      "sha256": "a95e3b333739acfe3787ae8a2f232c0da229156eebb41923c02c442a614c5739",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/new-york-city-family-hotel-rooms.html": {
-      "sha256": "e8751da929d7b02966864cecf9145391ceb38d3b4517eb4f6eacda3d29ec4eb3",
-      "lastmod": "2026-12-24"
+      "sha256": "ab5909b31b9c273d4145ae0bb0d70fc324433f44fa5849aaaad98b6dd5529148",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/chicago-family-hotel-rooms.html": {
-      "sha256": "ab74212880e51e04cec24c01f96789018db8552a95d7b7742912ccb927673ddc",
-      "lastmod": "2026-12-17"
+      "sha256": "27241f0cf36b75c488f8cf9d51013683ef9a30fa6aa18be3932e818abf2a5ce2",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/orlando-family-hotel-rooms.html": {
-      "sha256": "52cbf0a87b3bcfd8dfc4c445a09b4f624f57c2fb3918485da1ae9c57ee3c0163",
-      "lastmod": "2026-12-17"
+      "sha256": "b1fa0dbc8cd790ac363a559a3a96d1e74adc75f15427c741066591fa37eaf047",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/las-vegas-family-hotel-rooms.html": {
-      "sha256": "37a84428226bf52d17c6f8193c04301d80c2dc03f15d8bd73b3b3657e4750546",
-      "lastmod": "2026-12-24"
+      "sha256": "7160ad8e9d6b43fb570a4ea64b4a91f78f952e363268a2d01e02d00b4b5b711f",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/san-diego-family-hotel-rooms.html": {
       "sha256": "429cdd3d750d89b0a44c4a2fbe5ecbed36c7cb940b8bb648195698fa6129575a",
@@ -562,8 +562,8 @@
       "lastmod": "2026-12-17"
     },
     "where-to-stay/washington-dc-family-hotel-rooms.html": {
-      "sha256": "ea31a5544f9eafc3d1fcc63c9d9a83cf21b9151928668e0b2fb5c55eeaa5b8a0",
-      "lastmod": "2026-12-17"
+      "sha256": "0c34451328b5c1a4cb218664c9ca9b9b674db4f52ded24433ab899f42ce30538",
+      "lastmod": "2026-12-27"
     },
     "where-to-stay/san-antonio-family-hotels.html": {
       "sha256": "25a9b0c867427560dbacc7daf0f4bdb9045a29bd8424b23729f02a753523b313",

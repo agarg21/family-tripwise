@@ -1,3 +1,4 @@
+import { withInterviewBox } from "./interview-box.mjs";
 import { readFileSync } from "node:fs";
 import { screenRoomPack } from "../family-room-task.mjs";
 import { labelOlderStaySamples, readableComparisonCsv, roomComparisonCsv } from "../family-room-comparison.mjs";
@@ -175,7 +176,7 @@ function priceGlance(today) {
 <p class="dc-price-basis">Family of 5 (kids 4, 8, 12), same weekend: ${fives.map(([id, w]) => `${e(dcGoogle[id].short.split(",")[0])} ${w?.both ? nightText(w) : w?.any ? `${dollars(w.average)} ${dayName(w)} night only (${dayName(w) === "Friday" ? "Saturday" : "Friday"} not priced)` : "no price shown"}`).join("; ")}.</p>`;
 }
 export function dcFamilyHotelPage(today = dcToday) {
-  return addHolidayLink(dcFamilyHotelPageBody(today), dcPath);
+  return withInterviewBox(dcPath, addHolidayLink(dcFamilyHotelPageBody(today), dcPath), today);
 }
 
 function dcFamilyHotelPageBody(today) {
