@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift control weekends (owner D78), added after the first read: is Feb 26-28 itself unusual in Boston and Orlando?",
+ "hotel_searches": [
+  {
+   "label": "orl-05-jan29",
+   "keyword": "Margaritaville Resort Orlando",
+   "location_coordinate": "28.3365,-81.5968",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Margaritaville Resort Orlando"
+  },
+  {
+   "label": "orl-05-mar05",
+   "keyword": "Margaritaville Resort Orlando",
+   "location_coordinate": "28.3365,-81.5968",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Margaritaville Resort Orlando"
+  },
+  {
+   "label": "orl-06-jan29",
+   "keyword": "Residence Inn Orlando at SeaWorld",
+   "location_coordinate": "28.4075,-81.4580",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Residence Inn"
+  },
+  {
+   "label": "orl-06-mar05",
+   "keyword": "Residence Inn Orlando at SeaWorld",
+   "location_coordinate": "28.4075,-81.4580",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Residence Inn"
+  },
+  {
+   "label": "orl-07-jan29",
+   "keyword": "Hyatt House Across from Universal Orlando Resort",
+   "location_coordinate": "28.4686,-81.4570",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt House"
+  },
+  {
+   "label": "orl-07-mar05",
+   "keyword": "Hyatt House Across from Universal Orlando Resort",
+   "location_coordinate": "28.4686,-81.4570",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt House"
+  },
+  {
+   "label": "orl-09-jan29",
+   "keyword": "Drury Plaza Hotel Orlando - Disney Springs Area",
+   "location_coordinate": "28.3830,-81.5190",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Drury Plaza"
+  },
+  {
+   "label": "orl-09-mar05",
+   "keyword": "Drury Plaza Hotel Orlando - Disney Springs Area",
+   "location_coordinate": "28.3830,-81.5190",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Drury Plaza"
+  }
+ ]
+}

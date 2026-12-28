@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift control weekends (owner D78), added after the first read: is Feb 26-28 itself unusual in Boston and Orlando?",
+ "hotel_searches": [
+  {
+   "label": "bos-05-jan29",
+   "keyword": "Homewood Suites Boston Cambridge-Arlington",
+   "location_coordinate": "42.3990,-71.1360",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Arlington"
+  },
+  {
+   "label": "bos-05-mar05",
+   "keyword": "Homewood Suites Boston Cambridge-Arlington",
+   "location_coordinate": "42.3990,-71.1360",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Arlington"
+  },
+  {
+   "label": "bos-06-jan29",
+   "keyword": "Embassy Suites Boston at Logan Airport",
+   "location_coordinate": "42.3720,-71.0320",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Embassy Suites"
+  },
+  {
+   "label": "bos-06-mar05",
+   "keyword": "Embassy Suites Boston at Logan Airport",
+   "location_coordinate": "42.3720,-71.0320",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Embassy Suites"
+  },
+  {
+   "label": "bos-07-jan29",
+   "keyword": "Seaport Hotel Boston",
+   "location_coordinate": "42.3487,-71.0420",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Seaport Hotel"
+  },
+  {
+   "label": "bos-07-mar05",
+   "keyword": "Seaport Hotel Boston",
+   "location_coordinate": "42.3487,-71.0420",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Seaport Hotel"
+  },
+  {
+   "label": "bos-08-jan29",
+   "keyword": "Mandarin Oriental Boston",
+   "location_coordinate": "42.3480,-71.0825",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Mandarin"
+  },
+  {
+   "label": "bos-08-mar05",
+   "keyword": "Mandarin Oriental Boston",
+   "location_coordinate": "42.3480,-71.0825",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Mandarin"
+  }
+ ]
+}
