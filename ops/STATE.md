@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=20
-run: {id: 2026-12-28T04:03:49Z, started_at: 2026-12-28T04:03:49Z}
-last_public_release: f1c69cf2 12-27 G19 kid ticket ages on Mad River, Northstar, Powderhorn; before: 04c6dfa0
+today: 2026-12-27 transactions=21
+run: none
+last_public_release: 695ef793 12-27 G19 Timberline duplicate Kids' tickets row removed; before: f1c69cf2 (kid ages Mad River, Northstar, Powderhorn)
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,6 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 04Z run (Dec 27 ET) 2 G19 releases: f1c69cf2 kid ticket age bands on Mad River Mountain, Northstar, Powderhorn (persona 3.83, design 4.0, integrity P3); 695ef793 generator keeps one Kids' tickets row when a hand line covers it (Timberline duplicate gone; persona 3.92, design 4.0, integrity P3). No D77 deal check on Dec 27 ET. NEXT: first run after midnight ET: Dec 28 D77 deal check first, then G05 sweep (Dec 29 posts).
 - 12-28 03Z run (Dec 27 ET) D77 watch-list refresh (ops only, 19137c1e): added Carnival, Royal Caribbean (US) cruise-deals, Atlantis /specials and LEGOLAND Florida deals hubs; Atlantis Winter Offer page kept as atlantis-winter-offer (book by Jan 22; retire after); retired 3 Great Wolf one-offs (404), Atlantis fall-into-paradise, Margaritaville BF (robots 403). Integrity FAIL c1 (P2 keep winter offer) -> PASS_WITH_P3. NEXT: first D77 deal check Dec 28 (Atlantis Winter Offer or a cruise hub flag).
-- 12-28 02Z run (Dec 27 ET) G25 interview box live 04c6dfa0: 10 hotel/rooms pages (NYC, Orlando, LV, DC, Chicago) + privacy 'Parent interviews' section; drops after Jan 31 or when deploy's form check (tools/interview-form-check.mjs) reads closed. Reviews: integrity PASS_WITH_P3 c2, persona 3.67 (guide bar), design 4.14 c2. NEXT: G16 (NOW 1), D77 deals.
+
