@@ -19,15 +19,15 @@ Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
-Left: 7 venue costs mostly JS-only; Great Wolf brand page gated (no family-of-4 price). D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
+D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page, else /deals/); B) recurring-deal pages Royal Caribbean, Norwegian, MSC, Great Wolf, ended one-offs fold in (canonical, sitemap); C) re-read July dates on the 8 #12 pages, LV first.
 
 ## G19 Resort conditions pages (D47/D48; D64 sprint 11-29: 99 pages + /ski/ hub)
 open · M · owner: D47/D48/D64 · gate: none
-Counts: code only, daily (resort-status.json); first run each ET day updates status_* for not-yet-open resorts. D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. New feed resorts get a research file, then a page. Next artifact Sat Jan 2. Leads: docs/research/resort-facts-reread-2026-12-26.md (Winter Park tubing sold-out done ffd9a9f1). Open: Jackson Hole family cost. Kid ticket ages dropped by numbersBacked: attitash (fix builds its page for the first time: own run, D59 new-page reviews); jackson-hole: its hand 'Kids' tickets' line now covers ticket ages (dedupe 695ef793), so its Dec 26 fact stays out; powder-mountain has season-pass bands only. Bear Creek kids_ski_free (5 and under free) not shown: quote lacks '5' and kidTile returns the price tile first. Ski P3s (hub, Stevens Pass hours, tiles): ops/runs (12-25 05Z, 12-28 01Z).
+Counts: code only, daily (resort-status.json); first run each ET day updates status_* for not-yet-open resorts. D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. New feed resorts get a research file, then a page. Next artifact Sat Jan 2. Leads, open facts (Jackson Hole, attitash, powder-mountain, Bear Creek) and ski P3s: ops/runs (12-25 05Z, 12-28 01Z, 12-28 16Z).
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
-Model: tools/page-generation/room-setups-page.mjs (a city = a new <city>-room-setups.json with a `page` block in ROOM_SETUP_FILES). Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago, Orlando, LV, SD, Boston (next price pull: fix `match` for "... by Marriott" titles; Tudor Wharf rooms from Dec 19), DC 42cc2fb6. Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
+Model: tools/page-generation/room-setups-page.mjs (a city = a new <city>-room-setups.json with a `page` block in ROOM_SETUP_FILES). Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago, Orlando, LV, SD, Boston (next-pull notes: ops/runs 12-28 16Z), DC 42cc2fb6. Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
@@ -43,7 +43,7 @@ Step 3 left: per-city photo sets (D17) so heroes are relevant, never repeated (h
 
 ## D23 Design system restyle (owner 2026-10-30, D23 Approved)
 open · L · owner: D23 Approved (batches, all pages) · gate: all 3 reviews per batch (docs/plan/design-review.md)
-PV table withheld until a suite has an observed family price (persona 2.9; legalese); then add dc-ds. P3s: one free outdoor stop and a small photo per day; 'book first' list on DC; holiday box pushes Day 1 down on phones (gone Jan 4); long Zoo hours.
+PV table withheld until a suite has an observed family price (persona 2.9); then add dc-ds. P3s: ops/runs (12-28 16Z).
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
