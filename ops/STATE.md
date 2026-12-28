@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=10
-run: {id: 2026-12-28T12:04:01Z, started_at: 2026-12-28T12:04:01Z}
+run: none
 last_public_release: 40cde620 12-28 G16 NYC ski holiday-week statuses (Camelback open again); before: 81a53839 (G05 Dec 29 sweep)
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 12Z run (Dec 28 ET): G09w Great Wolf 'Goodbye 2026 Sale' + NCL terms flags checked, no public change (stored copies predate the sale; NCL read Dec 24); 40cde620 G16 NYC ski holiday-week statuses re-read Dec 28 (Camelback open again, Mount Peter/Mountain Creek about Dec 31; lead 'Holiday week to Jan 1 ... Thunder Ridge (not open yet)' $283) (integrity PASS_WITH_P3; persona 3.58 -> 3.67; design 4.0). 2 SA trend flags dropped. NEXT: D72 build; G05 sweep Dec 29 after 06:00 ET.
 - 12-28 11Z run (Dec 28 ET): 81a53839 G05 sweep for Dec 29 posts: new free Brooklyn Children's Museum Noon Year's Eve (Dec 31, countdown 11:55 a.m.; normally $15 each) on /this-week/, Hudson Yards re-read (carousel ends Dec 30), Dec 29 queue + 3 cards; NYC NYE fireworks trend flag dropped (midnight, not a small-kid job) (integrity FAIL c1-c2 -> PASS_WITH_P3 c3; persona 4.0 -> 4.1; design 4.4). NEXT: SA trend flag t-91630ba2db (likely drop); D72 build; G05 Dec 29.
-- 12-28 10Z run (Dec 28 ET): ee296515 G16 Boston ski page prices re-read (Pats Peak/Ski NH Dec 28, Blue Hills/Wachusett Dec 27; figures unchanged; Nashoba ticket page lists no prices, kept Dec 14); Dec 28-only notes: Wachusett and Pats Peak paused skiing for rain; lead label "Holiday prices to Jan 1" (integrity FAIL c1 P2 Nashoba shop note -> PASS_WITH_P3; persona 3.92; design 4.0). NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D72 build.
