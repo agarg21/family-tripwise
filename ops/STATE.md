@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-27 transactions=16
-run: none
+run: {id: 2026-12-28T00:04:14Z, started_at: 2026-12-28T00:04:14Z}
 last_public_release: 9cb317fc 12-27 G19 kids' lift ticket ages on Mount Snow, Wilmot, Keystone (adult-only line fixed); before: 64f2ea91
 active: none
 
