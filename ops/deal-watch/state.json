@@ -186,12 +186,13 @@
       "source_sig": "77e2e1036f4cfd00",
       "status": "ok",
       "headline": "Terms & Conditions",
-      "signal_hash": "a0118315d6d69e4d882f089b3a8e802a",
-      "set_hash": "8ba4cf6e1af9da6c13ceff680d2229ec",
+      "signal_hash": "86429a24e1531ad4555d044f4f94f2c0",
+      "set_hash": "1b2c3cc1412c7adaa24f1ff6e178fa5f",
       "signal": [
         "Free at Sea",
         "Free at Sea Plus",
         "50% Off All Cruises",
+        "Up to $500 Discount per Stateroom for Select Sailings (balcony & above)",
         "Buy Airfare for First Guest, Second Guest Flies Free",
         "Two Extra Latitudes Point Per Night",
         "CruiseNext Credit",
@@ -205,9 +206,9 @@
         "Guest cannot substitute or customize this offer. All guests in stateroom must choose same offer.",
         "Offer is for new individual FIT reservations."
       ],
-      "line_hashes": "120ff0bc ea73afdb 09dffffc 669dea5a 6144e49a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39 df1e016a",
+      "line_hashes": "120ff0bc ea73afdb 09dffffc cb615281 669dea5a 6144e49a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39",
       "first_seen_at": "2026-10-29T18:59:56.060Z",
-      "changed_at": "2026-12-28T11:51:28.231Z"
+      "changed_at": "2026-12-28T22:41:28.701Z"
     },
     "msc-deals": {
       "url": "https://www.msccruisesusa.com/deals",
@@ -248,12 +249,12 @@
       "source_sig": "51671cce7475c0cf",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "eefbde5e0de55fdfede8a7c772d5eb26",
-      "set_hash": "b64617941efc90ded924f46d4e952c1c",
+      "signal_hash": "ec9d30fe9667a9072a5b8f3679e8799f",
+      "set_hash": "8badad3a8993de99a3ea75a756bea911",
       "signal": [
         "Free Parking & Access to Dorney Park",
         "Free General Parking",
-        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
+        "RENEWAL SPECIAL! Renew 12/1-12/31 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $14",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -266,21 +267,21 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "c88596b1 bf54df14 ec5ac9d5 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
+      "line_hashes": "c88596b1 bf54df14 a658339f 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T09:30:15.459Z",
-      "changed_at": "2026-12-07T23:00:14.766Z"
+      "changed_at": "2026-12-28T22:41:31.451Z"
     },
     "six-flags-fiesta-texas-silver-pass": {
       "url": "https://www.sixflags.com/fiestatexas/special-offers",
       "source_sig": "596bb8bea1a76d98",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "883ffbcf50c01d8bb9140a9972a420cc",
-      "set_hash": "436a6c87c26338305a4891e92893dc36",
+      "signal_hash": "22a36853aff80f55bfaef9588d38be1e",
+      "set_hash": "45cd7550b0a7287e6742ad0a463321ff",
       "signal": [
         "Free Parking & Access to parks in TX & OK, including Schlitterbahn",
         "Free General Parking",
-        "RENEWAL SPECIAL! Renew 12/1-12/27 and get a free Daily Fast Lane Ultimate to use February 1 through Labor Day 2027.^",
+        "RENEWAL SPECIAL! Renew 12/1-12/31 and get a free Daily Fast Lane Ultimate to use February 1 through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $15",
         "*Plus processing fees of up to $9.99 & applicable taxes.",
@@ -290,21 +291,21 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "b9b8bd64 bf54df14 d58de782 8c428328 fe77377e a4444d8a 8d8ffec7 8f0b7162 b4b1a22b 1a77f051 b1aa8bc3",
+      "line_hashes": "b9b8bd64 bf54df14 37993ff7 8c428328 fe77377e a4444d8a 8d8ffec7 8f0b7162 b4b1a22b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:40.676Z",
-      "changed_at": "2026-12-07T23:00:16.057Z"
+      "changed_at": "2026-12-28T22:41:32.632Z"
     },
     "six-flags-great-america-silver-pass": {
       "url": "https://www.sixflags.com/greatamerica/special-offers",
       "source_sig": "bd1c7accdecb6e49",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "30002ba0e72653b6a4ad1bdb4bef094b",
-      "set_hash": "d7cc9206d51d82f0be80ea8009c8f849",
+      "signal_hash": "0c0efe32cca8fd608dd98a16cedd26c8",
+      "set_hash": "4786b28a541b73463fb0b0a55630c172",
       "signal": [
         "Free Parking & Access to Cedar Point",
         "Free General Parking",
-        "RENEWAL SPECIAL! Renew 12/1-1/4 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
+        "RENEWAL SPECIAL! Renew 12/1-12/31 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $10",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -313,9 +314,9 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "7a48a711 bf54df14 34608b2d 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
+      "line_hashes": "7a48a711 bf54df14 a658339f 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:41.665Z",
-      "changed_at": "2026-12-21T19:11:26.671Z"
+      "changed_at": "2026-12-28T22:41:33.617Z"
     },
     "walt-disney-world-special-offers": {
       "url": "https://disneyworld.disney.go.com/special-offers/",
