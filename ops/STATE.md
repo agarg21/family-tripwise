@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=18
-run: {id: 2026-12-28T03:04:18Z, started_at: 2026-12-28T03:04:18Z}
+today: 2026-12-27 transactions=19
+run: none
 last_public_release: 04c6dfa0 12-27 G25 parent interview box on 10 hotel pages + privacy section; before: c711bc17
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 03Z run (Dec 27 ET) D77 watch-list refresh (ops only, 19137c1e): added Carnival, Royal Caribbean (US) cruise-deals, Atlantis /specials and LEGOLAND Florida deals hubs; Atlantis Winter Offer page kept as atlantis-winter-offer (book by Jan 22; retire after); retired 3 Great Wolf one-offs (404), Atlantis fall-into-paradise, Margaritaville BF (robots 403). Integrity FAIL c1 (P2 keep winter offer) -> PASS_WITH_P3. NEXT: first D77 deal check Dec 28 (Atlantis Winter Offer or a cruise hub flag).
 - 12-28 02Z run (Dec 27 ET) G25 interview box live 04c6dfa0: 10 hotel/rooms pages (NYC, Orlando, LV, DC, Chicago) + privacy 'Parent interviews' section; drops after Jan 31 or when deploy's form check (tools/interview-form-check.mjs) reads closed. Reviews: integrity PASS_WITH_P3 c2, persona 3.67 (guide bar), design 4.14 c2. NEXT: G16 (NOW 1), D77 deals.
-- 12-28 01Z run (Dec 27 ET) Muse 12-27 answered (reviews/responses/2026-12-27-response.md), no site change: QUEUE 94.5%->86.4% and STATE resort-facts line moved to ops/runs; asks line names A8 (Dec 30). Terry Peak re-indexed (churn). NEXT: Dec 28 G05 sweep after 06:00 ET; Dec 28 HOLDS deletions; Six Flags->Disneyland rollover check.
