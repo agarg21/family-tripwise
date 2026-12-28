@@ -222,6 +222,40 @@
       ],
       "score": 10,
       "priority": "normal"
+    },
+    {
+      "id": "t-770e4d9b74",
+      "city": "New York City",
+      "title": "Up to 14 inches of snow forecast for NY today as nor'easter hits higher elevations",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/new-york-snowfall-forecast-december-28-noreaster-snow-totals/",
+          "published": "2026-12-28T16:39Z"
+        }
+      ],
+      "first_seen": "2026-12-28T17:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow,winter wonderland"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:today"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "winter wonderland",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
