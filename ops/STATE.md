@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=16
-run: {id: 2026-12-28T19:05:00Z, started_at: 2026-12-28T19:05:00Z}
+run: none
 last_public_release: 4b1a32ba 12-28 G16 Orlando NYE: Caribe Royale "Cheers to Noon" tip (official hours, WFTV details); before: bd921d21 (DC Noon Year's Eve)
 active: none
 
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 19Z run (Dec 28 ET): no public change. 4 trend flags cleared: Brightline NYE dropped (official guide is last year's), Kerrville Ren Fest held as lead (no official page), NY snow and Rosca preorders dropped on fit. 7-day QA warnings (Windham, Mount Snow, LV Tahiti) already date-switch. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; D72 build.
 - 12-28 18Z run (Dec 28 ET): G16 Orlando NYE table, live 4b1a32ba: "Also at noon" tip for Caribe Royale Cheers to Noon (11-2, official page Dec 28; DJ/crafts per WFTV; no price posted). SeaWorld SA NYE page re-read Dec 28: unchanged (9:15 p.m., VIP $109.99/$49.99). Flags t-8d97364700, t-982639f1fc cleared; resort-status.yml dispatched 18:30Z (no Dec 28 read). NEXT: flags Brightline NYE, Rosca de Reyes, Kerrville, NYC snow; LV stay page "fails QA within 7 days" (Tahiti pool Jan 1); Dec 29 HOLDS; D72 build.
-- 12-28 17Z run (Dec 28 ET): G16 DC New Year's Eve table, live bd921d21: Building Museum Noon Year's Eve Bash now ≈ $54 for 4 (2 x $15 + 2 x $12 with skating, Secret DC Dec 28; museum posts the same prices), storytime 11; was "≈ $20 to $60". Trend flags t-402746b1c0 done, t-23b81b3e36 (teen social rules) and t-947fc74e91 (comedy) dropped on title. NEXT: trend flags Orlando NYE, SeaWorld SA early fireworks, Kerrville festival; Dec 29 HOLDS; D72 build.
