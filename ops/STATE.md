@@ -21,7 +21,7 @@ active: none
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. All 30 hand price lists re-read Dec 26-27 (list: ops/runs 12-28 01Z); they hide Jan 26. Killington 'remains closed' is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
-- GSC: newest snapshot 12-27, collected 16:58Z (data to Dec 25: 43 clicks / 12,883 impr., 162/190 priority indexed); scoreboard refreshed 12-25 19Z. A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
+- GSC: newest snapshot 12-27, collected 16:58Z (data to Dec 25: 43 clicks / 12,883 impr., 162/190 priority indexed); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
 - PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
@@ -29,11 +29,11 @@ active: none
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 44 / 12,280 to Dec 23 (12-25 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-25: 166/190 priority | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 43 / 12,883 to Dec 25 (12-27 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-27: 162/190 priority | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
-| Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
+| Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
 - 12-28 08Z run (Dec 28 ET): 9fbe233d G16 NYC Christmas Harry Potter forest re-priced from the Dec 27 Fever page: ≈ $160 for 4 at the regular Family Bundle price (30% sale said it ended Dec 27: history only; integrity FAIL c1 -> PASS c3, persona 4.0, design 4.3). Trend flag t-09f25b2b87 (Wicker Park weekly market) dropped as not a trip job. NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D72 build.
