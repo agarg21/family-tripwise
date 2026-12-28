@@ -48,8 +48,9 @@ Approved.
 - D68 (12-07): Approved: picks 12-07 row 4 (ski title "Is <Resort> Open Today?", all pages).
 - D69 (12-24): Approved: GA4 like Conditions Now; privacy page first; totals-only daily snapshot. 12-25 "Yes": release (no EU/UK cookies). Spec docs/plan/analytics-2026-12.md.
 - D71 (12-27): Approved: sprint mode, docs/plan/sprint-2027-01.md (seasonal calendar, keep seasonal URLs, links, analytics, AI).
-- D72 (12-27): "go for it": build deal reality check page + CSV, docs/plan/deal-reality-check-2027-01.md.
-- D70 (12-26): owner "Yes, let's add tag": in_app tag on page_view like Conditions Now (spec step 2b). Post links already carry utm.
+- D72 (12-27): Approved: build deal reality check page + CSV, docs/plan/deal-reality-check-2027-01.md.
+- D70 (12-26): Approved: in_app tag on page_view (step 2b).
+- D73 (12-27): Approved: docs/plan/black-friday-pass-prices-2027-01.md.
 - D72 (12-27): Approved: parent interview box, 5 cities (docs/plan/parent-interviews-2026-12.md; G25).
 
 ## Owner tasks

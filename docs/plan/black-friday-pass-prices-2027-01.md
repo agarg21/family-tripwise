@@ -1,0 +1,37 @@
+# Finding: Black Friday wasn't the cheapest time to buy (theme-park passes)
+
+Owner session, 2026-12-27 (owner D73: "yes do these"). Separate from docs/plan/deal-reality-check-2027-01.md (could families price a deal?). This one asks when a pass was cheapest. Build after that page; link the two.
+
+## The finding
+
+At the six SeaWorld-family parks we read both before and during the Black Friday sale, no 2027 pass or Fun Card we compared was cheaper in the Black Friday sale than in the presale 1 to 3 weeks earlier. At three it cost more. Pass rows below are per person, before tax and fees.
+
+| Park, pass | Presale (read) | Black Friday sale (read) | December (read) | Source: docs/research/deal-checks-2026-* |
+|---|---|---|---|---|
+| Busch Gardens Tampa, Fun Card (Busch Gardens only) | $89.99 (Nov 6, 13) | $94.99 (Nov 20, 27) | $104.99 (Dec 4 to 25) | 11-06-busch, 11-13-busch-gardens, 11-20-busch-gardens, 11-27-busch-gardens, 12-04/11/18-busch-gardens-tampa |
+| Busch Gardens Williamsburg, 2-Park Fun Card | $112.99 (Nov 14) | $113.99 (Nov 20) | $124.99 (Dec 14) | 11-14, 11-20, 12-14-busch-gardens-williamsburg |
+| Sesame Place Philadelphia, Bronze pass | $103.50 (Nov 13) | $119.25 (Nov 20) | not read | 11-13, 11-20-sesame-legoland-ny |
+| SeaWorld Orlando, Fun Card (SeaWorld only) | $104.99 (Nov 2, 13) | $104.99 (Nov 20, 26, 28) | $104.99 (Dec 3, 10, 22) | 11-02, 11-13, 11-20, 11-26, 11-28, 12-03, 12-10, 12-22 |
+| SeaWorld San Antonio, SeaWorld + Aquatica pass | $91.99 (Nov 8, 15) | $91.99 (Nov 22) | not read | 11-15, 11-22, 11-29 |
+| Sesame Place San Diego, Silver pass | $121.50 (Nov 8, 15) | $121.50 (Nov 22) | not read | 11-15, 11-22, 11-29 |
+
+## Limits the page must state
+
+- Williamsburg on Nov 27 showed $119.99 with leftover October text (11-27-busch-gardens). Do not use it as the Black Friday price; mention it in the notes.
+- Williamsburg's Busch Gardens-only card went the other way later: $113.99 (Nov 20), $104.99 (Dec 14).
+- Sesame Place Philadelphia: Bronze and Silver rose ($153 to $162); Gold did not change ($193.50).
+- SeaWorld San Diego: we read $77.99 (Nov 8, 15) and $104.99 (Dec 14) but did not read it during Black Friday. Leave it out of the count.
+- Counterexample to show near the top: LEGOLAND New York's Standard pass fell from $99 (Nov 13) to $79 (Nov 20).
+- Prices are what the official pages showed on those days. Day tickets are not covered; some rose, some fell. No claim about why prices moved, and no claim that a sale was fake.
+
+## What the operator builds (QUEUE R3, after the deal reality check)
+
+- One page, suggested /deals/theme-park-passes-black-friday-prices.html. Record the SERP check first ("when do theme park Black Friday sales start", "best time to buy SeaWorld Fun Card"); if there is no distinct job, make it a section of the deal reality check page instead.
+- Top: the finding in one line, the LEGOLAND counterexample, one small line or dot chart (price by read date, one line per park), then the table with read dates.
+- CSV of every dated read behind the chart: park, pass, date read, sale name, price, "regular" price shown, source URL. Offer both for reuse with a credit link.
+- Integrity reviewer checks each row against the dated notes. Persona and design reviews as usual. Keep the URL and refresh it in Nov 2027.
+
+## Pitch (Rhea drafts; owner sends; only once the page is live)
+
+Sites that covered these sales: Haunted Attraction Network, Deep Arrival (already cites our LEGOLAND New York page), Attractions Magazine, Pirates & Princesses, park.fan, Theme Park Savvy. One line: "We noted pass prices through November. At six SeaWorld-family parks, waiting for Black Friday never saved money, and at three it cost more."
+Haunted Attraction Network was sent a correction on 2026-12-27 (Tampa card with Adventure Island: $118.99, not $94.99). Wait for its reply before pitching it.
