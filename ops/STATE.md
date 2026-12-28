@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=11
-run: {id: 2026-12-28T14:03:52Z, started_at: 2026-12-28T14:03:52Z}
+today: 2026-12-28 transactions=12
+run: none
 last_public_release: 33e279f3 12-28 G16 Universal Epic passes cite Universal's own sale notice (read Dec 27); before: 40cde620 (NYC ski statuses)
 active: none
 
@@ -24,6 +24,7 @@ active: none
 - GSC: newest snapshot 12-27, collected 16:58Z (data to Dec 25: 43 clicks / 12,883 impr., 162/190 priority indexed); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
+- D80 past-deals list HELD: q/D80-past-deals (60e4a362): integrity PASS_WITH_P3, design 4.14 PASS, persona 3.93 (A 4/3/4/4/3, B 5/4/4/4/4, C 4/4/5/4/3): only the unchanged top fails (one open deal, SoCal residents only). Release when /deals/ has an open real deal for families outside SoCal: merge main, regenerate, re-run persona only.
 - PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
@@ -36,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 14Z run (Dec 28 ET): NYC nor'easter flag t-fb4a6e94ae dropped (NWS OKX read 14Z: High Wind Warning to 7 p.m. Dec 28, Flood Watch to 7 a.m. Dec 29; Tue partly sunny, so Dec 29-31 outdoor items unaffected). D80 past-deals list built and HELD (persona 3.93; top of /deals/ has only the SoCal resident deal). NEXT: daily deal lane A (a real deal for non-SoCal families also unblocks D80); D72 build; G05 Dec 29.
 - 12-28 13Z run (Dec 28 ET): 33e279f3 G16 Universal Epic passes: Universal's own pass page (copy Dec 27) now says on sale to the general public, Gold $919.99 re-read; /this-week/ card + post and Orlando #park-day source note cite it; ticket $ kept dated Dec 21 (park-tickets copy didn't restate coverage) (integrity FAIL c1 tests, FAIL c2 P2 date, PASS_WITH_P3 c3; persona 3.92; design 4.0). New NYC nor'easter trend flag t-fb4a6e94ae left pending (no time to build). NEXT: that flag (NWS OKX forecast for holiday-week NYC pages); D72 build; G05 Dec 29.
-- 12-28 12Z run (Dec 28 ET): G09w Great Wolf 'Goodbye 2026 Sale' + NCL terms flags checked, no public change (stored copies predate the sale; NCL read Dec 24); 40cde620 G16 NYC ski holiday-week statuses re-read Dec 28 (Camelback open again, Mount Peter/Mountain Creek about Dec 31; lead 'Holiday week to Jan 1 ... Thunder Ridge (not open yet)' $283) (integrity PASS_WITH_P3; persona 3.58 -> 3.67; design 4.0). 2 SA trend flags dropped. NEXT: D72 build; G05 sweep Dec 29 after 06:00 ET.
