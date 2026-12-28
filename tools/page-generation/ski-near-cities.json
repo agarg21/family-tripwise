@@ -786,7 +786,7 @@
       "place": "Boston",
       "short": "Boston",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-28",
       "hero_slug": "wachusett-mountain-center",
       "hero_alt": "Skiers on the beginner slope in front of the base lodge at Wachusett Mountain on a sunny winter day, a chairlift on the left",
       "hero_place": "The base lodge at Wachusett Mountain, Princeton, Massachusetts, February 2007.",
@@ -795,7 +795,8 @@
         "label": "Cheapest daytime Saturday for 4, full‑mountain tickets: Blue Hills",
         "figure": "$216",
         "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate; rentals extra; check it has opened.",
-        "hill": "blue-hills"
+        "hill": "blue-hills",
+        "read": "2026-12-27"
       },
       "bullets": [
         {
@@ -816,7 +817,7 @@
         {
           "label": "First lesson, ages 4 to 8",
           "hill": "wachusett",
-          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking still wasn't open when we read it Dec 21"
+          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking still wasn't open when we read it Dec 27"
         }
       ],
       "picks": [
@@ -825,7 +826,8 @@
           "ids": [
             "wachusett"
           ],
-          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking still wasn't open when we read it Dec 21."
+          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking still wasn't open when we read it Dec 27.",
+          "read": "2026-12-27"
         },
         {
           "label": "5 and under, on a weekday",
@@ -847,7 +849,8 @@
             "blue-hills"
           ],
           "why": "$216 for a 4-hour half day for the four of you, against $245 for a 3.5-hour morning at Wachusett.",
-          "price_pick": true
+          "price_pick": true,
+          "read": "2026-12-27"
         },
         {
           "label": "4th or 5th grader",
@@ -862,7 +865,8 @@
             "wachusett",
             "blue-hills"
           ],
-          "why": "Wachusett's twilight session, 7 to 9:30 p.m., is $193 for four on Saturdays, Dec 25 to Mar 13. Blue Hills runs until 9 p.m. on weeknights."
+          "why": "Wachusett's twilight session, 7 to 9:30 p.m., is $193 for four on Saturdays, Dec 25 to Mar 13. Blue Hills runs until 9 p.m. on weeknights.",
+          "read": "2026-12-27"
         }
       ],
       "hills": [
@@ -913,7 +917,7 @@
             {
               "label": "Blue Hills season passes and daily tickets",
               "url": "https://bluehillsboston.com/season-passes/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Blue Hills daily lessons",
@@ -968,7 +972,9 @@
           "book": {
             "url": "https://bluehillsboston.com/conditions/",
             "label": "Check its conditions page"
-          }
+          },
+          "read": "2026-12-27",
+          "read_note": "Blue Hills' and Wachusett's were read Dec 27."
         },
         {
           "id": "nashoba",
@@ -1006,7 +1012,7 @@
               "$60"
             ]
           ],
-          "price_note": "Online prices need a purchase 24 hours ahead: 3 × $80 + $39 = $279. Its shop still shows other prices ($42 for 5 and under, $60 for 2 hours) and wasn't selling tickets when we read it. The ticket page names no season.",
+          "price_note": "Online prices need a purchase 24 hours ahead: 3 × $80 + $39 = $279. On Dec 14 its shop showed other prices ($42 for 5 and under, $60 for 2 hours) and wasn't selling tickets. The ticket page names no season. On Dec 28 its tickets page showed no prices, only links, so these are from Dec 14.",
           "table_price": "4 hours for 4: $279 online",
           "sources": [
             {
@@ -1066,7 +1072,9 @@
           "book": {
             "url": "https://skinashoba.com/hours/",
             "label": "Check its hours page"
-          }
+          },
+          "read": "2026-12-14",
+          "read_note": "Nashoba's are from Dec 14; its ticket page showed none on Dec 28."
         },
         {
           "id": "wachusett",
@@ -1085,22 +1093,22 @@
             {
               "label": "Wachusett 2026/2027 rates and sessions",
               "url": "https://www.wachusett.com/2024-2025-rates-sessions/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Wachusett daily lift tickets",
               "url": "https://www.wachusett.com/tickets-passes/lift-tickets/daily-lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Polar Kids lessons",
               "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Polar Kids booking status",
               "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/",
-              "read": "2026-12-21",
+              "read": "2026-12-27",
               "status": true
             },
             {
@@ -1169,7 +1177,11 @@
             "open": true,
             "read": "2026-12-26",
             "by": "its own snow report",
-            "note": "Reopened Dec 26 after closing Dec 24 and 25 for rain: 3 of 8 lifts and 3 of 27 trails open"
+            "note": "Reopened Dec 26 after closing Dec 24 and 25 for rain: 3 of 8 lifts and 3 of 27 trails open",
+            "alert": {
+              "until": "2026-12-28",
+              "text": "no skiing Mon Dec 28 because of rain; it plans to reopen Tue Dec 29"
+            }
           },
           "dated": [
             {
@@ -1193,7 +1205,8 @@
           "book": {
             "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
             "label": "Check its snow report first"
-          }
+          },
+          "read": "2026-12-27"
         },
         {
           "id": "pats-peak",
@@ -1241,17 +1254,17 @@
             {
               "label": "Pats Peak lift ticket rates",
               "url": "https://www.patspeak.com/plan-your-visit/tickets-passes/lift-ticket-rates/",
-              "read": "2026-12-14"
+              "read": "2026-12-28"
             },
             {
               "label": "Pats Peak kids programs",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/kids-programs/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Pats Peak rentals",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/rental-equipment/",
-              "read": "2026-12-14"
+              "read": "2026-12-28"
             },
             {
               "label": "Pats Peak directions",
@@ -1261,7 +1274,7 @@
             {
               "label": "Ski NH Passport rules",
               "url": "https://www.skinh.com/passport-rules-regulations",
-              "read": "2026-12-14"
+              "read": "2026-12-28"
             },
             {
               "label": "Snow report",
@@ -1290,7 +1303,11 @@
             "open": true,
             "read": "2026-12-26",
             "by": "OnTheSnow",
-            "note": "6 of 11 lifts and 9 of 28 runs open"
+            "note": "6 of 11 lifts and 9 of 28 runs open",
+            "alert": {
+              "until": "2026-12-28",
+              "text": "skiing paused Mon Dec 28; base facilities open"
+            }
           },
           "dated": [
             {
@@ -1357,7 +1374,7 @@
             "youngest": "Age 3, Teddy Bears, 45 minutes",
             "price": "$89",
             "detail": "$131 with rentals. Ages 4–6: half day with lift ticket $139, rentals $42. Book online; weekends and vacation weeks.",
-            "read": "2026-12-14",
+            "read": "2026-12-27",
             "source": {
               "label": "Pats Peak kids programs",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/kids-programs/"
@@ -1368,7 +1385,7 @@
             "youngest": "Ages 4–8, Polar Kids, 90 minutes",
             "price": "$139 weekends, $129 weekdays",
             "detail": "4-hour lift ticket included; rental extra. Online only, no walk-ins; its page still said reservations were coming soon.",
-            "read": "2026-12-21",
+            "read": "2026-12-27",
             "source": {
               "label": "Polar Kids lessons",
               "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/"
@@ -1401,9 +1418,9 @@
       "open_first": true,
       "answer_now": {
         "until": "2027-01-01",
-        "label": "Open Dec 26, holiday prices: Pats Peak, NH, all day for 4",
+        "label": "Holiday prices to Jan 1: Pats Peak, NH, all day for 4",
         "figure": "$329",
-        "basis": "$105 per adult, $95 age 8, $24 age 5. Estimate, rentals extra, read Dec 14.",
+        "basis": "$105 per adult, $95 age 8, $24 age 5. Estimate, rentals extra, read Dec 28.",
         "hill": "pats-peak"
       },
       "table_note_holiday": {
