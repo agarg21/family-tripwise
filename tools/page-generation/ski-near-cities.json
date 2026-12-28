@@ -584,7 +584,7 @@
             "open": true,
             "read": "2026-12-28",
             "by": "OnTheSnow",
-            "note": "Listed open again: 2 of 12 lifts and 8 of 46 runs. Its own Dec 27 report had snow tubing still closed"
+            "note": "Listed open again: 2 of 12 lifts and 8 of 46 runs"
           },
           "dated": [
             {
@@ -773,9 +773,9 @@
       "picks_note": "Our picks from the hills' published details, not from a visit. We don't check snow ourselves: any snow note is the hill's own, on its date. See its snow report before you go.",
       "answer_now": {
         "until": "2027-01-01",
-        "label": "To Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 28",
+        "label": "Holiday week to Jan 1, lowest we priced for 4: Thunder Ridge (not open yet)",
         "figure": "$283",
-        "basis": "$86 adult, $76 age 8, $35 age 5; estimate, rentals extra. Open when checked Dec 27–28: Belleayre, Camelback, Hunter, Big SNOW; no holiday price posted.",
+        "basis": "Its weekend-or-holiday rate, read Dec 26: $86 adult, $76 age 8, $35 age 5. Estimate; rentals extra. Open hills post no holiday price.",
         "hill": "thunder-ridge",
         "from": "2026-12-28"
       },

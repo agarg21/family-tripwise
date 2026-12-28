@@ -306,12 +306,12 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   assert.ok(day.indexOf("East Rutherford, NJ") < day.indexOf("Patterson, NY"));
   // To Jan 1 the lead is the cheapest holiday-week price (Thunder Ridge uses weekend prices in holiday weeks), saying it was not open and which hills were.
   assert.ok(ny.answer_now.figure.startsWith(hill("thunder-ridge").card_figure.figure));
-  assert.match(day, /To Jan 1, cheapest we priced for 4: Thunder Ridge, not open Dec 28 \$283 \$86 adult, \$76 age 8, \$35 age 5; estimate, rentals extra\. Open when checked Dec 27–28: Belleayre, Camelback, Hunter, Big SNOW; no holiday price posted\./);
+  assert.match(day, /Holiday week to Jan 1, lowest we priced for 4: Thunder Ridge \(not open yet\) \$283 Its weekend-or-holiday rate, read Dec 26: \$86 adult, \$76 age 8, \$35 age 5\. Estimate; rentals extra\. Open hills post no holiday price\./);
   assert.match(flat("2027-01-02"), /Cheapest Saturday we could price for 4: Thunder Ridge \$283/);
   assert.doesNotMatch(flat("2027-01-02"), /Not open yet on Dec 28|None of the three was open on Dec 28/);
   // Hand reads age out after a week; those hills are named instead of vanishing.
   const reads = flat("2027-01-01");
-  assert.match(reads, /To Jan 1, cheapest we priced for 4: Thunder Ridge/);
+  assert.match(reads, /Holiday week to Jan 1, lowest we priced for 4: Thunder Ridge/);
   assert.doesNotMatch(reads, /Not open yet on Dec 28;|This week, outdoors|tubing was closed|Open now and priced/);
   assert.match(flat("2027-01-04"), /Check first, no read this week: Big SNOW American Dream/);
   assert.doesNotMatch(day, /Christmas Day: |Christmas Eve: /);
