@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=7
-run: {id: 2026-12-28T10:04:09Z, started_at: 2026-12-28T10:04:09Z}
-last_public_release: 7a0ab723 12-28 G16 SD Christmas page zoo hours from the zoo's page; before: ce31140b (SD zoo hours, 3 guides)
+today: 2026-12-28 transactions=8
+run: none
+last_public_release: ee296515 12-28 G16 Boston ski prices re-read Dec 27-28 + Dec 28 rain pause (Wachusett, Pats Peak); before: 7a0ab723 (SD Christmas zoo hours)
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 10Z run (Dec 28 ET): ee296515 G16 Boston ski page prices re-read (Pats Peak/Ski NH Dec 28, Blue Hills/Wachusett Dec 27; figures unchanged; Nashoba ticket page lists no prices, kept Dec 14); Dec 28-only notes: Wachusett and Pats Peak paused skiing for rain; lead label "Holiday prices to Jan 1" (integrity FAIL c1 P2 Nashoba shop note -> PASS_WITH_P3; persona 3.92; design 4.0). NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D72 build.
 - 12-28 09Z run (Dec 28 ET): ce31140b G16 SD zoo holiday hours (zoo page re-read Dec 27 ET: 9 to 8, Dec 25 to Jan 3) on the 3 SD guides (integrity FAIL c1 -> PASS_WITH_P3; persona 4.17; design 4.14); 7a0ab723 same read on the SD Christmas page card and plan lines, KPBS credit replaced (integrity PASS_WITH_P3; persona 4.0 -> 4.08; design 4.0). Tahiti pool QA warnings already switch Jan 1. NEXT: G05 sweep after 06:00 ET (Dec 29 posts); Boston ski re-price; D72 build.
-- 12-28 08Z run (Dec 28 ET): 9fbe233d G16 NYC Christmas Harry Potter forest re-priced from the Dec 27 Fever page: ≈ $160 for 4 at the regular Family Bundle price (30% sale said it ended Dec 27: history only; integrity FAIL c1 -> PASS c3, persona 4.0, design 4.3). Trend flag t-09f25b2b87 (Wicker Park weekly market) dropped as not a trip job. NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D72 build.
