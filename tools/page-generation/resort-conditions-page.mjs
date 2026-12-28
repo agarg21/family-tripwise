@@ -865,6 +865,9 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const covered = hand ? [[/lesson/i, ["lesson_ages", "lesson_price", "beginner_area"]], [/child ?care|nursery|daycare/i, ["childcare"]], [/parking/i, ["parking"]], [/train|amtrak/i, ["train"]],
     [/airport|fly/i, ["nearest_airport"]], [/shuttle|bus/i, ["shuttle"]], [/tubing/i, ["tubing"]], [/hours'? drive|drive|by car|car:/i, ["drive_estimate"]], [/ski free|kids? ride free/i, ["kids_ski_free"]], [/./, (r.backup ?? []).length ? ["indoor_backup", "snowmaking"] : []]]
     .filter(([re]) => re.test(handText)).flatMap(([, f]) => f) : [];
+  // A hand-kept "Kids' tickets" line covers the ticket age bands (Timberline showed two Kids' tickets rows, 12-27);
+  // matched on plan labels only, so a deal sentence naming a free kids' ticket hides nothing (integrity P3).
+  if (hand && (r.plan ?? []).some((p) => /kids'? tickets?/i.test(p.label))) covered.push("child_ticket_ages");
   // A hand-kept family sum (cost_cue) wins over sprint ticket prices, which may be early-season (integrity P2 Jay Peak).
   const facts = allFacts.filter((f) => !covered.includes(f.field) && !(hand && (r.cost_cue || r.tickets) && ["adult_day_ticket", "child_day_ticket"].includes(f.field)));
   const kidRows = [...handRows, kidsFacts(facts)].filter(Boolean).join("\n          ");

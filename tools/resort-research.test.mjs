@@ -193,3 +193,13 @@ test("a Vail-style second age picker is not a lift ticket age band (Dec 26 read)
   rec.facts[0] = { ...rec.facts[0], text: "X lists a child ticket age group of ages 5 to 12.", quote: "Child (Ages 5 - 12)" };
   assert.ok(!validateResearch(rec).some((e) => /age picker/.test(e)));
 });
+
+test("one Kids' tickets row in the details list when a hand-kept line already covers kids' tickets (Timberline, Dec 27)", async () => {
+  const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  for (const slug of researchSlugs()) {
+    let html;
+    try { html = resortPage(slug, undefined, "2026-12-28"); } catch { continue; }
+    if (!html) continue;
+    assert.ok((html.match(/<dt>Kids&#39; tickets<\/dt>/g) ?? []).length <= 1, `${slug}: two Kids' tickets rows`);
+  }
+});
