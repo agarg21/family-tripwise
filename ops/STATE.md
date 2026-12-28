@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=16
-run: {id: 2026-12-28T20:04:17Z, started_at: 2026-12-28T20:04:17Z}
-last_public_release: 4b1a32ba 12-28 G16 Orlando NYE: Caribe Royale "Cheers to Noon" tip (official hours, WFTV details); before: bd921d21 (DC Noon Year's Eve)
+today: 2026-12-28 transactions=17
+run: none
+last_public_release: befbac30 12-28 R3 D72 finding: /deals/holiday-family-travel-deals-checked.html + CSV (32 holiday offers; 13 unpriced; 18 of 19 saved 5%+); before: 4b1a32ba (Orlando NYE)
 active: none
 
 ## Holds (what, unblock)
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 20Z run (Dec 28 ET): R3 L1 (D72) live befbac30: /deals/holiday-family-travel-deals-checked.html + CSV, linked from /deals/, Black Friday page, holiday hotel study. Integrity PASS_WITH_P3 (cycle 2), persona 3.83, design 4.0. Club Med + Disneyland marked open (Jan 4/Jan 15); page re-renders daily. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; D73 build.
 - 12-28 19Z run (Dec 28 ET): no public change. 4 trend flags cleared: Brightline NYE dropped (official guide is last year's), Kerrville Ren Fest held as lead (no official page), NY snow and Rosca preorders dropped on fit. 7-day QA warnings (Windham, Mount Snow, LV Tahiti) already date-switch. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; D72 build.
-- 12-28 18Z run (Dec 28 ET): G16 Orlando NYE table, live 4b1a32ba: "Also at noon" tip for Caribe Royale Cheers to Noon (11-2, official page Dec 28; DJ/crafts per WFTV; no price posted). SeaWorld SA NYE page re-read Dec 28: unchanged (9:15 p.m., VIP $109.99/$49.99). Flags t-8d97364700, t-982639f1fc cleared; resort-status.yml dispatched 18:30Z (no Dec 28 read). NEXT: flags Brightline NYE, Rosca de Reyes, Kerrville, NYC snow; LV stay page "fails QA within 7 days" (Tahiti pool Jan 1); Dec 29 HOLDS; D72 build.
