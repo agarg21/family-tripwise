@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=14
-run: none
+run: {id: 2026-12-28T17:04:57Z, started_at: 2026-12-28T17:04:57Z}
 last_public_release: 91455bf5 12-28 G16 Disneyland resident ticket re-read Dec 27 (unchanged); before: 33e279f3 (Universal passes)
 active: none
 
