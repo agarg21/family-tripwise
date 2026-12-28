@@ -3,12 +3,12 @@
  "page": {
   "city": "Las Vegas",
   "short": "Las Vegas",
-  "title": "Las Vegas Family Hotel Rooms: 2 Bedrooms, Kitchens & Bunks",
-  "description": "{n} Las Vegas hotels by room type for families: 2-bedroom suites and villas, kitchens, separate bedrooms, a bunk suite, two queens and free breakfast.",
+  "title": "Las Vegas Family Suites & Rooms: 2 Bedrooms, Kitchens, Bunks",
+  "description": "{n} Las Vegas hotels with family suites and rooms by type: 2-bedroom suites and villas, kitchens, separate bedrooms, bunks, two queens, free breakfast.",
   "schema_name": "Las Vegas family hotel rooms by setup",
   "eyebrow": "Las Vegas · family hotel rooms",
   "h1": "Las Vegas hotel rooms that fit a family",
-  "lead": "{n} hotels on and off the Strip sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, bunk beds, two queens or free breakfast.",
+  "lead": "{n} hotels on and off the Strip sorted by the room you need: family suites with 2 bedrooms or a separate bedroom, a kitchen, bunk beds, two queens or free breakfast.",
   "catch": "Travelocity lists a nightly fee ($40 to $62) at 5 of these hotels, and 8 charge for parking. With a car, Westgate adds about $67 a night. Google's price may leave this out.",
   "hero": {
    "src": "../images/las-vegas-strip-from-strat-2025.webp",
@@ -68,7 +68,7 @@
  },
  "setups": {
   "two-bedroom": {
-   "title": "2-bedroom suites and villas",
+   "title": "2-bedroom family suites and villas",
    "short": "2 bedrooms"
   },
   "kitchen": {
@@ -76,7 +76,7 @@
    "short": "Kitchen"
   },
   "suite": {
-   "title": "Suites with a separate bedroom",
+   "title": "Family suites with a separate bedroom",
    "short": "Separate bedroom"
   },
   "bunk": {
