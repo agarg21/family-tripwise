@@ -1541,7 +1541,7 @@ test("New Year's Eve table (read Dec 17): Washington, DC costs, leads the page f
   const section = (html) => html.match(/<section class="container page-section" aria-labelledby="new-years-eve">[^]*?<\/section>/)?.[0] ?? "";
   const dc = (day) => holidayCityPage("washington-dc", data, day);
   const s = section(dc("2026-12-17"));
-  assert.match(s, /Noon Yards Eve[^]*Free[^]*National Building Museum[^]*≈ \$20 to \$60[^]*Fairfax Museum[^]*Free[^]*Science Center Lab[^]*≈ \$60[^]*#first-night-alexandria[^]*≈ \$46[^]*metrobar[^]*\$20[^]*Alexandria fireworks[^]*8 p\.m\. and midnight[^]*Free/);
+  assert.match(s, /Noon Yards Eve[^]*Free[^]*National Building Museum[^]*≈ \$54 for 4[^]*Fairfax Museum[^]*Free[^]*Science Center Lab[^]*≈ \$60[^]*#first-night-alexandria[^]*≈ \$46[^]*metrobar[^]*\$20[^]*Alexandria fireworks[^]*8 p\.m\. and midnight[^]*Free/);
   assert.deepEqual([4 * 5, 4 * 15, 4 * 11.5], [20, 60, 46]);
   assert.match(s, /name a guide or news site are unofficial/);
   // The rinks leave with the season on Jan 4 though they run longer; the weekend-only line leaves after Dec 19 (its last night, Dec 20, ended 8:30 p.m. before this release; the rain line took its slot).
