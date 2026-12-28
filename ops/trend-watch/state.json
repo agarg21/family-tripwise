@@ -41,24 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "ld5eb3eb23427": "2026-12-28T17:00Z",
-    "t5238478fa70b": "2026-12-28T17:00Z",
-    "laea6150f9f21": "2026-12-28T17:00Z",
-    "tb066d902e5a3": "2026-12-28T17:00Z",
-    "l667d91664ceb": "2026-12-28T17:00Z",
-    "t3e6085ffb788": "2026-12-28T17:00Z",
-    "l6bc2cfaaf933": "2026-12-28T17:00Z",
-    "t070c5a5097b1": "2026-12-28T17:00Z",
-    "l92264444269a": "2026-12-28T17:00Z",
-    "t86d0ee2f163a": "2026-12-28T17:00Z",
-    "l7f15b3d5a8b5": "2026-12-28T17:00Z",
-    "t9f1f40282516": "2026-12-28T17:00Z",
-    "le731cc3dca6b": "2026-12-28T17:00Z",
-    "t84a4da5cdf0d": "2026-12-28T17:00Z",
-    "la3135f32c2c7": "2026-12-28T17:00Z",
-    "tbf19daaa459d": "2026-12-28T17:00Z",
-    "la28763284a76": "2026-12-28T17:00Z",
-    "t69dcb693c06a": "2026-12-28T17:00Z",
     "l1352daf6f85c": "2026-12-28T19:00Z",
     "t38326c50c530": "2026-12-28T19:00Z",
     "l9628728856e9": "2026-12-28T19:00Z",
@@ -556,9 +538,15 @@
     "labaad059f8aa": "2027-01-02T16:00Z",
     "t1fabae672ff1": "2027-01-02T16:00Z",
     "l5816ec6f82cb": "2027-01-02T16:00Z",
-    "t88fb806ca5a5": "2027-01-02T16:00Z"
+    "t88fb806ca5a5": "2027-01-02T16:00Z",
+    "lf3f3fa6294ad": "2027-01-02T17:00Z",
+    "t3b5990710997": "2027-01-02T17:00Z",
+    "l1fb47a6a5714": "2027-01-02T17:00Z",
+    "t836893a5c900": "2027-01-02T17:00Z"
   },
   "recent": [
+    {"k":"1fb47a6a5714","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/security-army-specialist-receives-mortgage-free-smart-home-marion-jordan-pollock-accessibility-veteran-family-housing-donation-texas/273-2d665a54-8453-40f5-86c3-1d21dfd06939","h":"'Security and peace of mind': Army specialist receives mortgage-free smart home in Marion","p":"2026-12-28T16:57Z","fs":"2026-12-28T17:05Z","t":"2026-12-28T16:57Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":["price:free"]}},
+    {"k":"f3f3fa6294ad","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/new-york-snowfall-forecast-december-28-noreaster-snow-totals/","h":"Up to 14 inches of snow forecast for NY today as nor'easter hits higher elevations","p":"2026-12-28T16:39Z","fs":"2026-12-28T17:05Z","t":"2026-12-28T16:39Z","s":7,"g":{"fit":["city:New York City","topic:snow,winter wonderland"],"novelty":["new","published<24h"],"actionable":["date:today"]},"f":"t-770e4d9b74","pr":"normal"},
     {"k":"d444feecbf42","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/nys-new-social-media-rules-for-teens-take-effect-jan-25-heres-what-to-know","h":"NY's new social media rules for teens take effect Jan. 25. Here's what to know.","p":"2026-12-28T16:00Z","fs":"2026-12-28T16:05Z","t":"2026-12-28T16:00Z","s":7,"g":{"fit":["city:New York City (local outlet)","family:for teens"],"novelty":["new","2026","published<24h"],"actionable":["date:jan. 25","price:free"]},"f":"t-23b81b3e36","pr":"normal"},
     {"k":"abaad059f8aa","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/brad-williams-bringing-his-feel-good-comedy-to-the-majestic-on-new-years-eve/","h":"Brad Williams bringing his feel-good comedy to the Majestic on New Year's Eve","p":"2026-12-28T15:56Z","fs":"2026-12-28T16:05Z","t":"2026-12-28T15:56Z","s":8,"g":{"fit":["city:San Antonio","topic:new year's eve"],"novelty":["new","returns","published<24h"],"actionable":["date:new year's eve","place:majestic theatre"]},"e":["majestic theatre"],"f":"t-947fc74e91","pr":"normal"},
     {"k":"3ad3a2276cfb","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/four-orlando-destinations-offer-family-late-night-new-years-eve-events/UTLAWE2LWRA55ANPH27BHGGVBU/","h":"Four Orlando destinations offer family and late-night New Year's Eve events","p":"2026-12-28T15:55Z","fs":"2026-12-28T16:05Z","t":"2026-12-28T15:55Z","s":9,"g":{"fit":["city:Orlando","family:family","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-8d97364700","pr":"normal"},
@@ -577,7 +565,6 @@
     {"k":"d9f164be477e","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nyc-long-island-n-j-bracing-for-noreaster-impacts/","h":"NYC, Long Island, N.J. bracing for nor'easter impacts","p":"2026-12-28T11:47Z","fs":"2026-12-28T13:05Z","t":"2026-12-28T11:47Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve","place:long island"]},"e":["long island"],"f":"t-fb4a6e94ae","pr":"normal"},
     {"k":"6e3d19fcc47f","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/28/where-to-recycle-your-christmas-tree-in-san-antonio-in-january-2027/","h":"Where to recycle your Christmas tree in San Antonio in January 2027","p":"2026-12-28T11:40Z","fs":"2026-12-28T12:04Z","t":"2026-12-28T11:40Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"8a1d3a258e08","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/homepage-showcase/king-tides-raise-concerns-over-coastal-erosion-in-carlsbad-as-beaches-lose-sand","h":"King tides raise concerns over coastal erosion in Carlsbad as beaches lose sand","p":"2026-12-28T11:07Z","fs":"2026-12-28T12:04Z","t":"2026-12-28T11:07Z","s":4,"g":{"fit":["city:San Diego","family:families"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"5f65b6c85b2c","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/mead-elementary-refugee-students-nisd-bilingual-education-services/","h":"At least 37 different languages are spoken at this San Antonio elementary school for newcomers","p":"2026-12-28T11:00Z","fs":"2026-12-28T11:04Z","t":"2026-12-28T11:00Z","s":7,"g":{"fit":["city:San Antonio","family:children"],"novelty":["first","2026","published<24h"],"actionable":["date:december 28"]},"f":"t-91630ba2db","pr":"normal"},
-    {"k":"cdbe23d7c17d","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/28/this-week-chilly-start-much-warmer-by-the-time-we-ring-in-2027/","h":"THIS WEEK: Chilly start, much warmer by the time we ring in 2027","p":"2026-12-28T10:24Z","fs":"2026-12-28T11:04Z","t":"2026-12-28T10:24Z","s":6,"g":{"fit":["city:San Antonio (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}}
+    {"k":"5f65b6c85b2c","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/mead-elementary-refugee-students-nisd-bilingual-education-services/","h":"At least 37 different languages are spoken at this San Antonio elementary school for newcomers","p":"2026-12-28T11:00Z","fs":"2026-12-28T11:04Z","t":"2026-12-28T11:00Z","s":7,"g":{"fit":["city:San Antonio","family:children"],"novelty":["first","2026","published<24h"],"actionable":["date:december 28"]},"f":"t-91630ba2db","pr":"normal"}
   ]
 }
