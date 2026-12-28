@@ -1,6 +1,42 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-91630ba2db",
+      "city": "San Antonio",
+      "title": "At least 37 different languages are spoken at this San Antonio elementary school for newcomers",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/mead-elementary-refugee-students-nisd-bilingual-education-services/",
+          "published": "2026-12-28T11:00Z"
+        }
+      ],
+      "first_seen": "2026-12-28T11:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:children"
+        ],
+        "novelty": [
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 28"
+        ]
+      },
+      "matched_terms": [
+        "children",
+        "first",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

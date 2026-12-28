@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "kind": "hotel-prices",
+  "action": "G23",
+  "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+  "collected_at": "2026-12-28T11:22:35.176Z",
+  "provider": "DataForSEO Google Hotels",
+  "endpoint": "business_data/google/hotel_searches/live",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 11.862360000000004
+  },
+  "calls": [
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-01-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-01-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-02-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-02-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-03-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-03-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-04-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-04-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    }
+  ],
+  "searches": [
+    {
+      "label": "orl-01-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Universal's Cabana Bay Beach Resort",
+      "location": {
+        "location_coordinate": "28.4608,-81.4706"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:22:41 +00:00",
+      "match": "Cabana Bay",
+      "matched": [
+        {
+          "title": "Universal's Cabana Bay Beach Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 477,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Universal's Cabana Bay Beach Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 477,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-01-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Universal's Cabana Bay Beach Resort",
+      "location": {
+        "location_coordinate": "28.4608,-81.4706"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:22:45 +00:00",
+      "match": "Cabana Bay",
+      "matched": [
+        {
+          "title": "Universal's Cabana Bay Beach Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 329,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Universal's Cabana Bay Beach Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 329,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-02-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Disney's Art of Animation Resort",
+      "location": {
+        "location_coordinate": "28.3525,-81.5470"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:22:48 +00:00",
+      "match": "Art of Animation",
+      "matched": [
+        {
+          "title": "Disney's Art of Animation Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 743,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Disney's Art of Animation Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 743,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-02-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Disney's Art of Animation Resort",
+      "location": {
+        "location_coordinate": "28.3525,-81.5470"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:22:52 +00:00",
+      "match": "Art of Animation",
+      "matched": [
+        {
+          "title": "Disney's Art of Animation Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 688,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Disney's Art of Animation Resort",
+          "stars": 3,
+          "is_paid": false,
+          "price": 688,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-03-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Holiday Inn Resort Orlando Suites Waterpark",
+      "location": {
+        "location_coordinate": "28.3530,-81.4950"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:22:55 +00:00",
+      "match": "Holiday Inn",
+      "matched": [
+        {
+          "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+          "stars": 3,
+          "is_paid": false,
+          "price": 179,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+          "stars": 3,
+          "is_paid": false,
+          "price": 179,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-03-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Holiday Inn Resort Orlando Suites Waterpark",
+      "location": {
+        "location_coordinate": "28.3530,-81.4950"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:22:58 +00:00",
+      "match": "Holiday Inn",
+      "matched": [
+        {
+          "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+          "stars": 3,
+          "is_paid": false,
+          "price": 187,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Holiday Inn Resort Orlando Suites - Waterpark by IHG",
+          "stars": 3,
+          "is_paid": false,
+          "price": 187,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-04-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Universal Endless Summer Resort Dockside Inn and Suites",
+      "location": {
+        "location_coordinate": "28.4631,-81.4655"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:08 +00:00",
+      "match": "Dockside",
+      "matched": [
+        {
+          "title": "Universal Endless Summer Resort - Dockside Inn and Suites",
+          "stars": 3,
+          "is_paid": false,
+          "price": 372,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Universal Endless Summer Resort - Dockside Inn and Suites",
+          "stars": 3,
+          "is_paid": false,
+          "price": 372,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-04-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Universal Endless Summer Resort Dockside Inn and Suites",
+      "location": {
+        "location_coordinate": "28.4631,-81.4655"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:19 +00:00",
+      "match": "Dockside",
+      "matched": [
+        {
+          "title": "Universal Endless Summer Resort - Dockside Inn and Suites",
+          "stars": 3,
+          "is_paid": false,
+          "price": 356,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Universal Endless Summer Resort - Dockside Inn and Suites",
+          "stars": 3,
+          "is_paid": false,
+          "price": 356,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    }
+  ],
+  "limitations": [
+    "Google Hotels listing prices collected by DataForSEO for the stated party and dates; not booking quotes and not checked on the hotel's own site",
+    "The provider does not state whether price is per night or for the whole stay; compare a 1-night and a multi-night search of the same hotel before using it",
+    "Taxes, resort fees and other mandatory charges may or may not be included; treat them as unknown",
+    "Null prices (provider 0, read by us as no price shown) are unknown, not free; a listing can change within minutes",
+    "discount_text and price_without_discount are Google's own comparisons, not verified savings; never publish them as a deal's savings",
+    "matched rows are a title substring match: use a figure only when exactly one unpaid row matches the named hotel",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "total_cost_usd": 0.032,
+  "completed_at": "2026-12-28T11:23:19.781Z"
+}

@@ -19,6 +19,35 @@ Owner, 12-27: "yes lets do these, deal pages have been good for us I think." The
 
 Candidate hubs to add to the watch list (operator confirms the exact URL and robots.txt): Carnival cruise deals, Royal Caribbean cruise deals (US), Atlantis offers/specials hub, Margaritaville at Sea current offers, LEGOLAND Florida deals. Already watched: NCL and Royal Caribbean promotion terms, Disney World and Disney Cruise offers, Universal, Great Wolf, Club Med, SeaWorld, Six Flags. Blocked earlier (no unchanged retry): MSC, beaches.com/specials, Kalahari.
 
+## Pricing for a family of 4 (owner D79, 2026-12-28: "do both")
+
+Dec 28's first check found nothing priceable: offer pages show "from" floors, not a family's price. Two lanes from now on.
+
+**A. Daily lane: offers we can already price.** Theme-park tickets and passes, hotel-plus-ticket packages, ski lift and lesson deals, water-park resorts with posted rates. Look here first each day; cruises never block the day's check.
+
+**B. Cruise test: one real sailing, read in headless Chromium.** Carnival first. Tested by the owner session 12-28 about 06:20 ET: robots.txt allows it, and the public search and itinerary pages opened normally (HTTP 200, no login, no form).
+
+- Search: `https://www.carnival.com/cruise-search?numadults=2&numchildren=2&port=MIA&currency=USD&locality=1&sort=fromprice`
+- Sailing: `https://www.carnival.com/itinerary/4-day-the-bahamas-cruise/miami/conquest/4-days/bhr?itinportcode=MIA&sailDate=02152027&numGuests=4&locality=1&currency=USD&roomType=IS`; change `numGuests` to 2 or 4. Wait about 12 seconds for the price.
+
+| Carnival Conquest, 4 days, Miami, Mon Feb 15 – Fri Feb 19, 2027, inside room | Shown | Total |
+|---|---|---|
+| 2 guests | from $227 average per person, 2-person room | ≈ $454 |
+| 4 guests | from $200 average per person, 4-person room | ≈ $800 |
+
+Observed 12-28 by the owner session; the search page says taxes and fees are included (confirm on the sailing page). Rounded averages, so totals are approximate. The page did not ask the kids' ages. Not established: tips, flights, whether an offer is already in the price. These dates are NYC's midwinter recess (G23 row 5). Re-read before publishing.
+
+Rules for B:
+- Read public pages by URL only. Never press Start Booking, hold a cabin, enter a name, age, email or any other detail, or log in. A block, CAPTCHA or refusal ends that line for the test (Royal Caribbean's robots.txt already answered 403: skip it).
+- At most 3 sailings per line per day, each URL once.
+- **"With the deal"** = the dated 4-guest total. **"Without the deal"** needs its own observed figure for the same sailing, room and party: the line's own displayed regular price, or our earlier dated read from when the offer was not running. Never use 4 × the 2-guest rate as "without": extra guests usually cost less even with no offer, so it would invent a saving.
+- No "without" figure → no saving claimed, no deal post (D21/D22). It may still ship as a labelled cost example ("a 4-day Bahamas cruise in February break ≈ $800 for 4, before tips and flights") on the February-break or cruise page.
+- Report after the first released example or 3 failed tries: did the page open, was a "without" price found, is it worth extending to Norwegian and Margaritaville at Sea.
+
+## Past deals list on /deals/ (owner D80, 2026-12-28)
+
+Ended deal pages keep their URL and "Ended" label but /deals/ does not link to them. Add a collapsed "Past deals we checked" list at the bottom of /deals/, above "How we check": one row per ended check from deal-checks.json (company, offer, dates it ran, what it saved a family of 4 or "couldn't be priced"), newest first, each linking to its page, grouped by year once there are two. Generated from `expires_on`, so a deal moves there by itself. Do not change canonicals, the sitemap (D46) or indexability, and never word an ended offer as if it were still open. One transaction, normal QA and three reviews.
+
 ## Success bar (review Jan 11 with the sprint)
 
 - At least 7 new verified deal checks by Jan 10, at least 4 of them real deals (≥5% for a family of 4).
