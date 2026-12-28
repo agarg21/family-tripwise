@@ -9,7 +9,7 @@ Approved.
 - D8 DataForSEO: Approved: Actions secret; ≤$0.50/batch, ≤$20 total.
 - D10 Pace (10-28): Approved: growth-first (fresh deals/events/news, social); maintenance only for live defects, dated deadlines.
 - D11 New URLs (10-28): Approved: /deals/ hub, page per deal check, /this-week/; expired items drop; other new URLs/redirects/noindex need a row.
-- D12 Social (10-28): Approved: verified-item posts via an Action (FB, IG, Threads, Pinterest), no filler/AI images of real places. Kill: "Paused".
+- D12 Social (10-28): Approved: verified-item posts (FB, IG, Threads, Pinterest), no filler/AI images of real places. Kill: "Paused".
 - D14 Zernio: Approved.
 - D15 Deal fast lane (10-29): Approved: hourly watch of official deal pages; post worthy verified ones same day.
 - D16 Deal scope (10-29): Approved: US, Mexico/Caribbean, US-port cruises; Europe if exceptional.
@@ -22,7 +22,7 @@ Approved.
 - D28 (11-02): Approved, standing: guide pages (not deals/posts/cards) ship on integrity + design pass, clarity ≥4 each, persona avg ≥3.5.
 - D30 Social (11-02): Approved: "for US families"; IG photo tag + 1 confirmed brand @mention; hashtags IG ≤5, Threads 1, FB 0; no auto follows/likes/comments.
 - D32 Growth (11-03): Approved: all in on durable holiday + Black Friday pages (new URLs, QUEUE G16). Not yet: newsletter, Pinterest.
-- D34 Holiday fast track (11-04): Approved for G16 pages/posts: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3; 4th cycle ok.
+- D34 Holiday fast track (11-04): Approved for G16 pages/posts: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3.
 - D35–D43: Approved: shareability (deals/posts/cards); G17; reels; O46–O50; Zernio stats; LV page.
 - D39 Hotel prices (11-05): Approved: no Tuesday samples; normal Fri–Sun weekend + Christmas/New Year weekend tables, dated (G18).
 - D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
@@ -36,9 +36,9 @@ Approved.
 - D56 (11-26): Approved: R2 school breaks + DataForSEO; expand deals/snow; no local parent FB groups.
 - D58 (11-27): Approved: OWNER.md limit 4 KB -> 6 KB; Muse reviews answered daily (AGENTS).
 - D59 (11-27): Approved: ~55 more resort conditions pages as each resort passes the automated read check.
-- D60 (11-28): Approved: room-setup pages (NYC model) per city; only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section (paraphrased, linked).
+- D60 (11-28): Approved: room-setup pages (NYC model) per city; only with 10+ hotels with sourced room facts. NYC page: add a "What NYC families actually booked" section.
 - D62 (11-29): Approved: quality program Dec-Feb: raise existing pages first, highest impressions first; automate research/refreshes; logged experiments.
-- D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife+2 kids OK; no employer). Approved: ski data automation (status fields, weekly kids' facts/deals, family-of-4 tickets) on outside timers.
+- D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no photo; Bloomberg, NYC area, wife+2 kids OK; no employer). Approved: ski data automation on outside timers.
 - D64 (11-29): Approved: ski sprint: crisp template, up to 74 new resort pages, parallel research (docs/plan/ski-sprint-2026-11-29.md).
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
 - D61 (11-29): Approved: NWS snow forecast on resort pages from the snowcam feed `forecast` block.
@@ -48,6 +48,7 @@ Approved.
 - D68 (12-07): Approved: picks 12-07 row 4 (ski title "Is <Resort> Open Today?", all pages).
 - D69 (12-24): Approved: GA4 like Conditions Now; privacy page first; totals-only daily snapshot. 12-25 "Yes": release (no EU/UK cookies). Spec docs/plan/analytics-2026-12.md.
 - D71 (12-27): Approved: sprint mode, docs/plan/sprint-2027-01.md (seasonal calendar, keep seasonal URLs, links, analytics, AI).
+- D72 (12-27): "go for it": build deal reality check page + CSV, docs/plan/deal-reality-check-2027-01.md.
 - D70 (12-26): owner "Yes, let's add tag": in_app tag on page_view like Conditions Now (spec step 2b). Post links already carry utm.
 - D72 (12-27): Approved: parent interview box, 5 cities (docs/plan/parent-interviews-2026-12.md; G25).
 

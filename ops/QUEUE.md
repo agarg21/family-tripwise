@@ -20,8 +20,8 @@ Spec docs/plan/parent-interviews-2026-12.md: box after the first hotel list on <
 
 ## R2 School breaks (D56): moved into G23 (seasonal-calendar-2027.md), 12-27.
 
-## R3 Authority (owner D66, 12-02; owner session; operator: D67 build only)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1 spec: docs/plan/deal-reality-check-2027-01.md (build after owner OK).
+## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1: build docs/plan/deal-reality-check-2027-01.md now (owner D72), before G23.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
