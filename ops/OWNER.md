@@ -22,7 +22,7 @@ Approved.
 - D28 (11-02): Approved, standing: guide pages (not deals/posts/cards) ship on integrity + design pass, clarity ≥4 each, persona avg ≥3.5.
 - D30 Social (11-02): Approved: "for US families"; IG photo tag + 1 confirmed brand @mention; hashtags IG ≤5, Threads 1, FB 0; no auto follows/likes/comments.
 - D32 Growth (11-03): Approved: all in on durable holiday + Black Friday pages (new URLs, QUEUE G16). Not yet: newsletter, Pinterest.
-- D34 Holiday fast track (11-04): Approved for G16 pages/posts: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3; 4th cycle ok; design P2s fixed in 48 h.
+- D34 Holiday fast track (11-04): Approved for G16 pages/posts: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3; 4th cycle ok.
 - D35–D43: Approved: shareability for deals/posts/cards only; G17; reels; O46–O50; Zernio stats; LV page.
 - D39 Hotel prices (11-05): Approved: no Tuesday samples; normal Fri–Sun weekend + Christmas/New Year weekend tables, dated (G18).
 - D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
@@ -52,7 +52,7 @@ Approved.
 - D70 (12-26): owner "Yes, let's add tag": in_app tag on page_view like Conditions Now (spec step 2b). Post links already carry utm.
 
 ## Owner tasks
-- T4: Qwoted live 12-07. T5: cron token renewed 12-09 (to Mar 9, 2027).
+- T4: Qwoted live 12-07. T5: cron token renewed 12-09 (to Mar 9, 2027). T6: Bing Webmaster live 12-27.
 - T3 (open): Zernio connections, ZERNIO_API_KEY (D14); PINTEREST_BOARD_ID.
 
 ## Open
