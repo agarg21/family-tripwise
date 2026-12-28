@@ -32,8 +32,15 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Online day tickets: Adult & Teen covers ages 13-74; Junior covers ages 6-12.",
+      "text": "Junior day tickets are ages 6 to 12. Under 6: no day ticket listed on the page we read; ask the resort.",
       "quote": "Junior (6-12) – Online",
+      "url": "https://www.powderhorn.com/tickets27/",
+      "observed_on": "2026-12-26"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Adult & Teen day tickets are ages 13 to 74.",
+      "quote": "Adult & Teen (13-74) – Online",
       "url": "https://www.powderhorn.com/tickets27/",
       "observed_on": "2026-12-26"
     },

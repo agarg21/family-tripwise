@@ -177,6 +177,16 @@ test("Bear Creek, Boston Mills Brandywine, Jack Frost: kid band first, adult ban
   assert.ok(ages.includes("Adult tickets are ages 19 to 60."));
 });
 
+test("Mad River Mountain, Northstar, Powderhorn: kid band first, other bands their own lines (Dec 27 third batch)", () => {
+  const t = (slug) => usableFacts(researchFor(slug)).filter((f) => f.field === "child_ticket_ages").map((f) => f.text);
+  for (const slug of ["mad-river-mountain", "northstar"]) {
+    assert.equal(t(slug)[0], "Child lift tickets are ages 5 to 12. Under 5: no ticket listed on the page we read; ask the resort.", slug);
+  }
+  assert.deepEqual(t("mad-river-mountain").slice(1), ["Adult lift tickets are ages 13 to 64."]);
+  assert.deepEqual(t("northstar").slice(1), ["Teen lift tickets are ages 13 to 18.", "Adult lift tickets are ages 19 to 64."]);
+  assert.deepEqual(t("powderhorn"), ["Junior day tickets are ages 6 to 12. Under 6: no day ticket listed on the page we read; ask the resort.", "Adult & Teen day tickets are ages 13 to 74."]);
+});
+
 test("a Vail-style second age picker is not a lift ticket age band (Dec 26 read)", () => {
   const rec = { slug: "x", name: "X", town: "T", observed_on: "2026-12-26", facts: [{ field: "child_ticket_ages", text: "X lists children ages 0 to 12 as one group.", quote: "Children (Ages 0-12)", url: "https://x.com/", observed_on: "2026-12-26" }] };
   assert.ok(validateResearch(rec).some((e) => /not the lift ticket age picker/.test(e)));

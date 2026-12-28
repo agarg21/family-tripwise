@@ -28,8 +28,15 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Lift tickets list Child as ages 5-12 and Adult as ages 13-64.",
+      "text": "Child lift tickets are ages 5 to 12. Under 5: no ticket listed on the page we read; ask the resort.",
       "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.skimadriver.com/",
+      "observed_on": "2026-12-26"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Adult lift tickets are ages 13 to 64.",
+      "quote": "Adult (Ages 13 - 64)",
       "url": "https://www.skimadriver.com/",
       "observed_on": "2026-12-26"
     },

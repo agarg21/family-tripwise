@@ -34,8 +34,22 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Lift tickets list Child as ages 5-12; Teen is ages 13-18 and Adult is ages 19-64.",
+      "text": "Child lift tickets are ages 5 to 12. Under 5: no ticket listed on the page we read; ask the resort.",
       "quote": "Child (Ages 5 - 12)",
+      "url": "https://www.northstarcalifornia.com/",
+      "observed_on": "2026-12-26"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Teen lift tickets are ages 13 to 18.",
+      "quote": "Teen (Ages 13 - 18)",
+      "url": "https://www.northstarcalifornia.com/",
+      "observed_on": "2026-12-26"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Adult lift tickets are ages 19 to 64.",
+      "quote": "Adult (Ages 19 - 64)",
       "url": "https://www.northstarcalifornia.com/",
       "observed_on": "2026-12-26"
     },
