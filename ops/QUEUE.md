@@ -4,7 +4,7 @@ NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
-No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar: docs/plan/holiday-calendar-2026.md; if nothing higher is due, take the earliest open row past its watch-from and mark it there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md. P3 lists moved to ops/runs (12-28 01Z). 
+No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar: docs/plan/holiday-calendar-2026.md; if nothing higher is due, take the earliest open row past its watch-from and mark it there. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md.
 
 ## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
 open · L · owner: D71 Approved · gate: none
@@ -14,10 +14,8 @@ docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one 
 open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
 Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
 
-## R2 School breaks (D56): moved into G23 (seasonal-calendar-2027.md), 12-27.
-
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Wave 1 sent 12-07. Order (timeliness): Christmas-weekend hotel jump (re-read, pitch); deal reality check; family ski day cost; Christmas Day open; family-room premium. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1: build docs/plan/deal-reality-check-2027-01.md (owner D72). Then docs/plan/black-friday-pass-prices-2027-01.md (owner D73). When both are live: /findings/ hub, docs/plan/findings-section-2027-01.md (owner D74); its bar and curiosity check apply to all three pages.
+Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1: build docs/plan/deal-reality-check-2027-01.md (owner D72). Then docs/plan/black-friday-pass-prices-2027-01.md (owner D73). When both are live: /findings/ hub, docs/plan/findings-section-2027-01.md (owner D74); its bar and curiosity check apply to all three pages.
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
@@ -25,7 +23,7 @@ Left: 7 venue costs mostly JS-only; Great Wolf brand page gated (no family-of-4 
 
 ## G19 Resort conditions pages (D47/D48; D64 sprint 11-29: 99 pages + /ski/ hub)
 open · M · owner: D47/D48/D64 · gate: none
-Counts: code only, daily (resort-status.json); first run each ET day updates status_* for not-yet-open resorts. D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. New feed resorts get a research file, then a page. Dec 26 artifact done (44ed5633); next Sat Jan 2. Leads: docs/research/resort-facts-reread-2026-12-26.md (Winter Park tubing sold-out done ffd9a9f1). Open: Jackson Hole family cost. Kid ticket ages dropped by numbersBacked: attitash (fix builds its page for the first time: own run, D59 new-page reviews); jackson-hole: its hand 'Kids' tickets' line now covers ticket ages (dedupe 695ef793), so its Dec 26 fact stays out; powder-mountain has season-pass bands only. Batch 3 done f1c69cf2 (Mad River, Northstar, Powderhorn). Bear Creek kids_ski_free (5 and under free) not shown: quote lacks '5' and kidTile returns the price tile first. Ski P3s (hub, Stevens Pass hours, tiles): ops/runs (12-25 05Z, 12-28 01Z).
+Counts: code only, daily (resort-status.json); first run each ET day updates status_* for not-yet-open resorts. D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. New feed resorts get a research file, then a page. Next artifact Sat Jan 2. Leads: docs/research/resort-facts-reread-2026-12-26.md (Winter Park tubing sold-out done ffd9a9f1). Open: Jackson Hole family cost. Kid ticket ages dropped by numbersBacked: attitash (fix builds its page for the first time: own run, D59 new-page reviews); jackson-hole: its hand 'Kids' tickets' line now covers ticket ages (dedupe 695ef793), so its Dec 26 fact stays out; powder-mountain has season-pass bands only. Bear Creek kids_ski_free (5 and under free) not shown: quote lacks '5' and kidTile returns the price tile first. Ski P3s (hub, Stevens Pass hours, tiles): ops/runs (12-25 05Z, 12-28 01Z).
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
@@ -54,7 +52,7 @@ open · L · owner: D62 Approved · gate: none
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
 One flag (or one operator's batch of flags) per run, before other items; live-site defects still first. For each flag: `changed` → read the official page once unless read <7 days ago (then use the extract) (WebSearch on the operator's domain, then WebFetch), verify what changed, update or add the deal check (deal-checks.json + docs/research/deal-checks-*.md) and today's queue if worth sharing; `blocked`/`unreachable` → do not retry; note it in G05 carry. Then delete the flag from flags.json in the same commit. A flag is a lead. On a flags.json push conflict, merge (never rebase) and keep the watcher's other flags.
-Deal template P3s: ops/runs (12-28 01Z). Re-reads: ops/HOLDS.md.
+Re-reads: ops/HOLDS.md.
 
 ## G11 Deal content v3: spend-vs-save + concise (posting resumed 10-31, D12)
 open · M · owner: D11/D15/D19/D21 Approved · gate: none; do first

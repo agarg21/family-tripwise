@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=3
-run: {id: 2026-12-28T06:04:07Z, started_at: 2026-12-28T06:04:07Z}
+run: none
 last_public_release: 6d2039e0 12-28 G16 NYC tubing holiday-week statuses (re-read Dec 27-28); before: ba57f1b3 (LV rooms "family suites")
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 06Z run (Dec 28 ET): 6d2039e0 G16 NYC tubing page holiday-week statuses re-read Dec 27-28 (Mount Peter closed Dec 28-29, most Dec 30-31 sessions sold out; Shawnee closed to Dec 30; Blue NYE party; persona 3.92, design 4.0, integrity PASS_WITH_P3 c2). NYC ski Big SNOW status update held (4 tests pin Dec 26; HOLDS line). NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D72 deal reality check build.
 - 12-28 05Z run (Dec 28 ET): ba57f1b3 picks 12-28 row 1, LV rooms page says "family suites" (persona 3.75, design 4.0, integrity PASS_WITH_P3 c2 after meta length fix). D77 Dec 28: LEGOLAND FL 2nd-day-free and Carnival 3rd/4th-free read, unpriced: no card (docs/research/deal-checks-2026-12-28-d77-legoland-carnival.md). Six Flags Gold-at-Silver rollover verified live (ended; BF page shows Disneyland). G16 NYE holds re-checked, no change. NEXT: G05 sweep after 06:00 ET (Dec 29 posts); D77 still wants a priced deal (try Atlantis/RC hubs from Jan 2).
-- 12-28 04Z run (Dec 27 ET) 2 G19 releases: f1c69cf2 kid ticket age bands on Mad River Mountain, Northstar, Powderhorn (persona 3.83, design 4.0, integrity P3); 695ef793 generator keeps one Kids' tickets row when a hand line covers it (Timberline duplicate gone; persona 3.92, design 4.0, integrity P3). No D77 deal check on Dec 27 ET. NEXT: first run after midnight ET: Dec 28 D77 deal check first, then G05 sweep (Dec 29 posts).
