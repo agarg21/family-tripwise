@@ -19,6 +19,16 @@
    },
    "bullets": [
     {
+     "label": "Dec 28 and 29",
+     "text": "Mount Peter is closed, and Shawnee says it is closed through Dec 30. Big SNOW, indoors, lists 9 a.m. to 9 p.m.",
+     "until": "2026-12-29"
+    },
+    {
+     "label": "Dec 30 and 31",
+     "text": "Mount Peter reopens. Still without a sold-out mark on Dec 28: Dec 30 at 4 p.m.; Dec 31 at 2:30 and 4 p.m.",
+     "until": "2026-12-31"
+    },
+    {
      "label": "Christmas Eve",
      "text": "Big SNOW, indoors, lists 10 a.m. to 6 p.m., holiday price not listed. Shawnee lists sessions, but its own forecast was rain and 66°F",
      "until": "2026-12-24"
@@ -43,7 +53,7 @@
    ],
    "picks": [
     {
-     "label": "Kids about 5 and 8, Dec 26 to Jan 3",
+     "label": "Kids about 5 and 8, Dec 30 to Jan 3",
      "ids": [
       "mount-peter"
      ],
@@ -57,8 +67,8 @@
      ],
      "why": "Its Little Tikes hill has a carpet lift. From 33 inches, Camelback allows a double tube with an adult.",
      "dated": {
-      "until": "2026-12-28",
-      "text": "Camelback's tubing was not open on Dec 21."
+      "until": "2027-01-03",
+      "text": "Camelback's tubing was still closed on Dec 27, though its skiing is open."
      }
     },
     {
@@ -91,8 +101,8 @@
      ],
      "why": "24 straight-line miles from Midtown; $39 a weekend session.",
      "dated": {
-      "until": "2026-12-28",
-      "text": "Campgaw was not open yet on Dec 21."
+      "until": "2027-01-03",
+      "text": "Campgaw was not open yet on Dec 27."
      }
     },
     {
@@ -103,8 +113,8 @@
      "why": "$120 for four single tubes, Friday to Sunday. Mount Peter is $196 and Shawnee $216.",
      "price_pick": true,
      "dated": {
-      "until": "2026-12-28",
-      "text": "Holiday Mountain was not open yet on Dec 21."
+      "until": "2027-01-04",
+      "text": "Holiday Mountain was not open yet on Dec 28."
      }
     }
    ],
@@ -166,9 +176,15 @@
        "read": "2026-12-21"
       },
       {
-       "label": "Snow report, dated Dec 14",
+       "label": "Session calendar, open days and sold-out sessions",
+       "url": "https://shop.mtpeter.com/tubing",
+       "read": "2026-12-28",
+       "status": true
+      },
+      {
+       "label": "Snow report, dated Dec 27",
        "url": "https://mtpeter.com/snow-report/",
-       "read": "2026-12-21",
+       "read": "2026-12-28",
        "status": true
       }
      ],
@@ -178,22 +194,26 @@
      },
      "status": {
       "open": true,
-      "read": "2026-12-21",
-      "note": "Its Dec 14 report said open on weekends; its shop has no sessions Dec 22 to 25, then five a day to Jan 3",
+      "read": "2026-12-28",
+      "note": "Its Dec 27 report says it is closed Dec 28 and 29 and reopens Dec 30 with tubing",
       "alert": {
-       "until": "2026-12-25",
-       "text": "next sessions Dec 26"
+       "until": "2026-12-29",
+       "text": "closed Dec 28 and 29, back Dec 30"
       },
-      "word": "Tubing has started"
+      "word": "Open for the season"
      },
      "dated": [
       {
        "until": "2027-01-03",
-       "text": "Dec 26 to Jan 3 sessions start at 9:30 and 11 a.m., 12:45, 2:30 and 4 p.m., all at the weekend price"
+       "text": "Dec 30 to Jan 3 sessions start at 9:30 and 11 a.m., 12:45, 2:30 and 4 p.m., all at the weekend price"
       },
       {
-       "until": "2026-12-28",
-       "text": "One session had already sold out on Dec 21: Dec 28 at 12:45 p.m."
+       "until": "2027-01-01",
+       "text": "Sold out when we checked Dec 28: Dec 30 9:30 a.m. to 2:30 p.m., Dec 31 9:30 a.m. to 12:45 p.m., Jan 1 11 a.m."
+      },
+      {
+       "until": "2027-01-06",
+       "text": "Its calendar has tubing closed Jan 4 to 6"
       }
      ],
      "book": {
@@ -203,10 +223,10 @@
      "table_detail": "$196 for 4. Weekdays $40 a person.",
      "holiday": {
       "until": "2027-01-03",
-      "table_price": "$49 a person, Dec 26 to Jan 3",
+      "table_price": "$49 a person, Dec 30 to Jan 3",
       "table_detail": "$196 for 4. Other weekdays $40 a person.",
       "card_figure": "$196",
-      "card_small": "for 4, any session Dec 26 to Jan 3, estimate"
+      "card_small": "for 4, any session Dec 30 to Jan 3, estimate"
      }
     },
     {
@@ -246,7 +266,7 @@
       {
        "label": "Hours",
        "url": "https://www.bigsnowamericandream.com/hours-directions/",
-       "read": "2026-12-21",
+       "read": "2026-12-27",
        "status": true
       },
       {
@@ -261,7 +281,7 @@
      },
      "status": {
       "open": true,
-      "read": "2026-12-21",
+      "read": "2026-12-27",
       "note": "Indoor snow"
      },
      "dated": [
@@ -324,9 +344,9 @@
        "read": "2026-12-21"
       },
       {
-       "label": "Snow report, dated Dec 18",
+       "label": "Snow report, dated Dec 24",
        "url": "https://shawneemt.com/snow-report/",
-       "read": "2026-12-21",
+       "read": "2026-12-27",
        "status": true
       },
       {
@@ -340,27 +360,19 @@
       "small": "weekend or holiday session for 4, estimate"
      },
      "status": {
-      "open": true,
-      "read": "2026-12-21",
-      "note": "Its Dec 18 report had 5 tubing lanes open; it plans to run daily from Dec 24, weather permitting",
+      "open": false,
+      "closed": true,
+      "read": "2026-12-27",
+      "note": "Its Dec 24 report: closed through Dec 30, with snowmaking aimed at reopening Dec 31",
       "alert": {
-       "until": "2026-12-23",
-       "text": "next listed day Dec 24"
-      },
-      "word": "Tubing has started"
+       "until": "2027-01-03",
+       "text": "its Dec 24 report aimed to reopen Dec 31"
+      }
      },
      "dated": [
       {
-       "until": "2026-12-24",
-       "text": "Dec 24: 9:30 and 11 a.m., 12:30 and 2 p.m. Its report forecast rain and 66°F"
-      },
-      {
-       "until": "2026-12-25",
-       "text": "Dec 25: 11 a.m., 12:30 and 2 p.m."
-      },
-      {
        "until": "2027-01-01",
-       "text": "Dec 26 to Jan 1: starts at 9:30 and 11 a.m., 12:30 and 2 p.m.; 3:30 and 5:30 p.m. only if night skiing is open; skiing hadn't started as of Dec 21"
+       "text": "When it runs, Dec 26 to Jan 1 sessions start at 9:30 and 11 a.m., 12:30 and 2 p.m.; 3:30 and 5:30 p.m. only with night skiing"
       }
      ],
      "book": {
@@ -405,7 +417,7 @@
       {
        "label": "Home page",
        "url": "https://skiholidaymtn.com/",
-       "read": "2026-12-21",
+       "read": "2026-12-28",
        "status": true
       }
      ],
@@ -415,8 +427,8 @@
      },
      "status": {
       "open": false,
-      "read": "2026-12-21",
-      "note": "Its site says an opening day update is coming soon"
+      "read": "2026-12-28",
+      "note": "Its home page says it is not open yet because of warm weather, with no opening date"
      },
      "dated": [
       {
@@ -467,6 +479,12 @@
        "url": "https://www.skicampgaw.com/hours-of-operation",
        "read": "2026-12-21",
        "status": true
+      },
+      {
+       "label": "Tubing page, opening status",
+       "url": "https://www.skicampgaw.com/tubing",
+       "read": "2026-12-27",
+       "status": true
       }
      ],
      "card_figure": {
@@ -475,8 +493,8 @@
      },
      "status": {
       "open": false,
-      "read": "2026-12-21",
-      "note": "Its page gives no opening date"
+      "read": "2026-12-27",
+      "note": "Its tubing page says not yet open for the season, with no date"
      },
      "table_detail": "$156 for 4, if all are 48 inches. Mon–Thu $33 a person."
     },
@@ -503,6 +521,12 @@
        "label": "Parking and entrance, same page",
        "url": "https://mountaincreek.com/activities-events/snowtubing/",
        "read": "2026-11-24"
+      },
+      {
+       "label": "Snowtubing page, opening status",
+       "url": "https://mountaincreek.com/activities-events/snowtubing/",
+       "read": "2026-12-27",
+       "status": true
       }
      ],
      "card_figure": {
@@ -511,8 +535,8 @@
      },
      "status": {
       "open": false,
-      "read": "2026-12-21",
-      "note": "Its page says the tubing opening day is coming soon"
+      "read": "2026-12-27",
+      "note": "Its page still says the tubing opening day is coming soon"
      }
     },
     {
@@ -535,9 +559,9 @@
        "read": "2026-12-21"
       },
       {
-       "label": "Snow report, dated Dec 20",
+       "label": "Snow report, dated Dec 27",
        "url": "https://conditions.camelbackresort.com/conditions/snow-report/",
-       "read": "2026-12-21",
+       "read": "2026-12-27",
        "status": true
       }
      ],
@@ -547,8 +571,8 @@
      },
      "status": {
       "open": false,
-      "read": "2026-12-21",
-      "note": "Skiing opened Dec 20 with tubing closed; its page says stay tuned for an opening day"
+      "read": "2026-12-27",
+      "note": "Skiing is open; its Dec 27 report had Tubing I and II closed, and its page says stay tuned for an opening day"
      }
     },
     {
@@ -578,13 +602,13 @@
       {
        "label": "Home page",
        "url": "https://www.skibluemt.com/",
-       "read": "2026-12-21",
+       "read": "2026-12-27",
        "status": true
       },
       {
-       "label": "Pocono tourism board, Dec 10",
-       "url": "https://www.poconomountains.com/blog/post/spots-to-go-snow-tubing-in-the-poconos/",
-       "read": "2026-12-21",
+       "label": "Tube in the New Year event",
+       "url": "https://www.skibluemt.com/events/tube-in-the-new-year-2027/",
+       "read": "2026-12-28",
        "status": true
       }
      ],
@@ -594,16 +618,20 @@
      },
      "status": {
       "open": false,
-      "read": "2026-12-21",
-      "note": "Its home page gives no date: as soon as the weather allows",
-      "projected": "2026-12-23",
-      "projected_by": "The Pocono tourism board"
+      "read": "2026-12-27",
+      "note": "Its home page says skiing returns Dec 28 and snow tubing stays closed, with no date"
      },
      "short_name": "Blue Mountain",
      "book": {
       "label": "Tickets by date",
       "url": "https://skibluemt.com/snow-tubing-tickets"
-     }
+     },
+     "dated": [
+      {
+       "until": "2026-12-31",
+       "text": "Its New Year's Eve tubing party, Dec 31, 7 p.m. to midnight, lists unlimited tubing, a dinner buffet and a DJ; price not listed, online tickets only. It may depend on tubing opening"
+      }
+     ]
     }
    ],
    "open_first": true,
@@ -611,9 +639,9 @@
    "picks_note": "Our picks from the parks' published rules, not from a visit. Outdoor days depend on snow and most tickets can't be refunded, so check the park's page the day before.",
    "answer_now": {
     "until": "2027-01-03",
-    "label": "Mount Peter, family of 4, Dec 26 to Jan 3",
+    "label": "Mount Peter, family of 4, Dec 30 to Jan 3",
     "figure": "$196",
-    "basis": "Warwick, NY, about an hour away. $49 each, 90 minutes. Needs snow; no refunds. Estimate, read Dec 21.",
+    "basis": "Warwick, NY. $49 each. Most Dec 30–31 sessions sold out by Dec 28. Estimate, price read Dec 21.",
     "hill": "mount-peter"
    },
    "open_label": "Already running this winter",
