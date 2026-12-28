@@ -26,7 +26,7 @@ At the six SeaWorld-family parks we read both before and during the Black Friday
 
 ## What the operator builds (QUEUE R3, after the deal reality check)
 
-- One page, suggested /deals/theme-park-passes-black-friday-prices.html. Record the SERP check first ("when do theme park Black Friday sales start", "best time to buy SeaWorld Fun Card"); if there is no distinct job, make it a section of the deal reality check page instead.
+- One page, at /findings/theme-park-passes-black-friday-prices.html (findings section, D74; changed 2026-12-28). Record the SERP check first ("when do theme park Black Friday sales start", "best time to buy SeaWorld Fun Card"); if there is no distinct job, make it a section of the deal reality check page instead.
 - Top: the finding in one line, the LEGOLAND counterexample, one small line or dot chart (price by read date, one line per park), then the table with read dates.
 - CSV of every dated read behind the chart: park, pass, date read, sale name, price, "regular" price shown, source URL. Offer both for reuse with a credit link.
 - Integrity reviewer checks each row against the dated notes. Persona and design reviews as usual. Keep the URL and refresh it in Nov 2027.

@@ -37,3 +37,7 @@ When a site's published price or date disagrees with our own dated read of the o
 - Use a hotel only when both weekends returned exactly one unpaid match with a price. Report every usable hotel, up or down, and how many were lost.
 - Report the median change per city, and how many rose and fell. Fewer than 10 usable pairs in a city: no headline for that city.
 - Limits: listed prices on one day, not booking quotes; taxes and fees unknown; Feb 12-14 is also Valentine's weekend, so the change can't be credited to school break alone.
+
+## No pitches for the deal reality check (owner session, 2026-12-28)
+
+Do not draft or send pitches for /deals/holiday-family-travel-deals-checked.html. It is a record of checked offers, not a finding, and one claim on it is being corrected. The first finding to pitch will be named here with its final link.

@@ -18,7 +18,13 @@ Not a blog and not news. No posting schedule. A finding is published only when i
 
 Headline finding → what most people assume, against what we saw → one chart → "what to do about it" in 2-3 bullets → short note in the owner's own words (he writes or approves it; never drafted as his without that) → table → CSV and reuse-with-credit line → how we checked, sample and limits → what we don't know.
 
-## Build (operator, after the deal reality check and Black Friday pages are live)
+## Order change (owner session, 2026-12-28)
+
+The owner expected the first finding to sit in this section; it went live under /deals/ because the D72 plan was written before D74. So: build the hub now, before the Black Friday page; every new finding, Black Friday passes included, is published under /findings/. Moving the live page (/deals/holiday-family-travel-deals-checked.html) needs its own Approved row in ops/OWNER.md (URL change): do not move it without one. It stays under /deals/ as a record of checked offers and is not a finding: the owner asked what a parent gains from "13 had no family price at all" (2026-12-28) and it fails bar 1 and bar 4. Do not put it on the hub or pitch it.
+
+**Correction needed on the live page (treat as a live-site defect):** "had no family price at all" overstates it. We read the offer pages, not the booking pages. Carnival's public sailing pages do show a price for 4 (read 2026-12-28), so say "the offer page didn't show what a family of 4 pays" everywhere: headline block, intro, CSV column, meta description, structured data and any page that repeats it.
+
+## Build (operator; hub first, see the order change above)
 
 - Hub at /findings/, titled "What we found": one card per finding with the headline number, one line and the date checked. Newest or most surprising first; no empty slots, no "coming soon".
 - Existing pages keep their URLs; the hub links to them. New findings go under /findings/ unless they fit an existing section better.
@@ -30,12 +36,20 @@ Headline finding → what most people assume, against what we saw → one chart 
 | Page | Headline to test | Basis and limit |
 |---|---|---|
 | holidays/holiday-hotel-prices-family-of-4.html (live) | "Same hotels, four weeks apart: Christmas more than doubled the price in New York. In Las Vegas it was cheaper." | Christmas weekend against Jan 22-24, family of 4, seen Dec 2. New York: 4 of 4 hotels up, median +128%. Las Vegas: 4 of 4 down, median -10%. Only 4 hotels per city; say so beside the claim. |
-| Deal reality check (queued) | "Kids sail free. We still couldn't find out what the family pays." | 13 of 32 offers could not be priced for a family of 4. |
+| Kids sail free (new, first to build after the hub) | "Kids sail free? Adding two kids still raised the cruise price by about three-quarters." Test the wording; use only what the full sample shows. | Pilot below: 3 Carnival sailings, +76% to +79%. Not publishable yet. |
 | Black Friday passes (queued) | "Waiting for Black Friday never made these theme-park passes cheaper. At three parks it cost more." | 6 parks; LEGOLAND New York is the counterexample. |
 
 ## Ideas to test next (hypotheses, not findings)
 
-- **Kids sail free:** price the same sailings for 2 adults, then 2 adults + 2 kids. Assumption: the kids add only taxes. Parents on Reddit repeatedly report hundreds more.
+- **Kids sail free: pilot done 2026-12-28, promising.** Carnival's public sailing pages, cheapest inside room, 2 guests against 4, while Carnival advertised free cruise fare for 3rd/4th guests on select sailings (offer ended Dec 28). The site shows a rounded average per person; totals are ours.
+
+  | Sailing from Miami | 2 guests | 4 guests | Two more guests add |
+  |---|---|---|---|
+  | Conquest, Feb 15-19, 2027 | $227 x 2 = $454 | $200 x 4 = $800 | $346 (+76%) |
+  | Sunrise, Feb 6-11, 2027 | $236 x 2 = $472 | $211 x 4 = $844 | $372 (+79%) |
+  | Sunrise, Nov 28 - Dec 2, 2027 | $246 x 2 = $492 | $217 x 4 = $868 | $376 (+76%) |
+
+  Before it can be a finding: (1) at least 12 dated sailings, several ports and lengths, school-break and ordinary weeks, and a second cruise line whose pages open normally; (2) for each, whether the line itself marks that sailing as included in a kids-free offer: we do not know this for the three above, so never write that these kids "sailed free"; (3) how much of the difference is taxes and fees; (4) whether 2 and 4 guests get the same room type; (5) the page did not ask ages, so say "guests". Read by URL only, no booking steps, at most 3 sailings per line per day (D79 rules). Search first for who has published this.
 - **The two-week shift:** the same hotels on a peak weekend and two weeks later, for February break and spring break. Collect both dates in the G23 price reads so the result is ready before families book.
 - **The fifth person:** the same hotel and night for 4, then 5 people: how many hotels stop showing a room, and the price jump where they don't. Others publish single-hotel prices; check for a multi-city study first.
 - **Connecting rooms:** 68 of the 100 hotels on our room pages don't say in what we read whether rooms connect. Others have counted this too, so pair it with hotel staff answers if they arrive.
