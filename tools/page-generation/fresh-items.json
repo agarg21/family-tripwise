@@ -2418,8 +2418,8 @@
       "id": "nyc-hudson-yards-carousel-lights-2026",
       "type": "event",
       "city": "New York City",
-      "title": "Hudson Yards, Manhattan: free carousel and light show, carousel ends Wed Dec 30",
-      "when": "Carousel: daily to December 30, 2026, noon to 7 p.m.; December 24, 11 a.m. to 4 p.m.; closed December 25. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
+      "title": "Hudson Yards, Manhattan: free carousel and Vessel light show; carousel ends Wed Dec 30",
+      "when": "Carousel: daily to December 30, 2026, noon to 7 p.m. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
       "cost": "Free: carousel rides and the light show, per Hudson Yards. Going inside the Vessel and the Edge deck need paid tickets.",
       "booking": "No ticket is listed for the carousel or the light show. Take the 7 train to 34 St–Hudson Yards, about 8 minutes from Grand Central; the station has an elevator.",
       "family": "The first light show is at 4 p.m., early enough for small kids. No age or height rule is posted for the carousel, so ask before you line up. Both are outdoors, and no bad-weather rule is posted.",
@@ -2432,29 +2432,21 @@
         },
         {
           "label": "Hudson Yards: getting there",
-          "url": "https://www.hudsonyardsnewyork.com/stories/how-get-hudson-yards/"
+          "url": "https://www.hudsonyardsnewyork.com/stories/how-get-hudson-yards/",
+          "checked_on": "2026-12-19"
         }
       ],
-      "observed_on": "2026-12-19",
+      "observed_on": "2026-12-28",
       "starts_on": "2026-12-03",
       "sort_on": "2026-12-30",
       "expires_on": "2026-12-30",
       "third_party": false,
       "post": {
-        "when": "Carousel noon to 7 p.m. through Dec 30; 11 to 4 on Dec 24, closed Dec 25. Lights from 4 p.m. through Jan 7.",
+        "when": "Carousel noon to 7 p.m., last day Wed Dec 30. Lights every 30 min from 4 p.m. through Jan 7.",
         "cost": "Free carousel rides and free light show.",
         "catch": "Both are outdoors, so dress warm. 7 train to 34 St–Hudson Yards.",
         "chip": "The first light show is at 4 p.m., early enough for small kids."
-      },
-      "changes": [
-        {
-          "from_on": "2026-12-25",
-          "when": "Carousel: closed December 25, then daily to December 30, 2026, noon to 7 p.m. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
-          "post": {
-            "when": "Carousel closed Dec 25, back Sat Dec 26, noon to 7 p.m., through Dec 30. Lights from 4 p.m. through Jan 7."
-          }
-        }
-      ]
+      }
     },
     {
       "id": "san-antonio-alamo-bowl-river-rally-2026",
@@ -2616,6 +2608,35 @@
         "cost": "Free: no charge is listed.",
         "catch": "Ages vary: Egleston 2-7, South Boston 3-7, North End 4-10. Call first to ask about sign-up.",
         "chip": "Crafts, stories or games, says a local events site. Countdown at noon, then home for a nap."
+      }
+    },
+    {
+      "id": "nyc-brooklyn-childrens-museum-noon-years-eve-2026",
+      "type": "event",
+      "city": "New York City",
+      "title": "Brooklyn Children's Museum Noon Year's Eve: free entry Thu Dec 31, 11:55 a.m. countdown",
+      "when": "Thursday, December 31, 2026. Party 11 a.m. to 3 p.m., countdown and sparkling cider toast at 11:55 a.m. The museum opens at 10 and closes early at 3 that day; closed January 1.",
+      "cost": "Free entry Dec 31, 10 a.m. to 3 p.m., per the museum. Other days cost $15 per person, about $60 for 2 adults and 2 kids (no under-1 rule is listed); a normal Thursday is free only from 2 to 5 p.m.",
+      "booking": "No ticket is needed for free entry, per the museum. It has an RSVP link, and free Thursday tickets can be reserved online or picked up at the door. Subway: 3 to Kingston Av, C to Kingston–Throop Avs, or A or C to Nostrand Av.",
+      "family": "The 11:55 countdown lets you leave before nap time. No age limit or under-1 rule is listed, and the visit page doesn't say which station has an elevator, so check before you bring a stroller. Group visits are limited on free Thursdays.",
+      "official_url": "https://www.brooklynkids.org/programs/noon-years-eve/",
+      "source_label": "Brooklyn Children's Museum: Noon Year's Eve",
+      "more_sources": [
+        {
+          "label": "Brooklyn Children's Museum: visit (hours, $15 admission, Dec 31 and Jan 1)",
+          "url": "https://www.brooklynkids.org/visit/"
+        }
+      ],
+      "observed_on": "2026-12-27",
+      "starts_on": "2026-12-31",
+      "sort_on": "2026-12-31",
+      "expires_on": "2026-12-31",
+      "third_party": false,
+      "post": {
+        "when": "Thu Dec 31, 10 a.m. to 3 p.m.; countdown and cider toast at 11:55 a.m.",
+        "cost": "Free that day. Other days $15 each, about $60 for 2 adults + 2 kids.",
+        "catch": "Normal Thursdays are free only 2-5 p.m. No ticket needed; RSVP online. Closed Jan 1.",
+        "chip": "Countdown at 11:55 a.m., so you can leave before nap time."
       }
     },
     {
