@@ -160,10 +160,16 @@ test("Kids' tickets never shows only an adult age band (Mount Snow, Wilmot, Dec 
     if (!ages.length) continue;
     assert.ok(agesIn(ages[0].text) || /\bfree\b|under|kids?\b|child|junior|youth/i.test(ages[0].text) && !/^adult/i.test(ages[0].text), `${slug}: first kids' ticket line has no kid age: ${ages[0].text}`);
   }
-  for (const slug of ["mount-snow", "wilmot", "keystone"]) {
+  for (const slug of ["mount-snow", "wilmot", "keystone", "boston-mills-brandywine", "jack-frost-big-boulder"]) {
     const ages = usableFacts(researchFor(slug)).filter((f) => f.field === "child_ticket_ages").map((f) => f.text);
     assert.match(ages[0], /^Child lift tickets are ages \d+ to \d+; the page we read lists no ticket for kids under \d+, so check its ticket page\.$/, slug);
   }
+});
+
+test("Bear Creek youth ticket line says the kid band first; adult band is its own line (Dec 27 second batch)", () => {
+  const ages = usableFacts(researchFor("bear-creek")).filter((f) => f.field === "child_ticket_ages").map((f) => f.text);
+  assert.match(ages[0], /^Youth tickets cover ages 6 to 18/);
+  assert.ok(ages.includes("Adult tickets are ages 19 to 60."));
 });
 
 test("a Vail-style second age picker is not a lift ticket age band (Dec 26 read)", () => {

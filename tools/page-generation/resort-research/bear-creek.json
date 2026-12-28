@@ -26,8 +26,15 @@
   "facts": [
     {
       "field": "child_ticket_ages",
-      "text": "Youth tickets (with seniors 61-69) cover ages 6 to 18; adult tickets are ages 19 to 60.",
+      "text": "Youth tickets cover ages 6 to 18 (the same ticket also covers seniors 61 to 69).",
       "quote": "Ages 6-18 & 61-69. Valid open to Close.",
+      "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lift-tickets-packages/",
+      "observed_on": "2026-12-26"
+    },
+    {
+      "field": "child_ticket_ages",
+      "text": "Adult tickets are ages 19 to 60.",
+      "quote": "Ages 19-60. Valid Open to Close.",
       "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/lift-tickets-packages/",
       "observed_on": "2026-12-26"
     },
