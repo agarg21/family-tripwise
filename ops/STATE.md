@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=18
-run: none
+run: {id: 2026-12-28T22:04:15Z, started_at: 2026-12-28T22:04:15Z}
 last_public_release: fe6ade8a 12-28 R3 D72 correction: /deals/holiday-family-travel-deals-checked.html + CSV now say the offer page didn't show a family-of-4 price (not 'no family price at all'); before: befbac30 (D72 page)
 active: none
 
