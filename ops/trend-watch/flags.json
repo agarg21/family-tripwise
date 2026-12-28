@@ -1,6 +1,46 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-fb4a6e94ae",
+      "city": "New York City",
+      "title": "NYC, Long Island, N.J. bracing for nor'easter impacts",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/nyc-long-island-n-j-bracing-for-noreaster-impacts/",
+          "published": "2026-12-28T11:47Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/nyc-long-island-weather-noreaster-coastal-flooding/",
+          "published": "2026-12-28T12:55Z"
+        }
+      ],
+      "first_seen": "2026-12-28T13:05Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:christmas"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:christmas eve",
+          "place:long island"
+        ]
+      },
+      "matched_terms": [
+        "christmas",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
