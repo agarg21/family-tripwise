@@ -41,26 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l1352daf6f85c": "2026-12-28T19:00Z",
-    "t38326c50c530": "2026-12-28T19:00Z",
-    "l9628728856e9": "2026-12-28T19:00Z",
-    "tbcf59f7264ee": "2026-12-28T19:00Z",
-    "ld1f6e036c3ab": "2026-12-28T19:00Z",
-    "tbf2f3726b13e": "2026-12-28T19:00Z",
-    "l27f9acd77d9a": "2026-12-28T19:00Z",
-    "ta5127e6f16e2": "2026-12-28T19:00Z",
-    "lfd68e54b2812": "2026-12-28T19:00Z",
-    "t761661dd555b": "2026-12-28T19:00Z",
-    "ld8fde24244bc": "2026-12-28T19:00Z",
-    "ta1ec15082a53": "2026-12-28T19:00Z",
-    "l8ca9f897e36c": "2026-12-28T19:00Z",
-    "t7b9985114b81": "2026-12-28T19:00Z",
-    "laa090cd3d3e1": "2026-12-28T19:00Z",
-    "t0e224b14eb83": "2026-12-28T19:00Z",
-    "l3e03d1a731f5": "2026-12-28T19:00Z",
-    "tfa423b69d5ef": "2026-12-28T19:00Z",
-    "lda3822de7bd2": "2026-12-28T19:00Z",
-    "tc3a2b6873d3c": "2026-12-28T19:00Z",
     "l6f0de5677a4a": "2026-12-28T20:00Z",
     "t87b545fdb31f": "2026-12-28T20:00Z",
     "la2f92e98bfe9": "2026-12-28T20:00Z",
@@ -550,9 +530,18 @@
     "lec8f0f115d6b": "2027-01-02T18:00Z",
     "tb916a54dc03c": "2027-01-02T18:00Z",
     "lee9bb55e9c91": "2027-01-02T18:00Z",
-    "t4344a35e16f0": "2027-01-02T18:00Z"
+    "t4344a35e16f0": "2027-01-02T18:00Z",
+    "l996e51b6bc6b": "2027-01-02T19:00Z",
+    "t953199519c22": "2027-01-02T19:00Z",
+    "lfd1d55654b17": "2027-01-02T19:00Z",
+    "td31f58b93dfa": "2027-01-02T19:00Z",
+    "lcdd8dbe87b26": "2027-01-02T19:00Z",
+    "tdf0aeb490b57": "2027-01-02T19:00Z"
   },
   "recent": [
+    {"k":"996e51b6bc6b","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/high-school-basketball/2026/12/28/michael-obriens-holiday-tournament-notebook-for-dec-28-2026","h":"Michael O'Brien's holiday tournament notebook for Dec. 28, 2026","p":"2026-12-28T18:52Z","fs":"2026-12-28T19:05Z","t":"2026-12-28T18:52Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["2026","published<24h"],"actionable":["date:dec. 28"]}},
+    {"k":"cdd8dbe87b26","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/sports/carla-metts-holiday-bowl-nascar/","h":"Arizona vs. Duke: More than just a Holiday Bowl matchup","p":"2026-12-28T18:37Z","fs":"2026-12-28T19:05Z","t":"2026-12-28T18:37Z","s":6,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["2026","published<24h"],"actionable":[]}},
+    {"k":"fd1d55654b17","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/cta-offering-free-rides-for-new-years-eve-2/","h":"CTA offering free rides for New Year's Eve","p":"2026-12-28T18:23Z","fs":"2026-12-28T19:05Z","t":"2026-12-28T18:23Z","s":8,"g":{"fit":["city:Chicago","topic:new year's eve,fireworks"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","price:free"]},"f":"t-c78cb5818d","pr":"normal"},
     {"k":"07bfdbd49823","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/state-of-emergency-nj-weather-noreaster/","h":"Watch Live: Gov. Sherrill gives update on nor'easter as New Jersey is under state of emergency","p":"2026-12-28T17:57Z","fs":"2026-12-28T18:04Z","t":"2026-12-28T17:57Z","s":6,"g":{"fit":["city:New York City (local outlet)","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve"]}},
     {"k":"ec8f0f115d6b","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/sweet-tradition-la-panadera-opens-rosca-de-reyes-preorders-dec-30-three-kings-day-bakery-san-antonio-january-pickup/273-78be3a92-5600-417b-98e3-ad62b27f4e89","h":"A sweet tradition returns: La Panadería opens Rosca de Reyes preorders Dec. 30","p":"2026-12-28T17:44Z","fs":"2026-12-28T18:04Z","t":"2026-12-28T17:44Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["returns","opens","published<24h"],"actionable":["date:dec. 30","price:$2"]},"f":"t-f79be538cb","pr":"normal"},
     {"k":"ee9bb55e9c91","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/local/chantilly/people-rescued-elevator-udvar-hazy-virginia-air-and-space-museum/65-c5261b0b-be73-41e7-89b8-f7e5e49351f2","h":"Nearly 2 dozen people rescued from elevator at Virginia Air and Space Museum","p":"2026-12-28T17:30Z","fs":"2026-12-28T18:04Z","t":"2026-12-28T17:30Z","s":4,"g":{"fit":["city:Washington DC (local outlet)","topic:museum"],"novelty":["published<24h"],"actionable":["place:space museum"]},"e":["space museum"]},
@@ -571,7 +560,6 @@
     {"k":"958e81b80ab7","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/national/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/","h":"Powerful storms bringing heavy rain, snow to the East and West US coasts","p":"2026-12-28T14:39Z","fs":"2026-12-28T15:04Z","t":"2026-12-28T14:39Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:snow,holiday"],"novelty":["returning","published<24h"],"actionable":["date:monday"]}},
     {"k":"869aaf1e9044","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/winter-lantern-festival-queens-county-farm-museum/","h":"Don't miss this glowing winter lantern festival at a historic 47-acre Queens farm dating back to 1697","p":"2026-12-28T14:28Z","fs":"2026-12-28T15:04Z","t":"2026-12-28T14:28Z","s":6,"g":{"fit":["city:New York City","topic:festival"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"ffbedac01d99","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/flatbush-building-collapse-brooklyn-family-displaced-permanent-housing/","h":"Flatbush building collapse leaves Brooklyn family hoping for a fresh start","p":"2026-12-28T14:24Z","fs":"2026-12-28T15:04Z","t":"2026-12-28T14:24Z","s":6,"g":{"fit":["city:New York City","family:family"],"novelty":["new","published<24h"],"actionable":[]}},
-    {"k":"520acdbc2c3a","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/28/moody-tongues-famous-12-layer-chocolate-cake-gets-a-holiday-makeover/","h":"Moody Tongue's Famous 12-Layer Chocolate Cake Gets A Holiday Makeover","p":"2026-12-28T13:54Z","fs":"2026-12-28T15:04Z","t":"2026-12-28T13:54Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"0f13b7126329","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/nyc-long-island-weather-noreaster-coastal-flooding/","h":"Watch Live: Nassau Executive Bruce Blakeman discusses nor'easter preparations on L.I.","p":"2026-12-28T12:55Z","fs":"2026-12-28T13:05Z","t":"2026-12-28T12:55Z","s":8,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:christmas eve","place:long island"]},"e":["long island"],"f":"t-fb4a6e94ae","pr":"normal"}
+    {"k":"520acdbc2c3a","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/28/moody-tongues-famous-12-layer-chocolate-cake-gets-a-holiday-makeover/","h":"Moody Tongue's Famous 12-Layer Chocolate Cake Gets A Holiday Makeover","p":"2026-12-28T13:54Z","fs":"2026-12-28T15:04Z","t":"2026-12-28T13:54Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
