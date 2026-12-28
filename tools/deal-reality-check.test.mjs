@@ -35,10 +35,13 @@ test("headline counts match the plan's finding (13 unpriced, 18 of 19 saved 5%+,
 
 test("page shows the computed figures and every row; CSV has one line per offer", () => {
   const html = dealRealityPage(checks, today);
-  assert.match(html, new RegExp(`Of ${s.total} holiday offers we checked:</span><strong>${s.unpriced} had no family price`));
+  assert.match(html, new RegExp(`Of ${s.total} holiday offers we checked:</span><strong>For ${s.unpriced}, the offer page didn't show what a family of 4 pays`));
+  // Owner session 12-28: we read offer pages, not booking pages; never claim no family price exists at all.
+  assert.doesNotMatch(html, /no family price|no family could price|had no family price at all/i);
   assert.match(html, new RegExp(`Median saving ${s.medianPct}%`));
   for (const r of rows) assert.ok(html.includes(`./${r.check.id}.html`), r.check.id);
   assert.equal(dealRealityCsv(checks, today).trim().split("\n").length, 33);
+  assert.match(dealRealityCsv(checks, today).split("\n")[0], /"Priced for a family of 4 from the pages we read"/);
 });
 
 test("status follows each check's end date: Club Med and Disneyland open on Dec 28, all ended after Jan 15", () => {

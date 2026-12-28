@@ -38,7 +38,7 @@ const e = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;"
 const usd = (n) => `$${Math.round(n).toLocaleString("en-US")}`;
 const short = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${MONTHS[m - 1]} ${d}`; };
 const median = (xs) => { const s = [...xs].sort((a, b) => a - b); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
-// Families of offers named in the answer: cruises, all-inclusives and resort stays never had a family price.
+// Families of offers named in the answer: no cruise, all-inclusive or resort-stay offer page showed a family-of-4 price.
 const KIND = (c) => (/cruise/i.test(c.category) ? "cruise" : /all-inclusive/i.test(c.category) ? "all-inclusive" : /water park|resort stay/i.test(c.category) ? "resort stay" : /ski/i.test(c.category) ? "ski" : "park");
 
 /** Every season check with its result on its own observation date (the same card its page showed that day). */
@@ -50,7 +50,7 @@ export function dealRealityRows(checks = readDealChecks(), today = easternDate()
     const c = byId.get(id);
     const r = spendSave(c, c.observed_on);
     const priced = Boolean(r?.ok);
-    const why = priced ? "" : c.v2?.spend_missing?.text ?? "The official pages we read showed no price for a family of 4 on any named dates.";
+    const why = priced ? "" : c.v2?.spend_missing?.text ?? "The offer pages we read showed no price for a family of 4 on any named dates.";
     return { check: c, kind: KIND(c), priced, without: priced ? r.without : null, with: priced ? r.with : null, save: priced ? r.save : null,
       save_pct: priced ? Math.round((r.save / r.without) * 1000) / 10 : null, unit: priced ? c.v2.spend_save.unit : "", why,
       ended: isEnded(c, today), observed_on: c.observed_on, expires_on: c.expires_on };
@@ -86,12 +86,12 @@ export function dealRealityPage(checks = readDealChecks(), today = easternDate()
   const unpriced = rows.filter((r) => !r.priced);
   const more = s.costMore[0];
   const seen = `${longDate(s.first).replace(/, \d{4}$/, "")} to ${longDate(s.last)}`;
-  const openLink = (r) => `<a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a> until ${e(short(r.expires_on))}${r.priced ? "" : " (no family price)"}`;
+  const openLink = (r) => `<a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a> until ${e(short(r.expires_on))}${r.priced ? "" : " (offer page shows no price for 4)"}`;
   const openLine = s.open.length
     ? `Still open: ${s.open.map(openLink).join(" and ")}. The rest have ended.`
     : "All of these offers have ended.";
   const title = "Holiday Family Travel Deals, Checked: Which Ones Saved a Family of 4?";
-  const description = `We tried to price ${s.total} holiday family travel offers for a family of 4: ${s.unpriced} showed no family price; ${s.real} of ${s.priced} priced ones saved ${REAL_DEAL_MIN_PCT}%+ (median ${s.medianPct}%).`;
+  const description = `Of ${s.total} holiday family travel offers we checked, ${s.real} of ${s.priced} we could price saved a family of 4 at least ${REAL_DEAL_MIN_PCT}% (median ${s.medianPct}%); ${s.unpriced} offer pages showed no price for 4.`;
   const body = `    <main id="main">
       <section class="page-hero">
         <div class="container">
@@ -102,7 +102,7 @@ export function dealRealityPage(checks = readDealChecks(), today = easternDate()
         </div>
       </section>
       <section id="deals-answer" class="container answer-box" aria-label="What we found">
-        <p class="holiday-answer-figure"><span>Of ${s.total} holiday offers we checked:</span><strong>${s.unpriced} had no family price at all</strong><small>Every cruise (${s.unpricedCruises} of ${s.cruises}), every all-inclusive, Great Wolf Lodge, Atlantis and Deer Valley: no total for a family on any named dates.</small></p>
+        <p class="holiday-answer-figure"><span>Of ${s.total} holiday offers we checked:</span><strong>For ${s.unpriced}, the offer page didn't show what a family of 4 pays</strong><small>Every cruise (${s.unpricedCruises} of ${s.cruises}), every all-inclusive, Great Wolf Lodge, Atlantis and Deer Valley. We read the offer pages, not each sailing's or stay's booking page, which may show one.</small></p>
         <ul>
           <li><strong>Theme-park tickets, passes and packages:</strong> ${s.real} of ${s.priced} priced offers saved ${REAL_DEAL_MIN_PCT}% or more. Median saving ${s.medianPct}% (≈ ${usd(s.medianSave)} for 4).</li>
           <li><strong>Range:</strong> ${Math.round(s.low.save_pct)}% (${e(s.low.check.operator)}) to ${Math.round(s.high.save_pct)}% (${e(s.high.check.operator)}${s.high.check.v2?.eligibility ? `, ${e(s.high.check.v2.eligibility)}` : ""}).</li>
@@ -134,11 +134,11 @@ ${priced.map(pricedRow).join("\n")}
         <p class="holiday-download"><a class="button secondary" href="../${DEAL_REALITY_CSV}" download>Download the data (CSV, all ${s.total} offers)</a></p>
       </section>
       <section class="container page-section" aria-labelledby="reality-unpriced-title">
-        <h2 id="reality-unpriced-title">The ${s.unpriced} offers no family could price</h2>
+        <h2 id="reality-unpriced-title">The ${s.unpriced} offers whose offer page didn't show a family price</h2>
         <details class="ds-card-more"><summary>Offer by offer: what was missing</summary>
           <div class="holiday-table-wrap">
             <table class="holiday-table">
-              <caption>Offers whose official pages showed no price for a family of 4 on named dates, so no saving can be worked out.</caption>
+              <caption>Offers whose offer pages showed no price for a family of 4 on named dates, so we could not work out a saving. We did not read booking pages.</caption>
               <thead><tr><th scope="col">Offer</th><th scope="col">What was missing</th></tr></thead>
               <tbody>
 ${unpriced.map(unpricedRow).join("\n")}
@@ -158,7 +158,7 @@ ${unpriced.map(unpricedRow).join("\n")}
             <li>The two LEGOLAND hotel + ticket packages price the room without the deal from one dated Google Hotels reading each; whether its taxes are included is not shown.</li>
             <li>Party: 2 adults and 2 kids; each offer's own page states the ages and visits used.</li>
             <li>"Without" is the same trip at the published price on that day (for example, single-day tickets for the same number of visits); "with" uses the offer's published price.</li>
-            <li>An offer counts as priced only when both sides could be built from figures we saw. "No family price" means no total for 4 on named dates on the official pages we read, not that the offer was bad.</li>
+            <li>An offer counts as priced only when both sides could be built from figures we saw. For the other offers, the offer pages we read showed no total for 4 on named dates. We did not read booking pages, which may show one; this says nothing about whether the offer was good.</li>
             <li>The median covers all ${s.priced} priced offers, including the one that cost more. Percentages are rounded.</li>
             <li>Prices are as seen on each date, not current quotes; most of these offers have ended (open ones are marked). Do not book from them; check the live price.</li>
             <li>Every row links to its own dated check page with sources. <a href="https://github.com/agarg21/family-tripwise/blob/main/tools/page-generation/deal-checks.json">Data file</a>.</li>
@@ -191,7 +191,7 @@ ${body}
 
 const csvCell = (v) => `"${String(v ?? "").replaceAll('"', '""')}"`;
 export function dealRealityCsv(checks = readDealChecks(), today = easternDate()) {
-  const head = ["Company", "Offer", "Type", "Seen on", "Offer ends", "Status", "Priced for a family of 4", "Without the offer (USD)", "With the offer (USD)", "Saving (USD)", "Saving (%)", "Saving covers", "What was missing", "Party", "Basis", "Check page"];
+  const head = ["Company", "Offer", "Type", "Seen on", "Offer ends", "Status", "Priced for a family of 4 from the pages we read", "Without the offer (USD)", "With the offer (USD)", "Saving (USD)", "Saving (%)", "Saving covers", "What was missing", "Party", "Basis", "Check page"];
   const basis = "Estimate from dated published prices on the official pages; tickets/rooms only; tax, parking, food and travel not counted; past prices, not quotes";
   const rows = dealRealityRows(checks, today).map((r) => [r.check.operator, r.check.title, r.check.category, r.observed_on, r.expires_on, r.ended ? "ended" : "open",
     r.priced ? "yes" : "no", r.without ?? "", r.with ?? "", r.save ?? "", r.priced ? r.save_pct : "", r.unit, r.why, "2 adults, 2 kids", basis, `https://familytripwise.com/${dealPagePath(r.check)}`]);
