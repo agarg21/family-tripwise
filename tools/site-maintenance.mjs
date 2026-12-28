@@ -34,6 +34,7 @@ import { skiUrls } from "./page-generation/ski-page.mjs";
 import { resortUrls } from "./page-generation/resort-conditions-page.mjs";
 import { holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page.mjs";
 import { dealRealityUrl } from "./page-generation/deal-reality-check-page.mjs";
+import { findingsUrl } from "./page-generation/findings-hub-page.mjs";
 import { roomSetupsUrls } from "./page-generation/room-setups-page.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
@@ -103,7 +104,7 @@ export async function maintenanceReport({ root = ROOT, today = easternDate() } =
   groups["holiday-parks-daily-expiry"] = [holidayParksUrl, ...holidayCityUrls(), ...skiUrls(), ...resortUrls()];
   // R1 step 6: holiday hotel study; each weekend leaves 7 days before it starts (tools/this-week.mjs re-renders daily).
   // Room-setups pages (owner D60): their family-of-4 weekend prices leave 7 days before the stay, re-rendered daily.
-  groups["hotel-study-weekend-expiry"] = [holidayHotelStudyUrl, ...roomSetupsUrls()];
+  groups["hotel-study-weekend-expiry"] = [holidayHotelStudyUrl, findingsUrl, ...roomSetupsUrls()];
   const dc = screenRoomPack(dcPack, dcPack.scenario, today, dcPrices);
   // A historical report cannot screen a pack that had not yet been observed.
   const bostonPack = bostonPackForDate(today);

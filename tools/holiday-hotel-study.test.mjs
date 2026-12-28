@@ -110,7 +110,7 @@ test("D67: each holiday set has a frozen snapshot equal to its last live render 
 });
 
 test("D67: past section appears only after a set leaves, below live content, labelled, without booking links", () => {
-  assert.ok(!/What we found/.test(holidayHotelStudyPage("2026-12-17")));
+  assert.ok(!/What we found: /.test(holidayHotelStudyPage("2026-12-17")), "no past section yet (the footer's \"What we found\" hub link is not one)");
   const dec18 = holidayHotelStudyPage("2026-12-18");
   const main = dec18.slice(dec18.indexOf("<main"), dec18.indexOf("</main>"));
   assert.ok(main.indexOf("What we found: Christmas 2026") > main.indexOf("City by city"), "past results sit below the live comparison");

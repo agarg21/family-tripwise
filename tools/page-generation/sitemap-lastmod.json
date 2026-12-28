@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "253187004ba23bb60b6b070b7dd3aed9bc338e44962147f60001a1ca796fa881",
+      "sha256": "ceddbf25ae87d822366267a22f82978b8413b8801dace4bc12d7f5dbf31a7370",
       "lastmod": "2026-12-28"
     },
     "about.html": {
@@ -475,6 +475,10 @@
     },
     "deals/holiday-family-travel-deals-checked.html": {
       "sha256": "87728977a03a37c232f967974cb353219fba4a67333bc1d2c178eced56306c92",
+      "lastmod": "2026-12-28"
+    },
+    "findings/index.html": {
+      "sha256": "16c373a7a86ec748297bfdd0bb5db20dd451ef56b16ac060cdd5026fb6375d7e",
       "lastmod": "2026-12-28"
     },
     "where-to-stay/cancun-family-resorts.html": {
