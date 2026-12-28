@@ -6,7 +6,7 @@ Goal: talk to 5 parents who are choosing, or just chose, a family hotel. The sit
 
 - Link: https://docs.google.com/forms/d/e/1FAIpQLScXB4k4qFd-5YgpDEoKpEm_Jldi-u8Q8KHu5SPeKBrloIr2Dw/viewform
 - Prefill the city: add `?usp=pp_url&entry.149408955=<City>` with City one of `New York City`, `Orlando`, `Las Vegas`, `Washington, DC`, `Chicago` (URL-encode the space and comma). Add `&utm_source=site&utm_medium=interview_box&utm_campaign=parent-interviews-2026-12`.
-- Asks: email, city, where they are with the hotel (still choosing / booked / went in the last 6 months), trip dates, who's going, first name, what they're stuck on (optional), and a required consent line ("Yes, email me to set up a call. Delete my details when the research ends.").
+- Asks (owner 12-27: "Keep the form simple"): email, city, where they are with the hotel (still choosing / booked / went in the last 6 months), trip dates, who's going, first name, and "OK to contact you? Yes, email me to set up a call". All required.
 - Closes itself after 10 responses ("This form is no longer accepting responses."). Responses stay in the owner's Google account; the owner gets an email per response. Nothing personal goes in this repo.
 
 ## Box (operator builds)
