@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: 1 transaction per run; daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-27 transactions=16
-run: {id: 2026-12-28T00:04:14Z, started_at: 2026-12-28T00:04:14Z}
-last_public_release: 9cb317fc 12-27 G19 kids' lift ticket ages on Mount Snow, Wilmot, Keystone (adult-only line fixed); before: 64f2ea91
+today: 2026-12-27 transactions=17
+run: none
+last_public_release: c711bc17 12-27 G19 kids' ticket ages on Bear Creek, Boston Mills Brandywine, Jack Frost; before: 9cb317fc
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 160 in 12-25 snapshot (30 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-28 00Z run (Dec 27 ET) G19 kids' ticket ages batch 2, live c711bc17: Bear Creek (youth 6-18), Boston Mills Brandywine and Jack Frost (child 5-12, 'Under 5: no ticket listed ...; ask the resort'); kid band had been hidden by numbersBacked. Reviews: integrity PASS_WITH_P3, persona 3.92 -> 4.00, design 4.0. Attitash held (its fix creates a new page).
 - 12-27 23Z run (Dec 27 ET) G19 kids' ticket ages, live 9cb317fc: Mount Snow and Wilmot showed only the adult band under "Kids' tickets" (child fact text had numbers its quote lacked, so numbersBacked dropped it); Keystone showed no kid age. Facts split child/adult (Dec 26 artifact quotes), under-band gap stated; test pins it. 9 more resorts still drop their kid age (QUEUE G19). Reviews: integrity PASS_WITH_P3, persona 3.92, design 4.0.
-- 12-27 21Z run (Dec 27 ET) no page change: trend flag t-6d10d46a82 (News 6: MCO holiday crowds, weather delays) dropped as off-fit: one-day news, no event, price or family job; MCO newsroom search showed no 2026 holiday release (2022 and older only); article fetch not granted (no retry). No flags left. NEXT: G05 Dec 28 after 06:00 ET; Boston ski $ from Dec 28.
