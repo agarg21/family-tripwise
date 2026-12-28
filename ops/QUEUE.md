@@ -14,6 +14,10 @@ docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one 
 open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
 Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
 
+## G25 Parent interview box on 10 hotel pages (owner D72, 12-27)
+open · S · owner: D72 Approved · gate: privacy page line first (same release is fine)
+Spec docs/plan/parent-interviews-2026-12.md: box after the first hotel list on <city>-family-hotels and <city>-family-hotel-rooms for NYC, Orlando, LV, DC, Chicago; form link with prefilled city + utm; GA click event; drops after 2027-01-31 or when the form says closed. Owner wants it live this week (families are booking Feb/spring break now). Normal QA, persona (guide bar) and design reviews.
+
 ## R2 School breaks (D56): moved into G23 (seasonal-calendar-2027.md), 12-27.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 build only)
