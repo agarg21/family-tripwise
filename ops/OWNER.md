@@ -40,6 +40,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D73 (12-27): Approved: docs/plan/black-friday-pass-prices-2027-01.md.
 - D74 (12-27): Approved: docs/plan/findings-section-2027-01.md.
 - D75 (12-27): Approved: parent interview box, 5 cities (docs/plan/parent-interviews-2026-12.md; G25).
+- D77 (12-27): Approved: wave-season deals now: one verified deal check a day + watch-list refresh (docs/plan/wave-season-deals-2027.md; G23 row 7).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
