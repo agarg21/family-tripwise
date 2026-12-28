@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l935527e6162f": "2026-12-28T12:00Z",
-    "taa452a4aa77e": "2026-12-28T12:00Z",
-    "l41b409e63ee7": "2026-12-28T12:00Z",
-    "t234157aa5993": "2026-12-28T12:00Z",
-    "lbb8db5a9f87c": "2026-12-28T12:00Z",
-    "t40292bb7b5dd": "2026-12-28T12:00Z",
-    "l4ed15d6bf924": "2026-12-28T12:00Z",
-    "tc24263f88899": "2026-12-28T12:00Z",
-    "l5012e85896ed": "2026-12-28T12:00Z",
-    "t3d135db0544a": "2026-12-28T12:00Z",
-    "l88cca6c1016b": "2026-12-28T12:00Z",
-    "t7a2de539c7a2": "2026-12-28T12:00Z",
-    "lb42e4c4ad710": "2026-12-28T12:00Z",
-    "tda541ad04cab": "2026-12-28T12:00Z",
-    "l92045e2c6048": "2026-12-28T12:00Z",
-    "t478250012468": "2026-12-28T12:00Z",
     "lea83fe4457b6": "2026-12-28T13:00Z",
     "tb16f730bd86c": "2026-12-28T13:00Z",
     "la63f2082830d": "2026-12-28T13:00Z",
@@ -592,12 +576,24 @@
     "lcdbe23d7c17d": "2027-01-02T11:00Z",
     "t3dc312c91581": "2027-01-02T11:00Z",
     "l5f65b6c85b2c": "2027-01-02T11:00Z",
-    "t8389b12413ec": "2027-01-02T11:00Z"
+    "t8389b12413ec": "2027-01-02T11:00Z",
+    "l74b4bb32328b": "2027-01-02T12:00Z",
+    "t2d0521160005": "2027-01-02T12:00Z",
+    "l8a1d3a258e08": "2027-01-02T12:00Z",
+    "t95b761174f9a": "2027-01-02T12:00Z",
+    "l6e3d19fcc47f": "2027-01-02T12:00Z",
+    "t22c576a090d8": "2027-01-02T12:00Z",
+    "lc352ddd5370a": "2027-01-02T12:00Z",
+    "t8cfce1744789": "2027-01-02T12:00Z"
   },
   "recent": [
+    {"k":"c352ddd5370a","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/28/fireworks-safety-whats-legal-in-bexar-county-this-new-years-eve/","h":"Fireworks safety: What's legal in Bexar County this New Year's Eve","p":"2026-12-28T11:47Z","fs":"2026-12-28T12:04Z","t":"2026-12-28T11:47Z","s":7,"g":{"fit":["city:San Antonio","topic:fireworks,new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-f775ce2ee8","pr":"normal"},
+    {"k":"6e3d19fcc47f","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/28/where-to-recycle-your-christmas-tree-in-san-antonio-in-january-2027/","h":"Where to recycle your Christmas tree in San Antonio in January 2027","p":"2026-12-28T11:40Z","fs":"2026-12-28T12:04Z","t":"2026-12-28T11:40Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
+    {"k":"8a1d3a258e08","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/homepage-showcase/king-tides-raise-concerns-over-coastal-erosion-in-carlsbad-as-beaches-lose-sand","h":"King tides raise concerns over coastal erosion in Carlsbad as beaches lose sand","p":"2026-12-28T11:07Z","fs":"2026-12-28T12:04Z","t":"2026-12-28T11:07Z","s":4,"g":{"fit":["city:San Diego","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"5f65b6c85b2c","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/mead-elementary-refugee-students-nisd-bilingual-education-services/","h":"At least 37 different languages are spoken at this San Antonio elementary school for newcomers","p":"2026-12-28T11:00Z","fs":"2026-12-28T11:04Z","t":"2026-12-28T11:00Z","s":7,"g":{"fit":["city:San Antonio","family:children"],"novelty":["first","2026","published<24h"],"actionable":["date:december 28"]},"f":"t-91630ba2db","pr":"normal"},
     {"k":"cdbe23d7c17d","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/28/this-week-chilly-start-much-warmer-by-the-time-we-ring-in-2027/","h":"THIS WEEK: Chilly start, much warmer by the time we ring in 2027","p":"2026-12-28T10:24Z","fs":"2026-12-28T11:04Z","t":"2026-12-28T10:24Z","s":6,"g":{"fit":["city:San Antonio (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}},
     {"k":"72b70c12ec78","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/where-watch-new-years-eve-fireworks-nyc-guide/","h":"Where to see New Year's Eve fireworks in NYC, from Central Park to Brooklyn","p":"2026-12-28T09:47Z","fs":"2026-12-28T10:04Z","t":"2026-12-28T09:47Z","s":9,"g":{"fit":["city:New York City","topic:new year's eve,fireworks"],"novelty":["new","launches","published<24h"],"actionable":["date:new year's eve","place:central park","price:free"]},"e":["central park"],"f":"t-a1ca637544","pr":"normal"},
+    {"k":"74b4bb32328b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/potential-noreaster-holiday-travel-atmospheric-river-storms/","h":"Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache","p":"2026-12-28T09:38Z","fs":"2026-12-28T12:04Z","t":"2026-12-28T09:38Z","s":3,"g":{"fit":["city:New York City (local outlet)","topic:snow,holiday"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"4871da4d14f6","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/san-diego-airport-holiday-delays/","h":"Holiday travel continues, busiest days ahead","p":"2026-12-28T07:15Z","fs":"2026-12-28T10:04Z","t":"2026-12-28T07:15Z","s":5,"g":{"fit":["city:San Diego","topic:holiday,christmas"],"novelty":["published<24h"],"actionable":["date:sunday"]}},
     {"k":"68da5a606c5b","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wintrust-winter-wonderfest-at-navy-pier/2026-12-28/","h":"Wintrust Winter WonderFest at Navy Pier","p":"2026-12-28T06:00Z","fs":"2026-12-28T07:04Z","t":"2026-12-28T06:00Z","s":5,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":["place:navy pier"]},"e":["navy pier"]},
     {"k":"ea699cdbdf0b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/the-tri-state-area-braces-for-another-noreaster/","h":"The tri-state area braces for another Nor'easter","p":"2026-12-28T05:35Z","fs":"2026-12-28T07:04Z","t":"2026-12-28T05:35Z","s":4,"g":{"fit":["city:New York City (local outlet)","topic:snow"],"novelty":["published<24h"],"actionable":["date:tonight"]}},
@@ -609,9 +605,6 @@
     {"k":"da71c75f530f","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/27/holiday-travel-crowds-build-at-orlando-international-airport-as-weather-delays-some-flights/","h":"Holiday travel crowds build at Orlando International Airport as weather delays some flights","p":"2026-12-27T19:55Z","fs":"2026-12-27T20:04Z","t":"2026-12-27T19:55Z","s":5,"g":{"fit":["city:Orlando","topic:holiday"],"novelty":["published<24h"],"actionable":["date:sunday"]},"b":["crowds"],"f":"t-6d10d46a82","pr":"normal"},
     {"k":"51b9cbec77a6","c":"Washington DC","o":"wusa9.com","n":"WUSA9 (local news)","u":"https://www.wusa9.com/article/news/community/arlington-pizza-shop-hosts-blood-drive-between-christmas-and-new-years/65-f9f0027e-7755-4f78-8942-efc2a5f6ac87","h":"Arlington pizza shop hosts blood drive between Christmas and New Year's","p":"2026-12-27T19:52Z","fs":"2026-12-27T20:04Z","t":"2026-12-27T19:52Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["new","published<24h"],"actionable":["date:monday"]}},
     {"k":"208c918d9195","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/national/2026/12/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week/","h":"Powerful nor'easter poised to strike 14-state region to start year's final week","p":"2026-12-27T18:06Z","fs":"2026-12-27T19:04Z","t":"2026-12-27T18:06Z","s":6,"g":{"fit":["city:Washington DC (local outlet)","topic:holiday"],"novelty":["returning","published<24h"],"actionable":["date:monday"]}},
-    {"k":"cd0b3909aecb","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wicker-parks-indoor-farmers-market/2026-12-27/","h":"Wicker Park's Indoor Farmer's Market","p":"2026-12-27T16:00Z","fs":"2026-12-28T07:04Z","t":"2026-12-27T16:00Z","s":7,"g":{"fit":["city:Chicago (local outlet)","family:family friendly"],"novelty":["returns","published<24h"],"actionable":["place:wicker park's indoor farmer's market","price:free"]},"e":["wicker park's indoor farmer's market","wicker park"],"f":"t-09f25b2b87","pr":"normal"},
-    {"k":"0f8b720726dd","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/amtrak-nyc-newport-winter-festival-rhode-island-train/","h":"This 3-hour Amtrak train from Manhattan takes you near New England's largest winter festival from $18 one-way, with 150…","p":"2026-12-27T14:40Z","fs":"2026-12-27T15:04Z","t":"2026-12-27T14:40Z","s":8,"g":{"fit":["city:New York City","topic:festival"],"novelty":["new","published<24h"],"actionable":["place:ice festival","price:$1"]},"b":["instagram"],"e":["ice festival"],"f":"t-a3864e7f63","pr":"normal"},
-    {"k":"ca165780b68d","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800323/timberwolves-vs-warriors-prediction-market-odds-december-27-2026/","h":"Timberwolves vs Warriors Prediction: Prediction Market Odds & Pick (Dec 27, 2026)","p":"2026-12-27T14:07Z","fs":"2026-12-27T15:04Z","t":"2026-12-27T14:07Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","topic:christmas"],"novelty":["2026","published<24h"],"actionable":["date:dec 27","place:prediction market"]},"e":["prediction market","chase center"],"f":"t-db045b3b5e","pr":"normal"},
-    {"k":"690666e87d89","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/27/get-a-taste-of-orlando-fringe-at-the-winter-mini-fest-teaser-show/","h":"Get a Taste of Orlando Fringe at the Winter Mini-Fest Teaser Show","p":"2026-12-27T13:23Z","fs":"2026-12-27T14:04Z","t":"2026-12-27T13:23Z","s":8,"g":{"fit":["city:Orlando","family:family","topic:festival"],"novelty":["published<24h"],"actionable":["date:wednesday","place:loch haven park"]},"e":["loch haven park"],"f":"t-5dfb293b9f","pr":"normal"}
+    {"k":"cd0b3909aecb","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/wicker-parks-indoor-farmers-market/2026-12-27/","h":"Wicker Park's Indoor Farmer's Market","p":"2026-12-27T16:00Z","fs":"2026-12-28T07:04Z","t":"2026-12-27T16:00Z","s":7,"g":{"fit":["city:Chicago (local outlet)","family:family friendly"],"novelty":["returns","published<24h"],"actionable":["place:wicker park's indoor farmer's market","price:free"]},"e":["wicker park's indoor farmer's market","wicker park"],"f":"t-09f25b2b87","pr":"normal"}
   ]
 }
