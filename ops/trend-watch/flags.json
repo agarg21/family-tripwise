@@ -1,44 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-2a2dd6bca5",
-      "city": "New York City",
-      "title": "Starring NYC: These are the New York-iest movies of 2026",
-      "links": [
-        {
-          "outlet": "Gothamist",
-          "url": "https://gothamist.com/arts-entertainment/starring-nyc-these-are-the-new-york-iest-movies-of-2026",
-          "published": "2026-12-28T15:00Z"
-        }
-      ],
-      "first_seen": "2026-12-28T15:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "family:kid"
-        ],
-        "novelty": [
-          "new",
-          "this year",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "place:carnegie hall"
-        ]
-      },
-      "matched_terms": [
-        "kid",
-        "new",
-        "this year",
-        "2026"
-      ],
-      "score": 7,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
