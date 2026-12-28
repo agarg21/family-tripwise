@@ -1,6 +1,45 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-a1ca637544",
+      "city": "New York City",
+      "title": "Where to see New Year's Eve fireworks in NYC, from Central Park to Brooklyn",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/where-watch-new-years-eve-fireworks-nyc-guide/",
+          "published": "2026-12-28T09:47Z"
+        }
+      ],
+      "first_seen": "2026-12-28T10:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "launches",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:central park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "fireworks",
+        "new",
+        "launches"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
