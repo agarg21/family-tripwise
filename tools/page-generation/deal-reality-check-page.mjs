@@ -75,7 +75,7 @@ export function dealRealitySummary(rows) {
   };
 }
 
-const offerCell = (r, extra = "") => `<th scope="row"><a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a><small>${e(r.check.category)} · seen ${e(short(r.observed_on))} · ${r.ended ? "ended" : `open until ${e(short(r.expires_on))}`}</small>${extra}</th>`;
+const offerCell = (r, extra = "") => `<th scope="row"><a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a><small>${r.check.v2?.eligibility ? `<strong>${e(r.check.v2.eligibility)}</strong> · ` : ""}${e(r.check.category)} · seen ${e(short(r.observed_on))} · ${r.ended ? "ended" : `open until ${e(short(r.expires_on))}`}</small>${extra}</th>`;
 const pricedRow = (r) => `              <tr>${offerCell(r, `<small>For ${e(r.unit)}</small>`)}<td class="holiday-cost">${usd(r.without)}<small>with it ${usd(r.with)}</small></td><td class="holiday-cost">${r.save >= 0 ? `${usd(r.save)}<small>${Math.round(r.save_pct)}%</small>` : `+${usd(-r.save)}<small>${Math.round(-r.save_pct)}% more</small>`}</td></tr>`;
 const unpricedRow = (r) => `              <tr>${offerCell(r)}<td>${e(r.why)}</td></tr>`;
 
@@ -86,7 +86,7 @@ export function dealRealityPage(checks = readDealChecks(), today = easternDate()
   const unpriced = rows.filter((r) => !r.priced);
   const more = s.costMore[0];
   const seen = `${longDate(s.first).replace(/, \d{4}$/, "")} to ${longDate(s.last)}`;
-  const openLink = (r) => `<a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a> until ${e(short(r.expires_on))}`;
+  const openLink = (r) => `<a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a> until ${e(short(r.expires_on))}${r.priced ? "" : " (no family price)"}`;
   const openLine = s.open.length
     ? `Still open: ${s.open.map(openLink).join(" and ")}. The rest have ended.`
     : "All of these offers have ended.";
@@ -97,15 +97,15 @@ export function dealRealityPage(checks = readDealChecks(), today = easternDate()
         <div class="container">
           <p class="eyebrow">Family Deal Checks · What we found</p>
           <h1>${e(title)}</h1>
-          <p>We tried to price ${s.total} holiday offers from ${s.companies} companies for 2 adults and 2 kids, using only their official pages.</p>
+          <p>We tried to price ${s.total} holiday offers from ${s.companies} companies for 2 adults and 2 kids, using their official pages (plus one Google Hotels price for each LEGOLAND hotel package).</p>
           ${contributorCredit()}
         </div>
       </section>
       <section id="deals-answer" class="container answer-box" aria-label="What we found">
-        <p class="holiday-answer-figure"><span>Of ${s.total} holiday offers we checked:</span><strong>${s.unpriced} had no family price at all</strong><small>Every cruise (${s.cruises} of ${s.cruises}), every all-inclusive, Great Wolf Lodge, Atlantis and Deer Valley: no total for a family on any named dates.</small></p>
+        <p class="holiday-answer-figure"><span>Of ${s.total} holiday offers we checked:</span><strong>${s.unpriced} had no family price at all</strong><small>Every cruise (${s.unpricedCruises} of ${s.cruises}), every all-inclusive, Great Wolf Lodge, Atlantis and Deer Valley: no total for a family on any named dates.</small></p>
         <ul>
-          <li><strong>Theme-park tickets and passes:</strong> ${s.real} of ${s.priced} priced offers saved ${REAL_DEAL_MIN_PCT}% or more. Median saving ${s.medianPct}% (≈ ${usd(s.medianSave)} for 4).</li>
-          <li><strong>Range:</strong> ${Math.round(s.low.save_pct)}% (${e(s.low.check.operator)}) to ${Math.round(s.high.save_pct)}% (${e(s.high.check.operator)}).</li>
+          <li><strong>Theme-park tickets, passes and packages:</strong> ${s.real} of ${s.priced} priced offers saved ${REAL_DEAL_MIN_PCT}% or more. Median saving ${s.medianPct}% (≈ ${usd(s.medianSave)} for 4).</li>
+          <li><strong>Range:</strong> ${Math.round(s.low.save_pct)}% (${e(s.low.check.operator)}) to ${Math.round(s.high.save_pct)}% (${e(s.high.check.operator)}${s.high.check.v2?.eligibility ? `, ${e(s.high.check.v2.eligibility)}` : ""}).</li>
           ${more ? `<li><strong>Cost more:</strong> ${e(more.check.operator)} hotel + tickets, ≈ ${usd(-more.save)} more than booking the same night and park day separately.</li>` : ""}
           <li><strong>The catch:</strong> pass savings assume 2 to 7 visits. Go once and you save nothing.</li>
         </ul>
@@ -114,17 +114,17 @@ export function dealRealityPage(checks = readDealChecks(), today = easternDate()
       <section class="container page-section" aria-labelledby="reality-catch-title">
         <h2 id="reality-catch-title">What this means for your next deal</h2>
         <ul>
-          <li><strong>"Kids sail free" or "kids stay free":</strong> price the same dates with and without the kids before you book. Taxes, port and resort fees still apply to them.</li>
+          <li><strong>"Kids sail free" or "kids stay free":</strong> price the same dates with and without the kids before you book. Most cruise terms we read still charge the "free" kids taxes and fees; ask for each child's total.</li>
           <li><strong>A pass or Fun Card:</strong> count your visits first. Each saving below names how many visits it needs.</li>
           <li><strong>A hotel + ticket package:</strong> price the room and the tickets separately too; one package here cost more.</li>
-          <li><strong>Not counted:</strong> tax, parking, food and travel.</li>
+          <li><strong>Not counted:</strong> tax, resort fees, parking, food and travel.</li>
         </ul>
       </section>
       <section class="container page-section" aria-labelledby="reality-priced-title">
         <h2 id="reality-priced-title">The ${s.priced} offers we could price</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
-            <caption>Family of 4 (2 adults, 2 kids), estimate on the day each offer was seen: booked without the offer, with it, and the saving. Biggest saving first.</caption>
+            <caption>Family of 4 (2 adults, 2 kids), estimate from the prices seen for each offer: booked without the offer, with it, and the saving. Biggest saving first.</caption>
             <thead><tr><th scope="col">Offer</th><th scope="col">Without the offer</th><th scope="col">You save</th></tr></thead>
             <tbody>
 ${priced.map(pricedRow).join("\n")}
@@ -155,6 +155,7 @@ ${unpriced.map(unpricedRow).join("\n")}
         <p><strong>How we check:</strong> each offer was read on the company's own pages on the date shown (${e(seen)}). We have not booked these offers. Savings are our estimates added up from dated published prices, not quotes.</p>
         <details class="ds-card-more"><summary>Full method</summary>
           <ul>
+            <li>The two LEGOLAND hotel + ticket packages price the room without the deal from one dated Google Hotels reading each; whether its taxes are included is not shown.</li>
             <li>Party: 2 adults and 2 kids; each offer's own page states the ages and visits used.</li>
             <li>"Without" is the same trip at the published price on that day (for example, single-day tickets for the same number of visits); "with" uses the offer's published price.</li>
             <li>An offer counts as priced only when both sides could be built from figures we saw. "No family price" means no total for 4 on named dates on the official pages we read, not that the offer was bad.</li>

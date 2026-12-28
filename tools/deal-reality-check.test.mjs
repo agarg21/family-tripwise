@@ -28,6 +28,7 @@ test("headline counts match the plan's finding (13 unpriced, 18 of 19 saved 5%+,
   assert.equal(s.costMore.length, 1);
   assert.equal(s.costMore[0].check.id, "legoland-california-hotel-kids-tickets-39");
   assert.equal(s.unpricedCruises, s.cruises);
+  assert.deepEqual(s.kinds.sort(), ["all-inclusive", "cruise", "resort stay", "ski"]);
   // The answer box names these families of unpriced offers: every unpriced row must be one of them.
   for (const r of rows.filter((x) => !x.priced)) assert.match(r.check.category + r.check.operator, /Cruise|All-inclusive|Great Wolf|Atlantis|Deer Valley/, r.check.id);
 });
