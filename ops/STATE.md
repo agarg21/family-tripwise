@@ -5,9 +5,10 @@ caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); da
 today: 2026-12-28 transactions=22
 run: {id: 2026-12-29T02:04:31Z, started_at: 2026-12-29T02:04:31Z}
 last_public_release: c5dc6100 12-29 01Z R3 D73 /findings/theme-park-passes-black-friday-prices.html (0 of 6 SeaWorld-family passes cheaper on Black Friday than in presale; LEGOLAND NY exception) + CSV + hub card 2 + links from /deals/ and the D72 page; before: 7211c9ca (D74 hub)
-active: none
+active: none (S0 held, see Holds)
 
 ## Holds (what, unblock)
+- S0 HELD q/S0 (79d715aa): live JS drops research-only lift counts (Terry Peak shows 'Check the resort'). Fix + test pass; integrity PASS_WITH_P3, persona 4.08 PASS, design 3.86 FAIL only on pre-existing template (imagery 3, no photo; 1280 half-width grid). Owner yes to release anyway (asked 12-29 02Z by notification): merge main, regenerate, test, release; else needs a ski photo/cam-still template change.
 - GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s: ops/runs (12-26 16Z).
 - D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
