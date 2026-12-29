@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=21
-run: {id: 2026-12-29T00:04:06Z, started_at: 2026-12-29T00:04:06Z}
+run: none
 last_public_release: 7211c9ca 12-28 R3 D74 /findings/ hub "What we found" (Christmas NYC +128% / LV −10% card from the frozen D67 record) + site-wide footer link + home card; before: fe6ade8a (D72 correction)
 active: none
 
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 00Z run (Dec 28 ET): R3 kids-sail-free second line decided: none readable (Royal Caribbean error page, NCL party prices only in robots-disallowed /vacation-builder/); Carnival-only sample, ask A9 (reviews/responses/2026-12-28). No public change. BF passes page (D73) not started: can't finish with 3 reviews in the window. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; trim HOLDS (<10% headroom); D73 page at the start of a run.
 - 12-28 23Z run (Dec 28 ET): G09w 4 flags triaged (Six Flags renewal perk dates, NCL "$500 off" line; no public change). R3 D74 /findings/ hub live 7211c9ca: one card (Christmas weekend, same 4 NYC hotels +128%, LV −10%, $ examples), footer link on every page, home card. Integrity PASS_WITH_P3, persona 4.17, design 4.00 (cycle 3). NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; kids-sail-free reads.
-- 12-28 22Z run (Dec 28 ET): D79 lane B Carnival test decided: sailing pages open (Conquest Feb 15-19 ≈ $800 for 4 / $454 for 2, taxes+fees incl.) but no regular or 'was' price, so no saving claimed; cost example waits for Feb-break page (G23 row 5). Kids-sail-free reads +2 sailings (Galveston +28%, Port Canaveral +60%; 5 total). CTA NYE flag dropped (only 2025 CTA notices; page already hedges). No public change. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; /findings/ hub (D74).
