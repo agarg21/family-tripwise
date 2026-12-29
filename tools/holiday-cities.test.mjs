@@ -120,7 +120,7 @@ test("a paused outing (venue shut, no reopening date) leaves the page from its d
     assert.ok(!ids(d).includes("asian-lantern"));
     assert.doesNotMatch(holidayCityPage("orlando", data, d), /#asian-lantern|id="asian-lantern"|Lantern night/);
   }
-  assert.match(holidayCityPage("orlando", data, "2026-12-15"), /Asian Lantern Festival: closed for now<\/a>: flooding has shut the Central Florida Zoo/);
+  assert.match(holidayCityPage("orlando", data, "2026-12-15"), /Asian Lantern Festival: back Sat Jan 2<\/a>: the Central Florida Zoo in Sanford, shut by flooding since Nov 23/);
   const bad = { ...orl, events: orl.events.map((ev) => (ev.id === "asian-lantern" ? { ...ev, paused: { from: "soon" } } : ev)) };
   assert.ok(validateHolidayCity(bad).some((x) => /paused needs/.test(x)));
 });
