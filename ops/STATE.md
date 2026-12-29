@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=17
-run: {id: 2026-12-29T20:04Z, started_at: 2026-12-29T20:04Z}
-last_public_release: 91a99039 12-29 18Z G26 /cheapest-time/new-york-city.html (new page); before: ecc57a54 S5 footer ski rows
+today: 2026-12-29 transactions=18
+run: none
+last_public_release: 3356bfb8 12-29 20Z G26 /cheapest-time/las-vegas.html (new page); before: 91a99039 G26 NYC
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 20Z run (Dec 29 ET): Muse 12-29 answered (6 answers, no site change; STATE asks gain A9, QUEUE trimmed to 10,450). G26 page 2 live 3356bfb8: /cheapest-time/las-vegas.html (13 dates; Sun-Wed beat the weekend before at 21 of 21 hotels in July, typically 45% less; links from LV hotels, rooms, itinerary); ski Christmas-week tests fixed for the Dec 29 read (suite was red on main). Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: G26 Hawaii (read missing island cells and Nov 2026 first), S2.
 - 12-29 19Z run (Dec 29 ET): D77 daily deal check reached a no-release decision (Great Wolf "Goodbye 2026" up to 50%, no prices outside the booking form; docs/research/deal-checks-2026-12-29-d77-great-wolf.md). 2 normal trend flags closed (Orlando NYE roundup covered; Mohonk out of scope). G26 Las Vegas not started (too big for the time left). NEXT: G26 Las Vegas, then S2.
-- 12-29 18Z run (Dec 29 ET): G26 page 1 live 91a99039: /cheapest-time/new-york-city.html (14 weekends of 2027, family of 4, Google Hotels listings seen Dec 29; late Jan/Feb ≈ $319 a night vs Oct 15-17 $742; 4-hotel table; CSV + Dataset markup); links from NYC hotels, rooms, itinerary. Reviews: integrity FAIL (2 P2) -> PASS_WITH_P3; persona 3.83 -> 4.17; design FAIL (P2 $321/$319) -> 4.1 PASS_WITH_P3. resort-status.yml dispatched 18:33Z (no Dec 29 read). Page throws from Jan 29: HOLDS 01-04. NEXT: trend flag (1 new), daily deal check Dec 29, S2, S1c after the read lands.
