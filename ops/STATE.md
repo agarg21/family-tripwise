@@ -3,8 +3,8 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=19
-run: none
-last_public_release: 3356bfb8 12-29 20Z G26 /cheapest-time/las-vegas.html (new page); before: 91a99039 G26 NYC
+run: {id: 2026-12-29T22:04Z, started_at: 2026-12-29T22:04Z}
+last_public_release: b23ba474 12-29 news lane /news/ section (D88, 2 stories, merged with page lane free museum days); before: 3356bfb8 G26 LV
 active: none
 
 ## Holds (what, unblock)
