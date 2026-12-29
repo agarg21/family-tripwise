@@ -9,6 +9,7 @@ import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
 import { renderSanAntonioHolidayHours } from "./san-antonio-winter-hours.mjs";
 import { renderNewYorkHolidayHours } from "./new-york-city-winter-hours.mjs";
 import { renderLasVegasHolidayHours } from "./las-vegas-winter-hours.mjs";
+import { addFreeMuseumLink } from "./free-museum-days-page.mjs";
 
 const holidayHours = {
   "things-to-do/las-vegas-with-kids.html": renderLasVegasHolidayHours,
@@ -1251,6 +1252,7 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
     if (!note.test(html)) throw new Error(`Expected a review note before the holiday hours on ${path}`);
     html = html.replace(note, (match) => `${holidayHours[path]()}${match}`);
   }
+  html = addFreeMuseumLink(html, path); // page lane (D88): one line to the city's free museum days page
   // The sitewide schema tag stays last in <body> after insertSchema() (site-schema.mjs).
   writeFileSync(full, withSiteSchema(selfHostImages(addHolidayLink(html, path), path), path));
 }

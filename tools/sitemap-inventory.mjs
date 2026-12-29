@@ -4,7 +4,10 @@
 import { readFileSync } from "node:fs";
 import { dealSitemapUrls, readDealChecks } from "./page-generation/deals-pages.mjs";
 
-export const NON_DEAL_SITEMAP_URLS = 156;
+import { freeMuseumUrls } from "./page-generation/free-museum-days-page.mjs";
+
+// Page-lane pages (D88) count themselves, so that lane never edits this number.
+export const NON_DEAL_SITEMAP_URLS = 156 + freeMuseumUrls().length;
 const sitemapPath = new URL("../site/sitemap.xml", import.meta.url);
 
 /** Newest <lastmod> in the committed sitemap (/this-week/ changes daily, so this is the build date). */
