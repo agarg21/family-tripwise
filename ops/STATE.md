@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=2
-run: {id: 2026-12-29T06:04:15Z, started_at: 2026-12-29T06:04:15Z}
+run: none
 last_public_release: fff025d5 12-29 05Z G16 Orlando Christmas page: Central Florida Zoo back Dec 31, lanterns Jan 2 (zoo home page Dec 28); before: a320cf76 ski S1b
 active: none
 
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 06Z run (Dec 29 ET): no release. Two G16 trend flags closed (NYC NYE $20 yacht is 21+; SD Holiday Bowl sponsor news); Orlando NYE sell-out news unchanged; Gantry walk sign-up not found. Stopped before ski S1c (won't fit). NEXT: daily deal check (NOW 1b, daytime), ski S1c, G05 sweep after 06:00 ET, SeaWorld Fun Card refresh Dec 30.
 - 12-29 05Z run (Dec 29 ET): two releases. Ski S1b a320cf76: reader takes 'Last 24 hrs.', 'Current Base', snow/settled base, per-spot summit/mid; tile says 'snow depth' and 'read yesterday' (integrity PASS after 1 fix, persona 3.58, design 4.0). G16 Orlando zoo fff025d5: zoo back Dec 31, lanterns Jan 2, card restore from Jan 2 (integrity PASS_WITH_P3, persona 4.0, design 3.9). Both verified live. NEXT: daily deal check (NOW 1b, daytime), ski S1c, G05 sweep after 06:00 ET.
-- 12-29 04Z run (Dec 28 ET): ski S1a released 38057f7d (integrity PASS_WITH_P3 after one fix cycle, persona 4.17, design 3.86 PASS by D85 rule 1); live Liberty tile verified with JS on. Stopped after one (S1b wouldn't finish in the window). NEXT: ski S1b (R6 snow labels), then S2/R2; Dec 29 HOLDS + G05 sweep after 06:00 ET.
