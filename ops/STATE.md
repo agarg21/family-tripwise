@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=15
-run: none
+run: {id: 2026-12-29T18:04:15Z, started_at: 2026-12-29T18:04:15Z}
 last_public_release: ecc57a54 12-29 17Z ski S5: footer ski rows link the 22 small mountains; before: 842ffe71 S4 titles
 active: none
 
