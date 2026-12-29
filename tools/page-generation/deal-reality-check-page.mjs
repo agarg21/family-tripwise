@@ -149,7 +149,7 @@ ${unpriced.map(unpricedRow).join("\n")}
       </section>
       <section class="container page-section" aria-labelledby="reality-next-title">
         <h2 id="reality-next-title">Looking for a deal now?</h2>
-        <p><a href="./index.html">Family travel deals open now</a> · <a href="./black-friday-family-travel-deals.html">Black Friday family travel deals</a> · <a href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices for a family of 4</a>.</p>
+        <p><a href="./index.html">Family travel deals open now</a> · <a href="./black-friday-family-travel-deals.html">Black Friday family travel deals</a> · <a href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices for a family of 4</a> · <a href="../findings/theme-park-passes-black-friday-prices.html">Was Black Friday the cheapest time to buy a pass?</a></p>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
         <p><strong>How we check:</strong> each offer was read on the company's own pages on the date shown (${e(seen)}). We have not booked these offers. Savings are our estimates added up from dated published prices, not quotes.</p>

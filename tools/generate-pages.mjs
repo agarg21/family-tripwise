@@ -30,6 +30,7 @@ import { writeResortPages, resortUrls } from "./page-generation/resort-condition
 import { writeHolidayHotelStudyPage, holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page.mjs";
 import { writeDealRealityPage, dealRealityUrl } from "./page-generation/deal-reality-check-page.mjs";
 import { writeFindingsHub, findingsUrl } from "./page-generation/findings-hub-page.mjs";
+import { writePassPricesPage, passPricesUrl } from "./page-generation/pass-prices-finding-page.mjs";
 import { contributorCredit, milesProfilePage, apoorvaProfilePage, apoorvaReviewer } from "./page-generation/contributors.mjs";
 import { siteHeader, siteFooter, siteEnd, addHolidayLink, allGuidePaths } from "./page-generation/site-chrome.mjs";
 
@@ -627,6 +628,7 @@ writeSkiPages(writeSite);
 writeResortPages(writeSite);
 writeHolidayHotelStudyPage(writeSite);
 writeDealRealityPage(writeSite);
+writePassPricesPage(writeSite);
 writeFindingsHub(writeSite);
 writeLegalPages(writeSite);
 
@@ -671,6 +673,7 @@ const sitemapUrls = [
   holidayHotelStudyUrl,
   dealRealityUrl,
   findingsUrl,
+  passPricesUrl,
   "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
   "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
   "https://familytripwise.com/things-to-do/orlando-with-kids.html",

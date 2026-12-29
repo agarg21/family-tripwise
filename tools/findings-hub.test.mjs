@@ -27,8 +27,17 @@ test("hub shows only published findings, no empty slots", () => {
   assert.doesNotMatch(html, /holiday-family-travel-deals-checked/, "the D72 offer list is not a finding (plan, 12-28)");
 });
 
-test("hub refuses to render without a finding", () => {
-  assert.throws(() => findingsHubPage("2026-12-01"), /no finding/);
+test("before the Christmas record exists, only the pass-price card shows (no empty slot)", () => {
+  assert.equal(findings("2026-12-01").length, 1);
+  const html = findingsHubPage("2026-12-01");
+  assert.match(html, /theme-park-passes-black-friday-prices\.html/);
+  assert.match(html, /<meta name="description" content="Our own dated price checks for families\. Black Friday wasn&#39;t/);
+});
+
+test("hub shows the pass-price card with its own CSV", () => {
+  const html = findingsHubPage("2026-12-28");
+  assert.match(html, /href="\.\.\/downloads\/theme-park-passes-black-friday-prices\.csv" download/);
+  assert.match(html, /<strong>0 of 6<\/strong>/);
 });
 
 test("site footer links the hub", () => {

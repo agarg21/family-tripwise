@@ -8,6 +8,7 @@ import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { pastStudySets, readPastStudyFile, studyToday } from "./holiday-hotel-study.mjs";
 import { holidayHotelStudyPath, MIN_HOTELS } from "./holiday-hotel-study-page.mjs";
+import { passPriceFinding } from "./pass-prices-finding-page.mjs";
 
 export const findingsPath = "findings/index.html";
 export const findingsUrl = "https://familytripwise.com/findings/";
@@ -53,17 +54,17 @@ export function christmasHotelFinding(today = studyToday(), file = readPastStudy
   };
 }
 
-export const findings = (today = studyToday()) => [christmasHotelFinding(today)].filter(Boolean);
+export const findings = (today = studyToday()) => [christmasHotelFinding(today), passPriceFinding()].filter(Boolean);
 
-const csvOf = (f) => `../${f.path.replace(/^holidays\//, "downloads/").replace(/\.html$/, ".csv")}`;
-const answer = (f) => `      <section id="findings-answer" class="container answer-box" aria-labelledby="findings-latest-title">
-        <h2 id="findings-latest-title">${e(f.headline)}</h2>
+const csvOf = (f) => f.csv ? `../${f.csv}` : `../${f.path.replace(/^holidays\//, "downloads/").replace(/\.html$/, ".csv")}`;
+const answer = (f, i) => `      <section${i ? "" : ' id="findings-answer"'} class="container answer-box" aria-labelledby="findings-title-${i}">
+        <h2 id="findings-title-${i}">${e(f.headline)}</h2>
         <div class="holiday-answer-figures">
           <p class="holiday-answer-figure"><span>${e(f.figureLabel)}</span><strong>${e(f.figure)}</strong><small>${e(f.example)}</small></p>
           <p class="holiday-answer-figure"><span>${e(f.lowLabel)}</span><strong>${e(f.lowFigure)}</strong><small>${e(f.lowLine)} ${e(f.exampleLow)}</small></p>
         </div>
         <ul>
-          <li><strong>Sample:</strong> ${e(f.sample)} Small, so we don't claim it for the whole city.</li>
+          <li><strong>Sample:</strong> ${e(f.sample)}${f.city ? " Small, so we don't claim it for the whole city." : ""}</li>
           <li><strong>Basis:</strong> ${e(f.party)}</li>
           <li><strong>Dates:</strong> ${e(f.dates)}</li>
           <li>${e(f.overall)}</li>
@@ -75,7 +76,9 @@ export function findingsHubPage(today = studyToday()) {
   const list = findings(today);
   if (!list.length) throw new Error("findings hub: no finding to show (the hub never shows empty slots)");
   const title = "What We Found: Family Travel Prices, Checked by Us";
-  const description = `Our own dated price checks for a family of 4. Latest: the same ${list[0].hotels} ${list[0].city} hotels, Christmas weekend vs January: ${list[0].figure} (estimates).`;
+  const description = list[0].city
+    ? `Our own dated price checks for a family of 4. Latest: the same ${list[0].hotels} ${list[0].city} hotels, Christmas weekend vs January: ${list[0].figure} (estimates).${list.length > 1 ? " Plus: Black Friday theme-park pass prices." : ""}`
+    : `Our own dated price checks for families. ${list[0].headline}.`;
   const body = `    <main id="main">
       <section class="page-hero">
         <div class="container">

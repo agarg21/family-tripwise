@@ -3857,3 +3857,31 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
 /* /findings/ hub (D74, design review 12-28): the answer heading stays below the h1 and the figures; space under the hero. */
 #findings-answer { margin-top: var(--s-5); }
 #findings-answer h2 { font-size: var(--t-xl); }
+
+/* Pass-price dot chart (findings/theme-park-passes-black-friday-prices.html, D73) */
+.pass-chart { margin: var(--s-4) 0 0; }
+.pass-chart figcaption { font-size: var(--t-sm); color: var(--c-ink-muted); margin-bottom: var(--s-3); }
+.pass-chart ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.pass-chart li { display: grid; grid-template-columns: minmax(0, 11rem) 1fr; gap: var(--s-3); align-items: center; }
+.pass-chart-name { font-size: var(--t-sm); font-weight: 600; }
+.pass-track { position: relative; height: var(--s-5); border-bottom: 2px solid var(--c-line); }
+.pass-dot { position: absolute; top: 50%; width: 14px; height: 14px; margin-left: -7px; margin-top: -7px; border-radius: var(--r-pill); border: 3px solid var(--c-surface); }
+.pass-dot.pass-bf { width: 20px; height: 20px; margin-left: -10px; margin-top: -10px; background: transparent; border: 4px solid var(--c-coral-700); }
+.pass-pre, .pass-dot.pass-pre { background: var(--c-teal-700); }
+.pass-dec, .pass-dot.pass-dec { background: var(--c-sun-400); }
+.pass-key { display: inline-flex; align-items: center; gap: var(--s-1); font-weight: 600; color: var(--c-ink); background: none; }
+.pass-key::before { content: ""; width: 12px; height: 12px; border-radius: var(--r-pill); background: var(--c-teal-700); }
+.pass-key.pass-bf::before { background: transparent; border: 3px solid var(--c-coral-700); width: 8px; height: 8px; }
+.pass-key.pass-dec::before { background: var(--c-sun-400); }
+@media (max-width: 480px) { .pass-chart li { grid-template-columns: 1fr; gap: var(--s-1); } }
+.pass-table .pass-change { display: block; font-size: var(--t-sm); color: var(--c-coral-700); }
+.pass-table td:not(.holiday-cost) { text-align: right; color: var(--c-ink-muted); font-size: var(--t-sm); }
+@media (max-width: 480px) {
+  .pass-table th, .pass-table td { padding: var(--s-2) var(--s-1); }
+  .pass-table .holiday-cost { white-space: normal; font-size: var(--t-sm); }
+  .pass-table thead th:first-child { width: 34%; }
+}
+@media (max-width: 360px) {
+  .pass-table th, .pass-table td, .pass-table .holiday-cost, .pass-table tbody th small { font-size: var(--t-xs); }
+  .pass-table th, .pass-table td { padding: var(--s-2) 2px; }
+}

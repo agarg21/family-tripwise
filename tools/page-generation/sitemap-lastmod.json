@@ -30,7 +30,7 @@
       "lastmod": "2026-12-28"
     },
     "deals/index.html": {
-      "sha256": "e5e081e1cd963cd2b80dbff51ee8ba17bcbe9f591f5d37f9b80c7cdb85ff78ca",
+      "sha256": "e2c19971f633202830c656e1cc2105696d068d44fb63a4a7bfe860efe4dfdbfb",
       "lastmod": "2026-12-28"
     },
     "deals/black-friday-family-travel-deals.html": {
@@ -474,11 +474,15 @@
       "lastmod": "2026-12-28"
     },
     "deals/holiday-family-travel-deals-checked.html": {
-      "sha256": "87728977a03a37c232f967974cb353219fba4a67333bc1d2c178eced56306c92",
+      "sha256": "38d6b0f0233d4ddd0eac8f0fa5c9106d03cf06a80fb9b02675188cd00ec1fd98",
       "lastmod": "2026-12-28"
     },
     "findings/index.html": {
-      "sha256": "16c373a7a86ec748297bfdd0bb5db20dd451ef56b16ac060cdd5026fb6375d7e",
+      "sha256": "b58051504e754f11a964fe9936166815f3be3a2a07a0c7231d84405b25dbd0fa",
+      "lastmod": "2026-12-28"
+    },
+    "findings/theme-park-passes-black-friday-prices.html": {
+      "sha256": "2a9a3b3fc5c2abc172fa0c6d97ba5a22a97d34ac7ff0d46e268e8700a2ee9784",
       "lastmod": "2026-12-28"
     },
     "where-to-stay/cancun-family-resorts.html": {
