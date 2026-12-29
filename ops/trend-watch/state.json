@@ -41,24 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l4ef9afed92e7": "2026-12-29T23:00Z",
-    "tf47f13b0035a": "2026-12-29T23:00Z",
-    "l6962c7e2317c": "2026-12-29T23:00Z",
-    "te78d436cc8b6": "2026-12-29T23:00Z",
-    "l2d79b9bf2bec": "2026-12-29T23:00Z",
-    "tcceb2496e1f8": "2026-12-29T23:00Z",
-    "l1d859002b465": "2026-12-29T23:00Z",
-    "t797c376faf64": "2026-12-29T23:00Z",
-    "lcc5107cf94a4": "2026-12-29T23:00Z",
-    "t152b2a461f40": "2026-12-29T23:00Z",
-    "l7768ea0c8676": "2026-12-29T23:00Z",
-    "tebf79f811414": "2026-12-29T23:00Z",
-    "l946abfd4c8d6": "2026-12-29T23:00Z",
-    "tf0571daec042": "2026-12-29T23:00Z",
-    "lf57ae6b82bb5": "2026-12-29T23:00Z",
-    "td89684665416": "2026-12-29T23:00Z",
-    "l79c5803fa89f": "2026-12-29T23:00Z",
-    "taffafba1e36d": "2026-12-29T23:00Z",
     "l8f3287b064d5": "2026-12-30T00:00Z",
     "t4862e81d9bf3": "2026-12-30T00:00Z",
     "l9a07aa09f9f0": "2026-12-30T00:00Z",
@@ -450,9 +432,15 @@
     "lf360e4461c12": "2027-01-03T21:00Z",
     "t734770ea200e": "2027-01-03T21:00Z",
     "le506f72947c5": "2027-01-03T21:00Z",
-    "taf3d59721406": "2027-01-03T21:00Z"
+    "taf3d59721406": "2027-01-03T21:00Z",
+    "l07692220c8e5": "2027-01-03T23:00Z",
+    "t447e0eae41ef": "2027-01-03T23:00Z",
+    "l687cb3a4755b": "2027-01-03T23:00Z",
+    "ta3dd4588d4e4": "2027-01-03T23:00Z"
   },
   "recent": [
+    {"k":"687cb3a4755b","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/web-article-how-6-small-businesses-at-dcs-union-station-embrace-kwanzaa-principles-year-round/","h":"How 6 small businesses at DC's Union Station embrace Kwanzaa principles year-round","p":"2026-12-29T22:53Z","fs":"2026-12-29T23:04Z","t":"2026-12-29T22:53Z","s":4,"g":{"fit":["city:Washington DC","topic:kwanzaa"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"07692220c8e5","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/free-gatsby-era-garden-30-minutes-nyc-still-january-3/","h":"This free Gatsby-era garden just 30 minutes from NYC is still glowing with thousands of holiday lights — but only until…","p":"2026-12-29T22:21Z","fs":"2026-12-29T23:04Z","t":"2026-12-29T22:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday lights,holiday,light display"],"novelty":["published<24h"],"actionable":["date:january 3","price:free"]},"b":["instagram"],"f":"t-fbfc8e8ef1","pr":"normal"},
     {"k":"e506f72947c5","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/what-bexar-countys-nonprofits-have-taught-me/","h":"What Bexar County's nonprofits have taught me","p":"2026-12-29T21:00Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T21:00Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","2026","published<24h"],"actionable":["date:december 29"]},"f":"t-1596fa0a0b","pr":"normal"},
     {"k":"f360e4461c12","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-turns-recycled-christmas-trees-into-free-mulch-for-residents","h":"San Diego turns recycled Christmas trees into free mulch for residents","p":"2026-12-29T20:37Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T20:37Z","s":5,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"bfaa3ff42c39","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/lexington-candy-shop-1925-luncheonette-nyc/","h":"NYC's oldest family-owned luncheonette hasn't changed its interior since 1948 — with hand-mixed Coca-Cola, vintage boot…","p":"2026-12-29T20:04Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T20:04Z","s":5,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":["date:today"]}},
@@ -481,7 +469,6 @@
     {"k":"e39a3d267340","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/go-ahead-just-try-booking-a-nyc-hotel-room-for-new-years-eve","h":"Go ahead, just try booking a NYC hotel room for New Year's Eve","p":"2026-12-29T11:30Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T11:30Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-e3c361b225","pr":"normal"},
     {"k":"05e191fd4dbe","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/florida/2026/12/29/floridas-latest-tax-holiday-ends-this-week-heres-what-you-can-grab/","h":"Florida's latest tax holiday ends this week. Here's what you can grab","p":"2026-12-29T10:00Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T10:00Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"d239999ea35d","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/29/bcso-finds-20k-worth-of-stolen-fireworks-after-posts-to-social-media/","h":"BCSO finds $20K worth of stolen fireworks after posts to social media","p":"2026-12-29T04:27Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:27Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:fireworks"],"novelty":["published<24h"],"actionable":["price:$2"]}},
-    {"k":"04f25b7bfb9c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-restaurant-owner-views-u-s-strikes-on-cuba-as-hope-for-family/","h":"Chicago restaurant owner views U.S. strikes on Cuba as hope for family","p":"2026-12-29T04:18Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:18Z","s":4,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"52a9be727dbf","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/baby-jesus-statue-stolen-from-lower-manhattan-church-recovered/","h":"Baby Jesus statue stolen from Lower Manhattan church recovered","p":"2026-12-29T04:16Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:16Z","s":4,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"04f25b7bfb9c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-restaurant-owner-views-u-s-strikes-on-cuba-as-hope-for-family/","h":"Chicago restaurant owner views U.S. strikes on Cuba as hope for family","p":"2026-12-29T04:18Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:18Z","s":4,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
