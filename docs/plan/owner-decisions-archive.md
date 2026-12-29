@@ -73,3 +73,14 @@ Moved out of `ops/OWNER.md` on 2026-12-27 at the owner's request ("lets archive,
 ## Moved 2026-12-29 (finished; still binding)
 
 - D61 (11-29): Approved: NWS snow forecast on resort pages from the snowcam feed.
+
+## Moved 2026-12-29 (D88 needed room; all still binding)
+
+- D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off.
+- D53 (11-24): Approved: ended deals link what's on now; recurring-deal pages (RC/NCL/MSC/Great Wolf).
+- D67 (12-07): Approved: holiday study keeps dated past results.
+- D68 (12-07): Approved: ski title "Is <Resort> Open Today?", all pages.
+- D60 (11-28): Approved: room-setup pages (NYC model) per city, only with 10+ hotels with sourced room facts.
+- D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
+- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
+- D80 (12-28): Approved: "Past deals we checked" list at the bottom of /deals/ (docs/plan/wave-season-deals-2027.md).

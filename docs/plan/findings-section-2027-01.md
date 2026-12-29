@@ -2,7 +2,7 @@
 
 Owner: "yes - sounds good"; "the page should provide value in terms of some interesting / original / unconventional insight - traveling on christmas is x% more expensive than 2 weeks later - something like this, or whatever human persona will get curious / interested in".
 
-Not a blog and not news. No posting schedule. A finding is published only when it passes the bar below.
+Not a blog and not news (news has its own section since 2026-12-29, owner D88: docs/plan/scale-tracks-2026-12-29.md). No posting schedule. A finding is published only when it passes the bar below.
 
 ## The bar (all five, or it isn't a finding)
 

@@ -20,19 +20,12 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D34 Holiday fast track (11-04): Approved for G16: integrity pass, clarity ≥4 each, persona and design avg ≥3.5, no design item <3.
 - D39 Hotel prices (11-05): Approved: no Tuesday samples; normal Fri–Sun weekend + holiday weekend tables, dated.
 - D42 Outreach (11-10): Approved: owner session emails/DMs venues' public contacts; cite "<venue>, by email, date"; no names/addresses in repo.
-- D46 (11-11): Approved: page per pass brand; ended deal pages point there, off sitemap; social 3/day, reels off.
 - D47–D52: Approved: resort conditions pages; cam reads publish after an automated check; no-offer brand pages use the guide bar; holiday Event markup.
-- D53 (11-24): Approved: ended deals link what's on now; recurring-deal pages (RC/NCL/MSC/Great Wolf).
 - D54/D59/D64: Approved: ski city pages; resort pages as each passes the automated read check (ski sprint template, docs/plan/ski-sprint-2026-11-29.md).
 - D55/D57: every resort's status page daily to 04-15; counts by code.
 - D56 (11-26): Approved: school breaks (now G23) + DataForSEO; expand deals/snow; no local parent FB groups.
-- D60 (11-28): Approved: room-setup pages (NYC model) per city, only with 10+ hotels with sourced room facts.
 - D62 (11-29): Approved: quality program: raise existing pages first, highest impressions first; logged experiments. Snowcam operator owns resort data, this operator the pages.
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no employer). Ski data automation on outside timers.
-- D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
-- D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
-- D67 (12-07): Approved: holiday study keeps dated past results.
-- D68 (12-07): Approved: ski title "Is <Resort> Open Today?", all pages.
 - D69/D70 (12-24/26): Approved: GA4, no EU/UK cookies, totals-only daily snapshot, in_app tag (docs/plan/analytics-2026-12.md).
 - D71 (12-27): Approved: sprint mode, docs/plan/sprint-2027-01.md.
 - D72/D73/D74 (12-27): Approved: docs/plan/ deal-reality-check-2027-01.md, black-friday-pass-prices-2027-01.md, findings-section-2027-01.md.
@@ -40,7 +33,6 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D77 (12-27): Approved: wave-season deals now: one verified deal check a day + watch-list refresh (docs/plan/wave-season-deals-2027.md; G23 row 7).
 - D78 (12-28): Approved: findings routine + two-week price check (≤$2 of D8), docs/plan/findings-routine-2027-01.md.
 - D79 (12-28): Approved ("do both"): daily deal lane = offers priceable for 4 (parks, passes, packages, ski); cruise test: public dated sailing pages read in headless Chromium, no login/booking/details, Carnival first (docs/plan/wave-season-deals-2027.md).
-- D80 (12-28): Approved: "Past deals we checked" list at the bottom of /deals/ (docs/plan/wave-season-deals-2027.md).
 - D81 (12-28): Approved: all Family Tripwise email goes from a @familytripwise.com address (owner's for people, hello@ for general), never his personal one (AGENTS Outreach).
 - D82 (12-28): Approved: research only on family-only hotel reviews (docs/plan/family-reviews-research-2026-12.md; R4).
 - D83 (12-28): Approved: improve the 7 itinerary pages this sprint, after deals and findings (docs/plan/sprint-2027-01.md §6).
@@ -48,6 +40,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D85 (12-28): Approved: 5 review rules (AGENTS).
 - D86 (12-29): Approved: ski morning read (S7).
 - D87 (12-29): Approved: 5 cheapest-time pages (docs/plan/cheapest-time-pages-2027-01.md; G26).
+- D88 (12-29): Approved: /news/ section and three new page types (free museum days, theme parks with small kids, flying with a baby), made by two extra scheduled runs (news lane, page lane); pace, reviews, gates: docs/plan/scale-tracks-2026-12-29.md. No resort pages (D84), no paid links.
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
