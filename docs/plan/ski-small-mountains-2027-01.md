@@ -51,11 +51,12 @@ Not checked in this review: whether each cam link opens the right cam, and ticke
 ## Work, in order
 
 S1 is too big for one 45-minute run, so take it in slices, each its own transaction, in this order:
+- Live by 2026-12-29 05:40 ET: S1a (38057f7d), S1b (a320cf76), S1c slice 1 (e95ec42f), R2 (e29f7f49).
 - S1a: R1 (the "Cold and rain by day" wording) and R3 (Liberty "not open yet this season"). Wording and one status rule.
 - S1b: labels the reader misses (R6), so saved snow depths show.
 - S1c: open today in the resort's own words, for pages with no count, only from a line that is clearly about the mountain today. First 22, then the rest.
 - S1d: count parsers for the resorts among the first 22 that still have none, a few resorts per run.
-- S2 and R2 after S1a; they don't wait for S1b-S1d.
+- S2, S4, S5 and the other R rows don't need new reads. When S1c or S1d is waiting for the day's 18:30Z read, take the next of these instead: S4 (22 titles), S5 (site-wide links), S2, then R4, R5, R7, R8.
 
 | # | Change | Scope | Approval | Status |
 |---|---|---|---|---|
