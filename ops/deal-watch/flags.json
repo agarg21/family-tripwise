@@ -1,4 +1,84 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "royal-caribbean-promotion-terms",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions?country=USA",
+      "check_id": "royal-caribbean-kids-sail-free",
+      "kind": "changed",
+      "detected_at": "2026-12-29T13:41:20.036Z",
+      "previous_headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
+      "added": [
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior an…",
+        "$800 OBC",
+        "and provides an onboard credit (“",
+        "”) per stateroom varying by stateroom category booked and sailing length as follows: 5 nights or less, $125 OBC for Interior and Ocean View, $200 OBC for Balco…",
+        "BOGO60, Free 3rd & 4th, 2027 Sailings Kicker",
+        "BOGO60, Free 3rd & 4th, and 2027 Sailings Kicker",
+        "One Week Only! Early Bird Savings"
+      ],
+      "removed": [
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior, O…",
+        "$50 USD for Suites; 6 nights or longer, savings of $50 USD for Interior, Ocean View, and Balconies, and $150 USD for Suites.",
+        ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
+        "BOGO60, Free 3rd & 4th, Caribbean Kicker"
+      ],
+      "added_count": 7,
+      "removed_count": 5
+    },
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-12-29T13:41:23.735Z",
+      "previous_headline": "Choose Your Kind of Free Time",
+      "headline": "Offer Ends Soon: Up to 40% OFF*",
+      "added": [
+        "Alerts and promotions",
+        "Ends in: 7 days, 12 hours, 25 minutes and 29 seconds",
+        "Last Chance to Save Up to 40%*",
+        "Toll Free Number",
+        "Ends in: 7 days, 12 hours, 25 minutes and 28 seconds",
+        "and enjoy up to $810 Instant Savings* on stays in Canada and the Alps.",
+        "Book Summer and save more",
+        "Up to $810 Instant Savings"
+      ],
+      "removed": [
+        "Toll-Free:",
+        "Enjoy up to 40% Off* December holidays and Spring 2027 escapes to the Caribbean, Mexico, and Canada.",
+        "Up to 40% OFF*",
+        "Book Summer 2027 and save more"
+      ],
+      "added_count": 8,
+      "removed_count": 4
+    },
+    {
+      "source_id": "royal-caribbean-cruise-deals",
+      "operator": "Royal Caribbean",
+      "url": "https://www.royalcaribbean.com/cruise-deals",
+      "check_id": null,
+      "kind": "changed",
+      "detected_at": "2026-12-29T13:41:39.513Z",
+      "previous_headline": "BEST CRUISE DEALS AND SPECIAL OFFERS",
+      "headline": "BEST CRUISE DEALS AND SPECIAL OFFERS",
+      "added": [
+        "PACK NOW, SAVE BIG WITH LAST-MINUTE DEALS",
+        "Up to $800 onboard credit",
+        "+ Up to $150 off 2027 sailings",
+        "Plus up to $150 off 2027 sailings and 3rd and 4th guests sail free"
+      ],
+      "removed": [
+        "LAST MINUTE MEGA DEALS: CRUISES STARTING FROM $249",
+        "Up to $850 off",
+        "+ Up to $150 off Caribbean sailings",
+        "Plus up to $150 off Caribbean sailings and 3rd and 4th guests sail free"
+      ],
+      "added_count": 4,
+      "removed_count": 4
+    }
+  ]
 }

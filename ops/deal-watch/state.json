@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "9611399bb57e5fa319728dcca07a47bd",
-      "set_hash": "a3ce299771322d0e59899ef4b3ec4b6e",
+      "signal_hash": "46979a5b44cd4c6db7e60101f6912f3f",
+      "set_hash": "9df0afff6658952684c8a4796e163695",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -16,14 +16,16 @@
         ", and provides 60% off the cruise fare of the second guest booked in the same stateroom as the first, full fare paying guest.",
         "Free 3rd & 4th",
         "and provides $0 cruise fare on third and fourth guests. Taxes, fees, and port expenses are additional and apply to all guests.",
-        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior, O…",
-        "$50 USD for Suites; 6 nights or longer, savings of $50 USD for Interior, Ocean View, and Balconies, and $150 USD for Suites.",
-        ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
-        "BOGO60, Free 3rd & 4th, Caribbean Kicker"
+        "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior an…",
+        "$800 OBC",
+        "and provides an onboard credit (“",
+        "”) per stateroom varying by stateroom category booked and sailing length as follows: 5 nights or less, $125 OBC for Interior and Ocean View, $200 OBC for Balco…",
+        "BOGO60, Free 3rd & 4th, 2027 Sailings Kicker",
+        "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 043f49b6 c196dcc1 831c72e8 7a56e073 35e9c012 77e6e792 c906c2bf bd6f2774 88c1465e 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 76254cad b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 945902bc 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 23976749 16f41c89 3e647d7e 8ea67665 f75ac786 35e9c012 68abf1ad c906c2bf 76254cad bd6f2774 88c1465e 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-22T09:08:21.316Z"
+      "changed_at": "2026-12-29T13:41:20.036Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -66,30 +68,31 @@
       "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
       "source_sig": "8f5f02519786d221",
       "status": "ok",
-      "headline": "Choose Your Kind of Free Time",
-      "signal_hash": "cd3c5372da18891366288d2563e38f9d",
-      "set_hash": "47fbeea76d24ba8f88d310db206f19ed",
+      "headline": "Offer Ends Soon: Up to 40% OFF*",
+      "signal_hash": "9cf7ed3c23e8e8e1387bfb4737cd4ee6",
+      "set_hash": "a18df02e09b743e1e10f3878e5326552",
       "signal": [
+        "Alerts and promotions",
+        "Ends in: 7 days, 12 hours, 25 minutes and 29 seconds",
+        "Last Chance to Save Up to 40%*",
         "The Art of Free Time",
-        "Toll-Free:",
-        "Enjoy up to 40% Off* December holidays and Spring 2027 escapes to the Caribbean, Mexico, and Canada.",
+        "Toll Free Number",
+        "Ends in: 7 days, 12 hours, 25 minutes and 28 seconds",
+        "Book by January 5 , 2027 | Travel by July 2, 2027.",
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
-        "Book by January 5 , 2027 | Travel by July 2, 2027.",
+        "and enjoy up to $810 Instant Savings* on stays in Canada and the Alps.",
         "Choose Your Kind of Free Time",
         "*Up to 40% off",
         "40% discount applies to the standard rate based on double occupancy and available on select dates at the following resorts: Club Med Miches Playa Esmeralda, Do…",
         "20% discount applies to the standard rate based on double occupancy and available on select dates at Club Med Quebec Charlevoix, Canada.",
         "**Up to $300 Instant Savings pp/week : Get additional instant savings of up to $300 for specific dates with a check-in from November 21, 2026 and with a check-…",
-        "Up to 40% OFF*",
         "Up to $810 Savings",
-        "Up to 50% OFF*",
-        "Book Summer 2027 and save more",
-        "Cancel/modify free 61+ days prior"
+        "Up to 50% OFF*"
       ],
-      "line_hashes": "ec53ad30 7320e730 40ab5747 3fc99a7f ba3a339b 456e8de2 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff 2f4979b0 ba18b224 cd5cf8fe 662f52a1 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c 045a5f28 4107bb22 ec53ad30 00c8d063 48b4354a 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-24T18:55:40.736Z"
+      "changed_at": "2026-12-29T13:41:23.735Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -429,17 +432,17 @@
       "source_sig": "29fb9b7b715840fe",
       "status": "ok",
       "headline": "BEST CRUISE DEALS AND SPECIAL OFFERS",
-      "signal_hash": "a1fcc08c451a4dfe90f320d9a33e21b3",
-      "set_hash": "025762cb59f594cfa3c32bde2db8ba59",
+      "signal_hash": "180ecf51690e554e4b3c7a27f1532ba1",
+      "set_hash": "cbf92e88cfa3971509681f701320cc16",
       "signal": [
-        "LAST MINUTE MEGA DEALS: CRUISES STARTING FROM $249",
+        "PACK NOW, SAVE BIG WITH LAST-MINUTE DEALS",
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
         "Promo Dashboard Campaigns",
-        "Up to $850 off",
-        "+ Up to $150 off Caribbean sailings",
+        "Up to $800 onboard credit",
+        "+ Up to $150 off 2027 sailings",
         "+ 3rd and 4th guests sail free",
-        "Plus up to $150 off Caribbean sailings and 3rd and 4th guests sail free",
+        "Plus up to $150 off 2027 sailings and 3rd and 4th guests sail free",
         "Unlock exclusive cruise deals and vacation discounts just for you. Select any groups you belong to when booking to claim your additional savings.",
         "Senior citizens above 55 years of age score additional savings.",
         "Extra savings for U.S. and Canadian Forces.",
@@ -448,9 +451,9 @@
         "with kids sail free cruises and family cruise deals. Save on fares for children on select sailings while enjoying world-class dining, entertainment and activit…",
         "Discount cruise deals. Sign up for current promotions."
       ],
-      "line_hashes": "6637c8d0 3e6590f8 93cf0bbb 2c8978ef 2ce621e0 45220141 849b5c8f 6481e4ea c183f00c 10b7d00c a2118725 78ffd4dc 7730d040 de796271 e84d053a c41ee7da 63e78f03 e40ba21f 1bc124cf ac3e2fa1 812f0bd2 d5b151d1",
+      "line_hashes": "b113c89e 3e6590f8 93cf0bbb 2c8978ef 39864b75 ed9060fb 849b5c8f bb19fd95 c183f00c 10b7d00c a2118725 78ffd4dc 7730d040 de796271 e84d053a c41ee7da 63e78f03 e40ba21f 1bc124cf ac3e2fa1 812f0bd2 d5b151d1",
       "first_seen_at": "2026-12-28T11:51:39.218Z",
-      "changed_at": "2026-12-28T11:51:39.218Z"
+      "changed_at": "2026-12-29T13:41:39.513Z"
     },
     "atlantis-winter-offer": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
