@@ -3914,7 +3914,7 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
 .holiday-table.news-dates-table thead th:last-child { text-align: left; }
 .news-dates-table .news-past { color: var(--c-ink-muted); }
 .news-page .page-section .news-guide { margin-top: var(--s-5); }
-.news-page .news-guide a { font-weight: 700; }
+.news-page .news-guide a { display: inline-block; font-weight: 700; text-wrap: balance; }
 .news-page .news-sources { display: block; }
 .news-page .news-sources p { max-width: var(--w-read); }
 .news-page .news-sources p + p, .news-page .news-sources details + p { margin-top: var(--s-3); }
@@ -3930,7 +3930,7 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
 .news-page .news-more { display: block; padding: var(--s-4) 0 var(--s-6); }
 .news-more ul { margin: 0; padding: 0; list-style: none; }
 .news-more li + li { margin-top: var(--s-3); }
-.news-more a { font-size: var(--t-base); font-weight: 700; color: var(--c-ink); text-wrap: balance; }
+.news-page .news-more a { display: inline-block; font-size: var(--t-base); font-weight: 700; color: var(--c-ink); text-wrap: balance; }
 .news-more span, .news-meta { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
 .news-lead { display: grid; gap: var(--s-4); margin-top: var(--s-4); margin-bottom: var(--s-5); }
 .news-lead p { margin: 0; }

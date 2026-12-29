@@ -37,7 +37,7 @@ export const newsUrls = (stories = readNewsStories()) => (stories.length ? [news
 
 export const passed = (s, today) => Boolean(s.ends_on) && today > s.ends_on;
 /** Headline HTML that never splits "Jan 18" or "5 free days" across two lines. */
-const head = (s) => e(s.headline).replace(/\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*) (\d)/g, "$1&nbsp;$2").replace(/\b(\d+) free days\b/g, "$1&nbsp;free&nbsp;days");
+const head = (s) => e(s.headline).replace(/\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*) (\d)/g, "$1&nbsp;$2").replace(/(\d) to (\d)/g, "$1&nbsp;to&nbsp;$2").replace(/\b(\d+) free days\b/g, "$1&nbsp;free&nbsp;days");
 /** A bullet is a string, or { text, until }: advice that leaves the page after its last date. */
 const current = (items, today) => items.filter((x) => typeof x === "string" || today <= x.until).map((x) => x.text ?? x);
 /** "@next_date" in a glance value becomes the first listed date that has not passed. */

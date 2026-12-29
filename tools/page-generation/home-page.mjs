@@ -167,8 +167,8 @@ ${cities().map((d) => cityCard(d, hotelFor(d), seen.length > 0)).join("\n")}${ch
           </article>
           <article class="home-city">
             <h3><a href="./news/">Family travel news</a></h3>
-            <p>Price, date and rule changes, checked on official pages.</p>
-            <ul class="home-links home-news" role="list">${latestNews(today).map((n) => `<li><a href="./${n.path}">${n.html}</a></li>`).join("")}</ul>
+            <p>Price, date and rule changes, checked on official pages.</p>${latestNews(today).length ? `
+            <ul class="home-links home-news" role="list">${latestNews(today).map((n) => `<li><a href="./${n.path}">${n.html}</a></li>`).join("")}</ul>` : ""}
           </article>
           <article class="home-city">
             <h3><a href="./findings/">What we found</a></h3>
