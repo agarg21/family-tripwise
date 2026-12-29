@@ -3856,7 +3856,7 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 /* /findings/ hub (D74, design review 12-28): the answer heading stays below the h1 and the figures; space under the hero. */
 #findings-answer { margin-top: var(--s-5); }
-#findings-answer h2 { font-size: var(--t-xl); }
+#findings-answer h2, .answer-box h2[id^="findings-title-"] { font-size: var(--t-xl); }
 
 /* Pass-price dot chart (findings/theme-park-passes-black-friday-prices.html, D73) */
 .pass-chart { margin: var(--s-4) 0 0; }
@@ -3865,7 +3865,7 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
 .pass-chart li { display: grid; grid-template-columns: minmax(0, 11rem) 1fr; gap: var(--s-3); align-items: center; }
 .pass-chart-name { font-size: var(--t-sm); font-weight: 600; }
 .pass-track { position: relative; height: var(--s-5); border-bottom: 2px solid var(--c-line); }
-.pass-dot { position: absolute; top: 50%; width: 14px; height: 14px; margin-left: -7px; margin-top: -7px; border-radius: var(--r-pill); border: 3px solid var(--c-surface); }
+.pass-dot { position: absolute; top: 100%; width: 14px; height: 14px; margin-left: -7px; margin-top: -7px; border-radius: var(--r-pill); border: 2px solid var(--c-surface); }
 .pass-dot.pass-bf { width: 20px; height: 20px; margin-left: -10px; margin-top: -10px; background: transparent; border: 4px solid var(--c-coral-700); }
 .pass-pre, .pass-dot.pass-pre { background: var(--c-teal-700); }
 .pass-dec, .pass-dot.pass-dec { background: var(--c-sun-400); }
@@ -3885,3 +3885,7 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
   .pass-table th, .pass-table td, .pass-table .holiday-cost, .pass-table tbody th small { font-size: var(--t-xs); }
   .pass-table th, .pass-table td { padding: var(--s-2) 2px; }
 }
+.pass-table thead th:not(:first-child) { text-align: right; }
+.pass-table .pass-change.pass-same { color: var(--c-ink-muted); }
+.pass-axis .pass-axis-scale { display: flex; justify-content: space-between; font-size: var(--t-xs); color: var(--c-ink-muted); margin-top: calc(-1 * var(--s-2)); }
+.pass-chart .pass-track { margin-bottom: var(--s-2); }

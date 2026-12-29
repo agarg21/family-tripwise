@@ -77,7 +77,7 @@ export function findingsHubPage(today = studyToday()) {
   if (!list.length) throw new Error("findings hub: no finding to show (the hub never shows empty slots)");
   const title = "What We Found: Family Travel Prices, Checked by Us";
   const description = list[0].city
-    ? `Our own dated price checks for a family of 4. Latest: the same ${list[0].hotels} ${list[0].city} hotels, Christmas weekend vs January: ${list[0].figure} (estimates).${list.length > 1 ? " Plus: Black Friday theme-park pass prices." : ""}`
+    ? `Our own dated price checks for a family of 4. Latest: the same ${list[0].hotels} ${list[0].city} hotels, Christmas weekend vs January: ${list[0].figure} (estimates).`
     : `Our own dated price checks for families. ${list[0].headline}.`;
   const body = `    <main id="main">
       <section class="page-hero">

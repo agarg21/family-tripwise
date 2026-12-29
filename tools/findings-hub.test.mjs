@@ -31,7 +31,7 @@ test("before the Christmas record exists, only the pass-price card shows (no emp
   assert.equal(findings("2026-12-01").length, 1);
   const html = findingsHubPage("2026-12-01");
   assert.match(html, /theme-park-passes-black-friday-prices\.html/);
-  assert.match(html, /<meta name="description" content="Our own dated price checks for families\. Black Friday wasn&#39;t/);
+  assert.match(html, /<meta name="description" content="Our own dated price checks for families\. At 6 parks, Black Friday wasn&#39;t/);
 });
 
 test("hub shows the pass-price card with its own CSV", () => {

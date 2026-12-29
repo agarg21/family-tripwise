@@ -11,7 +11,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 export const passPricesPath = "findings/theme-park-passes-black-friday-prices.html";
 export const passPricesUrl = `https://familytripwise.com/${passPricesPath}`;
 export const PASS_PRICES_CSV = "downloads/theme-park-passes-black-friday-prices.csv";
-const HERO_SLUG = "six-flags-great-america-columbia-carousel";
+const HERO_SLUG = "seaworld-orlando-sea-carousel";
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -57,11 +57,11 @@ export function passPriceFinding(reads = readPassPrices()) {
   const [lFrom, lTo] = s.lego;
   return {
     path: passPricesPath, anchor: "", csv: PASS_PRICES_CSV, city: "", hotels: 0,
-    headline: "Black Friday wasn't the cheapest time to buy a theme-park pass",
-    figure: `0 of ${s.rows.length}`, figureLabel: `Passes cheaper in the Black Friday sale than in the presale`,
+    headline: "At 6 parks, Black Friday wasn't the cheapest time to buy a pass",
+    figure: `0 of ${s.rows.length}`, figureLabel: `Passes cheaper on Black Friday than in the presale`,
     example: `${s.more.length} cost more, ${s.same.length} stayed the same. ${b.park}: ${money(b.presale)} → ${money(b.blackFriday)} each, ≈ ${usd(b.change * 4)} more for 4.`,
     lowFigure: `${money(lFrom.price)} → ${money(lTo.price)}`, lowLabel: `The exception: ${lFrom.park}`,
-    lowLine: `Its ${lFrom.pass.toLowerCase()} did drop on Black Friday (per person).`, exampleLow: "",
+    lowLine: `Its ${lFrom.pass.toLowerCase()} dropped in the Black Friday sale (from its earlier sale price), ≈ ${usd((lFrom.price - lTo.price) * 4)} less for 4.`, exampleLow: "",
     sample: `${s.rows.length} SeaWorld-family parks we read both in the presale and in the Black Friday sale.`,
     party: "Per person, before tax and fees; official park pages.",
     dates: `Read ${short(s.first)} to ${short(s.last)}, 2026.`,
@@ -75,17 +75,19 @@ function chart(rows, lego) {
   const vals = [...rows.flatMap((r) => [r.presale, r.blackFriday, r.december]), ...lego.map((r) => r.price)].filter((v) => v != null);
   const lo = Math.floor(Math.min(...vals) / 10) * 10 - 5, hi = Math.ceil(Math.max(...vals) / 10) * 10 + 5;
   const line = (name, items) => `          <li><span class="pass-chart-name">${e(name)}</span><span class="pass-track" aria-hidden="true">${items}</span></li>`;
+  const axis = `          <li class="pass-axis" aria-hidden="true"><span></span><span class="pass-axis-scale"><span>${e(money(lo))}</span><span>${e(money((lo + hi) / 2))}</span><span>${e(money(hi))}</span></span></li>`;
   return `        <figure class="pass-chart" aria-labelledby="pass-chart-cap">
           <figcaption id="pass-chart-cap">Price per person on the official page: <span class="pass-key pass-pre">presale</span> <span class="pass-key pass-bf">Black Friday sale</span> <span class="pass-key pass-dec">December</span>. Further right costs more (${e(money(lo))} to ${e(money(hi))}).</figcaption>
           <ul>
 ${rows.map((r) => line(r.park, dot("pass-pre", r.presale, lo, hi, "Presale") + dot("pass-dec", r.december, lo, hi, "December") + dot("pass-bf", r.blackFriday, lo, hi, "Black Friday"))).join("\n")}
 ${line(`${lego[0].park} (the exception)`, dot("pass-pre", lego[0].price, lo, hi, "Before the sale") + dot("pass-bf", lego[1].price, lo, hi, "Black Friday"))}
+${axis}
           </ul>
         </figure>`;
 }
 
 const cell = (v, rs) => v == null ? `<td>not read</td>` : `<td class="holiday-cost">${e(money(v))}<small>${e(dates(rs))}</small></td>`;
-const changeTag = (c) => `<b class="pass-change">${c > 0 ? `${e(money(c))} more` : c < 0 ? `${e(money(-c))} less` : "same"}</b>`;
+const changeTag = (c) => `<b class="pass-change${c === 0 ? " pass-same" : ""}">${c > 0 ? `${e(money(c))} more` : c < 0 ? `${e(money(-c))} less` : "same"}</b>`;
 const bfCell = (r) => `<td class="holiday-cost">${e(money(r.blackFriday))}${changeTag(r.change)}<small>${e(dates(r.bf))}</small></td>`;
 
 export function passPricesPage(reads = readPassPrices()) {
@@ -100,8 +102,8 @@ export function passPricesPage(reads = readPassPrices()) {
       <section class="page-hero">
         <div class="container">
           <p class="eyebrow">Family Tripwise · What we found</p>
-          <h1>Black Friday wasn't the cheapest time to buy a theme-park pass</h1>
-          <p>We read 2027 pass prices on SeaWorld, Busch Gardens and Sesame Place pages before, during and after the 2026 Black Friday sale.</p>
+          <h1>At 6 parks, Black Friday wasn't the cheapest time to buy a pass</h1>
+          <p>We read 2027 pass prices on SeaWorld, Busch Gardens and Sesame Place pages in the early-November presale, the Black Friday sale and December 2026.</p>
         </div>
       </section>
       <section id="findings-answer" class="container answer-box" aria-label="What we found">
@@ -110,8 +112,8 @@ export function passPricesPage(reads = readPassPrices()) {
           <p class="holiday-answer-figure"><span>${e(f.lowLabel)}</span><strong>${e(f.lowFigure)}</strong><small>${e(f.lowLine)} Read ${e(short(lFrom.date))} and ${e(short(lTo.date))}.</small></p>
         </div>
         <ul>
-          <li><strong>Buy in the presale:</strong> at these ${s.rows.length} parks it matched or beat the Black Friday price.</li>
-          <li><strong>December was no better:</strong> the passes we read again cost the same or more.</li>
+          <li><strong>Buy in the presale:</strong> at these ${s.rows.length} parks it matched or beat the Black Friday price. In 2026 it was on by Nov 2.</li>
+          <li><strong>December was no better:</strong> the same passes, read again, cost the same or more.</li>
           <li><strong>Basis:</strong> per person, before tax and fees, read ${e(short(s.first))} to ${e(short(s.last))}, 2026. Past prices, not quotes.</li>
         </ul>
 ${chart(s.rows, s.lego)}
@@ -127,12 +129,12 @@ ${s.rows.map((r) => `              <tr><th scope="row">${e(r.park)}<small>${e(r.
             </tbody>
           </table>
         </div>
-        <p class="holiday-download"><a class="button secondary" href="../${PASS_PRICES_CSV}" download>Download every read (CSV, ${s.reads} rows)</a></p>
+        <p class="holiday-download"><a class="button secondary" href="../${PASS_PRICES_CSV}" download>Download every read (CSV, ${reads.length} rows)</a></p>
       </section>
       <section class="container page-section" aria-labelledby="pass-next-title">
         <h2 id="pass-next-title">What this means for next November</h2>
         <ul>
-          <li><strong>Don't wait for Black Friday</strong> if the presale price is already out: at these parks it never got cheaper.</li>
+          <li><strong>Don't wait for Black Friday</strong> if the presale price is already out: at these parks the Black Friday sale never beat it.</li>
           <li><strong>Count your visits first:</strong> a pass only saves money if you go enough times.</li>
           <li><strong>Compare the same card:</strong> 2-park, park-only and water-park add-ons moved differently.</li>
         </ul>
@@ -181,8 +183,8 @@ ${body}
 </html>
 `;
   const img = imageLock[HERO_SLUG];
-  return placeSitePageHero(withLinkPreview(html, passPricesPath), passPricesPath, `<img src="../${e(img.path)}" alt="Columbia Carousel at Six Flags Great America" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
-          <figcaption>A theme-park carousel (Six Flags Great America, not one of the parks in this check). Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)}. Resized.</figcaption>`);
+  return placeSitePageHero(withLinkPreview(html, passPricesPath), passPricesPath, `<img src="../${e(img.path)}" alt="Sea Carousel at SeaWorld Orlando" width="${img.width}" height="${img.height}" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>SeaWorld Orlando, one of the six parks in this check. Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license)}. Resized.</figcaption>`);
 }
 
 const csvCell = (v) => `"${String(v ?? "").replaceAll('"', '""')}"`;
