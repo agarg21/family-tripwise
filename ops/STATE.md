@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=21
-run: none
+run: {id: 2026-12-29T01:04:13Z, started_at: 2026-12-29T01:04:13Z}
 last_public_release: 7211c9ca 12-28 R3 D74 /findings/ hub "What we found" (Christmas NYC +128% / LV −10% card from the frozen D67 record) + site-wide footer link + home card; before: fe6ade8a (D72 correction)
 active: none
 
