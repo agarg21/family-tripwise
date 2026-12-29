@@ -21,7 +21,7 @@ Holiday Valley, Seven Springs, Windham, Hunter, Bear Creek, Greek Peak, Massanut
 
 Baseline (28 days to Dec 26): 19 of 22 shown in Google, 803 impressions, 3 clicks, average position 19.1. The other pages: 46 shown, 2,930 impressions, 3 clicks, 35.9.
 
-## S0: live defect, fix first (found by the owner session, 2026-12-28 20:58 ET)
+## S0: DONE, live 5b2d4e9c 2026-12-28 22:11 ET (found by the owner session, 20:58 ET)
 
 On 19 pages the HTML has the right count and the browser script then replaces it with "Check the resort ... No count we could confirm". Checked in a 390 px browser on the live site: Terry Peak's HTML says "4 of 5 lifts open"; the visitor sees "Check the resort".
 
@@ -49,6 +49,13 @@ Do these with S1-S3; "all" means the shared template, so every resort page gets 
 Not checked in this review: whether each cam link opens the right cam, and ticket prices against the resorts' pages (last read Dec 26).
 
 ## Work, in order
+
+S1 is too big for one 45-minute run, so take it in slices, each its own transaction, in this order:
+- S1a: R1 (the "Cold and rain by day" wording) and R3 (Liberty "not open yet this season"). Wording and one status rule.
+- S1b: labels the reader misses (R6), so saved snow depths show.
+- S1c: open today in the resort's own words, for pages with no count, only from a line that is clearly about the mountain today. First 22, then the rest.
+- S1d: count parsers for the resorts among the first 22 that still have none, a few resorts per run.
+- S2 and R2 after S1a; they don't wait for S1b-S1d.
 
 | # | Change | Scope | Approval | Status |
 |---|---|---|---|---|
