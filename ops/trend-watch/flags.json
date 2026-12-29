@@ -36,6 +36,40 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-7a42bd428f",
+      "city": "New York City",
+      "title": "Just 90 minutes from NYC, this 1869 Victorian castle has an open-air cliffside skating rink — with a 39-foot stone fireplace, $35 weekday passes, & scenic Amtr…",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/mohonk-mountain-house-cliffside-ice-skating-rink/",
+          "published": "2026-12-29T18:06Z"
+        }
+      ],
+      "first_seen": "2026-12-29T18:46Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:skating rink,snow"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$3"
+        ]
+      },
+      "matched_terms": [
+        "skating rink",
+        "snow",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
