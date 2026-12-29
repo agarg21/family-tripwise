@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=19
-run: {id: 2026-12-29T22:04Z, started_at: 2026-12-29T22:04Z}
-last_public_release: b23ba474 12-29 news lane /news/ section (D88, 2 stories, merged with page lane free museum days); before: 3356bfb8 G26 LV
+today: 2026-12-29 transactions=20
+run: none
+last_public_release: 8a908685 12-29 22Z ski R11 (85 resort pages + cam-read.js); before: b23ba474 news lane /news/
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 22Z run (Dec 29 ET): ski R11 live 8a908685 (85 pages + cam-read.js): NOAA's first-issue snow number no longer headlines; until fetched_at is 6 h past period_end the tile says "Fresh snow overnight" with "early NOAA estimate: about X in., often revised" below (mock Hunter 16 in. early, 4 in. settled). Integrity PASS_WITH_P3, persona 4.0, design 4.1. DR6 to snowcam (issue time; "heavy" from early number). Warn: LV pool notice ends Jan 4 (seo-qa 7-day warning). NEXT: S1c (Okemo hours fallback), S1d, S2; G26 Hawaii from 12-30.
 - 12-29 21Z run (Dec 29 ET): live defect fixed 26e52560 (tools only; dispatched deploy green, release.json 26e52560): ski Christmas-week tests (Chicago, NYC, DC) pin the Dec 29 code reads, so the first Jan 1 lift read no longer reds every deploy; simulated Jan 1/5/10/14 reads pass; a fake-clock Jan 1 full suite found no other trap. Integrity PASS_WITH_P3 (persona/design n/a, D85 rule 1). Club Med flag closed (countdown tick only). NEXT: G26 Hawaii, S2.
-- 12-29 20Z run (Dec 29 ET): Muse 12-29 answered (6 answers, no site change; STATE asks gain A9, QUEUE trimmed to 10,450). G26 page 2 live 3356bfb8: /cheapest-time/las-vegas.html (13 dates; Sun-Wed beat the weekend before at 21 of 21 hotels in July, typically 45% less; links from LV hotels, rooms, itinerary); ski Christmas-week tests fixed for the Dec 29 read (suite was red on main). Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: G26 Hawaii (read missing island cells and Nov 2026 first), S2.
