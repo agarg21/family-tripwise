@@ -358,14 +358,24 @@ ${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(
 // NOAA estimate and names the hour it runs to. Drawn only by the page script and only while that period ended 15 hours
 // ago or less by the visitor's clock.
 const OBSERVED_HIDE_MIN = 900;
+const OBSERVED_FINAL_MIN = 360;
 export function observedLine(o, r, now = new Date()) {
   const x = o && typeof o === "object" ? o.snow_24h_in : null;
   if (typeof x !== "number" || !Number.isFinite(x) || x < 0 || x >= 120) return "";
   if (!/^https:\/\/www\.nohrsc\.noaa\.gov\//.test(String(o.source_url ?? ""))) return "";
   const mins = (now.getTime() - Date.parse(o.period_end ?? "")) / 60000;
   if (!(mins >= -5 && mins <= OBSERVED_HIDE_MIN)) return "";
+  const to = `in the 24 hours to ${e(localTime(o.period_end, r))} ${zoneLabel(r)} ${e(short(localDay(o.period_end, r)).replace(" ", "\u00a0"))}`;
+  const noaa = `<a href="${e(o.source_url)}">NOAA\u00a0estimate</a>`;
+  // R11 (owner session 12-29): NOAA's first issue of a period is often revised hours later (Hunter 16.1 in. -> 4.3 in.;
+  // snowcam SC9: 103 of 2,345 resort-days moved by 3 in. or more). Until the feed's fetched_at is 6 hours past period_end
+  // (or unknown), the line leads with "fresh snow" and gives the number only as an early estimate, often revised.
+  const early = !((Date.parse(o.fetched_at ?? "") - Date.parse(o.period_end)) / 60000 >= OBSERVED_FINAL_MIN);
+  if (early) return x < 1
+    ? `<strong>Already fallen:</strong> ${x < 0.1 ? "no new snow" : "under 1 in."} ${to} (early ${noaa}, often revised).`
+    : `<strong>Already fallen:</strong> <strong>fresh snow</strong> ${to} (early ${noaa}: about ${Math.round(x)} in., often revised).`;
   const what = x < 0.1 ? "no new snow" : x < 1 ? "<strong>under 1 in.</strong>" : `<strong>about ${Math.round(x)} in.</strong>`;
-  return `<strong>Already fallen:</strong> ${what} in the 24 hours to ${e(localTime(o.period_end, r))} ${zoneLabel(r)} ${e(short(localDay(o.period_end, r)).replace(" ", "\u00a0"))} (<a href="${e(o.source_url)}">NOAA\u00a0estimate</a>).`;
+  return `<strong>Already fallen:</strong> ${what} ${to} (${noaa}).`;
 }
 
 // A hand plan line with a dated deadline ("book by November 30") carries `until` and leaves every page and
@@ -567,14 +577,17 @@ function readCard(r, read, today, fc = "", observed = "") {
   // R10 (owner session 12-29): after a storm the snow that fell is the news. From about 3 in. in NOAA's line (the one shown,
   // so never beside the resort's own number), it heads the snow tile and the forecast follows; a cam "None", "Dusting" or
   // "Light" for new snow that NOAA's line contradicts by that much is left out (snowcam is told, ops/data-requests.md).
-  const fellIn = Number((/Already fallen:<\/strong> <strong>about (\d+) in\.<\/strong>/.exec(fell) ?? [])[1] ?? 0);
+  // R11: an early NOAA number (observedLine marks it "early") heads the tile as "Fresh snow overnight" with no number, the
+  // number below as the early estimate; it never hides a cam's new-snow word, since the revision can go either way.
+  const earlyIn = /<strong>fresh snow<\/strong>/.exec(fell) ? Number((/early <a [^>]*>NOAA\u00a0estimate<\/a>: about (\d+) in\./.exec(fell) ?? [])[1] ?? 0) : 0;
+  const fellIn = earlyIn || Number((/Already fallen:<\/strong> <strong>about (\d+) in\.<\/strong>/.exec(fell) ?? [])[1] ?? 0);
   const bigFell = fellIn >= 3;
-  if (bigFell) read = { ...read, grades: (read.grades ?? []).filter((g) => !(g.key === "fresh_snow" && /^(None|Dusting|Light)$/.test(g.value ?? ""))), fields: (read.fields ?? []).filter((x) => !/^Fresh snow: (none|dusting|light)$/i.test(x)),
+  if (bigFell && !earlyIn) read = { ...read, grades: (read.grades ?? []).filter((g) => !(g.key === "fresh_snow" && /^(None|Dusting|Light)$/.test(g.value ?? ""))), fields: (read.fields ?? []).filter((x) => !/^Fresh snow: (none|dusting|light)$/i.test(x)),
     ...(read.last ? { last: read.last.grades.some((g) => g.key !== "fresh_snow" || !/^(None|Dusting|Light)$/.test(g.value)) ? { ...read.last, grades: read.last.grades.filter((g) => !(g.key === "fresh_snow" && /^(None|Dusting|Light)$/.test(g.value))) } : null } : {}) };
   // When more is due in the next 24 hours than fell (Kirkwood 12-29: 4 in. fell, 27 in. due), the headline says both.
   const fcHead = (html) => html.replace(/<p class="cam-read-label">New snow coming\?<\/p>\s*<p class="ski-tile-big">([^<]*)<\/p>\s*<p class="ski-tile-meta">([A-Z])/, (m, was, c) => `<p class="cam-read-label">New snow?</p>
-          <p class="ski-tile-big">About ${fellIn} in. fell in the last 24 hours${Number((/^About (\d+) in\. in 24 hours$/.exec(was) ?? [])[1] ?? 0) > fellIn ? `, about ${/^About (\d+)/.exec(was)[1]} in. due in the next 24` : ""}</p>
-          <p class="ski-tile-meta">${fell.replace(/^<strong>Already fallen:<\/strong> <strong>about \d+ in\.<\/strong> in the/, "In the")}</p>
+          <p class="ski-tile-big">${earlyIn ? (/ to \d{1,2}:\d\dam /.test(fell) ? "Fresh snow overnight" : "Fresh snow in the last 24 hours") : `About ${fellIn} in. fell in the last 24 hours`}${Number((/^About (\d+) in\. in 24 hours$/.exec(was) ?? [])[1] ?? 0) > fellIn ? `, about ${/^About (\d+)/.exec(was)[1]} in. due in the next 24` : ""}</p>
+          <p class="ski-tile-meta">${fell.replace(/^<strong>Already fallen:<\/strong> <strong>(about \d+ in\.|fresh snow)<\/strong> in the/, "In the")}</p>
           <p class="ski-tile-meta"><strong>Coming next:</strong> ${c.toLowerCase()}`);
   const fcShown = fc && bigFell ? fcHead(fc) : fc, headed = fcShown !== fc;
   // Read today or yesterday, but the page carried no count (not the same as "never read", integrity 11-30).
@@ -610,7 +623,7 @@ function readCard(r, read, today, fc = "", observed = "") {
   const kt = r.kid_tile;
   const kidTile = kt ? tile(e(kt.label ?? "Kid ticket"), e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";
   const howTo = (camNote) => `<details class="review-more ski-how"><summary>How we read this</summary>
-          <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>Snow already fallen is NOAA's estimate from observers' reports and radar for a few miles around the resort's map point, so the summit can get more. When ${poss(r.name)} own page gave its own 24-hour number above 0 today, we show that instead.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
+          <ul>${camNote ? `<li>${camNote}</li>` : ""}<li>The snow forecast is the National Weather Service's for the resort's map point: new snow, not snow already on the ground; the base and summit can differ.</li><li>Snow already fallen is NOAA's estimate from observers' reports and radar for a few miles around the resort's map point, so the summit can get more. NOAA revises it through the day, so for its first few hours we give a new number only as an early estimate. When ${poss(r.name)} own page gave its own 24-hour number above 0 today, we show that instead.</li><li>"Is it open?" comes from ${poss(r.name)} own site, with the time we checked; our cam read never says whether terrain is open.</li></ul></details>`;
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
         <div class="ski-tiles">${openTile}${fc ? (snowNow || (fell && !headed) ? fcShown.replace(/<\/div>\s*$/, `${fell && !headed ? `<p class="ski-tile-meta">${fell}</p>` : ""}${snowNow ? `<p class="ski-tile-meta"><strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}</p>` : ""}</div>
         `) : fcShown) : noForecastTile}${camTile}${kidTile}</div>
@@ -1089,7 +1102,7 @@ export function drawnRead(slug, data, today, feed, now = new Date(), status = st
  * keeps the deploy-time read; a fetched read older than it is ignored. */
 export const REFRESH_MIN = 60;
 export function clientScript() {
-  const consts = { STALLED_DAYS, FORECAST_HIDE_MIN, OBSERVED_HIDE_MIN, LAST_LOOK_HIDE_MIN, STALE_MIN, HIDE_MIN, MIN_CONF, MONTHS, STATUSES, CHIP_LABELS, FIELD_LABELS, GRADES, LIFTS_GRADE, HISTORY_GRADES, TONES, FEED_URLS, REFRESH_MIN };
+  const consts = { STALLED_DAYS, FORECAST_HIDE_MIN, OBSERVED_HIDE_MIN, OBSERVED_FINAL_MIN, LAST_LOOK_HIDE_MIN, STALE_MIN, HIDE_MIN, MIN_CONF, MONTHS, STATUSES, CHIP_LABELS, FIELD_LABELS, GRADES, LIFTS_GRADE, HISTORY_GRADES, TONES, FEED_URLS, REFRESH_MIN };
   const fns = { e, poss, short, hasPrice, etTime, etDay, localTime, localDay, zoneLabel, gradeValues, ageDays, tileWords, stallApplies, newerFeed, degF, coldestDay };
   // resortStatus is copied in below with readCard.
   return `// Generated by tools/page-generation/resort-conditions-page.mjs (QUEUE G19). Do not edit.

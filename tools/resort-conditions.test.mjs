@@ -1150,7 +1150,7 @@ test("dated table rows, ticket lines and prices leave on their day (persona P2 1
 test("SC3: NOAA's last-24-hours line shows only where the resort gave no number today, is labelled, and expires", async () => {
   const { observedLine } = await import("./page-generation/resort-conditions-page.mjs");
   const at = new Date("2026-12-19T19:00:00Z"), r = { name: "Okemo" };
-  const obs = (over = {}) => ({ snow_24h_in: 19.5, period_end: "2026-12-19T12:00:00+00:00", source_url: "https://www.nohrsc.noaa.gov/snowfall/", ...over });
+  const obs = (over = {}) => ({ snow_24h_in: 19.5, period_end: "2026-12-19T12:00:00+00:00", fetched_at: "2026-12-19T18:05:00Z", source_url: "https://www.nohrsc.noaa.gov/snowfall/", ...over });
   assert.match(visible(observedLine(obs(), r, at)).replace(/\s+/g, " "), /Already fallen:\s+about 20 in\.\s+in the 24 hours to 7:00am ET Dec\s19 \( ?NOAA\sestimate ?\)\./);
   assert.match(observedLine(obs({ snow_24h_in: 0.05 }), r, at), /no new snow/);
   assert.match(visible(observedLine(obs({ snow_24h_in: 0.4 }), r, at)), /under 1 in\.\s+in the 24/);
@@ -1193,6 +1193,21 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   assert.match(big(obs({ snow_24h_in: 2.6 })), /About 3 in\. fell in the last 24 hours/);
   const deep = visible(drawnRead("okemo", resortData(), "2026-12-19", feed({ publish: false, forecast: { ...forecast, snow_next24_in: 27.3, snow_next72_in: 91 }, observed_snow: obs({ snow_24h_in: 4 }) }), at, status({})).card).replace(/\s+/g, " ");
   assert.match(deep, /About 4 in\. fell in the last 24 hours, about 27 in\. due in the next 24 [\s\S]*Coming next: about 27 in\. in the next 24 hours, about 91 in\. over the next 3 days/, "a bigger forecast shares the headline");
+  // R11 (12-29): before fetched_at is 6 hours past period_end (or with none), the number is only an early estimate below.
+  for (const first of [obs({ fetched_at: "2026-12-19T14:20:00Z" }), obs({ fetched_at: undefined }), obs({ fetched_at: "2026-12-19T17:59:00Z" })]) {
+    const early = big(first);
+    assert.match(early, /New snow\? Fresh snow overnight In the 24 hours to 7:00am ET Dec\s19 \(early NOAA\sestimate ?: about 20 in\., often revised\)\. Coming next:/);
+    assert.doesNotMatch(early, /About 20 in\. fell|Already fallen/, "no first-issue number in the headline");
+    assert.match(early, /New snow Light/, "an early number never hides the cam's word");
+  }
+  assert.match(visible(observedLine(obs({ fetched_at: "2026-12-19T14:20:00Z" }), r, at)).replace(/\s+/g, " "), /Already fallen: fresh snow in the 24 hours to 7:00am ET Dec\s19 \(early NOAA\sestimate ?: about 20 in\., often revised\)\./);
+  assert.match(visible(observedLine(obs({ snow_24h_in: 0.4, fetched_at: undefined }), r, at)), /under 1 in\.\s+in the 24 hours[\s\S]*early\s+NOAA\sestimate ?, often revised/);
+  assert.match(visible(observedLine(obs({ snow_24h_in: 0, fetched_at: undefined }), r, at)), /no new snow in the 24 hours[\s\S]*early\s+NOAA\sestimate ?, often revised/);
+  const evening = visible(drawnRead("okemo", resortData(), "2026-12-20", camFeed(obs({ period_end: "2026-12-20T00:00:00Z", fetched_at: "2026-12-20T01:00:00Z" })), new Date("2026-12-20T02:00:00Z"), status({})).card).replace(/\s+/g, " ");
+  assert.match(evening, /Fresh snow in the last 24 hours In the 24 hours to 7:00pm ET Dec\s19/, "a 7pm period is not 'overnight'");
+  const earlyDeep = visible(drawnRead("okemo", resortData(), "2026-12-19", feed({ publish: false, forecast: { ...forecast, snow_next24_in: 27.3, snow_next72_in: 91 }, observed_snow: obs({ snow_24h_in: 4, fetched_at: undefined }) }), at, status({})).card).replace(/\s+/g, " ");
+  assert.match(earlyDeep, /Fresh snow overnight, about 27 in\. due in the next 24 /);
+  assert.match(big(obs({ fetched_at: "2026-12-19T14:20:00Z" }), { new_24: 18 }), /own report: 18 in\. past 24 h/, "the resort's own number still leads");
   const ownNum = big(obs(), { new_24: 18 });
   assert.match(ownNum, /New snow coming\?/, "the resort's own number keeps the usual tile");
   assert.match(ownNum, /New snow Light/);
