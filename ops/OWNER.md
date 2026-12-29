@@ -46,6 +46,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D80 (12-28): Approved: "Past deals we checked" list at the bottom of /deals/ (docs/plan/wave-season-deals-2027.md).
 - D81 (12-28): Approved: all Family Tripwise email goes from a @familytripwise.com address (owner's for people, hello@ for general), never his personal one (AGENTS Outreach).
 - D82 (12-28): Approved: research only on family-only hotel reviews (docs/plan/family-reviews-research-2026-12.md; R4).
+- D83 (12-28): Approved: improve the 7 itinerary pages this sprint, after deals and findings (docs/plan/sprint-2027-01.md §6).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
