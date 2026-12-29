@@ -112,7 +112,7 @@ export function passPricesPage(reads = readPassPrices()) {
           <p class="holiday-answer-figure"><span>${e(f.lowLabel)}</span><strong>${e(f.lowFigure)}</strong><small>${e(f.lowLine)} Read ${e(short(lFrom.date))} and ${e(short(lTo.date))}.</small></p>
         </div>
         <ul>
-          <li><strong>Buy in the presale:</strong> at these ${s.rows.length} parks it matched or beat the Black Friday price. In 2026 it was on by Nov 2.</li>
+          <li><strong>Buy in the presale:</strong> at these ${s.rows.length} parks it matched or beat the Black Friday price. We first saw a presale price on Nov 2, 2026.</li>
           <li><strong>December was no better:</strong> the same passes, read again, cost the same or more.</li>
           <li><strong>Basis:</strong> per person, before tax and fees, read ${e(short(s.first))} to ${e(short(s.last))}, 2026. Past prices, not quotes.</li>
         </ul>
