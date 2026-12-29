@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=7
-run: none
+run: {id: 2026-12-29T12:04Z, started_at: 2026-12-29T12:04Z}
 last_public_release: c4d845dc 12-29 11Z R3 D73 live correction: Black Friday passes finding now '0 of 4' (parks read Nov 26-30), Philadelphia/Williamsburg/LEGOLAND NY not counted, dated correction note; before: e29f7f49 ski R2
 active: none
 
