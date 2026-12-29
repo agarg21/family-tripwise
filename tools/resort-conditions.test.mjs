@@ -936,6 +936,25 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 81 }), r, now)), /No new snow in the forecast for the next 3 days, but an 81% chance of precipitation, likely rain or a mix, in the next 24 hours\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3 }), r, now)), /No new snow in the next 24 hours \(a 96% chance of precipitation, likely rain or a mix\); under 1 in\./);
   assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0.3, precip_chance_next24_pct: 10 }), r, now)), /No new snow in the next 24 hours; under 1 in\. over the next 3 days/);
+  // R2 (12-28): a wet 24 hours with no rain in the ski-hours rows below says both in one line, never a contradiction.
+  const sd = (date, precip, pc) => ({ date, temp_high_f: 38, temp_low_f: 28, wind_chill_low_f: 20, precip, precip_chance_pct: pc });
+  const dryDays = [sd("2026-12-19", ["snow"], 20), sd("2026-12-20", [], 10), sd("2026-12-21", ["rain"], 70)];
+  const rd = { name: "Okemo", tz: "America/New_York" };
+  const wd = (over, at = now) => txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 92, days: dryDays, ...over }), rd, at));
+  assert.match(wd({}), /None in the next 3 days No rain forecast 9am to 4pm Sat, Dec 19; rain or a mix likely outside those hours \(92% chance in 24 hours\)\./, "fetch 8:18am: window ends before Sunday 9am");
+  assert.match(wd({ snow_next72_in: 0.3 }), /Under 1 in\. in 3 days None in the next 24 hours\. No rain forecast 9am to 4pm Sat, Dec 19; rain or a mix likely/);
+  assert.match(wd({ precip_chance_next24_pct: 52 }), /rain or a mix possible outside those hours \(52% chance/, "under 60%: possible");
+  assert.match(wd({ fetched_at: "2026-12-19T15:00:00Z" }, new Date("2026-12-19T16:00:00Z")), /9am to 4pm Sat, Dec 19 and Sun, Dec 20;/, "window into Sunday ski hours: both days");
+  const old = /but a 92% chance of precipitation, likely rain or a mix, in the next 24 hours\./;
+  assert.match(wd({ days: [sd("2026-12-19", ["rain"], 80), ...dryDays.slice(1)] }), old, "rain in ski hours: old line");
+  assert.match(wd({ days: [sd("2026-12-19", ["sleet", "snow"], 90), ...dryDays.slice(1)] }), old, "sleet or a high chance in ski hours: old line");
+  assert.match(wd({ days: [sd("2026-12-19", [], null), ...dryDays.slice(1)] }), old, "unknown chance: old line");
+  assert.match(wd({ days: dryDays.slice(1) }), old, "a ski day missing from the window: old line");
+  // Fetched 10am with rain in today's ski hours, seen after 4pm (today's row gone from the table): never "outside ski hours".
+  assert.match(wd({ fetched_at: "2026-12-19T15:00:00Z", days: [sd("2026-12-19", ["rain"], 90), ...dryDays.slice(1)] }, new Date("2026-12-19T22:00:00Z")), old);
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 92, fetched_at: "2026-12-19T18:00:00Z", days: dryDays }), { name: "Vail", tz: "America/Denver" }, new Date("2026-12-19T19:00:00Z"))), /9am to 4pm Sat, Dec 19 and Sun, Dec 20;/, "Mountain time");
+  assert.match(txt(forecastHtml(fc({ snow_next24_in: 0, snow_next72_in: 0, precip_chance_next24_pct: 92, fetched_at: "2026-12-19T15:00:00Z", days: dryDays }), { name: "Vail", tz: "America/Denver" }, new Date("2026-12-19T16:00:00Z"))), /9am to 4pm Sat, Dec 19; rain/, "Mountain time, window ends 8am Sunday");
+  assert.doesNotMatch(wd({ precip_chance_next24_pct: 10 }), /outside those hours/, "dry 24 hours: no extra line");
   assert.equal(forecastHtml(fc({ fetched_at: "2026-12-19T03:30:00Z" }), r, now), "", "over 12 hours old: hidden");
   assert.equal(forecastHtml(fc({ source_url: "https://example.com/" }), r, now), "", "NWS links only");
   assert.equal(forecastHtml(fc({ snow_next24_in: "2" }), r, now), "");

@@ -251,14 +251,26 @@ export function forecastHtml(f, r, now = new Date()) {
   const pc = f.precip_chance_next24_pct;
   const wet = typeof pc === "number" && Number.isFinite(pc) && pc >= 50 && pc <= 100;
   const aPct = (n) => `${/^(8|11$|18$)/.test(String(n)) ? "an" : "a"} ${n}%`;
+  const days = skiDays(f, r, now), rain = rainDays(days);
+  // R2 (ski-small-mountains, owner session 12-28): a wet 24 hours and "No rain ... for ski hours" below read as a
+  // contradiction. When every ski day inside the same 24 hours has a known chance and no rain, say both in one line.
+  // Ski days whose ski hours fall inside the forecast's 24 hours (fetched_at + 24 h at the resort), taken as of the fetch
+  // (not the visitor's clock, which drops today after 4pm); every such day must be present, valid, low-chance and rain-free.
+  const hourAt = (iso) => Number(new Date(iso).toLocaleTimeString("en-GB", { timeZone: r.tz ?? "America/New_York", hour: "2-digit", hour12: false }).slice(0, 2)) % 24;
+  const endIso = new Date(at + 864e5).toISOString(), end = localDay(endIso, r), first = localDay(new Date(at).toISOString(), r);
+  const want = [];
+  for (let t = Date.parse(`${first}T12:00:00Z`); t <= Date.parse(`${end}T12:00:00Z`); t += 864e5) want.push(new Date(t).toISOString().slice(0, 10));
+  const expect = want.filter((d) => !(d === first && hourAt(new Date(at).toISOString()) >= 16) && !(d === end && hourAt(endIso) < 9));
+  const atFetch = skiDays(f, r, new Date(at)), near = expect.map((d) => atFetch.find((x) => x.date === d));
+  const dryHours = wet && near.length && near.every((d) => d && !d.wet && d.pc !== null && d.pc < 30 && !d.precip.includes("sleet")) ? near.map((d) => d.name).join(" and ") : "";
+  const wetDry = `No rain forecast 9am to 4pm ${dryHours}; rain or a mix ${pc >= 60 ? "likely" : "possible"} outside those hours (${Math.round(pc)}% chance in 24 hours)`;
   // Owner 11-29: "no snow" with a high precipitation chance read as "bare mountain"; say the wet part too.
-  const what = n72 < 0.05 ? (wet ? `No new snow in the forecast for the next 3 days, but ${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix, in the next 24 hours` : "No new snow in the forecast for the next 3 days")
-    : n24 < 0.05 ? `No new snow in the next 24 hours${wet ? ` (${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix)` : ""}; ${amt(n72)} over the next 3 days`
+  const what = n72 < 0.05 ? (dryHours ? `${wetDry}` : wet ? `No new snow in the forecast for the next 3 days, but ${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix, in the next 24 hours` : "No new snow in the forecast for the next 3 days")
+    : n24 < 0.05 ? (dryHours ? `None in the next 24 hours. ${wetDry}` : `No new snow in the next 24 hours${wet ? ` (${aPct(Math.round(pc))} chance of precipitation, likely rain or a mix)` : ""}; ${amt(n72)} over the next 3 days`)
       : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in the next 24 hours, ${amt(n72)} over the next 3 days`;
   const day = ` ${short(localDay(f.fetched_at, r))}`;
   // Answer tile (owner 11-30): a short answer, then the forecast sentence and its source; the "forecast, not snow
   // on the ground" caveat sits in the card's "How we read this" list.
-  const days = skiDays(f, r, now), rain = rainDays(days);
   const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
   return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
           <p class="ski-tile-big">${e(big)}</p>
