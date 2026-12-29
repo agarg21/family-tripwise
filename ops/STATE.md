@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=23
-run: none
+run: {id: 2026-12-29T04:03:47Z, started_at: 2026-12-29T04:03:47Z}
 last_public_release: 5b2d4e9c 12-29 03Z S0 (D85): 54 research-only ski pages keep their lift count with JS on (live Terry Peak 4 of 5, Afton 11 of 20); before: c5dc6100 R3 D73 pass prices
 active: none
 
