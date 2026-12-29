@@ -69,15 +69,14 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "Offer Ends Soon: Up to 40% OFF*",
-      "signal_hash": "9cf7ed3c23e8e8e1387bfb4737cd4ee6",
-      "set_hash": "a18df02e09b743e1e10f3878e5326552",
+      "signal_hash": "6c7ce693db8ee18f427e488b2c19b7c7",
+      "set_hash": "64d19a8a22cfeb3943ac4e876de97907",
       "signal": [
         "Alerts and promotions",
-        "Ends in: 7 days, 12 hours, 25 minutes and 29 seconds",
+        "Ends in: 7 days, 8 hours, 57 minutes and 22 seconds",
         "Last Chance to Save Up to 40%*",
         "The Art of Free Time",
         "Toll Free Number",
-        "Ends in: 7 days, 12 hours, 25 minutes and 28 seconds",
         "Book by January 5 , 2027 | Travel by July 2, 2027.",
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
@@ -88,11 +87,13 @@
         "20% discount applies to the standard rate based on double occupancy and available on select dates at Club Med Quebec Charlevoix, Canada.",
         "**Up to $300 Instant Savings pp/week : Get additional instant savings of up to $300 for specific dates with a check-in from November 21, 2026 and with a check-…",
         "Up to $810 Savings",
-        "Up to 50% OFF*"
+        "Up to 50% OFF*",
+        "Book Summer and save more",
+        "Up to $810 Instant Savings"
       ],
-      "line_hashes": "72e0403c 045a5f28 4107bb22 ec53ad30 00c8d063 48b4354a 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c b517b5b4 4107bb22 ec53ad30 00c8d063 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-29T13:41:23.735Z"
+      "changed_at": "2026-12-29T21:18:52.805Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",

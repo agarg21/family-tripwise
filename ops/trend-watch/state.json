@@ -41,28 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l167f89c04a88": "2026-12-29T19:00Z",
-    "t9270e8edf5d0": "2026-12-29T19:00Z",
-    "lde489e38863e": "2026-12-29T19:00Z",
-    "t792367f21ac0": "2026-12-29T19:00Z",
-    "lf97e25dd331a": "2026-12-29T19:00Z",
-    "t6a2e7208254c": "2026-12-29T19:00Z",
-    "l013edb89cfca": "2026-12-29T21:00Z",
-    "te344660aa23d": "2026-12-29T21:00Z",
-    "labb12af81c37": "2026-12-29T21:00Z",
-    "t31dedde70e99": "2026-12-29T21:00Z",
-    "l589ecabb0286": "2026-12-29T21:00Z",
-    "te002cab9014c": "2026-12-29T21:00Z",
-    "l1e36d432485e": "2026-12-29T21:00Z",
-    "t18646b15ae97": "2026-12-29T21:00Z",
-    "l05322e1537d8": "2026-12-29T21:00Z",
-    "t225abc4182af": "2026-12-29T21:00Z",
-    "ld36eae06240e": "2026-12-29T21:00Z",
-    "t5e912d6edf67": "2026-12-29T21:00Z",
-    "l9c37738b9266": "2026-12-29T21:00Z",
-    "t1215cffccd00": "2026-12-29T21:00Z",
-    "l02c2192aea61": "2026-12-29T21:00Z",
-    "t4e2eece65336": "2026-12-29T21:00Z",
     "l4ef9afed92e7": "2026-12-29T23:00Z",
     "tf47f13b0035a": "2026-12-29T23:00Z",
     "l6962c7e2317c": "2026-12-29T23:00Z",
@@ -464,9 +442,21 @@
     "lf1366a93fefd": "2027-01-03T18:00Z",
     "t1f6914ea8995": "2027-01-03T18:00Z",
     "l2d250578ddfb": "2027-01-03T18:00Z",
-    "t9a415cbce4a6": "2027-01-03T18:00Z"
+    "t9a415cbce4a6": "2027-01-03T18:00Z",
+    "lbfaa3ff42c39": "2027-01-03T21:00Z",
+    "t550d861b945f": "2027-01-03T21:00Z",
+    "l28614969193e": "2027-01-03T21:00Z",
+    "t1ca6b60213bc": "2027-01-03T21:00Z",
+    "lf360e4461c12": "2027-01-03T21:00Z",
+    "t734770ea200e": "2027-01-03T21:00Z",
+    "le506f72947c5": "2027-01-03T21:00Z",
+    "taf3d59721406": "2027-01-03T21:00Z"
   },
   "recent": [
+    {"k":"e506f72947c5","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/what-bexar-countys-nonprofits-have-taught-me/","h":"What Bexar County's nonprofits have taught me","p":"2026-12-29T21:00Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T21:00Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","2026","published<24h"],"actionable":["date:december 29"]},"f":"t-1596fa0a0b","pr":"normal"},
+    {"k":"f360e4461c12","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-turns-recycled-christmas-trees-into-free-mulch-for-residents","h":"San Diego turns recycled Christmas trees into free mulch for residents","p":"2026-12-29T20:37Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T20:37Z","s":5,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":["price:free"]}},
+    {"k":"bfaa3ff42c39","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/lexington-candy-shop-1925-luncheonette-nyc/","h":"NYC's oldest family-owned luncheonette hasn't changed its interior since 1948 — with hand-mixed Coca-Cola, vintage boot…","p":"2026-12-29T20:04Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T20:04Z","s":5,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":["date:today"]}},
+    {"k":"28614969193e","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/crime/2026/12/29/2-men-sought-in-brawl-after-bears-vs-packers-game-on-christmas-day","h":"2 men sought in brawl after Bears vs. Packers game on Christmas Day","p":"2026-12-29T19:13Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T19:13Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"2d250578ddfb","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/mohonk-mountain-house-cliffside-ice-skating-rink/","h":"Just 90 minutes from NYC, this 1869 Victorian castle has an open-air cliffside skating rink — with a 39-foot stone fire…","p":"2026-12-29T18:06Z","fs":"2026-12-29T18:46Z","t":"2026-12-29T18:06Z","s":7,"g":{"fit":["city:New York City","topic:skating rink,snow"],"novelty":["first","published<24h"],"actionable":["price:$3"]},"f":"t-7a42bd428f","pr":"normal"},
     {"k":"35f4e1eb2981","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/arts/ring-in-2027-new-years-eve-events-across-central-florida/","h":"Ring in 2027: New Year's Eve events across Central Florida","p":"2026-12-29T17:58Z","fs":"2026-12-29T18:04Z","t":"2026-12-29T17:58Z","s":9,"g":{"fit":["city:Orlando","family:family friendly","topic:new year's eve,zoo"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-37ebba9f9d","pr":"normal"},
     {"k":"7fa438ad3c29","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/life/holidays/are-liquor-stores-open-in-texas-new-years-eve-new-years-day/287-914522d5-f92c-411c-b7e6-2cae32841b4b","h":"Are liquor stores open in Texas on New Year's Eve, New Year's Day?","p":"2026-12-29T17:58Z","fs":"2026-12-29T18:04Z","t":"2026-12-29T17:58Z","s":6,"g":{"fit":["city:San Antonio (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}},
@@ -492,9 +482,6 @@
     {"k":"05e191fd4dbe","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/florida/2026/12/29/floridas-latest-tax-holiday-ends-this-week-heres-what-you-can-grab/","h":"Florida's latest tax holiday ends this week. Here's what you can grab","p":"2026-12-29T10:00Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T10:00Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
     {"k":"d239999ea35d","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/29/bcso-finds-20k-worth-of-stolen-fireworks-after-posts-to-social-media/","h":"BCSO finds $20K worth of stolen fireworks after posts to social media","p":"2026-12-29T04:27Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:27Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:fireworks"],"novelty":["published<24h"],"actionable":["price:$2"]}},
     {"k":"04f25b7bfb9c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-restaurant-owner-views-u-s-strikes-on-cuba-as-hope-for-family/","h":"Chicago restaurant owner views U.S. strikes on Cuba as hope for family","p":"2026-12-29T04:18Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:18Z","s":4,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"52a9be727dbf","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/baby-jesus-statue-stolen-from-lower-manhattan-church-recovered/","h":"Baby Jesus statue stolen from Lower Manhattan church recovered","p":"2026-12-29T04:16Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:16Z","s":4,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"614e62864861","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/cover-story/inside-chicagos-historic-magic-inc/","h":"A century of wonder: Inside Chicago's historic Magic Inc.","p":"2026-12-29T04:11Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:11Z","s":4,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c75373321cd1","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/sports/onion-holiday-bowl-streakers/","h":"'The Onion' Holiday Bowl featured wrestlers and fake streakers","p":"2026-12-29T02:54Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T02:54Z","s":3,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"14353ceb43da","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/28/college-footballs-holiday-bowl-returns-to-san-diego-with-the-onion-as-title-sponsor","h":"College football's Holiday Bowl returns to San Diego with The Onion as title sponsor","p":"2026-12-29T01:22Z","fs":"2026-12-29T02:05Z","t":"2026-12-29T01:22Z","s":7,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["returns","this year","published<24h"],"actionable":["place:snapdragon stadium"]},"e":["snapdragon stadium"],"f":"t-cff06df179","pr":"normal"}
+    {"k":"52a9be727dbf","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/baby-jesus-statue-stolen-from-lower-manhattan-church-recovered/","h":"Baby Jesus statue stolen from Lower Manhattan church recovered","p":"2026-12-29T04:16Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:16Z","s":4,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }

@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "5cf8d4524577287c55fbadcc6b0c653a3a88220882797748e9d3d52422a41acc",
+      "sha256": "f061388a868d2689c24df4f3da068c07f39981c5b463c05ed749ca498aa73d88",
       "lastmod": "2026-12-29"
     },
     "about.html": {
@@ -494,15 +494,27 @@
       "lastmod": "2026-12-29"
     },
     "news/index.html": {
-      "sha256": "939d63da8863e20c6f61b25309e7dc35572e9e857f03801029110ad260bc5767",
+      "sha256": "c823c86d5f82e6750092e0fddfa41a581a0ad084abb02ffc5904ee30955bd2c0",
       "lastmod": "2026-12-29"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "1387ff7db4955d65f6aae3891951cfefa243487707ba393e142339abacdefad8",
+      "sha256": "883d35083560d8210c93ed0d8a7634c40f417cb110a3d77c935605700e7763fd",
       "lastmod": "2026-12-29"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "19ecd932c21f20051d6a78db4130fd0f2099b7147e49a14631b62cc23283f432",
+      "sha256": "8ffe34076a40c91febf788a2d46848382d8cb557a40669066d20f9b8f7efb191",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/chicago.html": {
+      "sha256": "a9c641a4cf20c81f88aa1eb4ee7209e81556be66257daf12a119fbab1c5e9e5c",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/new-york-city.html": {
+      "sha256": "2ea8704e3fef5692914c91b1eccc616b64a5b03cc89a662e4f37a284e87c68b4",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/houston.html": {
+      "sha256": "7589f644560931b822b817c68bfafa17fc217c3018b43a8aef7f8dfc61d24737",
       "lastmod": "2026-12-29"
     },
     "where-to-stay/cancun-family-resorts.html": {
@@ -590,8 +602,8 @@
       "lastmod": "2026-12-25"
     },
     "things-to-do/chicago-with-kids.html": {
-      "sha256": "0422d395b6139b83162662239cb3ed7bdda98c31f92d8388beae6974856a8cb8",
-      "lastmod": "2026-12-26"
+      "sha256": "58470b9ca634573ace1c63f38a7f8083a2f7b49f6074200fc35d5e5a306e6c84",
+      "lastmod": "2026-12-29"
     },
     "where-to-stay/chicago-with-kids.html": {
       "sha256": "73df6c2bb0d1741d10c282848af6479b9cda319c569b31a01546a1dd20e9e12e",
@@ -638,7 +650,7 @@
       "lastmod": "2026-12-29"
     },
     "things-to-do/new-york-city-with-kids.html": {
-      "sha256": "59866fd09c601aaab62c43d0c71790107db7e55f3f615cc2fd0ae4e1717a46c5",
+      "sha256": "e6cca1c9f60ddc6eb899118292067ce1fb3b90489d51bed5259d955d33c3de59",
       "lastmod": "2026-12-29"
     },
     "where-to-stay/new-york-city-with-kids.html": {

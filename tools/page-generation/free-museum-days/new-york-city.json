@@ -1,0 +1,453 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "new-york-city",
+ "city": "New York City",
+ "state": "New York",
+ "read": "2026-12-29",
+ "adds": "Splits offers for everyone from those for New York State residents, puts them in date order, shows what each saves a family of 4, and flags catches such as the aquarium's 30-minute winter entry window; the lists that rank today skip prices for a family and kids' ages.",
+ "title": "NYC Free Museum Days With Kids: Next Dates, Who Gets In",
+ "h1": "Free museum days in New York City with kids",
+ "description": "The next free days at New York museums and zoos for families: hours, who gets in free, and what a family of 4 saves.",
+ "lead": [
+  {
+   "until": "2027-03-24",
+   "text": "Five family places have free hours anyone can use. Three big museums are free or pay-what-you-wish only for New York State residents."
+  },
+  {
+   "text": "New York State residents can pay what they wish at two big museums on any open day. Here is who gets in free, and when."
+  }
+ ],
+ "hero": {
+  "slug": "new-york-city-amnh-blue-whale-2012",
+  "position": "50% 80%",
+  "alt": "The life-size blue whale model hanging in the Hall of Ocean Life at the American Museum of Natural History.",
+  "caption": "The blue whale at the American Museum of Natural History (an older photo)."
+ },
+ "visitor_chip": {
+  "label": "Live in New York State?",
+  "strong": "Natural History, any day",
+  "small": "Pay what you wish with a New York State ID. Visitors from anywhere else pay $118 for a family of 4."
+ },
+ "small_kids": {
+  "venue": "brooklyn-childrens",
+  "label": "Best for kids under 6",
+  "small": "Free for everyone. Its programs are for ages 6 months to 10 years."
+ },
+ "bullets": [
+  {
+   "until": "2027-03-24",
+   "text": "<strong>Visiting from another state?</strong> Use the Bronx Zoo, New York Aquarium, Hall of Science, Brooklyn Children's Museum and Moving Image. Their pages set no residency rule."
+  },
+  {
+   "until": "2027-03-24",
+   "text": "<strong>Book on time:</strong> free Wednesday tickets open Monday at 3pm (aquarium) and 5pm (zoo). Hall of Science tickets open that Friday morning."
+  },
+  {
+   "until": "2027-03-24",
+   "text": "<strong>Watch the aquarium's clock:</strong> free entry starts at 3pm and last entry is 3:30pm through March 25; it closes at 4:30pm."
+  },
+  {
+   "from": "2027-03-25",
+   "text": "<strong>Spring hours:</strong> we haven't confirmed the free zoo, aquarium and museum hours after March 26. Check each official page."
+  }
+ ],
+ "venues": [
+  {
+   "id": "bronx-zoo",
+   "name": "Bronx Zoo",
+   "short": "Bronx Zoo",
+   "what": "Free Wednesdays, limited admission",
+   "url": "https://bronxzoo.com/plan-your-visit/faqs",
+   "price": {
+    "adult": 28.95,
+    "child": 20.95,
+    "about": true,
+    "fact": "bz-price",
+    "basis": "2 adults at $28.95 and 2 kids (3-12) at $20.95, winter prices. The free ticket covers less than the paid one."
+   },
+   "kids": "A half day outdoors in winter: exhibits close at 4pm. Age 2 and under is always free.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 3,
+     "from": "2027-01-06",
+     "until": "2027-03-24",
+     "hours": "10am-4:30pm"
+    }
+   ],
+   "when_text": "Wednesdays, 10am-4:30pm in winter; animal exhibits close at 4pm.",
+   "book": "Reserve online. The ticket page opens Monday at 5pm for that Wednesday; don't go without a reservation.",
+   "catch": "\"Limited\" admission: some attractions are $7 each extra, and you can't leave and come back.",
+   "facts": [
+    {
+     "id": "bz-price",
+     "value": "adult $28.95, child 3-12 $20.95, 2 and under free, through Mar 25, 2027; 10am, exhibits close 4pm, zoo closes 4:30pm",
+     "quote": "Adult (13 and over): $28.95",
+     "url": "https://bronxzoo.com/plan-your-visit/hours-and-rates",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "bz-free",
+     "value": "Wednesdays, everyone with a reservation; opens Mondays 5pm; attractions $7 each; single entry",
+     "quote": "Wednesday LIMITED Admission",
+     "url": "https://bronxzoo.com/plan-your-visit/faqs",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ny-aquarium",
+   "name": "New York Aquarium",
+   "short": "New York Aquarium",
+   "what": "Coney Island, Brooklyn",
+   "url": "https://nyaquarium.com/plan-your-visit/faqs",
+   "price": {
+    "adult": 29.95,
+    "child": 25.95,
+    "fact": "aq-price",
+    "basis": "2 adults at $29.95 and 2 kids (3-12) at $25.95, off-peak prices."
+   },
+   "kids": "An hour to 90 minutes inside at most in winter, which can be enough for a toddler.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 3,
+     "from": "2027-01-06",
+     "until": "2027-03-24",
+     "hours": "3pm-4:30pm"
+    }
+   ],
+   "when_text": "Wednesdays from 3pm. Through March 25, last entry is 3:30pm and it closes at 4:30pm.",
+   "book": "Reserve online. The ticket page opens Monday at 3pm for that Wednesday; don't go without a reservation.",
+   "catch": "Short visit, no re-entry, and the 4-D theater costs extra.",
+   "facts": [
+    {
+     "id": "aq-price",
+     "value": "off-peak adult $29.95, child 3-12 $25.95; last entry 3:30pm, closes 4:30pm to Mar 25, 2027",
+     "quote": "Child (3-12): $25.95 / $27.95",
+     "url": "https://nyaquarium.com/plan-your-visit/hours-and-rates",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "aq-free",
+     "value": "Wednesdays from 3pm, year-round; opens Mondays 3pm; no re-entry; 4-D theater extra; no residency rule on the page",
+     "quote": "free after 3:00pm on Wednesdays at the Aquarium",
+     "url": "https://nyaquarium.com/plan-your-visit/faqs",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "brooklyn-childrens",
+   "name": "Brooklyn Children's Museum",
+   "short": "Brooklyn Children's",
+   "what": "Play museum in Crown Heights",
+   "url": "https://www.brooklynkids.org/visit/",
+   "price": {
+    "adult": 15,
+    "child": 15,
+    "fact": "bcm-price",
+    "basis": "4 tickets at $15."
+   },
+   "kids": "Programs are for ages 6 months to 10 years.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2026-12-31"
+     ],
+     "hours": "10am-3pm",
+     "special": true
+    },
+    {
+     "who": "everyone",
+     "weekly": 4,
+     "from": "2027-01-07",
+     "until": "2027-03-25",
+     "hours": "2pm-5pm"
+    }
+   ],
+   "when_text": "Thursdays, 2pm-5pm, from January 7; last entry 4:45pm.",
+   "book": "Reserve online ahead, or get tickets at the museum that day.",
+   "catch": "Usually three hours only, and the museum is closed Mondays and Tuesdays.",
+   "facts": [
+    {
+     "id": "bcm-price",
+     "value": "$15 a person; ages 6 months to 10 years; Wed-Sun 10am-5pm, last entry 4:45pm; free Thursdays 2-5pm; Dec 31 free all day, closes 3pm; no residency rule on the page; tickets online ahead or that day at the museum; closed Mon and Tue",
+     "quote": "Community Access Thursdays, 2–5 pm",
+     "url": "https://www.brooklynkids.org/visit/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "hall-of-science",
+   "name": "New York Hall of Science",
+   "short": "Hall of Science",
+   "what": "Hands-on science in Queens",
+   "url": "https://nysci.org/visit",
+   "price": {
+    "adult": 22,
+    "child": 19,
+    "fact": "nysci-price",
+    "basis": "2 adults at $22 and 2 kids (2-17) at $19."
+   },
+   "kids": "Mini golf, the 3D theater and the outdoor playground are $6 each extra.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 5,
+     "from": "2027-01-08",
+     "until": "2027-03-26",
+     "hours": "2pm-5pm"
+    }
+   ],
+   "when_text": "Fridays, 2pm-5pm; last entry 4pm.",
+   "book": "A reservation is required and opens that same Friday morning. The museum's page gives both 9am and 10am, so try at 9.",
+   "catch": "General admission only, and parking is $15.",
+   "facts": [
+    {
+     "id": "nysci-price",
+     "value": "GA adults $22; children 2-17 $19; add-ons $6; parking $15; free Fridays 2-5pm with reservation opening 9am or 10am; last entry 4pm; no residency rule on the page",
+     "quote": "Fridays 2 to 5pm are community hours",
+     "url": "https://nysci.org/visit",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "moving-image",
+   "name": "Museum of the Moving Image",
+   "short": "Moving Image",
+   "what": "Film, TV and video games in Queens",
+   "url": "https://movingimage.org/visit/",
+   "price": {
+    "adult": 20,
+    "child": 10,
+    "fact": "momi-price",
+    "basis": "2 adults at $20 and 2 kids (3-17) at $10."
+   },
+   "kids": "Under 3 is always free.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 4,
+     "from": "2027-01-07",
+     "until": "2027-03-25",
+     "hours": "2pm-6pm"
+    }
+   ],
+   "when_text": "Thursdays, 2pm-6pm, from January 7.",
+   "book": "The museum recommends booking online; online tickets normally carry a $1.50 fee each. Walk-ups are fine too.",
+   "catch": "Gallery entry only; film screenings are ticketed.",
+   "facts": [
+    {
+     "id": "momi-price",
+     "value": "adults $20; youth 3-17 $10; under 3 free; free Thursdays 2-6pm; $1.50 online fee; screenings separate; no residency rule on the page; walk-ups accepted",
+     "quote": "Admission (all galleries): Adults (18+) $20",
+     "url": "https://movingimage.org/visit/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "natural-history",
+   "name": "American Museum of Natural History",
+   "short": "Natural History",
+   "what": "Dinosaurs and the blue whale",
+   "url": "https://www.amnh.org/plan-your-visit",
+   "always": true,
+   "price": {
+    "adult": 25,
+    "child": 14,
+    "upto": true,
+    "fact": "amnh-price",
+    "basis": "2 adults at $25 and 2 kids (3-12) at $14, the suggested resident prices. You choose what to pay."
+   },
+   "kids": null,
+   "free": [
+    {
+     "who": "state"
+    }
+   ],
+   "when_text": "Any day, 10am-5:30pm: pay what you wish.",
+   "book": "Online: tick the New York State resident box, enter your zip code and pick your amount. Bring a state ID, IDNYC, student ID or utility bill.",
+   "catch": "General admission only, not ticketed exhibitions. Visitors from outside the state pay $37 an adult and $22 a child.",
+   "facts": [
+    {
+     "id": "amnh-price",
+     "value": "NY State residents adult $25, child 3-12 $14 suggested; outside NY State $37 and $22; daily 10am-5:30pm; IDs",
+     "quote": "The amount you pay for General Admission is up to you.",
+     "url": "https://www.amnh.org/plan-your-visit",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "the-met",
+   "name": "The Metropolitan Museum of Art",
+   "short": "The Met",
+   "what": "Art, armor and Egypt",
+   "url": "https://www.metmuseum.org/plan-your-visit",
+   "always": true,
+   "price": {
+    "adult": 30,
+    "child": 0,
+    "upto": true,
+    "fact": "met-price",
+    "basis": "2 adults at $30. Kids 12 and under are free for everyone."
+   },
+   "kids": "Kids 12 and under never pay.",
+   "free": [
+    {
+     "who": "state"
+    }
+   ],
+   "when_text": "Any open day: pay what you wish, from $0.01 a ticket. Check the day's opening hours first.",
+   "book": "Online you need a New York State billing address. New Jersey and Connecticut students can do this in person with a student ID.",
+   "catch": "Adults from outside the state pay the full $30.",
+   "facts": [
+    {
+     "id": "met-price",
+     "value": "adults $30; 12 and under free; NY State residents pay what you wish, minimum $0.01; NJ and CT students in person",
+     "quote": "Children 12 and under: Free.",
+     "url": "https://www.metmuseum.org/plan-your-visit",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "moma",
+   "name": "Museum of Modern Art (MoMA)",
+   "short": "MoMA",
+   "what": "Modern art in Midtown",
+   "url": "https://www.moma.org/visit/",
+   "price": {
+    "adult": 30,
+    "child": 0,
+    "fact": "moma-price",
+    "basis": "2 adults at $30. Kids 16 and under are free for everyone."
+   },
+   "kids": "Kids are free any day; the free evening is late for small ones.",
+   "free": [
+    {
+     "who": "state",
+     "weekly": 5,
+     "from": "2027-01-08",
+     "until": "2027-03-26",
+     "hours": "5:30pm-8:30pm"
+    }
+   ],
+   "when_text": "Friday evenings, 5:30pm-8:30pm.",
+   "book": "Free tickets must be reserved online ahead.",
+   "catch": "The free evening saves only the adult tickets.",
+   "facts": [
+    {
+     "id": "moma-price",
+     "value": "adults $30; 16 and under free; NY State residents free Fridays 5:30-8:30pm, reserved",
+     "quote": "Free admission for New York State residents on Friday evenings",
+     "url": "https://www.moma.org/visit/",
+     "read": "2026-12-29"
+    }
+   ]
+  }
+ ],
+ "visitors": {
+  "title": "Free or cheaper on any day, wherever you live",
+  "intro": "No free day needed, no New York address needed:",
+  "rows": [
+   {
+    "name": "National Museum of the American Indian",
+    "cost": 0,
+    "note": "Always free, no tickets. Daily 10am-5pm, except December 25.",
+    "facts": [
+     "nmai"
+    ]
+   },
+   {
+    "name": "Transit Museum Gallery at Grand Central",
+    "cost": 0,
+    "note": "Free. Monday to Friday 10am-7:30pm, weekends 10am-6pm. The full museum in Brooklyn is $50 for 4.",
+    "facts": [
+     "transit"
+    ]
+   },
+   {
+    "name": "The Met",
+    "adult": 30,
+    "child": 0,
+    "note": "12 and under free; 2 adults at $30.",
+    "facts": [
+     "met-price"
+    ]
+   },
+   {
+    "name": "MoMA",
+    "adult": 30,
+    "child": 0,
+    "note": "16 and under free; 2 adults at $30.",
+    "facts": [
+     "moma-price"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "id": "nmai",
+    "value": "always free; daily 10am-5pm except Dec 25",
+    "quote": "Always free",
+    "url": "https://americanindian.si.edu/visit/ny",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "transit",
+    "value": "Grand Central gallery free, Mon-Fri 10am-7:30pm, Sat-Sun 10am-6pm; Brooklyn museum adults $15, children 2-17 $10, so $50 for 4",
+    "quote": "Gallery & Store at Grand Central",
+    "url": "https://www.nytransitmuseum.org/know-before-you-visit/",
+    "read": "2026-12-29"
+   }
+  ]
+ },
+ "boa": {
+  "text": "Brooklyn Children's Museum, Museum of the Moving Image, Intrepid Museum, MoMA and New York Botanical Garden",
+  "fact": {
+   "id": "boa",
+   "value": "first full weekend of each month; Brooklyn Children's Museum, Intrepid, Moving Image, NYBG, Jewish Museum (Sundays), MoMA",
+   "quote": "next eligible Museums on Us weekend is January 2nd and 3rd",
+   "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+   "read": "2026-12-29"
+  }
+ },
+ "unconfirmed_title": "No free day, but worth knowing",
+ "unconfirmed": [
+  {
+   "until": "2027-03-31",
+   "text": "<strong>Children's Museum of Manhattan:</strong> its visit pages list no free hours. Tickets are $17 each online, so $68 for 4; under 12 months is free. With <a href=\"https://cmom.org/visit/discounted-admissions/\">Culture Pass</a>, up to 4 tickets are free.",
+   "fact": {
+    "id": "cmom",
+    "value": "adults and children 1-18 $17 online; infants under 12 months free; Culture Pass up to 4 free tickets; $68 for 4",
+    "quote": "Children (ages 1–18): $18 / $17",
+    "url": "https://cmom.org/visit/",
+    "read": "2026-12-29"
+   }
+  }
+ ],
+ "links": [
+  [
+   "../things-to-do/new-york-city-with-kids.html",
+   "Things to do in New York City with kids"
+  ],
+  [
+   "../family-itinerary/new-york-city-with-kids.html",
+   "A 3-day New York itinerary with kids"
+  ],
+  [
+   "../cheapest-time/new-york-city.html",
+   "The cheapest time to visit New York"
+  ]
+ ],
+ "gap_note": {
+  "until": "2027-01-05",
+  "text": "Holiday week: we left out December 30 and January 1, and December 31 at Moving Image, because we couldn't confirm free hours for those days."
+ }
+}

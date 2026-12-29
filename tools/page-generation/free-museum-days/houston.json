@@ -1,0 +1,394 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "houston",
+ "city": "Houston",
+ "state": "Texas",
+ "read": "2026-12-29",
+ "adds": "What each free day saves a family of 4, dates in order, which ones you must book and when booking opens (Houston Zoo January and February tickets open December 30 at 7pm), and small-kid ages; the lists that rank today give weekdays only.",
+ "title": "Houston Free Museum Days 2027: Next Dates for Families",
+ "h1": "Free museum days in Houston: the next dates with kids",
+ "description": "Next free days at Houston's museums and zoo: dates, hours, what a family of 4 saves, and which need a booking. Open to everyone.",
+ "lead": [
+  {
+   "until": "2027-03-25",
+   "text": "Houston's free days aren't just for locals. Plan around Tuesdays and Thursdays, and book the zoo and the Health Museum online first."
+  },
+  {
+   "text": "Houston's free days aren't just for locals. Here are the dates we've confirmed, and the museums that never charge."
+  }
+ ],
+ "hero": {
+  "slug": "houston-hmns-tyrannosaurus-morian-hall",
+  "position": "50% 45%",
+  "alt": "Dinosaur skeletons on display in the Morian Hall of Paleontology at the Houston Museum of Natural Science.",
+  "caption": "The dinosaur hall at the Houston Museum of Natural Science (an older photo)."
+ },
+ "visitor_chip": {
+  "label": "Best saving, no booking",
+  "strong": "Natural Science, Tuesdays",
+  "small": "5pm-8pm, first come, first served. A family of 4 normally pays $82.",
+  "venue": "natural-science"
+ },
+ "small_kids": {
+  "venue": "childrens-museum",
+  "label": "Best for toddlers",
+  "small": "Free for everyone with a child. Made for birth to age 12, with a TotSpot for under 35 months."
+ },
+ "bullets": [
+  {
+   "until": "2026-12-30",
+   "text": "<strong>Zoo free days need a ticket:</strong> booking for January 5 and February 2 opens Wednesday, December 30 at 7pm. No tickets at the gate."
+  },
+  {
+   "from": "2026-12-31",
+   "until": "2027-02-02",
+   "text": "<strong>Zoo free days need a ticket:</strong> booking for January 5 and February 2 opened December 30. No tickets at the gate."
+  },
+  {
+   "until": "2027-03-25",
+   "text": "<strong>Children's Museum tickets</strong> open online 48 hours before each free Thursday."
+  },
+  {
+   "until": "2027-03-25",
+   "text": "<strong>Thursday double, from January 7:</strong> The Health Museum 2pm-5pm (its tickets open online that Monday at 10am), then the Children's Museum 5pm-8pm."
+  },
+  {
+   "text": "<strong>Who gets in:</strong> anyone. None of these pages sets a Houston or Texas residency rule."
+  },
+  {
+   "until": "2027-03-30",
+   "text": "<strong>Not free on free days:</strong> special exhibits, butterflies and the planetarium at Natural Science; rides and feedings at the zoo."
+  }
+ ],
+ "venues": [
+  {
+   "id": "houston-zoo",
+   "name": "Houston Zoo",
+   "short": "Houston Zoo",
+   "what": "Free Zoo Days, first Tuesday of the month",
+   "url": "https://www.houstonzoo.org/plan-your-visit/prices-and-discounts/free-tuesdays/",
+   "price": null,
+   "price_note": "Tickets are priced by date and the page we read shows no dollar amount; kids 3-12 pay 20% less than adults.",
+   "kids": "You can bring food, but no glass containers or straws.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-05",
+      "2027-02-02",
+      "2027-03-02",
+      "2027-04-06",
+      "2027-05-04",
+      "2027-06-01",
+      "2027-07-06",
+      "2027-08-03",
+      "2027-09-07",
+      "2027-10-05",
+      "2027-11-02",
+      "2027-12-07"
+     ],
+     "hours": "all day, book ahead"
+    }
+   ],
+   "when_text": "First Tuesday of each month, all day.",
+   "book": [
+    {
+     "until": "2026-12-30",
+     "text": "Book online. January and February tickets open December 30, 2026 at 7pm. There are none at the gate, and the zoo says they aren't guaranteed."
+    },
+    {
+     "from": "2026-12-31",
+     "until": "2027-02-02",
+     "text": "Book online. January and February tickets opened December 30. There are none at the gate, and the zoo says they aren't guaranteed."
+    },
+    {
+     "text": "Book online; there are no tickets at the gate, and the zoo says they aren't guaranteed. Check the zoo's page for when each month opens."
+    }
+   ],
+   "catch": "Entry only: the carousel, giraffe feeding and Zoo Lights cost extra.",
+   "facts": [
+    {
+     "id": "zoo-free",
+     "value": "12 dates in 2027; Jan and Feb booking opens Dec 30, 2026 7:00pm; entry only; reservations required for all non-members; no residency rule on the page; outside food allowed, no glass containers or straws; carousel, giraffe feeding and Zoo Lights not included",
+     "quote": "Tickets will not be available at the gate.",
+     "url": "https://www.houstonzoo.org/plan-your-visit/prices-and-discounts/free-tuesdays/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "zoo-guarantee",
+     "value": "not guaranteed",
+     "quote": "Due to high demand, Free Zoo Day tickets are not guaranteed.",
+     "url": "https://www.houstonzoo.org/plan-your-visit/prices-and-discounts/free-tuesdays/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "zoo-price",
+     "value": "child 3-12 20% off; flexible pricing",
+     "quote": "Child and senior tickets are 20% off the price shown.",
+     "url": "https://www.houstonzoo.org/plan-your-visit/prices-and-discounts/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "childrens-museum",
+   "name": "Children's Museum Houston",
+   "short": "Children's Museum",
+   "what": "Hands-on play for birth to age 12",
+   "url": "https://www.cmhouston.org/plan-a-visit",
+   "price": {
+    "adult": 21.95,
+    "child": 21.95,
+    "fact": "cmh-price",
+    "basis": "4 online tickets at $21.95 (ages 1 and up; $23.95 at the door). Under 1 is free."
+   },
+   "kids": "TotSpot is for children under 35 months. The Power Tower and Challenge Course are for ages 5 to 15.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2026-12-31"
+     ],
+     "hours": "2pm-5pm",
+     "special": true
+    },
+    {
+     "who": "everyone",
+     "weekly": 4,
+     "from": "2027-01-07",
+     "until": "2027-03-25",
+     "hours": "5pm-8pm"
+    }
+   ],
+   "when_text": "Thursday evenings, 5pm-8pm, from January 7.",
+   "book": "Tickets open online 48 hours before each Thursday, up to 6 per order. Every group needs at least one child.",
+   "catch": "The museum says many exhibits are closed for now: check what's open first.",
+   "facts": [
+    {
+     "id": "cmh-price",
+     "value": "$21.95 online, $23.95 onsite, ages 1+; under 1 free; many exhibits temporarily closed",
+     "quote": "Ages 1+: $21.95 / $23.95",
+     "url": "https://www.cmhouston.org/plan-a-visit",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "cmh-free",
+     "value": "Thursdays 5-8pm, everyone, child required; birth to 12; TotSpot under 35 months; Power Tower and Challenge Course ages 5-15",
+     "quote": "Free admission is available to everyone every Thursday night, 5 pm to 8 pm.",
+     "url": "https://www.cmhouston.org/visiting/faq",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "cmh-nye",
+     "value": "Dec 31, 2026 2-5pm; up to 6 tickets; tickets 48 hours before",
+     "quote": "Tickets drop 48 hours before each Thursday.",
+     "url": "https://www.cmhouston.org/events/free-family-night",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "natural-science",
+   "name": "Houston Museum of Natural Science",
+   "short": "Natural Science",
+   "what": "Dinosaurs and African wildlife",
+   "url": "https://www.hmns.org/visit/hours-admission/",
+   "price": {
+    "adult": 25,
+    "child": 16,
+    "fact": "hmns-price",
+    "basis": "2 adults at $25 and 2 kids (3-11) at $16. Age 2 and under is free."
+   },
+   "kids": "A 5pm start is late for toddlers: go at 5, see the dinosaurs first. There's a nursing room on the 2nd floor.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 2,
+     "from": "2027-01-05",
+     "until": "2027-03-30",
+     "hours": "5pm-8pm"
+    }
+   ],
+   "when_text": "Tuesday evenings, 5pm-8pm; last entry 7:30pm. Hermann Park only, not the Sugar Land branch.",
+   "book": "No reservations. Free tickets are handed out at the box office during those hours.",
+   "catch": "Permanent halls only. Butterflies ($15 adult, $12 child), planetarium and special exhibits cost extra.",
+   "facts": [
+    {
+     "id": "hmns-price",
+     "value": "adults 12+ $25; children 3-11 $16; 2 and under free; Butterfly Center $15/$12",
+     "quote": "Adults (12+) $25",
+     "url": "https://www.hmns.org/visit/hours-admission/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "hmns-free",
+     "value": "Tuesdays 5-8pm, last entry 7:30pm; page updated Dec 22, 2026; nursing room on the 2nd floor; no residency rule",
+     "quote": "Permanent Exhibits are free on Tuesdays from 5-8 p.m.",
+     "url": "https://www.hmns.org/visit/faq/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "hmns-visit",
+     "value": "last entry 7:30pm; $25 and $16; Dec 19 to Jan 4 open 9am-6pm; closed Christmas Day",
+     "quote": "last entry at 7:30 pm",
+     "url": "https://www.hmns.org/visit/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "hmns-book",
+     "value": "no reservations; Hermann Park only; free tickets handed out at the box office during the event; Permanent Exhibit Halls only; free for everyone",
+     "quote": "We do not accept reservations for Free Tuesday tickets.",
+     "url": "https://help.hmns.org/support/solutions/articles/151000051328-free-tuesdays",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "health-museum",
+   "name": "The Health Museum",
+   "short": "Health Museum",
+   "what": "How the body works",
+   "url": "https://thehealthmuseum.org/visit/freefamilythursday/",
+   "price": null,
+   "price_note": "The museum's visit page doesn't show a ticket price.",
+   "kids": "An afternoon slot, so it fits before dinner. The live organ dissection demo is a $3 extra you can skip.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 4,
+     "from": "2027-01-07",
+     "until": "2027-03-25",
+     "hours": "2pm-5pm"
+    }
+   ],
+   "when_text": "Thursdays, 2pm-5pm, with occasional closures.",
+   "book": "Online only: tickets for that week open Monday at 10am. None are given out at the door.",
+   "catch": "No re-entry, and parking is generally $10.",
+   "facts": [
+    {
+     "id": "health-free",
+     "value": "Thursdays 2-5pm; everyone; online tickets Mondays 10am for that week; parking $10; dissection $3; no re-entry; occasional closures for private events or weather; reserve online, not in person",
+     "quote": "Every Thursday, 2:00 pm to 5:00 pm",
+     "url": "https://thehealthmuseum.org/visit/freefamilythursday/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "fine-arts",
+   "name": "Museum of Fine Arts, Houston",
+   "short": "Fine Arts",
+   "what": "Big art museum with late Thursday hours",
+   "url": "https://www.mfah.org/about/mission-community/visiting-for-free",
+   "price": {
+    "adult": 24,
+    "child": 0,
+    "upto": true,
+    "fact": "mfah-price",
+    "basis": "2 adults at the $24 all-access price. Kids 12 and under are free every day."
+   },
+   "kids": "Kids 12 and under never pay, so any day works for them.",
+   "free": [
+    {
+     "who": "everyone",
+     "weekly": 4,
+     "from": "2027-01-07",
+     "until": "2027-03-25",
+     "hours": "11am-9pm"
+    }
+   ],
+   "when_text": "Thursdays, 11am-9pm.",
+   "book": "The page we read doesn't mention a booking for the permanent collections.",
+   "catch": "Permanent collections only; special exhibitions still need a ticket.",
+   "facts": [
+    {
+     "id": "mfah-price",
+     "value": "adults 19+ $24; 12 and younger free; Thursday 11am-9pm",
+     "quote": "All Access Adult (19+): $24",
+     "url": "https://www.mfah.org/visit",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "mfah-free",
+     "value": "Thursdays, permanent collections, everyone",
+     "quote": "completely free to everyone, courtesy of Shell USA, Inc.",
+     "url": "https://www.mfah.org/about/mission-community/visiting-for-free",
+     "read": "2026-12-29"
+    }
+   ]
+  }
+ ],
+ "visitors": {
+  "title": "Free or cheaper on any day",
+  "intro": "Missed a free day? Two of these never charge, and at the third kids get in free:",
+  "rows": [
+   {
+    "name": "The Menil Collection",
+    "cost": 0,
+    "note": "Always free. Wednesday to Sunday, 11am-7pm. A quiet art museum: it asks that young children stay by your side.",
+    "facts": [
+     "menil"
+    ]
+   },
+   {
+    "name": "Contemporary Arts Museum Houston",
+    "cost": 0,
+    "note": "Always free. Wednesday to Sunday from 11am; open until 9pm on Thursdays, 6pm other days.",
+    "facts": [
+     "camh"
+    ]
+   },
+   {
+    "name": "Museum of Fine Arts, Houston",
+    "adult": 24,
+    "child": 0,
+    "note": "12 and under free every day; 2 adults at $24. Free for all on Thursdays.",
+    "facts": [
+     "mfah-price"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "id": "menil",
+    "value": "always free; Wed-Sun 11am-7pm; page asks that young children stay by your side",
+    "quote": "Entry to the Menil is always free.",
+    "url": "https://www.menil.org/visit",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "camh",
+    "value": "always free; Wed, Fri-Sun 11am-6pm, Thu 11am-9pm",
+    "quote": "Admission is always free.",
+    "url": "https://camh.org/visit/",
+    "read": "2026-12-29"
+   }
+  ]
+ },
+ "boa": {
+  "text": "Houston Museum of Natural Science, Children's Museum, Museum of Fine Arts and Holocaust Museum",
+  "fact": {
+   "id": "boa",
+   "value": "first full weekend of each month; Holocaust Museum Houston, HMNS, Children's Museum, MFAH",
+   "quote": "next eligible Museums on Us weekend is January 2nd and 3rd",
+   "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+   "read": "2026-12-29"
+  }
+ },
+ "unconfirmed": [],
+ "links": [
+  [
+   "../things-to-do/san-antonio-with-kids.html",
+   "Things to do in San Antonio with kids"
+  ],
+  [
+   "../family-itinerary/san-antonio-with-kids.html",
+   "A San Antonio itinerary with kids"
+  ]
+ ],
+ "gap_note": {
+  "until": "2027-01-06",
+  "text": "Holiday week: Natural Science posts 9am-6pm hours through January 4, so its next free evening is January 5. We couldn't confirm free hours on December 31 at the Health Museum or Fine Arts."
+ },
+ "links_title": "More Texas trips with kids"
+}

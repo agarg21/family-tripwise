@@ -294,6 +294,13 @@ export function skiRegion(p, label) {
   return /\((Vermont|NY|Pennsylvania|New Hampshire|Maine)\)/.test(label) || !/-conditions\.html$/.test(p) ? "east" : "west";
 }
 
+// Page lane (owner D88): one footer row; tools/free-museum-days.test.mjs keeps it equal to the pages that exist.
+export const FREE_MUSEUM_GUIDES = [
+  ["free-museum-days/chicago.html", "Chicago"],
+  ["free-museum-days/new-york-city.html", "New York City"],
+  ["free-museum-days/houston.html", "Houston"]
+];
+
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   // The footer lists the ski conditions pages on their own eastern and western lines, not under
   // "New York City:" (persona/design P2, repeat 11-16 to 11-18: a Utah page's footer filed it under NYC).
@@ -303,6 +310,7 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   const small = SMALL_MOUNTAINS.map((slug) => all.find(([p]) => p === `ski/${slug}-conditions.html`)).filter(Boolean)
     .sort(([, a], [, b]) => a.localeCompare(b));
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
+    .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
     .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
       const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
       return list.length ? row(name, list) : "";

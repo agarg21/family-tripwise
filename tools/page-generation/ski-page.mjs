@@ -142,8 +142,8 @@ function cardFigure(h, fresh, observed, today) {
   return `<p class="holiday-figure holiday-figure-text">${e(f.text)}<small>${e(f.small)}</small></p>`;
 }
 
-function hillCard(h, fresh, observed, today, w) {
-  const status = hillStatus(h, today);
+function hillCard(h, fresh, observed, today, w, reads = codeReads()) {
+  const status = hillStatus(h, today, reads);
   const dated = (h.dated ?? []).filter((d) => inSeason(d, today));
   // Pages read on different days carry their own date (source.read); otherwise one date covers the line.
   const datedSources = h.sources.some((s) => s.read);
@@ -167,7 +167,8 @@ ${status ? `            <p><strong>${statusWord(status)}, checked ${short(status
           </article>`;
 }
 
-export function skiPage(slug, data = skiData(), today = easternDate()) {
+// `reads` (resort-status.json resorts) is a parameter so tests can pin a dated set of code reads; the build uses the live file.
+export function skiPage(slug, data = skiData(), today = easternDate(), reads = codeReads()) {
   const kind = data.kind ?? "ski";
   const w = WORDS[kind];
   const city = data.cities[slug];
@@ -187,10 +188,10 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const link = (h) => `<a href="#${e(h.id)}">${e(h.name)}</a>`;
   const n = city.hills.length;
   const place = e(city.place);
-  const statuses = city.hills.map((h) => [h, hillStatus(h, today)]).filter(([, s]) => s);
+  const statuses = city.hills.map((h) => [h, hillStatus(h, today, reads)]).filter(([, s]) => s);
   const lastRead = (list) => { const days = list.map(([, s]) => s.read).sort(); return days[0] === days.at(-1) ? short(days[0]) : `${short(days[0])}–${days[0].slice(0, 7) === days.at(-1).slice(0, 7) ? Number(days.at(-1).slice(8)) : short(days.at(-1))}`; };
   // Hills whose hand read has aged out are named, so a missing hill is not taken for a closed one.
-  const unread = statuses.length ? city.hills.filter((h) => h.status && !hillStatus(h, today)).map((h) => [h, null]) : [];
+  const unread = statuses.length ? city.hills.filter((h) => h.status && !hillStatus(h, today, reads)).map((h) => [h, null]) : [];
   const names = (list, each = () => "") => list.map(([h, s], i) => `${i ? (i === list.length - 1 ? " and " : ", ") : ""}<a href="#${e(h.id)}">${e(h.short_name ?? h.name.replace(/ (Mountain )?Resort$/, ""))}</a>${each(s)}`).join("");
   const openNow = statuses.filter(([, s]) => s.open);
   const notYet = statuses.filter(([, s]) => !s.open && !s.closed).sort(([, a], [, b]) => (a.projected ?? "9").localeCompare(b.projected ?? "9"));
@@ -216,10 +217,10 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
     .map((b) => `<li><strong>${e(b.label)}:</strong> ${b.hill ? `${link(byId(b.hill))}, ` : ""}${e(b.text)}${b.anchor ? ` (<a href="#${e(b.anchor)}">details</a>)` : ""}${b.source ? ` (<a href="${e(b.source.url)}">${e(b.source.label)}</a>, read ${short(b.source.read ?? obs)})` : ""}</li>`).join("");
   // A price_pick ("cheapest ...") means nothing without its figure, so it drops when prices go stale.
   const picks = city.picks.filter((p) => (fresh || !p.price_pick) && (!p.until || today <= p.until)).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${readFresh(p) || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}${inSeason(p.dated, today) ? ` ${e(p.dated.text)}` : ""}</li>`).join("");
-  const statusCell = (h) => { const s = hillStatus(h, today); return s ? `<small><strong>${statusWord(s)}</strong>, ${short(s.read)}${s.alert ? `; ${e(s.alert)}` : ""}</small>` : ""; };
+  const statusCell = (h) => { const s = hillStatus(h, today, reads); return s ? `<small><strong>${statusWord(s)}</strong>, ${short(s.read)}${s.alert ? `; ${e(s.alert)}` : ""}</small>` : ""; };
   const tablePrice = (h) => inSeason(h.holiday, today) ? h.holiday : h;
   // open_first: hills read as open lead the table and the cards; the listed order holds within each group.
-  const isOpen = (h) => hillStatus(h, today)?.open ? 0 : 1;
+  const isOpen = (h) => hillStatus(h, today, reads)?.open ? 0 : 1;
   const hills = city.open_first ? [...city.hills].sort((a, b) => isOpen(a) - isOpen(b)) : city.hills;
   const rows = hills.map((h) => `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a>${statusCell(h)}<small>${e(h.where)}</small><small class="holiday-when-inline">${e(h.kids[0])}</small></th><td class="holiday-when">${e(h.kids[0])}</td><td class="holiday-cost">${e(hillFresh(h) ? tablePrice(h).table_price : hasPrice(h.table_price) ? "Check live" : h.table_price)}${h.table_detail && (hillFresh(h) || !hasPrice(`${h.table_price} ${h.table_detail}`)) ? `<small>${e(tablePrice(h).table_detail)}</small>` : ""}</td></tr>`).join("\n");
   const passes = (city.passes ?? []).map((ps) => `          <article class="holiday-card">
@@ -284,7 +285,7 @@ ${lessons}      <section class="container page-section" aria-labelledby="ski-pic
       <section class="container page-section" aria-labelledby="ski-cards-title">
         <h2 id="ski-cards-title">${w.cards}</h2>
         <div class="holiday-cards">
-${hills.map((h) => hillCard(h, hillFresh(h), h.read ?? obs, today, w)).join("\n")}
+${hills.map((h) => hillCard(h, hillFresh(h), h.read ?? obs, today, w, reads)).join("\n")}
         </div>
       </section>
 ${passes ? `      <section id="passes" class="container page-section" aria-labelledby="ski-pass-title">

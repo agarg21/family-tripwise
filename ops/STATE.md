@@ -2,7 +2,7 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=18
+today: 2026-12-29 transactions=19
 run: none
 last_public_release: 3356bfb8 12-29 20Z G26 /cheapest-time/las-vegas.html (new page); before: 91a99039 G26 NYC
 active: none
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 21Z run (Dec 29 ET): live defect fixed 26e52560 (tools only; dispatched deploy green, release.json 26e52560): ski Christmas-week tests (Chicago, NYC, DC) pin the Dec 29 code reads, so the first Jan 1 lift read no longer reds every deploy; simulated Jan 1/5/10/14 reads pass; a fake-clock Jan 1 full suite found no other trap. Integrity PASS_WITH_P3 (persona/design n/a, D85 rule 1). Club Med flag closed (countdown tick only). NEXT: G26 Hawaii, S2.
 - 12-29 20Z run (Dec 29 ET): Muse 12-29 answered (6 answers, no site change; STATE asks gain A9, QUEUE trimmed to 10,450). G26 page 2 live 3356bfb8: /cheapest-time/las-vegas.html (13 dates; Sun-Wed beat the weekend before at 21 of 21 hotels in July, typically 45% less; links from LV hotels, rooms, itinerary); ski Christmas-week tests fixed for the Dec 29 read (suite was red on main). Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: G26 Hawaii (read missing island cells and Nov 2026 first), S2.
-- 12-29 19Z run (Dec 29 ET): D77 daily deal check reached a no-release decision (Great Wolf "Goodbye 2026" up to 50%, no prices outside the booking form; docs/research/deal-checks-2026-12-29-d77-great-wolf.md). 2 normal trend flags closed (Orlando NYE roundup covered; Mohonk out of scope). G26 Las Vegas not started (too big for the time left). NEXT: G26 Las Vegas, then S2.

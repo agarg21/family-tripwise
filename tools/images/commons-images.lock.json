@@ -714,6 +714,23 @@
     "credit": "https://www.flickr.com/photos/41005487@N00/5272734020/",
     "observed_on": "2026-12-17"
   },
+  "houston-hmns-tyrannosaurus-morian-hall": {
+    "file": "Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG",
+    "path": "images/houston-hmns-tyrannosaurus-morian-hall.webp",
+    "width": 1600,
+    "height": 1038,
+    "bytes": 162760,
+    "webp_quality": 74,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG/1920px-Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5908,
+    "original_height": 3830,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Agsftw",
+    "credit": "Own work",
+    "observed_on": "2026-12-29"
+  },
   "hunter-kaatskill-flyer-lift": {
     "file": "Kaatskill_Flyer_Chairlift_at_Windham_Mountain_Resort.jpg",
     "path": "images/hunter-kaatskill-flyer-lift.webp",
@@ -1121,6 +1138,23 @@
     "artist": "K50 Dude",
     "credit": "Own work (Original text: I created this work entirely by myself.)",
     "observed_on": "2026-11-17"
+  },
+  "new-york-city-amnh-blue-whale-2012": {
+    "file": "Marine_Life_Hall,_American_Museum_of_Natural_History_(7356570628).jpg",
+    "path": "images/new-york-city-amnh-blue-whale-2012.webp",
+    "width": 1364,
+    "height": 906,
+    "bytes": 89446,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marine_Life_Hall,_American_Museum_of_Natural_History_(7356570628).jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/2/20/Marine_Life_Hall%2C_American_Museum_of_Natural_History_%287356570628%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "original_width": 1364,
+    "original_height": 906,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+    "credit": "Marine Life Hall, American Museum of Natural History",
+    "observed_on": "2026-12-29"
   },
   "new-york-city-brooklyn-bridge-park-skyline-2014": {
     "file": "Manhattan_Skyline_from_Brooklyn_Bridge_Park.jpg",
