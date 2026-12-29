@@ -1,0 +1,89 @@
+{
+  "slug": "national-park-free-days-2027",
+  "topic": "National parks",
+  "headline": "National parks: 5 free days in 2027, down from 10",
+  "title": "National Park Free Days 2027: 5 Dates, Down From 10",
+  "description": "US residents get 5 free national park days in 2027, not 10 as in 2026. The dates, what a family of 4 saves, and the 4th-grade pass that is free all year.",
+  "published_at": "2026-12-29T16:30:00-05:00",
+  "updated_at": "2026-12-29T16:30:00-05:00",
+  "ends_on": "2027-11-11",
+  "photo": {
+    "slug": "grand-canyon-mather-point-view",
+    "alt": "Red and orange cliffs of the Grand Canyon seen from Mather Point on the South Rim, with pine branches at the right.",
+    "caption": "The Grand Canyon from Mather Point, where a car normally costs $35."
+  },
+  "what_changed": "US residents get into national parks free on 5 days in 2027, half as many as in 2026. Memorial Day, the July 4 weekend and Constitution Day are off the list.",
+  "glance": [
+    { "label": "Free days", "value": "5, was 10", "note": "2027 compared with 2026. US residents only." },
+    { "label": "Saves a family of 4", "value": "$35 a car", "note": "At the Grand Canyon, Yellowstone or Zion. Kids under 16 are free any day." },
+    { "label": "Next free day", "value": "@next_date", "note": "Reservations and camping still cost extra." }
+  ],
+  "dates": {
+    "title": "The 5 free days",
+    "head": ["Date, 2027", "Day", "Occasion"],
+    "rows": [
+      { "date": "2027-02-15", "occasion": "Presidents Day" },
+      { "date": "2027-06-14", "occasion": "Flag Day" },
+      { "date": "2027-08-25", "occasion": "National Park Service birthday" },
+      { "date": "2027-10-27", "occasion": "Theodore Roosevelt's birthday" },
+      { "date": "2027-11-11", "occasion": "Veterans Day" }
+    ],
+    "after": "None falls on a weekend. Presidents Day ends a three-day weekend; June 14 and August 25 fall in summer break for some school districts."
+  },
+  "means": [
+    "<strong>By car:</strong> you save the $35 entry at the Grand Canyon, Yellowstone or Zion. It covers the whole car, so 2 kids don't change the price.",
+    "<strong>On foot or by bike at the Grand Canyon:</strong> 2 adults save $40 ($20 each).",
+    "<strong>Great Smoky Mountains:</strong> it sells a parking tag instead, $5 a day, and says it honors the free days."
+  ],
+  "do": [
+    "<strong>Have a 4th grader?</strong> Skip the free days. The <a href=\"https://everykidoutdoors.gov/rules.htm\">Every Kid Outdoors pass</a> is free and covers everyone in one car until August 31, 2027.",
+    "<strong>Visiting 3 or more $35 parks in a year?</strong> The $80 resident annual pass costs less than paying 3 times ($105).",
+    "<strong>Bring ID.</strong> A US driver's license, state ID, passport or green card counts as proof when you buy a resident pass. The free-day notice doesn't say how parks will check.",
+    "<strong>Check for timed entry.</strong> A free day doesn't waive reservation fees."
+  ],
+  "not_affected": [
+    "Families going to parks that never charge an entrance fee.",
+    "Anyone who already has an annual, senior, military or access pass.",
+    "Visitors who live outside the US: they pay the normal fees on free days too."
+  ],
+  "links": [
+    ["cheapest-time/las-vegas.html", "Flying to Las Vegas for the Grand Canyon or Zion? The cheapest 2027 dates we priced for a family of 4"]
+  ],
+  "sources": [
+    { "id": "doi-2027", "name": "US Department of the Interior, 2027 fee-free days (Dec 14, 2026)", "url": "https://www.doi.gov/pressreleases/interior-department-announces-2027-fee-free-days-national-parks-us-residents", "read_on": "2026-12-29", "primary": true },
+    { "id": "nps-2026", "name": "National Park Service, 2026 fee-free days (Nov 25, 2025)", "url": "https://www.nps.gov/orgs/1207/department-of-the-interior-announces-modernized-more-affordable-national-park-access.htm", "read_on": "2026-12-29" },
+    { "id": "grca", "name": "Grand Canyon fees", "url": "https://www.nps.gov/grca/planyourvisit/fees.htm", "read_on": "2026-12-29" },
+    { "id": "yell", "name": "Yellowstone fees", "url": "https://www.nps.gov/yell/planyourvisit/fees.htm", "read_on": "2026-12-29" },
+    { "id": "zion", "name": "Zion fees", "url": "https://www.nps.gov/zion/planyourvisit/fees.htm", "read_on": "2026-12-29" },
+    { "id": "grsm", "name": "Great Smoky Mountains parking tags", "url": "https://www.nps.gov/grsm/planyourvisit/fees.htm", "read_on": "2026-12-29" },
+    { "id": "nonres", "name": "National Park Service, nonresident fees and ID", "url": "https://home.nps.gov/aboutus/nonresident-fees.htm", "read_on": "2026-12-29" },
+    { "id": "eko", "name": "Every Kid Outdoors rules", "url": "https://everykidoutdoors.gov/rules.htm", "read_on": "2026-12-29" }
+  ],
+  "facts": [
+    { "says": "2027 fee-free days: Feb 15 Presidents Day, June 14 Flag Day, Aug 25 National Park Service birthday, Oct 27 Theodore Roosevelt's birthday, Nov 11 Veterans Day", "quote": "Feb. 15: Presidents Day", "source": "doi-2027" },
+    { "says": "Free entry is for US residents", "quote": "Fee-free access applies to U.S. residents.", "source": "doi-2027" },
+    { "says": "Reservations, camping and permits still cost extra on free days", "quote": "other fees such as camping, reservations and special use permits still apply", "source": "doi-2027" },
+    { "says": "2026 fee-free days: Feb 16, May 25 (Memorial Day), June 14, July 3 to 5, Aug 25, Sept 17 (Constitution Day), Oct 27, Nov 11", "quote": "Independence Day weekend (July 3-5, 2026)", "source": "nps-2026" },
+    { "says": "Grand Canyon: private vehicle $35", "quote": "Private Vehicle $35.00", "source": "grca" },
+    { "says": "Grand Canyon: $20 a person on foot or bike", "quote": "Individual ($20 valid for 7 days): for bicyclists, hikers, and pedestrians.", "source": "grca" },
+    { "says": "Children under 16 need no pass", "quote": "Children under the age of 16 don't need an entrance pass.", "source": "grca" },
+    { "says": "Resident annual pass $80", "quote": "$80.00", "source": "grca" },
+    { "says": "Yellowstone: private vehicle $35, vehicle and all passengers", "quote": "Unlimited entry for one vehicle and all passengers for seven consecutive days", "source": "yell" },
+    { "says": "Zion: private vehicle $35 and all occupants", "quote": "Admits private, non-commercial vehicle (15 passenger capacity or less) and all occupants", "source": "zion" },
+    { "says": "Zion: timed entry or reservation fees may apply on free days", "quote": "other fees, including timed entry or reservation fees, may apply", "source": "zion" },
+    { "says": "Smokies: daily parking tag $5; the park honors the free entrance days", "quote": "the park honors the Free Entrance Days below", "source": "grsm" },
+    { "says": "Non-US residents pay as normal on fee-free days", "quote": "fee free days at national parks will only be for U.S. residents", "source": "nonres" },
+    { "says": "Proof of residency for a resident pass: US passport, US driver's license or state ID, Permanent Resident card", "quote": "show proof of U.S. citizenship or residency", "source": "nonres" },
+    { "says": "4th-grade pass expires August 31, 2027; one private vehicle, all children under 16 and all adults in it", "quote": "It expires August 31, 2027.", "source": "eko" }
+  ],
+  "computed": [
+    { "value": "10", "how": "2026 days: Feb 16, May 25, Jun 14, Jul 3, 4, 5, Aug 25, Sep 17, Oct 27, Nov 11 = 10" },
+    { "value": "5", "how": "2027 days listed = 5; 10 to 5 is half" },
+    { "value": "40", "how": "2 adults x $20 = $40" },
+    { "value": "105", "how": "3 x $35 = $105, more than the $80 pass; 2 x $35 = $70 is less" },
+    { "value": "4", "how": "Family of 4: 2 adults, 2 kids under 16; also July 4 and 4th grade" },
+    { "value": "3", "how": "Third $35 park is where the $80 pass costs less; three-day weekend Feb 13 to 15" },
+    { "value": "2", "how": "2 adults and 2 kids in the family of 4" }
+  ],
+  "after": "all 5 free days of 2027 have passed. Read this as what was announced for 2027."
+}

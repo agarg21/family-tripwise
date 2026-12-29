@@ -13,6 +13,7 @@ import { writeSkiPages } from "./page-generation/ski-page.mjs";
 import { writeResortPages } from "./page-generation/resort-conditions-page.mjs";
 import { writeHolidayHotelStudyPage } from "./page-generation/holiday-hotel-study-page.mjs";
 import { writeCheapestTimePages } from "./page-generation/cheapest-time-page.mjs";
+import { writeNewsPages } from "./page-generation/news-pages.mjs";
 import { writeDealRealityPage } from "./page-generation/deal-reality-check-page.mjs";
 import { writeCancunResortPage } from "./page-generation/cancun-resort-page.mjs";
 import { writePuertoVallartaFamilyResortsPage } from "./page-generation/puerto-vallarta-family-resorts-page.mjs";
@@ -76,6 +77,12 @@ writeHolidayHotelStudyPage((path, contents) => {
 }, today);
 // G26 (D87): cheapest-time pages; each weekend leaves 7 days before it starts.
 writeCheapestTimePages((path, contents) => {
+  const full = join(siteDir, path);
+  mkdirSync(dirname(full), { recursive: true });
+  writeFileSync(full, contents);
+}, today);
+// D88: news stories (next free day, "older story" line) and the news sitemap (stories under 48 hours old) change by date.
+writeNewsPages((path, contents) => {
   const full = join(siteDir, path);
   mkdirSync(dirname(full), { recursive: true });
   writeFileSync(full, contents);

@@ -32,6 +32,7 @@ import { writeDealRealityPage, dealRealityUrl } from "./page-generation/deal-rea
 import { writeFindingsHub, findingsUrl } from "./page-generation/findings-hub-page.mjs";
 import { writePassPricesPage, passPricesUrl } from "./page-generation/pass-prices-finding-page.mjs";
 import { writeCheapestTimePages, cheapestTimeUrls } from "./page-generation/cheapest-time-page.mjs";
+import { writeNewsPages, newsUrls } from "./page-generation/news-pages.mjs";
 import { contributorCredit, milesProfilePage, apoorvaProfilePage, apoorvaReviewer } from "./page-generation/contributors.mjs";
 import { siteHeader, siteFooter, siteEnd, addHolidayLink, allGuidePaths } from "./page-generation/site-chrome.mjs";
 
@@ -659,6 +660,7 @@ for (const [path, target, title] of oldRedirects) {
 }
 
 writeHomePage(writeSite);
+writeNewsPages(writeSite);
 
 const sitemapUrls = [
   "https://familytripwise.com/",
@@ -677,6 +679,7 @@ const sitemapUrls = [
   findingsUrl,
   passPricesUrl,
   ...cheapestTimeUrls(),
+  ...newsUrls(),
   "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
   "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
   "https://familytripwise.com/things-to-do/orlando-with-kids.html",
@@ -704,6 +707,7 @@ writeSite("robots.txt", `User-agent: *
 Allow: /
 
 Sitemap: https://familytripwise.com/sitemap.xml
+Sitemap: https://familytripwise.com/news-sitemap.xml
 `);
 
 upgradePriorityPages(outDir);

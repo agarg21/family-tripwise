@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://familytripwise.com/sitemap.xml
+Sitemap: https://familytripwise.com/news-sitemap.xml

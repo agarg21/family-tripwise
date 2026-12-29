@@ -2,6 +2,7 @@
 // page is added or removed on purpose). Deal pages follow the calendar (OWNER D46 #5: ended checks leave
 // the sitemap the day after they end), judged by the sitemap's own build date, not the test machine's clock.
 import { readFileSync } from "node:fs";
+import { newsUrls } from "./page-generation/news-pages.mjs";
 import { dealSitemapUrls, readDealChecks } from "./page-generation/deals-pages.mjs";
 
 export const NON_DEAL_SITEMAP_URLS = 156;
@@ -13,5 +14,6 @@ export function sitemapBuildDate(xml = readFileSync(sitemapPath, "utf8")) {
 }
 
 export function expectedSitemapCount(xml = readFileSync(sitemapPath, "utf8")) {
-  return NON_DEAL_SITEMAP_URLS + dealSitemapUrls(readDealChecks(), sitemapBuildDate(xml)).length;
+  // News pages (D88) count themselves: the hub plus one per story record.
+  return NON_DEAL_SITEMAP_URLS + newsUrls().length + dealSitemapUrls(readDealChecks(), sitemapBuildDate(xml)).length;
 }

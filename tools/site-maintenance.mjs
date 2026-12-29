@@ -37,6 +37,7 @@ import { dealRealityUrl } from "./page-generation/deal-reality-check-page.mjs";
 import { findingsUrl } from "./page-generation/findings-hub-page.mjs";
 import { passPricesUrl } from "./page-generation/pass-prices-finding-page.mjs";
 import { cheapestTimeUrls } from "./page-generation/cheapest-time-page.mjs";
+import { newsUrls } from "./page-generation/news-pages.mjs";
 import { roomSetupsUrls } from "./page-generation/room-setups-page.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
@@ -111,6 +112,8 @@ export async function maintenanceReport({ root = ROOT, today = easternDate() } =
   groups["hotel-study-weekend-expiry"].push(...cheapestTimeUrls());
   // R3 D73: Black Friday pass prices, frozen dated past reads (black-friday-pass-prices.json); refreshed in place each November.
   groups["frozen-dated-finding"] = [passPricesUrl];
+  // D88: news stories: one dated record each (tools/page-generation/news-stories/), facts quoted with read dates.
+  groups["news-dated-records"] = newsUrls();
   const dc = screenRoomPack(dcPack, dcPack.scenario, today, dcPrices);
   // A historical report cannot screen a pack that had not yet been observed.
   const bostonPack = bostonPackForDate(today);
