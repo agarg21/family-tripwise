@@ -1,0 +1,631 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "chicago",
+ "city": "Chicago",
+ "state": "Illinois",
+ "read": "2026-12-29",
+ "adds": "Dollar savings for a family of 4, the next free days in date order across museums, small-kid picks, and what a family from another state pays; the lists that rank today give dates and residency only.",
+ "title": "Chicago Free Museum Days 2027: Next Dates and Who Gets In",
+ "h1": "Free museum days in Chicago: who gets in free, and when",
+ "description": "Next free museum days in Chicago for families: dates, hours, what a family of 4 saves, and what's free if you live outside Illinois.",
+ "lead": [
+  {
+   "text": "Most Chicago free days are for Illinois residents only. Here are the next dates, what each saves a family of 4, and what's free if you live elsewhere."
+  }
+ ],
+ "hero": {
+  "slug": "chicago-field-museum-sue-2017",
+  "position": "50% 18%",
+  "alt": "The skeleton of Sue the T. rex on display at the Field Museum in Chicago.",
+  "caption": "Sue the T. rex at the Field Museum (photo from 2017)."
+ },
+ "visitor_chip": {
+  "label": "Live outside Illinois?",
+  "strong": "Lincoln Park Zoo",
+  "small": "Free for everyone, every day, no booking. The National Museum of Mexican Art is always free too. See every option below."
+ },
+ "small_kids": {
+  "venue": "field-museum",
+  "label": "Best for kids 2 to 6",
+  "small": "The PlayLab, for ages 2-6, is open 10am-3pm and comes with admission. Illinois residents only."
+ },
+ "bullets": [
+  {
+   "text": "<strong>Bring proof:</strong> an Illinois driver's license or state ID is the safest choice. The Field and the Adler also take a photo ID plus a bill or lease with your address.",
+   "until": "2027-03-12"
+  },
+  {
+   "from": "2027-03-13",
+   "text": "<strong>Bring proof:</strong> an Illinois driver's license or state ID is the safest choice."
+  },
+  {
+   "text": "<strong>Book ahead:</strong> Shedd says its free tickets \"typically sell out quickly\", and online orders there carry a $5 fee.",
+   "until": "2027-06-29"
+  },
+  {
+   "text": "<strong>Not free on free days:</strong> parking, and extras such as the Griffin museum's Coal Mine tour or the Nature Museum's butterflies.",
+   "until": "2027-06-18"
+  }
+ ],
+ "venues": [
+  {
+   "id": "field-museum",
+   "name": "Field Museum",
+   "short": "Field Museum",
+   "what": "Dinosaurs, mummies and animals",
+   "url": "https://www.fieldmuseum.org/our-events/free-wednesdays",
+   "price": {
+    "adult": 30,
+    "child": null,
+    "floor": true,
+    "fact": "field-price",
+    "basis": "2 adults at the $30 guest price; Chicago residents pay $21. No child price is posted, so kids' tickets add to that.",
+    "city": {
+     "adult": 21,
+     "child": null
+    }
+   },
+   "kids": "PlayLab for ages 2-6, 10am-3pm daily, included. Under 3 always free.",
+   "free": [
+    {
+     "who": "state",
+     "weekly": 3,
+     "from": "2026-12-30",
+     "until": "2027-03-31",
+     "posted_until": "2027-01-20",
+     "hours": "9am-5pm",
+     "note": "Last entry 4pm."
+    }
+   ],
+   "when_text": "Every Wednesday, 9am-5pm; last entry 4pm. The museum posts dates a few weeks ahead (through January 20 when we read it); the city's tourism office says every Wednesday in 2027.",
+   "book": "Reserve online or get tickets at the door while they last. Show an Illinois license or state ID, or a photo ID plus a lease, library card, student ID or utility bill.",
+   "catch": "Covers the general exhibitions only.",
+   "facts": [
+    {
+     "id": "field-price",
+     "value": "$30 guests; $21 Chicago residents; under 3 free",
+     "quote": "Guests: $30",
+     "url": "https://www.fieldmuseum.org/landing/tickets-and-pricing",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "field-free",
+     "value": "Illinois residents only; Dec 30, Jan 6, Jan 13 listed; IL license or state ID, or photo ID plus lease, library card, student ID or utility bill; tickets onsite subject to availability; reservations strongly recommended; general admission exhibitions",
+     "quote": "Tickets for Free Days are only available to Illinois residents.",
+     "url": "https://www.fieldmuseum.org/our-events/free-wednesdays",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "field-jan20",
+     "value": "Jan 20 Illinois Free Wednesday, 9-5",
+     "quote": "Illinois Free Wednesday",
+     "url": "https://www.fieldmuseum.org/our-events/free-wednesdays/illinois-free-wednesday-2027-01-20",
+     "read": "2026-12-26"
+    },
+    {
+     "id": "field-weekly",
+     "value": "every Wednesday in 2027 (tourism office)",
+     "quote": "every Wednesday in 2027",
+     "url": "https://www.choosechicago.com/articles/museums-art/free-museum-days-in-chicago/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "field-playlab",
+     "value": "ages 2-6; 10am-3pm; included",
+     "quote": "For children ages 2–6 and their caregivers",
+     "url": "https://www.fieldmuseum.org/exhibition/halls-and-galleries/crown-family-playlab",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "field-hours",
+     "value": "9am-5pm, last entry 4pm",
+     "quote": "Museum open Daily 9:00 am to 5:00 pm, last entry 4:00 pm.",
+     "url": "https://www.fieldmuseum.org/landing/visiting-with-kids",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "shedd-aquarium",
+   "name": "Shedd Aquarium",
+   "short": "Shedd Aquarium",
+   "what": "Fish, penguins and a stingray touch pool",
+   "url": "https://www.sheddaquarium.org/plan-a-visit/get-tickets/discounts-and-free-hours/illinois-resident-free-hours",
+   "price": {
+    "adult": 19.95,
+    "child": null,
+    "floor": true,
+    "fact": "shedd-price",
+    "basis": "2 adults at $19.95, the Chicago-resident price and the only one posted. Kids' tickets and other visitors' prices change by date.",
+    "about": true,
+    "city_only": true
+   },
+   "kids": "Free tickets include all exhibits and the seasonal Stingray Touch.",
+   "free": [
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-04",
+      "2027-01-06..2027-01-08",
+      "2027-01-11",
+      "2027-01-13..2027-01-15",
+      "2027-01-27..2027-01-28",
+      "2027-02-03..2027-02-04",
+      "2027-02-11"
+     ],
+     "hours": "9am-5pm"
+    },
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-18..2027-01-19",
+      "2027-01-26",
+      "2027-02-02"
+     ],
+     "hours": "9am-9pm"
+    },
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-16..2027-01-17"
+     ],
+     "hours": "9am-7pm"
+    },
+    {
+     "who": "state",
+     "weekly": 2,
+     "from": "2027-02-16",
+     "until": "2027-06-29",
+     "hours": "5pm-9pm"
+    }
+   ],
+   "when_text": "Free days in January and early February, then free Tuesday evenings, 5pm-9pm, from February 16 to June 29.",
+   "book": "Reserve early: online orders carry a $5 fee, phone orders (312-939-2438) don't. Bring an Illinois license or state ID.",
+   "catch": "Tickets are limited; walk-up tickets depend on what's left.",
+   "facts": [
+    {
+     "id": "shedd-price",
+     "value": "$19.95 Chicago resident adult; others vary",
+     "quote": "Chicago Residents: $19.95 Adult general admission every day",
+     "url": "https://www.sheddaquarium.org/plan-a-visit/get-tickets",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "shedd-free",
+     "value": "2027 dates and hours as listed; all exhibits and seasonal Stingray Touch; $5 fee per online order, phone 312-939-2438 no fee; valid state ID or driver's license; walk-ups subject to availability",
+     "quote": "Illinois residents receive free admission",
+     "url": "https://www.sheddaquarium.org/plan-a-visit/get-tickets/discounts-and-free-hours/illinois-resident-free-hours",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "shedd-sellout",
+     "value": "sell out",
+     "quote": "typically sell out quickly",
+     "url": "https://www.sheddaquarium.org/plan-a-visit/get-tickets/discounts-and-free-hours/illinois-resident-free-hours",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "griffin-msi",
+   "name": "Griffin Museum of Science and Industry",
+   "short": "Griffin MSI",
+   "what": "Hands-on science, a coal mine and a submarine",
+   "url": "https://www.griffinmsi.org/pricing",
+   "price": {
+    "adult": 25.95,
+    "child": 14.95,
+    "about": true,
+    "fact": "msi-price",
+    "basis": "2 adults at $25.95 and 2 kids at $14.95, the museum's regular prices in its 2025-26 group sheet; today's prices weren't readable on its site. Chicago residents get $9 off an adult and $5 off a child.",
+    "city": {
+     "adult": 16.95,
+     "child": 9.95
+    }
+   },
+   "kids": "The Idea Factory is built for kids 10 and under.",
+   "free": [
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-11..2027-01-13",
+      "2027-01-24..2027-01-27",
+      "2027-01-31",
+      "2027-02-01..2027-02-04",
+      "2027-02-08..2027-02-11",
+      "2027-02-16..2027-02-18",
+      "2027-02-22..2027-02-25",
+      "2027-04-18",
+      "2027-06-11",
+      "2027-06-18"
+     ],
+     "hours": ""
+    }
+   ],
+   "when_text": "Set dates only. The museum says more will be announced and the schedule may change; check the day's hours.",
+   "book": "Get tickets through the museum's zip-code check and bring proof of Illinois residency. Up to 6 kids per adult.",
+   "catch": "Parking, dome films and tours cost extra: the Coal Mine is $12 an adult and $9 a child on free days.",
+   "facts": [
+    {
+     "id": "msi-price",
+     "value": "$25.95 and $14.95 regular general admission, July 2025 to June 2026",
+     "quote": "$14.95 and $25.95",
+     "url": "https://res.cloudinary.com/dlpitjizv/image/upload/v1753287553/msi/Griffin_MSI_Group_Pricing_Tour_Operator_f9daf8bf7e.pdf",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "msi-free",
+     "value": "Chicago residents $9 off adults, $5 off children; Jan 11-13, 24-27, 31; Feb 1-4, 8-11, 16-18, 22-25; Apr 18; Jun 11, 18; 6 children per adult; Coal Mine $12/$9; zip-code check and proof of residency; more dates to come, schedule may change; parking, dome films and tours excluded",
+     "quote": "Illinois Free Days",
+     "url": "https://www.griffinmsi.org/pricing",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "msi-idea",
+     "value": "kids 10 and under",
+     "quote": "a research facility built just for them",
+     "url": "https://www.griffinmsi.org/exhibits/idea-factory",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "adler-planetarium",
+   "name": "Adler Planetarium",
+   "short": "Adler Planetarium",
+   "what": "Space exhibits by the lake",
+   "url": "https://www.adlerplanetarium.org/tickets/",
+   "price": {
+    "adult": 25,
+    "child": 13,
+    "from": true,
+    "fact": "adler-price",
+    "basis": "2 adults from $25 and 2 kids from $13. Chicago residents get $5 off each ticket.",
+    "city": {
+     "adult": 20,
+     "child": 8
+    }
+   },
+   "kids": "Dome shows are an add-on, not part of the entry ticket.",
+   "free": [
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-06",
+      "2027-02-03",
+      "2027-03-03"
+     ],
+     "hours": "4pm-10pm"
+    },
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-08",
+      "2027-02-01",
+      "2027-02-05",
+      "2027-02-08",
+      "2027-02-22",
+      "2027-03-01",
+      "2027-03-05",
+      "2027-03-12"
+     ],
+     "hours": "9am-4pm"
+    },
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-12",
+      "2027-01-14",
+      "2027-01-26",
+      "2027-02-02",
+      "2027-02-04",
+      "2027-03-02",
+      "2027-03-04"
+     ],
+     "hours": "11am-4pm"
+    }
+   ],
+   "when_text": "Set dates only, at the usual hours: Wednesdays are evenings, 4pm-10pm. Last entry is an hour before closing.",
+   "book": "Pick a date online and enter your Illinois zip code as the promo code. Bring an Illinois license or photo ID.",
+   "catch": "The museum's page still heads this list \"2026\"; Chicago's WTTW lists the same dates for 2027. Check the date when you book.",
+   "facts": [
+    {
+     "id": "adler-price",
+     "value": "adults from $25; children from $13; Chicago residents $5 off",
+     "quote": "Children: Starting at $13.00",
+     "url": "https://www.adlerplanetarium.org/tickets/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "adler-free",
+     "value": "Jan 6, 8, 12, 14, 26; Feb 1-5, 8, 22; Mar 1-5, 12; zip code as promo code; IL license or photo ID, or photo ID plus a document with your Illinois address; dome shows are an add-on",
+     "quote": "Upcoming 2026 Illinois Resident Discount Days",
+     "url": "https://www.adlerplanetarium.org/tickets/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "adler-wttw",
+     "value": "same dates for 2027",
+     "quote": "Jan 6, 8, 12, 14, 26",
+     "url": "https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "adler-hours",
+     "value": "Fri-Mon 9am-4pm; Wed 4pm-10pm; Tue and Thu 11am-4pm; last entry 1 hour before close",
+     "quote": "Wednesday: 4:00 pm–10:00 pm",
+     "url": "https://www.adlerplanetarium.org/tickets/",
+     "read": "2026-12-29"
+    }
+   ],
+   "row_note": "check the date"
+  },
+  {
+   "id": "nature-museum",
+   "name": "Peggy Notebaert Nature Museum",
+   "short": "Nature Museum",
+   "what": "Butterflies and nature, in Lincoln Park",
+   "url": "https://naturemuseum.org/plan-your-visit/illinois-resident-free-days",
+   "price": {
+    "adult": 15,
+    "child": 8,
+    "fact": "nature-price",
+    "basis": "2 adults at $15 and 2 kids at $8, the Illinois price, before a 10% service fee."
+   },
+   "kids": "Near the free Lincoln Park Zoo. Strollers aren't allowed in the butterfly room.",
+   "free": [
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-11..2027-01-13",
+      "2027-02-01..2027-02-05",
+      "2027-02-08..2027-02-11",
+      "2027-03-02..2027-03-03",
+      "2027-06-14..2027-06-16",
+      "2027-07-12..2027-07-14",
+      "2027-07-19..2027-07-21",
+      "2027-08-23..2027-08-25",
+      "2027-08-31..2027-09-01",
+      "2027-09-07..2027-09-09",
+      "2027-09-13..2027-09-15",
+      "2027-09-27..2027-09-29",
+      "2027-10-04..2027-10-05",
+      "2027-10-18..2027-10-20",
+      "2027-11-16..2027-11-18",
+      "2027-12-01",
+      "2027-12-06..2027-12-08",
+      "2027-12-13..2027-12-15"
+     ],
+     "hours": "10am-4pm"
+    }
+   ],
+   "when_text": "Dates posted for all of 2027, 10am-4pm. The museum says they can change.",
+   "book": "Reserve online with your Illinois address or show proof at the front desk.",
+   "catch": "The Butterfly Haven is $5 a person extra. A $10 household donation is suggested, not required.",
+   "facts": [
+    {
+     "id": "nature-price",
+     "value": "adult $15 ($17 out of state); children 1-12 $8 ($10); 10% service fee; no strollers in the Butterfly Haven; 10am-4pm",
+     "quote": "$15 (out of state $17)",
+     "url": "https://naturemuseum.org/plan-your-visit",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "nature-free",
+     "value": "2027 dates; $10 suggested household donation; Butterfly Haven $5; dates subject to change; online with your address or proof at the desk",
+     "quote": "add-on ticket for $5/person",
+     "url": "https://naturemuseum.org/plan-your-visit/illinois-resident-free-days",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "chicago-history-museum",
+   "name": "Chicago History Museum",
+   "short": "History Museum",
+   "what": "City history, by Lincoln Park",
+   "url": "https://www.chicagohistory.org/visit-us/",
+   "price": {
+    "adult": 24,
+    "child": 0,
+    "fact": "history-price",
+    "basis": "2 adults at $24; Chicago residents pay $19. Kids 12 and under are free every day.",
+    "city": {
+     "adult": 19,
+     "child": 0
+    }
+   },
+   "kids": "Kids are already free, so a free day only saves the adult tickets.",
+   "free": [
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-18"
+     ],
+     "hours": ""
+    },
+    {
+     "who": "state",
+     "dates": [
+      "2027-01-19..2027-01-22",
+      "2027-01-26..2027-01-29",
+      "2027-02-02..2027-02-05",
+      "2027-02-09..2027-02-12",
+      "2027-02-16..2027-02-19",
+      "2027-02-23..2027-02-27"
+     ],
+     "hours": "9:30am-4:30pm"
+    },
+    {
+     "who": "state",
+     "dates": [
+      "2027-02-15"
+     ],
+     "hours": ""
+    }
+   ],
+   "when_text": "Most weekdays from January 18 to February 27, Tuesday to Saturday hours 9:30am-4:30pm. Check hours for the holiday Mondays, January 18 and February 15.",
+   "book": "Tickets online or at the desk.",
+   "catch": "The museum's page gives no year for these dates; they match 2027.",
+   "facts": [
+    {
+     "id": "history-price",
+     "value": "adults $24, $19 Chicago residents; non-Illinois children 12 and under free; Illinois 18 and under free",
+     "quote": "Adults: $24",
+     "url": "https://www.chicagohistory.org/visit-us/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "history-free",
+     "value": "Jan 18-22, 26-29; Feb 2-5, 9-12, 15-19, 23-27; Tue-Sat 9:30am-4:30pm; closed Mondays except select ones; tickets online or in person",
+     "quote": "January 18–22 and 26–29",
+     "url": "https://www.chicagohistory.org/visit-us/",
+     "read": "2026-12-29"
+    }
+   ]
+  }
+ ],
+ "visitors": {
+  "title": "Not from Illinois? What's free or cheaper for you",
+  "intro": "The free days above check for an Illinois address. These don't:",
+  "rows": [
+   {
+    "name": "Lincoln Park Zoo",
+    "cost": 0,
+    "note": "Free for everyone, 365 days a year, no booking. Gates open at 10am. The parking lot is $35-45 a day, first half hour free.",
+    "facts": [
+     "zoo"
+    ]
+   },
+   {
+    "name": "National Museum of Mexican Art",
+    "cost": 0,
+    "note": "Always free. Tuesday to Sunday, 10am-5pm. Ask for a free sensory bag at the desk.",
+    "facts": [
+     "mexican-art"
+    ]
+   },
+   {
+    "name": "Museum of Contemporary Art",
+    "adult": 22,
+    "child": 0,
+    "note": "18 and under free every day; 2 adults at $22. Illinois residents: free Tuesdays 5pm-9pm.",
+    "facts": [
+     "mca"
+    ]
+   },
+   {
+    "name": "Chicago History Museum",
+    "adult": 24,
+    "child": 0,
+    "note": "12 and under free every day; 2 adults at $24.",
+    "facts": [
+     "history-price"
+    ]
+   },
+   {
+    "name": "Art Institute of Chicago",
+    "adult": 32,
+    "child": 0,
+    "note": "Under 14 free every day; 2 adults at $32. Closed Tuesdays.",
+    "facts": [
+     "artic"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "id": "zoo",
+    "value": "free; 365 days; 10am-3:30pm now; parking $35-45, first half hour free",
+    "quote": "Lincoln Park Zoo admission is free. No reservations needed.",
+    "url": "https://www.lpzoo.org/visit/",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "mexican-art",
+    "value": "free; Tue-Sun 10am-5pm; free sensory bags",
+    "quote": "Admission is always free to the Museum.",
+    "url": "https://nationalmuseumofmexicanart.org/visit",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "mca",
+    "value": "adults $22 ($19 Chicago); 18 and under free; Illinois residents free Tue 5-9pm",
+    "quote": "Anyone 18 and under",
+    "url": "https://mcachicago.org/Visit/",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "artic",
+    "value": "adults $32; kids under 14 free; closed Tuesday",
+    "quote": "Kids under 14",
+    "url": "https://www.artic.edu/visit/free-admission",
+    "read": "2026-12-29"
+   }
+  ]
+ },
+ "boa": {
+  "text": "Adler Planetarium, Art Institute, Museum of Contemporary Art, and the Griffin museum (Sundays only)",
+  "fact": {
+   "id": "boa",
+   "value": "first full weekend of each month; Adler, Art Institute, Griffin MSI (Sundays only), MCA",
+   "quote": "next eligible Museums on Us weekend is January 2nd and 3rd",
+   "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+   "read": "2026-12-29"
+  }
+ },
+ "unconfirmed": [
+  {
+   "until": "2027-03-10",
+   "text": "<strong>Art Institute, for Illinois residents:</strong> weekdays January 4 to March 10, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a> (December 28). The museum page we could read didn't show 2027 dates. Kids under 14 are free anyway.",
+   "fact": {
+    "id": "artic-wttw",
+    "value": "Free Winter Weekdays Jan 4 to Mar 10",
+    "quote": "Free Winter Weekdays",
+    "url": "https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago",
+    "read": "2026-12-29"
+   }
+  },
+  {
+   "until": "2027-01-29",
+   "text": "<strong>Chicago Children's Museum:</strong> Kids Free Days on January 29 and May 16, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a>. A normal visit is $25 a person ages 1 and up, $21 for Illinois residents.",
+   "fact": {
+    "id": "ccm-wttw",
+    "value": "Kids Free Days Jan 29 and May 16",
+    "quote": "Jan 29 and May 16 (Kids Free Days)",
+    "url": "https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago",
+    "read": "2026-12-29"
+   }
+  },
+  {
+   "from": "2027-01-30",
+   "until": "2027-05-16",
+   "text": "<strong>Chicago Children's Museum:</strong> a Kids Free Day on May 16, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a>. A normal visit is $25 a person ages 1 and up, $21 for Illinois residents.",
+   "fact": {
+    "id": "ccm",
+    "value": "$25; $21 Illinois residents; ages 1+",
+    "quote": "Non-Illinois Resident $25 per person",
+    "url": "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq",
+    "read": "2026-12-29"
+   }
+  }
+ ],
+ "links": [
+  [
+   "../things-to-do/chicago-with-kids.html",
+   "Things to do in Chicago with kids"
+  ],
+  [
+   "../family-itinerary/chicago-with-kids.html",
+   "A Chicago itinerary with kids"
+  ],
+  [
+   "../where-to-stay/chicago-family-hotels.html",
+   "Family hotels in Chicago, with prices"
+  ]
+ ],
+ "gap_note": null,
+ "price_note": "Big figure: the regular price for Illinois families. Small line: what Chicago residents save."
+}

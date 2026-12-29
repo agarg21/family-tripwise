@@ -493,6 +493,18 @@
       "sha256": "0d48d1012c5d8d6622cba9a8df870b198b7a29e8dbeb6f86df7fa8349d069820",
       "lastmod": "2026-12-29"
     },
+    "free-museum-days/chicago.html": {
+      "sha256": "33d53ce490d4f2077519de09e54657a16dc008180d267c016b1c0e9d60fb133e",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/new-york-city.html": {
+      "sha256": "d932ff65d470924134cf8f37084a6ce875d75973c827d3cf7baffe800918139c",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/houston.html": {
+      "sha256": "279fd2e12de5c64923b99cdeeb6ad5194eabcab8ecbd16da3c6c6daa953fca75",
+      "lastmod": "2026-12-29"
+    },
     "where-to-stay/cancun-family-resorts.html": {
       "sha256": "fcbeaee940cc4ce4f697c5ae4943b20465d5814a6ee7d9e74c562344c3444514",
       "lastmod": "2026-12-25"
@@ -578,8 +590,8 @@
       "lastmod": "2026-12-25"
     },
     "things-to-do/chicago-with-kids.html": {
-      "sha256": "0422d395b6139b83162662239cb3ed7bdda98c31f92d8388beae6974856a8cb8",
-      "lastmod": "2026-12-26"
+      "sha256": "58470b9ca634573ace1c63f38a7f8083a2f7b49f6074200fc35d5e5a306e6c84",
+      "lastmod": "2026-12-29"
     },
     "where-to-stay/chicago-with-kids.html": {
       "sha256": "73df6c2bb0d1741d10c282848af6479b9cda319c569b31a01546a1dd20e9e12e",
@@ -626,7 +638,7 @@
       "lastmod": "2026-12-29"
     },
     "things-to-do/new-york-city-with-kids.html": {
-      "sha256": "59866fd09c601aaab62c43d0c71790107db7e55f3f615cc2fd0ae4e1717a46c5",
+      "sha256": "e6cca1c9f60ddc6eb899118292067ce1fb3b90489d51bed5259d955d33c3de59",
       "lastmod": "2026-12-29"
     },
     "where-to-stay/new-york-city-with-kids.html": {
