@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=3
-run: {id: 2026-12-29T08:04:21Z, started_at: 2026-12-29T08:04:21Z}
-last_public_release: fff025d5 12-29 05Z G16 Orlando Christmas page: Central Florida Zoo back Dec 31, lanterns Jan 2 (zoo home page Dec 28); before: a320cf76 ski S1b
+today: 2026-12-29 transactions=4
+run: none
+last_public_release: e95ec42f 12-29 08Z ski S1c: no-count pages quote the resort's own 'open/closed today' line (Okemo, Bogus Basin, Mt Ashland); before: fff025d5 G16 Orlando zoo
 active: none
 
 ## Holds (what, unblock)
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 08Z run (Dec 29 ET): ski S1c slice 1 live e95ec42f: parseSnow `today_words` (whole-mountain 'open today' sentence / 'closed today' with the mountain as subject); 3 pages now answer instead of 'Check the resort'. None of the first 22 has such a line in its Dec 28 read. NEXT: G05 sweep after 06:00 ET, S1c slice 2 (first 22: hours-page fallback or S1d count parsers), SeaWorld Fun Card refresh Dec 30.
 - 12-29 07Z run (Dec 29 ET): no release. D77 daily deal check decided: Universal Orlando 3-day "from $99/day" has no comparison price, no family split, no end date: not priceable (docs/research/deal-checks-2026-12-29-universal-orlando-3-day.md). NEXT: ski S1c (needs a full run window), G05 sweep after 06:00 ET, SeaWorld Fun Card refresh Dec 30.
-- 12-29 06Z run (Dec 29 ET): no release. Two G16 trend flags closed (NYC NYE $20 yacht is 21+; SD Holiday Bowl sponsor news); Orlando NYE sell-out news unchanged; Gantry walk sign-up not found. Stopped before ski S1c (won't fit). NEXT: daily deal check (NOW 1b, daytime), ski S1c, G05 sweep after 06:00 ET, SeaWorld Fun Card refresh Dec 30.
