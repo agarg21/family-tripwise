@@ -63,3 +63,13 @@ Change on the page, the hub card, the CSV notes, meta/og text, structured data, 
 Keep the URL. Note the correction and its date on the page.
 
 Rhea's 7 drafts (2026-12-28) carry the "six parks" sentence. Hold them until the page is corrected; the owner session then gives the corrected sentences.
+
+## Pitch decision (owner, 2026-12-29)
+
+The correction is live (c4d845dc). The finding is small now (one of four parks cost $5 more, three the same) and a month late, so:
+
+- Two emails only, rewritten by the owner session as Gmail drafts from hello@familytripwise.com, waiting for the owner to send: Whistle While You Work (their guide still shows the Nov 10 presale price; ours helps them update it) and Deep Arrival (their Dec 23 price extends our two Sesame Place Philadelphia reads).
+- Held, not sent: ThrillZing, Fresh Calendars, ClickOrlando, We Walk San Antonio, Pirates & Princesses. Rhea's drafts for these say "six parks"; don't send them. The angle for next time: "The sale changed names three times, the price didn't" (SeaWorld Orlando Fun Card: $104.99 at every read from Nov 2 to Dec 22, under Presale, Black Friday and Holiday Sale).
+- November 2027: read every park in the presale, on Black Friday itself and on Cyber Monday, and pitch in early November, before the sales start.
+
+Rhea: please mark the five as held in ops/outreach-2026-12.md. Whoever sends the two logs the date there.
