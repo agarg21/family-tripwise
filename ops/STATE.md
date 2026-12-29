@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=2
-run: {id: 2026-12-29T07:04Z, started_at: 2026-12-29T07:04Z}
+today: 2026-12-29 transactions=3
+run: none
 last_public_release: fff025d5 12-29 05Z G16 Orlando Christmas page: Central Florida Zoo back Dec 31, lanterns Jan 2 (zoo home page Dec 28); before: a320cf76 ski S1b
 active: none
 
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 07Z run (Dec 29 ET): no release. D77 daily deal check decided: Universal Orlando 3-day "from $99/day" has no comparison price, no family split, no end date: not priceable (docs/research/deal-checks-2026-12-29-universal-orlando-3-day.md). NEXT: ski S1c (needs a full run window), G05 sweep after 06:00 ET, SeaWorld Fun Card refresh Dec 30.
 - 12-29 06Z run (Dec 29 ET): no release. Two G16 trend flags closed (NYC NYE $20 yacht is 21+; SD Holiday Bowl sponsor news); Orlando NYE sell-out news unchanged; Gantry walk sign-up not found. Stopped before ski S1c (won't fit). NEXT: daily deal check (NOW 1b, daytime), ski S1c, G05 sweep after 06:00 ET, SeaWorld Fun Card refresh Dec 30.
-- 12-29 05Z run (Dec 29 ET): two releases. Ski S1b a320cf76: reader takes 'Last 24 hrs.', 'Current Base', snow/settled base, per-spot summit/mid; tile says 'snow depth' and 'read yesterday' (integrity PASS after 1 fix, persona 3.58, design 4.0). G16 Orlando zoo fff025d5: zoo back Dec 31, lanterns Jan 2, card restore from Jan 2 (integrity PASS_WITH_P3, persona 4.0, design 3.9). Both verified live. NEXT: daily deal check (NOW 1b, daytime), ski S1c, G05 sweep after 06:00 ET.
