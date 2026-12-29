@@ -2,14 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=9
-run: {id: 2026-12-29T13:04Z, started_at: 2026-12-29T13:04Z}
-last_public_release: d29857a2 12-29 12Z G05 Dec 30 posts: Sunset Walk noon party re-read Dec 29 (/this-week/ checked date); before: c4d845dc R3 D73 live correction
+today: 2026-12-29 transactions=10
+run: none
+last_public_release: 080abe8c 12-29 13Z LV stay pages: Tahiti Village pool expected back Jan 4 (re-read Dec 29); before: d29857a2 G05 Dec 30 posts
 active: none
 
 ## Holds (what, unblock)
 - GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s: ops/runs (12-26 16Z).
-- D67 study: if its receipts are re-priced before Dec 25 (New Year), run `node tools/holiday-hotel-study-snapshot.mjs` in the same commit (test fails otherwise).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release and `git diff <last> <sha> -- site/` is non-empty (owner-session releases skip STATE), record it in the claim commit. An ops-only deploy (no site/ diff) is not a public release.
 - Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC6 done; SC7 answered; SC8 answered 12-24, 1b62f478).
@@ -37,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 13Z run (Dec 29 ET): LV stay pages live 080abe8c: Tahiti Village official pool page (modified Dec 28) now expects the main pool back Jan 4, 2027 (was Jan 1); lazy river 8am-4pm until then, then closed for winter. 3 pages + CSV switch to 'ask if reopened' at the first build on/after Jan 4 (needs a deploy that day; daily this-week commits deploy). Reviews: integrity PASS_WITH_P3, persona 3.92 (guide bar), design 4.0. NEXT: 2 new trend flags, S1c slice 2 / S1d after 18:30Z reads.
 - 12-29 12Z run (Dec 29 ET): G05 sweep live d29857a2: Dec 30 queue = Sunset Walk noon party (official page re-read: free, Eventbrite RSVP only); Boston libraries re-share held at persona 3.87; Chicken N Pickle, Obama Center held. Reviews: integrity PASS_WITH_P3, persona Orlando 4.13, design 3.86 PASS (D85 r1, old imagery). Trend flag NYC NYE hotels (Gothamist behind tollbit gateway) closed, no change. NEXT: LV stay page seo-qa warning (notice ends Jan 1), S1c slice 2 / S1d after 18:30Z reads.
-- 12-29 11Z run (Dec 29 ET): live correction c4d845dc: /findings/ Black Friday passes page and hub card now count only the 4 parks read on Black Friday weekend ('0 of 4': Tampa more, 3 same); Philadelphia, Williamsburg (Nov 20 reads) and LEGOLAND NY marked not counted; SA pass named '2027 Season Pass with Aquatica'; 'Corrected Dec 29' note. Persona 3.83, design 4.0, integrity PASS (3 cycles). Rhea's drafts can now take the owner session's corrected sentences. NEXT: G05 sweep (Dec 30 posts), S1c slice 2 / S1d after 18:30Z reads.
