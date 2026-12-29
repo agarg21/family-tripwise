@@ -27,11 +27,11 @@ D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page
 
 ## G19 Resort conditions pages (D47/D48/D84: keep the 85, no new ones)
 open · M · owner: D47/D48/D64 · gate: none
-Counts: code only, daily (resort-status.json); first run each ET day updates status_* for not-yet-open resorts. D64: facts live in tools/page-generation/resort-research/<slug>.json (quote+url+date; spec docs/plan/ski-sprint-2026-11-29.md). Weekly (Sat) resort-facts.yml reads each resort's pages to an artifact; the next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed or new facts (ticket 'label | $' pairs first: family-of-4 totals), drops expired deals, runs tools/resort-research-check.mjs, then the normal QA/review/release. Facts hide 30 days after read for prices. No new resort pages (D84). Next artifact Sat Jan 2. Leads, open facts (Jackson Hole, attitash, powder-mountain, Bear Creek) and ski P3s: ops/runs (12-25 05Z, 12-28 01Z, 12-28 16Z).
+Counts: code only, daily (resort-status.json); first run each ET day updates status_* for not-yet-open resorts. D64 facts: resort-research/<slug>.json (quote+url+date; docs/plan/ski-sprint-2026-11-29.md). Sat resort-facts.yml artifact: next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed facts (ticket pairs first), drops expired deals, runs resort-research-check.mjs, then QA/review/release. Facts hide 30 days after read for prices. No new resort pages (D84). Next artifact Sat Jan 2. Leads, open facts (Jackson Hole, attitash, powder-mountain, Bear Creek) and ski P3s: ops/runs (12-25 05Z, 12-28 01Z, 12-28 16Z).
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
-Model: room-setups-page.mjs (city = <city>-room-setups.json + `page` block in ROOM_SETUP_FILES). Live: NYC, Chicago, Orlando, LV, SD, Boston, DC (SHAs, P3s, unread: ops/runs; Boston next-pull 12-28 16Z). Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
+Model: room-setups-page.mjs (<city>-room-setups.json + ROOM_SETUP_FILES). Live: NYC, Chicago, Orlando, LV, SD, Boston, DC (details ops/runs). Next city: room-setups-cities-demand-2026-11-28.md. Suites, kitchens, 2-bedroom first; source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
@@ -55,16 +55,16 @@ PV table withheld until a suite has an observed family price (persona 2.9); then
 
 ## G13 Quality program (owner D62, 11-29; docs/plan/quality-program-2026-12.md)
 open · L · owner: D62 Approved · gate: none
-0) Mondays: D85 spot check, 10 random live pages (first Jan 4). 1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down (rest of things-to-do and itineraries) to the London layout and current reviews; source words per fact; one record per hotel. NYC teens: retire unused policy clocks (MoMA, ferry, OMNY, SPYGAMES, SUMMIT). Room pages LV, NYC done (`extras`/`fee`/`pool`, `top_picks`, `compare_note`, `crib` setup in <city>-room-setups.json; other 5 cities need a batch approval). 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
+0) Mondays: D85 spot check, 10 random live pages (first Jan 4). 1) Mondays `node tools/page-audit.mjs --write` → ops/page-quality/<date>-audit.md. 2) Upgrade top-down to the London layout and current reviews; source words per fact. NYC teens: retire unused policy clocks. Room pages LV, NYC done (other 5 cities need a batch approval). 3) Experiments in ops/experiments.md (titles only at 100+ impressions/28d). See plan.
 
 ## G09w Deal-watch flags (recurring; keep this item open)
 open · S · owner: D15 Approved · gate: ops/deal-watch/flags.json has a pending flag (none → skip this item)
-One flag (or one operator's batch of flags) per run, before other items; live-site defects still first. For each flag: `changed` → read the official page once unless read <7 days ago (then use the extract) (WebSearch on the operator's domain, then WebFetch), verify what changed, update or add the deal check (deal-checks.json + docs/research/deal-checks-*.md) and today's queue if worth sharing; `blocked`/`unreachable` → do not retry; note it in G05 carry. Then delete the flag from flags.json in the same commit. A flag is a lead. On a flags.json push conflict, merge (never rebase) and keep the watcher's other flags.
+One flag (or one operator's batch) per run, before other items. `changed` → read the official page once (or the <7-day extract), verify, update the deal check (deal-checks.json + docs/research/deal-checks-*.md) and the queue if worth sharing; `blocked`/`unreachable` → no retry, note in G05. Delete the flag in the same commit. A flag is a lead. flags.json conflicts: merge, keep the watcher's flags.
 Re-reads: ops/HOLDS.md.
 
 ## G11 Deal content v3: spend-vs-save + concise (posting resumed 10-31, D12)
 open · M · owner: D11/D15/D19/D21 Approved · gate: none; do first
-v3 (AGENTS.md Content Standard): spend-vs-save card at the top of every deal page and post, concise top (validator: ≤30 words), stricter persona gate. Next: spend_save for the remaining deal pages, ≤3 per release (needs an observed "without" figure per deal); then make the card required for posting. --refresh current queues.
+v3: spend-vs-save card atop every deal page and post, concise top (≤30 words). Next: spend_save for the remaining deal pages, ≤3 per release (needs an observed "without" figure per deal); then make the card required for posting. --refresh current queues.
 
 ## G08 Post through Zernio
 open · S · owner: D14 Approved · gate: none
@@ -76,7 +76,7 @@ open · S · owner: D15/D16 Approved · gate: use only when a deal is verified o
 
 ## G05 Daily fresh sweep (recurring; keep this item open)
 open · S per day · owner: D10/D11/D12 Approved · gate: none (G01 done)
-First run after 06:00 ET each day: run `node tools/this-week.mjs` and commit if site/this-week changed; check the recurring sources (official pages first; news/deal sites as leads only), add newly verified items, remove expired ones, edit tools/page-generation/fresh-items.json (research: docs/research/this-week-items-*.md), refresh /this-week/ and /deals/ (tools/page-generation/deal-checks.json; record in docs/research/deal-checks-*.md; add new verified checks), and queue the next day's posts (`node tools/social-queue.mjs <date>`, `node tools/social-cards.mjs <date>`, then `node tools/social-reels.mjs <date>` and commit its .mp4/.jpg with the queue; regenerate a current queue whenever its records change): about 5–6 across all platforms Nov–Dec, 2–3 off-season, never filler. During the sweep, note surprises and other sites' price errors in ops/findings-ideas.md (D78, findings-routine §1, §4).
+First run after 06:00 ET: `node tools/this-week.mjs` (commit if changed); check recurring sources (official first; news/deal sites as leads), add verified items, drop expired (fresh-items.json; research docs/research/this-week-items-*.md), refresh /this-week/ and /deals/ (deal-checks.json; docs/research/deal-checks-*.md), and queue the next day's posts (`node tools/social-queue.mjs <date>`, `node tools/social-cards.mjs <date>`, then `node tools/social-reels.mjs <date>` and commit its .mp4/.jpg with the queue; regenerate a current queue whenever its records change): about 5–6 across all platforms Nov–Dec, 2–3 off-season, never filler. During the sweep, note surprises and other sites' price errors in ops/findings-ideas.md (D78, findings-routine §1, §4).
 Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise, royalcaribbean.com/cruises. 
 
 ## NOT NOW (do not select; the site itself is not frozen)
