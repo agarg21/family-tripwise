@@ -1158,24 +1158,42 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   const f = feed({ publish: false, forecast, observed_snow: obs() });
   const status = (live) => ({ resorts: { okemo: { read_et: { date: "2026-12-19", time: "13:41" }, read_at: "2026-12-19T18:41:00Z", ...live } } });
   const card = (live, today = "2026-12-19") => visible(drawnRead("okemo", resortData(), today, f, at, status(live)).card).replace(/\s+/g, " ");
-  assert.match(card({}), /Already fallen:\s+about 20 in\./);
-  assert.match(card({ base: [30] }), /Already fallen:\s+about 20 in\.[^:]*[\s\S]*own report: snow depth 30 in\./);
+  assert.match(card({}), /About 20 in\. fell in the last 24 hours/);
+  assert.match(card({ base: [30] }), /About 20 in\. fell[\s\S]*own report: snow depth 30 in\./);
   const own = card({ new_24: 18, base: [30] });
   assert.match(own, /own report: 18 in\. past 24 h · snow depth 30 in\./);
-  assert.doesNotMatch(own, /about 20 in\./);
+  assert.doesNotMatch(own, /20 in\./);
   const zero = card({ new_24: 0, base: [30] });
-  assert.match(zero, /about 20 in\.[\s\S]*own report: snow depth 30 in\./);
+  assert.match(zero, /About 20 in\.[\s\S]*own report: snow depth 30 in\./);
   assert.doesNotMatch(zero, /0 in\. past 24 h/, "a resort's 0 never hides NOAA's line");
   const yesterday = card({ new_24: 1, base: [30] }, "2026-12-20");
-  assert.match(yesterday, /about 20 in\./);
+  assert.match(yesterday, /About 20 in\./);
   assert.doesNotMatch(yesterday, /1 in\. past 24 h/);
   assert.match(yesterday, /own report: snow depth 30 in\. \(read yesterday 1:41pm ET\)/, "a day-old read says so");
   // S1b (R6): a resort that lists summit and mid-mountain numbers is shown per spot, and its new snow hides NOAA's line.
   const spots = card({ new_24_at: { summit: 7, mid: 9 }, new_48: 16, base_at: { mid: 43 } });
   assert.match(spots, /own report: 7 in\. summit, 9 in\. mid-mountain past 24 h · 16 in\. past 48 h · snow depth 43 in\. mid-mountain/);
-  assert.doesNotMatch(spots, /about 20 in\./);
-  assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /about 20 in\.[\s\S]*own report: snow depth 30 in\./, "spots of 0 give way to NOAA");
+  assert.doesNotMatch(spots, /20 in\./);
+  assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /About 20 in\.[\s\S]*own report: snow depth 30 in\./, "spots of 0 give way to NOAA");
   assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)), /Already fallen:/, "never in the static HTML");
+  // R10 (12-29): 3 in. or more in NOAA's shown line heads the snow tile, the forecast second; a cam "Light" it contradicts is left out.
+  const camFeed = (o, fresh = "light") => feed({ publish: true, status: "Looks good", read_at: "2026-12-19T18:30:00Z", cams_used: 2, cams_total: 2, fields: { snow_cover: { value: "good", conf: 0.99 }, fresh_snow: { value: fresh, conf: 0.99 } }, forecast, observed_snow: o });
+  const big = (o, live = {}, fresh) => visible(drawnRead("okemo", resortData(), "2026-12-19", camFeed(o, fresh), at, status(live)).card).replace(/\s+/g, " ");
+  const head = big(obs());
+  assert.match(head, /New snow\? About 20 in\. fell in the last 24 hours In the 24 hours to 7:00am ET Dec\s19 \( ?NOAA\sestimate ?\)\. Coming next: no new snow in the forecast for the next 3 days/);
+  assert.doesNotMatch(head, /New snow coming\?|Already fallen/);
+  assert.doesNotMatch(head, /New snow Light/, "the cam's Light is hidden beside 20 in.");
+  assert.match(head, /Snow cover Good/);
+  assert.match(big(obs(), {}, "heavy"), /New snow Heavy/, "a cam that agrees stays");
+  const small = big(obs({ snow_24h_in: 2.4 }));
+  assert.match(small, /New snow coming\? None in the next 3 days[\s\S]*Already fallen: about 2 in\./);
+  assert.match(small, /New snow Light/);
+  assert.match(big(obs({ snow_24h_in: 2.6 })), /About 3 in\. fell in the last 24 hours/);
+  const deep = visible(drawnRead("okemo", resortData(), "2026-12-19", feed({ publish: false, forecast: { ...forecast, snow_next24_in: 27.3, snow_next72_in: 91 }, observed_snow: obs({ snow_24h_in: 4 }) }), at, status({})).card).replace(/\s+/g, " ");
+  assert.match(deep, /About 4 in\. fell in the last 24 hours, about 27 in\. due in the next 24 [\s\S]*Coming next: about 27 in\. in the next 24 hours, about 91 in\. over the next 3 days/, "a bigger forecast shares the headline");
+  const ownNum = big(obs(), { new_24: 18 });
+  assert.match(ownNum, /New snow coming\?/, "the resort's own number keeps the usual tile");
+  assert.match(ownNum, /New snow Light/);
 });
 
 test("SC4: after dark the cam tile shows the day's last look with its own time, never as live, and drops it after 20 hours", () => {
