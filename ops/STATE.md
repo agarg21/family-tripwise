@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=4
+today: 2026-12-29 transactions=5
 run: {id: 2026-12-29T09:04Z, started_at: 2026-12-29T09:04Z}
-last_public_release: e95ec42f 12-29 08Z ski S1c: no-count pages quote the resort's own 'open/closed today' line (Okemo, Bogus Basin, Mt Ashland); before: fff025d5 G16 Orlando zoo
+last_public_release: e29f7f49 12-29 09Z ski R2: forecast tile no longer contradicts the ski-hours table ("No rain forecast 9am to 4pm <day>; rain or a mix likely outside those hours"); before: e95ec42f ski S1c slice 1
 active: none
 
 ## Holds (what, unblock)
