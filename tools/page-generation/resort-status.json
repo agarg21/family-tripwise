@@ -3,62 +3,58 @@
   "resorts": {
     "okemo": {
       "url": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-      "read_at": "2026-12-28T18:30:49.556Z",
+      "read_at": "2026-12-29T18:32:39.128Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
-      },
-      "today_words": {
-        "state": "open",
-        "quote": "Lifts open today at 8 AM."
+        "date": "2026-12-29",
+        "time": "13:32"
       }
     },
     "mount-snow": {
       "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:30:51.490Z",
+      "read_at": "2026-12-29T18:32:41.014Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
-        8,
+        7,
         19
       ],
       "evidence": {
-        "lifts": "8 / 19 Lifts Open",
-        "trails": "10 / 86 trails Open"
+        "lifts": "7 / 19 Lifts Open",
+        "trails": "9 / 86 trails Open"
       },
       "trails": [
-        10,
+        9,
         86
       ]
     },
     "hunter-mountain": {
       "url": "https://www.huntermtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:30:53.465Z",
+      "read_at": "2026-12-29T18:32:43.292Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
-        4,
+        6,
         12
       ],
       "evidence": {
-        "lifts": "4 / 12 Lifts Open",
-        "trails": "7 / 71 trails Open"
+        "lifts": "6 / 12 Lifts Open",
+        "trails": "16 / 71 trails Open"
       },
       "trails": [
-        7,
+        16,
         71
       ]
     },
     "windham": {
       "url": "https://www.windhammountainclub.com/mountain-report/",
-      "read_at": "2026-12-28T18:30:55.106Z",
+      "read_at": "2026-12-29T18:32:44.815Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
         2,
@@ -66,74 +62,89 @@
       ],
       "evidence": {
         "lifts": "Lifts Open 2/9",
-        "trails": "Trails Open 9/54"
+        "trails": "Trails Open 19/54"
       },
       "trails": [
-        9,
+        19,
         54
       ],
       "base": [
-        37
+        45
       ]
     },
     "killington": {
       "url": "https://killington.com/mountain-report",
-      "read_at": "2026-12-28T18:30:56.850Z",
+      "read_at": "2026-12-29T18:32:46.448Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
-        12,
+        10,
         19
       ],
       "evidence": {
-        "lifts": "Open Lifts 12/19",
-        "trails": "Open Trails 25/155"
+        "lifts": "Open Lifts 10/19",
+        "trails": "Open Trails 42/155"
       },
       "trails": [
-        25,
+        42,
         155
       ],
-      "new_24": 0,
-      "new_48": 0
+      "new_24": 11,
+      "new_48": 11
     },
     "jay-peak": {
       "url": "https://digital.jaypeakresort.com/conditions/snow-report/",
-      "read_at": "2026-12-28T18:30:57.138Z",
+      "read_at": "2026-12-29T18:32:47.914Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
-      "kind": "robots",
-      "error": "robots.txt is an HTML page, not rules"
+      "lifts": [
+        6,
+        9
+      ],
+      "evidence": {
+        "lifts": "Open Lifts 6 / 9",
+        "trails": "Open Trails 9 / 82"
+      },
+      "trails": [
+        9,
+        82
+      ],
+      "new_48": 7,
+      "base": [
+        12,
+        36
+      ]
     },
     "stowe": {
       "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:30:59.172Z",
+      "read_at": "2026-12-29T18:32:49.876Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:30"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
-        9,
+        10,
         12
       ],
       "evidence": {
-        "lifts": "9 / 12 Lifts Open",
-        "trails": "25 / 130 trails Open"
+        "lifts": "10 / 12 Lifts Open",
+        "trails": "26 / 130 trails Open"
       },
       "trails": [
-        25,
+        26,
         130
       ]
     },
     "sugarbush": {
       "url": "https://www.sugarbush.com/mountain/conditions",
-      "read_at": "2026-12-28T18:31:00.410Z",
+      "read_at": "2026-12-29T18:32:51.280Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:32"
       }
     },
     "stratton": {
@@ -148,10 +159,10 @@
     },
     "seven-springs": {
       "url": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:31:02.674Z",
+      "read_at": "2026-12-29T18:32:53.234Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
         3,
@@ -168,30 +179,26 @@
     },
     "winter-park": {
       "url": "https://www.winterparkresort.com/the-mountain/mountain-report",
-      "read_at": "2026-12-28T18:31:03.966Z",
+      "read_at": "2026-12-29T18:32:54.363Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:32"
       }
     },
     "bogus-basin": {
       "url": "https://bogusbasin.org/your-mountain/conditions-webcams/",
-      "read_at": "2026-12-28T18:31:05.031Z",
+      "read_at": "2026-12-29T18:32:55.512Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
-      },
-      "today_words": {
-        "state": "open",
-        "quote": "All mountain terrain is open today"
+        "date": "2026-12-29",
+        "time": "13:32"
       }
     },
     "breckenridge": {
       "url": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:06.952Z",
+      "read_at": "2026-12-29T18:32:57.630Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:32"
       },
       "lifts": [
         29,
@@ -199,39 +206,39 @@
       ],
       "evidence": {
         "lifts": "29 / 35 Lifts Open",
-        "trails": "63 / 226 trails Open"
+        "trails": "62 / 226 trails Open"
       },
       "trails": [
-        63,
+        62,
         226
       ]
     },
     "park-city": {
       "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:09.104Z",
+      "read_at": "2026-12-29T18:33:00.279Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
-        38,
-        44
+        37,
+        43
       ],
       "evidence": {
-        "lifts": "38 / 44 Lifts Open",
-        "trails": "205 / 349 trails Open"
+        "lifts": "37 / 43 Lifts Open",
+        "trails": "206 / 349 trails Open"
       },
       "trails": [
-        205,
+        206,
         349
       ]
     },
     "vail": {
       "url": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:11.262Z",
+      "read_at": "2026-12-29T18:33:02.621Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         24,
@@ -248,46 +255,46 @@
     },
     "keystone": {
       "url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:13.030Z",
+      "read_at": "2026-12-29T18:33:04.510Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
-        20,
+        21,
         21
       ],
       "evidence": {
-        "lifts": "20 / 21 Lifts Open",
-        "trails": "70 / 144 trails Open"
+        "lifts": "21 / 21 Lifts Open",
+        "trails": "77 / 144 trails Open"
       },
       "trails": [
-        70,
+        77,
         144
       ]
     },
     "copper-mountain": {
       "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/lift-hours/",
-      "read_at": "2026-12-28T18:31:14.494Z",
+      "read_at": "2026-12-29T18:33:06.048Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "telluride": {
       "url": "https://tellurideskiresort.com/ski/",
-      "read_at": "2026-12-28T18:31:15.850Z",
+      "read_at": "2026-12-29T18:33:07.480Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "crested-butte": {
       "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:31:17.619Z",
+      "read_at": "2026-12-29T18:33:09.380Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         13,
@@ -295,67 +302,67 @@
       ],
       "evidence": {
         "lifts": "13 / 15 Lifts Open",
-        "trails": "78 / 168 trails Open"
+        "trails": "76 / 168 trails Open"
       },
       "trails": [
-        78,
+        76,
         168
       ]
     },
     "snowbird": {
       "url": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
-      "read_at": "2026-12-28T18:31:19.080Z",
+      "read_at": "2026-12-29T18:33:10.970Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "alta": {
       "url": "https://www.alta.com/weather",
-      "read_at": "2026-12-28T18:31:20.406Z",
+      "read_at": "2026-12-29T18:33:12.230Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "jackson-hole": {
       "url": "https://www.jacksonhole.com/mountain-report",
-      "read_at": "2026-12-28T18:31:21.562Z",
+      "read_at": "2026-12-29T18:33:13.469Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "new_48": 0
     },
     "mt-bachelor": {
       "url": "https://www.mtbachelor.com/the-mountain/mountain-report/",
-      "read_at": "2026-12-28T18:31:22.902Z",
+      "read_at": "2026-12-29T18:33:15.043Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "timberline": {
       "url": "https://timberlinelodge.com/conditions/",
-      "read_at": "2026-12-28T18:31:33.006Z",
+      "read_at": "2026-12-29T18:33:25.330Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "heavenly": {
       "url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:34.710Z",
+      "read_at": "2026-12-29T18:33:27.165Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
-        22,
+        24,
         27
       ],
       "evidence": {
-        "lifts": "22 / 27 Lifts Open",
+        "lifts": "24 / 27 Lifts Open",
         "trails": "95 / 113 trails Open"
       },
       "trails": [
@@ -365,30 +372,30 @@
     },
     "kirkwood": {
       "url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:37.097Z",
+      "read_at": "2026-12-29T18:33:29.143Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
-        10,
+        9,
         13
       ],
       "evidence": {
-        "lifts": "10 / 13 Lifts Open",
-        "trails": "84 / 84 trails Open"
+        "lifts": "9 / 13 Lifts Open",
+        "trails": "56 / 84 trails Open"
       },
       "trails": [
-        84,
+        56,
         84
       ]
     },
     "northstar": {
       "url": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:38.790Z",
+      "read_at": "2026-12-29T18:33:31.258Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         14,
@@ -405,10 +412,10 @@
     },
     "stevens-pass": {
       "url": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:31:40.627Z",
+      "read_at": "2026-12-29T18:33:33.277Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         14,
@@ -425,28 +432,26 @@
     },
     "wolf-creek": {
       "url": "https://wolfcreekski.com/wcs-snow-report/",
-      "read_at": "2026-12-28T18:31:41.046Z",
+      "read_at": "2026-12-29T18:33:36.149Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
-      },
-      "kind": "robots",
-      "error": "robots.txt is an HTML page, not rules"
+        "date": "2026-12-29",
+        "time": "13:33"
+      }
     },
     "deer-valley": {
       "url": "https://www.deervalley.com/explore-the-mountain/hours-of-operation",
-      "read_at": "2026-12-28T18:31:42.365Z",
+      "read_at": "2026-12-29T18:33:37.448Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "holiday-valley": {
       "url": "https://www.holidayvalley.com/snow-report/",
-      "read_at": "2026-12-28T18:31:44.003Z",
+      "read_at": "2026-12-29T18:33:39.048Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         6,
@@ -459,17 +464,17 @@
     },
     "afton-alps": {
       "url": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:31:45.690Z",
+      "read_at": "2026-12-29T18:33:40.732Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
-        11,
+        10,
         20
       ],
       "evidence": {
-        "lifts": "11 / 20 Lifts Open",
+        "lifts": "10 / 20 Lifts Open",
         "trails": "17 / 35 trails Open"
       },
       "trails": [
@@ -479,10 +484,10 @@
     },
     "arapahoe-basin": {
       "url": "https://www.arapahoebasin.com/snow-report/",
-      "read_at": "2026-12-28T18:31:47.425Z",
+      "read_at": "2026-12-29T18:33:42.262Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         6,
@@ -494,26 +499,26 @@
     },
     "bear-creek": {
       "url": "https://www.bcmountainresort.com/activities/ski-snowboarding/ski-conditions/",
-      "read_at": "2026-12-28T18:31:49.660Z",
+      "read_at": "2026-12-29T18:33:44.682Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "bear-valley": {
       "url": "https://www.bearvalley.com/_files/ugd/93e5c3_725edab0e4b54e50bfc4adb8495f4443.pdf",
-      "read_at": "2026-12-28T18:31:50.951Z",
+      "read_at": "2026-12-29T18:33:45.794Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "beaver-creek": {
       "url": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "read_at": "2026-12-28T18:31:52.785Z",
+      "read_at": "2026-12-29T18:33:47.719Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         21,
@@ -521,27 +526,27 @@
       ],
       "evidence": {
         "lifts": "21 / 25 Lifts Open",
-        "trails": "88 / 182 trails Open"
+        "trails": "110 / 182 trails Open"
       },
       "trails": [
-        88,
+        110,
         182
       ]
     },
     "boreal": {
       "url": "https://www.rideboreal.com/explore/status-conditions/recent-snowfall/",
-      "read_at": "2026-12-28T18:31:54.125Z",
+      "read_at": "2026-12-29T18:33:49.188Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       }
     },
     "boston-mills-brandywine": {
       "url": "https://www.bmbw.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:31:56.216Z",
+      "read_at": "2026-12-29T18:33:51.432Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:31"
+        "date": "2026-12-29",
+        "time": "13:33"
       },
       "lifts": [
         0,
@@ -558,10 +563,10 @@
     },
     "brian-head": {
       "url": "https://www.brianhead.com/weather-conditions-webcams/webcams/",
-      "read_at": "2026-12-28T18:32:06.482Z",
+      "read_at": "2026-12-29T18:34:01.618Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "trails": [
         73,
@@ -577,37 +582,37 @@
     },
     "bridger-bowl": {
       "url": "https://bridgerbowl.com/weather",
-      "read_at": "2026-12-28T18:32:08.937Z",
+      "read_at": "2026-12-29T18:34:04.008Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "bromley": {
       "url": "https://bromley.com/snow-report",
-      "read_at": "2026-12-28T18:32:10.526Z",
+      "read_at": "2026-12-29T18:34:05.563Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "base": [
-        15
+        19
       ]
     },
     "caberfae-peaks": {
       "url": "https://caberfaepeaks.com/snow-report/",
-      "read_at": "2026-12-28T18:32:11.643Z",
+      "read_at": "2026-12-29T18:34:06.696Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "crotched-mountain": {
       "url": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:14.103Z",
+      "read_at": "2026-12-29T18:34:08.804Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         0,
@@ -634,35 +639,38 @@
     },
     "diamond-peak": {
       "url": "https://www.diamondpeak.com/the-mountain/mountain-report/",
-      "read_at": "2026-12-28T18:32:15.330Z",
+      "read_at": "2026-12-29T18:34:10.172Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
-      "new_24": 0
+      "new_24": 2,
+      "base": [
+        40
+      ]
     },
     "dodge-ridge": {
       "url": "https://dodgeridge.com/snow-report/",
-      "read_at": "2026-12-28T18:32:16.512Z",
+      "read_at": "2026-12-29T18:34:11.250Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "donner-ski-ranch": {
       "url": "https://www.donnerskiranch.com/liftstatus",
-      "read_at": "2026-12-28T18:32:17.838Z",
+      "read_at": "2026-12-29T18:34:12.540Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "granby-ranch": {
       "url": "https://granbyranch.com/mountain-info/",
-      "read_at": "2026-12-28T18:32:19.021Z",
+      "read_at": "2026-12-29T18:34:13.715Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         6,
@@ -674,59 +682,59 @@
     },
     "grand-targhee": {
       "url": "https://www.grandtarghee.com/mountain/reports-hours/mountain-report",
-      "read_at": "2026-12-28T18:32:20.109Z",
+      "read_at": "2026-12-29T18:34:14.873Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
-      "new_24": 2,
-      "new_48": 4,
+      "new_24": 0,
+      "new_48": 2,
       "base": [
         49
       ]
     },
     "great-divide": {
       "url": "https://www.skigd.com/weather-and-conditions",
-      "read_at": "2026-12-28T18:32:21.307Z",
+      "read_at": "2026-12-29T18:34:16.158Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "greek-peak": {
       "url": "https://www.greekpeak.net/ski-ride/current-conditions/",
-      "read_at": "2026-12-28T18:32:22.996Z",
+      "read_at": "2026-12-29T18:34:17.886Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "hidden-valley-pa": {
       "url": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:24.951Z",
+      "read_at": "2026-12-29T18:34:20.194Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
-        3,
+        2,
         8
       ],
       "evidence": {
-        "lifts": "3 / 8 Lifts Open",
-        "trails": "3 / 32 trails Open"
+        "lifts": "2 / 8 Lifts Open",
+        "trails": "4 / 32 trails Open"
       },
       "trails": [
-        3,
+        4,
         32
       ]
     },
     "jack-frost-big-boulder": {
       "url": "https://www.jfbb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:26.787Z",
+      "read_at": "2026-12-29T18:34:22.000Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         3,
@@ -743,10 +751,10 @@
     },
     "liberty": {
       "url": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:28.627Z",
+      "read_at": "2026-12-29T18:34:24.279Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         0,
@@ -764,18 +772,18 @@
     },
     "lutsen-mountains": {
       "url": "https://www.lutsen.com/mountain-info/mountain-report",
-      "read_at": "2026-12-28T18:32:29.816Z",
+      "read_at": "2026-12-29T18:34:25.445Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "mad-river-mountain": {
       "url": "https://www.skimadriver.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:32.001Z",
+      "read_at": "2026-12-29T18:34:27.540Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         0,
@@ -792,26 +800,26 @@
     },
     "massanutten": {
       "url": "https://www.massresort.com/snow-sports/conditions-webcams/",
-      "read_at": "2026-12-28T18:32:33.194Z",
+      "read_at": "2026-12-29T18:34:28.811Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "monarch": {
       "url": "https://skimonarch.com/conditions/cams/",
-      "read_at": "2026-12-28T18:32:34.843Z",
+      "read_at": "2026-12-29T18:34:30.400Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "mount-sunapee": {
       "url": "https://www.mountsunapee.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:36.810Z",
+      "read_at": "2026-12-29T18:34:32.284Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         3,
@@ -828,30 +836,22 @@
     },
     "mt-ashland": {
       "url": "https://www.mtashland.com/mountain-report/",
-      "read_at": "2026-12-28T18:32:38.103Z",
+      "read_at": "2026-12-29T18:34:33.533Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
-      "today_words": {
-        "state": "closed",
-        "quote": "Due to Current & Predicted High Wind Conditions, Mt. Ashland Will be Closed to all Guests Today"
-      },
+      "new_24": 21,
       "base": [
         30
-      ],
-      "snow_dropped": {
-        "new_24": 15,
-        "noaa_24h_in": 0,
-        "noaa_period_end": "2026-12-28T12:00:00+00:00"
-      }
+      ]
     },
     "mt-brighton": {
       "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:32:40.288Z",
+      "read_at": "2026-12-29T18:34:35.631Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "lifts": [
         3,
@@ -868,10 +868,10 @@
     },
     "powder-mountain": {
       "url": "https://powdermountain.com/conditions",
-      "read_at": "2026-12-28T18:32:41.987Z",
+      "read_at": "2026-12-29T18:34:37.352Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
       "new_24": 0,
       "base": [
@@ -880,53 +880,62 @@
     },
     "powderhorn": {
       "url": "https://www.powderhorn.com/conditions/",
-      "read_at": "2026-12-28T18:32:52.253Z",
+      "read_at": "2026-12-29T18:34:47.606Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "schweitzer": {
       "url": "https://www.schweitzer.com/mountain-info/mountain-report",
-      "read_at": "2026-12-28T18:32:53.560Z",
+      "read_at": "2026-12-29T18:34:48.883Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       }
     },
     "sierra-at-tahoe": {
       "url": "https://sierraattahoe.com/weather-snow-report/",
-      "read_at": "2026-12-28T18:32:53.860Z",
+      "read_at": "2026-12-29T18:34:50.843Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:32"
+        "date": "2026-12-29",
+        "time": "13:34"
       },
-      "kind": "error",
-      "error": "robots.txt unreachable (TypeError)"
+      "lifts": [
+        7,
+        14
+      ],
+      "evidence": {
+        "lifts": "Lifts Open 7 /14",
+        "trails": "Runs Open 43 /50"
+      },
+      "trails": [
+        43,
+        50
+      ]
     },
     "sipapu": {
       "url": "https://www.sipapu.ski/the-mountain/weather-conditions-webcams/",
-      "read_at": "2026-12-28T18:33:03.985Z",
+      "read_at": "2026-12-29T18:35:01.247Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
-      },
-      "new_24": 3
+        "date": "2026-12-29",
+        "time": "13:35"
+      }
     },
     "ski-santa-fe": {
       "url": "https://www.skisantafe.com/conditions/lift-trail-report",
-      "read_at": "2026-12-28T18:33:05.579Z",
+      "read_at": "2026-12-29T18:35:02.625Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       }
     },
     "snow-trails": {
       "url": "https://www.snowtrails.com/snow-report",
-      "read_at": "2026-12-28T18:33:07.233Z",
+      "read_at": "2026-12-29T18:35:04.369Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "base": [
         10,
@@ -935,67 +944,64 @@
     },
     "snowbasin": {
       "url": "https://www.snowbasin.com/the-mountain/mountain-report/",
-      "read_at": "2026-12-28T18:33:08.895Z",
+      "read_at": "2026-12-29T18:35:05.577Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "lifts": [
-        12,
+        11,
         13
       ],
       "evidence": {
-        "lifts": "12 / 13 Lifts Open",
-        "trails": "109 / 115 Trails Open"
+        "lifts": "11 / 13 Lifts Open",
+        "trails": "108 / 115 Trails Open"
       },
       "trails": [
-        109,
+        108,
         115
       ]
     },
     "solitude": {
       "url": "https://www.solitudemountain.com/mountain-and-village/conditions-and-maps",
-      "read_at": "2026-12-28T18:33:10.123Z",
+      "read_at": "2026-12-29T18:35:06.804Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       }
     },
     "spirit-mountain": {
       "url": "https://spiritmt.com/current-conditions/",
-      "read_at": "2026-12-28T18:33:11.358Z",
+      "read_at": "2026-12-29T18:35:08.040Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       }
     },
     "tamarack": {
       "url": "https://tamarackidaho.com/the-mountain/snow-report",
-      "read_at": "2026-12-28T18:33:12.476Z",
+      "read_at": "2026-12-29T18:35:09.184Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
-      "new_24_at": {
-        "summit": 7,
-        "mid": 9
-      },
+      "new_24": 0,
       "new_48": 16
     },
     "taos-ski-valley": {
       "url": "https://www.skitaos.com/",
-      "read_at": "2026-12-28T18:33:13.728Z",
+      "read_at": "2026-12-29T18:35:10.318Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       }
     },
     "terry-peak": {
       "url": "https://terrypeak.com/snow-report",
-      "read_at": "2026-12-28T18:33:15.105Z",
+      "read_at": "2026-12-29T18:35:11.608Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "lifts": [
         4,
@@ -1010,7 +1016,7 @@
         29
       ],
       "new_24": 0,
-      "new_48": 1,
+      "new_48": 0,
       "base": [
         12,
         24
@@ -1018,30 +1024,30 @@
     },
     "white-pass": {
       "url": "https://skiwhitepass.com/the-mountain/snow-report",
-      "read_at": "2026-12-28T18:33:16.616Z",
+      "read_at": "2026-12-29T18:35:13.081Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       }
     },
     "whitefish-mountain": {
       "url": "https://skiwhitefish.com/snowreport/",
-      "read_at": "2026-12-28T18:33:18.189Z",
+      "read_at": "2026-12-29T18:35:14.715Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "new_24": 0,
       "base": [
-        68
+        62
       ]
     },
     "wildcat": {
       "url": "https://www.skiwildcat.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:33:20.121Z",
+      "read_at": "2026-12-29T18:35:16.656Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "lifts": [
         2,
@@ -1049,82 +1055,90 @@
       ],
       "evidence": {
         "lifts": "2 / 5 Lifts Open",
-        "trails": "6 / 48 trails Open"
+        "trails": "11 / 48 trails Open"
       },
       "trails": [
-        6,
+        11,
         48
       ]
     },
     "wilmot": {
       "url": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
-      "read_at": "2026-12-28T18:33:21.871Z",
+      "read_at": "2026-12-29T18:35:18.996Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "lifts": [
-        2,
+        3,
         12
       ],
       "evidence": {
-        "lifts": "2 / 12 Lifts Open",
-        "trails": "5 / 26 trails Open"
+        "lifts": "3 / 12 Lifts Open",
+        "trails": "8 / 26 trails Open"
       },
       "trails": [
-        5,
+        8,
         26
       ]
     },
     "wintergreen": {
       "url": "https://www.wintergreenresort.com/mountain-report-cams/",
-      "read_at": "2026-12-28T18:33:32.095Z",
+      "read_at": "2026-12-29T18:35:29.369Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "trails": [
-        8,
+        12,
         28
       ],
       "evidence": {
-        "trails": "Runs open 8 of 28"
+        "trails": "Runs open 12 of 28"
       },
-      "new_24": 14,
       "new_48": 14,
-      "base": [
-        10,
-        18
-      ]
+      "snow_dropped": {
+        "new_24": 0,
+        "noaa_24h_in": 1.6,
+        "noaa_period_end": "2026-12-29T12:00:00+00:00"
+      }
     },
     "winterplace": {
       "url": "https://winterplace.com/mountain/snow-report",
-      "read_at": "2026-12-28T18:33:32.415Z",
+      "read_at": "2026-12-29T18:35:32.529Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
-      "kind": "robots",
-      "error": "robots.txt is an HTML page, not rules"
+      "trails": [
+        15,
+        28
+      ],
+      "evidence": {
+        "trails": "15 of 28 Open Trails"
+      },
+      "base": [
+        36
+      ]
     },
     "wisp": {
       "url": "https://www.wispresort.com/mountain-report-cams/",
-      "read_at": "2026-12-28T18:33:42.655Z",
+      "read_at": "2026-12-29T18:35:42.738Z",
       "read_et": {
-        "date": "2026-12-28",
-        "time": "13:33"
+        "date": "2026-12-29",
+        "time": "13:35"
       },
       "trails": [
-        4,
+        7,
         33
       ],
       "evidence": {
-        "trails": "Runs open 4 of 33"
+        "trails": "Runs open 7 of 33"
       },
-      "new_24": 6,
-      "new_48": 6,
+      "new_24": 1,
+      "new_48": 9,
       "base": [
-        12
+        13
       ]
     }
   }
