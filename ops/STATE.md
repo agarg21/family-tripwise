@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=22
-run: none
+run: {id: 2026-12-29T03:04:11Z, started_at: 2026-12-29T03:04:11Z}
 last_public_release: c5dc6100 12-29 01Z R3 D73 /findings/theme-park-passes-black-friday-prices.html (0 of 6 SeaWorld-family passes cheaper on Black Friday than in presale; LEGOLAND NY exception) + CSV + hub card 2 + links from /deals/ and the D72 page; before: 7211c9ca (D74 hub)
 active: none (S0 held, see Holds)
 
