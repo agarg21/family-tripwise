@@ -100,12 +100,12 @@ export function parseSnow(lines) {
   const today = { open: [], closed: [] };
   for (const l of lines ?? []) {
     if (l.startsWith("script ") || l.length > 120 || /\?\s*$/.test(l)) continue;
-    if (/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|gondola|tram|chair ?\d|lift|room|club|kids|beginner|upper|lower|opening day|bar|grill|caf[eé]|espresso|restaurant|nordic|snowshoe|night skiing|read (?:the|our|more)|click here|learn more)\b/i.test(l)) continue;
+    if (/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|gondola|tram|chair ?\d|lift|room|club|kids|beginner|upper|lower|opening day|parts? of|some|several|select|below|above|on the mountain|passholders?|members?|only|bar|grill|caf[eé]|espresso|restaurant|nordic|snowshoe|night skiing|read (?:the|our|more)|click here|learn more)\b/i.test(l)) continue;
     // Open: a sentence, not a stat label ("Lifts Open Today | 0", "Lifts open today: 0 of 7"; integrity P2 12-29): a verb
     // before "open today" or a clock time after it, and no count or table cell on the line.
     if (/\|/.test(l) || /open today\s*[:|]?\s*\d|\d+\s*(?:of|\/)\s*\d+/i.test(l)) continue;
     if (/\b(?:lifts|all (?:mountain )?terrain|the mountain|the slopes|the ski area|the resort)\b(?:[^.!?]{0,20}\b(?:is|are|will be)\s+open today\b|\s+open today\s+(?:at|from)\s+\d)/i.test(l) && !/\b(not|won'?t|closed|no lifts)\b/i.test(l)) today.open.push(l);
-    else if (/\b(?:will be |is |are )?closed (?:to all guests |to the public |for operations )?today\b/i.test(l) && /\b(?:all lifts|all terrain|the mountain|the resort|the ski area|to all guests)\b|\b(?:mt\.?|mount) [a-z]+ will be closed\b/i.test(l)) today.closed.push(l);
+    else if (/\bclosed (?:to all guests |to the public |for operations )?today\b/i.test(l) && /\b(?:the mountain|the resort|the ski area|all lifts|all terrain)\s+(?:is |are |will be )?closed\b|closed to all guests\b|\b(?:mt\.?|mount) [a-z]+ will be closed\b/i.test(l)) today.closed.push(l);  // the whole mountain is the subject (integrity P2 12-29)
   }
   const state = today.open.length && !today.closed.length ? "open" : today.closed.length && !today.open.length ? "closed" : null;
   if (state && !(out.site_status && out.site_status !== state) && !(got.site_status.length && got.site_status[0] !== state)) {

@@ -398,7 +398,7 @@ function liveStatus(r, today) {
   if (!lifts && !trails && live.today_words?.quote && /^(open|closed)$/.test(live.today_words.state)) {
     const o = live.today_words.state === "open";
     return { chip: o ? (age === 1 ? "Open yesterday" : "Open today") : (age === 1 ? "Closed yesterday" : "Closed today"), variant: o ? (age === 1 ? "only_for" : "neutral") : "skip", open: o, today: age === 0,
-      text: age === 1 ? `Yesterday (${when}), ${poss(r.name)} page said \u201c${e(live.today_words.quote)}\u201d${/[.!?]$/.test(live.today_words.quote) ? "" : "."}` : `${poss(r.name)} page said \u201c${e(live.today_words.quote)}\u201d (${when}).` };
+      text: age === 1 ? `Yesterday (${when}), ${poss(r.name)} page said \u201c${e(live.today_words.quote)}\u201d${/[.!?]$/.test(live.today_words.quote) ? "" : "."} Check today's on ${poss(r.name)} status page.` : `${poss(r.name)} page said \u201c${e(live.today_words.quote)}\u201d (${when}).` };
   }
   if (!lifts && !trails && live.site_status === "closed") return { chip: age === 1 ? "Closed yesterday" : "Closed", variant: "skip", open: false, today: age === 0, text: `${poss(r.name)} site said closed (${when}).` };
   if (!lifts && !trails) return null;
