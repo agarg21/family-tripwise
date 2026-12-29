@@ -69,3 +69,7 @@ Moved out of `ops/OWNER.md` on 2026-12-27 at the owner's request ("lets archive,
 - O52 Open (owner): #9 go/no-go, #18 questions.
 - O55: OWNER limit 8 KB? Rec: yes.
 - O56: release unpriced deal fixes at persona<4 (Club Med, to Jan 5)? Rec: yes.
+
+## Moved 2026-12-29 (finished; still binding)
+
+- D61 (11-29): Approved: NWS snow forecast on resort pages from the snowcam feed.
