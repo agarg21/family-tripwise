@@ -216,7 +216,7 @@ test("page script: committed copy matches the generator, requests only the feed,
     const config = unescape(page.match(/data-cam-read="([^"]+)"/)[1]);
     const card = { outerHTML: "unchanged" }; const table = { innerHTML: "unchanged" };
     const T = at.getTime();
-    vm.runInNewContext(clientScript(), { document: { querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
+    vm.runInNewContext(clientScript(), { document: { querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : id === "ski-days" ? {} : table) },
       Date: class extends Date { constructor(...a) { super(...(a.length ? a : [T])); } static now() { return T; } }, JSON, Set, Map, Number, String, Object });
     return { card: card.outerHTML, table: table.innerHTML };
   };
@@ -239,7 +239,7 @@ test("page script: fetches the feed once on open (no cookies, no referrer), draw
     const card = { outerHTML: "unchanged" }; const table = { innerHTML: "unchanged" };
     const calls = [];
     const fetch = async (url, opts) => { calls.push([url, opts]); return respond(url); };
-    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
+    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : id === "ski-days" ? {} : table) },
       fetch, Date: class extends Date { constructor(...a) { super(...(a.length ? a : [T])); } static now() { return T; } }, JSON, Set, Map, Number, String, Object, Error });
     await new Promise((res) => setImmediate(res));
     await new Promise((res) => setImmediate(res));
@@ -275,7 +275,7 @@ test("page script: fetches the feed once on open (no cookies, no referrer), draw
     const config = unescape(built.match(/data-cam-read="([^"]+)"/)[1]);
     const card = { outerHTML: "unchanged" }; const table = { innerHTML: "unchanged" };
     let t = T; const timers = [];
-    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
+    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : id === "ski-days" ? {} : table) },
       fetch: async () => { throw new Error("offline"); }, setInterval: (fn, ms) => timers.push([fn, ms]),
       Date: class extends Date { constructor(...a) { super(...(a.length ? a : [t])); } static now() { return t; } }, JSON, Set, Map, Number, String, Object, Error });
     await new Promise((res) => setImmediate(res));
@@ -924,7 +924,7 @@ test("D57: a count read after the lifts close is ignored", () => {
   assert.doesNotMatch(visible(resortPage("vail", resortData(), "2026-11-27", null, now, night)), /of 34 lifts/);
 });
 
-test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a forecast, never in static HTML", async () => {
+test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a forecast, in the built page only while fresh (S2)", async () => {
   const vm = await import("node:vm");
   const { forecastHtml } = await import("./page-generation/resort-conditions-page.mjs");
   const fc = (over = {}) => ({ snow_next24_in: 2.2, snow_next72_in: 5.0, precip_chance_next24_pct: 96, fetched_at: "2026-12-19T13:18:00Z",
@@ -960,20 +960,22 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
   assert.equal(forecastHtml(fc({ snow_next24_in: "2" }), r, now), "");
   assert.equal(forecastHtml(fc({ snow_next24_in: 6, snow_next72_in: 5 }), r, now), "", "3-day total below the 24-hour one: malformed");
   assert.equal(forecastHtml(null, r, now), "");
-  // Shown in the card with or without a cam read; the static page never shows it.
+  // Shown in the card with or without a cam read; S2 (D84, 12-29): the built page shows it too, with its NWS read time,
+  // only while it is 12 hours old or less at build time.
   const withRead = feed({ forecast: fc() });
   assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /New snow coming\?[\s\S]*NWS/);
   const unpublished = feed({ publish: false, forecast: fc() });
   const dark = visible(drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
   assert.match(dark, /New snow coming\?[\s\S]*No cam read from us yet/);
-  for (const f of [withRead, unpublished]) assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /Snow forecast ·|next 24 hours/);
+  for (const f of [withRead, unpublished]) assert.match(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /New snow coming\?[\s\S]*next 24 hours[\s\S]*NWS\s+8:18am ET/);
+  for (const f of [feed({ forecast: fc({ fetched_at: "2026-12-19T03:30:00Z" }) }), feed({ publish: false, forecast: fc({ fetched_at: "2026-12-19T03:30:00Z" }) })]) assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /next 24 hours|NWS \d/, "over 12 hours old at build: not in the page text");
   // Page script: a stored forecast draws on an unpublished page, and is dropped once 12 hours old.
   const unescape = (v) => v.replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
   const run = (page, at) => {
     const config = unescape(page.match(/data-cam-read="([^"]+)"/)[1]);
     const card = { outerHTML: "unchanged" }; const table = { innerHTML: "unchanged" };
     const T = at.getTime();
-    vm.runInNewContext(clientScript(), { document: { querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
+    vm.runInNewContext(clientScript(), { document: { querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : id === "ski-days" ? {} : table) },
       Date: class extends Date { constructor(...a) { super(...(a.length ? a : [T])); } static now() { return T; } }, JSON, Set, Map, Number, String, Object });
     return card.outerHTML;
   };
@@ -1177,7 +1179,22 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   assert.match(spots, /own report: 7 in\. summit, 9 in\. mid-mountain past 24 h · 16 in\. past 48 h · snow depth 43 in\. mid-mountain/);
   assert.doesNotMatch(spots, /20 in\./);
   assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /About 20 in\.[\s\S]*own report: snow depth 30 in\./, "spots of 0 give way to NOAA");
-  assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)), /Already fallen:/, "never in the static HTML");
+  // S2 (D84, 12-29): the built page carries the same line while it is current at build time.
+  assert.match(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)).replace(/\s+/g, " "), /About 20 in\. fell in the last 24 hours/);
+  {
+    // An observed-only page (no cam read, no forecast) is still redrawn, so the build's NOAA line ages out with the fetch failing.
+    const vm = await import("node:vm");
+    const page = resortPage("okemo", resortData(), "2026-12-19", feed({ publish: false, observed_snow: obs() }), at);
+    assert.match(page, /&quot;observed&quot;/, "the page config carries the NOAA line");
+    const config = page.match(/data-cam-read="([^"]+)"/)[1].replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
+    const box = { outerHTML: "unchanged" };
+    const T = at.getTime() + 20 * 3600e3;
+    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? box : {}) },
+      fetch: () => Promise.reject(new Error("offline")), setInterval: () => 0, setTimeout: () => 0, clearTimeout: () => {},
+      Date: class extends Date { constructor(...a) { super(...(a.length ? a : [T])); } static now() { return T; } }, JSON, Set, Map, Number, String, Object, Math, Array, Error });
+    assert.notEqual(box.outerHTML, "unchanged", "observed-only page is redrawn");
+    assert.doesNotMatch(visible(box.outerHTML), /Already fallen|NOAA\s+estimate/, "20 hours later the NOAA line is gone");
+  }
   // R10 (12-29): 3 in. or more in NOAA's shown line heads the snow tile, the forecast second; a cam "Light" it contradicts is left out.
   const camFeed = (o, fresh = "light") => feed({ publish: true, status: "Looks good", read_at: "2026-12-19T18:30:00Z", cams_used: 2, cams_total: 2, fields: { snow_cover: { value: "good", conf: 0.99 }, fresh_snow: { value: fresh, conf: 0.99 } }, forecast, observed_snow: o });
   const big = (o, live = {}, fresh) => visible(drawnRead("okemo", resortData(), "2026-12-19", camFeed(o, fresh), at, status(live)).card).replace(/\s+/g, " ");
@@ -1258,7 +1275,7 @@ test("SC4 page script: an open page goes from a live read to the night's last lo
   const open = async (respond) => {
     const card = { outerHTML: "unchanged" }, table = { innerHTML: "unchanged" }, timers = [];
     let t = now.getTime();
-    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : table) },
+    vm.runInNewContext(clientScript(), { document: { hidden: false, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : id === "ski-days" ? {} : table) },
       fetch: async () => respond(), setInterval: (fn, ms) => timers.push([fn, ms]),
       Date: class extends Date { constructor(...a) { super(...(a.length ? a : [t])); } static now() { return t; } }, JSON, Set, Map, Number, String, Object, Error });
     const settle = async () => { for (let i = 0; i < 4; i++) await new Promise((res) => setImmediate(res)); };
@@ -1322,10 +1339,15 @@ test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecast
   assert.match(txt(forecastHtml(fc(), r, at)), /Rain likely Thu, Dec 24\. Can feel like \u221239\u00b0F Tue, Dec 22\. See each day\u2019s weather ?\./);
   assert.match(forecastHtml(fc(), r, at), /href="#ski-days"/);
   assert.doesNotMatch(forecastHtml(fc({ days: [] }), r, at), /#ski-days/);
-  // The built page holds the fields only; the script draws the section and does not rewrite it while nothing changed.
+  // S2 (D84, 12-29): the built page holds the section as of the build; the script redraws it once on open, then does not
+  // rewrite it while nothing changed. A forecast over 12 hours old at build leaves the box empty.
   const f = feed({ publish: false, forecast: fc() });
   const html = resortPage("okemo", resortData(), "2026-12-21", f, at);
-  assert.match(html, /<div id="ski-days"><\/div>/);
+  assert.ok(html.includes(`<div id="ski-days">${drawnRead("okemo", resortData(), "2026-12-21", f, at).days}</div>`));
+  assert.match(drawnRead("okemo", resortData(), "2026-12-21", f, at).days, /ski-days-title/);
+  assert.match(resortPage("okemo", resortData(), "2026-12-21", f, new Date("2026-12-22T01:30:00Z")), /<div id="ski-days"><\/div>/);
+  // Malformed totals with valid days: no forecast in the page config, so none in the built table either (integrity P2 12-29).
+  assert.match(resortPage("okemo", resortData(), "2026-12-21", feed({ publish: false, forecast: fc({ snow_next24_in: 6, snow_next72_in: 5 }) }), at), /<div id="ski-days"><\/div>/);
   assert.doesNotMatch(html, /days_basis|wind_max_mph/);
   const config = html.match(/data-cam-read="([^"]+)"/)[1].replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
   let writes = 0, body = "", tick = null;

@@ -248,8 +248,9 @@ export function camRead(feedResort, now = new Date()) {
 }
 
 // NWS snow forecast from the feed's `forecast` block (owner D61, 11-29; spec docs/plan/resort-conditions-pages.md):
-// a forecast, never measured snow or a resort report. Drawn only by the page script and only while the block is
-// 12 hours old or less by the visitor's clock, so static HTML never shows an old forecast as current.
+// a forecast, never measured snow or a resort report. S2 (D84, 12-29): the build writes it into the page text when it is
+// 12 hours old or less at build time, always with its read time; the page script then redraws it and hides it once it is
+// 12 hours old by the visitor's clock.
 const FORECAST_HIDE_MIN = 720;
 export function forecastHtml(f, r, now = new Date()) {
   if (!f || typeof f !== "object") return "";
@@ -991,8 +992,8 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
           ${quickLinks(recLinks, r.cam_page, r.status_page)}
         </div>
       </section>
-      ${readCard(r, shown, today)}
-      <div id="ski-days"></div>
+      ${readCard(r, shown, today, forecastHtml(entry?.forecast, r, now), observedLine(entry?.observed_snow, r, now))}
+      <div id="ski-days">${forecastHtml(entry?.forecast, r, now) ? skiDaysHtml(entry?.forecast, r, now) : ""}</div>
 ${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
         ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small></p>${alert.note ? `
@@ -1036,7 +1037,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
         <div id="cam-table">${camTable(r, shown, today)}</div>
       </section>
       <section class="container trust-panel" aria-label="How we read the cams">
-        <p><strong>How we check:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. When the cams are dark or unclear, we show the day's last clear look, marked not live, for up to 20 hours. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. A forecast, when shown, is the National Weather Service's for the resort's map point, hidden once it is 12 hours old. Snow already fallen, when shown as a NOAA estimate, comes from its National Gridded Snowfall Analysis. Kids, ticket and travel facts are copied from ${poss(r.name)} own pages, each linked with the day we read it.</p>
+        <p><strong>How we check:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. When the cams are dark or unclear, we show the day's last clear look, marked not live, for up to 20 hours. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. A forecast, when shown, is the National Weather Service's for the resort's map point, with the time it was read; with JavaScript on, it is hidden once it is 12 hours old. Snow already fallen, when shown as a NOAA estimate, comes from its National Gridded Snowfall Analysis. Kids, ticket and travel facts are copied from ${poss(r.name)} own pages, each linked with the day we read it.</p>
         <p class="holiday-source">${usedKeys.length ? `Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. ` : "Each fact above links the resort page it came from. "}We haven't skied ${e(r.name)}.</p>
       </section>
     </main>`;
@@ -1131,9 +1132,11 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   let entry = r.entry ?? null;
   let forecast = r.forecast ?? null;
   let observed = r.observed ?? null;
-  let drawnDays = "";
+  // null, so the first draw always replaces the build-time days table (it may be stale by now).
+  let drawnDays = null;
   const draw = () => {
-    if (!entry && !forecast) return;
+    // S2: the build also writes the NOAA line, so an observed-only page must redraw too (integrity P2 12-29).
+    if (!entry && !forecast && !observed) return;
     const now = new Date();
     // With no stored read, redraw the same "none" card the build wrote (now with the forecast).
     const read = entry ? camRead(entry, now) : { ...camRead(null, now), ...(r.had ? { had: true, reason: "The last one is more than 6 hours old." } : {}) };

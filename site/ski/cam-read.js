@@ -474,9 +474,11 @@ ${rows}
   let entry = r.entry ?? null;
   let forecast = r.forecast ?? null;
   let observed = r.observed ?? null;
-  let drawnDays = "";
+  // null, so the first draw always replaces the build-time days table (it may be stale by now).
+  let drawnDays = null;
   const draw = () => {
-    if (!entry && !forecast) return;
+    // S2: the build also writes the NOAA line, so an observed-only page must redraw too (integrity P2 12-29).
+    if (!entry && !forecast && !observed) return;
     const now = new Date();
     // With no stored read, redraw the same "none" card the build wrote (now with the forecast).
     const read = entry ? camRead(entry, now) : { ...camRead(null, now), ...(r.had ? { had: true, reason: "The last one is more than 6 hours old." } : {}) };
