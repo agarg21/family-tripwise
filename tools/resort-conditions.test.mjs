@@ -1140,21 +1140,22 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   const status = (live) => ({ resorts: { okemo: { read_et: { date: "2026-12-19", time: "13:41" }, read_at: "2026-12-19T18:41:00Z", ...live } } });
   const card = (live, today = "2026-12-19") => visible(drawnRead("okemo", resortData(), today, f, at, status(live)).card).replace(/\s+/g, " ");
   assert.match(card({}), /Already fallen:\s+about 20 in\./);
-  assert.match(card({ base: [30] }), /Already fallen:\s+about 20 in\.[^:]*[\s\S]*own report: base 30 in\./);
+  assert.match(card({ base: [30] }), /Already fallen:\s+about 20 in\.[^:]*[\s\S]*own report: snow depth 30 in\./);
   const own = card({ new_24: 18, base: [30] });
-  assert.match(own, /own report: 18 in\. past 24 h · base 30 in\./);
+  assert.match(own, /own report: 18 in\. past 24 h · snow depth 30 in\./);
   assert.doesNotMatch(own, /about 20 in\./);
   const zero = card({ new_24: 0, base: [30] });
-  assert.match(zero, /about 20 in\.[\s\S]*own report: base 30 in\./);
+  assert.match(zero, /about 20 in\.[\s\S]*own report: snow depth 30 in\./);
   assert.doesNotMatch(zero, /0 in\. past 24 h/, "a resort's 0 never hides NOAA's line");
   const yesterday = card({ new_24: 1, base: [30] }, "2026-12-20");
   assert.match(yesterday, /about 20 in\./);
   assert.doesNotMatch(yesterday, /1 in\. past 24 h/);
+  assert.match(yesterday, /own report: snow depth 30 in\. \(read yesterday 1:41pm ET\)/, "a day-old read says so");
   // S1b (R6): a resort that lists summit and mid-mountain numbers is shown per spot, and its new snow hides NOAA's line.
   const spots = card({ new_24_at: { summit: 7, mid: 9 }, new_48: 16, base_at: { mid: 43 } });
-  assert.match(spots, /own report: 7 in\. summit, 9 in\. mid-mountain past 24 h · 16 in\. past 48 h · base 43 in\. mid-mountain/);
+  assert.match(spots, /own report: 7 in\. summit, 9 in\. mid-mountain past 24 h · 16 in\. past 48 h · snow depth 43 in\. mid-mountain/);
   assert.doesNotMatch(spots, /about 20 in\./);
-  assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /about 20 in\.[\s\S]*own report: base 30 in\./, "spots of 0 give way to NOAA");
+  assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /about 20 in\.[\s\S]*own report: snow depth 30 in\./, "spots of 0 give way to NOAA");
   assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)), /Already fallen:/, "never in the static HTML");
 });
 

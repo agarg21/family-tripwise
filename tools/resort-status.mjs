@@ -109,10 +109,13 @@ export function parseSnow(lines) {
     const vals = Object.values(bySpot);
     if (vals.some((v) => v.includes(null) || new Set(v).size !== 1)) continue;
     const one = Object.fromEntries(Object.entries(bySpot).map(([sp, v]) => [sp, v[0]]));
+    const listed = Object.keys(one).length;
     if (k === "base") { for (const sp of Object.keys(one)) if (!(one[sp] > 0)) delete one[sp]; if (!Object.keys(one).length) continue; }
-    else if (Object.values(one).some((x) => x > seasonMax || x > 24)) continue;
+    else if (Object.values(one).some((x) => x > seasonMax || (k === "new_24" && x > 24))) continue;
+    // One plain number only when two or more spots were listed and every one agrees; a lone spot (or one left after a
+    // 0 base is dropped) keeps its name (integrity P2 12-29: "Mid Base Depth | 43"" is not the resort's base).
     const uniq = [...new Set(Object.values(one))];
-    if (uniq.length === 1) out[k] = k === "base" ? [uniq[0]] : uniq[0];
+    if (listed >= 2 && Object.keys(one).length === listed && uniq.length === 1) out[k] = k === "base" ? [uniq[0]] : uniq[0];
     else out[`${k}_at`] = one;
   }
   for (const [k, v] of Object.entries(got)) {

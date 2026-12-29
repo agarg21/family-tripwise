@@ -419,18 +419,24 @@ function siteSnow(r, today, observed = "") {
   if (!read?.read_et || ageDays(read.read_et.date, today) > 1 || ageDays(read.read_et.date, today) < 0) return "";
   // Beside NOAA's line only the resort's base depth stays, unless the resort gave new snow of its own today.
   const live = observed ? { ...read, new_24: undefined, new_48: undefined, new_24_at: undefined, new_48_at: undefined } : read;
-  const inch = (x) => `${x} in.`;
+  // No break between a number and its unit (design P3 12-29, "12–24 / in." at 390 px).
+  const inch = (x) => `${x}\u00a0in.`;
   // A resort that lists several spots (S1b R6, Tamarack "24 HRS Summit | 7"", "24 HRS Mid | 9"") is shown per spot:
   // "7 in. summit, 9 in. mid-mountain past 24 h".
   const SPOT = { summit: "summit", mid: "mid-mountain" };
   const atSpots = (o) => Object.entries(o).map(([sp, x]) => `${inch(x)} ${SPOT[sp] ?? sp}`).join(", ");
   const amount = (k) => (typeof live[k] === "number" ? inch(live[k]) : live[`${k}_at`] && typeof live[`${k}_at`] === "object" ? atSpots(live[`${k}_at`]) : "");
-  const baseText = Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : live.base_at && typeof live.base_at === "object" ? `base ${atSpots(live.base_at)}` : "";
+  // "snow depth", not ski-speak "base", inside a tile about new snow (persona P2 12-29: "base 12 in." under "about 12 in."
+  // fallen read as new snow).
+  const baseText = Array.isArray(live.base) ? `snow depth ${inch(live.base.join("–"))}` : live.base_at && typeof live.base_at === "object" ? `snow depth ${atSpots(live.base_at)}` : "";
   // One compact line, plainly past amounts with our read time (design + integrity reviews 11-30):
   // "0 in. past 24 h · 2 in. past 48 h · base 12–36 in. (read 1:41pm ET Nov 30)".
   const parts = [amount("new_24") ? `${amount("new_24")} past 24 h` : "", amount("new_48") ? `${amount("new_48")} past 48 h` : "", baseText].filter(Boolean);
   if (!parts.length) return "";
-  return `${parts.join(" · ")} (read ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)})`;
+  // A day-old read says so, like the open tile (persona P3 12-29).
+  // (The tile keeps ≤30 words: "yesterday" replaces the date.)
+  const day = ageDays(live.read_et.date, today) === 1 ? "yesterday" : short(live.read_et.date);
+  return `${parts.join(" · ")} (read ${day === "yesterday" ? `yesterday ${localTime(live.read_at, r)} ${zoneLabel(r)}` : `${localTime(live.read_at, r)} ${zoneLabel(r)} ${day}`})`;
 }
 
 function resortStatus(r, today) {

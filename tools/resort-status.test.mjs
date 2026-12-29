@@ -101,6 +101,9 @@ test("D63 parseSnow: labelled new snow, base and the site's own closed word; con
     { new_24_at: { summit: 7, mid: 9 }, new_48: 16 });
   assert.deepEqual(parseSnow(['Summit Base Depth | 50"', 'Mid Base Depth | 43"']), { base_at: { summit: 50, mid: 43 } });
   assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '24 HRS Summit | 5"']), {}, "one spot with two values: dropped");
+  assert.deepEqual(parseSnow(['Summit Base Depth | 0"', 'Mid Base Depth | 43"']), { base_at: { mid: 43 } }, "the spot left after a 0 keeps its name");
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"']), { new_24_at: { summit: 7 } }, "a lone spot keeps its name");
+  assert.deepEqual(parseSnow(['48 HRS Summit | 30"', '48 HRS Mid | 28"']), { new_48_at: { summit: 30, mid: 28 } }, "48 h spots have no 24-inch cap, like plain values");
   assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '24 Hour | 6"']), { new_24: 6 }, "a plain value wins; spots are not mixed in");
   assert.deepEqual(parseSnow(["script status: closed"]), {}, "the page's own text must say closed too");
   assert.deepEqual(parseSnow(["script status: closed", "Uphill travel is closed"]), {}, "a lift or trail line is not the site");
