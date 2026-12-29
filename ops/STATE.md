@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-28 transactions=22
-run: {id: 2026-12-29T02:04:31Z, started_at: 2026-12-29T02:04:31Z}
+run: none
 last_public_release: c5dc6100 12-29 01Z R3 D73 /findings/theme-park-passes-black-friday-prices.html (0 of 6 SeaWorld-family passes cheaper on Black Friday than in presale; LEGOLAND NY exception) + CSV + hub card 2 + links from /deals/ and the D72 page; before: 7211c9ca (D74 hub)
 active: none (S0 held, see Holds)
 
@@ -38,5 +38,5 @@ active: none (S0 held, see Holds)
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 02Z run (Dec 28 ET): S0 ski lift-count fix built and tested (q/S0 79d715aa), integrity + persona pass, design 3.86 on the unchanged ski template (no photo): HELD, owner asked. Same design gap will block S1-S3 releases until a ski photo/cam still exists. S1 not started (L, can't finish in window). NEXT: S0 on owner yes; Dec 29 HOLDS + G05 after 06:00 ET.
 - 12-29 01Z run (Dec 28 ET): R3 D73 pass-price finding live c5dc6100 (31 dated reads from deal-check notes, tools/page-generation/black-friday-pass-prices.json; SERP check docs/research/bf-pass-prices-serp-2026-12-29.md). Integrity PASS_WITH_P3, persona 4.17, design 4.00 (cycle 2). HOLDS trimmed to 86%. Pitch: Rhea drafts (plan), owner sends. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET.
-- 12-29 00Z run (Dec 28 ET): R3 kids-sail-free second line decided: none readable (Royal Caribbean error page, NCL party prices only in robots-disallowed /vacation-builder/); Carnival-only sample, ask A9 (reviews/responses/2026-12-28). No public change. BF passes page (D73) not started: can't finish with 3 reviews in the window. NEXT: Dec 29 HOLDS + G05 sweep after 06:00 ET; trim HOLDS (<10% headroom); D73 page at the start of a run.
