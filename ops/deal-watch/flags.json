@@ -1,4 +1,24 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "club-med-deals",
+      "operator": "Club Med",
+      "url": "https://www.clubmed.us/o/best-all-inclusive-vacation-deals",
+      "check_id": "club-med-all-inclusive-kids-under-4",
+      "kind": "changed",
+      "detected_at": "2026-12-29T21:18:52.805Z",
+      "previous_headline": "Offer Ends Soon: Up to 40% OFF*",
+      "headline": "Offer Ends Soon: Up to 40% OFF*",
+      "added": [
+        "Ends in: 7 days, 8 hours, 57 minutes and 22 seconds"
+      ],
+      "removed": [
+        "Ends in: 7 days, 12 hours, 25 minutes and 29 seconds",
+        "Ends in: 7 days, 12 hours, 25 minutes and 28 seconds"
+      ],
+      "added_count": 1,
+      "removed_count": 2
+    }
+  ]
 }
