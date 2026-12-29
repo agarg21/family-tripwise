@@ -825,6 +825,9 @@
         "date": "2026-12-28",
         "time": "13:32"
       },
+      "base": [
+        30
+      ],
       "snow_dropped": {
         "new_24": 15,
         "noaa_24h_in": 0,
@@ -960,7 +963,12 @@
       "read_et": {
         "date": "2026-12-28",
         "time": "13:33"
-      }
+      },
+      "new_24_at": {
+        "summit": 7,
+        "mid": 9
+      },
+      "new_48": 16
     },
     "taos-ski-valley": {
       "url": "https://www.skitaos.com/",
@@ -989,6 +997,8 @@
         7,
         29
       ],
+      "new_24": 0,
+      "new_48": 1,
       "base": [
         12,
         24
@@ -1009,7 +1019,10 @@
         "date": "2026-12-28",
         "time": "13:33"
       },
-      "new_24": 0
+      "new_24": 0,
+      "base": [
+        68
+      ]
     },
     "wildcat": {
       "url": "https://www.skiwildcat.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -1064,7 +1077,13 @@
       ],
       "evidence": {
         "trails": "Runs open 8 of 28"
-      }
+      },
+      "new_24": 14,
+      "new_48": 14,
+      "base": [
+        10,
+        18
+      ]
     },
     "winterplace": {
       "url": "https://winterplace.com/mountain/snow-report",
@@ -1089,7 +1108,12 @@
       ],
       "evidence": {
         "trails": "Runs open 4 of 33"
-      }
+      },
+      "new_24": 6,
+      "new_48": 6,
+      "base": [
+        12
+      ]
     }
   }
 }

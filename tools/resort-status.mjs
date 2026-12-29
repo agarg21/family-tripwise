@@ -44,7 +44,16 @@ export function parseSnow(lines) {
   // dropped rather than guessed (integrity: Diamond Peak lists "24HR | 30"" and "New Snow 24H Total | 0").
   const got = { new_24: [], new_48: [], base: [], site_status: [] };
   const UNIT = String.raw`\s*(?:"|”|in\b|inches)`;
-  const H = (n) => String.raw`(?:${n} ?h(?:ours?|rs?)?|last ${n} hours|past ${n} hours|${n}-hour|new snow ${n} ?h(?:ours?|rs?)?(?: total)?)(?: snow(?:fall)?| total)?`;
+  // S1b (R6, 12-29): "Last 24 hrs." (Wisp, Wintergreen), "Last 48hr" and "New Snow (24H)" (Terry Peak) too.
+  const H = (n) => String.raw`(?:${n} ?h(?:ours?|rs?)?\.?|(?:last|past) ${n} ?h(?:ours?|rs?)?\.?|${n}-hour|new snow \(?${n} ?h(?:ours?|rs?)?\)?(?: total)?)(?: snow(?:fall)?| total)?`;
+  // Base labels: "Base", "Base Depth", "Base Area Depth", and (S1b) "Current Base" (Wisp, Wintergreen), "Snow Base" (Mt.
+  // Ashland, Winterplace "Snow Base:"), "Settled Base" (Whitefish).
+  const B = String.raw`(?:(?:current|snow|settled) )?base(?: depth)?:?|base area depth`;
+  // A value for one named spot ("24 HRS Summit | 7"", "Mid Base Depth | 43", Tamarack) is kept per spot, never merged
+  // into the resort's one number (owner session R6: name the spot when a resort lists several).
+  const SPOT = String.raw`(summit|mid(?:[- ]mountain)?)`;
+  const spotOf = (x) => (/^summit$/i.test(x) ? "summit" : "mid");
+  const spots = { new_24: {}, new_48: {}, base: {} };
   // Every labelled number counts toward the conflict check, with or without a unit (integrity 11-30, Diamond
   // Peak "Base | 12"" and "Base Depth | 6"); only a value with an inch unit can be shown.
   const seen = { new_24: [], new_48: [], base: [] };
@@ -52,13 +61,18 @@ export function parseSnow(lines) {
     let m;
     if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)\b`, "i")))) seen.new_24.push(String(Number(m[1])));
     else if ((m = l.match(new RegExp(String.raw`^${H(48)}\s*\|\s*(\d+(?:\.\d+)?)\b`, "i")))) seen.new_48.push(String(Number(m[1])));
-    else if ((m = l.match(/^(?:base(?: depth)?|base area depth)\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?/i))) seen.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    else if ((m = l.match(new RegExp(String.raw`^(?:${B})\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?`, "i")))) seen.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    // Spot values: every labelled number counts toward that spot's conflict check; only one with an inch unit is kept.
+    else if ((m = l.match(new RegExp(String.raw`^(?:${H(24)}\s+${SPOT}|${H(48)}\s+${SPOT}|${SPOT} (?:${B}))\s*\|\s*(\d+(?:\.\d+)?)(${UNIT})?\s*$`, "i")))) {
+      const k = m[1] ? "new_24" : m[2] ? "new_48" : "base", spot = spotOf(m[1] || m[2] || m[3]);
+      (spots[k][spot] ??= []).push(m[5] ? Number(m[4]) : null);
+    }
   }
   for (const l of lines ?? []) {
     let m;
     if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_24.push(Number(m[1]));
     else if ((m = l.match(new RegExp(String.raw`^${H(48)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_48.push(Number(m[1]));
-    else if ((m = l.match(new RegExp(String.raw`^(?:base(?: depth)?|base area depth)\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?${UNIT}`, "i")))) got.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    else if ((m = l.match(new RegExp(String.raw`^(?:${B})\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?${UNIT}`, "i")))) got.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
     else if ((m = l.match(/^script (?:total24hr|newSnow24Hours?|snow24h(?:ours)?): (\d+(?:\.\d+)?)$/i))) got.new_24.push(Number(m[1]));
     else if ((m = l.match(/^script (?:total48hr|newSnow48Hours?|snow48h(?:ours)?): (\d+(?:\.\d+)?)$/i))) got.new_48.push(Number(m[1]));
     else if ((m = l.match(/^script (?:baseDepth|base): (\d+(?:\.\d+)?)$/i))) got.base.push(m[1]);
@@ -86,6 +100,21 @@ export function parseSnow(lines) {
   const season = (lines ?? []).map((l) => l.match(new RegExp(String.raw`^season total\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i"))).filter(Boolean).map((m) => Number(m[1]));
   // A season total of 0 is a page nobody updates (Wintergreen), so it is not compared.
   if (season.some((x) => x > 0)) for (const k of ["new_24", "new_48"]) if (got[k].some((x) => x > Math.max(...season))) got[k] = [];
+  // Spot values with no plain value for the same field: one number when every spot agrees, else each spot named
+  // ("new_24_at": {summit: 7, mid: 9}). A spot whose values disagree or lack an inch unit drops the whole field; the
+  // same plausibility rules as the plain numbers apply.
+  const seasonMax = season.some((x) => x > 0) ? Math.max(...season) : Infinity;
+  for (const [k, bySpot] of Object.entries(spots)) {
+    if (!Object.keys(bySpot).length || got[k].length || seen[k].length) continue;
+    const vals = Object.values(bySpot);
+    if (vals.some((v) => v.includes(null) || new Set(v).size !== 1)) continue;
+    const one = Object.fromEntries(Object.entries(bySpot).map(([sp, v]) => [sp, v[0]]));
+    if (k === "base") { for (const sp of Object.keys(one)) if (!(one[sp] > 0)) delete one[sp]; if (!Object.keys(one).length) continue; }
+    else if (Object.values(one).some((x) => x > seasonMax || x > 24)) continue;
+    const uniq = [...new Set(Object.values(one))];
+    if (uniq.length === 1) out[k] = k === "base" ? [uniq[0]] : uniq[0];
+    else out[`${k}_at`] = one;
+  }
   for (const [k, v] of Object.entries(got)) {
     const uniq = [...new Set(v.map(String))];
     if (uniq.length !== 1) continue;
@@ -105,6 +134,8 @@ export function crossCheckSnow(entry, observed) {
   if (typeof inches !== "number" || !Number.isFinite(inches) || !(gap >= 0 && gap <= 12)) return entry;
   const bad = { new_24: (x) => (x === 0 && inches >= 1) || (x >= 6 && inches < 0.5), new_48: (x) => x === 0 && inches >= 1 };
   const dropped = Object.fromEntries(Object.entries(bad).filter(([k, test]) => typeof entry[k] === "number" && test(entry[k])).map(([k]) => [k, entry[k]]));
+  // Per-spot values (S1b): one implausible spot drops that field's spots together.
+  for (const [k, test] of Object.entries(bad)) if (entry[`${k}_at`] && Object.values(entry[`${k}_at`]).some(test)) dropped[`${k}_at`] = entry[`${k}_at`];
   if (!Object.keys(dropped).length) return entry;
   for (const k of Object.keys(dropped)) delete entry[k];
   entry.snow_dropped = { ...dropped, noaa_24h_in: inches, noaa_period_end: observed.period_end };
@@ -248,10 +279,10 @@ async function main() {
       const r = status.resorts?.[slug];
       if (!r || r.read_et?.date !== k.read_et?.date) continue;
       const before = r.snow_dropped;
-      for (const f of ["new_24", "new_48", "base", "site_status", "snow_dropped", "season_not_open"]) delete r[f];
+      for (const f of ["new_24", "new_48", "base", "new_24_at", "new_48_at", "base_at", "site_status", "snow_dropped", "season_not_open"]) delete r[f];
       crossCheckSnow(Object.assign(r, parseSnow(k.lines)), observed(slug));
       // A drop made at read time stands when the feed no longer has that morning's period.
-      if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; r.snow_dropped = before; }
+      if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; for (const f of ["new_24_at", "new_48_at"]) if (before[f]) delete r[f]; r.snow_dropped = before; }
       n++;
     }
     fs.writeFileSync(OUT, `${JSON.stringify(status, null, 2)}\n`);

@@ -418,11 +418,17 @@ function siteSnow(r, today, observed = "") {
   const read = r.live;
   if (!read?.read_et || ageDays(read.read_et.date, today) > 1 || ageDays(read.read_et.date, today) < 0) return "";
   // Beside NOAA's line only the resort's base depth stays, unless the resort gave new snow of its own today.
-  const live = observed ? { ...read, new_24: undefined, new_48: undefined } : read;
+  const live = observed ? { ...read, new_24: undefined, new_48: undefined, new_24_at: undefined, new_48_at: undefined } : read;
   const inch = (x) => `${x} in.`;
+  // A resort that lists several spots (S1b R6, Tamarack "24 HRS Summit | 7"", "24 HRS Mid | 9"") is shown per spot:
+  // "7 in. summit, 9 in. mid-mountain past 24 h".
+  const SPOT = { summit: "summit", mid: "mid-mountain" };
+  const atSpots = (o) => Object.entries(o).map(([sp, x]) => `${inch(x)} ${SPOT[sp] ?? sp}`).join(", ");
+  const amount = (k) => (typeof live[k] === "number" ? inch(live[k]) : live[`${k}_at`] && typeof live[`${k}_at`] === "object" ? atSpots(live[`${k}_at`]) : "");
+  const baseText = Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : live.base_at && typeof live.base_at === "object" ? `base ${atSpots(live.base_at)}` : "";
   // One compact line, plainly past amounts with our read time (design + integrity reviews 11-30):
   // "0 in. past 24 h · 2 in. past 48 h · base 12–36 in. (read 1:41pm ET Nov 30)".
-  const parts = [typeof live.new_24 === "number" ? `${inch(live.new_24)} past 24 h` : "", typeof live.new_48 === "number" ? `${inch(live.new_48)} past 48 h` : "", Array.isArray(live.base) ? `base ${live.base.join("–")} in.` : ""].filter(Boolean);
+  const parts = [amount("new_24") ? `${amount("new_24")} past 24 h` : "", amount("new_48") ? `${amount("new_48")} past 48 h` : "", baseText].filter(Boolean);
   if (!parts.length) return "";
   return `${parts.join(" · ")} (read ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)})`;
 }
@@ -509,7 +515,7 @@ function readCard(r, read, today, fc = "", observed = "") {
   // The resort's own dated status leads, so a good cam read never reads as "open today".
   // One past-snow line: the resort's own 24 h number when it gave new snow today, else NOAA's estimate (SC3). A resort's
   // 0 always gives way to NOAA's line, so a page nobody updates can't hide new snow (integrity P3 12-20).
-  const fell = observed && !(r.live?.read_et?.date === today && r.live.new_24 > 0) ? observed : "";
+  const fell = observed && !(r.live?.read_et?.date === today && (r.live.new_24 > 0 || Object.values(r.live.new_24_at ?? {}).some((x) => x > 0))) ? observed : "";
   const snowNow = siteSnow(r, today, fell);
   // Read today or yesterday, but the page carried no count (not the same as "never read", integrity 11-30).
   const recentNoCount = Boolean(r.live?.read_et && ageDays(r.live.read_et.date, today) >= 0 && ageDays(r.live.read_et.date, today) <= 1 && !r.live.lifts && !r.live.trails);

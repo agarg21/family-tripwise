@@ -1150,6 +1150,11 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   const yesterday = card({ new_24: 1, base: [30] }, "2026-12-20");
   assert.match(yesterday, /about 20 in\./);
   assert.doesNotMatch(yesterday, /1 in\. past 24 h/);
+  // S1b (R6): a resort that lists summit and mid-mountain numbers is shown per spot, and its new snow hides NOAA's line.
+  const spots = card({ new_24_at: { summit: 7, mid: 9 }, new_48: 16, base_at: { mid: 43 } });
+  assert.match(spots, /own report: 7 in\. summit, 9 in\. mid-mountain past 24 h · 16 in\. past 48 h · base 43 in\. mid-mountain/);
+  assert.doesNotMatch(spots, /about 20 in\./);
+  assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /about 20 in\.[\s\S]*own report: base 30 in\./, "spots of 0 give way to NOAA");
   assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)), /Already fallen:/, "never in the static HTML");
 });
 

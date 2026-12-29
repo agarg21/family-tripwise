@@ -89,6 +89,19 @@ test("D63 parseSnow: labelled new snow, base and the site's own closed word; con
   assert.deepEqual(parseSnow(["24 hours | 2”", "24 hours | 1”", "Base | 35”"]), { base: [35] }, "two different 24-hour values: dropped");
   assert.deepEqual(parseSnow(['24HR | 30"']), {}, "30 in. in a day with no 48-hour figure behind it");
   assert.deepEqual(parseSnow(["script status: closed", "script seasonSnowfallTotal: 4", "Closed"]), { site_status: "closed" });
+  // S1b (R6, 12-29): labels the reader missed on Dec 28 (Wisp, Wintergreen, Terry Peak, Whitefish, Winterplace).
+  assert.deepEqual(parseSnow(["Overnight | 6”", "Last 24 hrs. | 6”", "Last 48 hrs. | 6”", "Current Base | 12”", "Season Total | 10.5”"]), { new_24: 6, new_48: 6, base: [12] });
+  assert.deepEqual(parseSnow(["Last 24 hrs. | 14”", "Current Base | 10-18”"]), { new_24: 14, base: [10, 18] });
+  assert.deepEqual(parseSnow(['New Snow (24H) | 0"', 'Last 48hr | 1"', 'Last 72hr | 1"']), { new_24: 0, new_48: 1 });
+  assert.deepEqual(parseSnow(['Settled Base | 68"', 'Snow Base: | 30"']), {}, "two different base labels with different values: dropped");
+  assert.deepEqual(parseSnow(['Snow Base: | 30"']), { base: [30] });
+  // Several named spots (Tamarack): kept per spot, one number when they agree; a spot value without an inch unit
+  // ("Mid Base Depth | 43") drops that field; a 0 base at one spot is not shown.
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '48 HRS Summit | 16"', 'Summit Base Depth | 0"', '24 HRS Mid | 9"', '48 HRS Mid | 16"', "Mid Base Depth | 43"]),
+    { new_24_at: { summit: 7, mid: 9 }, new_48: 16 });
+  assert.deepEqual(parseSnow(['Summit Base Depth | 50"', 'Mid Base Depth | 43"']), { base_at: { summit: 50, mid: 43 } });
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '24 HRS Summit | 5"']), {}, "one spot with two values: dropped");
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '24 Hour | 6"']), { new_24: 6 }, "a plain value wins; spots are not mixed in");
   assert.deepEqual(parseSnow(["script status: closed"]), {}, "the page's own text must say closed too");
   assert.deepEqual(parseSnow(["script status: closed", "Uphill travel is closed"]), {}, "a lift or trail line is not the site");
   assert.deepEqual(parseSnow(['Base | 12"', "Base Depth | 6"]), {}, "a unitless conflicting base still conflicts");
@@ -114,6 +127,8 @@ test("SC2: a resort number NOAA plainly contradicts for the same morning is drop
   assert.equal(crossCheckSnow({ read_at, new_24: 8 }, noaa(0)).new_24, undefined);
   assert.equal(crossCheckSnow({ read_at, new_24: 2, new_48: 2 }, noaa(0.3)).new_24, 2, "small differences stay");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(0.9)).new_24, 0);
+  assert.equal(crossCheckSnow({ read_at, new_24_at: { summit: 7, mid: 9 } }, noaa(0.2)).new_24_at, undefined, "S1b: an implausible spot drops the spots");
+  assert.deepEqual(crossCheckSnow({ read_at, new_24_at: { summit: 7, mid: 9 } }, noaa(3)).new_24_at, { summit: 7, mid: 9 });
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-18T12:00:00+00:00")).new_24, 0, "another day's snow is not compared");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-20T00:00:00+00:00")).new_24, 0, "snow after our read is not compared");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, null).new_24, 0);
