@@ -1328,7 +1328,8 @@ ${startHere}${winter ? `          <li><span class="pick-chip">A pool in January<
           <li id="las-vegas-room-fit"><span class="pick-chip">5 or more</span> <span>Two-bedroom units at Grand Chateau (8), Tahiti Village (8) or Cancun Resort (6). <a href="./las-vegas-family-hotel-rooms.html">Compare rooms by setup</a></span></li>
         </ul>
         <p class="price-basis"><strong>Main catch:</strong> ${lasVegasFees.length} of the 10 charge a nightly hotel fee, about ${lasVegasFeeRange}. Google may not include it.${winter ? ` ${closedPools.length} list no open pool this winter.` : ""}</p>
-        <p class="price-basis"><strong>Parking:</strong> free at Red Rock, Tahiti Village and Cancun Resort; $20–$45 a day elsewhere.</p>${excaliburTotal && mandalayTotal ? `
+        <p class="price-basis"><strong>Parking:</strong> free at Red Rock, Tahiti Village and Cancun Resort; $20–$45 a day elsewhere.</p>
+        <p class="price-basis"><strong>Dates flexible?</strong> Sunday to Wednesday cost less than the weekend before at the Las Vegas hotels we priced: <a href="../cheapest-time/las-vegas.html">see the cheapest time to go to Las Vegas</a>.</p>${excaliburTotal && mandalayTotal ? `
         <p class="price-basis"><strong>2 nights with a car, if the hotel fee is extra:</strong> Excalibur ${excaliburTotal}, Mandalay Bay ${mandalayTotal}. Estimates, before any tax not shown.</p>` : ""}
       </section>
       <section class="container trust-panel" aria-label="Review status">

@@ -2235,7 +2235,8 @@ export const itineraryPages = {
       ],
       links: [
         ["Compare six Las Vegas areas", "../where-to-stay/las-vegas-with-kids.html"],
-        ["Compare ten hotels with fees and pools", "../where-to-stay/las-vegas-family-hotels.html"]
+        ["Compare ten hotels with fees and pools", "../where-to-stay/las-vegas-family-hotels.html"],
+        ["See the cheapest time to go to Las Vegas", "../cheapest-time/las-vegas.html"]
       ]
     },
     plansTitle: "Three rules for a calmer trip",

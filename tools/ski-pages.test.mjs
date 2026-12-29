@@ -144,6 +144,11 @@ test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after
   assert.doesNotMatch(on, /none of the five was running|plans Friday, Dec 18/);
 });
 
+// Build day for the Christmas-week status tests: Dec 28, or the latest daily code read through Dec 31 (a build before a read skips it).
+const readDay = () => { const r = JSON.parse(readFileSync(new URL("./page-generation/resort-status.json", import.meta.url), "utf8")).resorts ?? {}; const last = Object.values(r).map((x) => x.read_et?.date ?? "").sort().at(-1) ?? ""; return last > "2026-12-28" && last <= "2026-12-31" ? last : "2026-12-28"; };
+// Dec reads are gone 8 days after the read day (Jan 5 for Dec 28 reads).
+const readGone = () => new Date(Date.parse(`${readDay()}T12:00:00Z`) + 8 * 86400000).toISOString().slice(0, 10);
+
 test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, and dated lines leave", () => {
   const data = skiData();
   const chi = data.cities.chicago;
@@ -151,12 +156,13 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   assert.ok(chi.hills.every((h) => h.status), "every hill says open or not");
   // 12-26 status re-read (OnTheSnow, Dec 26): a build before a read throws, so the page is built from Dec 26; the
   // Christmas Eve and Day lines (to Dec 24 and Dec 25) can no longer render and are only checked as gone.
-  const now = flat("2026-12-28");
+  // 12-29: the daily code read now carries Dec 29 reads (Wilmot), so build on the read day; a Dec 28 build skips a later read.
+  const now = flat(readDay());
   const day = now;
   // Wilmot's daily code read lands after Dec 26 from Dec 27 on, so a Dec 26 build falls back to its Dec 20 hand read
   // ("checked Dec 20–26"; 12-27 deploy red on the fixed "25–26|26").
   // 12-28 re-read (OnTheSnow, Dec 28): Grand Geneva listed open again, Villa Olivia still about Dec 31.
-  assert.match(now, /Open, checked Dec (?:27–)?28: Alpine Valley ?, The Mountain Top at Grand Geneva ?, Chestnut ?(?:,| and) Wilmot Mountain/);
+  assert.match(now, /Open, checked Dec (?:2[78]–)?(?:2[89]|3[01]): Alpine Valley ?, The Mountain Top at Grand Geneva ?, Chestnut ?(?:,| and) Wilmot Mountain/);
   assert.doesNotMatch(now, /bunny slope|copy from Dec 20/);
   assert.doesNotMatch(now, /temporarily closed|Closed for now/);
   assert.match(now, /Not open yet on Dec 28; OnTheSnow expects about Dec 31/);
@@ -182,7 +188,7 @@ test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, a
   for (const d of ["2026-12-28", "2026-12-29"]) assert.doesNotMatch(flat(d), /Open hills first/);
   assert.match(after, /New Year(?:'|&#39;)s Eve and Day: 9 a\.m\. to 10 p\.m\., usual hours, not announced/);
   assert.match(flat("2027-01-04"), /First ski Saturday for 4: Alpine Valley beginner area \$196/);
-  assert.doesNotMatch(flat("2027-01-05"), /checked Dec|Check first|was expected|every day Dec 26/);
+  assert.doesNotMatch(flat(readGone()), /checked Dec|Check first|was expected|every day Dec 26/);
 });
 
 test("G16 row 12: DC family-of-4 totals match the posted prices, hide after 30 days, and dated lines drop", () => {
@@ -295,9 +301,9 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   // Build day moved to Dec 25: Mountain Creek's status is now read on its own pages that day (validation rejects a read after the build day).
   // 12-27: build day moved to Dec 26 (prices re-read, dated Dec 26); the Christmas Day line (until Dec 25) can no longer be rendered, its drop is checked below.
   // 12-28 re-read (OnTheSnow NY + Mid-Atlantic, Dec 28; Big SNOW hours page, copy Dec 27): Camelback open again,
-  // Belleayre 4 of 8 lifts, Mount Peter and Mountain Creek about Dec 31, Thunder Ridge no date. Build day Dec 28.
-  const day = flat("2026-12-28");
-  assert.match(day, /Open, checked Dec 27–28: Big SNOW American Dream\s?, Belleayre\s?, Camelback and Hunter Mountain/);
+  // Belleayre 4 of 8 lifts, Mount Peter and Mountain Creek about Dec 31, Thunder Ridge no date. Build day Dec 28, or the daily code read day if later (12-29: Hunter read Dec 29).
+  const day = flat(readDay());
+  assert.match(day, /Open, checked Dec 27–(?:2[89]|3[01]): Big SNOW American Dream\s?, Belleayre\s?, Camelback and Hunter Mountain/);
   assert.match(day, /Not open yet, checked Dec 28: Mount Peter \(about Dec 31\), Mountain Creek \(about Dec 31\) and Thunder Ridge \. Dates, and some statuses, from OnTheSnow/);
   assert.match(day, /Open, checked Dec 27\. Indoor slope\. [\s\S]{0,400}Dec 26–30: 9 a\.m\. to 9 p\.m\.; Dec 31: 10 a\.m\. to 6 p\.m\./);
   assert.match(day, /Under 6, outdoors:[^.]*Mountain Creek[\s\S]{0,400}Not open yet on Dec 28; OnTheSnow expects about Dec 31\./, "the pick says the same as the card");
@@ -315,7 +321,7 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   assert.doesNotMatch(reads, /Not open yet on Dec 28;|This week, outdoors|tubing was closed|Open now and priced/);
   assert.match(flat("2027-01-04"), /Check first, no read this week: Big SNOW American Dream/);
   assert.doesNotMatch(day, /Christmas Day: |Christmas Eve: /);
-  assert.doesNotMatch(flat("2027-01-05"), /checked Dec|was expected|Christmas Eve/);
+  assert.doesNotMatch(flat(readGone()), /checked Dec|was expected|Christmas Eve/);
   assert.equal(hillStatus(hill("camelback"), "2027-01-05", {}), null, "a hand read shows for a week");
   assert.ok(hillStatus(hill("camelback"), "2027-01-04", {}).open);
   // Hunter follows the daily lift count.
