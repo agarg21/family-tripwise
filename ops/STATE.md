@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=14
-run: {id: 2026-12-29T17:04:24Z, started_at: 2026-12-29T17:04:24Z}
-last_public_release: 842ffe71 12-29 16Z ski S4: honest webcam titles on the first 22 small-mountain pages; before: 080abe8c LV Tahiti pool
+today: 2026-12-29 transactions=15
+run: none
+last_public_release: ecc57a54 12-29 17Z ski S5: footer ski rows link the 22 small mountains; before: 842ffe71 S4 titles
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 17Z run (Dec 29 ET): S5 live ecc57a54: footer ski rows on all pages now list the 22 small mountains (Eastern 15, Midwest and western 7), not the 31 famous resorts; nearby lists put hand-kept resorts first within the same state/region so they keep inbound links (Jackson Hole 2 -> 15). Reviews: integrity FAIL (P1 inbound test) -> PASS_WITH_P3; persona 3.67 (clarity 4 each; guide bar); design 4.0. 4 normal trend flags dropped. NEXT: S2; S1c slice 2 / S1d after 18:30Z; daily deal check Dec 29 still open.
 - 12-29 16Z run (Dec 29 ET): S4 live 842ffe71: 22 small-mountain titles now "<R> Webcam Links[, Snow Report][, Snow Forecast] & Lift Status" per what each page shows (no "Today": morning pages show yesterday's read). Reviews: integrity PASS_WITH_P3, persona 3.5 (clarity 4 each; guide bar), design 3.86. Open P2 (old, D85.2): "Check the resort" card + "Is X open today?" snippet on no-count pages (Greek Peak, Tamarack, Bromley...): S1c/S1d. NEXT: S5, S2; S1c slice 2 / S1d after 18:30Z.
-- 12-29 15Z run (Dec 29 ET): ski R10 live 76624d6e: after the Dec 28 storm NOAA's fallen snow (3 in.+) now heads the snow tile (Hunter "About 16 in. fell in the last 24 hours"), forecast second; contradicting cam "Light" hidden; DR5 sent to snowcam. Reviews integrity PASS_WITH_P3, persona 4.0, design 3.86 (D85.1). NEXT: S4 titles (22 pages), S5, S2; daily deal check for Dec 29 still open; S1c slice 2 / S1d after 18:30Z.
