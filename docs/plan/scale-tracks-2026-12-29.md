@@ -74,7 +74,7 @@ Finding the next templates is part of the lane: propose them in `ops/pages/ideas
 | Ski and snow | Operator only, including storm stories. |
 | Free days already on a things-to-do page (Chicago, Las Vegas, Orlando mention them) | The city page keeps one line and links to the free-museum-days page once it is live. |
 | Disney World: "with small kids" (page lane) and "cheapest time" (operator) | Different jobs: rides and strollers against dates and prices. Each links to the other; no price-by-date table on the first. |
-| The same official page wanted by two lanes in a week | Before fetching, grep docs/research/, ops/news/, ops/pages/ and the lanes' JSON records for the URL. If it was read in the last 7 days, use that dated read. |
+| The same official page wanted by two lanes in a week | Before fetching, grep docs/research/, ops/news/, ops/pages/ and the lanes' JSON records for the URL. If it was read in the last 7 days, use that dated read. Exception (owner D89): a news story confirms its key fact on the official page that same day, one extra read per story, at most once per page per day. |
 | D85 rule 4 (five pages, then a week) | Applies to the page lane. News is exempt because the owner set its pace himself (3 a day from Dec 29, D88); every story gets all its reviews until Jan 12 instead. |
 | The pace | A ceiling, not a target (strategy/seo-doctrine.md: publishing frequency is not authority). |
 | Fix order in each lane's run | Open lines in ops/lane-defects.md for its pages, then unfinished work, then new work. |

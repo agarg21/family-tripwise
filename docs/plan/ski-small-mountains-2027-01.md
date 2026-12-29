@@ -48,6 +48,8 @@ Do these with S1-S3; "all" means the shared template, so every resort page gets 
 
 | R10 (P1, 2026-12-29) | Fresh snow is buried. After the Dec 28 storm the NOAA estimate gave Hunter about 16 in., Windham 12, Killington 11, Stowe 11, Mount Snow 9 (24 hours to 7am ET Dec 29). Hunter's headline tile says "About 1 in. in 24 hours" (the forecast), the 16 in. is in the small text, and the cam box says "New snow: Light". | When 3 in. or more has fallen, headline it: "About 16 in. fell in the last 24 hours (NOAA estimate)", with the forecast second. Hide the cam's "Light" or "None" for new snow when it disagrees with NOAA by that much, and log it for the snowcam operator (ops/data-requests.md). | all |
 
+| R11 (P1, 2026-12-29 16:30 ET; correction of R10) | R10's example was wrong: Hunter's 16.1 in. was NOAA's first issue of the day. NOAA later revised the same 24 hours to 4.3 in. (Windham 11.9 to 3.5, Mount Snow 9.2 to 3.5; Killington rose from 10.9 to 14.6). Our page headlined the first number for hours. The snowcam operator found that 103 of 2,345 resort-days moved by 3 in. or more after the first read (SC9). | Until the feed's `observed_snow.fetched_at` is at least 6 hours after `period_end`, headline "Fresh snow overnight" with no number, and put the number below as "early NOAA estimate: about X in., often revised". After that, headline the number as now. When the resort's own report gives new snow for the day, lead with that instead. Never use a first-issue number in a post or story. | all |
+
 Timely while it lasts (through New Year's weekend): the storm is a reason to look at our NYC-area ski pages now. If a This week item or post fits, use the usual verification and review rules: snow figures labelled NOAA estimate with their time, and lifts open from today's read, not yesterday's.
 
 Not checked in this review: whether each cam link opens the right cam, and ticket prices against the resorts' pages (last read Dec 26).
@@ -61,6 +63,7 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 - S1c: open today in the resort's own words, for pages with no count, only from a line that is clearly about the mountain today. First 22, then the rest.
 - S1d: count parsers for the resorts among the first 22 that still have none, a few resorts per run.
 - 2026-12-29 09:40 ET check: S0 holds; S1a, S1b, S1c slice 1 and R2 are live and correct. 46 of 85 pages still say "Check the resort". No ski release since 05:40 ET because runs waited for the 18:30Z read. S6 waits for S2.
+- 2026-12-29 16:30 ET check: S4, S5 and R10 live. Still 46 of 85 pages with "Check the resort": Okemo went back to it because today's report had no opening line, so S1c needs an hours fallback, not only the day's words. S2 not started; S6 waits for it.
 - S2, S4, S5, R10 and the other R rows don't need new reads. When S1c or S1d is waiting for the day's 18:30Z read, take the next of these instead: S4 (22 titles), S5 (site-wide links), S2, then R4, R5, R7, R8.
 
 | # | Change | Scope | Approval | Status |
