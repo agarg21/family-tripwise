@@ -2,7 +2,7 @@
 // One JSON record per story in news-stories/<slug>.json holds the copy, every fact with its source quote, URL and
 // read date, and every computed figure; tools/news-pages.test.mjs fails when a story shows a number its record lacks.
 // Writes news/index.html (newest first), news/<slug>.html with NewsArticle markup, and news-sitemap.xml
-// (stories published today or yesterday, Eastern, so always under 48 hours old). Runs in generate-pages.mjs and
+// (stories under 48 hours old at build time; the daily deploy drops the rest). Runs in generate-pages.mjs and
 // this-week.mjs, so date-dependent lines ("Next free day", "these dates have passed") change on their own.
 import { readFileSync, readdirSync } from "node:fs";
 import { siteHeader, siteFooter } from "./site-chrome.mjs";
@@ -35,7 +35,11 @@ export function readNewsStories() {
 }
 export const newsUrls = (stories = readNewsStories()) => (stories.length ? [newsHubUrl, ...stories.map(newsUrl)] : []);
 
-const passed = (s, today) => Boolean(s.ends_on) && today > s.ends_on;
+export const passed = (s, today) => Boolean(s.ends_on) && today > s.ends_on;
+/** Headline HTML that never splits "Jan 18" or "5 free days" across two lines. */
+const head = (s) => e(s.headline).replace(/\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*) (\d)/g, "$1&nbsp;$2").replace(/\b(\d+) free days\b/g, "$1&nbsp;free&nbsp;days");
+/** A bullet is a string, or { text, until }: advice that leaves the page after its last date. */
+const current = (items, today) => items.filter((x) => typeof x === "string" || today <= x.until).map((x) => x.text ?? x);
 /** "@next_date" in a glance value becomes the first listed date that has not passed. */
 function glanceValue(s, value, today) {
   if (value !== "@next_date") return value;
@@ -116,7 +120,7 @@ export function newsStoryPage(s, today = easternDate(), stories = readNewsStorie
       <section class="page-hero">
         <div class="container">
           <p class="eyebrow"><a href="./">News</a> · ${e(s.topic)}</p>
-          <h1>${e(s.headline)}</h1>
+          <h1>${head(s)}</h1>
           <p>${e(s.what_changed)}</p>
         </div>
       </section>
@@ -142,7 +146,7 @@ ${s.dates.rows.map((r) => `              <tr${r.date < today ? ' class="news-pas
             </tbody>
           </table>
         </div>
-        <p>${e(s.dates.after)}</p>
+        ${current([s.dates.after], today).map((x) => `<p>${e(x)}</p>`).join("")}
       </section>
 ` : ""}      <section class="container page-section" aria-labelledby="news-means">
         <h2 id="news-means">${e(s.means_title ?? "What it means for a family of 4")}</h2>
@@ -150,7 +154,7 @@ ${s.dates.rows.map((r) => `              <tr${r.date < today ? ' class="news-pas
       </section>
       <section class="container page-section" aria-labelledby="news-do">
         <h2 id="news-do">What to do</h2>
-        ${bullets(s.do)}
+        ${bullets(current(s.do, today))}
       </section>
       <section class="container page-section" aria-labelledby="news-not">
         <h2 id="news-not">Who it doesn&#39;t affect</h2>
@@ -168,15 +172,18 @@ ${s.sources.map((x) => `            <li><a href="${e(x.url)}">${e(x.name)}</a>, 
       </section>
 ${more.length ? `      <nav class="container news-more" aria-labelledby="news-more-title">
         <h2 id="news-more-title">More family travel news</h2>
-        <ul>${more.map((x) => `<li><a href="${e(x.slug)}.html">${e(x.headline)}</a> <span>${e(longDate(x.published_at))}</span></li>`).join("")}</ul>
+        <ul>${more.map((x) => `<li><a href="${e(x.slug)}.html">${head(x)}</a> <span>${e(longDate(x.published_at))}${passed(x, today) ? " · older story" : ""}</span></li>`).join("")}</ul>
       </nav>
 ` : ""}    </main>`;
   return shell({ title: s.title, description: s.description, url, path, ogImage: newsOgPath(s), ogAlt: `${s.headline}. ${s.photo.alt}`, type: "article", schema, body });
 }
 
 export function newsHubPage(today = easternDate(), stories = readNewsStories()) {
-  const [lead, ...rest] = stories;
+  // A story whose dates have passed never leads and is labelled, so the hub shows no old plan as news.
+  const lead = stories.find((s) => !passed(s, today)) ?? stories[0];
+  const rest = stories.filter((s) => s !== lead);
   const line = (s) => `<p class="news-meta">${e(s.topic)} · ${e(longDate(s.published_at))}</p>`;
+  const blurb = (s) => passed(s, today) ? `<p><strong>Older story:</strong> ${e(s.after)}</p>` : `<p>${e(s.what_changed)}</p><p class="news-key">${e(s.hub_line)}</p>`;
   const body = `    <main id="main">
       <section class="page-hero">
         <div class="container">
@@ -189,17 +196,17 @@ export function newsHubPage(today = easternDate(), stories = readNewsStories()) 
         ${photoFigure(lead)}
         <div>
           ${line(lead)}
-          <h2><a href="./${e(lead.slug)}.html">${e(lead.headline)}</a></h2>
-          <p>${e(lead.what_changed)}</p>
+          <h2><a href="./${e(lead.slug)}.html">${head(lead)}</a></h2>
+          ${blurb(lead)}
         </div>
       </section>
 ${rest.length ? `      <section class="container page-section" aria-labelledby="news-list-title">
         <h2 id="news-list-title">More stories</h2>
         <ul class="news-list" role="list">
-${rest.map((s) => `          <li>${line(s)}<h3><a href="./${e(s.slug)}.html">${e(s.headline)}</a></h3><p>${e(s.what_changed)}</p></li>`).join("\n")}
+${rest.map((s) => `          <li>${line(s)}<h3><a href="./${e(s.slug)}.html">${head(s)}</a></h3>${blurb(s)}</li>`).join("\n")}
         </ul>
       </section>
-` : ""}      <section class="container trust-panel news-sources" id="how-we-check" aria-label="How we check">
+` : ""}      <section class="container trust-panel news-sources news-how" id="how-we-check" aria-label="How we check">
         <p><strong>How we check:</strong> we publish a change only after reading it on the official page that day, and link that page. Written with AI; Apoorva Garg is the accountable editor. Corrections and tips: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>.</p>
       </section>
     </main>`;
@@ -208,18 +215,21 @@ ${rest.map((s) => `          <li>${line(s)}<h3><a href="./${e(s.slug)}.html">${e
   return shell({ title, description, url: newsHubUrl, path: "news/", ogImage: "images/og/site.png", ogAlt: "Family Tripwise: family trip planning by city, checked against official sources", ogType: "image/png", type: "website", body });
 }
 
-/** Google News sitemap: stories published today or yesterday (Eastern), so none is ever 48 hours old. */
-export function newsSitemapXml(today = easternDate(), stories = readNewsStories()) {
+/** Google News sitemap: stories published today or yesterday (Eastern) and under 48 hours old at build time. */
+export function newsSitemapXml(today = easternDate(), stories = readNewsStories(), now = Date.now()) {
   const yesterday = new Date(Date.parse(`${today}T12:00:00Z`) - 86400000).toISOString().slice(0, 10);
-  const fresh = stories.filter((s) => [today, yesterday].includes(easternDate(new Date(s.published_at))));
+  const fresh = stories.filter((s) => [today, yesterday].includes(easternDate(new Date(s.published_at))) && now - Date.parse(s.published_at) < 48 * 3600000);
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 ${fresh.map((s) => `  <url><loc>${newsUrl(s)}</loc><news:news><news:publication><news:name>Family Tripwise</news:name><news:language>en</news:language></news:publication><news:publication_date>${s.published_at}</news:publication_date><news:title>${e(s.headline)}</news:title></news:news></url>\n`).join("")}</urlset>
 `;
 }
 
-/** Latest stories for the home page card. */
-export const latestNews = (n = 3, stories = readNewsStories()) => stories.slice(0, n);
+/** Latest stories for the home page card, without passed ones. Until there are 4 stories a passed one stays (labelled),
+ * because each sitemap page needs 3 inbound links (tools/site-chrome.test.mjs). */
+export const latestNews = (today = easternDate(), stories = readNewsStories()) => stories
+  .filter((s) => stories.length < 4 || !passed(s, today)).slice(0, 3)
+  .map((s) => ({ path: newsPath(s), html: `${head(s)}${passed(s, today) ? " (older story)" : ""}` }));
 
 export function writeNewsPages(writeSite, today = easternDate()) {
   const stories = readNewsStories();

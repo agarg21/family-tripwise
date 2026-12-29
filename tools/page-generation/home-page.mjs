@@ -2,7 +2,7 @@
 // daily refresh, because its deal line, hotel figures and Christmas block change by date.
 // Every figure comes from the record its own page uses: hotels from lowestWeekends() (the family-hotels and the
 // rooms-by-setup pages together, so no linked page shows a lower total), the deal from spendSave().
-import { latestNews, newsPath } from "./news-pages.mjs";
+import { latestNews } from "./news-pages.mjs";
 import { CHRISTMAS_UNTIL, destinations, holidayGuides, siteHeader, siteFooter } from "./site-chrome.mjs";
 import { contributorCredit } from "./contributors.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
@@ -168,7 +168,7 @@ ${cities().map((d) => cityCard(d, hotelFor(d), seen.length > 0)).join("\n")}${ch
           <article class="home-city">
             <h3><a href="./news/">Family travel news</a></h3>
             <p>Price, date and rule changes, checked on official pages.</p>
-            <ul class="home-links home-news" role="list">${latestNews().map((n) => `<li><a href="./${newsPath(n)}">${e(n.headline)}</a></li>`).join("")}</ul>
+            <ul class="home-links home-news" role="list">${latestNews(today).map((n) => `<li><a href="./${n.path}">${n.html}</a></li>`).join("")}</ul>
           </article>
           <article class="home-city">
             <h3><a href="./findings/">What we found</a></h3>

@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "3d60d56d30841c758fa454b8a00cf88143c669adfd59161f241880fd3b69293a",
+      "sha256": "5cf8d4524577287c55fbadcc6b0c653a3a88220882797748e9d3d52422a41acc",
       "lastmod": "2026-12-29"
     },
     "about.html": {
@@ -494,15 +494,15 @@
       "lastmod": "2026-12-29"
     },
     "news/index.html": {
-      "sha256": "d1509343b01b01cb7227bc76ed80fa6787ff76ee9e74d2c013f9a9d6420ac4b4",
+      "sha256": "939d63da8863e20c6f61b25309e7dc35572e9e857f03801029110ad260bc5767",
       "lastmod": "2026-12-29"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "246d3528ed7752051fc8d9abd82209cf9b3726f8ad98f84b506f8437e4363404",
+      "sha256": "1387ff7db4955d65f6aae3891951cfefa243487707ba393e142339abacdefad8",
       "lastmod": "2026-12-29"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "e56af009a945a82a3be06848dd9c977b55d6571b4dd2fd6c2a928ae30a7d6d89",
+      "sha256": "19ecd932c21f20051d6a78db4130fd0f2099b7147e49a14631b62cc23283f432",
       "lastmod": "2026-12-29"
     },
     "where-to-stay/cancun-family-resorts.html": {
