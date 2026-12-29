@@ -2,7 +2,7 @@
 
 Owner: "don't do new resort pages"; "Let's improve the ones we have quickly - we can't be ranking so low, specifically for smaller mountains."
 
-**No new resort pages.** The 85 live pages are the set. This ends the "new feed resort gets a page" step of D64/G19. Lift counts, facts and re-reads for the 85 continue.
+**No new resort pages.** The 85 live pages are the set. This ends the "new feed resort gets a page" step of D64/G19. Lift counts, facts and re-reads for the 85 continue. New resorts in the snowcam feed (data-requests SC7) stay without a page.
 
 ## What we found (live pages and saved reads, 2026-12-28)
 
@@ -30,12 +30,31 @@ On 19 pages the HTML has the right count and the browser script then replaces it
 - Pages: afton-alps, arapahoe-basin, beaver-creek, boston-mills-brandywine, brian-head, crotched-mountain, granby-ranch, hidden-valley-pa, jack-frost-big-boulder, liberty, mad-river-mountain, mount-sunapee, mt-brighton, snowbasin, terry-peak, wildcat, wilmot, wintergreen, wisp.
 - Check after release: open Terry Peak, Afton Alps and Wisp in a browser with JavaScript on. The numbers in this file and in HTML-only checks do not show the bug.
 
+## Page review of the first 22 (owner session, live pages in a 390 px browser, 2026-12-28 21:00 ET)
+
+Do these with S1-S3; "all" means the shared template, so every resort page gets it.
+
+| # | What a parent sees now | Fix | Where |
+|---|---|---|---|
+| R1 (P1) | "Cold and rain by day." under the forecast on every page, even when no rain is expected. It is a link to the daily table but reads as the forecast. | Say "See each day's weather" | all |
+| R2 (P1) | The top says "92% chance of precipitation, likely rain or a mix" and the section below says "No rain in the forecast for ski hours" (Bear Creek; same on Liberty). Both can be true, but parents will see a contradiction. | One line that covers both: "Rain or a mix likely overnight, dry 9am to 4pm" | all, when the two differ |
+| R3 (P1) | Liberty's own page says "Currently CLOSED for snow sports. Stay tuned for our Opening Day Announcement!" and ours only says it has 0 of 7 lifts. | "Not open yet this season", quoting its page and read time | Liberty; same rule for any resort that says so |
+| R4 (P2) | "Kid ticket: Price not listed" is a headline answer on 18 of 22 pages. Seven of those say which young kids ski free, in small print. | Headline the useful part: "Free for 6 and under" with its condition (paying adult, one child per adult). No price and no free age: drop the tile and leave the ticket link | all |
+| R5 (P2) | "No cam read from us yet ... accuracy check" on Greek Peak, Beech Mountain, Lutsen and Terry Peak. It explains our process, not the snow. | No reads yet: replace the tile with the cam's name and a link to it | all without reads |
+| R6 (P2) | Snow depth and new snow that we saved but do not show, because the reader does not know the label. Dec 28: Wisp "Current Base 12", 24 hrs 6"; Wintergreen "Current Base 10-18", 24 hrs 14"; Tamarack "Mid Base Depth 43", 24 hrs summit 7" and mid 9". | Add the labels to parseSnow. Name the spot when a resort lists several (summit, mid). Keep the NOAA cross-check | tools/resort-status.mjs |
+| R7 (P2) | Wrong or missing city guide. Liberty sends parents to "skiing near New York City" though its own page says one hour from Baltimore and Washington. Massanutten, Wintergreen, Wisp (Washington, DC) and Wilmot (Chicago) are in our city guides but have no link back. Mount Sunapee links to the New York guide, not Boston. | Link each page to the guide for the nearest city; Liberty's directions start from Washington, DC and Baltimore. Check drive times on the resort's own page before naming one | those 6, then all |
+| R8 (P2) | Pages for neighbouring hills hardly mention each other, and much of the page is the same text everywhere. | "Nearby hills today": 3 or 4 nearby resorts with today's lift count, snow depth and read time, each linked. Data we already collect daily, useful for choosing, and the internal links these pages lack | first 22, then all |
+| R9 (P3) | "Last daylight look" at 5:26pm ET, after sunset, on several pages. | Ask the snowcam operator (ops/data-requests.md) to end last_read at local sunset | data request |
+
+Not checked in this review: whether each cam link opens the right cam, and ticket prices against the resorts' pages (last read Dec 26).
+
 ## Work, in order
 
 | # | Change | Scope | Approval | Status |
 |---|---|---|---|---|
 | S1 | Answer "Is it open today?" at the top. Read counts the parser misses, starting with the first 22; where a page gives no count, use its own dated words ("Open daily", "Closed Monday for wind") plus hours. A bare "Closed" or "open" may be a trail, a restaurant or a script value: use only a line that is clearly about the mountain today. If nothing is clear, say "Hours: ..., open daily" from its hours page or keep the link; never infer from a cam. | all 85, template and tools/resort-status.mjs | D84 | open |
 | S2 | Put the forecast (next 24 and 72 hours, with fetch time) and the resort's own base depth and new snow into the page text at build; JavaScript then refreshes them. Drop them if older than a day. | all 85, template | D84 | open |
+| R | R1-R8 above; R1-R3 with S1/S2, the rest with S3 | see table | D84 | open |
 | S3 | Webcams section higher on the page: each cam named, what it shows, link to the resort's cam, our last clear daytime read with its time. At night show the last read, not "No cam read right now". | first 22, then all | D84 | open |
 | S4 | Titles on the first 22 only: test "<Resort> Webcams, Snow Report & Lifts Open Today" against the current title on the other pages. "Snow report" only on pages that show the resort's own dated numbers (resort-conditions-pages.md). Replaces D68 for these pages only. | first 22 | D84 (owner yes, 12-28 20:56 ET) | open |
 | S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
