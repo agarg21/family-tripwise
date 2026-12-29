@@ -111,16 +111,15 @@ export function conditionsTitle(name) {
 export const SMALL_MOUNTAIN_TITLES = ["holiday-valley", "seven-springs", "windham", "hunter-mountain", "bear-creek", "greek-peak",
   "massanutten", "wintergreen", "liberty", "bromley", "hidden-valley-pa", "jack-frost-big-boulder", "beech-mountain", "snow-trails",
   "afton-alps", "buck-hill", "wilmot", "lutsen-mountains", "terry-peak", "tamarack", "mount-sunapee", "wisp"];
-/** S4 title, promising only what the page shows today: "Snow Report" only beside the resort's own dated snow numbers
- * (resort-conditions-pages.md), "Lifts Open Today" (or "Trails") only beside today's or yesterday's count or the
- * resort's own words about today; otherwise "Conditions". ≤60 characters, dropping tail words for long names. */
-export function smallMountainTitle(name, { snow = false, open = null } = {}) {
-  const opened = open === "trails" ? "Trails Open Today" : open ? "Lifts Open Today" : "";
-  const options = snow && opened ? [`${name} Webcams, Snow Report & ${opened}`, `${name} Webcams, Snow Report & ${opened.replace(" Today", "")}`, `${name} Webcams & Snow Report Today`]
-    : snow ? [`${name} Webcams & Snow Report Today`, `${name} Webcams & Snow Report`]
-    : opened ? [`${name} Webcams & ${opened}`, `${name} Webcams & ${opened.replace(" Today", "")}`]
-    : [`${name} Webcams and Conditions Today`, `${name} Webcams and Conditions`];
-  return options.find((o) => [...o].length <= TITLE_MAX) ?? `${name} Webcams`;
+/** S4 title, promising only what the page shows whatever the hour (reviews 12-29: a morning visitor sees yesterday's
+ * read, so no "Today"; a closed resort's count is a "Lift Status", not "Lifts Open"; the cams are links and our read,
+ * not pictures): "Snow Report" only beside the resort's own dated snow depth (resort-conditions-pages.md; a NOAA line
+ * hides its new-snow figures, never its depth), "Lift Status" only beside a count or its own words about the day, and
+ * the NWS snow forecast every page draws. ≤60 characters. */
+export function smallMountainTitle(name, { snow = false, lifts = false } = {}) {
+  const tail = snow && lifts ? "Snow Report & Lift Status" : snow ? "Snow Report & Forecast" : lifts ? "Snow Forecast & Lift Status" : "Snow Forecast";
+  const options = [`${name} Webcam Links, ${tail}`.replace(/, (Snow Forecast)$/, " & $1"), `${name} Webcam Links & ${lifts ? "Lift Status" : snow ? "Snow Report" : "Snow Forecast"}`, `${name} Webcam Links & Snow Forecast`];
+  return options.find((o) => [...o].length <= TITLE_MAX) ?? `${name} Webcam Links`;
 }
 
 /** Answer first ("Is X open today?"), then the most useful facts that fit in 155 characters (Rhea picks 12-07 row 3). */
@@ -475,11 +474,12 @@ function siteSnow(r, today, observed = "") {
   return `${parts.join(" · ")} (read ${day === "yesterday" ? `yesterday ${localTime(live.read_at, r)} ${zoneLabel(r)}` : `${localTime(live.read_at, r)} ${zoneLabel(r)} ${day}`})`;
 }
 
-/** What the page shows today, for the S4 title: the resort's own snow numbers, and a lift or trail count or its own words. */
+/** What the page shows, for the S4 title: the resort's own dated snow depth, and a lift or trail count or its own words. */
 export function titleFacts(r, today) {
-  const live = liveStatus(r, today);
-  const counted = live && /lifts? open|trails? open/i.test(live.chip) ? (/lifts?/i.test(live.chip) ? "lifts" : "trails") : null;
-  return { snow: Boolean(siteSnow(r, today)), open: counted ?? (live ? "lifts" : null) };
+  const read = r.live;
+  const age = read?.read_et ? ageDays(read.read_et.date, today) : -1;
+  const depth = age >= 0 && age <= 1 && (Array.isArray(read.base) || (read.base_at && typeof read.base_at === "object"));
+  return { snow: Boolean(depth && siteSnow(r, today)), lifts: Boolean(liveStatus(r, today)) };
 }
 
 function resortStatus(r, today) {

@@ -1034,7 +1034,7 @@ test("conditions titles ask 'Is <Resort> Open Today?' within 60 characters (pick
     const t = readFileSync(new URL(f, dir), "utf8").match(/<title>([^<]*)<\/title>/)[1].replace(/&amp;/g, "&").replace(/&#39;/g, "'");
     // S4 (D84): the first 22 small mountains test webcam titles instead.
     const s4 = SMALL_MOUNTAIN_TITLES.includes(f.replace("-conditions.html", ""));
-    assert.ok([...t].length <= TITLE_MAX && (s4 ? /^.+ Webcams([ ,]|$)/.test(t) && !/Open Today\?/.test(t) : /^Is .+ Open Today\?/.test(t)), `${f}: ${t}`);
+    assert.ok([...t].length <= TITLE_MAX && (s4 ? /^.+ Webcam(s| Links)[ ,]/.test(t) && !/Open Today\?/.test(t) : /^Is .+ Open Today\?/.test(t)), `${f}: ${t}`);
   }
 });
 
@@ -1397,18 +1397,23 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   assert.equal(cell.innerHTML, "");
 });
 
-test("S4: the first 22 small mountains get webcam titles that promise only what the page shows (D84)", async () => {
-  const { smallMountainTitle, SMALL_MOUNTAIN_TITLES } = await import("./page-generation/resort-conditions-page.mjs");
+test("S4: the first 22 small mountains get webcam titles that promise only what the page shows (D84, reviews 12-29)", async () => {
+  const { smallMountainTitle, titleFacts, SMALL_MOUNTAIN_TITLES } = await import("./page-generation/resort-conditions-page.mjs");
   assert.equal(SMALL_MOUNTAIN_TITLES.length, 22);
-  assert.equal(smallMountainTitle("Holiday Valley", { snow: true, open: "lifts" }), "Holiday Valley Webcams, Snow Report & Lifts Open Today");
-  assert.equal(smallMountainTitle("Wisp", { snow: true, open: "trails" }), "Wisp Webcams, Snow Report & Trails Open Today");
-  assert.equal(smallMountainTitle("Bromley", { snow: true }), "Bromley Webcams & Snow Report Today");
-  assert.equal(smallMountainTitle("Greek Peak", {}), "Greek Peak Webcams and Conditions Today");
-  // No snow numbers: never "Snow Report"; long names drop tail words, never pass 60 characters.
-  assert.ok(!/Snow Report/.test(smallMountainTitle("Hunter Mountain", { open: "lifts" })));
-  for (const name of ["Jack Frost Big Boulder", "Hidden Valley PA", "Lutsen Mountains"]) for (const snow of [true, false]) for (const open of [null, "lifts", "trails"]) {
-    assert.ok([...smallMountainTitle(name, { snow, open })].length <= TITLE_MAX);
+  assert.equal(smallMountainTitle("Holiday Valley", { snow: true, lifts: true }), "Holiday Valley Webcam Links, Snow Report & Lift Status");
+  assert.equal(smallMountainTitle("Bromley", { snow: true }), "Bromley Webcam Links, Snow Report & Forecast");
+  assert.equal(smallMountainTitle("Liberty", { lifts: true }), "Liberty Webcam Links, Snow Forecast & Lift Status");
+  assert.equal(smallMountainTitle("Greek Peak", {}), "Greek Peak Webcam Links & Snow Forecast");
+  for (const name of ["Jack Frost Big Boulder", "Hidden Valley PA", "Lutsen Mountains", "Windham Mountain"]) for (const snow of [true, false]) for (const lifts of [true, false]) {
+    const t = smallMountainTitle(name, { snow, lifts });
+    assert.ok([...t].length <= TITLE_MAX && !/Today|Open/.test(t), t);
   }
+  // Facts: depth (not new snow alone, which a NOAA line hides) earns "Snow Report"; any dated count or own words, open or not, a "Lift Status".
+  const tz = { tz: "America/New_York", lifts_total: 7, name: "X" };
+  const at = (date, extra) => ({ ...tz, live: { read_at: `${date}T18:30:00Z`, read_et: { date, time: "13:30" }, ...extra } });
+  assert.deepEqual(titleFacts(at("2026-12-28", { new_24: 0 }), "2026-12-29"), { snow: false, lifts: false });
+  assert.deepEqual(titleFacts(at("2026-12-28", { base: [12], lifts: [0, 7] }), "2026-12-29"), { snow: true, lifts: true });
+  assert.deepEqual(titleFacts(at("2026-12-26", { base: [12], lifts: [3, 7] }), "2026-12-29"), { snow: false, lifts: false });
   const { existsSync } = await import("node:fs");
   for (const slug of SMALL_MOUNTAIN_TITLES) assert.ok(existsSync(new URL(`../site/ski/${slug}-conditions.html`, import.meta.url)), slug);
 });
