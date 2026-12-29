@@ -66,11 +66,21 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 | S3 | Webcams section higher on the page: each cam named, what it shows, link to the resort's cam, our last clear daytime read with its time. At night show the last read, not "No cam read right now". | first 22, then all | D84 | open |
 | S4 | Titles on the first 22 only: test "<Resort> Webcams, Snow Report & Lifts Open Today" against the current title on the other pages. "Snow report" only on pages that show the resort's own dated numbers (resort-conditions-pages.md). Replaces D68 for these pages only. | first 22 | D84 (owner yes, 12-28 20:56 ET) | open |
 | S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
+| S7 | Morning read, so "open today?" is not yesterday's answer when parents decide. Eastern and Midwest resorts only, about 8:30am ET, in addition to the ~1:30pm read. See "Morning read" below. | tools/resort-status.mjs, resort-status.yml | D86 | open, next ski item after S4 |
 | S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | waits |
 
 S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply; missing photos don't block (D85 rule 1). Photos are their own item, P1 below. Missing or wrong cam data goes to ops/data-requests.md (D62).
 
 P1 (own transaction, after S3): a licensed photo of the resort, dated and credited, on the pages that have none. No AI images.
+
+## Morning read (S7, owner D86, 2026-12-29)
+
+- At most two reads a day for Eastern and Midwest resorts, one for the West. Same robots.txt and Crawl-delay rules. No retries of a refused page.
+- Window about 8:00 to 9:45am ET; skip a resort whose lifts open later than the read. GitHub's cron often runs late: outside the window it does nothing, and the operator's first run after 8am ET starts it, as it does for the afternoon read.
+- A 0 in the morning can mean "not updated yet" (Vail Resorts pages show 0 overnight). Never print "No lifts open" from a morning 0 alone; keep "Check today's" until a count above 0, the resort's own dated "closed today" words, or the afternoon read.
+- "Scheduled to open" is not "open": label it as the resort's plan for today.
+- The afternoon read replaces the morning one. A failed morning read leaves yesterday's answer labelled as now. Keep both reads in the season log (L5) with their times, and use only the afternoon read for season comparisons.
+- Start with 5 resorts for a day, compare with the resort pages by eye, then the rest.
 
 ## Judging it
 

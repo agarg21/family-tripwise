@@ -45,8 +45,9 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D81 (12-28): Approved: all Family Tripwise email goes from a @familytripwise.com address (owner's for people, hello@ for general), never his personal one (AGENTS Outreach).
 - D82 (12-28): Approved: research only on family-only hotel reviews (docs/plan/family-reviews-research-2026-12.md; R4).
 - D83 (12-28): Approved: improve the 7 itinerary pages this sprint, after deals and findings (docs/plan/sprint-2027-01.md §6).
-- D84 (12-28): Approved: no new resort pages (ends that part of D54/D64); improve the 85 live ones quickly, smaller mountains first (docs/plan/ski-small-mountains-2027-01.md): S1-S3, new titles on 22 small-mountain pages (replaces D68 there), site-wide ski links to small mountains, index requests.
-- D85 (12-28): Approved: release S0 now; 5 review rules (AGENTS).
+- D84 (12-28): Approved: no new resort pages (ends D64 there); improve the 85, smaller mountains first (docs/plan/ski-small-mountains-2027-01.md): S1-S3, new titles on 22 small-mountain pages (replaces D68 there), site-wide ski links to small mountains, index requests.
+- D85 (12-28): Approved: 5 review rules (AGENTS).
+- D86 (12-29): Approved: ski morning read (S7).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).

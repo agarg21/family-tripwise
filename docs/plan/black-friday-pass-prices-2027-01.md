@@ -35,3 +35,31 @@ At the six SeaWorld-family parks we read both before and during the Black Friday
 
 Sites that covered these sales: Haunted Attraction Network, Deep Arrival (already cites our LEGOLAND New York page), Attractions Magazine, Pirates & Princesses, park.fan, Theme Park Savvy. One line: "We noted pass prices through November. At six SeaWorld-family parks, waiting for Black Friday never saved money, and at three it cost more."
 Haunted Attraction Network was sent a correction on 2026-12-27 (Tampa card with Adventure Island: $118.99, not $94.99). Wait for its reply before pitching it.
+
+## Live correction (owner session, 2026-12-29; before any pitch)
+
+The page says "0 of 6" and "At 6 parks, Black Friday wasn't the cheapest time to buy a pass". Our reads support that fully at four parks only:
+
+| Park | Read between Nov 26 and Nov 30? |
+|---|---|
+| Busch Gardens Tampa | yes, Nov 27 |
+| SeaWorld Orlando | yes, Nov 26 and Nov 28 |
+| SeaWorld San Antonio | yes, Nov 29 |
+| Sesame Place San Diego | yes, Nov 29 |
+| Sesame Place Philadelphia | no: the only sale read is Nov 20, a week before Black Friday |
+| Busch Gardens Williamsburg | no usable read: Nov 20 is the last clean one; Nov 27 ($119.99) had leftover October text |
+
+A price drop over the weekend itself at those two parks would not show in our data. The table gives the dates, but the headline, the answer figure and the limits don't say it.
+
+Change on the page, the hub card, the CSV notes, meta/og text, structured data, and the /deals/ and D72 links that repeat the claim:
+
+1. Headline: "At 4 parks, Black Friday weekend wasn't the cheapest time to buy a pass". Answer figure: "0 of 4 cheaper", with the split among those four: 1 cost more (Tampa), 3 the same.
+2. Philadelphia and Williamsburg stay in the table and chart, marked "sale price read Nov 20, not on the weekend". Their rises are true as dated reads ($103.50 on Nov 13 to $119.25 on Nov 20; $112.99 on Nov 14 to $113.99 on Nov 20), so say them that way, not as Black Friday results.
+3. First line under Limits: "We didn't get a usable price at Sesame Place Philadelphia or Busch Gardens Williamsburg on Black Friday weekend. A lower price could have appeared then."
+4. "Buy in the presale" advice: limit it to the four parks.
+5. LEGOLAND New York: check docs/research/deal-checks-2026-11-27-legoland-passes.md for a Nov 27 read and add it if there is one.
+6. San Antonio: name the product as the "2027 Season Pass with Aquatica", not the Silver annual pass (a local site lists the two-park Silver at $104.99 in the presale; different product).
+
+Keep the URL. Note the correction and its date on the page.
+
+Rhea's 7 drafts (2026-12-28) carry the "six parks" sentence. Hold them until the page is corrected; the owner session then gives the corrected sentences.
