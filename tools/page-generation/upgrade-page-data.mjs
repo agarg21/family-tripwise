@@ -2296,6 +2296,7 @@ export const itineraryPages = {
       ["Give teens one real choice", "Use the older-kid guide when skyline, theatre, sports, art, food or a photo payoff should shape the day.", "../things-to-do/new-york-city-with-teens.html", "Open New York City with teens"],
       ["Choose the stay area", "Compare Upper West Side, Midtown, Downtown/Tribeca, Brooklyn and Long Island City by how far each day's trip back is.", "../where-to-stay/new-york-city-with-kids.html", "Compare New York City stay areas"],
       ["Compare named hotels", "Use the 12-hotel page for rough nightly totals, room setup, official facts, sampled online-review themes and maps.", "../where-to-stay/new-york-city-family-hotels.html", "Compare New York City family hotels"],
+      ["Pick cheaper dates", "The same hotels cost about twice as much for 4 on fall weekends as in late January and February. See every weekend we priced.", "../cheapest-time/new-york-city.html", "See the cheapest time to visit New York"],
       ["Add a snow tubing day", "For a winter day out, compare snow tubing parks near New York City by minimum height, riding with a parent and price.", "../ski/snow-tubing-near-new-york-city-with-kids.html", "Open snow tubing near New York City with kids"]
     ],
     answerBox: {

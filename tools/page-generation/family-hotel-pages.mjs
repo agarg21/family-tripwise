@@ -3044,7 +3044,7 @@ ${holidayTables}        </div>
           <h1>New York City Family Hotels</h1>
           ${contributorCredit()}
           <p>${esc(liveFour ? (holidayNames.length ? "12 family hotels, with weekend and holiday prices for 4" : "12 family hotels, with weekend prices for 4") : "12 family hotels")}: pick by kitchen, breakfast or pool.</p>
-          <p>Need bunk beds, two queens or a suite with a door? <a href="./new-york-city-family-hotel-rooms.html">Compare NYC hotel rooms by bed setup</a>.</p>
+          <p>Need bunk beds, two queens or a suite with a door? <a href="./new-york-city-family-hotel-rooms.html">Compare NYC hotel rooms by bed setup</a>. Dates flexible? <a href="../cheapest-time/new-york-city.html">See the cheapest time to visit New York</a>.</p>
         </div>
       </section>
 ${nycGlance(hotels, [

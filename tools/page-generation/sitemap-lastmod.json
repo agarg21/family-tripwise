@@ -485,6 +485,10 @@
       "sha256": "18f3a57cabc5414d8a9c2ac0aed381f87ba2b5bb74e9807ec166d12a5d5296e4",
       "lastmod": "2026-12-29"
     },
+    "cheapest-time/new-york-city.html": {
+      "sha256": "f84fcfaacc868c747564d0c0b62f254bc91c11d2ebb562f09f8b6e6736911ec1",
+      "lastmod": "2026-12-29"
+    },
     "where-to-stay/cancun-family-resorts.html": {
       "sha256": "fcbeaee940cc4ce4f697c5ae4943b20465d5814a6ee7d9e74c562344c3444514",
       "lastmod": "2026-12-25"
@@ -534,12 +538,12 @@
       "lastmod": "2026-12-27"
     },
     "where-to-stay/new-york-city-family-hotels.html": {
-      "sha256": "dbc646e17ac1076bb1e4513035e286a149f166a79bf3307e8db041d520f53700",
-      "lastmod": "2026-12-27"
+      "sha256": "a609caae8ec756605a9a2976627c0c774dfe5731cbf230eba9e65af932f1ac7a",
+      "lastmod": "2026-12-29"
     },
     "where-to-stay/new-york-city-family-hotel-rooms.html": {
-      "sha256": "85c0c6207fc690ad6f03311df75046a47db4558204bc5ea125a1edf46b7e1921",
-      "lastmod": "2026-12-27"
+      "sha256": "f784a087c9a56e60f0151f3adb4ea47edd63c0db7dcfba864715dbc621c58386",
+      "lastmod": "2026-12-29"
     },
     "where-to-stay/chicago-family-hotel-rooms.html": {
       "sha256": "931a91579770943af351665ec13270749e1bbf5af17f68c585de808b4e3eafb4",
@@ -626,7 +630,7 @@
       "lastmod": "2026-12-10"
     },
     "family-itinerary/new-york-city-with-kids.html": {
-      "sha256": "335631cc61da51af6f070d636bb31b7a84fb22293d9dfe68f4d89d503300c108",
+      "sha256": "fae66bcce9dcc6f7061daafffbd62b4bf53d6add51b2d52429577d3c5d55ed51",
       "lastmod": "2026-12-29"
     },
     "things-to-do/chicago-with-teens.html": {
