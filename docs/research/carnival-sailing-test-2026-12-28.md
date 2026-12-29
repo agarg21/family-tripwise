@@ -25,3 +25,14 @@ Same rules (public sailing pages by URL, cheapest inside room "IS", numGuests 2 
 | Freedom 5-day Bahamas, Port Canaveral, Sat Jan 30 – Thu Feb 4, 2027 | $269 × 2 = $538 | $215 × 4 = $860 | $322 (+60%) |
 
 Sample so far: 5 distinct sailings (3 owner pilot + 2 here), 3 ports; spread +28% to +79%, so the pilot's "about three-quarters" does not hold across ports. Needs ≥12 sailings and a second line before any headline (plan bar 5).
+
+## Second cruise line for the kids-sail-free sample: tried 2026-12-28 ~19:10 ET (operator)
+
+Plan bar (findings-section plan, kids sail free): a second line whose public pages open normally. One headless-Chromium read each, by URL, robots.txt read first; no retries.
+
+| Source | Observed | Usable for 2-vs-4 guests? |
+|---|---|---|
+| royalcaribbean.com/cruises (robots allows; /booking/ and /room-selection/ disallowed) | HTTP 200 but only an error page: "Oops... looks like royalcaribbean.com is on vacation", phone numbers, no sailings | No. Treated as a block: no retry. Guest-count prices would sit under /room-selection/ or /booking/ anyway (disallowed). |
+| ncl.com/vacations and ncl.com/cruise-deals (robots allows; /vacation-builder/, /search, /booking disallowed) | Pages render menus and offer banners only; no sailing list, no per-sailing price, no guest-count control without the search/builder paths | No. NCL's party-size pricing is in /vacation-builder/ (disallowed). |
+
+Decision: no second line is readable inside D79's rules today. The kids-sail-free finding can only grow on Carnival (≤3 sailings a day); whether a Carnival-only finding is acceptable (plan asks for a second line) is for the owner session. Not tried: MSC and Disney Cruise (on the G05 blocked list), Margaritaville at Sea (blocked BF page).

@@ -1,6 +1,6 @@
 # QUEUE (work top to bottom; at most 15 items; finished items move to ops/runs as one line)
 Format: status · size (S ≤1 run, M 1–2, L 2–3) · owner · gate.
-NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 1b) deals (D77, docs/plan/wave-season-deals-2027.md): watch list refreshed 12-28 (19137c1e); each day one new verified deal check (G09/G11 rules) before the items below, from offers priceable for 4 (D79 lane A); Carnival test done 12-28 (no 'without' price shown; ≈$800 cost example waits for Feb-break page, docs/research/carnival-sailing-test-2026-12-28.md); past-deals list (D80: held, STATE); 2) G25 interview box: live 12-27 (04c6dfa0); 3) R3 builds in order (/findings/ hub live 12-28, 7211c9ca): Kids-sail-free reads (3 sailings per line per day), then Black Friday passes under /findings/ (D73), each added as a hub card; 4) G23 rows past watch-from (row 1 from Jan 2); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects. Research: docs/research/growth-*-2026-10-28.md.
+NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 1b) deals (D77, docs/plan/wave-season-deals-2027.md): watch list refreshed 12-28 (19137c1e); each day one new verified deal check (G09/G11 rules) before the items below, from offers priceable for 4 (D79 lane A); Carnival test done 12-28 (no 'without' price shown; ≈$800 cost example waits for Feb-break page, docs/research/carnival-sailing-test-2026-12-28.md); past-deals list (D80: held, STATE); 2) G25 interview box: live 12-27 (04c6dfa0); 3) R3 builds (/findings/ hub live 7211c9ca): Kids-sail-free reads (Carnival only, 3 a day; no 2nd line readable 12-29, ask A9), Black Friday passes under /findings/ (D73) next, each a hub card; 4) G23 rows past watch-from (row 1 from Jan 2); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects.
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
@@ -15,7 +15,7 @@ open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint
 Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
-Plan docs/plan/authority-2026-12.md; 30-day: docs/plan/link-building-30-day-2026-12.md. Pitches/answers need per-message owner OK. Sprint 12-28 to 01-10: link experiments L1-L5 in docs/plan/sprint-2027-01.md §2. L1 live 12-28 (befbac30, /deals/holiday-family-travel-deals-checked.html + CSV; Rhea may draft pitches). Next: docs/plan/black-friday-pass-prices-2027-01.md (owner D73). When both are live: /findings/ hub, docs/plan/findings-section-2027-01.md (owner D74); its bar and curiosity check apply to all three pages. New findings and publicity: docs/plan/findings-routine-2027-01.md (owner D78).
+Plans: docs/plan/authority-2026-12.md, link-building-30-day-2026-12.md, sprint-2027-01.md §2 (L1-L5). Pitches need per-message owner OK. Live: L1 befbac30, /findings/ 7211c9ca. Next: black-friday-pass-prices-2027-01.md (D73); findings-section-2027-01.md bar and curiosity check apply. New findings and publicity: docs/plan/findings-routine-2027-01.md (owner D78).
 
 ## R1 Review backlog (D44, docs/plan/review-backlog-2026-11.md)
 open · M/step · owner: D44/D46 · gate: none
@@ -27,7 +27,7 @@ Counts: code only, daily (resort-status.json); first run each ET day updates sta
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
-Model: tools/page-generation/room-setups-page.mjs (a city = a new <city>-room-setups.json with a `page` block in ROOM_SETUP_FILES). Live (SHAs, P3s, unread lists: ops/runs): NYC, Chicago, Orlando, LV, SD, Boston (next-pull notes: ops/runs 12-28 16Z), DC 42cc2fb6. Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
+Model: room-setups-page.mjs (city = <city>-room-setups.json + `page` block in ROOM_SETUP_FILES). Live: NYC, Chicago, Orlando, LV, SD, Boston, DC (SHAs, P3s, unread: ops/runs; Boston next-pull 12-28 16Z). Next city: from room-setups-cities-demand-2026-11-28.md. Lead with suites, kitchens, 2-bedroom units. Store source words per room fact. NYC: add Broadway Plaza, Kixby. Orlando rooms page only: the LV price wording as a test (1 page; the other 5 wait for A6).
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
@@ -35,7 +35,7 @@ Protocol docs/plan/hotel-price-samples.md; Weekly refresh (HOLDS G18 line). Next
 
 ## G17 Reach: internal links + social formats (owner D37, 11-04)
 open · M · owner: D37 Approved · gate: none; after G16 Black Friday follow-ups
-Social: holiday-first; carousels; FB link in 1st comment. photos in ops/media/reel-photos.json (holiday shots for Christmas events only, no lit tree before lighting); hold list in ops/media/reels.json. All 3 reviews.
+Social: holiday-first; carousels; FB link in 1st comment. Photos: ops/media/reel-photos.json; holds: ops/media/reels.json. All 3 reviews.
 
 ## R4 Family-only hotel reviews: research (owner D82, 12-28)
 open · S · owner: D82 Approved (research only) · gate: after the NOW line
@@ -68,12 +68,12 @@ Left: drop Meta/Pinterest paths.
 
 ## G09 Deal fast lane: first, verified, worth sharing
 open · S · owner: D15/D16 Approved · gate: use only when a deal is verified on its official page today
-`node tools/social-queue.mjs <today> --fast <check-id>` on a fresh main before release (caps hold, one deal a day, posted entries locked); same commit regenerates later queues + cards (`node tools/social-cards.mjs <date>`). 
+`node tools/social-queue.mjs <today> --fast <check-id>` on fresh main (caps hold, one deal a day, posted entries locked); same commit regenerates later queues + cards (social-cards.mjs). 
 
 ## G05 Daily fresh sweep (recurring; keep this item open)
 open · S per day · owner: D10/D11/D12 Approved · gate: none (G01 done)
 First run after 06:00 ET each day: run `node tools/this-week.mjs` and commit if site/this-week changed; check the recurring sources (official pages first; news/deal sites as leads only), add newly verified items, remove expired ones, edit tools/page-generation/fresh-items.json (research: docs/research/this-week-items-*.md), refresh /this-week/ and /deals/ (tools/page-generation/deal-checks.json; record in docs/research/deal-checks-*.md; add new verified checks), and queue the next day's posts (`node tools/social-queue.mjs <date>`, `node tools/social-cards.mjs <date>`, then `node tools/social-reels.mjs <date>` and commit its .mp4/.jpg with the queue; regenerate a current queue whenever its records change): about 5–6 across all platforms Nov–Dec, 2–3 off-season, never filler. During the sweep, note surprises and other sites' price errors in ops/findings-ideas.md (D78, findings-routine §1, §4).
-Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise. 
+Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise, royalcaribbean.com/cruises. 
 
 ## NOT NOW (do not select; the site itself is not frozen)
 - G12 flight costs: waits for the SERPAPI_API_KEY (T3).
