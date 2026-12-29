@@ -106,6 +106,23 @@ export function conditionsTitle(name) {
   return options.find((o) => [...o].length <= TITLE_MAX) ?? options.at(-1);
 }
 
+// S4 (owner D84, 2026-12-28): the first 22 small-mountain pages test the words parents search for ("Holiday Valley
+// webcam", "Bromley snow report") against "Is <Resort> Open Today?" on the other 63. Replaces D68 on these only.
+export const SMALL_MOUNTAIN_TITLES = ["holiday-valley", "seven-springs", "windham", "hunter-mountain", "bear-creek", "greek-peak",
+  "massanutten", "wintergreen", "liberty", "bromley", "hidden-valley-pa", "jack-frost-big-boulder", "beech-mountain", "snow-trails",
+  "afton-alps", "buck-hill", "wilmot", "lutsen-mountains", "terry-peak", "tamarack", "mount-sunapee", "wisp"];
+/** S4 title, promising only what the page shows today: "Snow Report" only beside the resort's own dated snow numbers
+ * (resort-conditions-pages.md), "Lifts Open Today" (or "Trails") only beside today's or yesterday's count or the
+ * resort's own words about today; otherwise "Conditions". ≤60 characters, dropping tail words for long names. */
+export function smallMountainTitle(name, { snow = false, open = null } = {}) {
+  const opened = open === "trails" ? "Trails Open Today" : open ? "Lifts Open Today" : "";
+  const options = snow && opened ? [`${name} Webcams, Snow Report & ${opened}`, `${name} Webcams, Snow Report & ${opened.replace(" Today", "")}`, `${name} Webcams & Snow Report Today`]
+    : snow ? [`${name} Webcams & Snow Report Today`, `${name} Webcams & Snow Report`]
+    : opened ? [`${name} Webcams & ${opened}`, `${name} Webcams & ${opened.replace(" Today", "")}`]
+    : [`${name} Webcams and Conditions Today`, `${name} Webcams and Conditions`];
+  return options.find((o) => [...o].length <= TITLE_MAX) ?? `${name} Webcams`;
+}
+
 /** Answer first ("Is X open today?"), then the most useful facts that fit in 155 characters (Rhea picks 12-07 row 3). */
 // Prices are promised only when the page shows them (persona P2 12-27, Park City: the snippet promised adult and kid
 // lift ticket prices while the page said "Day prices not listed"); otherwise the snippet offers the ticket page link.
@@ -456,6 +473,13 @@ function siteSnow(r, today, observed = "") {
   // (The tile keeps ≤30 words: "yesterday" replaces the date.)
   const day = ageDays(live.read_et.date, today) === 1 ? "yesterday" : short(live.read_et.date);
   return `${parts.join(" · ")} (read ${day === "yesterday" ? `yesterday ${localTime(live.read_at, r)} ${zoneLabel(r)}` : `${localTime(live.read_at, r)} ${zoneLabel(r)} ${day}`})`;
+}
+
+/** What the page shows today, for the S4 title: the resort's own snow numbers, and a lift or trail count or its own words. */
+export function titleFacts(r, today) {
+  const live = liveStatus(r, today);
+  const counted = live && /lifts? open|trails? open/i.test(live.chip) ? (/lifts?/i.test(live.chip) ? "lifts" : "trails") : null;
+  return { snow: Boolean(siteSnow(r, today)), open: counted ?? (live ? "lifts" : null) };
 }
 
 function resortStatus(r, today) {
@@ -1011,7 +1035,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>${e(conditionsTitle(r.name))}</title>
+    <title>${e(SMALL_MOUNTAIN_TITLES.includes(slug) ? smallMountainTitle(r.name, titleFacts(r, today)) : conditionsTitle(r.name))}</title>
     <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : conditionsMeta(r.name, kidsBits, ticketSnippet(body)))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">

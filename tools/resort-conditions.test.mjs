@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, FEED_URL_2, FEED_URLS, newerFeed, clientScript, conditionsTitle, TITLE_MAX } from "./page-generation/resort-conditions-page.mjs";
+import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, FEED_URL_2, FEED_URLS, newerFeed, clientScript, conditionsTitle, TITLE_MAX, SMALL_MOUNTAIN_TITLES } from "./page-generation/resort-conditions-page.mjs";
 // These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
 process.env.NO_RESORT_RESEARCH = "1";
 
@@ -1032,7 +1032,9 @@ test("conditions titles ask 'Is <Resort> Open Today?' within 60 characters (pick
   const dir = new URL("../site/ski/", import.meta.url);
   for (const f of readdirSync(dir).filter((n) => n.endsWith("-conditions.html"))) {
     const t = readFileSync(new URL(f, dir), "utf8").match(/<title>([^<]*)<\/title>/)[1].replace(/&amp;/g, "&").replace(/&#39;/g, "'");
-    assert.ok([...t].length <= TITLE_MAX && /^Is .+ Open Today\?/.test(t), `${f}: ${t}`);
+    // S4 (D84): the first 22 small mountains test webcam titles instead.
+    const s4 = SMALL_MOUNTAIN_TITLES.includes(f.replace("-conditions.html", ""));
+    assert.ok([...t].length <= TITLE_MAX && (s4 ? /^.+ Webcams([ ,]|$)/.test(t) && !/Open Today\?/.test(t) : /^Is .+ Open Today\?/.test(t)), `${f}: ${t}`);
   }
 });
 
@@ -1393,4 +1395,20 @@ test("SC6 ski hub outlook: rain and cold by region, script only, never from an o
   assert.equal(els["ski-rain"].innerHTML, "");
   assert.equal(els["ski-rain-lead"].hidden, true);
   assert.equal(cell.innerHTML, "");
+});
+
+test("S4: the first 22 small mountains get webcam titles that promise only what the page shows (D84)", async () => {
+  const { smallMountainTitle, SMALL_MOUNTAIN_TITLES } = await import("./page-generation/resort-conditions-page.mjs");
+  assert.equal(SMALL_MOUNTAIN_TITLES.length, 22);
+  assert.equal(smallMountainTitle("Holiday Valley", { snow: true, open: "lifts" }), "Holiday Valley Webcams, Snow Report & Lifts Open Today");
+  assert.equal(smallMountainTitle("Wisp", { snow: true, open: "trails" }), "Wisp Webcams, Snow Report & Trails Open Today");
+  assert.equal(smallMountainTitle("Bromley", { snow: true }), "Bromley Webcams & Snow Report Today");
+  assert.equal(smallMountainTitle("Greek Peak", {}), "Greek Peak Webcams and Conditions Today");
+  // No snow numbers: never "Snow Report"; long names drop tail words, never pass 60 characters.
+  assert.ok(!/Snow Report/.test(smallMountainTitle("Hunter Mountain", { open: "lifts" })));
+  for (const name of ["Jack Frost Big Boulder", "Hidden Valley PA", "Lutsen Mountains"]) for (const snow of [true, false]) for (const open of [null, "lifts", "trails"]) {
+    assert.ok([...smallMountainTitle(name, { snow, open })].length <= TITLE_MAX);
+  }
+  const { existsSync } = await import("node:fs");
+  for (const slug of SMALL_MOUNTAIN_TITLES) assert.ok(existsSync(new URL(`../site/ski/${slug}-conditions.html`, import.meta.url)), slug);
 });
