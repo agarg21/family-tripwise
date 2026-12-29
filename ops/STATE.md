@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=6
-run: {id: 2026-12-29T11:04:05Z, started_at: 2026-12-29T11:04:05Z}
-last_public_release: e29f7f49 12-29 09Z ski R2: forecast tile no longer contradicts the ski-hours table ("No rain forecast 9am to 4pm <day>; rain or a mix likely outside those hours"); before: e95ec42f ski S1c slice 1
+today: 2026-12-29 transactions=7
+run: none
+last_public_release: c4d845dc 12-29 11Z R3 D73 live correction: Black Friday passes finding now '0 of 4' (parks read Nov 26-30), Philadelphia/Williamsburg/LEGOLAND NY not counted, dated correction note; before: e29f7f49 ski R2
 active: none
 
 ## Holds (what, unblock)
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 11Z run (Dec 29 ET): live correction c4d845dc: /findings/ Black Friday passes page and hub card now count only the 4 parks read on Black Friday weekend ('0 of 4': Tampa more, 3 same); Philadelphia, Williamsburg (Nov 20 reads) and LEGOLAND NY marked not counted; SA pass named '2027 Season Pass with Aquatica'; 'Corrected Dec 29' note. Persona 3.83, design 4.0, integrity PASS (3 cycles). Rhea's drafts can now take the owner session's corrected sentences. NEXT: G05 sweep (Dec 30 posts), S1c slice 2 / S1d after 18:30Z reads.
 - 12-29 10Z run (Dec 29 ET): St. John the Divine /visit re-read (Dec 28 copy): no New Year's hours posted, page already says so; no public change, hold closed. NEXT: G05 sweep after 06:00 ET, S1c slice 2 / S1d after 18:30Z reads, SeaWorld Fun Card refresh Dec 30.
-- 12-29 09Z run (Dec 29 ET): ski R2 live e29f7f49: forecast tile says "No rain forecast 9am to 4pm <day>; rain or a mix likely/possible outside those hours" when ski hours are dry in a wet 24 h (Bear Creek, Liberty, Massanutten today), so it no longer contradicts the ski-day table. Stopped after one transaction (another full one would not finish in the window). NEXT: G05 sweep after 06:00 ET, S1c slice 2 / S1d (needs today's reads after 18:30Z), SeaWorld Fun Card refresh Dec 30.
