@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=15
-run: {id: 2026-12-29T18:04:15Z, started_at: 2026-12-29T18:04:15Z}
-last_public_release: ecc57a54 12-29 17Z ski S5: footer ski rows link the 22 small mountains; before: 842ffe71 S4 titles
+today: 2026-12-29 transactions=16
+run: none
+last_public_release: 91a99039 12-29 18Z G26 /cheapest-time/new-york-city.html (new page); before: ecc57a54 S5 footer ski rows
 active: none
 
 ## Holds (what, unblock)
@@ -20,7 +20,7 @@ active: none
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. All 30 hand price lists re-read Dec 26-27 (list: ops/runs 12-28 01Z); they hide Jan 26. Killington 'remains closed' is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
-- GSC: newest snapshot 12-28, collected 20:51Z (data to Dec 26: 44 clicks / 13,144 impr., 166/191 priority indexed); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
+- GSC: newest snapshot 12-29 (daily capture 37477a2d; pointer not yet re-read), before: 12-28, collected 20:51Z (data to Dec 26: 44 clicks / 13,144 impr., 166/191 priority indexed); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
 - D80 past-deals list HELD: q/D80-past-deals (60e4a362): integrity PASS_WITH_P3, design 4.14 PASS, persona 3.93 (A 4/3/4/4/3, B 5/4/4/4/4, C 4/4/5/4/3): only the unchanged top fails (one open deal, SoCal residents only). Release when /deals/ has an open real deal for families outside SoCal: merge main, regenerate, re-run persona only.
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 18Z run (Dec 29 ET): G26 page 1 live 91a99039: /cheapest-time/new-york-city.html (14 weekends of 2027, family of 4, Google Hotels listings seen Dec 29; late Jan/Feb ≈ $319 a night vs Oct 15-17 $742; 4-hotel table; CSV + Dataset markup); links from NYC hotels, rooms, itinerary. Reviews: integrity FAIL (2 P2) -> PASS_WITH_P3; persona 3.83 -> 4.17; design FAIL (P2 $321/$319) -> 4.1 PASS_WITH_P3. resort-status.yml dispatched 18:33Z (no Dec 29 read). Page throws from Jan 29: HOLDS 01-04. NEXT: trend flag (1 new), daily deal check Dec 29, S2, S1c after the read lands.
 - 12-29 17Z run (Dec 29 ET): S5 live ecc57a54: footer ski rows on all pages now list the 22 small mountains (Eastern 15, Midwest and western 7), not the 31 famous resorts; nearby lists put hand-kept resorts first within the same state/region so they keep inbound links (Jackson Hole 2 -> 15). Reviews: integrity FAIL (P1 inbound test) -> PASS_WITH_P3; persona 3.67 (clarity 4 each; guide bar); design 4.0. 4 normal trend flags dropped. NEXT: S2; S1c slice 2 / S1d after 18:30Z; daily deal check Dec 29 still open.
-- 12-29 16Z run (Dec 29 ET): S4 live 842ffe71: 22 small-mountain titles now "<R> Webcam Links[, Snow Report][, Snow Forecast] & Lift Status" per what each page shows (no "Today": morning pages show yesterday's read). Reviews: integrity PASS_WITH_P3, persona 3.5 (clarity 4 each; guide bar), design 3.86. Open P2 (old, D85.2): "Check the resort" card + "Is X open today?" snippet on no-count pages (Greek Peak, Tamarack, Bromley...): S1c/S1d. NEXT: S5, S2; S1c slice 2 / S1d after 18:30Z.
