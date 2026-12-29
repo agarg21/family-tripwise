@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-28 transactions=23
-run: {id: 2026-12-29T04:03:47Z, started_at: 2026-12-29T04:03:47Z}
-last_public_release: 5b2d4e9c 12-29 03Z S0 (D85): 54 research-only ski pages keep their lift count with JS on (live Terry Peak 4 of 5, Afton 11 of 20); before: c5dc6100 R3 D73 pass prices
+today: 2026-12-28 transactions=24
+run: none
+last_public_release: 38057f7d 12-29 04Z ski S1a (R1+R3): Liberty "Not open yet this season" quoting its page; forecast link "See each day's weather" on all ski pages; before: 5b2d4e9c S0
 active: none
 
 ## Holds (what, unblock)
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 04Z run (Dec 28 ET): ski S1a released 38057f7d (integrity PASS_WITH_P3 after one fix cycle, persona 4.17, design 3.86 PASS by D85 rule 1); live Liberty tile verified with JS on. Stopped after one (S1b wouldn't finish in the window). NEXT: ski S1b (R6 snow labels), then S2/R2; Dec 29 HOLDS + G05 sweep after 06:00 ET.
 - 12-29 03Z run (Dec 28 ET): S0 released 5b2d4e9c on owner D85 (main merged clean, tests + seo-qa pass, local and live Chromium with JS on show Terry Peak 4 of 5 lifts, Afton 11 of 20). Design old findings queued as ski P1 (photos), not held (D85 rule 1). Stopped after one: S1 is L and could not finish in the window. NEXT: ski S1 (D84, now unblocked for photos); Dec 29 HOLDS + G05 sweep after 06:00 ET.
-- 12-29 02Z run (Dec 28 ET): S0 ski lift-count fix built and tested (q/S0 79d715aa), integrity + persona pass, design 3.86 on the unchanged ski template (no photo): HELD, owner asked. Same design gap will block S1-S3 releases until a ski photo/cam still exists. S1 not started (L, can't finish in window). NEXT: S0 on owner yes; Dec 29 HOLDS + G05 after 06:00 ET.
