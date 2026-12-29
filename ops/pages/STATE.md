@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: 2026-12-29 18:45 ET (page lane)
 today: 2026-12-29 pages=3
 template: 1 free museum days: Chicago, New York City, Houston live 12-29 (8bc281d1); San Francisco, Los Angeles left of the first five
 next: build tools/page-generation/free-museum-days/san-francisco.json, then los-angeles.json, from ops/pages/research-sf-la-free-days-2026-12-29.md plus its "still to read" list; add each slug to FREE_MUSEUM_CITIES (free-museum-days-page.mjs), FREE_MUSEUM_GUIDES (site-chrome.mjs), DESTINATIONS (link-previews.mjs) and ops/gsc-monitor.json; request a photo through tools/images/commons-images.json on a q/ branch and dispatch self-host-images.yml; then node tools/page-og-images.mjs and node tools/site-quality.mjs --write-baseline
