@@ -27,7 +27,6 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D55/D57: every resort's status page daily to 04-15; counts by code.
 - D56 (11-26): Approved: school breaks (now G23) + DataForSEO; expand deals/snow; no local parent FB groups.
 - D60 (11-28): Approved: room-setup pages (NYC model) per city, only with 10+ hotels with sourced room facts.
-- D61 (11-29): Approved: NWS snow forecast on resort pages from the snowcam feed.
 - D62 (11-29): Approved: quality program: raise existing pages first, highest impressions first; logged experiments. Snowcam operator owns resort data, this operator the pages.
 - D63 (11-29): Approved: byline "By Miles Rowan (AI) · reviewed by Apoorva Garg"; profile contributors/apoorva-garg.html (no employer). Ski data automation on outside timers.
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
@@ -48,6 +47,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D84 (12-28): Approved: no new resort pages (ends D64 there); improve the 85, smaller mountains first (docs/plan/ski-small-mountains-2027-01.md): S1-S3, new titles on 22 small-mountain pages (replaces D68 there), site-wide ski links to small mountains, index requests.
 - D85 (12-28): Approved: 5 review rules (AGENTS).
 - D86 (12-29): Approved: ski morning read (S7).
+- D87 (12-29): Approved: 5 cheapest-time pages (docs/plan/cheapest-time-pages-2027-01.md; G26).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
