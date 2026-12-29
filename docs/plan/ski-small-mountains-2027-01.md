@@ -46,6 +46,10 @@ Do these with S1-S3; "all" means the shared template, so every resort page gets 
 | R8 (P2) | Pages for neighbouring hills hardly mention each other, and much of the page is the same text everywhere. | "Nearby hills today": 3 or 4 nearby resorts with today's lift count, snow depth and read time, each linked. Data we already collect daily, useful for choosing, and the internal links these pages lack | first 22, then all |
 | R9 (P3) | "Last daylight look" at 5:26pm ET, after sunset, on several pages. | Ask the snowcam operator (ops/data-requests.md) to end last_read at local sunset | data request |
 
+| R10 (P1, 2026-12-29) | Fresh snow is buried. After the Dec 28 storm the NOAA estimate gave Hunter about 16 in., Windham 12, Killington 11, Stowe 11, Mount Snow 9 (24 hours to 7am ET Dec 29). Hunter's headline tile says "About 1 in. in 24 hours" (the forecast), the 16 in. is in the small text, and the cam box says "New snow: Light". | When 3 in. or more has fallen, headline it: "About 16 in. fell in the last 24 hours (NOAA estimate)", with the forecast second. Hide the cam's "Light" or "None" for new snow when it disagrees with NOAA by that much, and log it for the snowcam operator (ops/data-requests.md). | all |
+
+Timely while it lasts (through New Year's weekend): the storm is a reason to look at our NYC-area ski pages now. If a This week item or post fits, use the usual verification and review rules: snow figures labelled NOAA estimate with their time, and lifts open from today's read, not yesterday's.
+
 Not checked in this review: whether each cam link opens the right cam, and ticket prices against the resorts' pages (last read Dec 26).
 
 ## Work, in order
@@ -56,7 +60,8 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 - S1b: labels the reader misses (R6), so saved snow depths show.
 - S1c: open today in the resort's own words, for pages with no count, only from a line that is clearly about the mountain today. First 22, then the rest.
 - S1d: count parsers for the resorts among the first 22 that still have none, a few resorts per run.
-- S2, S4, S5 and the other R rows don't need new reads. When S1c or S1d is waiting for the day's 18:30Z read, take the next of these instead: S4 (22 titles), S5 (site-wide links), S2, then R4, R5, R7, R8.
+- 2026-12-29 09:40 ET check: S0 holds; S1a, S1b, S1c slice 1 and R2 are live and correct. 46 of 85 pages still say "Check the resort". No ski release since 05:40 ET because runs waited for the 18:30Z read. S6 waits for S2.
+- S2, S4, S5, R10 and the other R rows don't need new reads. When S1c or S1d is waiting for the day's 18:30Z read, take the next of these instead: S4 (22 titles), S5 (site-wide links), S2, then R4, R5, R7, R8.
 
 | # | Change | Scope | Approval | Status |
 |---|---|---|---|---|
