@@ -155,9 +155,13 @@ test("S1c parseSnow: the resort's own words that the whole mountain is open or c
   const ashland = "Due to Current & Predicted High Wind Conditions, Mt. Ashland Will be Closed to all Guests Today";
   assert.deepEqual(parseSnow([ashland, "Closed"]), { today_words: { state: "closed", quote: ashland } });
   for (const l of ["are open today?", "Snowdon Six will be closed today", "The gondola is open today", "Tubing is closed today", "Lift 3 closed today", "closed today",
-    "All terrain is not open today", "28″ of Fresh Snow. 100% Open. Click Here to Read More", "Copper is open for skiing & riding for the 26/27 season!", "Old 40 Bar & Grill: open 7 days a week", "Closed for the Day"])
+    "All terrain is not open today", "28″ of Fresh Snow. 100% Open. Click Here to Read More", "Copper is open for skiing & riding for the 26/27 season!", "Old 40 Bar & Grill: open 7 days a week", "Closed for the Day",
+    "Lifts Open Today", "Lifts Open Today | 0", "Lifts open today: 0 of 7", "Opening Day! Lifts open today at 9", "Beginner lifts open today at 9",
+    "Bear Mountain closed today", "Summit Express lift will be closed for operations today", "North Peak lift closed for operations today", "Mountain Room closed today", "Mountain Kids Club closed today"])
     assert.equal(parseSnow([l]).today_words, undefined, l);
-  assert.equal(parseSnow(["Lifts open today at 9", "Mountain closed today"]).today_words, undefined, "open and closed together: none");
+  assert.equal(parseSnow(["Lifts open today at 9", "The mountain is closed today"]).today_words, undefined, "open and closed together: none");
   assert.equal(parseSnow(["Lifts open today at 9", "closed", "script status: closed"]).today_words, undefined, "a site status that disagrees: none");
+  assert.deepEqual(parseSnow(["The mountain is closed today due to wind"]).today_words, { state: "closed", quote: "The mountain is closed today due to wind" });
+  assert.deepEqual(parseSnow(["The resort is open today, 9am to 4pm"]).today_words, { state: "open", quote: "The resort is open today, 9am to 4pm" });
   assert.equal(parseSnow(["script note: Lifts open today"]).today_words, undefined, "script values never count");
 });

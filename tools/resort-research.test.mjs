@@ -266,7 +266,7 @@ test("S1c: with no count, the resort's own 'open today' or 'closed today' words 
   assert.match(visible(html), /Okemo(?: Mountain(?: Resort)?)?(?:'|&#39;)s page said \u201cLifts open today at 8 AM\.\u201d \(1:30pm ET Dec\s28\)/);
   assert.doesNotMatch(visible(html), /Check the resort/);
   const y = visible(resortPage("okemo", data, "2026-12-29", null, new Date("2026-12-29T14:00:00Z"), { resorts: { okemo: read } }));
-  assert.match(y, /Open yesterday\s+Okemo[^\u201c]*page said \u201cLifts open today at 8 AM\.\u201d \(yesterday, 1:30pm ET Dec\s28\)/, "a day-old read says so");
+  assert.match(y, /Open yesterday\s+Yesterday \(1:30pm ET Dec\s28\), Okemo(?:'|&#39;)s page said \u201cLifts open today at 8 AM\.\u201d/, "a day-old read says so, date first");
   const closed = resortPage("okemo", data, "2026-12-28", null, now, { resorts: { okemo: { ...read, today_words: { state: "closed", quote: "Okemo Will be Closed to all Guests Today" } } } });
   assert.match(closed, /deal-verdict-skip">Closed today/);
   const w = Object.entries(data.resorts).find(([, x]) => typeof x.lifts_total === "number");
@@ -275,4 +275,6 @@ test("S1c: with no count, the resort's own 'open today' or 'closed today' words 
   assert.doesNotMatch(counted, /Open today/, "a lift count wins over words");
   const old = visible(resortPage("okemo", data, "2026-12-30", null, new Date("2026-12-30T14:00:00Z"), { resorts: { okemo: read } }));
   assert.doesNotMatch(old, /Open (today|yesterday)/, "a read older than yesterday never shows");
+  const night = { ...read, read_at: "2026-12-29T01:00:00.000Z", read_et: { date: "2026-12-28", time: "20:00" } };
+  assert.doesNotMatch(visible(resortPage("okemo", data, "2026-12-28", null, new Date("2026-12-29T02:00:00Z"), { resorts: { okemo: night } })), /Open (today|yesterday)/, "a read outside lift hours never shows");
 });
