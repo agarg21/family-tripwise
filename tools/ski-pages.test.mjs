@@ -144,15 +144,27 @@ test("G16 row 12: Chicago family-of-4 totals match the posted prices, hide after
   assert.doesNotMatch(on, /none of the five was running|plans Friday, Dec 18/);
 });
 
-// Build day for the Christmas-week status tests: Dec 28, or the latest daily code read through Dec 31 (a build before a read skips it).
-const readDay = () => { const r = JSON.parse(readFileSync(new URL("./page-generation/resort-status.json", import.meta.url), "utf8")).resorts ?? {}; const last = Object.values(r).map((x) => x.read_et?.date ?? "").sort().at(-1) ?? ""; return last > "2026-12-28" && last <= "2026-12-31" ? last : "2026-12-28"; };
-// Dec reads are gone 8 days after the read day (Jan 5 for Dec 28 reads).
+// Christmas-week status tests: built on Dec 29 against the Dec 29 daily code reads, pinned here (counts copied from
+// resort-status.json, read 13:32-13:35 ET; all six feeds, also used by the DC test) so a later automatic read cannot change them. They used the live file
+// and stopped at Dec 31, which turned every deploy red from the first Jan 1 read (QUEUE live defect, 12-29).
+const PINNED_DAY = "2026-12-29";
+const pinnedRead = (counts) => ({ read_et: { date: PINNED_DAY, time: "13:35" }, ...counts });
+const PINNED_READS = {
+  "hunter-mountain": pinnedRead({ lifts: [6, 12], trails: [16, 71] }),
+  wilmot: pinnedRead({ lifts: [3, 12], trails: [8, 26] }),
+  wisp: pinnedRead({ trails: [7, 33] }),
+  wintergreen: pinnedRead({ trails: [12, 28] }),
+  liberty: pinnedRead({ lifts: [0, 7], trails: [0, 20] }),
+  "brian-head": pinnedRead({ trails: [73, 73] })
+};
+const readDay = () => PINNED_DAY;
+// Dec reads are gone 8 days after the read day (Jan 6 for the Dec 29 reads).
 const readGone = () => new Date(Date.parse(`${readDay()}T12:00:00Z`) + 8 * 86400000).toISOString().slice(0, 10);
 
 test("G16 row 12 (12-21): Chicago says which hills are open in Christmas week, and dated lines leave", () => {
   const data = skiData();
   const chi = data.cities.chicago;
-  const flat = (day) => visible(skiPage("chicago", data, day)).replace(/\s+/g, " ");
+  const flat = (day) => visible(skiPage("chicago", data, day, PINNED_READS)).replace(/\s+/g, " ");
   assert.ok(chi.hills.every((h) => h.status), "every hill says open or not");
   // 12-26 status re-read (OnTheSnow, Dec 26): a build before a read throws, so the page is built from Dec 26; the
   // Christmas Eve and Day lines (to Dec 24 and Dec 25) can no longer render and are only checked as gone.
@@ -251,7 +263,7 @@ test("G16 row 12: Las Vegas starting totals match the posted prices, hide after 
 test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christmas week, then leave", () => {
   const data = skiData();
   const dc = data.cities["washington-dc"];
-  const flat = (day) => visible(skiPage("washington-dc", data, day)).replace(/\s+/g, " ");
+  const flat = (day) => visible(skiPage("washington-dc", data, day, PINNED_READS)).replace(/\s+/g, " ");
   const hill = (id) => dc.hills.find((h) => h.id === id);
   // Build day moved from Dec 20 to Dec 25, then Dec 26 (12-26 status re-reads). The 40% sale (to Dec 20) and the
   // Christmas Day line (to Dec 25) can no longer render; the second is checked as gone below.
@@ -295,7 +307,7 @@ test("G16 row 12 (12-19): DC open-or-not lines and holiday prices show in Christ
 test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and dated lines leave", () => {
   const data = skiData();
   const ny = data.cities["new-york-city"];
-  const flat = (day) => visible(skiPage("new-york-city", data, day)).replace(/\s+/g, " ");
+  const flat = (day) => visible(skiPage("new-york-city", data, day, PINNED_READS)).replace(/\s+/g, " ");
   const hill = (id) => ny.hills.find((h) => h.id === id);
   assert.ok(ny.hills.every((h) => h.status), "every hill says open or not");
   // Build day moved to Dec 25: Mountain Creek's status is now read on its own pages that day (validation rejects a read after the build day).
