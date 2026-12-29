@@ -1,7 +1,7 @@
 # Journalist requests log (Rhea)
 
-Requests scanned from Qwoted, Source of Sources and Featured digests (hello@familytripwise.com). Outlet, topic and deadline only; no names or email addresses (public repo).
-Fit rule: exact-fit family travel or parenting request where the site has an observed, dated number. Drafts go to Apoorva's Gmail Drafts; he edits and sends.
+Requests scanned from Qwoted and Featured emails (hello@familytripwise.com). Source of Sources scans ended 2026-12-27 (owner): its emails are never read, scanned or drafted from; the SOS rows below are history. Outlet, topic and deadline only; no names or email addresses (public repo).
+Fit rule: exact-fit family travel or parenting request where the site has an observed, dated number. Drafts are emailed to hello@familytripwise.com (from 2026-12-28, owner D81); each goes out only after Apoorva's OK.
 Deadline column feeds APO-43 (does a Tue/Fri scan miss requests?).
 
 | Scan | Source | Outlet | Topic | Deadline | Seen before deadline? | Decision | Draft |
@@ -42,3 +42,5 @@ Scan notes
 - 2026-12-22, R3 (Orlando Parenting): draft refreshed to match our page as updated Dec 21, then sent the same day (owner OK), bounced, and resent to the masthead's general inbox (ops/outreach-2026-12.md).
 - 2026-12-25: 4 new SOS digests (Dec 22-23, 30 queries plus 2 of our own) and 1 new Featured match; no Qwoted digest since Dec 7. 0 fits, 0 relevant misses. Running total: 6 scans, 0 fits, 0 relevant misses. Our own two source requests (connecting rooms, kids' first ski lesson; deadline Jan 11) ran in SOS on Dec 22 and 23.
 - 2026-12-25, R3: no reply found from Orlando Parenting, El Diario or Weekend Wild; no bounce found for the Orlando resend.
+- 2026-12-28 (ET; Tue routine): Qwoted and Featured only from now on. 1 Featured match (Dec 28), the same Cruise America RV request logged Dec 22: skip again. No Qwoted email. 0 fits. Running total: 7 scans, 0 fits, 0 relevant misses.
+- 2026-12-28, R3: finding 1 (Black Friday pass prices) is live; 7 pitches drafted, none sent (ops/outreach-2026-12.md). No reply found to the earlier pitches. Corrections table empty.
