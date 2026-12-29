@@ -4,7 +4,7 @@
 // 6 hours the card says "No read" and makes no condition claim. Dollar figures hide 30 days after their read.
 import { readFileSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
-import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
+import { siteHeader, siteEnd, addHolidayLink, SMALL_MOUNTAINS } from "./site-chrome.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
@@ -108,9 +108,7 @@ export function conditionsTitle(name) {
 
 // S4 (owner D84, 2026-12-28): the first 22 small-mountain pages test the words parents search for ("Holiday Valley
 // webcam", "Bromley snow report") against "Is <Resort> Open Today?" on the other 63. Replaces D68 on these only.
-export const SMALL_MOUNTAIN_TITLES = ["holiday-valley", "seven-springs", "windham", "hunter-mountain", "bear-creek", "greek-peak",
-  "massanutten", "wintergreen", "liberty", "bromley", "hidden-valley-pa", "jack-frost-big-boulder", "beech-mountain", "snow-trails",
-  "afton-alps", "buck-hill", "wilmot", "lutsen-mountains", "terry-peak", "tamarack", "mount-sunapee", "wisp"];
+export const SMALL_MOUNTAIN_TITLES = SMALL_MOUNTAINS;
 /** S4 title, promising only what the page shows whatever the hour (reviews 12-29: a morning visitor sees yesterday's
  * read, so no "Today"; a closed resort's count is a "Lift Status", not "Lifts Open"; the cams are links and our read,
  * not pictures): "Snow Report" only beside the resort's own dated snow depth (resort-conditions-pages.md; a NOAA line

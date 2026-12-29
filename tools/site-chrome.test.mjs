@@ -69,7 +69,7 @@ test("each guide lists its destination's other guides, and hotel lists link itin
       assert.ok(related, `${path} lacks related guides`);
       const targets = new Set([...related[0].matchAll(/href="([^"]+)"/g)].map((m) => resolveHref(m[1], path)));
       // Far ski pages (NO_HOLIDAY_NUDGE) list every other ski page, not the city's own guides (persona P2 11-18).
-      // Other pages list the city's guides and the eastern conditions pages; western ones sit in the footer's
+      // Other pages list the city's guides and the eastern conditions pages; western ones sit on the /ski/ hub (S5: the footer lists the 22 small mountains)
       // western row (persona P3 11-16/17: Utah resorts under "More New York City family guides").
       const western = (p, label) => /^ski\/.+-conditions\.html$/.test(p) && skiRegion(p, label) === "west";
       for (const [other, label] of d.guides) if (other !== path && (NO_HOLIDAY_NUDGE.has(path) ? other.startsWith("ski/") : !western(other, label))) assert.ok(targets.has(other), `${path} misses ${other}`);
@@ -145,24 +145,25 @@ test("G17: the menu lists the holiday guides and marks only the current one", as
   assert.ok(header.includes('aria-label="Christmas with kids: Chicago"'));
 });
 
-test("G19: the footer lists ski conditions pages on eastern and western lines, not under New York City", async () => {
-  const { siteFooter } = await import("./page-generation/site-chrome.mjs");
-  const footer = siteFooter("../", "ski/vail-conditions.html");
+test("G19/S5: the footer's ski rows link the 22 small mountains, not the famous resorts, never under New York City", async () => {
+  const { siteFooter, SMALL_MOUNTAINS } = await import("./page-generation/site-chrome.mjs");
+  const footer = siteFooter("../", "ski/wisp-conditions.html");
   const rows = [...footer.matchAll(/<li><span class="guide-directory-city">([^<]+):<\/span>(.*?)<\/li>/g)].map((m) => [m[1], m[2]]);
   const nyc = rows.find(([n]) => n === "New York City")[1];
   assert.doesNotMatch(nyc, /-conditions\.html/);
   assert.match(nyc, /skiing-near-new-york-city-with-kids\.html/);
   const east = rows.find(([n]) => n === "Eastern ski conditions")[1];
-  const west = rows.find(([n]) => n === "Western ski conditions")[1];
-  assert.match(east, /okemo-conditions\.html/);
-  assert.match(west, /vail-conditions\.html" aria-current="page"/);
-  assert.doesNotMatch(east, /vail|snowbird|jackson-hole/);
-  assert.doesNotMatch(west, /okemo|seven-springs|stowe/);
-  // Every hand-kept conditions page is still in the footer (inbound links unchanged); the D64 sprint pages are
-  // reached from the "Ski resorts" row's hub link instead.
+  const west = rows.find(([n]) => n === "Midwest and western ski conditions")[1];
+  assert.match(east, /wisp-conditions\.html" aria-current="page"/);
+  assert.match(east, /hunter-mountain-conditions\.html/);
+  assert.match(west, /lutsen-mountains-conditions\.html/);
+  assert.doesNotMatch(east, /lutsen|terry-peak|tamarack|wilmot|snow-trails/);
+  assert.doesNotMatch(west, /hunter|wisp|bromley|beech-mountain/);
+  const cams = [...footer.matchAll(/href="\.\.\/(ski\/[^"]+-conditions\.html)"/g)].map((m) => m[1]);
+  assert.deepEqual(cams.sort(), SMALL_MOUNTAINS.map((s) => `ski/${s}-conditions.html`).sort());
+  for (const famous of ["breckenridge", "vail", "park-city", "stowe", "alta"]) assert.ok(!footer.includes(`ski/${famous}-conditions.html`), famous);
+  // The famous resorts stay one click from every page through the hub link in the "Ski resorts" row.
   assert.match(footer, /href="\.\.\/ski\/index\.html"/);
-  const cams = destinations.filter((d) => !d.skiHub).flatMap((d) => d.guides).filter(([p]) => /^ski\/.+-conditions\.html$/.test(p));
-  for (const [p] of cams) assert.ok(footer.includes(`href="../${p}"`), p);
 });
 
 test("G19 P3: the NYC ski guide link names itself in the footer (no vague \"Skiing nearby\")", () => {
