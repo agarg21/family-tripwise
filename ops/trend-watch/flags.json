@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-37ebba9f9d",
+      "city": "Orlando",
+      "title": "Ring in 2027: New Year's Eve events across Central Florida",
+      "links": [
+        {
+          "outlet": "Orlando Weekly",
+          "url": "https://www.orlandoweekly.com/arts/ring-in-2027-new-years-eve-events-across-central-florida/",
+          "published": "2026-12-29T17:58Z"
+        }
+      ],
+      "first_seen": "2026-12-29T18:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family friendly",
+          "topic:new year's eve,zoo"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "new year's eve",
+        "zoo",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
