@@ -36,9 +36,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D68 (12-07): Approved: ski title "Is <Resort> Open Today?", all pages.
 - D69/D70 (12-24/26): Approved: GA4, no EU/UK cookies, totals-only daily snapshot, in_app tag (docs/plan/analytics-2026-12.md).
 - D71 (12-27): Approved: sprint mode, docs/plan/sprint-2027-01.md.
-- D72 (12-27): Approved: docs/plan/deal-reality-check-2027-01.md.
-- D73 (12-27): Approved: docs/plan/black-friday-pass-prices-2027-01.md.
-- D74 (12-27): Approved: docs/plan/findings-section-2027-01.md.
+- D72/D73/D74 (12-27): Approved: docs/plan/ deal-reality-check-2027-01.md, black-friday-pass-prices-2027-01.md, findings-section-2027-01.md.
 - D75 (12-27): Approved: parent interview box, 5 cities (docs/plan/parent-interviews-2026-12.md; G25).
 - D77 (12-27): Approved: wave-season deals now: one verified deal check a day + watch-list refresh (docs/plan/wave-season-deals-2027.md; G23 row 7).
 - D78 (12-28): Approved: findings routine + two-week price check (≤$2 of D8), docs/plan/findings-routine-2027-01.md.
@@ -48,6 +46,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D82 (12-28): Approved: research only on family-only hotel reviews (docs/plan/family-reviews-research-2026-12.md; R4).
 - D83 (12-28): Approved: improve the 7 itinerary pages this sprint, after deals and findings (docs/plan/sprint-2027-01.md §6).
 - D84 (12-28): Approved: no new resort pages (ends that part of D54/D64); improve the 85 live ones quickly, smaller mountains first (docs/plan/ski-small-mountains-2027-01.md): S1-S3, new titles on 22 small-mountain pages (replaces D68 there), site-wide ski links to small mountains, index requests.
+- D85 (12-28): Approved: release S0 now; 5 review rules (AGENTS).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
