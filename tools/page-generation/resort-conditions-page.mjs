@@ -985,7 +985,7 @@ const DAY_KEYS = ["date", "temp_high_f", "temp_low_f", "wind_chill_low_f", "gust
 const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
 const slimForecast = (f) => ({ ...pick(f, ["snow_next24_in", "snow_next72_in", "precip_chance_next24_pct", "fetched_at", "source_url", "elev_ft"]), ...(Array.isArray(f.days) ? { days: f.days.map((d) => pick(d ?? {}, DAY_KEYS)) } : {}) });
 function clientConfig(slug, r, entry, read, now = new Date()) {
-  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "cams_stalled", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open"];
+  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "cams_stalled", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open", "research_only"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
     ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: slimForecast(entry.forecast) } : {}),
     ...(entry?.observed_snow && observedLine(entry.observed_snow, r, now) ? { observed: entry.observed_snow } : {}),

@@ -203,3 +203,32 @@ test("one Kids' tickets row in the details list when a hand-kept line already co
     assert.ok((html.match(/<dt>Kids&#39; tickets<\/dt>/g) ?? []).length <= 1, `${slug}: two Kids' tickets rows`);
   }
 });
+
+test("S0: the lift count the page script draws equals the one in the HTML, for every resort page (research-only included)", async () => {
+  const vm = await import("node:vm");
+  const { resortPage, clientScript, allResortSlugs, resortData } = await import("./page-generation/resort-conditions-page.mjs");
+  const unescape = (v) => v.replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
+  const now = new Date("2026-12-28T19:00:00Z"), day = "2026-12-28";
+  const chip = (html) => visible(html).match(/\b(\d+ of \d+ (?:lifts|trails) open|No (?:lifts|trails) open \(0 of \d+\))/)?.[1] ?? null;
+  const data = resortData();
+  let compared = 0;
+  for (const slug of allResortSlugs(data)) {
+    const hand = data.resorts[slug];
+    const lifts = typeof hand?.lifts_total === "number" ? [Math.max(1, hand.lifts_total - 1), hand.lifts_total] : [4, 5];
+    const status = { resorts: { [slug]: { read_at: "2026-12-28T18:33:15Z", read_et: { date: day, time: "13:33" }, lifts } } };
+    const key = hand?.feed_key ?? researchFor(slug)?.feed_key ?? slug;
+    const feed = { generated_at: "2026-12-28T18:50:00Z", resorts: { [key]: { publish: true, name: slug, status: "Looks good", line: "Cams read", read_at: "2026-12-28T18:45:00Z", cams_used: 1, cams_total: 1, fields: {}, cams: [{ name: "Cam", read_at: "2026-12-28T18:45:00Z", no_read: null }] } } };
+    const html = resortPage(slug, data, day, feed, now, status);
+    const want = chip(html);
+    if (!want) continue;
+    const config = unescape(html.match(/data-cam-read="([^"]+)"/)[1]);
+    const card = { outerHTML: "unchanged" }, table = { innerHTML: "" };
+    vm.runInNewContext(clientScript(), { document: { hidden: true, querySelector: () => ({ dataset: { camRead: config } }), getElementById: (id) => (id === "ski-answer" ? card : id === "cam-table" ? table : null) },
+      fetch: async () => { throw new Error("offline"); }, setInterval: () => 0, addEventListener: () => {},
+      Date: class extends Date { constructor(...a) { super(...(a.length ? a : [now.getTime()])); } static now() { return now.getTime(); } }, JSON, Set, Map, Number, String, Object, Error });
+    assert.notEqual(card.outerHTML, "unchanged", `${slug}: the script redrew the card`);
+    assert.equal(chip(card.outerHTML), want, `${slug}: browser tile matches the HTML`);
+    compared++;
+  }
+  assert.ok(compared >= 60, `compared ${compared} pages`);
+});
