@@ -256,3 +256,23 @@ test("S1a R3: a resort that says it has not opened this season leads with that, 
   const spring = { ...read, read_at: "2027-03-20T17:32:28.627Z", read_et: { date: "2027-03-20", time: "13:32" } };
   assert.doesNotMatch(visible(resortPage("liberty", data, "2027-03-20", null, new Date("2027-03-20T18:00:00Z"), { resorts: { liberty: spring } })), /Not open yet/, "after January the words may be left over from a season that happened");
 });
+
+test("S1c: with no count, the resort's own 'open today' or 'closed today' words lead, quoted and dated; a count wins", () => {
+  const data = resortData();
+  const read = { read_at: "2026-12-28T18:30:49.556Z", read_et: { date: "2026-12-28", time: "13:30" }, today_words: { state: "open", quote: "Lifts open today at 8 AM." } };
+  const now = new Date("2026-12-28T19:00:00Z");
+  const html = resortPage("okemo", data, "2026-12-28", null, now, { resorts: { okemo: read } });
+  assert.match(html, /deal-verdict-neutral">Open today/);
+  assert.match(visible(html), /Okemo(?: Mountain(?: Resort)?)?(?:'|&#39;)s page said \u201cLifts open today at 8 AM\.\u201d \(1:30pm ET Dec\s28\)/);
+  assert.doesNotMatch(visible(html), /Check the resort/);
+  const y = visible(resortPage("okemo", data, "2026-12-29", null, new Date("2026-12-29T14:00:00Z"), { resorts: { okemo: read } }));
+  assert.match(y, /Open yesterday\s+Okemo[^\u201c]*page said \u201cLifts open today at 8 AM\.\u201d \(yesterday, 1:30pm ET Dec\s28\)/, "a day-old read says so");
+  const closed = resortPage("okemo", data, "2026-12-28", null, now, { resorts: { okemo: { ...read, today_words: { state: "closed", quote: "Okemo Will be Closed to all Guests Today" } } } });
+  assert.match(closed, /deal-verdict-skip">Closed today/);
+  const w = Object.entries(data.resorts).find(([, x]) => typeof x.lifts_total === "number");
+  const counted = visible(resortPage(w[0], data, "2026-12-28", null, now, { resorts: { [w[0]]: { ...read, lifts: [2, w[1].lifts_total] } } }));
+  assert.match(counted, new RegExp(`2 of ${w[1].lifts_total} lifts open`));
+  assert.doesNotMatch(counted, /Open today/, "a lift count wins over words");
+  const old = visible(resortPage("okemo", data, "2026-12-30", null, new Date("2026-12-30T14:00:00Z"), { resorts: { okemo: read } }));
+  assert.doesNotMatch(old, /Open (today|yesterday)/, "a read older than yesterday never shows");
+});

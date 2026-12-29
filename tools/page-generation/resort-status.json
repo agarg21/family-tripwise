@@ -7,6 +7,10 @@
       "read_et": {
         "date": "2026-12-28",
         "time": "13:30"
+      },
+      "today_words": {
+        "state": "open",
+        "quote": "Lifts open today at 8 AM."
       }
     },
     "mount-snow": {
@@ -176,6 +180,10 @@
       "read_et": {
         "date": "2026-12-28",
         "time": "13:31"
+      },
+      "today_words": {
+        "state": "open",
+        "quote": "All mountain terrain is open today"
       }
     },
     "breckenridge": {
@@ -824,6 +832,10 @@
       "read_et": {
         "date": "2026-12-28",
         "time": "13:32"
+      },
+      "today_words": {
+        "state": "closed",
+        "quote": "Due to Current & Predicted High Wind Conditions, Mt. Ashland Will be Closed to all Guests Today"
       },
       "base": [
         30

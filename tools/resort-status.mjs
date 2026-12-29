@@ -93,6 +93,21 @@ export function parseSnow(lines) {
     && !/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|read (?:the|our|more))\b/i.test(l)
     && /\bstay tuned for (?:our |the )?opening day announcement\b|\bnot (?:yet )?open(?:ed)? (?:yet )?for the (?:(?:\d{2}|\d{4})(?:[-\/]\d{2,4})? )?(?:winter )?season\b|\bopening day (?:is )?(?:tbd|to be announced)\b/i.test(l));
   if (notYet) out.season_not_open = notYet;
+  // S1c (12-29): the resort's own words that the whole mountain is open or closed today ("Lifts open today at 8 AM." Okemo;
+  // "All mountain terrain is open today" Bogus Basin; "... Will be Closed to all Guests Today" Mt. Ashland). The line must
+  // say "today", name the lifts, terrain, mountain or guests, and not be about one part (gondola, tubing, a bar), a
+  // question ("are open today?") or a news teaser. Open and closed lines together, or a site status that disagrees: none.
+  const today = { open: [], closed: [] };
+  for (const l of lines ?? []) {
+    if (l.startsWith("script ") || l.length > 120 || /\?\s*$/.test(l)) continue;
+    if (/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|gondola|tram|chair ?\d|bar|grill|caf[eé]|espresso|restaurant|nordic|snowshoe|night skiing|read (?:the|our|more)|click here|learn more)\b/i.test(l)) continue;
+    if (/\b(?:lifts|(?:all )?(?:mountain )?terrain|the mountain|slopes|ski area|resort)\b[^.!?]{0,20}\bopen today\b/i.test(l) && !/\b(not|won'?t|closed|no lifts)\b/i.test(l)) today.open.push(l);
+    else if (/\b(?:will be |is |are )?closed (?:to all guests |to the public |for operations )?today\b/i.test(l) && /\b(all lifts|mountain|all terrain|all guests|for operations|ski area|the resort)\b/i.test(l)) today.closed.push(l);
+  }
+  const state = today.open.length && !today.closed.length ? "open" : today.closed.length && !today.open.length ? "closed" : null;
+  if (state && !(out.site_status && out.site_status !== state) && !(got.site_status.length && got.site_status[0] !== state)) {
+    out.today_words = { state, quote: today[state][0].replace(/[\s\u{1F300}-\u{1FAFF}\u2600-\u27BF\uFE0F]+$/u, "").trim() };
+  }
   // More than 24" in a day is implausible unless the 48-hour figure backs it.
   if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];
   // More new snow in a day or two than the page's own season total is impossible (Sipapu, SC2 12-19: "24 Hr | 24"" beside
@@ -282,7 +297,7 @@ async function main() {
       const r = status.resorts?.[slug];
       if (!r || r.read_et?.date !== k.read_et?.date) continue;
       const before = r.snow_dropped;
-      for (const f of ["new_24", "new_48", "base", "new_24_at", "new_48_at", "base_at", "site_status", "snow_dropped", "season_not_open"]) delete r[f];
+      for (const f of ["new_24", "new_48", "base", "new_24_at", "new_48_at", "base_at", "site_status", "snow_dropped", "season_not_open", "today_words"]) delete r[f];
       crossCheckSnow(Object.assign(r, parseSnow(k.lines)), observed(slug));
       // A drop made at read time stands when the feed no longer has that morning's period.
       if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; for (const f of ["new_24_at", "new_48_at"]) if (before[f]) delete r[f]; r.snow_dropped = before; }

@@ -147,3 +147,17 @@ test("S1a R3 parseSnow: the resort's own 'not open yet this season' words, never
     assert.deepEqual(parseSnow([l]), {}, l);
   assert.deepEqual(parseSnow([`script note: ${liberty}`]), {}, "script values never count");
 });
+
+test("S1c parseSnow: the resort's own words that the whole mountain is open or closed today, never a part, a question or a teaser", async () => {
+  const { parseSnow } = await import("./resort-status.mjs");
+  assert.deepEqual(parseSnow(["Lifts open today at 8 AM."]), { today_words: { state: "open", quote: "Lifts open today at 8 AM." } });
+  assert.deepEqual(parseSnow(["All mountain terrain is open today 🌎"]), { today_words: { state: "open", quote: "All mountain terrain is open today" } });
+  const ashland = "Due to Current & Predicted High Wind Conditions, Mt. Ashland Will be Closed to all Guests Today";
+  assert.deepEqual(parseSnow([ashland, "Closed"]), { today_words: { state: "closed", quote: ashland } });
+  for (const l of ["are open today?", "Snowdon Six will be closed today", "The gondola is open today", "Tubing is closed today", "Lift 3 closed today", "closed today",
+    "All terrain is not open today", "28″ of Fresh Snow. 100% Open. Click Here to Read More", "Copper is open for skiing & riding for the 26/27 season!", "Old 40 Bar & Grill: open 7 days a week", "Closed for the Day"])
+    assert.equal(parseSnow([l]).today_words, undefined, l);
+  assert.equal(parseSnow(["Lifts open today at 9", "Mountain closed today"]).today_words, undefined, "open and closed together: none");
+  assert.equal(parseSnow(["Lifts open today at 9", "closed", "script status: closed"]).today_words, undefined, "a site status that disagrees: none");
+  assert.equal(parseSnow(["script note: Lifts open today"]).today_words, undefined, "script values never count");
+});

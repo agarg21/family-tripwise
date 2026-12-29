@@ -206,6 +206,13 @@ ${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(
     return { chip: age === 1 ? "Not open yet as of yesterday" : "Not open yet this season", variant: "skip", open: false, today: age === 0,
       text: `${poss(r.name)} page said \u201c${e(live.season_not_open)}\u201d (${age === 1 ? "yesterday, " : ""}${when}).${n}` };
   }
+  // S1c (12-29): with no count, the resort's own line about the whole mountain today ("Lifts open today at 8 AM.",
+  // "Mt. Ashland Will be Closed to all Guests Today"), quoted with our read time (tools/resort-status.mjs todayWords).
+  if (!lifts && !trails && live.today_words?.quote && /^(open|closed)$/.test(live.today_words.state)) {
+    const o = live.today_words.state === "open";
+    return { chip: o ? (age === 1 ? "Open yesterday" : "Open today") : (age === 1 ? "Closed yesterday" : "Closed today"), variant: o ? (age === 1 ? "only_for" : "neutral") : "skip", open: o, today: age === 0,
+      text: `${poss(r.name)} page said \u201c${e(live.today_words.quote)}\u201d (${age === 1 ? "yesterday, " : ""}${when}).` };
+  }
   if (!lifts && !trails && live.site_status === "closed") return { chip: age === 1 ? "Closed yesterday" : "Closed", variant: "skip", open: false, today: age === 0, text: `${poss(r.name)} site said closed (${when}).` };
   if (!lifts && !trails) return null;
   const page = `${poss(r.name)} status page`;
