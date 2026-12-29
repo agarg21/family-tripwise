@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=12
-run: {id: 2026-12-29T15:04:03Z, started_at: 2026-12-29T15:04:03Z}
-last_public_release: 080abe8c 12-29 13Z LV stay pages: Tahiti Village pool expected back Jan 4 (re-read Dec 29); before: d29857a2 G05 Dec 30 posts
+today: 2026-12-29 transactions=13
+run: none
+last_public_release: 76624d6e 12-29 15Z ski R10: NOAA fallen snow (3 in.+) heads the snow tile on 85 resort pages; before: 080abe8c LV Tahiti pool
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 15Z run (Dec 29 ET): ski R10 live 76624d6e: after the Dec 28 storm NOAA's fallen snow (3 in.+) now heads the snow tile (Hunter "About 16 in. fell in the last 24 hours"), forecast second; contradicting cam "Light" hidden; DR5 sent to snowcam. Reviews integrity PASS_WITH_P3, persona 4.0, design 3.86 (D85.1). NEXT: S4 titles (22 pages), S5, S2; daily deal check for Dec 29 still open; S1c slice 2 / S1d after 18:30Z.
 - 12-29 14Z run (Dec 29 ET): no public change. G09w: 3 flags closed (Royal Caribbean one-week Early Bird OBC promo + 2027 kicker, not priceable for 4; Club Med 'Offer Ends Soon', book by Jan 5 unchanged, q/G09w-clubmed still waits O56). SeaWorld Orlando Flash Sale re-read: ends Dec 29 (alt text), no check; Fun Card refresh Dec 30 stands. NEXT: daily deal check for Dec 29 not released yet; S1c slice 2 / S1d after 18:30Z reads.
-- 12-29 13Z run (Dec 29 ET): LV stay pages live 080abe8c: Tahiti Village official pool page (modified Dec 28) now expects the main pool back Jan 4, 2027 (was Jan 1); lazy river 8am-4pm until then, then closed for winter. 3 pages + CSV switch to 'ask if reopened' at the first build on/after Jan 4 (needs a deploy that day; daily this-week commits deploy). Reviews: integrity PASS_WITH_P3, persona 3.92 (guide bar), design 4.0. NEXT: 2 new trend flags, S1c slice 2 / S1d after 18:30Z reads.
