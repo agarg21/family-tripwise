@@ -137,7 +137,6 @@
     "floor": true,
     "fact": "shedd-price",
     "basis": "2 adults at $19.95, the Chicago-resident price and the only one posted. Kids' tickets and other visitors' prices change by date.",
-    "about": true,
     "city_only": true
    },
    "kids": "Free tickets include all exhibits and the seasonal Stingray Touch.",
@@ -328,7 +327,7 @@
     }
    ],
    "when_text": "Set dates only, at the usual hours: Wednesdays are evenings, 4pm-10pm. Last entry is an hour before closing.",
-   "book": "Pick a date online and enter your Illinois zip code as the promo code. Bring an Illinois license or photo ID.",
+   "book": "Pick a date online and enter your Illinois zip code as the promo code. Bring an Illinois license or state ID, or another photo ID plus a document with your Illinois address.",
    "catch": "The museum's page still heads this list \"2026\"; Chicago's WTTW lists the same dates for 2027. Check the date when you book.",
    "facts": [
     {
@@ -627,5 +626,5 @@
   ]
  ],
  "gap_note": null,
- "price_note": "Big figure: the regular price for Illinois families. Small line: what Chicago residents save."
+ "price_note": "Shown at Illinois prices; the small line is for Chicago residents."
 }

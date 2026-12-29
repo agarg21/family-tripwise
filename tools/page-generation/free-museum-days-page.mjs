@@ -96,9 +96,8 @@ export function freeMuseumPage(slug, today = easternDate()) {
   const next = days[0] ?? null;
   const hasState = venues.some((v) => venueWho(v).includes("state"));
   const mixed = venues.some((v) => venueWho(v).includes("everyone")) && hasState;
-  const names = (items) => items.map((i) => i.v.short).join(" + ");
   const kidsVenue = venues.find((v) => v.id === r.small_kids.venue && v.days.length) ?? null;
-  const chip = (label, strong, small) => `          <p class="holiday-answer-figure"><span>${label}</span><strong>${strong}</strong><small>${small}</small></p>`;
+  const chip = (label, strong, small) => `          <p class="holiday-answer-figure"><span>${label}</span><strong>${strong}</strong><small>${small.replace(/(\d(?:am|pm)?)-(\d)/g, "$1\u2011$2")}</small></p>`;
   const cityLine = (v) => [v.price?.floor ? "adults' tickets only" : "", v.price?.city_only ? `${r.city} price` : "", v.cost?.city ? `${v.cost.city} for ${r.city} residents` : ""].filter(Boolean).join("; ");
   const saves = (v) => (v.cost ? `Saves ${v.cost.text}${v.price.floor ? "" : " for a family of 4"}${cityLine(v) ? ` (${cityLine(v)})` : ""}.` : "");
   const flag = (d) => `${d.special ? ", holiday hours" : ""}${d.unposted ? ", date not posted yet" : ""}`;
@@ -107,7 +106,7 @@ export function freeMuseumPage(slug, today = easternDate()) {
   const nbTime = (t) => `<span class="holiday-nowrap">${e(t)}</span>`;
   const chips = [
     ...(next ? [chip(`Next free day${r.gap_note && isLive(r.gap_note, today) ? " we confirmed" : ""}${hasState && next.items.every((i) => i.who === "state") ? ` for ${e(r.state)} residents` : ""}`, `${e(dayLabel(next.date))}`,
-      `${e(names(next.items))}${next.items.length === 1 && next.items[0].hours ? `, ${e(next.items[0].hours)}` : ""}${next.items.length === 1 ? flag(next.items[0]) : ""}.${next.items.length === 1 ? ` ${e(saves(next.items[0].v))}` : ""}`)] : []),
+      `${e(next.items.map((i) => `${i.v.short}${next.items.length > 1 && i.unposted ? " (date not posted yet)" : ""}`).join(" + "))}${next.items.length === 1 && next.items[0].hours ? `, ${e(next.items[0].hours)}` : ""}${next.items.length === 1 ? flag(next.items[0]) : ""}.${next.items.length === 1 ? ` ${e(saves(next.items[0].v))}` : ""}`)] : []),
     ...(!r.visitor_chip.venue || venues.some((v) => v.id === r.visitor_chip.venue) ? [chip(e(r.visitor_chip.label), e(r.visitor_chip.strong), e(r.visitor_chip.small))] : []),
     ...(kidsVenue ? [chip(e(r.small_kids.label), e(kidsVenue.short), `${e(dayLabel(kidsDay.date))}, ${e(kidsDay.hours)}${flag(kidsDay)}. ${e(r.small_kids.small)}`)] : [])
   ];
@@ -124,11 +123,11 @@ export function freeMuseumPage(slug, today = easternDate()) {
     const all = listed(v), special = v.days.filter((d) => d.special);
     const shownDates = all.length > 8 ? all.slice(0, 8) : all;
     const nextText = all.length > 1 && !special.length ? ` Next: ${compactDates(shownDates)}${all.length > shownDates.length ? " and more below" : ""}.` : "";
-    const who = venueWho(v).map((w) => (w === "state" ? `${whoText(r, w)}.` : "Everyone. The museum's page sets no residency rule.")).join(" ");
+    const who = venueWho(v).map((w) => (w === "state" ? `${whoText(r, w)}.` : "Everyone. Its page sets no residency rule.")).join(" ");
     return `          <article class="holiday-card" id="${e(v.id)}">
             <h3>${e(v.name)}</h3>
             <p class="holiday-place">${e(v.what)}</p>
-            ${v.cost ? `<p class="holiday-figure">Saves ${e(v.cost.text)}<small>${cityLine(v) ? `${e(cityLine(v))}. ` : ""}Normal cost: ${nb(e(v.price.basis))}</small></p>` : `<p class="holiday-figure holiday-figure-text">Saves the full ticket price<small>${nb(e(v.price_note))}</small></p>`}
+            ${v.cost ? `<p class="holiday-figure">Saves ${e(v.cost.text)}<small>${cityLine(v) ? `${e(cityLine(v).replace(/^[a-z]/, (c) => c.toUpperCase()))}. ` : ""}Normal cost: ${nb(e(v.price.basis))}</small></p>` : `<p class="holiday-figure holiday-figure-text">Saves the full ticket price<small>${nb(e(v.price_note))}</small></p>`}
             <ul>
               <li><strong>Who:</strong> ${e(who)}</li>
               <li><strong>When:</strong> ${special.map((d) => `${e(dayLabel(d.date))}: ${nbTime(d.hours)} (holiday hours). `).join("")}${nb(e(v.when_text + nextText))}</li>
@@ -137,7 +136,7 @@ ${v.kids ? `              <li><strong>With small kids:</strong> ${nb(e(v.kids))}
             </ul>
             <p><a href="${e(v.url)}">Official page: rules and tickets</a></p>
             <details class="ds-card-more"><summary>${all.length > shownDates.length ? "All dates, how to book, sources" : "How to book, and sources"}</summary>
-${all.length > shownDates.length ? `              <p><strong>Every date posted:</strong> ${nb(e(compactDates(all)))}.</p>
+${all.length > shownDates.length ? `              <p><strong>${v.free.some((o) => o.weekly != null) ? "Every full free day posted" : "Every date posted"}:</strong> ${nb(e(compactDates(all)))}.</p>
 ` : ""}              <p>${e(liveText(v.book, today))}</p>
               <p class="holiday-source">Sources: ${sources(v.facts)}.</p>
             </details>
@@ -166,14 +165,14 @@ ${all.length > shownDates.length ? `              <p><strong>Every date posted:<
 ${chips.join("\n")}
         </div>
         <ul>
-${r.bullets.filter((b) => isLive(b, today)).map((b) => `          <li>${b.text}</li>`).join("\n")}
+${r.bullets.filter((b) => isLive(b, today)).map((b) => `          <li>${nb(b.text)}</li>`).join("\n")}
         </ul>
       </section>
 ${shown.length ? `      <section class="container page-section" aria-labelledby="free-dates-title">
         <h2 id="free-dates-title">The next free days${hasState && !mixed ? ` (${e(r.state)} residents)` : ""}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-days">
-            <caption>${shown.length === 1 ? "The next free date" : `The next ${shown.length} free dates`} we confirmed.${mixed ? " Open to everyone unless marked." : ""} Later dates are in each museum's card.</caption>
+            <caption>${shown.length === 1 ? "The next free date" : `The next ${shown.length} free dates`}${shown.some((d) => d.items.some((i) => i.unposted || i.v.row_note || !i.hours)) ? "; check the ones we marked" : ""}.${mixed ? " Open to everyone unless marked." : ""} Later dates are in each museum's card.</caption>
             <thead><tr><th scope="col">Day</th><th scope="col">Free that day</th></tr></thead>
             <tbody>
 ${dayRows}

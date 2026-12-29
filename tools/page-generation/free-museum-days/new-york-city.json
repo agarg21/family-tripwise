@@ -48,7 +48,7 @@
   },
   {
    "from": "2027-03-25",
-   "text": "<strong>Spring hours:</strong> we haven't confirmed the free zoo, aquarium and museum hours after March. Check each official page."
+   "text": "<strong>Spring hours:</strong> we haven't confirmed the free zoo, aquarium and museum hours after March 26. Check each official page."
   }
  ],
  "venues": [
@@ -169,7 +169,7 @@
    ],
    "when_text": "Thursdays, 2pm-5pm, from January 7; last entry 4:45pm.",
    "book": "Reserve online ahead, or get tickets at the museum that day.",
-   "catch": "Three hours only, and the museum is closed Mondays and Tuesdays.",
+   "catch": "Usually three hours only, and the museum is closed Mondays and Tuesdays.",
    "facts": [
     {
      "id": "bcm-price",
@@ -448,6 +448,6 @@
  ],
  "gap_note": {
   "until": "2027-01-05",
-  "text": "Holiday week: we left out Wednesday, December 30 and Friday, January 1, because we couldn't confirm free hours for those days."
+  "text": "Holiday week: we left out December 30 and January 1, and December 31 at Moving Image, because we couldn't confirm free hours for those days."
  }
 }

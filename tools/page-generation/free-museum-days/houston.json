@@ -50,7 +50,7 @@
   },
   {
    "until": "2027-03-25",
-   "text": "<strong>Thursday double, from January 7:</strong> The Health Museum 2pm-5pm, then the Children's Museum 5pm-8pm."
+   "text": "<strong>Thursday double, from January 7:</strong> The Health Museum 2pm-5pm (its tickets open online that Monday at 10am), then the Children's Museum 5pm-8pm."
   },
   {
    "text": "<strong>Who gets in:</strong> anyone. None of these pages sets a Houston or Texas residency rule."
@@ -93,8 +93,13 @@
    "when_text": "First Tuesday of each month, all day.",
    "book": [
     {
-     "until": "2027-02-02",
+     "until": "2026-12-30",
      "text": "Book online. January and February tickets open December 30, 2026 at 7pm. There are none at the gate, and the zoo says they aren't guaranteed."
+    },
+    {
+     "from": "2026-12-31",
+     "until": "2027-02-02",
+     "text": "Book online. January and February tickets opened December 30. There are none at the gate, and the zoo says they aren't guaranteed."
     },
     {
      "text": "Book online; there are no tickets at the gate, and the zoo says they aren't guaranteed. Check the zoo's page for when each month opens."

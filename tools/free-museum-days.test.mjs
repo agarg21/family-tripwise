@@ -71,10 +71,10 @@ test("passed dates drop off, unposted weekly dates are marked, and a page still 
 
 test("one-off holiday hours show wherever the date does, never the usual hours alone", () => {
   const ny = freeMuseumPage("new-york-city", BUILD), h = freeMuseumPage("houston", BUILD);
-  assert.match(ny, /<small>Thu, Dec 31, 10am-3pm, holiday hours\. /);
+  assert.match(ny, /<small>Thu, Dec 31, 10am\u20113pm, holiday hours\. /);
   assert.match(ny, /<strong>When:<\/strong> Thu, Dec 31: <span class="holiday-nowrap">10am-3pm<\/span> \(holiday hours\)/);
   assert.match(h, /<strong>When:<\/strong> Thu, Dec 31: <span class="holiday-nowrap">2pm-5pm<\/span> \(holiday hours\)/);
-  assert.match(freeMuseumPage("new-york-city", "2027-01-02"), /<small>Thu, Jan 7, 2pm-5pm\. /);
+  assert.match(freeMuseumPage("new-york-city", "2027-01-02"), /<small>Thu, Jan 7, 2pm\u20115pm\. /);
 });
 
 test("every posted date is on the page, in the card or its details", () => {
