@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=5
-run: {id: 2026-12-29T09:04Z, started_at: 2026-12-29T09:04Z}
+run: none
 last_public_release: e29f7f49 12-29 09Z ski R2: forecast tile no longer contradicts the ski-hours table ("No rain forecast 9am to 4pm <day>; rain or a mix likely outside those hours"); before: e95ec42f ski S1c slice 1
 active: none
 
@@ -37,5 +37,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 09Z run (Dec 29 ET): ski R2 live e29f7f49: forecast tile says "No rain forecast 9am to 4pm <day>; rain or a mix likely/possible outside those hours" when ski hours are dry in a wet 24 h (Bear Creek, Liberty, Massanutten today), so it no longer contradicts the ski-day table. Stopped after one transaction (another full one would not finish in the window). NEXT: G05 sweep after 06:00 ET, S1c slice 2 / S1d (needs today's reads after 18:30Z), SeaWorld Fun Card refresh Dec 30.
 - 12-29 08Z run (Dec 29 ET): ski S1c slice 1 live e95ec42f: parseSnow `today_words` (whole-mountain 'open today' sentence / 'closed today' with the mountain as subject); 3 pages now answer instead of 'Check the resort'. None of the first 22 has such a line in its Dec 28 read. NEXT: G05 sweep after 06:00 ET, S1c slice 2 (first 22: hours-page fallback or S1d count parsers), SeaWorld Fun Card refresh Dec 30.
-- 12-29 07Z run (Dec 29 ET): no release. D77 daily deal check decided: Universal Orlando 3-day "from $99/day" has no comparison price, no family split, no end date: not priceable (docs/research/deal-checks-2026-12-29-universal-orlando-3-day.md). NEXT: ski S1c (needs a full run window), G05 sweep after 06:00 ET, SeaWorld Fun Card refresh Dec 30.
