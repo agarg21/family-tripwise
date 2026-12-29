@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=13
-run: {id: 2026-12-29T16:03:58Z, started_at: 2026-12-29T16:03:58Z}
-last_public_release: 76624d6e 12-29 15Z ski R10: NOAA fallen snow (3 in.+) heads the snow tile on 85 resort pages; before: 080abe8c LV Tahiti pool
+today: 2026-12-29 transactions=14
+run: none
+last_public_release: 842ffe71 12-29 16Z ski S4: honest webcam titles on the first 22 small-mountain pages; before: 080abe8c LV Tahiti pool
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 16Z run (Dec 29 ET): S4 live 842ffe71: 22 small-mountain titles now "<R> Webcam Links[, Snow Report][, Snow Forecast] & Lift Status" per what each page shows (no "Today": morning pages show yesterday's read). Reviews: integrity PASS_WITH_P3, persona 3.5 (clarity 4 each; guide bar), design 3.86. Open P2 (old, D85.2): "Check the resort" card + "Is X open today?" snippet on no-count pages (Greek Peak, Tamarack, Bromley...): S1c/S1d. NEXT: S5, S2; S1c slice 2 / S1d after 18:30Z.
 - 12-29 15Z run (Dec 29 ET): ski R10 live 76624d6e: after the Dec 28 storm NOAA's fallen snow (3 in.+) now heads the snow tile (Hunter "About 16 in. fell in the last 24 hours"), forecast second; contradicting cam "Light" hidden; DR5 sent to snowcam. Reviews integrity PASS_WITH_P3, persona 4.0, design 3.86 (D85.1). NEXT: S4 titles (22 pages), S5, S2; daily deal check for Dec 29 still open; S1c slice 2 / S1d after 18:30Z.
-- 12-29 14Z run (Dec 29 ET): no public change. G09w: 3 flags closed (Royal Caribbean one-week Early Bird OBC promo + 2027 kicker, not priceable for 4; Club Med 'Offer Ends Soon', book by Jan 5 unchanged, q/G09w-clubmed still waits O56). SeaWorld Orlando Flash Sale re-read: ends Dec 29 (alt text), no check; Fun Card refresh Dec 30 stands. NEXT: daily deal check for Dec 29 not released yet; S1c slice 2 / S1d after 18:30Z reads.
