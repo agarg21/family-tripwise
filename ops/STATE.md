@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=20
-run: none
+run: {id: 2026-12-29T23:04:11Z, started_at: 2026-12-29T23:04:11Z}
 last_public_release: 8a908685 12-29 22Z ski R11 (85 resort pages + cam-read.js); before: b23ba474 news lane /news/
 active: none
 
