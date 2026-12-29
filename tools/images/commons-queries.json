@@ -1,22 +1,22 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
+  "note": "news lane: museum photo search (branch only)",
   "limit": 24,
   "queries": [
     {
-      "id": "d0",
-      "q": "Sleeping Beauty Castle Disneyland 2019"
+      "id": "m0",
+      "q": "Children's Museum of Indianapolis building exterior"
     },
     {
-      "id": "d1",
-      "q": "Sleeping Beauty Castle Anaheim"
+      "id": "m1",
+      "q": "Children's Museum of Indianapolis dinosaur"
     },
     {
-      "id": "d2",
-      "q": "Pixar Pier Incredicoaster"
+      "id": "m2",
+      "q": "Children's Museum of Indianapolis carousel"
     },
     {
-      "id": "d3",
-      "q": "Disneyland California Main Street castle"
+      "id": "m3",
+      "q": "Dinosphere Indianapolis"
     }
   ]
 }
