@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=0
+today: 2026-12-29 transactions=1
 run: {id: 2026-12-29T05:03:53Z, started_at: 2026-12-29T05:03:53Z}
-last_public_release: 38057f7d 12-29 04Z ski S1a (R1+R3): Liberty "Not open yet this season" quoting its page; forecast link "See each day's weather" on all ski pages; before: 5b2d4e9c S0
+last_public_release: a320cf76 12-29 05Z ski S1b (R6): reader reads 'Last 24 hrs.', 'Current Base', snow/settled base, per-spot summit/mid; tile says 'snow depth', 'read yesterday'; before: 38057f7d S1a
 active: none
 
 ## Holds (what, unblock)
