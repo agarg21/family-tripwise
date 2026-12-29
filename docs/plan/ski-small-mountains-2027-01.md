@@ -21,6 +21,15 @@ Holiday Valley, Seven Springs, Windham, Hunter, Bear Creek, Greek Peak, Massanut
 
 Baseline (28 days to Dec 26): 19 of 22 shown in Google, 803 impressions, 3 clicks, average position 19.1. The other pages: 46 shown, 2,930 impressions, 3 clicks, 35.9.
 
+## S0: live defect, fix first (found by the owner session, 2026-12-28 20:58 ET)
+
+On 19 pages the HTML has the right count and the browser script then replaces it with "Check the resort ... No count we could confirm". Checked in a 390 px browser on the live site: Terry Peak's HTML says "4 of 5 lifts open"; the visitor sees "Check the resort".
+
+- Cause: `liveStatus` accepts a count without a known total only when `r.research_only === true`, and `research_only` is not in the `keep` list that builds `data-cam-read` (tools/page-generation/resort-conditions-page.mjs), so it is undefined in the browser.
+- Fix: add `research_only` to `keep`. Add a test that, for every resort page with a count today, the tile the browser script renders equals the tile in the HTML (same data, same time).
+- Pages: afton-alps, arapahoe-basin, beaver-creek, boston-mills-brandywine, brian-head, crotched-mountain, granby-ranch, hidden-valley-pa, jack-frost-big-boulder, liberty, mad-river-mountain, mount-sunapee, mt-brighton, snowbasin, terry-peak, wildcat, wilmot, wintergreen, wisp.
+- Check after release: open Terry Peak, Afton Alps and Wisp in a browser with JavaScript on. The numbers in this file and in HTML-only checks do not show the bug.
+
 ## Work, in order
 
 | # | Change | Scope | Approval | Status |
@@ -28,9 +37,9 @@ Baseline (28 days to Dec 26): 19 of 22 shown in Google, 803 impressions, 3 click
 | S1 | Answer "Is it open today?" at the top. Read counts the parser misses, starting with the first 22; where a page gives no count, use its own dated words ("Open daily", "Closed Monday for wind") plus hours. A bare "Closed" or "open" may be a trail, a restaurant or a script value: use only a line that is clearly about the mountain today. If nothing is clear, say "Hours: ..., open daily" from its hours page or keep the link; never infer from a cam. | all 85, template and tools/resort-status.mjs | D84 | open |
 | S2 | Put the forecast (next 24 and 72 hours, with fetch time) and the resort's own base depth and new snow into the page text at build; JavaScript then refreshes them. Drop them if older than a day. | all 85, template | D84 | open |
 | S3 | Webcams section higher on the page: each cam named, what it shows, link to the resort's cam, our last clear daytime read with its time. At night show the last read, not "No cam read right now". | first 22, then all | D84 | open |
-| S4 | Titles on the first 22 only: test "<Resort> Webcams, Snow Report & Lifts Open Today" against the current title on the other pages. "Snow report" only on pages that show the resort's own dated numbers (resort-conditions-pages.md). Replaces D68 for these pages only. | first 22 | WAITING for owner | - |
-| S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | WAITING for owner | - |
-| S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | WAITING for owner | - |
+| S4 | Titles on the first 22 only: test "<Resort> Webcams, Snow Report & Lifts Open Today" against the current title on the other pages. "Snow report" only on pages that show the resort's own dated numbers (resort-conditions-pages.md). Replaces D68 for these pages only. | first 22 | D84 (owner yes, 12-28 20:56 ET) | open |
+| S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
+| S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | waits |
 
 S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply. Missing or wrong cam data goes to ops/data-requests.md (D62).
 
