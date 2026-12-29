@@ -102,8 +102,9 @@ test("Las Vegas: newest search wins, fees and parking sit by the price, winter p
   assert.match(text("2026-12-16"), /≈\u00a0\$67 extra/, "fee plus parking is added up");
   assert.match(text("2026-12-16"), /Cheapest 4-person room at 3 hotels Google priced both nights, seen Nov 29, 2026\. Estimate, maybe not the family room; taxes, hotel fees may be extra/);
   assert.doesNotMatch(text("2026-12-16"), /Bunk beds\s+1 hotel\s*, from/, "no hotel price posing as the bunk suite's price");
-  assert.match(text("2026-12-16"), /main pool closed until January 1, 2027/);
-  assert.doesNotMatch(text("2027-01-01"), /main pool closed until January 1/);
+  assert.match(text("2026-12-30"), /main pool closed for repairs, expected back January 4, 2027/);
+  assert.match(text("2027-01-03"), /expected back January 4/);
+  assert.doesNotMatch(text("2027-01-04"), /expected back January 4/);
   assert.doesNotMatch(text("2027-03-01"), /Winter pools:|until March 1|closed for winter/);
   assert.match(text("2027-03-01"), /until March 20, 2027/);
   assert.doesNotMatch(text("2027-03-20"), /until March 20, 2027/);

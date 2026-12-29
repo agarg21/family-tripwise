@@ -842,7 +842,7 @@ const lasVegasBasics = {
   "Four Seasons": { tags: "no casino", room: "2 queens, 500–550 sq ft", fee: 62.36, parking: "Valet $45; no self parking listed", park: 45, valet: true, breakfast: "Extra: about $12–$33 each", open: true, pool: "Own pool closed to March 1, 2027; use Mandalay Bay's open pool", season: "Private pool in season, plus Mandalay Bay's" },
   Vdara: { tags: "kitchenette · no casino", room: "Studio: king + sofa bed, or 2 queens", fee: 62.36, parking: "Valet $40; no self parking listed", park: 40, valet: true, breakfast: "Extra: about $15–$30 each", open: false, pool: "Closed until April; ask about using Aria's", season: "One, April to October" },
   "Grand Chateau": { tags: "kitchens in villas · no hotel fee", room: "King + sofa bed. Or 2-bedroom villa (sleeps 8)", fee: null, parking: "Valet only: $25 (Marriott) or $35 (Travelocity)", park: 25, valet: true, breakfast: "Not free; price not listed", open: null, pool: "2 outdoor pools; we found no winter dates, so ask", season: "2 outdoor" },
-  "Tahiti Village": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 8)", fee: 44.07, parking: "Free", park: 0, breakfast: "Not free; price not listed", open: true, pool: "Heated main pool closed until Jan 1, 2027; lazy river then closes for winter", january: "Ask if the heated main pool has reopened after winter work; lazy river closed for winter", season: "Main pool, plus a lazy river in season" },
+  "Tahiti Village": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 8)", fee: 44.07, parking: "Free", park: 0, breakfast: "Not free; price not listed", open: true, pool: "Heated main pool closed for repairs, expected back Jan 4, 2027; lazy river open 8am-4pm until then, then closes for winter", january: "Ask if the heated main pool has reopened after winter work; lazy river closed for winter", januaryFrom: "2027-01-04", season: "Main pool, plus a lazy river in season" },
   "Cancun Resort": { tags: "kitchens · free parking", room: "1-bedroom: king + sofa bed. Or 2-bedroom (sleeps 6)", fee: 39.55, parking: "Free self parking", park: 0, breakfast: "Extra: about $15–$45 each", open: false, pool: "Listed closed to March 1, 2027", season: "2 with waterslides, in season" },
   Excalibur: { tags: "castle theme", room: "2 queens, 352 sq ft", fee: 51.02, parking: "Self $20", park: 20, breakfast: "Extra: about $33–$39 an adult, $19–$20 a child", open: false, pool: "Closed until March", season: "One with a waterslide, March to October" },
   "New York-New York": { tags: "roller coaster", room: "2 queens, 350 sq ft", fee: 51.02, parking: "Self $20, valet $40", park: 20, breakfast: "Extra: about $15–$35 an adult, $10–$25 a child", open: false, pool: "Closed until March", season: "One, March to October" },
@@ -854,7 +854,7 @@ const lasVegasFactsRead = {
   "Four Seasons": "Hotel amenities page (pools) and Travelocity listing read Dec 15, 2026; family page read Nov 5, 2026.",
   Vdara: "Travelocity listing read Dec 15, 2026. No-casino and no-smoking facts from MGM's pages, last readable July 22, 2026.",
   "Grand Chateau": "Travelocity listing read Dec 15, 2026; Marriott's page (no resort fee, villas, laundry, valet $25) read Nov 5, 2026.",
-  "Tahiti Village": "Resort pool page and Travelocity listing read Dec 15, 2026.",
+  "Tahiti Village": "Resort pool page read Dec 29, 2026; Travelocity listing read Dec 15, 2026.",
   "Cancun Resort": "Travelocity listing, Hilton and Hilton Grand Vacations pages read Dec 15, 2026. Only Travelocity lists the pool closure dates; Hilton calls the pools seasonal.",
   Excalibur: "Travelocity listing read Dec 15, 2026. Arcade and theme from MGM's pages, last readable July 22, 2026.",
   "New York-New York": "Travelocity copy with prices dated May 7, 2026, so confirm the fee. Coaster and arcade from MGM's pages, last readable July 22, 2026.",
@@ -863,7 +863,7 @@ const lasVegasFactsRead = {
 };
 const lasVegasBasic = (hotel) => lasVegasBasics[hotel.shortName];
 const lasVegasWinter = (today) => today < "2027-03-01";
-const lasVegasPool = (hotel, today) => { const basic = lasVegasBasic(hotel); return !lasVegasWinter(today) ? basic.season : basic.january && today >= "2027-01-01" ? basic.january : basic.pool; };
+const lasVegasPool = (hotel, today) => { const basic = lasVegasBasic(hotel); return !lasVegasWinter(today) ? basic.season : basic.january && today >= (basic.januaryFrom || "2027-01-01") ? basic.january : basic.pool; };
 const lasVegasFeeText = (hotel) => { const { fee } = lasVegasBasic(hotel); return fee === null ? "None (Marriott)" : `About $${Math.round(fee)} a night`; };
 const lasVegasFees = Object.values(lasVegasBasics).map((item) => item.fee).filter((fee) => fee !== null).map(Math.round);
 const lasVegasFeeRange = `$${Math.min(...lasVegasFees)}–$${Math.max(...lasVegasFees)}`;
@@ -1192,7 +1192,7 @@ const lasVegasPriceBasisFor = (today = q18Today) => {
 };
 
 function lasVegasHotelComparisonCsv(today = q18Today) {
-  const headings = ["Hotel", "Trip style", "Area", `Weekend price, ${g18Sets.weekend.label} (USD, Google Hotels listing)`, "Christmas weekend price (Dec 25-27, 2026)", "New Year's weekend price (Jan 1-3, 2027)", "Party", "Price seen", "Price basis and fee limits", "Price context", "Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", lasVegasWinter(today) ? "Pool this winter (read December 15, 2026)" : "Pool", "2 nights with a car (USD estimate; Google price + parking + hotel fee if it is extra)", "Facts read", "Room and family setup", "Most important check", "Map", "Live comparison"];
+  const headings = ["Hotel", "Trip style", "Area", `Weekend price, ${g18Sets.weekend.label} (USD, Google Hotels listing)`, "Christmas weekend price (Dec 25-27, 2026)", "New Year's weekend price (Jan 1-3, 2027)", "Party", "Price seen", "Price basis and fee limits", "Price context", "Room for 4", "Nightly hotel fee", "Parking a day", "Breakfast", lasVegasWinter(today) ? "Pool this winter (read December 15, 2026; Tahiti Village December 29)" : "Pool", "2 nights with a car (USD estimate; Google price + parking + hotel fee if it is extra)", "Facts read", "Room and family setup", "Most important check", "Map", "Live comparison"];
   const rows = lasVegasFamilyHotels.map((hotel) => {
     const basic = lasVegasBasic(hotel), total = lasVegasCarTotal(hotel, today);
     return [
@@ -1272,7 +1272,7 @@ function lasVegasFamilyHotelPage(today = q18Today) {
 
   const faqs = [
     ["What is the best family hotel in Las Vegas?", `It depends on what you need. ${liveFour ? "Excalibur has the lowest 2-night price we saw." : "Excalibur has a castle theme and an arcade."} Vdara has kitchenettes and no casino. Grand Chateau and Tahiti Village have kitchens and two-bedroom units. Mandalay Bay has the big beach and wave pool, but only in season. Red Rock is off the Strip with bowling, a cinema and free parking.`],
-    ...(winter ? [["Which Las Vegas hotel pools are open in winter?", `Of these 10 hotels, ${closedPools.length} list their pool as closed until March 2027 or later: ${closedPools.join(", ")}. Mandalay Bay keeps one pool open and closes its lazy river and wave pool; Four Seasons guests can use it. Resorts World keeps its Bimini Pool open. Tahiti Village ${today < "2027-01-01" ? "expects its heated main pool back on January 1, 2027." : "closed its heated main pool for work before the new year, so ask if it has reopened."} Four Seasons closes its own pool to March 1. We found no winter dates for Grand Chateau. Read December 15, 2026; ask the hotel before you book.`]] : []),
+    ...(winter ? [["Which Las Vegas hotel pools are open in winter?", `Of these 10 hotels, ${closedPools.length} list their pool as closed until March 2027 or later: ${closedPools.join(", ")}. Mandalay Bay keeps one pool open and closes its lazy river and wave pool; Four Seasons guests can use it. Resorts World keeps its Bimini Pool open. Tahiti Village ${today < "2027-01-04" ? "expects its heated main pool back on January 4, 2027 (read December 29)." : "closed its heated main pool for repairs over the holidays, so ask if it has reopened."} Four Seasons closes its own pool to March 1. We found no winter dates for Grand Chateau. Read December 15, 2026 unless noted; ask the hotel before you book.`]] : []),
     ["Should a family stay on or off the Las Vegas Strip?", "Stay on the Strip if most of your plans are there, so you can skip some car trips. Expect casinos, crowds and long walks. Stay off it if you want a kitchen, free parking or a day at Red Rock Canyon."],
     ["Do these nightly prices include resort fees and taxes?", `${liveFour ? `Not necessarily. The figures are Google Hotels listing prices per night for 2 adults and kids 5 and 8, ${g18Sets.weekend.label}, seen ${lasVegasSeenLong}. Google does not show the room type or which taxes and fees are included.` : "No current family price is shown on this page."} Nine of the ten hotels charge a nightly fee, about ${lasVegasFeeRange}, on Travelocity. Compare the full total for your dates before you book.`]
   ];
@@ -1321,7 +1321,7 @@ ${glanceShort(city.glance(glanceHotels, [
       <section id="las-vegas-hotel-answer" class="container answer-box price-answer" aria-label="Short answer">
         <p class="pick-heading"><strong>Pick by what you need</strong>${liveFour ? " (family of 4, a night, Jan 22–24)" : ""}</p>
         <ul class="pick-list">
-${startHere}${winter ? `          <li><span class="pick-chip">A pool in January</span> <span>Mandalay Bay${priceOf("Mandalay Bay")} (one pool; lazy river closed), Resorts World Hilton${priceOf("Resorts World Hilton")} (one pool; ask if kids can use it), or Tahiti Village (heated main pool ${today < "2027-01-01" ? "due back January 1" : "closed for work before the new year, so ask if it has reopened"}${priceOf("Tahiti Village") ? "" : "; no price shown"})</span></li>
+${startHere}${winter ? `          <li><span class="pick-chip">A pool in January</span> <span>Mandalay Bay${priceOf("Mandalay Bay")} (one pool; lazy river closed), Resorts World Hilton${priceOf("Resorts World Hilton")} (one pool; ask if kids can use it), or Tahiti Village (heated main pool ${today < "2027-01-04" ? "expected back January 4" : "closed for repairs over the holidays, so ask if it has reopened"}${priceOf("Tahiti Village") ? "" : "; no price shown"})</span></li>
 ` : `          <li><span class="pick-chip">Pools and slides</span> <span>Mandalay Bay${priceOf("Mandalay Bay")}, Tahiti Village, Cancun Resort. All seasonal: ask what is open</span></li>
 `}          <li><span class="pick-chip">A kitchen</span> <span>Vdara${priceOf("Vdara")}: kitchenette, no casino. Or Grand Chateau: villas with kitchens, no hotel fee${priceOf("Grand Chateau") ? "" : " (no price shown)"}</span></li>
           <li><span class="pick-chip">Off the Strip</span> <span>Red Rock${priceOf("Red Rock")}: bowling, cinema, free parking${winter ? "; pool closed for the season" : ""}</span></li>
@@ -1366,7 +1366,7 @@ ${faqs.map(([question, answer]) => `          <details class="detail-card hotel-
       </section>
       <section class="container page-section source-section">
         <div class="section-heading"><p class="eyebrow">Sources checked</p><h2>How the hotel information was checked</h2></div>
-        <p>On December 15, 2026 we read each hotel's Travelocity listing, plus the official pool pages of Four Seasons, Tahiti Village, Resorts World and Red Rock. Each card gives its dates.</p>
+        <p>On December 15, 2026 we read each hotel's Travelocity listing, plus the official pool pages of Four Seasons, Tahiti Village (again December 29), Resorts World and Red Rock. Each card gives its dates.</p>
         <details class="detail-card hotel-card"><summary><strong class="hotel-card-title">Method and all sources</strong></summary>
         <ul>
           <li>Fees, parking, breakfast prices and "sleeps" numbers come from Travelocity, a booking site whose fee lists may be incomplete. The exceptions are Marriott's "No Resort Fees" and $25 valet (read November 5) and Cancun Resort's free self parking (Hilton, read December 15).</li>
