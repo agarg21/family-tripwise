@@ -2,7 +2,7 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=10
+today: 2026-12-29 transactions=11
 run: {id: 2026-12-29T14:04:15Z, started_at: 2026-12-29T14:04:15Z}
 last_public_release: 080abe8c 12-29 13Z LV stay pages: Tahiti Village pool expected back Jan 4 (re-read Dec 29); before: d29857a2 G05 Dec 30 posts
 active: none
