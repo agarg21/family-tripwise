@@ -1,50 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-e3c361b225",
-      "city": "New York City",
-      "title": "Go ahead, just try booking a NYC hotel room for New Year's Eve",
-      "links": [
-        {
-          "outlet": "Gothamist",
-          "url": "https://gothamist.com/news/go-ahead-just-try-booking-a-nyc-hotel-room-for-new-years-eve",
-          "published": "2026-12-29T11:30Z"
-        },
-        {
-          "outlet": "CBS New York",
-          "url": "https://www.cbsnews.com/newyork/video/times-square-confetti-test-happening-ahead-of-new-years-eve/",
-          "published": "2026-12-29T11:43Z"
-        }
-      ],
-      "first_seen": "2026-12-29T12:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "2026",
-          "published<24h"
-        ],
-        "momentum": [
-          "outlets:2"
-        ],
-        "actionable": [
-          "date:new year's eve",
-          "place:times square"
-        ]
-      },
-      "matched_terms": [
-        "new year's eve",
-        "new",
-        "2026"
-      ],
-      "score": 10,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
