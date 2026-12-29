@@ -60,7 +60,9 @@ Not checked in this review: whether each cam link opens the right cam, and ticke
 | S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
 | S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | waits |
 
-S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply. Missing or wrong cam data goes to ops/data-requests.md (D62).
+S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply; missing photos don't block (D85 rule 1). Photos are their own item, P1 below. Missing or wrong cam data goes to ops/data-requests.md (D62).
+
+P1 (own transaction, after S3): a licensed photo of the resort, dated and credited, on the pages that have none. No AI images.
 
 ## Judging it
 
