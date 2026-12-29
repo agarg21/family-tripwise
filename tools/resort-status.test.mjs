@@ -118,3 +118,14 @@ test("SC2: a resort number NOAA plainly contradicts for the same morning is drop
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-20T00:00:00+00:00")).new_24, 0, "snow after our read is not compared");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, null).new_24, 0);
 });
+
+test("S1a R3 parseSnow: the resort's own 'not open yet this season' words, never a bare or season-end closed", async () => {
+  const { parseSnow } = await import("./resort-status.mjs");
+  const liberty = "Currently CLOSED for snow sports. Stay tuned for our Opening Day Announcement!";
+  assert.deepEqual(parseSnow([liberty, "CLOSED", "script total24hr: null"]), { season_not_open: liberty });
+  assert.deepEqual(parseSnow(["We are not yet open for the 2026-27 season."]), { season_not_open: "We are not yet open for the 2026-27 season." });
+  assert.deepEqual(parseSnow(["Not yet open for the 26/27 season"]), { season_not_open: "Not yet open for the 26/27 season" });
+  for (const l of ["Tubing Park is not yet open for the season", "Stay tuned for the opening of the terrain park!", "Read the Opening Day Announcement", "Stay tuned for the opening!", "Closed", "Closed for the season", "closed today", "Telluride Opening Day – April 4, 2027", "Crotched will be closed on 12/28 & 12/29 due to inclement weather!"])
+    assert.deepEqual(parseSnow([l]), {}, l);
+  assert.deepEqual(parseSnow([`script note: ${liberty}`]), {}, "script values never count");
+});

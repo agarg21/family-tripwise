@@ -262,7 +262,7 @@ export function forecastHtml(f, r, now = new Date()) {
   const big = n72 < 0.05 ? "None in the next 3 days" : n24 < 0.05 ? `${amt(n72).replace(/^./, (c) => c.toUpperCase())} in 3 days` : `${amt(n24).replace(/^./, (c) => c.toUpperCase())} in 24 hours`;
   return `<div class="ski-tile"><p class="cam-read-label">New snow coming?</p>
           <p class="ski-tile-big">${e(big)}</p>
-          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p>${days.length > 1 ? `<p class="ski-tile-meta">${rain.likely.length ? `<strong>Rain likely ${e(rain.likely[0].name)}.</strong> ` : ""}${coldestDay(days).feels < 0 ? `<strong>Can feel like ${degF(coldestDay(days).feels)}F ${e(coldestDay(days).name)}.</strong> ` : ""}<a href="#ski-days">Cold and rain by\u00a0day</a>.</p>` : ""}</div>
+          <p class="ski-tile-meta">${e(what)}. <a href="${e(f.source_url)}">NWS</a> ${e(localTime(f.fetched_at, r))} ${zoneLabel(r)}${e(day)}.</p>${days.length > 1 ? `<p class="ski-tile-meta">${rain.likely.length ? `<strong>Rain likely ${e(rain.likely[0].name)}.</strong> ` : ""}${coldestDay(days).feels < 0 ? `<strong>Can feel like ${degF(coldestDay(days).feels)}F ${e(coldestDay(days).name)}.</strong> ` : ""}<a href="#ski-days">See each day\u2019s weather</a>.</p>` : ""}</div>
         `;
 }
 
@@ -383,6 +383,16 @@ function liveStatus(r, today) {
   const trails = near(live.trails, r.trails_total) ? live.trails : null;
   const when = `${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(localDay(live.read_at, r)).replace(" ", "\u00a0")}`;
   // The resort's own one-word status, where its page states one (D63: Bromley "closed").
+  // The resort's own "not open yet this season" words (S1a R3, Liberty 12-28: "Currently CLOSED for snow sports. Stay tuned
+  // for our Opening Day Announcement!" beside 0 of 7 lifts). Quoted with our read time; any lift turning wins.
+  // Only beside a count read as 0 (no count: the usual tile), and only for reads Sep to Jan: resorts keep "stay tuned for
+  // opening day" up after closing, and a spring read would call a season that happened "not open yet" (integrity P2 12-29).
+  const month = Number(live.read_et.date.slice(5, 7));
+  if (live.season_not_open && (month >= 9 || month === 1) && (lifts || trails) && !(lifts && lifts[0] > 0) && !(trails && trails[0] > 0)) {
+    const n = lifts ? ` Its status page lists 0 of ${lifts[1]} lifts open.` : ` Its status page lists 0 of ${trails[1]} trails open.`;
+    return { chip: age === 1 ? "Not open yet as of yesterday" : "Not open yet this season", variant: "skip", open: false, today: age === 0,
+      text: `${poss(r.name)} page said \u201c${e(live.season_not_open)}\u201d (${age === 1 ? "yesterday, " : ""}${when}).${n}` };
+  }
   if (!lifts && !trails && live.site_status === "closed") return { chip: age === 1 ? "Closed yesterday" : "Closed", variant: "skip", open: false, today: age === 0, text: `${poss(r.name)} site said closed (${when}).` };
   if (!lifts && !trails) return null;
   const page = `${poss(r.name)} status page`;

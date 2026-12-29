@@ -1259,7 +1259,7 @@ test("SC6 ski-day outlook: rain and coldest day lead, past days and old forecast
   assert.equal(skiDaysHtml(fc({ days: undefined }), r, at), "");
   assert.deepEqual(skiDays(fc({ days: [day("2026-12-22", { wind_chill_low_f: 40 }), day("2026-12-23", { temp_high_f: "35" }), day("bad"), null] }), r, at), []);
   // The answer tile points to it, and only when there is something to point to.
-  assert.match(txt(forecastHtml(fc(), r, at)), /Rain likely Thu, Dec 24\. Can feel like \u221239\u00b0F Tue, Dec 22\. Cold and rain by day ?\./);
+  assert.match(txt(forecastHtml(fc(), r, at)), /Rain likely Thu, Dec 24\. Can feel like \u221239\u00b0F Tue, Dec 22\. See each day\u2019s weather ?\./);
   assert.match(forecastHtml(fc(), r, at), /href="#ski-days"/);
   assert.doesNotMatch(forecastHtml(fc({ days: [] }), r, at), /#ski-days/);
   // The built page holds the fields only; the script draws the section and does not rewrite it while nothing changed.

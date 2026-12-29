@@ -71,6 +71,14 @@ export function parseSnow(lines) {
   // "Uphill travel is closed" doesn't count).
   if (got.site_status.length && !(lines ?? []).some((l) => !l.startsWith("script ") && (l.trim().toLowerCase() === got.site_status[0] || (got.site_status[0] === "closed" && /not be able to open/i.test(l))))) got.site_status = [];
   const out = {};
+  // The resort's own "not open yet this season" line (S1a R3, Liberty 12-28). Only words about a season that has not
+  // started ("Opening Day Announcement", "not yet open for the season"); a bare "Closed" or "closed for the season"
+  // (which also ends a season) never counts.
+  // A line about one part of the resort (tubing, a park, a lodge) or a leftover news link never counts (integrity P2 12-29).
+  const notYet = (lines ?? []).find((l) => !l.startsWith("script ") && l.length <= 120
+    && !/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|read (?:the|our|more))\b/i.test(l)
+    && /\bstay tuned for (?:our |the )?opening day announcement\b|\bnot (?:yet )?open(?:ed)? (?:yet )?for the (?:(?:\d{2}|\d{4})(?:[-\/]\d{2,4})? )?(?:winter )?season\b|\bopening day (?:is )?(?:tbd|to be announced)\b/i.test(l));
+  if (notYet) out.season_not_open = notYet;
   // More than 24" in a day is implausible unless the 48-hour figure backs it.
   if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];
   // More new snow in a day or two than the page's own season total is impossible (Sipapu, SC2 12-19: "24 Hr | 24"" beside
@@ -240,7 +248,7 @@ async function main() {
       const r = status.resorts?.[slug];
       if (!r || r.read_et?.date !== k.read_et?.date) continue;
       const before = r.snow_dropped;
-      for (const f of ["new_24", "new_48", "base", "site_status", "snow_dropped"]) delete r[f];
+      for (const f of ["new_24", "new_48", "base", "site_status", "snow_dropped", "season_not_open"]) delete r[f];
       crossCheckSnow(Object.assign(r, parseSnow(k.lines)), observed(slug));
       // A drop made at read time stands when the feed no longer has that morning's period.
       if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; r.snow_dropped = before; }

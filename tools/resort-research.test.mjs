@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { namedDates, shownFacts, numbersBacked, familyCost, validateResearch, researchOnlySlugs, researchFor, usableFacts, kidsFacts, researchSlugs, agesIn } from "./page-generation/resort-research.mjs";
+import { resortData, resortPage } from "./page-generation/resort-conditions-page.mjs";
 
 const visible = (html) => html.replace(/<head>[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ");
 const fact = (field, text, quote = text, extra = {}) => ({ field, text, quote, url: "https://example.com/p", observed_on: "2026-11-29", ...extra });
@@ -231,4 +232,27 @@ test("S0: the lift count the page script draws equals the one in the HTML, for e
     compared++;
   }
   assert.ok(compared >= 60, `compared ${compared} pages`);
+});
+
+test("S1a R3: a resort that says it has not opened this season leads with that, quoted and dated; a turning lift wins", () => {
+  const data = resortData();
+  const quote = "Currently CLOSED for snow sports. Stay tuned for our Opening Day Announcement!";
+  const read = { read_at: "2026-12-28T18:32:28.627Z", read_et: { date: "2026-12-28", time: "13:32" }, lifts: [0, 7], trails: [0, 20], season_not_open: quote };
+  const now = new Date("2026-12-28T19:00:00Z");
+  const html = resortPage("liberty", data, "2026-12-28", null, now, { resorts: { liberty: read } });
+  const v = visible(html);
+  assert.match(html, /deal-verdict-skip">Not open yet this season/);
+  assert.match(v, /Liberty(?: Mountain)?(?:'|&#39;)s page said \u201cCurrently CLOSED for snow sports\. Stay tuned for our Opening Day Announcement!\u201d \(1:32pm ET Dec\s28\)\. Its\s+status page\s+lists 0 of 7 lifts open\./);
+  assert.doesNotMatch(v, /No lifts open \(0 of 7\)/);
+  const turning = visible(resortPage("liberty", data, "2026-12-28", null, now, { resorts: { liberty: { ...read, lifts: [2, 7], trails: [3, 20] } } }));
+  assert.match(turning, /2 of 7 lifts open/);
+  assert.doesNotMatch(turning, /Not open yet this season/);
+  assert.doesNotMatch(visible(resortPage("liberty", data, "2026-12-28", null, now, { resorts: { liberty: { ...read, season_not_open: undefined } } })), /Not open yet this season/);
+  const y = visible(resortPage("liberty", data, "2026-12-29", null, new Date("2026-12-29T14:00:00Z"), { resorts: { liberty: read } }));
+  assert.match(y, /Not open yet as of yesterday\s+Liberty(?:'|&#39;)s page said \u201c[^\u201d]+\u201d \(yesterday, 1:32pm ET Dec\s28\)/, "a day-old read says so");
+  assert.doesNotMatch(y, /Not open yet this season/);
+  const noCount = visible(resortPage("liberty", data, "2026-12-28", null, now, { resorts: { liberty: { ...read, lifts: undefined, trails: undefined } } }));
+  assert.doesNotMatch(noCount, /Not open yet/, "no count read: the usual tile, never a season claim from words alone");
+  const spring = { ...read, read_at: "2027-03-20T17:32:28.627Z", read_et: { date: "2027-03-20", time: "13:32" } };
+  assert.doesNotMatch(visible(resortPage("liberty", data, "2027-03-20", null, new Date("2027-03-20T18:00:00Z"), { resorts: { liberty: spring } })), /Not open yet/, "after January the words may be left over from a season that happened");
 });
