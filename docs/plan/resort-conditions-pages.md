@@ -99,6 +99,9 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
 - New snow against NOAA (snowcam 1bd7968, 2026-12-20): `fresh_snow` is left out, or "none" from a surer cam, when both `observed_snow` (the
   latest period that ended before the read) and the forecast have no snow for the last 24 h. A later period can still show 0 in. beside a
   right "light": compare a read only with the period that ended last before it.
+- New snow size while the API is off (snowcam cc9d39e, 2026-12-29, DR5): the student sees new snow but cannot size it, so its
+  `fresh_snow` is "light" unless `observed_snow` (the latest period that ended before the read) has 3 in. or more, then "heavy". The
+  amount comes from NOAA, not the cam. When the API is back, the first reader sizes it from the image again.
 - Last daylight read (snowcam b647cd0, 2026-12-20): when a published resort has no live field (night, fog all over), it may carry
   `"last_read": {"read_at": "2026-12-19T21:22:32+00:00", "fields": {"snow_cover": {"value": "good", "conf": 0.99, "read_at": "..."},
   "snowmaking": {...}, "fresh_snow": {...}}}`: the last values its cams gave that day, each with its own time (they can differ by
