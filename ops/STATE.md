@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=20
-run: {id: 2026-12-29T23:04:11Z, started_at: 2026-12-29T23:04:11Z}
-last_public_release: 8a908685 12-29 22Z ski R11 (85 resort pages + cam-read.js); before: b23ba474 news lane /news/
+today: 2026-12-29 transactions=21
+run: none
+last_public_release: 75628ad3 12-29 23Z ski S2 (85 resort pages + cam-read.js); before: 8a908685 ski R11
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-29 23Z run (Dec 29 ET): ski S2 (forecast part) live 75628ad3 (85 pages + cam-read.js): when the deploy's feed forecast is 12 h old or less, the NWS tile, NOAA "already fallen" line and "How cold, and will it rain?" table are in the page text (no-JS and crawlers; was "Forecast not loaded"); the script redraws on open and hides them at 12 h. Live checked JS off and on (Greek Peak, Hunter). Integrity FAIL c1 (P2: observed-only page never redrawn) -> PASS_WITH_P3 c2; persona 3.9 PASS (guide bar); design 4.0 PASS. S2 base-depth part still open. NEXT: trend flag t-fbfc8e8ef1 (NYC garden lights to Jan 3, verify official), S1c, S1d; G26 Hawaii from 12-30.
 - 12-29 22Z run (Dec 29 ET): ski R11 live 8a908685 (85 pages + cam-read.js): NOAA's first-issue snow number no longer headlines; until fetched_at is 6 h past period_end the tile says "Fresh snow overnight" with "early NOAA estimate: about X in., often revised" below (mock Hunter 16 in. early, 4 in. settled). Integrity PASS_WITH_P3, persona 4.0, design 4.1. DR6 to snowcam (issue time; "heavy" from early number). Warn: LV pool notice ends Jan 4 (seo-qa 7-day warning). NEXT: S1c (Okemo hours fallback), S1d, S2; G26 Hawaii from 12-30.
-- 12-29 21Z run (Dec 29 ET): live defect fixed 26e52560 (tools only; dispatched deploy green, release.json 26e52560): ski Christmas-week tests (Chicago, NYC, DC) pin the Dec 29 code reads, so the first Jan 1 lift read no longer reds every deploy; simulated Jan 1/5/10/14 reads pass; a fake-clock Jan 1 full suite found no other trap. Integrity PASS_WITH_P3 (persona/design n/a, D85 rule 1). Club Med flag closed (countdown tick only). NEXT: G26 Hawaii, S2.
