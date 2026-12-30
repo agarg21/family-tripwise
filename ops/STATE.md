@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=21
-run: {id: 2026-12-30T00:04Z, started_at: 2026-12-30T00:04Z}
-last_public_release: 75628ad3 12-29 23Z ski S2 (85 resort pages + cam-read.js); before: 8a908685 ski R11
+today: 2026-12-29 transactions=22
+run: none
+last_public_release: 5d8968b9 12-30 00Z G16 trend Untermyer lights (NYC Christmas + /this-week/); before: 75628ad3 ski S2
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-29 23Z run (Dec 29 ET): ski S2 (forecast part) live 75628ad3 (85 pages + cam-read.js): when the deploy's feed forecast is 12 h old or less, the NWS tile, NOAA "already fallen" line and "How cold, and will it rain?" table are in the page text (no-JS and crawlers; was "Forecast not loaded"); the script redraws on open and hides them at 12 h. Live checked JS off and on (Greek Peak, Hunter). Integrity FAIL c1 (P2: observed-only page never redrawn) -> PASS_WITH_P3 c2; persona 3.9 PASS (guide bar); design 4.0 PASS. S2 base-depth part still open. NEXT: trend flag t-fbfc8e8ef1 (NYC garden lights to Jan 3, verify official), S1c, S1d; G26 Hawaii from 12-30.
-- 12-29 22Z run (Dec 29 ET): ski R11 live 8a908685 (85 pages + cam-read.js): NOAA's first-issue snow number no longer headlines; until fetched_at is 6 h past period_end the tile says "Fresh snow overnight" with "early NOAA estimate: about X in., often revised" below (mock Hunter 16 in. early, 4 in. settled). Integrity PASS_WITH_P3, persona 4.0, design 4.1. DR6 to snowcam (issue time; "heavy" from early number). Warn: LV pool notice ends Jan 4 (seo-qa 7-day warning). NEXT: S1c (Okemo hours fallback), S1d, S2; G26 Hawaii from 12-30.
+- 12-30 00Z run (Dec 29 ET): trend flag t-fbfc8e8ef1 live 5d8968b9: free Untermyer Gardens Grand Holiday Illumination (Yonkers, 4:30-8pm nightly to Jan 3, free, no reservation; official read Dec 29; train line from MTA Away, last season's listing) as NYC Christmas top news line + event card and a /this-week/ item with post block. Integrity PASS_WITH_P3; persona c1 4.06 (P2 no transit) -> c2 4.4; design 4.0 PASS. NEXT: S1c, S1d, S2 rest; G26 Hawaii from 12-30; G05 sweep after 06:00 ET.
+- 12-29 23Z run (Dec 29 ET): ski S2 forecast part live 75628ad3 (85 pages: NWS tile, NOAA line and day table in page text while feed <=12 h old). Integrity c2 PASS_WITH_P3, persona 3.9, design 4.0. S2 base-depth part still open (details ops/runs 12-29 23Z).
