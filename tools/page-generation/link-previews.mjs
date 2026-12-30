@@ -64,6 +64,7 @@ export const DESTINATIONS = {
   "walt-disney-world": { place: "Walt Disney World", photo: "walt-disney-world-cinderella-castle-2021" },
   "universal-orlando": { place: "Universal Orlando", photo: "universal-orlando-epic-universe-entrance-2025" },
   dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" },
+  "cedar-point": { place: "Cedar Point", photo: "cedar-point-midway-carousel" },
   hawaii: { place: "Hawaii", photo: "waikiki-beach-diamond-head-2024" }
 };
 export function destinationOf(name) {

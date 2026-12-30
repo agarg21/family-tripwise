@@ -1,0 +1,1258 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site. Ride pages post two numbers: Min Height is the height to ride alone and Max Height Accompanied is where the companion rule ends (Cedar Point's older page for the same ride says it in words: fact 'companion'). The reader served some pages from a saved copy; its date is in the fact.",
+ "slug": "cedar-point",
+ "park": "Cedar Point",
+ "resort": "Cedar Point",
+ "place": "Sandusky, Ohio",
+ "read": "2026-12-30",
+ "adds": "Pick a height and see all 66 rides split into what the child can do, which need a companion, and the 15 small kids' rides they outgrow at 53 or 54 inches; plus which rides turn away babies in arms. Cedar Point posts heights one ride page at a time, and the ranking charts (thrillzing.com, themeparkhipster.com) list minimums without the baby rule, the top limits or a picker.",
+ "title": "Cedar Point Height Requirements: All 66 Rides for Small Kids",
+ "h1": "Cedar Point with small kids: what they can ride at each height",
+ "description": "Pick your child's height to see what they can ride at Cedar Point, which rides need an adult along, and which 19 rides don't take babies in arms.",
+ "lead": "Pick your child's height to see their rides. Below: which rides take babies, who needs a ticket, and what to know about strollers.",
+ "hero": {
+  "slug": "cedar-point-midway-carousel",
+  "position": "50% 45%",
+  "artist": "matt44053 on Flickr",
+  "alt": "The Midway Carousel pavilion at Cedar Point in Sandusky, Ohio, with a green roller coaster behind it.",
+  "caption": "The Midway Carousel at Cedar Point, in an older photo."
+ },
+ "parks": [
+  "Cedar Point"
+ ],
+ "bands": [
+  34,
+  35,
+  36,
+  39,
+  42,
+  44,
+  46,
+  48,
+  52,
+  54
+ ],
+ "default_band": 36,
+ "show_any_below": 36,
+ "older": "With a companion",
+ "older_note": "some need a companion",
+ "rides": [
+  {
+   "name": "Joe Cool's Dodgem School",
+   "park": "Cedar Point",
+   "min": 35,
+   "max": 53
+  },
+  {
+   "name": "Kite Eating Tree",
+   "park": "Cedar Point",
+   "min": 36,
+   "max": 54
+  },
+  {
+   "name": "Red Baron",
+   "park": "Cedar Point",
+   "min": 36,
+   "max": 54
+  },
+  {
+   "name": "Wilderness Run",
+   "park": "Cedar Point",
+   "min": 36,
+   "max": 54
+  },
+  {
+   "name": "Woodstock's Airmail",
+   "park": "Cedar Point",
+   "min": 36,
+   "max": 54
+  },
+  {
+   "name": "Atomic Scrambler",
+   "park": "Cedar Point",
+   "min": 36,
+   "with14": 48
+  },
+  {
+   "name": "Lake Erie Eagles",
+   "park": "Cedar Point",
+   "min": 36,
+   "with14": 44
+  },
+  {
+   "name": "Woodstock Express",
+   "park": "Cedar Point",
+   "min": 36,
+   "with14": 48
+  },
+  {
+   "name": "Motorcycles",
+   "park": "Cedar Point",
+   "min": 39,
+   "max": 54
+  },
+  {
+   "name": "Ocean Motion",
+   "park": "Cedar Point",
+   "min": 39,
+   "with14": 48
+  },
+  {
+   "name": "Dodgem",
+   "park": "Cedar Point",
+   "min": 42,
+   "with14": 48
+  },
+  {
+   "name": "Iron Dragon",
+   "park": "Cedar Point",
+   "min": 42
+  },
+  {
+   "name": "Matterhorn",
+   "park": "Cedar Point",
+   "min": 42,
+   "with14": 46
+  },
+  {
+   "name": "Pipe Scream",
+   "park": "Cedar Point",
+   "min": 42,
+   "with14": 48
+  },
+  {
+   "name": "Troika",
+   "park": "Cedar Point",
+   "min": 42,
+   "with14": 54
+  },
+  {
+   "name": "Wild Mouse",
+   "park": "Cedar Point",
+   "min": 42,
+   "with14": 48
+  },
+  {
+   "name": "SlingShot",
+   "park": "Cedar Point",
+   "min": 44,
+   "note": "costs extra; 79 in maximum",
+   "short": "costs extra"
+  },
+  {
+   "name": "Calypso",
+   "park": "Cedar Point",
+   "min": 46,
+   "ask": true,
+   "note": "ask about smaller kids"
+  },
+  {
+   "name": "Cedar Point & Lake Erie Railroad",
+   "park": "Cedar Point",
+   "min": 46,
+   "ask": true,
+   "note": "ask about smaller kids"
+  },
+  {
+   "name": "Thunder Canyon",
+   "park": "Cedar Point",
+   "min": 46,
+   "note": "late May to mid-August only",
+   "short": "late May to mid-August only"
+  },
+  {
+   "name": "Blue Streak",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Cadillac Cars",
+   "park": "Cedar Point",
+   "min": 48,
+   "ask": true,
+   "note": "ask about smaller kids"
+  },
+  {
+   "name": "Cedar Creek Mine Ride",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Cedar Downs Racing Derby",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Corkscrew",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Gemini",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Giant Wheel",
+   "park": "Cedar Point",
+   "min": 48,
+   "ask": true,
+   "note": "ask about smaller kids"
+  },
+  {
+   "name": "Magnum XL-200",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Millennium Force",
+   "park": "Cedar Point",
+   "min": 48,
+   "max": 78
+  },
+  {
+   "name": "Power Tower",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Siren's Curse",
+   "park": "Cedar Point",
+   "min": 48,
+   "max": 80
+  },
+  {
+   "name": "Sky Ride",
+   "park": "Cedar Point",
+   "min": 48,
+   "ask": true,
+   "note": "ask about smaller kids"
+  },
+  {
+   "name": "Skyhawk",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "Wave Swinger",
+   "park": "Cedar Point",
+   "min": 48
+  },
+  {
+   "name": "GateKeeper",
+   "park": "Cedar Point",
+   "min": 52,
+   "max": 78
+  },
+  {
+   "name": "Maverick",
+   "park": "Cedar Point",
+   "min": 52,
+   "max": 78
+  },
+  {
+   "name": "maXair",
+   "park": "Cedar Point",
+   "min": 52
+  },
+  {
+   "name": "Steel Vengeance",
+   "park": "Cedar Point",
+   "min": 52
+  },
+  {
+   "name": "Top Thrill 2",
+   "park": "Cedar Point",
+   "min": 52
+  },
+  {
+   "name": "Valravn",
+   "park": "Cedar Point",
+   "min": 52
+  },
+  {
+   "name": "WindSeeker",
+   "park": "Cedar Point",
+   "min": 52
+  },
+  {
+   "name": "Raptor",
+   "park": "Cedar Point",
+   "min": 54
+  },
+  {
+   "name": "Rougarou",
+   "park": "Cedar Point",
+   "min": 54,
+   "max": 78
+  }
+ ],
+ "any_height": {
+  "Cedar Point": [
+   {
+    "name": "4x4s",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Dune Buggies",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Helicopters",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Mustangs",
+    "max": 54,
+    "group": "top",
+    "babies": "not stated"
+   },
+   {
+    "name": "Police Cars",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Rock Spin & Turn",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Roto Whip",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Sky Fighters",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Space Age",
+    "max": 54,
+    "group": "top",
+    "babies": "no"
+   },
+   {
+    "name": "Balloon Race",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Camp Bus",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Charlie Brown's Wind Up",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Flying Ace Balloon Race",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Peanuts 500",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Peanuts Road Rally",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Snoopy's Deep Sea Divers",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Snoopy's Express Railroad",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Snoopy's Space Race",
+    "with14": 36,
+    "group": "36",
+    "babies": "not stated"
+   },
+   {
+    "name": "Woodstock's Whirlybirds",
+    "with14": 36,
+    "group": "36",
+    "babies": "no"
+   },
+   {
+    "name": "Kiddy Kingdom Carousel",
+    "with14": 46,
+    "group": "46",
+    "babies": "not stated"
+   },
+   {
+    "name": "Linus' Beetle Bugs",
+    "with14": 46,
+    "group": "46",
+    "babies": "no"
+   },
+   {
+    "name": "Midway Carousel",
+    "with14": 46,
+    "group": "46",
+    "babies": "not stated"
+   },
+   {
+    "name": "Super Himalaya",
+    "with14": 52,
+    "group": "46",
+    "babies": "no",
+    "short": "under 52 in: with a companion; 78 in maximum"
+   }
+  ]
+ },
+ "any_picks": {
+  "Cedar Point": [
+   "4x4s",
+   "Dune Buggies",
+   "Helicopters",
+   "Mustangs",
+   "Police Cars",
+   "Rock Spin & Turn",
+   "Roto Whip",
+   "Sky Fighters",
+   "Space Age",
+   "Balloon Race",
+   "Camp Bus",
+   "Charlie Brown's Wind Up",
+   "Flying Ace Balloon Race",
+   "Peanuts 500",
+   "Peanuts Road Rally",
+   "Snoopy's Deep Sea Divers",
+   "Snoopy's Express Railroad",
+   "Snoopy's Space Race",
+   "Woodstock's Whirlybirds",
+   "Kiddy Kingdom Carousel",
+   "Linus' Beetle Bugs",
+   "Midway Carousel",
+   "Super Himalaya"
+  ]
+ },
+ "any_sample": [
+  "Midway Carousel",
+  "Snoopy's Express Railroad",
+  "Camp Bus"
+ ],
+ "any_groups": [
+  [
+   "top",
+   "No companion rule, up to 54 inches"
+  ],
+  [
+   "36",
+   "With a companion under 36 inches"
+  ],
+  [
+   "46",
+   "With a companion under 46 inches"
+  ]
+ ],
+ "ask": {
+  "head": "Ask at the ride",
+  "text": "Their pages post one height and don't say if a smaller child can ride with an adult."
+ },
+ "heights_caption": "Minimum height, in inches.",
+ "heights_facts": [
+  "list",
+  "companion",
+  "h-woodstock-express",
+  "h-dodgem"
+ ],
+ "also": "Each number is from that ride's own page. Some were saved copies, the oldest from October 2026, so check again before a 2027 trip. Cedar Point's pages don't say how old a companion must be.",
+ "any_title": "Rides with no minimum height",
+ "any_facts": [
+  "companion",
+  "h-midway-carousel",
+  "h-super-himalaya",
+  "h-police-cars"
+ ],
+ "any_note": "Babies in arms can't go on 19 of these 23 rides. The pages for the Midway Carousel, Kiddy Kingdom Carousel, Mustangs and Snoopy's Space Race don't mention babies, so ask there.",
+ "closures_line": "Cedar Point had no dates on <a href=\"https://www.sixflags.com/cedarpoint/scheduled-ride-closures\">its ride closures page</a>.",
+ "bullets": [
+  {
+   "until": "2027-04-30",
+   "text": "<strong>Closed for winter:</strong> opens again <a href=\"https://www.sixflags.com/cedarpoint/events/opening-day\">May 1, 2027</a>."
+  },
+  "<strong>Baby in arms?</strong> 19 of the 23 rides with no minimum height don't take them. The two carousels, Mustangs and Snoopy's Space Race don't say, so ask.",
+  "<strong>Near 54 inches?</strong> 15 small kids' rides stop at 53 or 54 inches.",
+  "<strong>Ticket from age 3:</strong> $39 each if you buy 4 or more, $89 for one, plus fees and tax. Age 2 and under is free."
+ ],
+ "stroller": {
+  "title": "Strollers: rent or bring?",
+  "verdict": "Bring yours if you can. Cedar Point hasn't posted a rental price for 2027.",
+  "caption": "What Cedar Point's rental page shows.",
+  "rows": [
+   [
+    "Rent a single or double",
+    "Marked \"On Sale Soon\", with no price. Pick up at the Main Gate, Hotel Breakers or the CP Corner Store."
+   ],
+   [
+    "Bring your own",
+    "No rental fee"
+   ]
+  ],
+  "notes": [
+   "For a rough idea only: an older Cedar Point FAQ with no date on it listed $15 for a single and $20 for a double, plus a $5 deposit.",
+   "We found no stroller size limit on the pages we read. Ask Cedar Point if yours is a wagon or extra wide."
+  ],
+  "facts": [
+   "rentals",
+   "stroller-old"
+  ]
+ },
+ "tickets": {
+  "adult": 89,
+  "intro": "From age 3. The ticket page shows one price for everyone, with no child price.",
+  "ages_caption": "Who needs a ticket.",
+  "ages": [
+   [
+    "Age 2 and under",
+    "Free, no ticket"
+   ],
+   [
+    "Age 3 and up",
+    "Ticket needed"
+   ]
+  ],
+  "caption": "Our sums of Cedar Point's posted prices.",
+  "total_head": "Before fees and tax",
+  "rows": [
+   [
+    "2 adults, kids 4 and 6",
+    [
+     4,
+     0,
+     0
+    ],
+    39
+   ],
+   [
+    "2 adults, kids 2 and 4",
+    [
+     3,
+     0,
+     1
+    ],
+    89
+   ],
+   [
+    "Same family, buying 4 at the lower price",
+    [
+     4,
+     0,
+     0
+    ],
+    39
+   ]
+  ],
+  "note": "Four tickets at $39 cost less than three, or even two, at $89. Add a processing fee of up to $9.99 plus tax. The ticket page doesn't say which season these prices cover, so check your date before you pay.",
+  "facts": [
+   "tickets",
+   "under-3"
+  ]
+ },
+ "tips_title": "Rider Swap, baby care and where to start",
+ "tips": [
+  [
+   "Start in Kiddy Kingdom",
+   "Cedar Point's own advice if you have younger riders: do Kiddy Kingdom right at opening, before the midway fills up."
+  ],
+  [
+   "Rider Swap and baby care",
+   "An older Cedar Point page describes a Rider Swap pass from Guest Services at the Main Gate, and Family Care Centers for changing and nursing in Planet Snoopy and near Maverick. Confirm both when you arrive."
+  ]
+ ],
+ "tips_facts": [
+  "early",
+  "swap"
+ ],
+ "dated_notes": [
+  {
+   "section": "tickets",
+   "until": "2027-05-31",
+   "fact": "prek",
+   "text": "<strong>Free Pre-K Pass (ages 3 to 5):</strong> online sign-up for 2027 is over. If you signed up in time, <a href=\"https://www.sixflags.com/cedarpoint/season-passes/pre-k-pass\">activate it at the park by May 31, 2027</a>."
+  }
+ ],
+ "links_title": "Other theme parks",
+ "links": [
+  [
+   "dollywood-with-small-kids.html",
+   "Dollywood with small kids: rides by height"
+  ],
+  [
+   "walt-disney-world-with-small-kids.html",
+   "Disney World with small kids: rides by height"
+  ],
+  [
+   "universal-orlando-with-small-kids.html",
+   "Universal Orlando with small kids: rides by height"
+  ],
+  [
+   "disneyland-with-small-kids.html",
+   "Disneyland with small kids: rides by height"
+  ],
+  [
+   "../deals/six-flags-passes.html",
+   "Six Flags passes: which one is worth it?"
+  ]
+ ],
+ "facts": [
+  {
+   "id": "h-4x4-s",
+   "label": "4x4s",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/4x4-s",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-dune-buggies",
+   "label": "Dune Buggies",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/dune-buggies",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-helicopters",
+   "label": "Helicopters",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted. Page copy of 2026-12-17",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/helicopters",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-mustangs",
+   "label": "Mustangs",
+   "value": "No min; max 54 inches; no companion note; no baby rule on the page. Page copy of 2026-12-17",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/mustangs",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-police-cars",
+   "label": "Police Cars",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted. Page copy of 2026-12-17",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/police-cars",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-rock-spin-and-turn",
+   "label": "Rock Spin & Turn",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted. Page copy of 2026-12-17",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/rock-spin-and-turn",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-roto-whip",
+   "label": "Roto Whip",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/roto-whip",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-sky-fighters",
+   "label": "Sky Fighters",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted. Page copy of 2026-12-17",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/sky-fighters",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-space-age",
+   "label": "Space Age",
+   "value": "No min; max 54 inches; no companion note; babies in arms not permitted. Page copy of 2026-10-25",
+   "quote": "Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/space-age",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-balloon-race",
+   "label": "Balloon Race",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/balloon-race",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-camp-bus",
+   "label": "Camp Bus",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/camp-bus",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-charlie-brown-s-wind-up",
+   "label": "Charlie Brown's Wind Up",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted. Page copy of 2026-11-01",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/charlie-brown-s-wind-up",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-flying-ace-balloon-race",
+   "label": "Flying Ace Balloon Race",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/flying-ace-balloon-race",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-peanuts-500",
+   "label": "Peanuts 500",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted. Page copy of 2026-10-17",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/peanuts-500",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-peanuts-road-rally",
+   "label": "Peanuts Road Rally",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted (read earlier the same day)",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/peanuts-road-rally",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-snoopys-deep-sea-divers",
+   "label": "Snoopy's Deep Sea Divers",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/snoopys-deep-sea-divers",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-snoopys-express-railroad",
+   "label": "Snoopy's Express Railroad",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/snoopys-express-railroad",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-snoopys-space-race",
+   "label": "Snoopy's Space Race",
+   "value": "No min; under 36 in with someone (alone from 36); no baby rule on the page. Page copy of 2026-11-16",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/snoopys-space-race",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-woodstocks-whirlybirds",
+   "label": "Woodstock's Whirlybirds",
+   "value": "No min; under 36 in with someone (alone from 36); babies in arms not permitted. Page copy of 2026-11-01",
+   "quote": "Min Height: 36”; Max Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/woodstocks-whirlybirds",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-kiddy-kingdom-carousel",
+   "label": "Kiddy Kingdom Carousel",
+   "value": "No min; under 46 in with someone (alone from 46); no baby rule on the page",
+   "quote": "Min Height: 46”; Max Height Accompanied: 46”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/kiddy-kingdom-carousel",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-linus-beetle-bugs",
+   "label": "Linus' Beetle Bugs",
+   "value": "No min; under 46 in with someone (alone from 46); babies in arms not permitted. Page copy of 2026-12-29",
+   "quote": "Min Height: 46”; Max Height Accompanied: 46”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/linus-beetle-bugs",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-midway-carousel",
+   "label": "Midway Carousel",
+   "value": "No min; under 46 in with someone (alone from 46); no baby rule on the page. Page copy of 2026-10-25",
+   "quote": "Min Height: 46”; Max Height Accompanied: 46”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/midway-carousel",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-super-himalaya",
+   "label": "Super Himalaya",
+   "value": "No min; under 52 in with someone (alone from 52); max 78; babies in arms not permitted",
+   "quote": "Min Height: 52”; Max Height Accompanied: 52”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/super-himalaya",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-joe-cools-dodgem-school",
+   "label": "Joe Cool's Dodgem School",
+   "value": "Min 35 inches; no companion note; max 53 inches",
+   "quote": "Min Height: 35”; Max Height: 53”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/joe-cools-dodgem-school",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-kite-eating-tree",
+   "label": "Kite Eating Tree",
+   "value": "Min 36 inches; no companion note; max 54 inches. Page copy of 2026-11-01",
+   "quote": "Min Height: 36”; Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/kite-eating-tree",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-red-baron",
+   "label": "Red Baron",
+   "value": "Min 36 inches; no companion note; max 54 inches",
+   "quote": "Min Height: 36”; Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/red-baron",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-wilderness-run",
+   "label": "Wilderness Run",
+   "value": "Min 36 inches; no companion note; max 54 inches",
+   "quote": "Min Height: 36”; Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/wilderness-run",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-woodstocks-airmail",
+   "label": "Woodstock's Airmail",
+   "value": "Min 36 inches; no companion note; max 54 inches. Page copy of 2026-12-22",
+   "quote": "Min Height: 36”; Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/woodstocks-airmail",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-atomic-scrambler",
+   "label": "Atomic Scrambler",
+   "value": "Min 36 inches; under 48 in with someone (alone from 48). Page copy of 2026-12-23",
+   "quote": "Min Height: 48”; Min Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/atomic-scrambler",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-lake-erie-eagles",
+   "label": "Lake Erie Eagles",
+   "value": "Min 36 inches; under 44 in with someone (alone from 44). Page copy of 2026-12-22",
+   "quote": "Min Height: 44”; Min Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/lake-erie-eagles",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-woodstock-express",
+   "label": "Woodstock Express",
+   "value": "Min 36 inches; under 48 in with someone (alone from 48). Page copy of 2026-12-28",
+   "quote": "Min Height: 48”; Min Height Accompanied: 36”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/woodstock-express",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-motorcycles",
+   "label": "Motorcycles",
+   "value": "Min 39 inches; no companion note; max 54 inches",
+   "quote": "Min Height: 39”; Max Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/motorcycles",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-ocean-motion",
+   "label": "Ocean Motion",
+   "value": "Min 39 inches; under 48 in with someone (alone from 48)",
+   "quote": "Min Height: 48”; Min Height Accompanied: 39”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/ocean-motion",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-dodgem",
+   "label": "Dodgem",
+   "value": "Min 42 inches; under 48 in with someone (alone from 48). Page copy of 2026-10-08",
+   "quote": "Min Height: 48”; Min Height Accompanied: 42”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/dodgem",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-iron-dragon",
+   "label": "Iron Dragon",
+   "value": "Min 42 inches; no companion note. Page copy of 2026-12-26",
+   "quote": "Min Height: 42”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/iron-dragon",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-matterhorn",
+   "label": "Matterhorn",
+   "value": "Min 42 inches; under 46 in with someone (alone from 46)",
+   "quote": "Min Height: 46”; Min Height Accompanied: 42”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/matterhorn",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-pipe-scream",
+   "label": "Pipe Scream",
+   "value": "Min 42 inches; under 48 in with someone (alone from 48). Page copy of 2026-11-27",
+   "quote": "Min Height: 48”; Min Height Accompanied: 42”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/pipe-scream",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-troika",
+   "label": "Troika",
+   "value": "Min 42 inches; under 54 in with someone (alone from 54). Page copy of 2026-11-01",
+   "quote": "Min Height: 54”; Min Height Accompanied: 42”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/troika",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-wild-mouse",
+   "label": "Wild Mouse",
+   "value": "Min 42 inches; under 48 in with someone (alone from 48). Page copy of 2026-12-30",
+   "quote": "Min Height: 48”; Min Height Accompanied: 42”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/wild-mouse",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-slingshot",
+   "label": "SlingShot",
+   "value": "Min 44 inches; no companion note; max 79; not included with admission, separate fee",
+   "quote": "Min Height: 44”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/slingshot",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-calypso",
+   "label": "Calypso",
+   "value": "Min 46 inches; no companion note; babies in arms not permitted; page doesn't say if a smaller child may ride with an adult",
+   "quote": "Min Height: 46”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/calypso",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-cedar-point-and-lake-erie-railroad",
+   "label": "Cedar Point & Lake Erie Railroad",
+   "value": "Min 46 inches; no companion note; no baby rule on the page; page doesn't say if a smaller child may ride with an adult. Page copy of 2026-11-30",
+   "quote": "Min Height: 46”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/cedar-point-and-lake-erie-railroad",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-thunder-canyon",
+   "label": "Thunder Canyon",
+   "value": "Min 46 inches; no companion note; opens around Memorial Day, runs through mid-August, weather permitting. Page copy of 2026-11-30",
+   "quote": "Min Height: 46”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/thunder-canyon",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-blue-streak",
+   "label": "Blue Streak",
+   "value": "Min 48 inches; no companion note. Page copy of 2026-12-24",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/blue-streak",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-cadillac-cars",
+   "label": "Cadillac Cars",
+   "value": "Min 48 inches; no companion note; babies in arms not permitted; page doesn't say if a smaller child may ride with an adult. Page copy of 2026-11-01",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/cadillac-cars",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-cedar-creek-mine-ride",
+   "label": "Cedar Creek Mine Ride",
+   "value": "Min 48 inches; no companion note. Page copy of 2026-12-22",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/cedar-creek-mine-ride",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-cedar-downs-racing-derby",
+   "label": "Cedar Downs Racing Derby",
+   "value": "Min 48 inches; no companion note. Page copy of 2026-11-30",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/cedar-downs-racing-derby",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-corkscrew",
+   "label": "Corkscrew",
+   "value": "Min 48 inches; no companion note. Page copy of 2026-12-24",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/corkscrew",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-gemini",
+   "label": "Gemini",
+   "value": "Min 48 inches; no companion note. Page copy of 2026-12-22",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/gemini",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-giant-wheel",
+   "label": "Giant Wheel",
+   "value": "Min 48 inches; no companion note; babies in arms not permitted; page doesn't say if a smaller child may ride with an adult. Page copy of 2026-12-22",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/giant-wheel",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-magnum-xl-200",
+   "label": "Magnum XL-200",
+   "value": "Min 48 inches; no companion note. Page copy of 2026-12-30",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/magnum-xl-200",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-millennium-force",
+   "label": "Millennium Force",
+   "value": "Min 48 inches; no companion note; max 78 inches. Page copy of 2026-12-30",
+   "quote": "Min Height: 48”; Max Height: 78”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/millennium-force",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-power-tower",
+   "label": "Power Tower",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/power-tower",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-sirens-curse",
+   "label": "Siren's Curse",
+   "value": "Min 48 inches; no companion note; max 80 inches. Page copy of 2026-12-30",
+   "quote": "Min Height: 48”; Max Height: 80”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/sirens-curse",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-sky-ride",
+   "label": "Sky Ride",
+   "value": "Min 48 inches; no companion note; no baby rule on the page; page doesn't say if a smaller child may ride with an adult",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/sky-ride",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-skyhawk",
+   "label": "Skyhawk",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/skyhawk",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-wave-swinger",
+   "label": "Wave Swinger",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min Height: 48”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/wave-swinger",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-gatekeeper",
+   "label": "GateKeeper",
+   "value": "Min 52 inches; no companion note; max 78 inches. Page copy of 2026-12-30",
+   "quote": "Min Height: 52”; Max Height: 78”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/gatekeeper",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-maverick",
+   "label": "Maverick",
+   "value": "Min 52 inches; no companion note; max 78 inches",
+   "quote": "Min Height: 52”; Max Height: 78”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/maverick",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-maxair",
+   "label": "maXair",
+   "value": "Min 52 inches; no companion note. Page copy of 2026-12-23",
+   "quote": "Min Height: 52”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/maxair",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-steel-vengeance",
+   "label": "Steel Vengeance",
+   "value": "Min 52 inches; no companion note. Page copy of 2026-12-30",
+   "quote": "Min Height: 52”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/steel-vengeance",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-top-thrill-2",
+   "label": "Top Thrill 2",
+   "value": "Min 52 inches; no companion note. Page copy of 2026-12-30",
+   "quote": "Min Height: 52”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/top-thrill-2",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-valravn",
+   "label": "Valravn",
+   "value": "Min 52 inches; no companion note. Page copy of 2026-12-30",
+   "quote": "Min Height: 52”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/valravn",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-windseeker",
+   "label": "WindSeeker",
+   "value": "Min 52 inches; no companion note",
+   "quote": "Min Height: 52”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/windseeker",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-raptor",
+   "label": "Raptor",
+   "value": "Min 54 inches; no companion note",
+   "quote": "Min Height: 54”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/raptor",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "h-rougarou",
+   "label": "Rougarou",
+   "value": "Min 54 inches; no companion note; max 78 inches. Page copy of 2026-12-30",
+   "quote": "Min Height: 54”; Max Height: 78”",
+   "url": "https://www.sixflags.com/cedarpoint/attractions/rougarou",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "list",
+   "label": "ride list",
+   "value": "66 rides; the 23 with no minimum and 43 with one on this page add up to it",
+   "quote": "66 rides",
+   "url": "https://www.sixflags.com/cedarpoint/attractions",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "companion",
+   "label": "older ride page",
+   "value": "Snoopy's Express Railroad, undated older page: under 36 in with a supervising companion, 36 alone. Shows how to read the current pages' Max Height Accompanied line",
+   "quote": "36\" tall ride alone OR be accompanied by a supervising companion",
+   "url": "https://www.cedarpoint.com/rides-experiences/snoopys-express-railroad",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "wheel-old",
+   "label": "older Giant Wheel page",
+   "value": "Giant Wheel, undated older page: under 48 in with a supervising companion; babies in arms and single riders not permitted",
+   "quote": "48\" tall to ride alone OR be accompanied by a supervising companion",
+   "url": "https://www.cedarpoint.com/rides-experiences/giant-wheel",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "season",
+   "label": "opening day",
+   "value": "Opens Saturday, May 1, 2027",
+   "quote": "Saturday, May 1, 2027",
+   "url": "https://www.sixflags.com/cedarpoint/events/opening-day",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "closures",
+   "label": "ride closures page",
+   "value": "No ride closures listed; park closed for the season, back May 1, 2027 (page copy of 2026-12-22)",
+   "quote": "is currently closed for the season",
+   "url": "https://www.sixflags.com/cedarpoint/scheduled-ride-closures",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "tickets",
+   "label": "daily tickets",
+   "value": "$39 each when you buy 4 or more; Good Any Day ticket $89; plus processing fee of up to $9.99 and taxes; no child price and no season shown",
+   "quote": "Save when you buy 4 or more!",
+   "url": "https://sixflags.com/cedarpoint/daily-tickets",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "under-3",
+   "label": "Six Flags: Pre-K Pass",
+   "value": "ages 2 and under free, no pass needed",
+   "quote": "kids 2 and under already get free admission",
+   "url": "https://www.sixflags.com/blog/six-flags-introduces-free-pre-k-pass",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "prek",
+   "label": "Pre-K Pass rules",
+   "value": "ages 3 to 5; online registration ended September 13, 2026; an adult needs an active 2027 pass or membership; activate by May 31, 2027; limit two per pass (page copy of 2026-12-29)",
+   "quote": "By September 13, 2026",
+   "url": "https://www.sixflags.com/cedarpoint/season-passes/pre-k-pass",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "rentals",
+   "label": "rentals",
+   "value": "single and double strollers, both On Sale Soon, no price; pickup at the Main Gate, Hotel Breakers or CP Corner Store (page copy of 2026-12-29)",
+   "quote": "On Sale Soon",
+   "url": "https://www.sixflags.com/cedarpoint/rentals",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "stroller-old",
+   "label": "older FAQ",
+   "value": "undated older page: single $15, double $20, each plus $5 refundable deposit",
+   "quote": "Single $15 (Plus $5 Refundable Deposit)",
+   "url": "https://www.cedarpoint.com/plan-a-visit/frequently-asked-questions",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "swap",
+   "label": "hints for families",
+   "value": "undated older page: Rider Swap pass from Main Gate Guest Services, Town Hall or the Magnum XL-200 entrance gate; Family Care Centers in Planet Snoopy and near Maverick in Frontier Town, for changing and nursing",
+   "quote": "convenient and comfortable location for baby changing and nursing",
+   "url": "https://www.cedarpoint.com/help/hints-for-families",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "early",
+   "label": "2026 early entry",
+   "value": "select Kiddy Kingdom rides are on the 2026 early-entry list; advises Kiddy Kingdom right at opening with younger riders",
+   "quote": "Save Kiddy Kingdom for right at opening",
+   "url": "https://www.sixflags.com/cedarpoint/early-entry",
+   "read": "2026-12-30"
+  }
+ ],
+ "heights_notes": [
+  "<strong>Ask at the ride:</strong> the train, Sky Ride, Giant Wheel, Cadillac Cars and Calypso post one height and don't say if a smaller child can ride with an adult. For the Giant Wheel, <a href=\"https://www.cedarpoint.com/rides-experiences/giant-wheel\">an older Cedar Point page</a> said yes, with a companion."
+ ]
+}

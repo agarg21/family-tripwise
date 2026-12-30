@@ -101,6 +101,27 @@ test("Dollywood: heights as posted, someone-14-or-older rules by height, and fre
   assert.deepEqual(r.tickets.rows.map(([, n, price]) => ticketTotal(r.tickets, n, price)), [339.98, 189.98]);
 });
 
+test("Cedar Point: 66 rides, heights as posted, top limits, companions and babies agree with the ride facts", () => {
+  const r = themeParkRecord("cedar-point"), at = (h) => ridesAt(r, h), any = r.any_height["Cedar Point"], fact = (x) => r.facts.find((f) => f.id.startsWith("h-") && f.label === x.name);
+  for (const x of [...r.rides, ...any]) {
+    const v = fact(x).value;
+    assert.equal(x.max ?? null, Number(v.match(/max (\d+) inches/)?.[1] ?? 0) || null, `${x.name}: top limit`);
+    assert.equal(x.with14 ?? null, Number(v.match(/under (\d+) in with someone/)?.[1] ?? 0) || null, `${x.name}: companion`);
+  }
+  for (const x of any) assert.equal(x.babies === "no", /babies in arms not permitted/.test(fact(x).value), `${x.name}: babies`);
+  for (const x of r.rides) assert.equal(Boolean(x.ask), /page doesn't say if a smaller child/.test(fact(x).value), `${x.name}: ask`);
+  assert.deepEqual([any.length, r.rides.length, any.filter((x) => x.babies === "no").length, at(54).outgrown], [23, 43, 19, 15]);
+  assert.deepEqual(r.bands.map((b) => at(b).count), [23, 24, 31, 33, 39, 40, 43, 57, 64, 51]);
+  assert.equal(r.any_groups.reduce((n, [id]) => n + any.filter((x) => x.group === id).length, 0), 23);
+  assert.deepEqual(r.tickets.rows.map(([, n, price]) => ticketTotal(r.tickets, n, price)), [156, 267, 156]);
+  const html = themeParkPage("cedar-point", BUILD);
+  assert.match(html, /<strong>51 of 66 rides<\/strong><small>14 with no minimum height, plus 37 [^<]*Not counted: 15 small kids' rides/);
+  assert.doesNotMatch(html, /14 or older/);
+  assert.match(html.match(/id="rides-h36">[\s\S]*?id="rides-h39"/)[0], /With a companion<\/p><ul><li>Atomic Scrambler<\/li><li>Lake Erie Eagles<\/li><li>Woodstock Express<\/li>/);
+  assert.match(html, /opens again/);
+  assert.doesNotMatch(themeParkPage("cedar-point", "2027-05-01"), /opens again/);
+});
+
 test("every ride with its own fact in the record agrees with it", () => {
   for (const s of THEME_PARKS) {
     const r = themeParkRecord(s), all = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map((x) => (typeof x === "string" ? { name: x } : x)))];

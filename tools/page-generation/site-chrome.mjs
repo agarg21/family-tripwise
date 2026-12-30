@@ -308,7 +308,8 @@ export const THEME_PARK_GUIDES = [
   ["theme-parks/disneyland-with-small-kids.html", "Disneyland"],
   ["theme-parks/walt-disney-world-with-small-kids.html", "Walt Disney World"],
   ["theme-parks/universal-orlando-with-small-kids.html", "Universal Orlando"],
-  ["theme-parks/dollywood-with-small-kids.html", "Dollywood"]
+  ["theme-parks/dollywood-with-small-kids.html", "Dollywood"],
+  ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"]
 ];
 
 // G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.
