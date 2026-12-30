@@ -1,6 +1,95 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-208e7b3b5f",
+      "city": "New York City",
+      "title": "Times Square ball drop forecast: A dry, chilly NYE 2027—here's how cold it'll feel at midnight",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
+          "published": "2026-12-29T16:32Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/annual-new-years-eve-confetti-test-held-in-times-square/",
+          "published": "2026-12-29T23:04Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/nyc-officials-to-discuss-security-preparations-for-new-years-eve/",
+          "published": "2026-12-30T11:45Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/new-years-eve-times-square-security-nypd-zohran-mamdani-jessica-tisch/",
+          "published": "2026-12-30T12:02Z"
+        }
+      ],
+      "first_seen": "2026-12-29T18:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:2"
+        ],
+        "actionable": [
+          "date:new year's eve",
+          "place:times square"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f8a19445b2",
+      "city": "New York City",
+      "title": "96 jazz shows in 8 nights: Winter Jazzfest returns to NYC January 12–19 and ends with a John Coltrane centennial tribute",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/winter-jazzfest-2027-manhattan-brooklyn-concerts/",
+          "published": "2026-12-30T11:43Z"
+        }
+      ],
+      "first_seen": "2026-12-30T12:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:festival,lights"
+        ],
+        "novelty": [
+          "returns",
+          "opening",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 12"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "lights",
+        "returns",
+        "opening"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
