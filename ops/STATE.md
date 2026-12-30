@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=17
-run: {id: 2026-12-30T18:04:08Z, started_at: 2026-12-30T18:04:08Z}
-last_public_release: 73b42d79 12-30 17Z ski R8 "Other hills nearby" on 20 small-mountain pages; before: ac97d6bf LEGOLAND NY ended pass
+today: 2026-12-30 transactions=18
+run: none
+last_public_release: 9959a983 12-30 18Z SeaWorld Orlando Fun Card re-opened (Dec 28 read; /deals/, home, Black Friday page); before: 73b42d79 ski R8
 active: none
 
 ## Holds (what, unblock)
@@ -23,7 +23,7 @@ active: none
 - GSC: newest snapshot 12-30 (collected 17:42Z, data to Dec 28: 48 clicks / 14,003 impr., pos 34.85; 190/217 priority indexed, 0 unknown; sitemap read Dec 28: 160); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
-- D80 past-deals list HELD: q/D80-past-deals (60e4a362): integrity PASS_WITH_P3, design 4.14 PASS, persona 3.93 (A 4/3/4/4/3, B 5/4/4/4/4, C 4/4/5/4/3): only the unchanged top fails (one open deal, SoCal residents only). Release when /deals/ has an open real deal for families outside SoCal: merge main, regenerate, re-run persona only.
+- D80 past-deals list: condition met 12-30 (SeaWorld Orlando Fun Card open, 9959a983). NEXT: q/D80-past-deals (60e4a362; integrity PASS_WITH_P3, design 4.14, persona 3.93 on the SoCal-only top): merge main, regenerate, re-run persona only (needs 4.0).
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 18Z run (Dec 30 ET): Muse 12-30 answered (ask A10: OWNER one-in-one-out, owner session); scoreboard to 12-30 snapshot. SeaWorld Orlando Fun Card re-opened 9959a983 after deal-watch saw the Flash Sale end 17:45Z: Dec 28 read, ≈ $560 vs $420 for 4 over 2 days, saves ≈ $140 (25%), "may end Jan 11" from a file name; findings page now says "no end date posted" for unstated ends. Integrity PASS, persona 3.93 then 4.00 PASS, design 4.0 PASS. Club Med flag closed (O56 no); 2 trend flags closed. NEXT: D80 release; S1c/S1d; G26 Cancun from 12-31.
 - 12-30 17Z run (Dec 30 ET): 6 trend flags closed (none a family trip item; Thornton Park NYE street party has only a 2025 city page). Ski R8 live 73b42d79: 20 of the 22 small-mountain pages list up to 4 nearest covered resorts (straight-line, coords from snowcam feed in resort-coords.json) with each one's own dated count/depth ("Dec 29: 6 of 12 lifts open"); heading "Closest other hills we cover" past 60 mi; Wilmot, Terry Peak none in 150 mi. Integrity PASS_WITH_P3, persona 3.58 then 3.67 PASS, design 4.0 PASS. NEXT: deal check (SWO Flash Sale still up); S1c/S1d after the 18:30Z read (Tamarack "Check the resort", D85.2); G26 Cancun from 12-31.
-- 12-30 16Z run (Dec 30 ET): D91 Threads reply posted 16:16Z through Zernio under the Dec 22 Sunset Walk post (receipt ops/social-receipts/replies/, comment 18149271295612103) by new tools/social-reply.mjs + social-post.yml step (integrity PASS_WITH_P3); LEGOLAND NY ended-pass page live ac97d6bf (pass re-read Dec 30 unchanged; picks 12-21 row 1 done; test now renders asOf its dates; integrity PASS_WITH_P3). NEXT: G16 NYE items; deal check; ski R8; G26 Cancun from 12-31.

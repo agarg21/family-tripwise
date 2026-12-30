@@ -14,7 +14,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-02-01 | SA kids: Morgan's closed Nov 2-Feb 26, reopens Feb 27 (park-hours list read Dec 6, live 9d8f1be4; /calendar/ fetch not granted); re-read before reopening. SA teens: Holiday in the Park line drops by Jan 5.
 - 2026-12-20 | Boston: rink $ from guides ($10/$12; frogpond site unreadable). Museum of Illusions $ from 2 undated guides ($67-$109): use its ticket page if readable.
 - 2026-12-15 | SA: stay sources note quotes "as low as" $8 (Dec 8): fix in its G13 upgrade. Hemisfair no $ (ends Dec 31). SeaWorld SA: no readable daily $; pages keep dated Nov 1 'from $53.99'; retry only via a new official page.
-- 2026-12-30 | D79 lane A: refresh deal check seaworld-orlando-2027-fun-card from the Dec 28 read once deal-watch shows the SWO Flash Sale gone (plan in docs/research/deal-checks-2026-12-28-lane-a-seaworld-orlando.md); then D80 can release.
 - 2026-12-30 | Brookfield Holiday Magic ($ hides Dec 30): re-read only if its page changes.
 - 2027-01-04 | G26 NYC + LV cheapest-time pages (both base Feb 5-7): re-pull the receipt in the first week of January (spec: monthly refresh, ~$0.50 D8; panel mode in hotel-price-pull.mjs) and re-base off Feb 5-7. The page THROWS from Jan 29 ET (base weekend within 7 days), which turns the daily deploy red; Jan 22-24 row leaves Jan 15.
 - 2027-01-01 | Mountain Creek (NYC ski page, 7eaea5f3): own report Dec 23 all 9 lifts closed, opening day 'coming soon' (Dec 25). Re-read its mountain report (read Dec 24 stored copy) from Dec 31, overview from Jan 1; flip `status` when open.
@@ -31,7 +30,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-02 | NYC NYBG Train Show: price $35/$15 (≈ $100 for 4, admission page Dec 16) hides Jan 3; its visit page still shows the 2025-26 season (Dec 20); show page client_error, no retry.
 - 2027-01-04 | Universal Epic passes (33e279f3, universal-epic-pass-reread-2026-12-28.md: own page says on sale, Gold read Dec 27; Bronze/VB still news-only, ticket $ Dec 21): /this-week/ card drops after Jan 3; Orlando #park-day 'Pass visits to Epic begin January 4' to past tense; re-read park tickets + Bronze from Jan 4.
 - 2026-12-29 | Orlando kids (dfb0ec12): prices read Dec 11-16; calculator calls them older from Dec 25 (Leu, Mennello) / Dec 29. LEGOLAND $69 offer ends Jan 3 and GoParkDay Disney range (Nov 17) are in the glance box + park table: re-read by Jan 3.
-- 2026-12-18 | Club Med (q/G09w-clubmed, persona 3.4): release if O56 yes, rebuild from deal-checks-2026-12-11-club-med-reread.md; book-by Jan 5 (live page: Jan 4); moot after Jan 5.
 - 2027-01-02 | NYC Grand Central Holiday Train Show (/this-week/ item, read Dec 6): expires Jan 3; re-read from Jan 2, extend toward Feb 21 if listed.
 - 2027-01-04 | Beaches: Gift the Caribbean sale unchanged Dec 24 (no book-by/window/family rate); read /winter-splash-registration/ ("up to $1,400 credit", title only) as the next sale; card needs a rate for 4.
 - 2026-12-30 | Orlando kids: Leu 'Free on Jan 4' (table) and 'Next listed free day: January 4' (details) are hand-typed: re-read leugardens.org Admission-Hours and set the next one before Jan 4.
@@ -49,7 +47,6 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-30 | DC itinerary Dec 31 Metro: may add 'free from 8 p.m.' (Metro, Dec 20).
 - 2027-01-03 | Disneyland resident ticket (offer + ticket prices re-read Dec 27, 91455bf5; parking/hotel offer Dec 18, blog Dec 17): sole open deal, so re-read weekly (Muse 12-28 Q4); next read decides listing past Jan 15 (else Black Friday page needs A5). P3s: ops/runs 12-28 16Z.
-- 2026-12-30 | Boston Dec 26-30: Disney On Ice $ gone (live check Dec 30). Greenway wheel hours read Dec 26 (29ca2d63).
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2026-12-31 | Chicago + DC ski (da4fec47, chicago-dc-ski-status-2026-12-28.md): hand statuses OnTheSnow Dec 28 (vanish Jan 5; leads to Jan 3): re-read open-resorts lists Dec 31 (Villa Olivia due Dec 31, Liberty Jan 1, Whitetail no date).
 - 2027-01-03 | NYC tubing page (6d2039e0, nyc-tubing-status-reread-2026-12-28.md): statuses leave Jan 4-5; re-read parks from Jan 3; prices hide Jan 20.
