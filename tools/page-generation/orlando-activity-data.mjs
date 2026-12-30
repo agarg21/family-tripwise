@@ -1,9 +1,39 @@
 import { ageState } from "../evidence-audit.mjs";
+import { easternDate } from "./sitemap.mjs";
+// Leu Gardens' own Admission & Hours page, read 2026-12-30 (prices unchanged; the price record keeps its Dec 11 read, tariffReadOn, which the calculator tests pin): seasonal hours and the 2027 free days (sponsored by Orlando Health).
+// The page is rebuilt daily, so the next free day and the hours in force follow the build date; after the last listed date it says to check.
+export const buildDate = process.env.FT_BUILD_DATE || easternDate();
+export const leuSchedule = {
+  hours: [
+    {from:"2026-11-18",to:"2027-01-03",open:"9 am-4 pm",lastEntry:"3 pm"},
+    {from:"2027-01-04",to:"2027-03-14",open:"9 am-5 pm",lastEntry:"4 pm",early:["2027-02-13"]},
+  ],
+  freeDays:["2027-01-04","2027-02-01","2027-03-01","2027-03-13","2027-03-14","2027-04-05","2027-05-03","2027-06-07"],
+};
+const longDay = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US",{timeZone:"UTC",month:"long",day:"numeric"});
+const shortDay = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"});
+export function leuToday(today) {
+  const hours = leuSchedule.hours.find(h=>today>=h.from&&today<=h.to) ?? null;
+  const free = leuSchedule.freeDays.find(d=>d>=today) ?? null;
+  return {hours, free, earlyClose:(hours?.early??[]).filter(d=>d>=today)};
+}
+export function leuCheck(today) {
+  const {hours, free, earlyClose} = leuToday(today);
+  const h = !hours ? "Check its hours before you go" : hours.to==="2027-01-03" ? `Closes at ${hours.open.split("-")[1]} through ${shortDay(hours.to)}` : `Open ${hours.open} through ${shortDay(hours.to)}${earlyClose.length?` (4 pm on ${earlyClose.map(shortDay).join(", ")})`:""}`;
+  const f = !free ? "" : free===today ? ". Free today" : `. Free on ${shortDay(free)}`;
+  return `${h}${f}`;
+}
+export function leuPlan(today) {
+  const {hours, free, earlyClose} = leuToday(today);
+  const h = !hours ? "Its posted seasonal hours have ended; check its hours page before you go." : `Through ${longDay(hours.to)} the gardens are open ${hours.open}, last entry ${hours.lastEntry}${earlyClose.length?`, closing at 4 pm on ${earlyClose.map(longDay).join(", ")}`:""}.`;
+  const f = !free ? "No more free days are listed yet." : free===today ? "Today is a listed free day." : `Next listed free day: ${longDay(free)}, ${free.slice(0,4)}.`;
+  return `${h} Closed Thanksgiving and Christmas Day. ${f} The historic house is temporarily closed.`;
+}
 export const activityPath = "things-to-do/orlando-with-kids.html";
 export const checkedOn = "2026-12-15";
 export const ratesCheckedOn = "2026-12-15";
 // Pages not re-read on Dec 15-16 keep their own last observation.
-export const sourceCheckedOn = {mennello: "2026-12-11", leu: "2026-12-11", kids: "2026-12-04", sea: "2026-12-04", seaFaq: "2026-12-04", seaHours: "2026-12-04", gatorTickets: "2026-12-04", gatorRules: "2026-12-04"};
+export const sourceCheckedOn = {mennello: "2026-12-11", leu: "2026-12-30", kids: "2026-12-04", sea: "2026-12-04", seaFaq: "2026-12-04", seaHours: "2026-12-04", gatorTickets: "2026-12-04", gatorRules: "2026-12-04"};
 export const reviewsRetrievedOn = "2026-10-13"; // last sample; retired 2026-11-09 before its 30-day lapse (search showed only undated titles; full bodies throttled)
 export const retiredReviewSample = {retrieved_on: reviewsRetrievedOn, retired_on: "2026-11-09", venues: ["Orlando Science Center", "Crayola Experience"], reason: "Older than the 30-day review-signal interval on 2026-11-12; a 2026-11-09 search exposed only undated review titles and a full review page was throttled in October, so no fresh dated sample could be built."};
 // SEA LIFE sells two-attraction tickets; the page gives one price with no child price or tax line.
@@ -67,7 +97,7 @@ export const activities = [
     plan:"A small art museum with a garden. Closed Mondays; open 10:30 am-4:30 pm, from noon on Sunday. Its holiday list is out of date, so call before a holiday visit. The lot next door is free."},
   {id:"leu",name:"Harry P. Leu Gardens",budget:40,duration:null,returnRule:null,meal:null,sourceIds:["leu"],
     tickets:"$15 adult, $10 ages 4-17, under 4 free. Example $40; tax or fees not stated. Evening events cost extra.",
-    plan:"From November 18 through January 3 the gardens close at 4 pm, last entry 3 pm. Closed Christmas Day. Next listed free day: January 4, 2027. The historic house is temporarily closed."},
+    plan:leuPlan(buildDate)},
   {id:"gatorland",name:"Gatorland",budget:127.96,duration:null,returnRule:null,meal:null,sourceIds:["gator","gatorTickets","gatorRules"],
     tickets:"$36.99 adult (13 and up), $26.99 ages 3-12, under 3 free, plus tax. Example $127.96 plus tax. Buying online takes $3 off each single-day ticket.",
     plan:"Open daily 10 am-5 pm, rain or shine, holidays included. Parking is free. Strollers rent for $11, or $16 double. Ziplines cost extra. No outside food or coolers."},
@@ -117,9 +147,11 @@ const admissionBasis = {
   gatorland: {sourceId:"gator",channel:"standard day pass before online discount",bands:[band("Under three",0,2,0),band("Child",3,12,2699),band("Standard adult ticket",13,null,3699)],taxAndFeeStatus:"Tax is additional (Gatorland tickets page); final transaction fees unknown."},
   "lake-eola": {sourceId:"lake",channel:"unpriced park visit",bands:[],unknownReason:"No entry price was listed in the inspected city page; missing price is not a zero-cost day."}
 };
+// A later read that re-saw the same prices does not move the price record (Leu: hours re-read Dec 30, prices unchanged).
+const tariffReadOn = {leu: "2026-12-11"};
 export const rateSourceIds = new Set(Object.values(admissionBasis).filter(b=>b.bands.length).map(b=>b.sourceId));
 export const admissionTariffs = activities.map(record => {
-  const basis = admissionBasis[record.id], inspected = sourceCheckedOn[basis.sourceId] ?? (basis.bands.length ? ratesCheckedOn : checkedOn);
+  const basis = admissionBasis[record.id], inspected = tariffReadOn[basis.sourceId] ?? sourceCheckedOn[basis.sourceId] ?? (basis.bands.length ? ratesCheckedOn : checkedOn);
   return {id:record.id,name:record.name,currency:"USD",product:"Single-visit standard admission",channel:basis.channel,
     checkedOn:inspected,olderFrom:plusDays(inspected,14),sourceUrl:sources[basis.sourceId],
     taxAndFeeStatus:basis.taxAndFeeStatus ?? "Tax and transaction-fee inclusion unknown.",

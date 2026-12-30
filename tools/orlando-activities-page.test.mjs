@@ -62,7 +62,7 @@ test("leave-and-return answers never become guarantees",()=>{
 });
 test("closures, reservations and safety notes stay visible",()=>{
   const html=orlandoActivityPage().replaceAll(" "," ");
-  for(const s of ["historic house is temporarily closed","From November 18 through January 3 the gardens close at 4 pm","Closed most Wednesdays, Dec 24 and Dec 25","You must reserve your day online first. No lifeguards","no entry without a reservation","We research online and have not visited"])assert.ok(html.includes(s),s);
+  for(const s of ["historic house is temporarily closed","Closed Thanksgiving and Christmas Day","Closed most Wednesdays, Dec 24 and Dec 25","You must reserve your day online first. No lifeguards","no entry without a reservation","We research online and have not visited"])assert.ok(html.includes(s),s);
   assert.doesNotMatch(text(html),/USD|tripadvisor|Family Tripwise review/);
 });
 test("SEA LIFE total is labelled as the adult-style price for everyone",()=>{
@@ -72,9 +72,9 @@ test("SEA LIFE total is labelled as the adult-style price for everyone",()=>{
 test("maintenance keeps each page's own read date and fails closed",()=>{
   const r=orlandoActivityMaintenance('2026-12-16');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,17);assert.deepEqual(r.unknowns.map(u=>u.id),["sea-life","lake-eola"]);
   for(const s of r.official)assert.equal(s.checked_on,sourceCheckedOn[s.id]??checkedOn,s.id);
-  assert.equal(checkedOn,'2026-12-15');assert.equal(sourceCheckedOn.kids,'2026-12-04');assert.equal(sourceCheckedOn.leu,'2026-12-11');
+  assert.equal(checkedOn,'2026-12-15');assert.equal(sourceCheckedOn.kids,'2026-12-04');assert.equal(sourceCheckedOn.leu,'2026-12-30');
   assert.equal(admissionTariffs.find(t=>t.id==="leu").checkedOn,'2026-12-11');assert.equal(admissionTariffs.find(t=>t.id==="leu").olderFrom,'2026-12-25');assert.equal(admissionTariffs.find(t=>t.id==="crayola").olderFrom,'2026-12-29');
-  assert.ok(orlandoActivityMaintenance('2026-12-30').official.every(s=>s.freshness.state==='review-due'));
+  assert.ok(orlandoActivityMaintenance('2027-01-20').official.every(s=>s.freshness.state==='review-due'));
   assert.ok(orlandoActivityMaintenance('2026-10-01').official.every(s=>s.freshness.state==='future-date-review'));
   assert.deepEqual(r.reviews,[]);assert.equal(r.retired_reviews.retired_on,'2026-11-09');assert.throws(()=>orlandoActivityMaintenance('bad'));
 });
