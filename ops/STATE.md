@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=5
-run: {id: 2026-12-30T08:04:07Z, started_at: 2026-12-30T08:04:07Z}
-last_public_release: c0eb0db1 12-30 07Z G27 step 7 (SD Christmas unlinks); before: 3f13b0f2 G27 step 6 (LV + Chicago teens)
+today: 2026-12-30 transactions=6
+run: none
+last_public_release: baa36c42 12-30 08Z G27 step 8 (domain sweep; DC, LV, theme-park Christmas); before: c0eb0db1 G27 step 7
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 08Z run (Dec 30 ET): G27 step 8 live baa36c42: all linked domains swept; Washington Parent, Vegas Daily Wire and the Undercover Tourist blog (new domain/path entry) are plain-text named sources; DC metrobar family NYE party now cites metrobar (early-bird $20 per family, may rise). Integrity PASS (after P2 fix). exploreboston.com unclassified (search inconclusive). Daily deal check still waits for deal-watch (SWO Flash Sale). NEXT: Fun Card refresh; G05 Dec 31 sweep after 06:00 ET; G26 Hawaii.
 - 12-30 07Z run (Dec 30 ET): G27 step 6 live 3f13b0f2: Vegas Unzipped, Vegas Guide, The Better Vacation, Casino Compass, Vegas Daily Drop, Las Vegas Then and Now, GetOut, Planet Whitley now plain-text named sources on LV things-to-do, itinerary, family hotels, Christmas and Chicago teens (upgraded pages and the LV hours box now go through the unlink). Step 7 live c0eb0db1: SanDiegoVille, Chula Vista Living on SD Christmas. Integrity PASS_WITH_P3 / PASS. NEXT: Fun Card refresh once deal-watch updates; G05 Dec 31 sweep after 06:00 ET; G26 Hawaii.
-- 12-30 06Z run (Dec 30 ET): ski DR6 live b9539581 (NOAA early-estimate line uses the feed's settled/issued_at; integrity PASS_WITH_P3, P3s fixed). Boston holds closed (Children's Museum stays Not confirmed; Disney On Ice $ gone). Deal check waits for deal-watch to show the SWO Flash Sale gone. NEXT: Fun Card refresh, G05 Dec 31 sweep, G26 Hawaii.
