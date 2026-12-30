@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: 2026-12-29 22:44 ET
 today: 2026-12-29 pages=5
 template: 1 free museum days: first five all live 12-29 (Chicago, New York City, Houston 8bc281d1; San Francisco, Los Angeles 02cef1cd). Template 2 theme parks: Disneyland built, held on branch q/pages-theme-parks (1f185edab), review cycle 1 of 3 failed
 next: check out q/pages-theme-parks, merge origin/main, and fix the list in ops/pages/research-theme-parks-2026-12-29.md. Start with the P1: read the Disney pages of Mickey & Minnie's Runaway Railway, Alice in Wonderland, Mr. Toad's Wild Ride and the Monorail, confirm the full no-height list for both parks, then redo counts and tests in tools/page-generation/theme-parks/disneyland.json and tools/theme-parks.test.mjs. Then cycle 2 of all three reviews and release
