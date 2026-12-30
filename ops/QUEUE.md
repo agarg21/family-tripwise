@@ -8,7 +8,7 @@ No year in slugs; refreshed in place. Trend fast lane (docs/plan/trend-fast-lane
 
 ## G27 No links to competing travel guides (owner D90, 12-29)
 open · M · owner: D90 Approved (pages that have them, this change only) · gate: none
-docs/plan/no-competitor-links-2026-12-29.md. Live: f8f73772, de7a0c43, 1e1f495d, 941f2eee, 3f13b0f2 (8 guides on LV things-to-do/itinerary/hotels/Christmas + Chicago teens; upgrade-engine, LV hours box and LV hotels page now unlink), c0eb0db1 (SD Christmas: SanDiegoVille, Chula Vista Living). List: tools/page-generation/competitor-guides.mjs; vegasexperience.com is Fremont Street Experience (official, stays linked). Next: sweep site/ for other "third party"/"guide" links not yet listed (newspapers, broadcasters, ticket sellers stay), then relink facts to official pages where one exists. Tests + integrity + live check (D85.1).
+docs/plan/no-competitor-links-2026-12-29.md. Live: f8f73772, de7a0c43, 1e1f495d, 941f2eee, 3f13b0f2 (8 guides on LV things-to-do/itinerary/hotels/Christmas + Chicago teens; upgrade-engine, LV hours box and LV hotels page now unlink), c0eb0db1 (SD Christmas), baa36c42 (sweep of all linked domains: Washington Parent, Vegas Daily Wire, Undercover Tourist /blog/ path entry; metrobar NYE relinked official). List: tools/page-generation/competitor-guides.mjs (domain or domain/path entries); vegasexperience.com is Fremont Street Experience (official). Next: classify exploreboston.com; relink named-only facts to official pages where one exists (busiest pages first). Tests + integrity + live check (D85.1).
 
 ## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
 open · L · owner: D71 Approved · gate: none
