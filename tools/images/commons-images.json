@@ -592,24 +592,8 @@
       ]
     },
     {
-      "slug": "san-francisco-conservatory-of-flowers-2014",
-      "file": "SF_Conservatory_of_Flowers_2014-05.jpg",
-      "crop": [
-        4,
-        3
-      ]
-    },
-    {
       "slug": "los-angeles-nhm-tyrannosaurus-triceratops",
       "file": "Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
-      "crop": [
-        4,
-        3
-      ]
-    },
-    {
-      "slug": "los-angeles-nhm-dinosaur-hall",
-      "file": "Dinosaur_Hall_at_Natural_History_Museum,_LA.jpg",
       "crop": [
         4,
         3

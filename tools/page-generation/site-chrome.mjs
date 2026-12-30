@@ -298,7 +298,9 @@ export function skiRegion(p, label) {
 export const FREE_MUSEUM_GUIDES = [
   ["free-museum-days/chicago.html", "Chicago"],
   ["free-museum-days/new-york-city.html", "New York City"],
-  ["free-museum-days/houston.html", "Houston"]
+  ["free-museum-days/houston.html", "Houston"],
+  ["free-museum-days/san-francisco.html", "San Francisco"],
+  ["free-museum-days/los-angeles.html", "Los Angeles"]
 ];
 
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {

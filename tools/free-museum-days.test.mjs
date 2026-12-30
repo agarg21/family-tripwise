@@ -53,6 +53,21 @@ test("Chicago: next days, savings and the resident-only label", () => {
   assert.equal(familyCost(freeMuseumRecord("chicago").venues.find((v) => v.id === "adler-planetarium").price).text, "$76+");
 });
 
+test("San Francisco and Los Angeles: who gets in is on every row, and the de Young's free days skip its flower-show week", () => {
+  const sf = freeMuseumData("san-francisco", BUILD), la = freeMuseumData("los-angeles", BUILD);
+  assert.deepEqual(sf.days.slice(0, 5).map((d) => [d.date, d.items.map((i) => `${i.v.id}:${i.who}`)]), [
+    ["2027-01-01", ["botanical:everyone"]], ["2027-01-02", ["de-young:bay"]], ["2027-01-03", ["asian-art:everyone"]],
+    ["2027-01-05", ["de-young:everyone", "conservatory:everyone"]], ["2027-01-06", ["zoo:city"]]]);
+  const dy = sf.venues.find((v) => v.id === "de-young").days.map((d) => d.date);
+  for (const d of ["2027-03-02", "2027-03-06"]) assert.ok(!dy.includes(d), d);
+  assert.match(freeMuseumPage("san-francisco", BUILD), /San Francisco Zoo<\/a> <span class="holiday-nowrap">9:30am-3:30pm<\/span> · San Francisco residents/);
+  assert.deepEqual(la.days.slice(0, 4).map((d) => [d.date, d.items.map((i) => i.v.id)]), [
+    ["2026-12-31", ["skirball"]], ["2027-01-06", ["autry"]], ["2027-01-07", ["skirball", "huntington"]], ["2027-01-08", ["kidspace"]]]);
+  assert.match(freeMuseumPage("los-angeles", BUILD), /<strong>Who:<\/strong> LA County residents\.<\/li>/);
+  assert.match(freeMuseumPage("los-angeles", "2027-01-09"), /Best for ages 2 to 9/);
+  assert.doesNotMatch(freeMuseumPage("los-angeles", "2027-01-01"), /Set an alarm/);
+});
+
 test("passed dates drop off, unposted weekly dates are marked, and a page still builds when every offer has ended", () => {
   assert.equal(freeMuseumData("chicago", "2027-01-05").days[0].date, "2027-01-05");
   assert.match(freeMuseumPage("chicago", "2027-01-21"), /Field Museum<\/a> <span class="holiday-nowrap">9am-5pm<\/span> · date not posted yet/);

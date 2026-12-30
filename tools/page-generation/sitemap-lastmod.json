@@ -506,15 +506,23 @@
       "lastmod": "2026-12-29"
     },
     "free-museum-days/chicago.html": {
-      "sha256": "a9c641a4cf20c81f88aa1eb4ee7209e81556be66257daf12a119fbab1c5e9e5c",
+      "sha256": "39d929e909576c69681c364ea58398b7eb316ab4c7b09c71558f9a4d5224d54a",
       "lastmod": "2026-12-29"
     },
     "free-museum-days/new-york-city.html": {
-      "sha256": "2ea8704e3fef5692914c91b1eccc616b64a5b03cc89a662e4f37a284e87c68b4",
+      "sha256": "e1ff46d8315dc2269a3d990da26e0e0968e656eb2d137caf51ac722bd7dd80d9",
       "lastmod": "2026-12-29"
     },
     "free-museum-days/houston.html": {
-      "sha256": "7589f644560931b822b817c68bfafa17fc217c3018b43a8aef7f8dfc61d24737",
+      "sha256": "488ba100a1ad36da37961bbb2f4a8aea4f6f24fb52bbca49ad291e98d7b828b8",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/san-francisco.html": {
+      "sha256": "1cbf926b9adfc36eb3936001cff4ee5cf726a724fbf2e25c7f6e56c333ae8aa7",
+      "lastmod": "2026-12-29"
+    },
+    "free-museum-days/los-angeles.html": {
+      "sha256": "d6eea570e5bbf99cb36fa7bbdc98dfac29af540017560b37bac27c533bfb32cb",
       "lastmod": "2026-12-29"
     },
     "where-to-stay/cancun-family-resorts.html": {
