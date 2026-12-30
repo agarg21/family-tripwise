@@ -65,6 +65,10 @@ export const DESTINATIONS = {
   "universal-orlando": { place: "Universal Orlando", photo: "universal-orlando-epic-universe-entrance-2025" },
   dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" },
   "cedar-point": { place: "Cedar Point", photo: "cedar-point-midway-carousel" },
+  "american-airlines": { place: "Flying American", photo: "american-airlines-a321neo-boston-2025" },
+  "delta-air-lines": { place: "Flying Delta", photo: "delta-air-lines-a321neo-boston-2025" },
+  "southwest-airlines": { place: "Flying Southwest", photo: "southwest-airlines-737-max-san-francisco-2026" },
+  "frontier-airlines": { place: "Flying Frontier", photo: "frontier-airlines-a320neo-bwi" },
   hawaii: { place: "Hawaii", photo: "waikiki-beach-diamond-head-2024" }
 };
 export function destinationOf(name) {

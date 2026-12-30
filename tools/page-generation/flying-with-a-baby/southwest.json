@@ -1,0 +1,105 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words. 'copy' is the date of the saved copy the reader served, when it was not a live read. quote_is 'same page' means the rule is our summary and the quote is another saved sentence from that page.",
+ "slug": "southwest",
+ "airline": "Southwest Airlines",
+ "short": "Southwest",
+ "adds": "One screen for lap baby, proof of age, stroller, car seat and the new boarding groups, with the airline's own words and read dates. The top results (NerdWallet, The Points Guy, forum posts, Southwest's one-question help pages) don't put the proof-of-age rule, the gate-check return catch and the end of a separate family boarding step side by side.",
+ "title": "Southwest Infant and Stroller Policy: Lap Baby Rules, Proof of Age",
+ "h1": "Flying Southwest with a baby: bring proof of age",
+ "description": "Southwest's lap baby, stroller and car seat rules in one place: what's free, which proof of age counts, when families board and what to ask at the gate.",
+ "lead": "A lap baby under 2 is free inside the US, and so is checking a stroller and car seat. But without proof of age, you must buy a ticket.",
+ "hero": {
+  "slug": "southwest-airlines-737-max-san-francisco-2026",
+  "position": "50% 62%",
+  "alt": "A blue, red and yellow Southwest Airlines Boeing 737 landing beside the bay at San Francisco.",
+  "caption": "A Southwest Boeing 737 landing at San Francisco, January 2026."
+ },
+ "headline": {
+  "label": "Baby on your lap, US flights",
+  "strong": "$0",
+  "small": "Over 14 days old and under 2. One baby per adult, 18 or older."
+ },
+ "glance": [
+  ["Proof of age", "Required", "Passport or birth certificate, original or photocopy. No phone photos."],
+  ["Stroller", "1 free to check", "At the curb, the ticket counter or the gate."],
+  ["Car seat", "1 free to check", "To use it on board, plan on a seat for the baby."],
+  ["Boarding", "No early turn", "Your family boards together, in the group on your booking."]
+ ],
+ "bullets": [
+  ["Gate-checked stroller:", "it goes to baggage claim unless you ask for it back at the plane door."],
+  ["Baby's boarding paper:", "a lap baby needs a boarding verification document. Get it online, in the app or at the airport after check-in."],
+  ["Bags:", "a lap baby gets no bag allowance."]
+ ],
+ "costs_caption": "One baby under 2, traveling with a ticketed adult.",
+ "costs": [
+  ["On your lap, US flight", "With proof of age.", "$0"],
+  ["On your lap, flight abroad", "The page gives no amount. Look at the total before you pay.", "Taxes and fees"],
+  ["1 stroller, checked", "Per ticketed customer.", "$0"],
+  ["1 car seat, checked", "Per ticketed customer.", "$0"],
+  ["Their own seat", "Needed from age 2, or if you can't prove the baby's age.", "Price of a ticket"]
+ ],
+ "costs_facts": ["lap", "stroller"],
+ "cards": [
+  {
+   "id": "lap",
+   "title": "Baby on your lap",
+   "answer": "Free, over 14 days old and under 2",
+   "points": ["One lap baby per adult, and the adult must be 18 or older.", "Book online. If you pay with points or change a booking, you have to phone.", "Flights abroad add taxes and fees."],
+   "words": "lap",
+   "facts": ["lap", "book"]
+  },
+  {
+   "id": "proof",
+   "title": "Proof of age",
+   "answer": "Passport or birth certificate",
+   "points": ["Bring the original or a paper photocopy.", "Photos, screenshots and immunization records don't count.", "No proof means buying the baby a ticket."],
+   "facts": ["proof"]
+  },
+  {
+   "id": "stroller",
+   "title": "Stroller",
+   "answer": "1 free per ticketed customer",
+   "points": ["Check it at the curb, the counter or the gate.", "Want it as you step off the plane? Ask the gate agent for a jet bridge return, or it goes to baggage claim."],
+   "words": "stroller",
+   "facts": ["stroller", "stroller-gate"]
+  },
+  {
+   "id": "car-seat",
+   "title": "Car seat",
+   "answer": "1 free to check",
+   "points": ["Southwest has a page on car seats in the cabin, but it wouldn't load for us. Read it before you book.", "Federal rules say a US airline can't refuse an approved car seat for a child who has a ticket, though it can choose which seat it goes in.", "The FAA says an approved car seat is the safest place for a child under 2."],
+   "facts": ["stroller", "crs-page", "us-rule", "us-safest"]
+  },
+  {
+   "id": "boarding",
+   "title": "Boarding and sitting together",
+   "answer": "One group for the whole family",
+   "points": ["The boarding page lists no early turn for babies. Your group (1 to 8) follows your fare, seat, status or credit card.", "Southwest tries to seat children 12 and under next to someone 13 or older. It isn't a guarantee.", "Basic fares get seats at check-in, so pick a Choice fare if sitting together matters."],
+   "words": "boarding",
+   "facts": ["boarding", "together"]
+  }
+ ],
+ "ask": ["Can I bring a diaper bag on top of my own two bags? A lap baby gets no allowance of their own.", "Is there a size or weight limit for my stroller?", "Which seats can hold a car seat?", "What happens if my baby turns 2 before the flight home?"],
+ "steps": [
+  ["Booking", "add the lap baby online, or by phone if you use points."],
+  ["Packing", "put the baby's passport, birth certificate or a paper copy with your ID."],
+  ["Check-in", "get the baby's boarding verification document."],
+  ["At the gate", "ask for the stroller back at the plane door when you land."]
+ ],
+ "compare": {
+  "youngest": "Over 14 days old",
+  "bag": "None for the baby",
+  "board": "In your fare or seat's group"
+ },
+ "facts": [
+  {"id": "lap", "label": "Lap child policy", "value": "Lap child over 14 days and under 2; accompanying adult 18 or older; one per adult; free ($0) in the US, international taxes and fees apply; no baggage allowance for the lap child", "quote": "over 14 days and under 2 years of age", "url": "https://support.southwest.com/helpcenter/article/flying-with-infants", "read": "2026-12-30"},
+  {"id": "proof", "label": "Lap child policy", "value": "Proof of age: original or photocopied government ID such as a passport or birth certificate; photos, screenshots and immunization records not accepted; without it a ticket must be bought", "quote": "over 14 days and under 2 years of age", "quote_is": "same page", "url": "https://support.southwest.com/helpcenter/article/flying-with-infants", "read": "2026-12-30"},
+  {"id": "pass", "label": "Does my infant need a boarding pass?", "value": "A lap child needs a boarding verification document, online or in the app after check-in, or printed at the airport", "quote": "boarding verification document", "url": "https://support.southwest.com/helpcenter/s/article/Does-my-infant-need-a-boarding-pass", "read": "2026-12-30"},
+  {"id": "stroller", "label": "Stroller and child items policy", "value": "Each ticketed customer may check 1 stroller and 1 car seat free ($0), at the curb, counter or gate", "quote": "each ticketed Customer may check one stroller and one car seat/child restraint system", "url": "https://support.southwest.com/helpcenter/s/article/stroller-and-child-items-policy", "read": "2026-12-30"},
+  {"id": "stroller-gate", "label": "Stroller and child items policy", "value": "Gate-checked items go to baggage claim unless you ask for them at the jet bridge", "quote": "free of charge", "quote_is": "same page", "url": "https://support.southwest.com/helpcenter/s/article/stroller-and-child-items-policy", "read": "2026-12-30"},
+  {"id": "book", "label": "Booking a lap child", "value": "Lap child can be added online; points bookings and changes by phone", "quote": "Lap Child", "quote_is": "same page", "url": "https://support.southwest.com/helpcenter/article/How-do-I-book-a-reservation-with-a-Lap-Child", "read": "2026-12-30"},
+  {"id": "crs-page", "label": "Southwest's car seat page", "value": "Page returned no text when read (saved copy of 2026-11-13); used only as a link for the reader to open", "quote": "Child Restraint Systems", "url": "https://support.southwest.com/helpcenter/article/What-child-restraint-systems-CRSs-are-accepted-onboard", "read": "2026-12-30"},
+  {"id": "boarding", "label": "Assigned seating", "value": "Groups 1 to 8 by fare, seat, status and credit card; preboarding is for passengers with disabilities and unaccompanied minors; whole reservation boards in one group; will work to seat children 12 and younger next to an adult", "quote": "Everyone on the same reservation, including families, will board in the same group.", "url": "https://www.southwest.com/customer-enhancements/assigned-seating/", "read": "2026-12-30", "copy": "2026-12-29"},
+  {"id": "together", "label": "Family seating policy", "value": "Will endeavor to seat a child 12 and under next to one accompanying passenger 13 or older on the same reservation, to the extent practicable, at no additional cost; Basic seats assigned at check-in; families encouraged to buy Choice fares", "quote": "to the extent practicable and at no additional cost.", "url": "https://support.southwest.com/helpcenter/article/family-seating-policy", "read": "2026-12-30"}
+ ]
+}

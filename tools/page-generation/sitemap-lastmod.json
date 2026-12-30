@@ -538,23 +538,23 @@
       "lastmod": "2026-12-29"
     },
     "free-museum-days/san-francisco.html": {
-      "sha256": "0afb887ece61f65c8be88c98b01c8e3fe9032c40937c850ea5f1669ff28a04de",
-      "lastmod": "2026-12-29"
+      "sha256": "f68dcca82cc28ef9ed4a52bd71b1a8b8d36437a6d68117d061f447e2f681f500",
+      "lastmod": "2026-12-30"
     },
     "free-museum-days/los-angeles.html": {
       "sha256": "dc4df2d311915411952654f20bf51ce60335743ed72093939640af0b7afea924",
       "lastmod": "2026-12-29"
     },
     "theme-parks/disneyland-with-small-kids.html": {
-      "sha256": "8b79b5242aa0307874198d3169eb290ff0cb1c7dcd404be65b3c99743fd6e474",
+      "sha256": "18743ce9ab4d5f693df45a4bb028ca446b4a4db8c8818a3a5b9da99a924cac6d",
       "lastmod": "2026-12-30"
     },
     "theme-parks/walt-disney-world-with-small-kids.html": {
-      "sha256": "83b7de364e48631fda90502beff337a48585021cb166d29b9c00d772e8fe40e6",
+      "sha256": "93b98d0d08cdf3dca0099a20b80234d427bc754b5bbb757af6ea1de6ad65953f",
       "lastmod": "2026-12-30"
     },
     "theme-parks/universal-orlando-with-small-kids.html": {
-      "sha256": "3957cd3aa54c0bbd9100457a8c9ca8219ac488b18fc3dcb29d79841b1f0ee50f",
+      "sha256": "d71a426f377a025b8503c65c364d0a11eee1595efeadd04ac15925f0608b3316",
       "lastmod": "2026-12-30"
     },
     "theme-parks/dollywood-with-small-kids.html": {
@@ -563,6 +563,22 @@
     },
     "theme-parks/cedar-point-with-small-kids.html": {
       "sha256": "bcd1be9c617b19ea777660a4fff6037a07a26738a34c36fa92fc7e3a3767417d",
+      "lastmod": "2026-12-30"
+    },
+    "flying-with-a-baby/american.html": {
+      "sha256": "b82d553ed3f24b3ddff8e4e8bb5666d974e5e58b126a79bd2af137eafbfa2bd6",
+      "lastmod": "2026-12-30"
+    },
+    "flying-with-a-baby/delta.html": {
+      "sha256": "43140587554297a4777b83822e2e48b2a7749dd59e2b5dceedde20aad2080a34",
+      "lastmod": "2026-12-30"
+    },
+    "flying-with-a-baby/southwest.html": {
+      "sha256": "8a6cdb96544940ab84ef4c67dba1e896363bfe3da133abdc81d67a939e0abd87",
+      "lastmod": "2026-12-30"
+    },
+    "flying-with-a-baby/frontier.html": {
+      "sha256": "b550ba813e7905c63de4a16bd5ce7cd48e20edcdcda28364319ee9c595a0e057",
       "lastmod": "2026-12-30"
     },
     "where-to-stay/cancun-family-resorts.html": {

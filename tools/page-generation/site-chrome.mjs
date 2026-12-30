@@ -312,6 +312,14 @@ export const THEME_PARK_GUIDES = [
   ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"]
 ];
 
+// Page lane (owner D88), template 3; tools/flying-with-a-baby.test.mjs keeps it equal to the pages that exist.
+export const BABY_AIRLINE_GUIDES = [
+  ["flying-with-a-baby/american.html", "American"],
+  ["flying-with-a-baby/delta.html", "Delta"],
+  ["flying-with-a-baby/southwest.html", "Southwest"],
+  ["flying-with-a-baby/frontier.html", "Frontier"]
+];
+
 // G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.
 export const CHEAPEST_TIME_GUIDES = [
   ["cheapest-time/new-york-city.html", "New York City"],
@@ -330,6 +338,7 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
     .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
     .concat(row("Theme parks with small kids", THEME_PARK_GUIDES))
+    .concat(row("Flying with a baby", BABY_AIRLINE_GUIDES))
     .concat(row("Cheapest time to go", CHEAPEST_TIME_GUIDES))
     .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
       const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);

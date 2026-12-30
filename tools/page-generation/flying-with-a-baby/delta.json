@@ -1,0 +1,290 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words. 'copy' is the date of the saved copy the reader served, when it was not a live read. quote_is 'same page' means the rule is our summary and the quote is another saved sentence from that page.",
+ "slug": "delta",
+ "airline": "Delta Air Lines",
+ "short": "Delta",
+ "adds": "One screen for lap baby, stroller, car seat, boarding zone and bassinet, with a worked cost for a flight abroad, the airline's own words and read dates. The results are Delta's own pages, split by question, and none pairs the 10% fare with the Zone 2 stroller boarding and the bassinet limits.",
+ "title": "Delta Infant and Stroller Policy: Lap Baby Cost and Rules",
+ "h1": "Flying Delta with a baby: free in the US, about 10% abroad",
+ "description": "Delta's lap baby, stroller and car seat rules in one place: free in the US, about 10% of an adult fare abroad, when you board, and who gets a bassinet.",
+ "lead": "A baby under 2 flies free on your lap inside the US, but you still have to add them to your ticket. Checking the stroller and car seat is free.",
+ "hero": {
+  "slug": "delta-air-lines-a321neo-boston-2025",
+  "position": "50% 50%",
+  "alt": "A Delta Air Lines Airbus A321neo climbing out of Boston.",
+  "caption": "A Delta Airbus A321neo leaving Boston, June 2025."
+ },
+ "headline": {
+  "label": "Baby on your lap, US flights",
+  "strong": "$0",
+  "small": "Under 2 years old. One lap baby per adult."
+ },
+ "glance": [
+  [
+   "Going abroad",
+   "About 10% of a fare",
+   "Of the adult fare, plus taxes and fees."
+  ],
+  [
+   "Stroller",
+   "Free to check",
+   "At the curb, the ticket counter or the gate."
+  ],
+  [
+   "Car seat",
+   "Free to check",
+   "To use it on board, buy a seat or find an open one beside you."
+  ],
+  [
+   "Boarding",
+   "Zone 2, early",
+   "If you have a stroller or car seat with you."
+  ]
+ ],
+ "bullets": [
+  [
+   "Add the baby to your ticket",
+   "even when the baby is free."
+  ],
+  [
+   "Under 7 days old:",
+   "Delta wants a doctor's letter that says the baby can fly."
+  ],
+  [
+   "Long flight?",
+   "Some big planes have a free bassinet. There are only two per plane, and Delta doesn't guarantee one."
+  ]
+ ],
+ "costs_caption": "One baby under 2, traveling with a ticketed adult.",
+ "costs": [
+  [
+   "On your lap, US flight",
+   "",
+   "$0"
+  ],
+  [
+   "On your lap, flight abroad",
+   "Our example: with a $600 adult fare, about $60 plus taxes and fees.",
+   "About 10% of a fare + taxes"
+  ],
+  [
+   "Stroller, checked",
+   "",
+   "$0"
+  ],
+  [
+   "Car seat, checked",
+   "",
+   "$0"
+  ],
+  [
+   "Bassinet (SkyCot)",
+   "Some long-haul planes only. Request it.",
+   "$0"
+  ],
+  [
+   "Their own seat",
+   "Needed from age 2.",
+   "Price of a ticket"
+  ]
+ ],
+ "example": {
+  "fare": 600,
+  "percent": 10,
+  "total": 60
+ },
+ "costs_facts": [
+  "lap",
+  "abroad",
+  "stroller"
+ ],
+ "cards": [
+  {
+   "id": "lap",
+   "title": "Baby on your lap",
+   "answer": "Free in the US, under age 2",
+   "points": [
+    "Traveling with two babies under 2? The second one needs a seat.",
+    "Under 7 days old, bring a doctor's approval letter.",
+    "Abroad, expect about 10% of the adult fare plus taxes, and the baby needs a passport."
+   ],
+   "words": "lap",
+   "facts": [
+    "lap",
+    "abroad"
+   ]
+  },
+  {
+   "id": "stroller",
+   "title": "Stroller",
+   "answer": "Free to check",
+   "points": [
+    "Checking it doesn't use up your bag allowance.",
+    "Wagons, playpens and portable cribs do count as checked bags."
+   ],
+   "words": "stroller",
+   "facts": [
+    "stroller",
+    "items"
+   ]
+  },
+  {
+   "id": "car-seat",
+   "title": "Car seat",
+   "answer": "Free to check, or use it on board",
+   "points": [
+    "On board it must be FAA-approved and in a seat you bought or an open one in your row. Otherwise it's checked at the gate.",
+    "A window seat is preferred. It can't go in a seat with an airbag seat belt or a Delta One flatbed.",
+    "Boosters can't be used during taxi, takeoff or landing.",
+    "The FAA says an approved car seat is the safest place for a child under 2."
+   ],
+   "facts": [
+    "crs",
+    "items",
+    "us-safest"
+   ]
+  },
+  {
+   "id": "boarding",
+   "title": "Boarding",
+   "answer": "Zone 2 with a stroller or car seat",
+   "points": [
+    "That's after first class and before most of the plane.",
+    "The page ties early boarding to the gear, not to the baby's age."
+   ],
+   "words": "boarding",
+   "facts": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bags",
+   "title": "Diaper bag, pump and bassinet",
+   "answer": "Pump and cooler: free extra",
+   "points": [
+    "A diaper bag is on Delta's list of personal items. Delta says exceptions apply with a baby in arms, but not what they are on that page.",
+    "The bassinet holds a baby under 25 pounds and up to 26 inches long. Ask for it ahead."
+   ],
+   "words": "bag",
+   "facts": [
+    "bag",
+    "pump",
+    "bassinet"
+   ]
+  }
+ ],
+ "ask": [
+  "Can I bring a diaper bag on top of my own two bags?",
+  "Is there a size or weight limit for my stroller?",
+  "Can I board early with a baby but no stroller?",
+  "What happens if my baby turns 2 before the flight home?"
+ ],
+ "steps": [
+  [
+   "Booking",
+   "add the baby to your ticket. On a long flight abroad, ask for a bassinet."
+  ],
+  [
+   "Packing",
+   "check your car seat for an aircraft-approved label. Going abroad, pack the baby's passport."
+  ],
+  [
+   "At the airport",
+   "check the stroller at the curb or counter, or keep it until the gate."
+  ],
+  [
+   "At the gate",
+   "listen for Zone 2 if you have a stroller or car seat."
+  ]
+ ],
+ "compare": {
+  "youngest": "Any age; doctor's letter under 7 days",
+  "bag": "Page isn't clear; ask",
+  "board": "Early in Zone 2, with a stroller or car seat"
+ },
+ "facts": [
+  {
+   "id": "lap",
+   "label": "Infant air travel",
+   "value": "Under 2 free ($0) on a lap in the US, but the infant must be added to the ticket; under 7 days old needs a doctor's approval letter; 1 lap infant per adult",
+   "quote": "1 adult passenger may only carry 1 lap-held infant.",
+   "url": "https://www.delta.com/us/en/children-infant-travel/infant-travel",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "abroad",
+   "label": "Infant air travel",
+   "value": "International lap infant: generally 10% of the adult fare plus international taxes or fees; passport needed",
+   "quote": "Generally 10% of adult fare + international taxes or fees.",
+   "url": "https://www.delta.com/us/en/children-infant-travel/infant-travel",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "bassinet",
+   "label": "Infant air travel",
+   "value": "SkyCot bassinet free ($0) on request, infant under 25 lb and up to 26 inches, some widebody flights, two per aircraft, not guaranteed",
+   "quote": "1 adult passenger may only carry 1 lap-held infant.",
+   "quote_is": "same page",
+   "url": "https://www.delta.com/us/en/children-infant-travel/infant-travel",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "crs",
+   "label": "Infant air travel",
+   "value": "FAA-approved car seat or CARES in a bought or open seat, else gate-checked; window preferred; not with an airbag seat belt or in Delta One flatbeds; boosters not allowed",
+   "quote": "1 adult passenger may only carry 1 lap-held infant.",
+   "quote_is": "same page",
+   "url": "https://www.delta.com/us/en/children-infant-travel/infant-travel",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "stroller",
+   "label": "Children and infant baggage",
+   "value": "Strollers and car seats are free ($0) and can be checked at the curb, ticket counter or gate",
+   "quote": "may be checked at the curbside, the ticket counter or at the gate",
+   "url": "https://www.delta.com/us/en/children-infant-travel/children-infant-baggage",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "pump",
+   "label": "Children and infant baggage",
+   "value": "Breast pump and cooler bag as an additional free item",
+   "quote": "as an additional free item",
+   "url": "https://www.delta.com/us/en/children-infant-travel/children-infant-baggage",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "items",
+   "label": "Children and infant items",
+   "value": "Strollers and car seats don't count against the baggage allowance; portable cribs, playpens and wagons count toward checked bags; car seat on board needs an open seat in your row or a bought seat, else it is checked at the gate; boosters may come aboard but not be used during taxi, takeoff or landing. No stroller size or weight limit given",
+   "quote": "Children & Infant Baggage Items",
+   "quote_is": "same page",
+   "url": "https://www.delta.com/us/en/baggage/special-items/children-infant-items",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  },
+  {
+   "id": "boarding",
+   "label": "Boarding priority",
+   "value": "Zone 2, after Delta One and first class in Zone 1, lists early access for customers with car seats and strollers; 8 zones",
+   "quote": "Early Access for customers traveling with car seats and strollers",
+   "url": "https://www.delta.com/us/en/check-in-security/boarding-priority",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "bag",
+   "label": "Carry-on baggage",
+   "value": "1 carry-on and 1 personal item; a diaper bag is on the personal item list; exceptions apply with an infant in arms",
+   "quote": "Carry-on bag exceptions apply for passengers traveling with an infant-in-arms",
+   "url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "read": "2026-12-30",
+   "copy": "2026-12-29"
+  }
+ ]
+}

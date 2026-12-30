@@ -1,0 +1,75 @@
+// Page lane (OWNER D88), template 3: every rule on an airline page comes from its record, every fact has a source, a short quote and a
+// read date, and no page promises what an airline will accept.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { BABY_AIRLINES, babyAirlinePage, babyAirlinePath, babyAirlineRecord } from "./page-generation/flying-with-a-baby-page.mjs";
+import { BABY_AIRLINE_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
+
+const visible = (html) => stripSiteChrome(html).replace(/<head[\s\S]*?<\/head>/, "").replace(/<figcaption[\s\S]*?<\/figcaption>/g, "").replace(/<[^>]+>/g, " ").replaceAll("&#39;", "'").replaceAll("&quot;", '"').replaceAll("&amp;", "&").replaceAll("&nbsp;", " ");
+const numbers = (text) => [...text.matchAll(/\d+(?:\.\d+)?/g)].map((m) => String(Number(m[0])));
+
+test("every fact has a value, an https source, a quote under 15 words and a read date", () => {
+  for (const s of BABY_AIRLINES) {
+    const r = babyAirlineRecord(s);
+    assert.ok(r.adds.length > 40, `${s}: names what the page adds`);
+    assert.equal(new Set(r.facts.map((f) => f.id)).size, r.facts.length, `${s}: fact ids`);
+    for (const f of r.facts) {
+      assert.ok(f.value && f.quote && f.label, `${s} ${f.id}`);
+      assert.ok(f.quote.trim().split(/\s+/).length < 15, `${s} ${f.id}: long quote`);
+      assert.match(f.url, /^https:\/\//);
+      assert.match(f.read, /^202\d-\d\d-\d\d$/);
+      if (f.copy) assert.ok(f.copy <= f.read, `${s} ${f.id}: copy newer than the read`);
+    }
+    // Words shown in quotation marks as the airline's are the saved sentence, never a stand-in from elsewhere on the page.
+    for (const c of r.cards) if (c.words) assert.ok(!r.facts.find((f) => f.id === c.words).quote_is, `${s} ${c.id}: quoted words`);
+    for (const id of [...r.costs_facts, ...r.cards.flatMap((c) => c.facts)]) assert.ok(r.facts.some((f) => f.id === id), `${s}: ${id}`);
+  }
+});
+
+test("every number in a card, the cost table and the short answer stands in the record's facts", () => {
+  for (const s of BABY_AIRLINES) {
+    const r = babyAirlineRecord(s), value = (ids) => ids.map((id) => r.facts.find((f) => f.id === id)).map((f) => `${f.value} ${f.quote}`).join(" ");
+    for (const c of r.cards) {
+      const known = new Set(numbers(value(c.facts)));
+      for (const n of numbers([c.title, c.answer, ...c.points].join(" "))) assert.ok(known.has(n), `${s} ${c.id}: ${n} is not in the facts it cites`);
+    }
+    const all = new Set(numbers(r.facts.map((f) => `${f.value} ${f.quote}`).join(" ")));
+    if (r.example) {
+      assert.equal(r.example.fare * r.example.percent / 100, r.example.total);
+      assert.ok(all.has(String(r.example.percent)));
+      all.add(String(r.example.fare)); all.add(String(r.example.total));
+    }
+    const rest = [r.title, r.h1, r.lead, r.description, Object.values(r.headline), r.glance, r.bullets, r.costs, r.ask, r.steps, Object.values(r.compare)].flat(9).join(" ").replace("3 Pages, 3 Rules", "");
+    for (const n of numbers(rest)) assert.ok(all.has(n), `${s}: ${n} has no source`);
+  }
+});
+
+test("no page promises that an airline will accept something, or claims a visit", () => {
+  for (const s of BABY_AIRLINES) {
+    const text = visible(babyAirlinePage(s));
+    assert.doesNotMatch(text, /guaranteed to|will be allowed|will accept|you're allowed|always allowed|undefined|NaN|\bnull\b/i, s);
+    assert.match(text, /We have not flown for this page/);
+    assert.match(text, /Gate staff make the final call/);
+    assert.ok(babyAirlineRecord(s).ask.length >= 3, `${s}: what the pages don't say`);
+  }
+});
+
+test("Frontier, Southwest, Delta and American: the rules parents act on read as posted", () => {
+  const page = Object.fromEntries(BABY_AIRLINES.map((s) => [s, visible(babyAirlinePage(s)).replace(/\s+/g, " ")]));
+  assert.match(page.frontier, /From 7 days old until they turn 2/);
+  assert.match(page.southwest, /Over 14 days old and under 2/);
+  assert.match(page.southwest, /Photos, screenshots and immunization records don't count/);
+  assert.match(page.delta, /with a \$600 adult fare, about \$60 plus taxes/);
+  assert.match(page.american, /carry it on if it folds fully, is under 20 pounds and fits in the overhead bin/);
+  assert.match(page.american, /Every other stroller goes to the ticket counter/);
+});
+
+test("each page compares every airline, exists, and is in the footer", () => {
+  for (const s of BABY_AIRLINES) {
+    const html = babyAirlinePage(s);
+    for (const o of BABY_AIRLINES) if (o !== s) assert.ok(html.includes(`href="./${o}.html"`), `${s} links ${o}`);
+    assert.ok(existsSync(new URL(`../site/${babyAirlinePath(s)}`, import.meta.url)), s);
+  }
+  assert.deepEqual(BABY_AIRLINE_GUIDES.map(([p]) => p), BABY_AIRLINES.map(babyAirlinePath));
+});

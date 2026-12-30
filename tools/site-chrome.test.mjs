@@ -33,7 +33,7 @@ function resolveHref(href, fromPath) {
 const pages = Object.fromEntries(htmlFiles(site).map((f) => [relative(site, f).split("\\").join("/"), readFileSync(f, "utf8")]));
 
 test("every guide in the sitemap is registered once in the shared chrome", () => {
-  const guides = sitemapPaths.filter((p) => !["index.html", "about.html", "privacy.html", "terms.html", "contributors/miles-rowan.html", "contributors/apoorva-garg.html", "this-week/index.html", "findings/index.html"].includes(p) && !p.startsWith("deals/") && !p.startsWith("holidays/") && !p.startsWith("findings/") && !p.startsWith("cheapest-time/") && !p.startsWith("free-museum-days/") && !p.startsWith("theme-parks/") && !p.startsWith("news/"));
+  const guides = sitemapPaths.filter((p) => !["index.html", "about.html", "privacy.html", "terms.html", "contributors/miles-rowan.html", "contributors/apoorva-garg.html", "this-week/index.html", "findings/index.html"].includes(p) && !p.startsWith("deals/") && !p.startsWith("holidays/") && !p.startsWith("findings/") && !p.startsWith("cheapest-time/") && !p.startsWith("free-museum-days/") && !p.startsWith("theme-parks/") && !p.startsWith("flying-with-a-baby/") && !p.startsWith("news/"));
   assert.deepEqual([...allGuidePaths].sort(), [...guides].sort());
   assert.equal(new Set(allGuidePaths).size, allGuidePaths.length);
 });
