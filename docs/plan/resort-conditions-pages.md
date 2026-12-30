@@ -106,7 +106,7 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `fresh_snow` is "light" unless `observed_snow` (the latest period that ended before the read) has 3 in. or more, then "heavy". The
   amount comes from NOAA, not the cam. When the API is back, the first reader sizes it from the image again.
   From 2026-12-30 (snowcam 45c36c2, DR6): while `observed_snow.settled` is false, "heavy" needs 6 in. or more (first issues of 6+
-  settled at 3+ on 162 of 165 resort-periods, 12-18..29; of 3 to 6 in., one in seven fell under 3).
+  settled at 3+ on 162 of 165 resort-periods, 12-18..29; of 3 to 6 in., 118 of 161 did).
 - Last daylight read (snowcam b647cd0, 2026-12-20): when a published resort has no live field (night, fog all over), it may carry
   `"last_read": {"read_at": "2026-12-19T21:22:32+00:00", "fields": {"snow_cover": {"value": "good", "conf": 0.99, "read_at": "..."},
   "snowmaking": {...}, "fresh_snow": {...}}}`: the last values its cams gave that day, each with its own time (they can differ by
