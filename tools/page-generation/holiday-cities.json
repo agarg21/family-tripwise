@@ -13001,10 +13001,10 @@
           {
             "name": "Family New Year's party",
             "place": "metrobar, 640 Rhode Island Ave NE",
-            "url": "https://washingtonparent.com/new-years-eve-events-kids-dmv/",
+            "url": "https://metrobardc.com/event/metrobars-early-express-family-new-years-party/",
             "when": "3 to 7 p.m.",
             "cost": "$20",
-            "note": "per family, per Washington Parent; reserved seats extra"
+            "note": "early-bird ticket per family, per metrobar (page copy Dec 29; may rise, check live); reserved seats $50-$100 extra"
           },
           {
             "name": "Alexandria fireworks",
@@ -13070,6 +13070,10 @@
           {
             "label": "City of Alexandria",
             "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793"
+          },
+          {
+            "label": "metrobar, page copy Dec 29",
+            "url": "https://metrobardc.com/event/metrobars-early-express-family-new-years-party/"
           },
           {
             "label": "Washington Parent, updated Dec 11",

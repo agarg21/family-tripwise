@@ -65,16 +65,29 @@ export const COMPETITOR_GUIDES = {
   "getout.com": "GetOut",
   "planetwhitley.com": "Planet Whitley",
   "sandiegoville.com": "San Diego Ville",
-  "chulavistaliving.com": "Chula Vista Living"
+  "chulavistaliving.com": "Chula Vista Living",
+  "washingtonparent.com": "Washington Parent",
+  "vegasdailywire.com": "Vegas Daily Wire",
+  // A ticket seller's own ticket pages may stay linked (rule 4); its trip-planning blog may not.
+  "undercovertourist.com/blog/": "Undercover Tourist"
 };
 
 export const COMPETITOR_GUIDE_DOMAINS = Object.keys(COMPETITOR_GUIDES);
 
+// An entry is a domain ("example.com", subdomains included) or a domain plus a path prefix ("example.com/blog/").
+export function matchesGuideEntry(href, entry) {
+  let url;
+  try { url = new URL(href, "https://familytripwise.com/"); } catch { return false; }
+  const host = url.hostname.toLowerCase();
+  const slash = entry.indexOf("/");
+  const domain = slash === -1 ? entry : entry.slice(0, slash);
+  if (host !== domain && !host.endsWith(`.${domain}`)) return false;
+  return slash === -1 || url.pathname.toLowerCase().startsWith(entry.slice(slash));
+}
+
 function guideName(href) {
-  let host;
-  try { host = new URL(href, "https://familytripwise.com/").hostname.toLowerCase(); } catch { return null; }
-  const domain = COMPETITOR_GUIDE_DOMAINS.find((d) => host === d || host.endsWith(`.${d}`));
-  return domain ? COMPETITOR_GUIDES[domain] : null;
+  const entry = COMPETITOR_GUIDE_DOMAINS.find((d) => matchesGuideEntry(href, d));
+  return entry ? COMPETITOR_GUIDES[entry] : null;
 }
 
 const squash = (s) => s.toLowerCase().replace(/&#39;|&amp;|<[^>]*>/g, "").replace(/[^a-z0-9]/g, "");
