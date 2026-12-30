@@ -588,21 +588,23 @@ export function nearbyStatus(slug, data, today, status) {
   const nb = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
   const live = liveStatus(nb, today);
   const st = resortStatus(nb, today);
-  const at = nb.live?.read_at ? `${localTime(nb.live.read_at, nb)} ${zoneLabel(nb)} ${short(localDay(nb.live.read_at, nb))}` : "";
+  // Date first, so a day-old count never reads as today's (persona P2 12-30); the source is the neighbour's own page.
+  const day = nb.live?.read_at ? short(localDay(nb.live.read_at, nb)) : "";
+  const time = nb.live?.read_at ? `${localTime(nb.live.read_at, nb)} ${zoneLabel(nb)}` : "";
   const plain = (c) => c.replace(/ as of yesterday$| yesterday$| today$/, "");
   const read = nb.live;
   const fresh = read?.read_et && ageDays(read.read_et.date, today) >= 0 && ageDays(read.read_et.date, today) <= 1;
   const depth = !fresh ? "" : Array.isArray(read.base) ? `${read.base.join("\u2013")}\u00a0in.` : read.base_at && typeof read.base_at === "object" ? Object.entries(read.base_at).map(([k, v]) => `${v}\u00a0in. ${k === "mid" ? "mid-mountain" : k}`).join(", ") : "";
-  const when = `<small>(its page, ${e(at)})</small>`;
+  const when = `<small>(${poss(nb.name)} own page, read ${e(time)})</small>`;
   const snow = depth ? `snow depth ${e(depth)}` : "";
   const lines = [];
-  if (st?.chip && live && st.chip === live.chip && st.text === live.text) lines.push(`${e(plain(st.chip))}${snow ? ` \u00b7 ${snow}` : ""} ${when}`);
+  if (st?.chip && live && st.chip === live.chip && st.text === live.text) lines.push(`${e(day)}: <strong>${e(plain(st.chip))}</strong>${snow ? ` \u00b7 ${snow}` : ""} ${when}`);
   else {
     const ph = !st?.chip && postedHoursToday(nb, today);
-    lines.push(st?.chip ? e(st.chip) : ph ? `Lift hours posted for ${short(today)}: ${e(ph.hours)}` : "No lift count we could read");
+    lines.push(st?.chip ? `<strong>${e(st.chip)}</strong>` : ph ? `Lift hours posted for ${short(today)}: <strong>${e(ph.hours)}</strong> <small>(its hours page, read ${short(ph.read)}; a schedule, not a live check)</small>` : "No lift count we could read");
     // A dated opening line ("Opens Fri, Dec 19 (Windham's hours page, read Dec 1).") goes under its chip; hand counts carry their date in the chip.
-    if (st?.chip && /^<strong>Opens /.test(st.text ?? "")) lines.push(st.text);
-    if (snow) lines.push(`${snow[0].toUpperCase()}${snow.slice(1)} ${when}`);
+    if (st?.chip && /^<strong>Opens (?!to everyone)/.test(st.text ?? "")) lines.push(st.text);
+    if (snow) lines.push(`${e(day)}: ${snow} ${when}`);
   }
   return { name: nb.name, state: (nb.town ?? "").split(",").pop().trim(), lines };
 }
@@ -619,7 +621,7 @@ export function nearbySection(slug, r, data, today, status) {
           </div>`;
   }).join("\n          ");
   return `      <section class="container page-section" aria-labelledby="nearby-title">
-        <h2 id="nearby-title">Other hills nearby</h2>
+        <h2 id="nearby-title">${list[0].mi > 60 ? "Closest other hills we cover" : "Other hills nearby"}</h2>
         <p>The closest other resorts we cover, measured in a straight line (the drive is longer), with what each one's own page said when we last read it.</p>
         <div class="ski-tiles ski-nearby">
           ${tiles}

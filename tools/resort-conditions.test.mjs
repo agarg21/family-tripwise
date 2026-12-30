@@ -1515,7 +1515,7 @@ test("R8 nearby hills: nearest covered resorts, absolute dates, small mountains 
   const status = { resorts: { "hunter-mountain": { read_at: "2026-12-29T18:32:43Z", read_et: { date: "2026-12-29", time: "13:32" }, lifts: [6, 12], base: [30, 45] } } };
   const n = m.nearbyStatus("hunter-mountain", data, "2026-12-30", status);
   assert.equal(n.lines.length, 1);
-  assert.match(n.lines[0], /^6 of 12 lifts open · snow depth 30–45\u00a0in\. <small>\(its page, 1:32pm ET Dec 29\)<\/small>$/);
+  assert.match(n.lines[0], /^Dec 29: <strong>6 of 12 lifts open<\/strong> · snow depth 30–45\u00a0in\. <small>\(Hunter Mountain's own page, read 1:32pm ET\)<\/small>$/);
   assert.doesNotMatch(n.lines.join(" "), /today|yesterday/);
   // A read older than a day gives no count and no depth.
   const old = m.nearbyStatus("hunter-mountain", data, "2027-01-02", status);
@@ -1525,4 +1525,18 @@ test("R8 nearby hills: nearest covered resorts, absolute dates, small mountains 
   assert.match(sec, /<h2 id="nearby-title">Other hills nearby<\/h2>/);
   assert.match(sec, /href="\.\/hunter-mountain-conditions\.html">Hunter Mountain<\/a>/);
   assert.match(sec, /Under 10 miles away, New York/);
+});
+
+test("R8: far neighbours are not called nearby", async () => {
+  const m = await import("./page-generation/resort-conditions-page.mjs");
+  const data = m.resortData();
+  let far = 0;
+  for (const s of m.SMALL_MOUNTAIN_TITLES) {
+    const l = m.nearbyResorts(s, data);
+    const sec = m.nearbySection(s, {}, data, "2026-12-30", { resorts: {} });
+    if (!l.length) { assert.equal(sec, ""); continue; }
+    if (l[0].mi > 60) far++;
+    assert.match(sec, l[0].mi > 60 ? /<h2 id="nearby-title">Closest other hills we cover<\/h2>/ : /<h2 id="nearby-title">Other hills nearby<\/h2>/, s);
+  }
+  assert.equal(m.nearbySection("liberty", {}, data, "2026-12-30", { resorts: {} }).includes("Other hills nearby"), false);
 });
