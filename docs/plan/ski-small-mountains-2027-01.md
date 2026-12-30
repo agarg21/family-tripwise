@@ -64,6 +64,8 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 - S1d: count parsers for the resorts among the first 22 that still have none, a few resorts per run.
 - 2026-12-29 09:40 ET check: S0 holds; S1a, S1b, S1c slice 1 and R2 are live and correct. 46 of 85 pages still say "Check the resort". No ski release since 05:40 ET because runs waited for the 18:30Z read. S6 waits for S2.
 - 2026-12-29 16:30 ET check: S4, S5 and R10 live. Still 46 of 85 pages with "Check the resort": Okemo went back to it because today's report had no opening line, so S1c needs an hours fallback, not only the day's words. S2 not started; S6 waits for it.
+- 2026-12-30 10:10 ET check (live, 390 px, JavaScript on): R11 and S2 live; the forecast text is in the HTML of all 85 pages; no page errors or overflow. 44 of 85 pages still say "Check the resort" (46 on Dec 29), including Okemo, Stratton, Bromley, Buck Hill, Massanutten, Bear Creek, Beech Mountain, Lutsen and Tamarack from or near the first 22. S1c/S1d is what is left.
+- S6, 2026-12-30: Google had already indexed 5 of the 17 ski URLs missing on Dec 29 (Hunter, Mad River Mountain, Brian Head, Caberfae Peaks, Spirit Mountain). Indexing requested for 11: Wisp, Mount Sunapee, /ski/, Boston Mills Brandywine, Mt. Brighton, Beaver Creek, Great Divide, Mt. Ashland, Crystal Mountain, Summit at Snoqualmie, Boreal. Then Google's daily limit. Left: Bear Valley, Donner Ski Ranch.
 - S2, S4, S5, R10 and the other R rows don't need new reads. When S1c or S1d is waiting for the day's 18:30Z read, take the next of these instead: S4 (22 titles), S5 (site-wide links), S2, then R4, R5, R7, R8.
 
 | # | Change | Scope | Approval | Status |
@@ -75,7 +77,7 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 | S4 | Titles on the first 22 only: test "<Resort> Webcams, Snow Report & Lifts Open Today" against the current title on the other pages. "Snow report" only on pages that show the resort's own dated numbers (resort-conditions-pages.md). Replaces D68 for these pages only. | first 22 | D84 (owner yes, 12-28 20:56 ET) | open |
 | S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
 | S7 | Morning read, so "open today?" is not yesterday's answer when parents decide. Eastern and Midwest resorts only, about 8:30am ET, in addition to the ~1:30pm read. See "Morning read" below. | tools/resort-status.mjs, resort-status.yml | D86 | open, next ski item after S4 |
-| S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | waits |
+| S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | 11 requested 12-30; 2 left |
 
 S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply; missing photos don't block (D85 rule 1). Photos are their own item, P1 below. Missing or wrong cam data goes to ops/data-requests.md (D62).
 

@@ -4,4 +4,6 @@ Anyone may add a line: `- [news|pages] <date> <URL>: what is wrong, how to see i
 
 ## Open
 
+- [pages] 2026-12-30 https://familytripwise.com/free-museum-days/san-francisco.html: the "Kids are already free" bullet says SFMOMA is free for "17 and under"; the table, the card and the record (facts[1], facts[2]) say 18 and under. Split SFMOMA (18) from the de Young and Legion of Honor (17).
+
 ## Done
