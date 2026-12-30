@@ -5,3 +5,10 @@
 - Pierce County, WA ferry (Anderson Island): fares up 5% in January 2027; official page piercecountywa.gov/7497.
 - Universal Orlando and Disneyland January 2027 ride closures: need the parks' own pages, not blogs.
 - National parks: bulk pass sales in person stop, nonresident $100 fee stays (DOI Dec 24): small for US families; maybe one line in the free-days story.
+- Bishop Museum, Honolulu: free monthly evening from January 2027. Official: news.bishopmuseum.org/releases/bishop-museum-announces-free-monthly-event-january-2027 (not read yet; check who gets in free).
+- Florida: about 18 museums free on Jan 4, 2027 (One Florida Day of Learning). Official example: tampabayhistorycenter.org blog. Publish by Jan 2 or drop; find the state's own list.
+- Emory's Carlos Museum, Atlanta: free for everyone from Jan 6, 2027 (Emory Wheel, AJC). Needs the museum's own page.
+- Nebraska state parks: 2027 entry fees up Jan 1. Official: outdoornebraska.gov/about/press-events/news/commissioners-approve-increase-to-park-fees/ and /parks/park-pricing/.
+- Montana state parks: 2027 camping and day-use fees. Official: fwp.mt.gov/stateparks/fees-and-general-information.
+- NC ferries follow-up: update the story when NCDOT posts prices for longer vehicles, walkers and bikes, or opens online tickets (ncdot.gov ferry-tolls and ticket-prices pages, from Jan 5).
+- Blocked 12-29, don't retry the same page: portseattle.org parking release (rates up Jan 1), maine.gov release id=13370151 (park pass $105 to $150 per press).
