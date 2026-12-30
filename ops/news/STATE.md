@@ -1,7 +1,7 @@
 # News lane state (keep ≤4 KB; overwrite)
-run: started 2026-12-30 07:25 ET
-today: 2026-12-30 stories=0
-total_stories: 3
+run: none
+today: 2026-12-30 stories=3
+total_stories: 6
 pace: 3 a day to Jan 17; 5 from Jan 18 if gates hold (docs/plan/scale-tracks-2026-12-29.md)
 section: live since 2026-12-29 (b23ba474). Hub /news/, news-sitemap.xml, footer link, home card.
 
@@ -14,7 +14,9 @@ Avoid "Closed <Mon D-D, YYYY>" in titles: the freshness check fails the deploy o
 
 ## Open
 - Byline says "Editor: Apoorva Garg", not "reviewed by": stories go out before he reads them. Asked him 12-29; about page explains only "reviewed by" (operator page).
-- P3s: thumbnails on hub list cards (right half empty with one card); weekday names squeeze the parks table at 320 px; record the News page variant in docs/design/design-system.md (operator file).
+- Design reviews of the first five stories are done (6 reviewed); next one only when the template changes.
+- P3s: "More family travel news" sits tight under the source card on phones; thumbnails on hub list cards (right half empty with one card); weekday names squeeze the parks table at 320 px; record the News page variant in docs/design/design-system.md (operator file).
 
-last_run: 12-29 19:25-19:51 ET. 1 story live (6c4bf99d): Hatteras-Ocracoke ferry toll. Integrity FAIL (pass holders listed as not affected) then PASS_WITH_P3 (2 cycles); parent 4.33; design 4.1. Day's pace of 3 met.
-Template gained an optional `prices` table {title, head, rows [route, before, now], after} and `photo.card_position` (share-card crop). SEA airport parking and Maine park pass pages refused the fetch: not used.
+last_run: 12-30 07:24-08:03 ET. 3 stories live (5d6b7b9d): Florida free museum day Jan 4, Carlos Museum Atlanta free from Jan 6, Bishop Museum free Fridays from Jan 8. All 3 failed integrity first (Florida: day is for Floridians; Bishop: dates were in the release; Carlos: stale bullets), then PASS_WITH_P3 (cycles 3, 3, 2-3). Day's pace of 3 met.
+Template gained: `places` {title, intro, rows [area, names]} (collapsed list, not in the word count), `dates.hide_day`, date row `tbc`, "What to do" hides when all its bullets expire.
+Lessons: quote who an offer is FOR, read the whole release (dates often sit in a later section), give dated bullets an `until`. ringling.org's robots.txt disallows ClaudeBot: never fetch.
