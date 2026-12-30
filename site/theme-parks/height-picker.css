@@ -5,7 +5,7 @@
 .height-box .height-picker label { display: flex; width: auto; align-items: center; justify-content: center; min-height: 44px; margin: 0; padding: 0; border: 1px solid var(--c-teal-700); border-radius: var(--r-pill); background: var(--c-surface); color: var(--c-teal-700); font-size: var(--t-sm); font-weight: 700; line-height: 1.1; text-align: center; cursor: pointer; }
 .height-picker input:checked + label { background: var(--c-teal-700); color: var(--c-surface); }
 .height-picker input:focus-visible + label { outline: 3px solid var(--c-teal-900); outline-offset: 2px; }
-.height-box .height-hint { grid-column: 1 / -1; margin: 0; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.height-box .height-hint { text-wrap: balance; grid-column: 1 / -1; margin: 0; font-size: var(--t-sm); color: var(--c-ink-muted); }
 .height-panels { grid-column: 1 / -1; margin-top: var(--s-2); }
 .height-panel { display: none; }
 .height-picker:has(#h31:checked) #rides-h31, .height-picker:has(#h32:checked) #rides-h32, .height-picker:has(#h35:checked) #rides-h35, .height-picker:has(#h36:checked) #rides-h36,

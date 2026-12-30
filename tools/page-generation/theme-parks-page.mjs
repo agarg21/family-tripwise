@@ -130,7 +130,7 @@ ${r.any_height[r.parks[0]].map((x) => `              <tr><th scope="row">${e(x.n
         <fieldset class="height-picker">
           <legend>How tall is your child, in inches?</legend>
 ${radios}
-          <p class="height-hint">Round down. Two kids? Check both heights.</p>
+          <p class="height-hint">Between sizes? Round down. Two kids? Check both.</p>
           <div class="height-panels">
 ${panels}
           </div>

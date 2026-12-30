@@ -57,8 +57,8 @@ test("Dollywood: heights as posted, someone-14-or-older rules by height, and fre
   assert.deepEqual([needsOlder(shooting, 40), needsOlder(shooting, 42), needsOlder(fire, 42), needsOlder(fire, 48)], [true, false, true, false]);
   const html = themeParkPage("dollywood", BUILD), panel = html.match(/id="rides-h42">[\s\S]*?id="rides-h48"/)[0];
   assert.match(panel, /With a driver 48 in or taller<\/p><ul><li>Demolition Derby<\/li><\/ul>/);
-  assert.match(html, /<li>Smoky Mountain River Rampage <small>closed when checked \(Dec.29,.2026\)<\/small>/);
-  assert.doesNotMatch(themeParkPage("dollywood", "2027-03-11"), /closed when checked|2026 season:/);
+  assert.match(html, /<li>Smoky Mountain River Rampage <small>closed for the rest of 2026<\/small>/);
+  assert.doesNotMatch(themeParkPage("dollywood", "2027-03-11"), /closed for the rest|2026 season:/);
   assert.deepEqual(r.tickets.rows.map(([, n, price]) => ticketTotal(r.tickets, n, price)), [339.98, 189.98]);
 });
 
