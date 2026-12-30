@@ -56,7 +56,7 @@
   },
   {
    "until": "2027-01-08",
-   "text": "<strong>Kidspace needs a reservation too:</strong> tickets open about two weeks before, so check now for January 8."
+   "text": "<strong><a href=\"https://kidspacemuseum.org/calendar/category/free-days-free-nights/\">Kidspace</a> needs a reservation too:</strong> tickets open about two weeks before, so check now for January 8."
   },
   {
    "text": "<strong>Live in LA County?</strong> The Natural History Museum is free on weekdays from 3pm to 5pm, and LACMA after 3pm Monday to Thursday. Bring ID."
@@ -88,8 +88,16 @@
      "hours": "12pm-5pm"
     }
    ],
-   "when_text": "Every Thursday, 12pm-5pm. Parking is free.",
-   "book": "Reserve Noah's Ark online: entry is timed and walk-up tickets are limited. Its page lists no closure for New Year's Eve; check before you go.",
+   "when_text": [
+    {
+     "until": "2026-12-31",
+     "text": "Every Thursday, 12pm-5pm. Its page lists no closure for New Year's Eve; check before you go. Parking is free."
+    },
+    {
+     "text": "Every Thursday, 12pm-5pm. Parking is free."
+    }
+   ],
+   "book": "Reserve Noah's Ark online: entry is timed and walk-up tickets are limited.",
    "catch": "Noah's Ark has its own timed ticket, separate from general admission. It was full on December 29, the day we checked, so book it first.",
    "facts": [
     {
@@ -110,7 +118,7 @@
    "book_tag": "book Noah's Ark ahead",
    "chip_note": {
     "until": "2026-12-31",
-    "text": "Book Noah's Ark first: timed tickets, last boarding 3pm, and December 29 was full when we checked."
+    "text": "Book Noah's Ark first: it was full when we checked December 29."
    }
   },
   {
@@ -188,7 +196,7 @@
     }
    ],
    "when_text": "\"Free First Friday\", this time on the second Friday: January 8, 2pm-5pm. It's the only date posted.",
-   "book": "Reserve at kidspacemuseum.org. Its last free-Friday page said reservations are required and open about two weeks before.",
+   "book": "Reserve at kidspacemuseum.org. Its August free-Friday page said reservations are required and open about two weeks before.",
    "catch": "Three hours only, and you need a reservation.",
    "facts": [
     {
