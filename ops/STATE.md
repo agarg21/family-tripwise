@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=3
-run: none
+run: {id: 2026-12-30T07:03:54Z, started_at: 2026-12-30T07:03:54Z}
 last_public_release: b9539581 12-30 06Z ski DR6 (settled/issued_at early-estimate rule); before: 941f2eee G27 step 5
 active: none
 
