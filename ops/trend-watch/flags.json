@@ -88,6 +88,41 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-7be6db23d8",
+      "city": "San Antonio",
+      "title": "Fetch your party animal! San Antonio Zoo plans a 'Noon' Year's Eve celebration for dogs",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/fetch-party-animal-san-antonio-zoo-noon-years-eve-celebration-dogs-canine-bandana-countdown-great-lawn-tickets-leash-vaccinations/273-354fd749-f164-4191-898b-bd4c3aac3401",
+          "published": "2026-12-30T13:17Z"
+        }
+      ],
+      "first_seen": "2026-12-30T14:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 31",
+          "place:san antonio zoo",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "zoo",
+        "first"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
