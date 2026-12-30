@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=18
-run: none
+run: {id: 2026-12-30T19:04:21Z, started_at: 2026-12-30T19:04:21Z}
 last_public_release: 9959a983 12-30 18Z SeaWorld Orlando Fun Card re-opened (Dec 28 read; /deals/, home, Black Friday page); before: 73b42d79 ski R8
 active: none
 
