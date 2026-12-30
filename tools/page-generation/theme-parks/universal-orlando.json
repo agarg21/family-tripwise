@@ -70,7 +70,8 @@
    "name": "Pteranodon Flyers",
    "park": "Islands of Adventure",
    "min": 36,
-   "note": "Made for kids 36 to 56 in; anyone taller rides only with a child that size."
+   "note": "Made for kids 36 to 56 in; anyone taller rides only with a child that size.",
+   "short": "over 56 in: only with a child 36 to 56 in"
   },
   {
    "name": "Skull Island: Reign of Kong",
@@ -81,7 +82,8 @@
    "name": "Despicable Me Minion Mayhem",
    "park": "Universal Studios",
    "min": 40,
-   "note": "Smaller children use the seats that don't move."
+   "note": "Smaller children use the seats that don't move.",
+   "early": "under 40 in: only the seats that don't move"
   },
   {
    "name": "Race Through New York Starring Jimmy Fallon",
@@ -143,6 +145,7 @@
    "park": "Islands of Adventure",
    "min": 42,
    "closed": {
+    "from": "2026-12-01",
     "until": "2027-01-26",
     "text": "closed; set to reopen January 27, 2027"
    }
@@ -152,6 +155,7 @@
    "park": "Islands of Adventure",
    "min": 42,
    "closed": {
+    "from": "2027-01-15",
     "until": "2027-02-15",
     "text": "closed January 15, 2027 to February 15, 2027"
    }
@@ -161,6 +165,7 @@
    "park": "Islands of Adventure",
    "min": 44,
    "closed": {
+    "from": "2027-02-17",
     "until": "2027-02-21",
     "text": "closed February 17, 2027 to February 21, 2027"
    }
@@ -253,6 +258,7 @@
     "name": "Fyre Drill",
     "short": "not for babies in arms",
     "closed": {
+     "from": "2027-01-25",
      "until": "2027-02-04",
      "text": "closed January 25, 2027 to February 4, 2027"
     }
@@ -296,7 +302,7 @@
    42,
    48
   ],
-  "note": "Our count from Universal's height list and safety guides. Ride count only: we don't count shows, play areas or Volcano Bay. The Hogwarts Express counts once in each park."
+  "note": "Our count from Universal's height list and safety guides. Ride count only: we don't count shows, play areas or Volcano Bay. The Hogwarts Express counts once in each park and needs a park-to-park ticket."
  },
  "heights_caption": "Minimum height at all three theme parks, in inches.",
  "heights_facts": [
@@ -309,16 +315,17 @@
  "any_facts": [
   "guide-uor",
   "guide-epic",
+  "infant",
   "hogwarts"
  ],
- "any_note": "All of them need a supervising companion with a child under 48 inches. A baby in arms, in Universal's words, can't walk on or sit up alone.",
+ "any_note": "All of them need a supervising companion with a child under 48 inches. Universal defines a baby in arms as one who can't walk onto the ride or sit up without help.",
  "closures_line": "Universal posts dates below its <a href=\"https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours\">park hours calendar</a>.",
  "bullets": [
-  "<strong>Baby in arms?</strong> 6 of the 9 rides with no minimum height don't allow one. The other 3: the Caro-Seuss-el (chariot only) and both Hogwarts Express stations, where the guide lists no baby rule.",
+  "<strong>Baby who can't sit up or walk alone?</strong> 6 of the 9 rides with no minimum height don't allow babies in arms. The other 3: the Caro-Seuss-el (chariot only) and both Hogwarts Express stations, where the guide lists no baby rule.",
   "<strong>Under 48 inches:</strong> a supervising companion has to ride too.",
   "<strong>Stroller:</strong> $40 a day to rent, tax included.",
   "<strong>Ticket from age 3:</strong> age 2 and under gets in free.",
-  "<strong>Too short for one ride?</strong> Ask for Child Swap: one adult waits with your child, then swaps places when the others are off the ride."
+  "<strong>Too short for one ride?</strong> Ask for Child Swap: one person waits with your child, then swaps places when the others are off the ride."
  ],
  "stroller": {
   "title": "Strollers: rent or bring?",
@@ -336,8 +343,7 @@
   ],
   "notes": [
    "Universal's page gives one price and doesn't say if it covers a double, so ask if you need one.",
-   "We found no stroller size limit on the Universal pages we read. Check with Universal before you travel with a wide stroller or a wagon.",
-   "Going to Volcano Bay too? Strollers aren't available there."
+   "We found no stroller size limit on the Universal pages we read. Check with Universal before you travel with a wide stroller or a wagon."
   ],
   "facts": [
    "stroller"
@@ -380,7 +386,7 @@
    "until": "2027-01-29",
    "section": "tickets",
    "fact": "offer",
-   "text": "<strong>Offer when we checked (Dec 30, 2026):</strong> a <a href=\"https://www.universalorlando.com/web/en/us/tickets-packages/offers/ticketoffer\">3-day ticket from $297 plus tax</a> each, one park a day: Epic Universe, Universal Studios and Islands of Adventure. Some dates are blocked out, and the page doesn't show a child price."
+   "text": "<strong>Offer when we checked (Dec 30, 2026):</strong> a <a href=\"https://www.universalorlando.com/web/en/us/tickets-packages/offers/ticketoffer\">3-day ticket from $297 plus tax</a> each, one park a day: Epic Universe, Universal Studios and Islands of Adventure. That leaves out the Hogwarts Express, which needs a park-to-park ticket. Some dates are blocked out, and the page shows no child price or end date."
   }
  ],
  "links_title": "Plan the rest of the trip",
@@ -474,7 +480,7 @@
   {
    "id": "offer",
    "label": "Universal: ticket offer",
-   "value": "3-day ticket from $99 a day, $297 total plus tax; one park a day at Epic Universe, Universal Studios Florida, Islands of Adventure; blockout dates; no child price shown",
+   "value": "3-day ticket from $99 a day, $297 total plus tax; one park a day at Epic Universe, Universal Studios Florida, Islands of Adventure; blockout dates; no child price and no end date shown, so the note drops off the page after 30 days",
    "quote": "Total Price Starting From $297",
    "url": "https://www.universalorlando.com/web/en/us/tickets-packages/offers/ticketoffer",
    "read": "2026-12-30"

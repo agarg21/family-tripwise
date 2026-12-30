@@ -17,6 +17,7 @@ const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const e = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
 const md = (iso) => `${MONTHS[Number(iso.slice(5, 7)) - 1]} ${Number(iso.slice(8))}`;
+const mdy = (iso) => `${md(iso)}, ${iso.slice(0, 4)}`;
 const usd = (n) => `$${n.toLocaleString("en-US", Number.isInteger(n) ? {} : { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 /** What a child of `band` inches can ride, what is still too tall for them, and the next height that opens a ride. */
@@ -66,25 +67,29 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
               </div>`;
   };
   const radios = r.bands.map((b, i) => `            <input type="radio" name="height" id="h${b}"${b === r.default_band ? " checked" : ""}><label for="h${b}">${e(bandLabel(r, i))}</label>`).join("\n");
+  // Rides with dated closures leave the list on their own; the counts keep them, and the box says so.
+  const closing = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map(anyRide))].filter((x) => r.closures_dated && x.closed && today <= x.closed.until).sort((a, b) => a.closed.from.localeCompare(b.closed.from));
+  const closingAt = (b) => closing.filter((x) => (x.min ?? 0) <= b).length;
+  const allShown = r.parks.every((p) => r.any_picks?.[p]?.length === r.any_height[p].length);
   const panels = r.bands.map((b, i) => {
     const x = ridesAt(r, b), label = bandLabel(r, i), small = b < r.show_any_below;
     const picks = (p) => r.any_height[p].map(anyRide).filter((y) => r.any_picks[p].includes(y.name));
     return `            <div class="height-panel" id="rides-h${b}">
               <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.any} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}</small></p>${r.park_table ? `
-              <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>` : ""}
+              <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>${closingAt(b) ? `<p class="height-all"><a href="#closed-title">${closingAt(b)} of these ${closingAt(b) === 1 ? "has" : "have"} closing dates</a></p>` : ""}` : ""}
               <div class="height-cols">
               <div>
 ${r.parks.length === 1 && small ? `              <p class="height-head">Rides they can do</p>
 ${lists((p) => [...x.can].concat(r.any_height[p].map(anyRide)), b)}
 ` : `${x.can.length ? `              <p class="height-head">${r.park_table ? "Height-rule rides they can do" : "Tall enough for"}</p>
 ${lists((p) => x.can.filter((y) => y.park === p), b)}
-` : ""}${small ? `              <p class="height-head">${r.parks.every((p) => r.any_picks[p].length === r.any_height[p].length) ? "Rides" : "Some of the rides"} with no minimum height</p>
+` : ""}${small ? `              <p class="height-head">${allShown ? "Rides" : "Some of the rides"} with no minimum height</p>
 ${lists(picks, b)}
-` : ""}              <p class="height-all">${r.any_sample && !small ? `Plus ${r.any_sample.map(e).join(", ")} and ${x.any - r.any_sample.length} more. ` : ""}<a href="#any-title">See all ${x.any} rides with no minimum height</a>${r.parks.length === 1 ? " (some need someone 14 or older)" : ""}</p>
-`}              </div>
+` : ""}${allShown && small ? "" : `              <p class="height-all">${r.any_sample && !small ? `Plus ${r.any_sample.map(e).join(", ")} and ${x.any - r.any_sample.length} more. ` : ""}<a href="#any-title">See all ${x.any} rides with no minimum height</a>${r.parks.length === 1 ? " (some need someone 14 or older)" : ""}</p>
+`}`}              </div>
 ${x.next ? `              <div class="height-next">
               <p class="height-head">Not yet: ${x.opens.length} more ride${x.opens.length === 1 ? " opens" : "s open"} up at ${x.next} inches</p>
-${lists((p) => x.opens.filter((y) => y.park === p), x.next)}
+${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y, short: y.early, until: undefined } : y)), x.next)}
               </div>
 ` : ""}              </div>
             </div>`;
@@ -95,7 +100,7 @@ ${lists((p) => x.opens.filter((y) => y.park === p), x.next)}
       ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
   const heights = [...new Set(r.rides.map((x) => x.min))];
   const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note ? ` <small>(${e(x.note)})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
-  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${x.short ? ` <small>${e(x.short)}</small>` : ""}</li>`).join("")}</ul>`;
+  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${[x.short, x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("")}</li>`).join("")}</ul>`;
   // Two parks: a card each. One park: a short table, because its rule differs by ride.
   const anyBlock = r.parks.length > 1 ? `        <div class="holiday-cards height-any-cards">
 ${r.parks.map((p) => `          <article class="holiday-card${r.any_height[p].length > 12 ? " height-any-long" : ""}">
@@ -127,8 +132,6 @@ ${parkRows}
         <p class="holiday-note">${e(r.park_table.note)}</p>
       </section>
 `;
-  // Rides with dated closures leave the list on their own; the counts keep them, and the box says so.
-  const closing = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map(anyRide))].filter((x) => r.closures_dated && x.closed && today <= x.closed.until).sort((a, b) => a.closed.until.localeCompare(b.closed.until));
   const closedTable = closing.length ? `      <section class="container page-section" aria-labelledby="closed-title">
         <h2 id="closed-title">Rides with posted closing dates</h2>
         <div class="holiday-table-wrap">
@@ -158,7 +161,7 @@ ${closing.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${e(x
           <p class="eyebrow">${e(r.place)} · Theme park</p>
           <h1>${e(r.h1)}</h1>
           <p>${e(r.lead)}</p>
-          <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(md(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
+          <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(mdy(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
           </div>
           <!--park-hero-photo-->
           </div>
@@ -215,7 +218,7 @@ ${strollerRows}
         <ul class="holiday-picks">
 ${r.stroller.notes.map((n) => `          <li>${e(n)}</li>`).join("\n")}
         </ul>
-        <p class="holiday-note">Sources: ${sources(r.stroller.facts)} (read ${e(md(readOn(r.stroller.facts)))}).</p>
+        <p class="holiday-note">Sources: ${sources(r.stroller.facts)} (read ${e(mdy(readOn(r.stroller.facts)))}).</p>
       </section>
       <section class="container page-section" aria-labelledby="ticket-title">
         <h2 id="ticket-title">When does a child need a ticket?</h2>
@@ -238,7 +241,7 @@ ${ticketRows}
             </tbody>
           </table>
         </div>
-` : ""}${notes.filter((x) => x.section === "tickets").map((x) => `        <p>${x.text}</p>\n`).join("")}        <p class="holiday-note">${e(t.note)} Sources: ${sources(t.facts)} (read ${e(md(readOn(t.facts)))}).</p>
+` : ""}${notes.filter((x) => x.section === "tickets").map((x) => `        <p>${x.text}</p>\n`).join("")}        <p class="holiday-note">${e(t.note)} Sources: ${sources(t.facts)} (read ${e(mdy(readOn(t.facts)))}).</p>
       </section>
       <section class="container page-section" aria-labelledby="tips-title">
         <h2 id="tips-title">${e(r.tips_title)}</h2>
