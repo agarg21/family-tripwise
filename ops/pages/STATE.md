@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: started 2026-12-30 06:45 ET
 today: 2026-12-30 pages=2
 template: 1 free museum days: first five live 12-29. Template 2 theme parks: Disneyland, Dollywood (12-29), Walt Disney World (139b716f), Universal Orlando (1763e857) live, 4 of 5
 next: Cedar Point on a new q/pages-* branch. Read so far and what is missing: ops/pages/research-theme-parks-2026-12-29.md (heights are one page per ride; opens May 1, 2027; no 2027 stroller price yet). If heights can't be read, start template 3 and note it in ideas.md
