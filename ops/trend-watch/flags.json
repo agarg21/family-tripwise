@@ -79,6 +79,75 @@
       "score": 10,
       "priority": "normal",
       "updated_at": "2026-12-30T00:30Z"
+    },
+    {
+      "id": "t-7b17d16576",
+      "city": "New York City",
+      "title": "New Year's Eve preparations underway across New York, New Jersey",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/new-years-eve-preparations-underway-across-new-york-new-jersey/",
+          "published": "2026-12-30T00:40Z"
+        }
+      ],
+      "first_seen": "2026-12-30T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-b5548f3582",
+      "city": "San Diego",
+      "title": "Gaslamp businesses prepare for a rainy New Year's Eve, keeping customers safe and dry during celebrations",
+      "links": [
+        {
+          "outlet": "10News San Diego (local news)",
+          "url": "https://www.10news.com/news/local-news/san-diego-news/gaslamp-businesses-prepare-for-a-rainy-new-years-eve-keeping-customers-safe-and-dry-during-celebrations",
+          "published": "2026-12-30T00:46Z"
+        }
+      ],
+      "first_seen": "2026-12-30T01:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:crowds"
+        ],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "crowds"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
