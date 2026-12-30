@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=25
-run: {id: 2026-12-30T03:04:06Z, started_at: 2026-12-30T03:04:06Z}
+run: none
 last_public_release: f8f73772 12-30 03Z G27 Deep Arrival links (D90); before: 7848bf66 GA visit_app live defect
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 03Z run (Dec 29 ET): G27 steps 1-2 live f8f73772 (D90): 3 Deep Arrival links replaced by City of Alexandria, Visit Alexandria and the ticket page (DC + SA Christmas pages); $11.50 Day Party stays a named unlinked claim; tools/competitor-links.test.mjs blocks deeparrival.com site-wide. Integrity PASS_WITH_P3. NEXT: G27 step 3 (SA Christmas page has 9 such links in holiday-cities.json: Incredible Texas, Best of Texas Guides, FunEx (Go Rio ages/prices), San Antonio Things To Do x4 (Light Park price, NYE), Fun 4 Alamo Kids; 3 sources already expired), G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.
 - 12-30 02Z run (Dec 29 ET): ski S1c slice 2 live 1531ef69 (Greek Peak, Snow Trails tile: "Lift hours posted for today" from their hours pages, read Dec 29, labelled a schedule); live defect GA in_app fixed 7848bf66 (visit_app event after config; live collect shows one page_view + visit_app ep.in_app). 2 trend flags dropped (NYC NYE prep video, SD Gaslamp rain: no family job). NEXT: G27 Deep Arrival links (D90), S1c more resorts/S1d, G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.
-- 12-30 01Z run (Dec 29 ET): 2 trend flags closed, no page change (SD MTS free NYE rides already on the SD Christmas page; NYC weather clip dropped). S1c/S1d too big for the window. NEXT: S1c, S1d, S2 rest; G26 Hawaii and Dec 30 deal check from 06:00 ET; G05 sweep.
