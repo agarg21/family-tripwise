@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { THEME_PARKS, bandLabel, conditionAt, needsOlder, ridesAt, themeParkPage, themeParkPath, themeParkRecord, ticketTotal } from "./page-generation/theme-parks-page.mjs";
+import { THEME_PARKS, bandLabel, conditionAt, needsOlder, parkCount, ridesAt, themeParkPage, themeParkPath, themeParkRecord, ticketTotal } from "./page-generation/theme-parks-page.mjs";
 import { THEME_PARK_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const BUILD = "2026-12-29";
@@ -28,7 +28,7 @@ test("every dollar amount and every height on a page is in the record's facts, o
   for (const s of THEME_PARKS) {
     const r = themeParkRecord(s), all = r.facts.map((f) => `${f.value} ${f.quote}`).join(" ");
     const known = new Set([...all.matchAll(/(\d+(?:\.\d+)?)/g)].map((m) => String(Number(m[1]))));
-    for (const [, n, price] of r.tickets.rows) { known.add(String(ticketTotal(r.tickets, n, price))); assert.ok(!price || known.has(String(price)), `${s}: ${price}`); }
+    for (const [, n, price] of r.tickets.rows ?? []) { known.add(String(ticketTotal(r.tickets, n, price))); assert.ok(!price || known.has(String(price)), `${s}: ${price}`); }
     const text = visible(themeParkPage(s, BUILD));
     for (const [, n] of text.matchAll(/\$([\d,]+(?:\.\d+)?)/g)) assert.ok(known.has(String(Number(n.replaceAll(",", "")))), `${s}: $${n} has no source`);
     for (const x of r.rides) assert.ok(known.has(String(x.min)), `${s} ${x.name}: ${x.min} in`);
@@ -47,6 +47,27 @@ test("Disneyland: heights as posted, and the picker counts add up", () => {
   assert.deepEqual(r.tickets.rows.map(([, n]) => ticketTotal(r.tickets, n)), [985, 1300]);
   const swings = r.rides.find((x) => x.name === "Silly Symphony Swings");
   assert.deepEqual([conditionAt(swings, 40), conditionAt(swings, 48)], ["two-seat swings only", ""]);
+});
+
+test("Walt Disney World: heights as posted, and the park counts and the prose around them agree with the ride list", () => {
+  const r = themeParkRecord("walt-disney-world"), at = (h) => ridesAt(r, h);
+  const posted = { "Tomorrowland Speedway": 32, "Alien Swirling Saucers": 32, "The Barnstormer": 35, "Big Thunder Mountain Railroad": 38, "Seven Dwarfs Mine Train": 38, "Millennium Falcon: Smugglers Run": 38, "Slinky Dog Dash": 38, "Kali River Rapids": 38, "Tiana's Bayou Adventure": 40, "Mission: SPACE": 40, "Soarin' Across America": 40, "Test Track": 40, "Star Tours": 40, "Star Wars: Rise of the Resistance": 40, "The Twilight Zone Tower of Terror": 40, "Guardians of the Galaxy: Cosmic Rewind": 42, "Space Mountain": 44, "Avatar Flight of Passage": 44, "Expedition Everest": 44, "TRON Lightcycle / Run": 48, "Rock 'n' Roller Coaster Starring The Muppets": 48 };
+  assert.deepEqual(Object.fromEntries(r.rides.map((x) => [x.name, x.min])), posted);
+  assert.deepEqual([31, 38, 40, 44, 48].map((h) => at(h).count), [28, 36, 43, 47, 49]);
+  const row = (p) => r.park_table.bands.map((b) => parkCount(r, p, b).can);
+  assert.deepEqual(r.parks.map(row), [[16, 20, 21, 22, 23], [7, 7, 10, 11, 11], [2, 5, 8, 8, 9], [3, 4, 4, 6, 6]]);
+  // "Magic Kingdom, at every height" and the Hollywood Studios numbers in the verdict.
+  for (const b of r.bands) for (const p of r.parks.slice(1)) assert.ok(parkCount(r, r.parks[0], b).can > parkCount(r, p, b).can, `${p} at ${b}`);
+  assert.deepEqual([31, 40].map((b) => parkCount(r, "Hollywood Studios", b).can), [2, 8]);
+  assert.match(r.park_table.verdict, /by 40 inches: 2 rides under 32, then 8/);
+  for (const [p, id] of [["Magic Kingdom", "list-mk"], ["EPCOT", "list-ep"], ["Hollywood Studios", "list-hs"], ["Animal Kingdom", "list-ak"]]) for (const name of r.any_height[p]) assert.ok(r.facts.find((f) => f.id === id).value.includes(name), name);
+  // "with EPCOT second": never behind the other two parks.
+  for (const b of r.bands) for (const p of r.parks.slice(2)) assert.ok(parkCount(r, "EPCOT", b).can > parkCount(r, p, b).can, `${p} at ${b}`);
+  const html = themeParkPage("walt-disney-world", BUILD);
+  assert.match(html, /id="rides-h42">[\s\S]*?<li>Magic Kingdom <strong>21<\/strong><\/li><li>EPCOT <strong>11<\/strong><\/li><li>Hollywood Studios <strong>8<\/strong><\/li><li>Animal Kingdom <strong>4<\/strong>/);
+  assert.match(html, /Carousel of Progress:<\/strong>/);
+  assert.match(html, /Current offer:<\/strong>/);
+  assert.doesNotMatch(themeParkPage("walt-disney-world", "2027-06-01"), /Carousel of Progress:|Current offer:/);
 });
 
 test("Dollywood: heights as posted, someone-14-or-older rules by height, and free kids cost nothing", () => {
