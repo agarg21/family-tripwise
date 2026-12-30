@@ -37,6 +37,75 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-a285974b91",
+      "city": "New York City",
+      "title": "First Alert Weather: Light snow overnight in New York - 12/29/26",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/first-alert-weather-light-snow-overnight-in-new-york-122926/",
+          "published": "2026-12-29T23:01Z"
+        }
+      ],
+      "first_seen": "2026-12-30T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:12/29"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "first",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-d955d219aa",
+      "city": "San Diego",
+      "title": "San Diego Transit offers free rides and late service",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego-free-transit-ny-eve/",
+          "published": "2026-12-30T00:03Z"
+        }
+      ],
+      "first_seen": "2026-12-30T00:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "announced",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:december 31",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "holiday",
+        "announced"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
