@@ -481,7 +481,7 @@
  ],
  "ask": {
   "head": "Also ask about",
-  "text": "They post 46 or 48 inches, but smaller kids may be allowed with a companion."
+  "text": "Their pages don't say if smaller kids can ride with a companion. See the note under the height table."
  },
  "heights_caption": "Minimum height, in inches.",
  "heights_facts": [
@@ -580,7 +580,7 @@
     39
    ]
   ],
-  "note": "Four tickets at $39 cost less than three, or even two, at $89. Add a processing fee of up to $9.99 plus tax. General parking was listed at $39 plus tax and fees.",
+  "note": "Four tickets at $39 cost less than three, or even two, at $89. Add a processing fee of up to $9.99 plus tax. General parking was listed at $39 plus tax and fees, with no season shown.",
   "facts": [
    "tickets",
    "under-3",
@@ -1297,17 +1297,25 @@
    "quote": "general parking $39 (price read; wording not kept)",
    "url": "https://cedar-point-packages.sixflags.com/detail/cedar-point-sandusky",
    "read": "2026-12-30"
+  },
+  {
+   "id": "hours",
+   "label": "park hours",
+   "value": "the page says it holds the operating-hours calendar; the calendar itself did not load for us, so no open days are quoted",
+   "quote": "operating-hours calendar (wording not kept)",
+   "url": "https://www.sixflags.com/cedarpoint/park-hours",
+   "read": "2026-12-30"
   }
  ],
  "heights_notes": [
   "<strong>Five gentle rides to ask about:</strong> their pages post one height and don't say if a smaller child can ride with someone. Older, undated Cedar Point pages said yes, with a companion, for <a href=\"https://www.cedarpoint.com/rides-experiences/cedar-point-and-lake-erie-railroad\">the train</a>, <a href=\"https://www.cedarpoint.com/rides-experiences/giant-wheel\">Giant Wheel</a> and <a href=\"https://www.cedarpoint.com/rides-experiences/cadillac-cars\">Cadillac Cars</a>. We found no answer for Sky Ride or Calypso.",
-  "<strong>No babies in arms</strong> on the Giant Wheel, Cadillac Cars or Calypso."
+  "<strong>No babies in arms</strong> on the Giant Wheel, Cadillac Cars or Calypso. The older Giant Wheel page also said no single riders."
  ],
  "heights_title": "Every ride with a minimum height",
  "check_note": "40 of the 66 ride pages were saved copies, dated October 8 to December 30, 2026.",
  "outgrown_note": "At exactly 54 inches, ask at the ride.",
  "panel_notes": {
-  "34": "<strong>Baby in arms?</strong> 19 of these 23 don't take them. Ask at the two carousels, Mustangs and Snoopy's Space Race."
+  "34": "<strong>Baby in arms?</strong> 19 of these 23 don't take them. Ask at the two carousels, Mustangs and Snoopy's Space Race. An older, undated page says babies ride the Midway Carousel in a chariot, with a companion."
  },
  "any_notes": [
   "<strong>Checking on Cedar Point's site?</strong> 14 of these show a \"Min Height\" there, such as 46 inches for the Midway Carousel. We read it as the height to ride alone: older Cedar Point pages for some of these rides say shorter kids can go with a companion."

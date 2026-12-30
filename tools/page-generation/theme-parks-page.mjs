@@ -68,7 +68,7 @@ export function themeParkPage(slug, today = easternDate()) {
     // One long list beside a very short one leaves a tall blank column: stack them, short one first, the long one in two columns.
     const stack = r.parks.length === 1 && cols.length === 2 && Math.max(...cols.map(([, xs]) => xs.length)) > 12 && Math.min(...cols.map(([, xs]) => xs.length)) <= 3;
     if (stack) cols.sort((a, b) => a[1].length - b[1].length);
-    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
+    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
     return `              <div class="height-lists${stack ? " height-stack" : ""}">
 ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p><ul>${xs.map((x) => `<li>${e(x.name)}${small(x)}</li>`).join("")}</ul></div>`).join("\n")}
               </div>`;
@@ -108,7 +108,7 @@ ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y,
     : [["", xs.filter((x) => !x.with14 && !x.with14_age)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
       ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
   const heights = [...new Set(r.rides.map((x) => x.min))];
-  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note || x.max ? ` <small>(${e([x.note, x.max && `up to ${x.max} in`].filter(Boolean).join("; "))})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
+  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note || x.max ? ` <small>(${e([x.note, x.max && `up to ${x.max} in`].filter(Boolean).join("; "))})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
   const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${[x.card ?? x.short, x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("")}</li>`).join("")}</ul>`;
   // Two parks: a card each. One park: a short table, because its rule differs by ride.
   const anyBlock = r.parks.length > 1 ? `        <div class="holiday-cards height-any-cards">
