@@ -2,19 +2,19 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=0
-run: {id: 2026-12-30T05:04:11Z, started_at: 2026-12-30T05:04:11Z}
-last_public_release: de7a0c43 12-30 04Z G27 step 3, 10 pages (D90); before: f8f73772 G27 Deep Arrival
+today: 2026-12-30 transactions=2
+run: none
+last_public_release: 941f2eee 12-30 05Z G27 step 5 (2 pages); before: 1e1f495d G27 step 4 (5 pages)
 active: none
 
 ## Holds (what, unblock)
 - GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s: ops/runs (12-26 16Z).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
-- Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release and `git diff <last> <sha> -- site/` is non-empty (owner-session releases skip STATE), record it in the claim commit. An ops-only deploy (no site/ diff) is not a public release.
-- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC6 done; SC7 answered; SC8 answered 12-24, 1b62f478).
+- At claim: if live release.json sha is newer than last_public_release with a site/ diff, record it in the claim commit (ops-only deploys don't count).
+- Each run: read the Open list in ops/data-requests.md for pages-side lines.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14`.
-- Muse 12-11..12-29 answered (reviews/responses/). Open asks: A8 Sunset Walk replies (yes by Dec 30); A7 LEGOLAND NY (yes by Jan 4); O56 Club Med (offer ends Jan 5; yes useful by Jan 4); A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot each time, never carry it here: `node -e 'for(const u of require("./ops/gsc-snapshots/<date>.json").gsc.priority_inspection.urls)if(!u.indexed)console.log(u.url)'`. Size rule: holds-due prints headroom; a file under 10% left is trimmed to about 85% in that run's ops commit (OWNER is the owner session's). While OWNER has under 10% left, owner asks go in that day's response "Asks".
+- Muse 12-11..12-29 answered (reviews/responses/). Open asks: A8 Sunset Walk replies (yes by Dec 30); A7 LEGOLAND NY (yes by Jan 4); O56 Club Med (offer ends Jan 5; yes useful by Jan 4); A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot (gsc.priority_inspection.urls, indexed false), never carry it here. Size rule: holds-due prints headroom; under 10% left → trim to ~85% in that run's ops commit (OWNER is the owner session's; while it is full, owner asks go in that day's response "Asks").
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
 - G05 sweep done Dec 29 (d29857a2): Dec 30 posts = Sunset Walk only (re-read Dec 29, persona 4.13); Boston libraries held (persona 3.87: check Dec 16, North End/Hyde Park unread, Hyde Park ages; Fields Corner registration-required lead, docs/research/this-week-items-2026-12-29.md). Next sweep Dec 30 after 06:00 ET (Dec 31 posts; re-read BPL listing first); Gantry still held for sign-up. Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 05Z run (Dec 30 ET): G27 step 4 live 1e1f495d: 18 OnTheSnow links on the 4 city ski pages and the WDW Info link on the Disneyland resident deal page now plain-text named sources (deal pages now pass through unlinkCompetitorGuides). Step 5 live 941f2eee: Local Adventurer, FamilyFun Vegas, Vegas Always, Las Vegas Parents Club, Thousand Hills Vacations unlinked (LV + theme-park Christmas). Integrity PASS_WITH_P3 both. NEXT: G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep; G27 LV non-generated pages.
 - 12-30 03Z run (Dec 29 ET): G27 steps 1-2 live f8f73772 (D90): 3 Deep Arrival links replaced by City of Alexandria, Visit Alexandria and the ticket page (DC + SA Christmas pages); $11.50 Day Party stays a named unlinked claim; tools/competitor-links.test.mjs blocks deeparrival.com site-wide. Integrity PASS_WITH_P3. NEXT: G27 step 3 (SA Christmas page has 9 such links in holiday-cities.json: Incredible Texas, Best of Texas Guides, FunEx (Go Rio ages/prices), San Antonio Things To Do x4 (Light Park price, NYE), Fun 4 Alamo Kids; 3 sources already expired), G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.
-- 12-30 02Z run (Dec 29 ET): ski S1c slice 2 live 1531ef69 (Greek Peak, Snow Trails tile: "Lift hours posted for today" from their hours pages, read Dec 29, labelled a schedule); live defect GA in_app fixed 7848bf66 (visit_app event after config; live collect shows one page_view + visit_app ep.in_app). 2 trend flags dropped (NYC NYE prep video, SD Gaslamp rain: no family job). NEXT: G27 Deep Arrival links (D90), S1c more resorts/S1d, G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.

@@ -1,14 +1,14 @@
 # QUEUE (work top to bottom; at most 15 items; finished items move to ops/runs as one line)
 Format: status · size (S ≤1 run, M 1–2, L 2–3) · owner · gate
-NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 1a) G26 pages 3-5 after each day's 1b, at most one a day (NYC 91a99039, LV 3356bfb8 live 12-29; Hawaii from 12-30); 1c) G27 competitor links (D90): step 3 10 pages live de7a0c43, ski/deal pages next; 1b) deals (D77, docs/plan/wave-season-deals-2027.md): watch list refreshed 12-28 (19137c1e); each day one new verified deal check (G09/G11 rules) before the items below, from offers priceable for 4 (D79 lane A); Carnival test done 12-28 (docs/research/carnival-sailing-test-2026-12-28.md); past-deals list (D80: held, STATE); 2) ski fixes, small mountains first (D84, docs/plan/ski-small-mountains-2027-01.md): do now, no need to wait for the 18:30Z read: S2 rest: resort base depth/new snow in page text (forecast part live 75628ad3) (S5 live ecc57a54; S4 live 842ffe71; R10 76624d6e); after the read: S1c (slice 2 hours fallback live 1531ef69 for Greek Peak, Snow Trails; more resorts need hours pages that say they're running), S1d; then S7, S3, other R rows (owner session does S6); 3) R3 builds (/findings/ hub live 7211c9ca): Kids-sail-free reads (Carnival only, 3 a day; no 2nd line readable 12-29, ask A9), Black Friday passes finding live c5dc6100 (D73, hub card 2); next R3 finding per findings-routine-2027-01.md; 4) G23 rows past watch-from (row 1 from Jan 2); 5) itineraries, one page per transaction (D83, sprint-2027-01.md §6); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects.
+NOW (sprint to Jan 10, owner D71; owner session 12-27), after live defects, Muse P0/P1 and G09w: 1) G16 items dated on or before Dec 31 (New Year's Eve); 1a) G26 pages 3-5 after each day's 1b, at most one a day (NYC 91a99039, LV 3356bfb8 live 12-29; Hawaii from 12-30); 1c) G27 competitor links (D90): next LV non-generated pages; 1b) deals (D77, docs/plan/wave-season-deals-2027.md): watch list refreshed 12-28 (19137c1e); each day one new verified deal check (G09/G11 rules) before the items below, from offers priceable for 4 (D79 lane A); Carnival test done 12-28 (docs/research/carnival-sailing-test-2026-12-28.md); past-deals list (D80: held, STATE); 2) ski fixes, small mountains first (D84, docs/plan/ski-small-mountains-2027-01.md): do now, no need to wait for the 18:30Z read: S2 rest: resort base depth/new snow in page text (forecast part live 75628ad3) (S5 live ecc57a54; S4 live 842ffe71; R10 76624d6e); after the read: S1c (slice 2 hours fallback live 1531ef69 for Greek Peak, Snow Trails; more resorts need hours pages that say they're running), S1d; then S7, S3, other R rows (owner session does S6); 3) R3 builds (/findings/ hub live 7211c9ca): Kids-sail-free reads (Carnival only, 3 a day; no 2nd line readable 12-29, ask A9), Black Friday passes finding live c5dc6100 (D73, hub card 2); next R3 finding per findings-routine-2027-01.md; 4) G23 rows past watch-from (row 1 from Jan 2); 5) itineraries, one page per transaction (D83, sprint-2027-01.md §6); then the picks row, Muse P2 and the rest top to bottom. G24 waits for the AI baseline. Q items only for live-site defects.
 
 ## G16 Holiday + Black Friday durable pages + trend fast lane (owner D32, 11-03: go all in)
 open · L · owner: D32 Approved · gate: none; before G15/D23
-No year in slugs; refreshed in place. 2) trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; 3) theme-park holiday events (dates, family-of-4 cost, best nights for small kids); 5) one page per recurring offer (Fun Cards, Great Wolf, LEGOLAND passes). 6) Holiday calendar rows: docs/plan/holiday-calendar-2026.md. All 3 reviews per release. Normal flags: one per run. Re-reads: ops/HOLDS.md.
+No year in slugs; refreshed in place. Trend fast lane (docs/plan/trend-fast-lane.md): high flags pre-empt all but live defects; normal flags one per run. One page per recurring offer; calendar rows docs/plan/holiday-calendar-2026.md. All 3 reviews. Re-reads: ops/HOLDS.md.
 
 ## G27 No links to competing travel guides (owner D90, 12-29)
-open · M · owner: D90 Approved (23 pages, this change only) · gate: none
-docs/plan/no-competitor-links-2026-12-29.md: 1-2 live f8f73772; 3) 10 holiday/this-week/Orlando pages live de7a0c43 (45 guides named, not linked: tools/page-generation/competitor-guides.mjs, add a domain there). Next: remaining pages (onthesnow.com on 4 city ski pages, wdwinfo.com on a deal page; washingtonparent/undercovertourist kept as borderline), then relink to official pages where one exists. Tests + integrity + live check (D85.1).
+open · M · owner: D90 Approved (pages that have them, this change only) · gate: none
+docs/plan/no-competitor-links-2026-12-29.md. Live: f8f73772, de7a0c43, 1e1f495d (OnTheSnow on 4 city ski pages, WDW Info on Disneyland deal), 941f2eee (5 LV/Branson guides). List: tools/page-generation/competitor-guides.mjs. Next: vegasunzipped, vegas-guide.pro, vegasexperience, thebettervacation on LV things-to-do/itinerary/stay and Chicago teens pages, which are not written through the unlink (upgrade-page-data.mjs/las-vegas-winter-hours.mjs: fix the record or route through unlinkCompetitorGuides); classify casinocompassapp, vegasdailydrop, lasvegasthenandnow, getout; then relink to official pages. Tests + integrity + live check (D85.1).
 
 ## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
 open · L · owner: D71 Approved · gate: none
@@ -20,7 +20,7 @@ Spec with titles, answers and order: docs/plan/cheapest-time-pages-2027-01.md. N
 
 ## G24 AI-assistant visibility on-page (owner D71)
 open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
-Quick answer with numbers and read dates on key pages; ItemList/Dataset markup on studies; /llms.txt; one method page. Track GA AI-assistant sessions weekly.
+Quick answers with read dates; ItemList/Dataset markup; /llms.txt; method page.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
 Plans: docs/plan/authority-2026-12.md, link-building-30-day-2026-12.md, sprint-2027-01.md §2 (L1-L5). Pitches need per-message owner OK. Live: L1 befbac30, /findings/ 7211c9ca, D73 pass prices c5dc6100 (pitch: Rhea drafts, owner sends); findings-section-2027-01.md bar and curiosity check apply. New findings and publicity: docs/plan/findings-routine-2027-01.md (owner D78).
@@ -31,7 +31,7 @@ D53 (after G16): A) one 'what's on now' line on each ended deal page (brand page
 
 ## G19 Resort conditions pages (D47/D48/D84: keep the 85, no new ones)
 open · M · owner: D47/D48/D64 · gate: none
-Counts: code only, daily (resort-status.json); first run each ET day updates status_* of unopened resorts. D64 facts: resort-research/<slug>.json (quote+url+date; docs/plan/ski-sprint-2026-11-29.md). Sat resort-facts.yml artifact: next run downloads it (`gh run download -n resort-fact-pages`), re-quotes changed facts (ticket pairs first), drops expired deals, runs resort-research-check.mjs, then QA/review/release. Facts hide 30 days after read for prices. No new resort pages (D84). Next artifact Sat Jan 2. Leads, open facts (Jackson Hole, attitash, powder-mountain, Bear Creek) and ski P3s: ops/runs (12-25 05Z, 12-28 01Z, 12-28 16Z).
+Counts: code only, daily (resort-status.json). D64 facts: resort-research/<slug>.json (quote+url+date). Sat resort-facts.yml artifact: download (`gh run download -n resort-fact-pages`), re-quote changed facts, drop expired deals, resort-research-check.mjs, QA/review/release. Facts hide 30 days after read for prices. No new resort pages (D84). Next artifact Sat Jan 2. Leads, open facts (Jackson Hole, attitash, powder-mountain, Bear Creek) and ski P3s: ops/runs (12-25 05Z, 12-28 01Z, 12-28 16Z).
 
 ## G20 Room-setup pages by city (owner D60, 11-28)
 open · L (M per city) · owner: D60 Approved · gate: D8 budget
@@ -76,12 +76,12 @@ Left: drop Meta/Pinterest paths.
 
 ## G09 Deal fast lane: first, verified, worth sharing
 open · S · owner: D15/D16 Approved · gate: use only when a deal is verified on its official page today
-`node tools/social-queue.mjs <today> --fast <check-id>` on fresh main (caps hold, one deal a day, posted entries locked); same commit regenerates later queues + cards (social-cards.mjs). 
+`node tools/social-queue.mjs <today> --fast <check-id>` on fresh main (caps, one deal a day); same commit regenerates later queues + cards.
 
 ## G05 Daily fresh sweep (recurring; keep this item open)
 open · S per day · owner: D10/D11/D12 Approved · gate: none (G01 done)
-First run after 06:00 ET: `node tools/this-week.mjs` (commit if changed); check recurring sources (official first; news/deal sites as leads), add verified items, drop expired (fresh-items.json; research docs/research/this-week-items-*.md), refresh /this-week/ and /deals/ (deal-checks.json; docs/research/deal-checks-*.md), and queue the next day's posts (`node tools/social-queue.mjs <date>`, `node tools/social-cards.mjs <date>`, then `node tools/social-reels.mjs <date>` and commit its .mp4/.jpg with the queue; regenerate a current queue whenever its records change): about 5–6 across all platforms Nov–Dec, 2–3 off-season, never filler. During the sweep, note surprises and other sites' price errors in ops/findings-ideas.md (D78, findings-routine §1, §4).
-Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise, royalcaribbean.com/cruises. 
+First run after 06:00 ET: `node tools/this-week.mjs` (commit if changed); check recurring sources (official first), add verified items, drop expired (fresh-items.json; docs/research/this-week-items-*.md), refresh /this-week/ and /deals/, queue next day's posts (social-queue, social-cards, social-reels <date>; commit media with the queue): 5–6 a day Nov–Dec, 2–3 off-season, never filler. Note surprises/price errors in ops/findings-ideas.md (D78).
+Blocked (no unchanged retry): margaritavilleatsea BF, beaches.com/specials, MSC, Rockefeller tree, macys.com, Kalahari, Aulani, Hyatt Inclusive, Dollywood, Disney Cruise, royalcaribbean.com/cruises.
 
 ## NOT NOW (do not select; the site itself is not frozen)
 - G12 flight costs: waits for the SERPAPI_API_KEY (T3).
