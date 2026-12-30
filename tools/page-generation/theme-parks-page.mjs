@@ -68,7 +68,7 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
   };
   const radios = r.bands.map((b, i) => `            <input type="radio" name="height" id="h${b}"${b === r.default_band ? " checked" : ""}><label for="h${b}">${e(bandLabel(r, i))}</label>`).join("\n");
   // Rides with dated closures leave the list on their own; the counts keep them, and the box says so.
-  const closing = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map(anyRide))].filter((x) => r.closures_dated && x.closed && today <= x.closed.until).sort((a, b) => a.closed.from.localeCompare(b.closed.from));
+  const closing = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map(anyRide))].filter((x) => r.closures_dated && x.closed && today <= x.closed.until).sort((a, b) => (a.closed.from ?? "").localeCompare(b.closed.from ?? ""));
   const closingAt = (b) => closing.filter((x) => (x.min ?? 0) <= b).length;
   const allShown = r.parks.every((p) => r.any_picks?.[p]?.length === r.any_height[p].length);
   const panels = r.bands.map((b, i) => {
@@ -194,13 +194,13 @@ ${heightRows}
             </tbody>
           </table>
         </div>
-        <p class="holiday-note">${e(r.also)} Source: ${sources(r.heights_facts)} (read ${e(md(readOn(r.heights_facts)))}).</p>
+        <p class="holiday-note">${e(r.also)} Source: ${sources(r.heights_facts)} (read ${e(mdy(readOn(r.heights_facts)))}).</p>
 ${notes.filter((x) => x.section === "heights").map((x) => `        <p>${x.text}</p>`).join("\n")}
       </section>
       <section class="container page-section" aria-labelledby="any-title">
         <h2 id="any-title">${e(r.any_title)}</h2>
 ${anyBlock}
-        <p class="holiday-note">${r.any_note ? `${e(r.any_note)} ` : ""}Sources: ${sources(r.any_facts)} (read ${e(md(readOn(r.any_facts)))}).</p>
+        <p class="holiday-note">${r.any_note ? `${e(r.any_note)} ` : ""}Sources: ${sources(r.any_facts)} (read ${e(mdy(readOn(r.any_facts)))}).</p>
 ${notes.filter((x) => !["heights", "tickets"].includes(x.section)).map((x) => `        <p>${x.text}</p>`).join("\n")}
       </section>
       <section class="container page-section" aria-labelledby="stroller-title">
@@ -251,7 +251,7 @@ ${r.tips.map(([h, text]) => `          <article class="holiday-card">
             <p>${e(text)}</p>
           </article>`).join("\n")}
         </div>
-        <p class="holiday-note">Sources: ${sources(r.tips_facts)} (read ${e(md(readOn(r.tips_facts)))}).</p>
+        <p class="holiday-note">Sources: ${sources(r.tips_facts)} (read ${e(mdy(readOn(r.tips_facts)))}).</p>
       </section>
       <section class="container page-section" aria-labelledby="more-title">
         <h2 id="more-title">${e(r.links_title)}</h2>

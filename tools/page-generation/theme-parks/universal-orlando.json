@@ -145,7 +145,6 @@
    "park": "Islands of Adventure",
    "min": 42,
    "closed": {
-    "from": "2026-12-01",
     "until": "2027-01-26",
     "text": "closed; set to reopen January 27, 2027"
    }
