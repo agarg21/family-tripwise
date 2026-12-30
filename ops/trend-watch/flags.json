@@ -2,43 +2,6 @@
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
   "flags": [
     {
-      "id": "t-fbfc8e8ef1",
-      "city": "New York City",
-      "title": "This free Gatsby-era garden just 30 minutes from NYC is still glowing with thousands of holiday lights — but only until January 3",
-      "links": [
-        {
-          "outlet": "Secret NYC",
-          "url": "https://secretnyc.co/free-gatsby-era-garden-30-minutes-nyc-still-january-3/",
-          "published": "2026-12-29T22:21Z"
-        }
-      ],
-      "first_seen": "2026-12-29T23:04Z",
-      "signals": {
-        "fit": [
-          "city:New York City",
-          "topic:holiday lights,holiday,light display"
-        ],
-        "novelty": [
-          "published<24h"
-        ],
-        "momentum": [
-          "buzz:instagram"
-        ],
-        "actionable": [
-          "date:january 3",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "holiday lights",
-        "holiday",
-        "light display",
-        "instagram"
-      ],
-      "score": 8,
-      "priority": "normal"
-    },
-    {
       "id": "t-a285974b91",
       "city": "New York City",
       "title": "First Alert Weather: Light snow overnight in New York - 12/29/26",
