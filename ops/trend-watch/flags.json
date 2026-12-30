@@ -1,43 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-7f43cc6fb2",
-      "city": "Chicago",
-      "title": "The CTA and Molson Coors are teaming up to offer free transit rides on New Years Eve",
-      "links": [
-        {
-          "outlet": "Secret Chicago",
-          "url": "https://secretchicago.com/cta-molson-coors-nye-free-rides-chicago-2027/",
-          "published": "2026-12-30T21:30Z"
-        }
-      ],
-      "first_seen": "2026-12-30T21:39Z",
-      "signals": {
-        "fit": [
-          "city:Chicago",
-          "topic:new year's eve"
-        ],
-        "novelty": [
-          "new",
-          "this year",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:new years eve",
-          "price:free"
-        ]
-      },
-      "matched_terms": [
-        "new year's eve",
-        "new",
-        "this year"
-      ],
-      "score": 8,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
