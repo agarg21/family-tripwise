@@ -1,6 +1,6 @@
 {
   "note": "Known page-quality gaps (tools/site-quality.mjs). Tests fail on any check a page passed before and on a new page not listed here. node tools/site-quality.mjs --write-baseline adds new pages and drops closed gaps; it refuses while an existing page has a regression.",
-  "recorded_on": "2026-12-29",
+  "recorded_on": "2026-12-30",
   "pages": {
     "index.html": [],
     "about.html": [],
@@ -249,6 +249,7 @@
     "free-museum-days/san-francisco.html": [],
     "free-museum-days/los-angeles.html": [],
     "theme-parks/disneyland-with-small-kids.html": [],
+    "theme-parks/walt-disney-world-with-small-kids.html": [],
     "theme-parks/dollywood-with-small-kids.html": [],
     "where-to-stay/cancun-family-resorts.html": [],
     "where-to-stay/orlando-family-hotels.html": [],

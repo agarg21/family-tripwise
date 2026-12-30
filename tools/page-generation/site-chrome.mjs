@@ -306,6 +306,7 @@ export const FREE_MUSEUM_GUIDES = [
 // Page lane (owner D88), template 2; tools/theme-parks.test.mjs keeps it equal to the pages that exist.
 export const THEME_PARK_GUIDES = [
   ["theme-parks/disneyland-with-small-kids.html", "Disneyland"],
+  ["theme-parks/walt-disney-world-with-small-kids.html", "Walt Disney World"],
   ["theme-parks/dollywood-with-small-kids.html", "Dollywood"]
 ];
 

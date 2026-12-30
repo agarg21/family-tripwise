@@ -8,7 +8,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 import { milesContributor } from "./contributors.mjs";
 import { easternDate } from "./sitemap.mjs";
 
-export const THEME_PARKS = ["disneyland", "dollywood"];
+export const THEME_PARKS = ["disneyland", "walt-disney-world", "dollywood"];
 export const themeParkPath = (slug) => `theme-parks/${slug}-with-small-kids.html`;
 export const themeParkUrls = () => THEME_PARKS.map((s) => `https://familytripwise.com/${themeParkPath(s)}`);
 export const themeParkRecord = (slug) => JSON.parse(readFileSync(new URL(`./theme-parks/${slug}.json`, import.meta.url), "utf8"));
@@ -25,6 +25,11 @@ export function ridesAt(r, band) {
   const next = not.length ? Math.min(...not.map((x) => x.min)) : null;
   const any = r.parks.reduce((n, p) => n + r.any_height[p].length, 0);
   return { can, not, any, total: any + r.rides.length, count: any + can.length, next, opens: not.filter((x) => x.min === next) };
+}
+/** Rides a child of `band` inches can do at one park, and that park's total: the "which park" table on resorts with three or more parks. */
+export function parkCount(r, park, band) {
+  const own = r.rides.filter((x) => x.park === park), any = r.any_height[park].length;
+  return { can: any + own.filter((x) => x.min <= band).length, total: any + own.length };
 }
 /** "Under 32", "38-39", "48+": the band runs to the next height rule. */
 export function bandLabel(r, i) {
@@ -105,9 +110,25 @@ ${r.any_height[r.parks[0]].map((x) => `              <tr><th scope="row">${e(x.n
             </tbody>
           </table>
         </div>`;
+  const parkRows = (r.park_table ? r.parks : []).map((p) => `              <tr><th scope="row">${e(p)}<small>${parkCount(r, p, r.bands[0]).total} rides</small></th>${r.park_table.bands.map((b) => `<td>${parkCount(r, p, b).can}</td>`).join("")}</tr>`).join("\n");
+  const parkTable = parkRows && `      <section class="container page-section" aria-labelledby="parks-title">
+        <h2 id="parks-title">${e(r.park_table.title)}</h2>
+        <p>${e(r.park_table.verdict)}</p>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table height-parks">
+            <caption>${e(r.park_table.caption)}</caption>
+            <thead><tr><th scope="col">Park</th>${r.park_table.bands.map((b) => `<th scope="col">${e(bandLabel(r, r.bands.indexOf(b)))}</th>`).join("")}</tr></thead>
+            <tbody>
+${parkRows}
+            </tbody>
+          </table>
+        </div>
+        <p class="holiday-note">${e(r.park_table.note)}</p>
+      </section>
+`;
   const t = r.tickets;
   const parts = ([adults, kids, free], price = t.adult) => [`${adults} at ${usd(price)}`, kids && `${kids} at ${usd(t.child)}`, free && `${free} free`].filter(Boolean).join(", ");
-  const ticketRows = t.rows.map(([who, n, price]) => `              <tr><th scope="row">${e(who)}<small>${parts(n, price)}</small></th><td class="holiday-cost">${usd(ticketTotal(t, n, price))}</td></tr>`).join("\n");
+  const ticketRows = (t.rows ?? []).map(([who, n, price]) => `              <tr><th scope="row">${e(who)}<small>${parts(n, price)}</small></th><td class="holiday-cost">${usd(ticketTotal(t, n, price))}</td></tr>`).join("\n");
   const ageRows = (t.ages ?? []).map(([who, what]) => `              <tr><th scope="row">${e(who)}</th><td>${e(what)}</td></tr>`).join("\n");
   const strollerRows = r.stroller.rows.map(([a, b]) => `              <tr><th scope="row">${e(a)}</th><td>${e(b)}</td></tr>`).join("\n");
   const notes = (r.dated_notes ?? []).filter(live);
@@ -142,7 +163,7 @@ ${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
           </ul>
         </div>
       </section>
-      <section class="container page-section" aria-labelledby="heights-title">
+${parkTable || ""}      <section class="container page-section" aria-labelledby="heights-title">
         <h2 id="heights-title">Every ride with a height rule</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
@@ -160,7 +181,7 @@ ${notes.filter((x) => x.section === "heights").map((x) => `        <p>${x.text}<
         <h2 id="any-title">${e(r.any_title)}</h2>
 ${anyBlock}
         <p class="holiday-note">${r.any_note ? `${e(r.any_note)} ` : ""}Sources: ${sources(r.any_facts)} (read ${e(md(readOn(r.any_facts)))}).</p>
-${notes.filter((x) => x.section !== "heights").map((x) => `        <p>${x.text}</p>`).join("\n")}
+${notes.filter((x) => !["heights", "tickets"].includes(x.section)).map((x) => `        <p>${x.text}</p>`).join("\n")}
       </section>
       <section class="container page-section" aria-labelledby="stroller-title">
         <h2 id="stroller-title">${e(r.stroller.title)}</h2>${r.stroller.verdict ? `
@@ -191,7 +212,7 @@ ${ageRows}
             </tbody>
           </table>
         </div>
-` : ""}        <div class="holiday-table-wrap">
+` : ""}${ticketRows ? `        <div class="holiday-table-wrap">
           <table class="holiday-table">
             <caption>${e(t.caption)}</caption>
             <thead><tr><th scope="col">Family</th><th scope="col">${e(t.total_head)}</th></tr></thead>
@@ -200,7 +221,7 @@ ${ticketRows}
             </tbody>
           </table>
         </div>
-        <p class="holiday-note">${e(t.note)} Sources: ${sources(t.facts)} (read ${e(md(readOn(t.facts)))}).</p>
+` : ""}${notes.filter((x) => x.section === "tickets").map((x) => `        <p>${x.text}</p>\n`).join("")}        <p class="holiday-note">${e(t.note)} Sources: ${sources(t.facts)} (read ${e(md(readOn(t.facts)))}).</p>
       </section>
       <section class="container page-section" aria-labelledby="tips-title">
         <h2 id="tips-title">${e(r.tips_title)}</h2>

@@ -9,7 +9,7 @@
 .height-panels { grid-column: 1 / -1; margin-top: var(--s-2); }
 .height-panel { display: none; }
 .height-picker:has(#h31:checked) #rides-h31, .height-picker:has(#h32:checked) #rides-h32, .height-picker:has(#h35:checked) #rides-h35, .height-picker:has(#h36:checked) #rides-h36,
-.height-picker:has(#h38:checked) #rides-h38, .height-picker:has(#h39:checked) #rides-h39, .height-picker:has(#h40:checked) #rides-h40, .height-picker:has(#h42:checked) #rides-h42,
+.height-picker:has(#h38:checked) #rides-h38, .height-picker:has(#h39:checked) #rides-h39, .height-picker:has(#h40:checked) #rides-h40, .height-picker:has(#h42:checked) #rides-h42, .height-picker:has(#h44:checked) #rides-h44,
 .height-picker:has(#h46:checked) #rides-h46, .height-picker:has(#h48:checked) #rides-h48, .height-picker:has(#h50:checked) #rides-h50, .height-picker:has(#h55:checked) #rides-h55 { display: block; }
 .height-panel .holiday-answer-figure { margin-bottom: var(--s-2); }
 .height-box .height-head { margin: var(--s-3) 0 var(--s-1); font-weight: 800; color: var(--c-teal-900); }
@@ -28,8 +28,10 @@
 .height-any { margin: 0; padding-left: var(--s-4); }
 .height-any li { padding: 2px 0; }
 .holiday-page .holiday-table-wrap + .holiday-table-wrap { margin-top: var(--s-5); }
+.holiday-page .height-parks th:not(:first-child), .holiday-page .height-parks td { text-align: right; font-weight: 800; white-space: nowrap; padding-left: 0; }
 .holiday-table thead th.height-left { text-align: left; }
 .holiday-table td small { color: var(--c-ink-muted); font-size: var(--t-sm); }
+@media (max-width: 359px) { .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) var(--s-1); } }
 @media (min-width: 640px) {
   .height-lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .height-lists > div:only-child { grid-column: 1 / -1; }
