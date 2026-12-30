@@ -1,24 +1,33 @@
-# Theme parks with small kids: reads of 2026-12-29 (page lane, template 2)
+# Theme parks with small kids: research and handover (page lane, template 2)
 
-Reuse official reads until Jan 5 (once-per-week rule). Disneyland facts with quotes are in `tools/page-generation/theme-parks/disneyland.json` on branch `q/pages-theme-parks`.
+Reuse official reads for 7 days (once-per-week rule). Disneyland and Dollywood are live (91287f66); their facts, quotes and read dates are in `tools/page-generation/theme-parks/*.json`.
 
-## Disneyland page: held on `q/pages-theme-parks` (1f185edab), cycle 1 of 3
-Built: generator, height picker (radio buttons and CSS, works without JavaScript), tests, footer row, sitemap, link card. Full test suite passes. Reviews: integrity FAIL (1 P1, 3 P2), parents 3.5 with one clarity 3 (FAIL), design 3.9 with 3 P2s (FAIL).
+## Open P3s on the live pages (fix with the next template change)
+- Both: "Under 32" / "Under 36" pills are tight at 390 px and wrap at 320 px; the reference table runs rides together with commas on phones; the no-minimum list is one long column on phones.
+- Disneyland: no one-day "from" price; read Disney's rule on young children riding with someone older and add a line; better quotes for facts `under-3`, `any-dl`, `heights`.
+- Dollywood: the height-chart read kept numbers, not wording (only the Express age rule and the play areas rest on it alone); one-day adult age range comes from the season-pass page; no official rule for your own stroller found; season end date not read.
+- A closed-ride line must not carry a past date ("closed when checked Dec 29"): seo-qa reads it as an expiring notice and would block every deploy a day later.
 
-Fix before cycle 2:
-1. P1: the no-height list came from Disney's "kid-friendly rides" pages, which are not a full list. Missing, per deeparrival.com and mickeyvisit.com: Mickey & Minnie's Runaway Railway, Alice in Wonderland, Mr. Toad's Wild Ride, Disneyland Monorail. Read each ride's own Disney page (WebSearch with allowed_domains disneyland.disney.go.com first), check California Adventure the same way, put every ride name in the fact's value, then redo the counts and tests. If a full official list can't be confirmed, drop "of 50" and "every ride".
-2. Picker: show the Autopia (rider 54 in or taller alongside) and Silly Symphony Swings (two-seat only under 48 in) rules beside the names; name the no-height rides for small heights (Under 32 to 37) and link the full list; make "Next, at 40 in" clearly a "not yet" list (space, divider, muted); one ride per line instead of comma paragraphs; pills in an even 4 x 2 grid; "Under 32 inches"; `@supports not selector(:has(*))` fallback.
-3. Closures: say near the picker that counts include rides that may be closed, with the calendar link. Add dated notes only for dates seen on a Disney page. Third-party reports (disneytouristblog.com Dec 28, mickeyvisit.com Dec 27): Pinocchio and Snow White Jan 4-7; Grizzly River Run from Jan 11; Haunted Mansion Jan 11-21; Mark Twain Jan 12-15; Railroad from Jan 19; it's a small world from Jan 25; Matterhorn from Feb 8. deeparrival.com marks Indiana Jones closed (October). Disney's closures page and construction page list no dates; its daily calendar was not read.
-4. Haunted Mansion note: say it can be ridden now in its holiday version only if Disney's page says so; expire about Jan 21.
-5. Wording: plain source names ("Disney: Baby Care Centers"), drop "without queuing twice", put the $985 family total in the top bullets, rename "Three things that save the day".
+## Walt Disney World (next page): read 2026-12-29, not built
+Four parks, so the picker needs four park groups per height (generator supports `parks` of any length; check the desktop layout: two columns, then two more below). Use `disneyland.json` as the model. Hero photo: Cinderella Castle, find the file name with WebSearch (allowed_domains commons.wikimedia.org), add to tools/images/commons-images.json on a q/* branch, then dispatch self-host-images.yml.
 
-## Dollywood (next page): read, not built
-| Fact | Source | Observed |
+| Fact | Source (disneyworld.disney.go.com) | Observed |
 |---|---|---|
-| Heights | dollywood.com/blog/dollywood-height-requirements (Oct 13, 2026) | Drop Line 55; Wild Eagle 50 (max 78); Tennessee Tornado, Lightning Rod, Barnstormer, Mystery Mine, Thunderhead 48; Blazing Fury, Daredevil Falls 42; Demolition Derby 42 (driver 48); Sky Rider, Waltzing Swinger 42*; Lumberjack Lifts 40*; NightFlight Expedition 39; Dragonflier (max 81), Big Bear Mountain, FireChaser Express 39*; Black Bear Trail, Shooting Star, Whistle Punk Chaser 36**; Great Tree Swing, Mad Mockingbird, Scrambler, Smoky Mountain River Rampage 36*; Busy Bees, Lucky Ducky, Piggy Parade 36. No minimum: Lemon Twist, Amazing Flying Elephants*; Rockin' Roadway, Treetop Tower**; Village Carousel, Frogs & Fireflies (under 36 with someone 14+); Firehouse Fun Yard, Granny's Garden, Pig Pen, Lil' Pilots Playground, Hidden Hollow, Wildwood Creek, Dollywood Express (under 12 with someone 14+). *under 48, **under 42: with someone 14+ |
-| Stroller, measuring, swap | dollywood.com/themepark/guest-services/faqs | "The fee is $18 for a single; $20 for a double." Height wristband from a host; Parent Swap; Baby Care Center in Showstreet |
-| Ticket age, free pass | dollywood.com/tickets/season-passes/pre-k-pass | "Children 3 and younger are free"; free 2027 Pre-K pass for children born in 2022 or 2023, registered online before visiting |
-| 2027 season | dollywood.com/press/2027-season-preview | Opens to everyone Thursday, March 11, 2027 (passholder preview March 10) |
+| Heights, Magic Kingdom | /faq/parks/height-requirements/ | Tomorrowland Speedway 32 with a rider 54 or taller, 54 alone; Barnstormer 35; Big Thunder Mountain Railroad, Seven Dwarfs Mine Train 38; Tiana's Bayou Adventure 40; Space Mountain 44; TRON Lightcycle / Run 48 |
+| Heights, EPCOT | same | Mission: SPACE, Soarin' Across America, Test Track 40; Guardians of the Galaxy: Cosmic Rewind 42 |
+| Heights, Hollywood Studios | same | Alien Swirling Saucers 32; Smugglers Run, Slinky Dog Dash 38; Star Tours, Rise of the Resistance, Tower of Terror 40; Rock 'n' Roller Coaster Starring The Muppets 48 |
+| Heights, Animal Kingdom | same | Kali River Rapids 38; Flight of Passage, Expedition Everest 44 |
+| Any Height rides, Magic Kingdom (17) | same page, and /attractions/magic-kingdom/ | Astro Orbiter; Buzz Lightyear's Space Ranger Spin; Dumbo; Haunted Mansion; it's a small world; Jungle Cruise (Jingle Cruise in season); Mad Tea Party; Magic Carpets of Aladdin; Main Street Vehicles (only on the attraction list); Winnie the Pooh; Peter Pan's Flight; Pirates of the Caribbean; Prince Charming Regal Carrousel; PeopleMover; Under the Sea; Walt Disney World Railroad (3 stations, count once); Carousel of Progress (on the height page only; decide ride or show) |
+| Any Height rides, EPCOT (7) | same, and /attractions/ | Frozen Ever After; Gran Fiesta Tour; Journey Into Imagination With Figment; Living with the Land; Remy's Ratatouille Adventure; The Seas with Nemo & Friends; Spaceship Earth. Journey of Water is a walk-through |
+| Any Height rides, Hollywood Studios (2) | same, and /attractions/hollywood-studios/ | Mickey & Minnie's Runaway Railway; Toy Story Mania! |
+| Any Height rides, Animal Kingdom (3) | same, and /attractions/animal-kingdom/ | Kilimanjaro Safaris; Na'vi River Journey; Wildlife Express Train |
+| Stroller rental | /guest-services/stroller-rentals/ | Single $15 a day, $13 a day for the length of stay (up to 50 lb); double $31, $27 (up to 100 lb). "Strollers cannot be removed from the parks." Show the receipt for a replacement at a second park the same day. ScooterBug delivers to Disney Resort hotels |
+| Own stroller | /faq/parks/strollers/ | "Strollers larger than 31” (79 cm) in width and 52” (132cm) in length are not permitted."; "Stroller wagons are also not permitted."; child must come out of the stroller on parking lot trams |
+| Rider Switch, baby care | /preschool/ | Adults take turns waiting with a young child; Baby Care Centers in all four parks |
 
-Check before building: compare the list with Dollywood's full ride list, as above. Rivals: deeparrival.com has a height checker for both parks and no stroller price; thrillzing.com has a chart. What ours adds: the free Pre-K pass, the $2 step from single to double stroller, ticket age, opening date.
-Cedar Point: only search results seen (sixflags.com/cedarpoint/attractions lists rides); nothing read.
+Still to read: the age that needs a ticket (not on /faq/rooms-packages/children-ages/ or /preschool/; try the ticket FAQ), /guest-services/rider-switch/, a dated ticket price for the age-3 sum, closures. No ride carried a closed label on the four attraction lists.
+What ranks (Dec 29 search): Undercover Tourist, WDWNT, mousehacking, mickeyvisit, planDisney lists. All are charts by park. What ours adds: pick a height and see all four parks at once, so you can choose the park that suits your child (at 38 in Hollywood Studios goes from 3 to 5 rides), next to the stroller price. Link to and from the cheapest-time Disney World page if it is live; no price-by-date table here.
+
+## Universal Orlando and Cedar Point: official pages found, not read
+- universalorlando.com/web/en/us/plan-your-visit/hours-information/ride-height-requirements and /childcare-services; /faqs/tickets-and-packages. Three parks (Studios, Islands of Adventure, Epic Universe).
+- sixflags.com/cedarpoint/attractions, with one page per ride. Closed for winter; read the 2027 opening date.
