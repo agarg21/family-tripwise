@@ -143,6 +143,17 @@ export function foldSections(rows) {
 
 // The app names site/analytics.js sends as in_app (owner D70); "(not set)" (hits from before the tag, Dec 27) is
 // "not set", anything else (a spoofed hit) "other".
+// The tag's config parameters never reached page_view (live defect 12-29), so in_app rides on one visit_app event
+// from IN_APP_FROM (its first full ET day live). The split counts only those events: without the event filter every
+// session also counts once as "not set" (from its page_view and other events).
+export const IN_APP_FROM = "2026-12-30";
+export function directInAppRequest(range) {
+  // The window starts no earlier than IN_APP_FROM, so the table matches its "valid from" line.
+  return { dateRanges: range.map((r) => ({ ...r, startDate: r.startDate > IN_APP_FROM ? r.startDate : IN_APP_FROM })), dimensionFilter: { andGroup: { expressions: [
+    { filter: { fieldName: "sessionDefaultChannelGroup", stringFilter: { value: "Direct" } } },
+    { filter: { fieldName: "eventName", stringFilter: { value: "visit_app" } } },
+  ] } } };
+}
 export const IN_APP = new Set(["instagram", "facebook", "reddit", "line", "snapchat", "google_app", "whatsapp", "none"]);
 export function foldInApp(rows) {
   const map = new Map();
@@ -187,7 +198,7 @@ export function renderMarkdown(s) {
       ? ["Not available from the API this run."]
       : !s.direct_in_app.length
         ? ["No Direct sessions."]
-        : ["Sessions GA counts as Direct, split by the app whose own browser opened the page (none = a normal browser; not set = before the tag, Dec 27; a session can count under two values).", "", "| In-app browser | Sessions |", "|---|---:|", ...s.direct_in_app.map((r) => `| ${r.app} | ${fmt(r.sessions)} |`)]),
+        : [`Sessions GA counts as Direct, split by the app whose own browser opened the page (none = a normal browser), from the visit_app event; valid from ${IN_APP_FROM} only (earlier sessions are not counted; a session can count under two values).`, "", "| In-app browser | Sessions |", "|---|---:|", ...s.direct_in_app.map((r) => `| ${r.app} | ${fmt(r.sessions)} |`)]),
     "",
     `## Top pages (${TOP_PAGES} by views)`,
     "| Page | Views | Engaged seconds |",
@@ -265,10 +276,7 @@ export async function collect({ credentials, now = new Date(), allowedPaths }) {
     .sort((a, b) => b.sessions - a.sessions || a.channel.localeCompare(b.channel));
   let directInApp = null;
   try {
-    directInApp = foldInApp(await allRows(token, {
-      dateRanges: range,
-      dimensionFilter: { filter: { fieldName: "sessionDefaultChannelGroup", stringFilter: { value: "Direct" } } },
-    }, ["customEvent:in_app"], ["sessions"]));
+    directInApp = foldInApp(await allRows(token, directInAppRequest(range), ["customEvent:in_app"], ["sessions"]));
   } catch (error) {
     console.warn(`In-app report unavailable: ${error.message.slice(0, 200)}`);
   }
