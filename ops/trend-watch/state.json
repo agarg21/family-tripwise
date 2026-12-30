@@ -41,10 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l74d87097c8e8": "2026-12-30T21:00Z",
-    "t60335754dda9": "2026-12-30T21:00Z",
-    "lf997f0dab6bb": "2026-12-30T21:00Z",
-    "t137c38b07b10": "2026-12-30T21:00Z",
     "lf1829816981d": "2026-12-31T05:00Z",
     "t2b5521289282": "2026-12-31T05:00Z",
     "lac57c966db92": "2026-12-31T05:00Z",
@@ -432,9 +428,14 @@
     "l7a47f5a88653": "2027-01-04T20:00Z",
     "t3436880440f8": "2027-01-04T20:00Z",
     "l7f8a5c4b6ba3": "2027-01-04T20:00Z",
-    "td2b72a2c5036": "2027-01-04T20:00Z"
+    "td2b72a2c5036": "2027-01-04T20:00Z",
+    "l27b78198b327": "2027-01-04T21:00Z",
+    "t9fa7ff4a75ec": "2027-01-04T21:00Z",
+    "lc6ef7a759627": "2027-01-04T21:00Z",
+    "t461452e5b261": "2027-01-04T21:00Z"
   },
   "recent": [
+    {"k":"c6ef7a759627","c":"Chicago","o":"blockclubchicago.org","n":"Block Club Chicago","u":"https://blockclubchicago.org/2026/12/30/chicago-is-on-track-for-the-least-snowy-december-since-2014/","h":"Chicago Is On Track For The Least Snowy December Since 2014","p":"2026-12-30T20:39Z","fs":"2026-12-30T21:04Z","t":"2026-12-30T20:39Z","s":4,"g":{"fit":["city:Chicago","topic:snow"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"246dd7e43ad2","c":"Chicago","o":"secretchicago.com","n":"Secret Chicago","u":"https://secretchicago.com/chicagos-nye-celebration-2027-navy-pier-know-before-you-go/","h":"The Chicago live NYE celebration is almost here—what to know if you're heading downtown for the festivities","p":"2026-12-30T19:53Z","fs":"2026-12-30T20:04Z","t":"2026-12-30T19:53Z","s":7,"g":{"fit":["city:Chicago","topic:new year's eve,fireworks,drone show"],"novelty":["new","this year","published<24h"],"actionable":["date:new year's eve"]},"f":"t-f9c454c622","pr":"normal"},
     {"k":"7a47f5a88653","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (theme parks)","u":"https://www.clickorlando.com/theme-parks/2026/12/30/walt-disney-world-to-cut-spousal-health-benefits-starting-2027/","h":"Walt Disney World to cut spousal health benefits starting 2027","p":"2026-12-30T19:48Z","fs":"2026-12-30T20:04Z","t":"2026-12-30T19:48Z","s":8,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["this year","published<24h"],"actionable":["date:jan. 1","place:walt disney world"]},"d":1,"e":["walt disney world"],"f":"t-fa7e9243ff","pr":"normal"},
     {"k":"107a53e28a55","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/nyc-parents-still-love-noah-and-leah-but-the-knicks-and-mamdani-have-fans-too","h":"NYC parents still love Noah and Leah. But the Knicks and Mamdani have fans, too.","p":"2026-12-30T19:46Z","fs":"2026-12-30T20:04Z","t":"2026-12-30T19:46Z","s":7,"g":{"fit":["city:New York City","family:parents"],"novelty":["2026","published<24h"],"actionable":["date:wednesday"]},"f":"t-8339c0c3a1","pr":"normal"},

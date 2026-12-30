@@ -77,6 +77,43 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-3fe828d608",
+      "city": "Orlando",
+      "title": "Best Things to Do in Orlando New Year's Eve Weekend: Countdown to 2027!",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-years-weekend-things-to-do-in-orlando",
+          "published": "2026-12-30T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-30T21:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:family",
+          "topic:new year's eve,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "family friendly",
+        "new year's eve",
+        "holiday",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
