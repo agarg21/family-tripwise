@@ -62,6 +62,7 @@ export const DESTINATIONS = {
   "los-angeles": { place: "Los Angeles", photo: "los-angeles-nhm-tyrannosaurus-triceratops" },
   disneyland: { place: "Disneyland", photo: "disneyland-sleeping-beauty-castle-2019" },
   "walt-disney-world": { place: "Walt Disney World", photo: "walt-disney-world-cinderella-castle-2021" },
+  "universal-orlando": { place: "Universal Orlando", photo: "universal-orlando-epic-universe-entrance-2025" },
   dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" }
 };
 export function destinationOf(name) {

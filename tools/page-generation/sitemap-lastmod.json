@@ -530,15 +530,19 @@
       "lastmod": "2026-12-29"
     },
     "theme-parks/disneyland-with-small-kids.html": {
-      "sha256": "9b77e4218015c5c4fb298df7dfa47039d71b540a578871308c3f0cf385e4c7f6",
+      "sha256": "8c2b417ff693a2cf03dfb91b42143e6d24f84f80c147639485761d0d46020018",
       "lastmod": "2026-12-30"
     },
     "theme-parks/walt-disney-world-with-small-kids.html": {
-      "sha256": "a899114abee9b24a2fe4faffd07981ff957459498d403a73ae0c6f372c41c2ad",
+      "sha256": "eedad22981cc36dc13915a9c29174a9c9f2420df3d87783238b7b464f0ab8050",
+      "lastmod": "2026-12-30"
+    },
+    "theme-parks/universal-orlando-with-small-kids.html": {
+      "sha256": "fd4475cae994c6a50ec2c50c1ed3808245d6899b7ece079784249f1129b0092d",
       "lastmod": "2026-12-30"
     },
     "theme-parks/dollywood-with-small-kids.html": {
-      "sha256": "05a16741ea89115b4daf13526e5f648bae513a02a4e243609ce786b16085d990",
+      "sha256": "da5b5714614cad99fbad028935a8a0f6cd34d893c13127311f2ac1e5b0cbeadf",
       "lastmod": "2026-12-30"
     },
     "where-to-stay/cancun-family-resorts.html": {

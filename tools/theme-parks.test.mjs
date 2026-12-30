@@ -70,6 +70,24 @@ test("Walt Disney World: heights as posted, and the park counts and the prose ar
   assert.doesNotMatch(themeParkPage("walt-disney-world", "2027-06-01"), /Carousel of Progress:|Current offer:/);
 });
 
+test("Universal Orlando: heights as posted, park counts match the prose, and closures leave on their own", () => {
+  const r = themeParkRecord("universal-orlando"), at = (h) => ridesAt(r, h), list = r.facts.find((f) => f.id === "heights").value;
+  // Every height rule stands next to its ride in the official list.
+  for (const x of r.rides) assert.match(list, new RegExp(`${x.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")} ${x.min}\\b`), x.name);
+  assert.deepEqual([33, 34, 36, 40, 42, 44, 48, 51, 52, 54].map((h) => at(h).count), [9, 11, 17, 27, 31, 32, 38, 39, 40, 41]);
+  assert.deepEqual(r.parks.map((p) => r.park_table.bands.map((b) => parkCount(r, p, b).can)), [[3, 5, 9, 11, 12], [4, 9, 10, 12, 15], [2, 3, 8, 8, 11]]);
+  // "Islands of Adventure at almost every height": first or tied everywhere.
+  for (const b of r.bands) for (const p of r.parks) assert.ok(parkCount(r, "Islands of Adventure", b).can >= parkCount(r, p, b).can, `${p} at ${b}`);
+  assert.equal(r.stroller.facts.length && 40 * 3, 120);
+  const day = (d) => themeParkPage("universal-orlando", d);
+  assert.match(day("2026-12-30"), /Jurassic Park River Adventure <small>closed; set to reopen January 27, 2027<\/small>/);
+  assert.match(day("2026-12-30"), /id="closed-title">Rides with posted closing dates<[\s\S]*?Jurassic Park River Adventure<small>Islands of Adventure<\/small><\/th><td>Closed; set to reopen January 27, 2027/);
+  assert.doesNotMatch(day("2027-01-27"), /set to reopen/);
+  assert.doesNotMatch(day("2027-01-30"), /3-day ticket from/);
+  assert.doesNotMatch(day("2027-02-22"), /closed-title|closed (January|February)/);
+  assert.match(day("2026-12-30"), /Constellation Carousel <small>not for babies in arms<\/small>/);
+});
+
 test("Dollywood: heights as posted, someone-14-or-older rules by height, and free kids cost nothing", () => {
   const r = themeParkRecord("dollywood"), min = Object.fromEntries(r.rides.map((x) => [x.name, x.min])), at = (h) => ridesAt(r, h);
   assert.deepEqual([min["Busy Bees"], min["FireChaser Express"], min["Lumberjack Lifts"], min["Sky Rider"], min.Thunderhead, min["Wild Eagle"], min["Drop Line"]], [36, 39, 40, 42, 48, 50, 55]);
