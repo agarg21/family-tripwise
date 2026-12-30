@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=14
-run: {id: 2026-12-30T16:04Z, started_at: 2026-12-30T16:04Z}
-last_public_release: 70c6342e 12-30 15Z G27 ski city status from own reports; before: d8f4ad97 ski R7
+today: 2026-12-30 transactions=16
+run: none
+last_public_release: ac97d6bf 12-30 16Z LEGOLAND NY ended-pass page (picks 12-21 row 1); before: 70c6342e G27 ski city status
 active: none
 
 ## Holds (what, unblock)
@@ -14,7 +14,7 @@ active: none
 - Each run: read the Open list in ops/data-requests.md for pages-side lines.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14`.
-- Muse 12-11..12-29 answered (reviews/responses/). Open asks: A8 Sunset Walk replies (yes by Dec 30); A7 LEGOLAND NY (yes by Jan 4); O56 Club Med (offer ends Jan 5; yes useful by Jan 4); A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot (gsc.priority_inspection.urls, indexed false), never carry it here. Size rule: holds-due prints headroom; under 10% left → trim to ~85% in that run's ops commit (OWNER is the owner session's; while it is full, owner asks go in that day's response "Asks").
+- Muse 12-11..12-29 answered (reviews/responses/). Open asks (A7, A8 done D91; O56 no): A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot (gsc.priority_inspection.urls, indexed false), never carry it here. Size rule: holds-due prints headroom; under 10% left → trim to ~85% in that run's ops commit (OWNER is the owner session's; while it is full, owner asks go in that day's response "Asks").
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
 - G05 sweep done Dec 30 (184a187f): Dec 31 posts = Government Canyon, Anacostia (last day Jan 1), Untermyer; Gantry skipped (event page still Jan 1, 2026). Next sweep Dec 31 after 06:00 ET (Jan 1 posts). Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
@@ -24,7 +24,6 @@ active: none
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
 - D80 past-deals list HELD: q/D80-past-deals (60e4a362): integrity PASS_WITH_P3, design 4.14 PASS, persona 3.93 (A 4/3/4/4/3, B 5/4/4/4/4, C 4/4/5/4/3): only the unchanged top fails (one open deal, SoCal residents only). Release when /deals/ has an open real deal for families outside SoCal: merge main, regenerate, re-run persona only.
-- PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
@@ -36,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 16Z run (Dec 30 ET): D91 Threads reply posted 16:16Z through Zernio under the Dec 22 Sunset Walk post (receipt ops/social-receipts/replies/, comment 18149271295612103) by new tools/social-reply.mjs + social-post.yml step (integrity PASS_WITH_P3); LEGOLAND NY ended-pass page live ac97d6bf (pass re-read Dec 30 unchanged; picks 12-21 row 1 done; test now renders asOf its dates; integrity PASS_WITH_P3). NEXT: G16 NYE items; deal check; ski R8; G26 Cancun from 12-31.
 - 12-30 15Z run (Dec 30 ET): G27 (D90) live 70c6342e: NYC, Boston, Chicago, DC ski guides take open status for 8 hills from each hill's own report (read Dec 29-30); OnTheSnow "about Dec 31" dates dropped (own pages give none). Integrity FAIL (P1 tests pinned Dec 28, P2 Thunder Ridge report age) then PASS_WITH_P3; source change only (D85.1). Trend flags SA Zoo dogs NYE and Chicago NYE (already on the page) closed. Deal check still waits on SWO Flash Sale. NEXT: ski R8; G26 Cancun from 12-31.
-- 12-30 14Z run (Dec 30 ET): ski R7 (D84) live d8f4ad97: Liberty, Massanutten, Wintergreen, Wisp link the DC ski guide, Wilmot Chicago, Brian Head Las Vegas ("More hills near <city>"); Sunapee, Crotched, Wildcat now Boston; Canaan Valley, Winterplace DC. Liberty directions from DC and Baltimore (its own page). Integrity PASS_WITH_P3 (fix, no design change: D85.1). Trend flags NYE forecast and Jazzfest closed on titles; SA Zoo flag left. NEXT: deal check; ski R8; G26 Cancun from 12-31.
