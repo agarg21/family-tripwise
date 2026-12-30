@@ -534,19 +534,23 @@
       "lastmod": "2026-12-29"
     },
     "theme-parks/disneyland-with-small-kids.html": {
-      "sha256": "8c2b417ff693a2cf03dfb91b42143e6d24f84f80c147639485761d0d46020018",
+      "sha256": "8b79b5242aa0307874198d3169eb290ff0cb1c7dcd404be65b3c99743fd6e474",
       "lastmod": "2026-12-30"
     },
     "theme-parks/walt-disney-world-with-small-kids.html": {
-      "sha256": "eedad22981cc36dc13915a9c29174a9c9f2420df3d87783238b7b464f0ab8050",
+      "sha256": "83b7de364e48631fda90502beff337a48585021cb166d29b9c00d772e8fe40e6",
       "lastmod": "2026-12-30"
     },
     "theme-parks/universal-orlando-with-small-kids.html": {
-      "sha256": "fd4475cae994c6a50ec2c50c1ed3808245d6899b7ece079784249f1129b0092d",
+      "sha256": "3957cd3aa54c0bbd9100457a8c9ca8219ac488b18fc3dcb29d79841b1f0ee50f",
       "lastmod": "2026-12-30"
     },
     "theme-parks/dollywood-with-small-kids.html": {
-      "sha256": "da5b5714614cad99fbad028935a8a0f6cd34d893c13127311f2ac1e5b0cbeadf",
+      "sha256": "8bd9cdf7df429cd514277e499d68573c5300d43382838c735f63eec0488069ba",
+      "lastmod": "2026-12-30"
+    },
+    "theme-parks/cedar-point-with-small-kids.html": {
+      "sha256": "bcd1be9c617b19ea777660a4fff6037a07a26738a34c36fa92fc7e3a3767417d",
       "lastmod": "2026-12-30"
     },
     "where-to-stay/cancun-family-resorts.html": {

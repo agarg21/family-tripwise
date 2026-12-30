@@ -305,6 +305,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-15"
   },
+  "cedar-point-midway-carousel": {
+    "file": "Midway_Carousel_at_Cedar_Point.jpg",
+    "path": "images/cedar-point-midway-carousel.webp",
+    "width": 1024,
+    "height": 769,
+    "bytes": 91122,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Midway_Carousel_at_Cedar_Point.jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/7/73/Midway_Carousel_at_Cedar_Point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "original_width": 1024,
+    "original_height": 769,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "matt44053 on Flickr",
+    "credit": "https://www.flickr.com/photos/matt44053/3244646877/",
+    "observed_on": "2026-12-30"
+  },
   "chestnut-mountain-mississippi-2016": {
     "file": "Chestnut_Mountain_.jpg",
     "path": "images/chestnut-mountain-mississippi-2016.webp",
