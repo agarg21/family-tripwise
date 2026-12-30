@@ -1,0 +1,254 @@
+// /theme-parks/<park>-with-small-kids.html (page lane, OWNER D88; plan docs/plan/scale-tracks-2026-12-29.md, template 2).
+// One JSON record per park in theme-parks/<park>.json holds every fact with its source, quote and read date; this file only lays it out.
+// The height picker is radio buttons and CSS (site/theme-parks/height-picker.css): it works without JavaScript and by keyboard.
+import { readFileSync } from "node:fs";
+import { siteHeader, siteFooter } from "./site-chrome.mjs";
+import { withLinkPreview } from "./link-previews.mjs";
+import { placeSitePageHero } from "./hero-photos.mjs";
+import { milesContributor } from "./contributors.mjs";
+import { easternDate } from "./sitemap.mjs";
+
+export const THEME_PARKS = ["disneyland", "dollywood"];
+export const themeParkPath = (slug) => `theme-parks/${slug}-with-small-kids.html`;
+export const themeParkUrls = () => THEME_PARKS.map((s) => `https://familytripwise.com/${themeParkPath(s)}`);
+export const themeParkRecord = (slug) => JSON.parse(readFileSync(new URL(`./theme-parks/${slug}.json`, import.meta.url), "utf8"));
+const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const e = (v) => String(v ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
+const md = (iso) => `${MONTHS[Number(iso.slice(5, 7)) - 1]} ${Number(iso.slice(8))}`;
+const usd = (n) => `$${n.toLocaleString("en-US", Number.isInteger(n) ? {} : { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+/** What a child of `band` inches can ride, what is still too tall for them, and the next height that opens a ride. */
+export function ridesAt(r, band) {
+  const can = r.rides.filter((x) => x.min <= band), not = r.rides.filter((x) => x.min > band);
+  const next = not.length ? Math.min(...not.map((x) => x.min)) : null;
+  const any = r.parks.reduce((n, p) => n + r.any_height[p].length, 0);
+  return { can, not, any, total: any + r.rides.length, count: any + can.length, next, opens: not.filter((x) => x.min === next) };
+}
+/** "Under 32", "38-39", "48+": the band runs to the next height rule. */
+export function bandLabel(r, i) {
+  const [a, b] = [r.bands[i], r.bands[i + 1]];
+  if (i === 0) return `Under ${b}`;
+  if (!b) return `${a}+`;
+  return b - a === 1 ? `${a}` : `${a}-${b - 1}`;
+}
+/** The condition a child of `band` inches still has on a ride they are tall enough for ("two-seat swings only"). */
+export const conditionAt = (x, band) => (x.short && (!x.until || band < x.until) ? x.short : "");
+/** True while a child of `band` inches needs someone 14 or older beside them (with14: the height, with14_age: the age, where the rule ends). */
+export const needsOlder = (x, band) => Boolean(x.with14_age) || band < (x.with14 ?? 0);
+const OLDER = "With someone 14 or older";
+const NO_RULE = "No companion rule listed";
+export const ticketTotal = (t, [adults, kids], price = t.adult) => Math.round((adults * price + kids * (t.child ?? 0)) * 100) / 100;
+
+export function themeParkPage(slug, today = easternDate()) {
+  const r = themeParkRecord(slug), path = themeParkPath(slug), url = `https://familytripwise.com/${path}`;
+  const fact = (id) => { const f = r.facts.find((x) => x.id === id); if (!f) throw new Error(`${slug}: no fact ${id}`); return f; };
+  const sources = (ids) => [...new Map(ids.map((id) => [fact(id).url, fact(id)])).values()].map((f) => `<a href="${e(f.url)}">${e(f.label)}</a>`).join(", ");
+  // The oldest read behind a line, so a partial re-read never makes the rest look fresher than it is.
+  const readOn = (ids) => ids.map((id) => fact(id).read).sort()[0];
+  const lastRead = readOn(r.facts.map((f) => f.id));
+  const live = (x) => (!x.from || today >= x.from) && (!x.until || today <= x.until);
+  const anyRide = (x) => (typeof x === "string" ? { name: x } : x);
+  // One ride per line, a column per park; a single park's columns are "no companion needed" and "with someone 14 or older".
+  const lists = (byPark, band) => {
+    const byRule = (xs) => [[NO_RULE, xs.filter((x) => !needsOlder(x, band) && !(band < x.driver))], [OLDER, xs.filter((x) => needsOlder(x, band))],
+      ...[...new Set(xs.map((x) => (band < x.driver ? x.driver : 0)))].filter(Boolean).map((h) => [`With a driver ${h} in or taller`, xs.filter((x) => x.driver === h)])];
+    const cols = (r.parks.length > 1 ? r.parks.map((p) => [p, byPark(p)]) : byRule(byPark(r.parks[0]))).filter(([, xs]) => xs.length);
+    const small = (x) => [conditionAt(x, band), x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
+    return `              <div class="height-lists">
+${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p><ul>${xs.map((x) => `<li>${e(x.name)}${small(x)}</li>`).join("")}</ul></div>`).join("\n")}
+              </div>`;
+  };
+  const radios = r.bands.map((b, i) => `            <input type="radio" name="height" id="h${b}"${b === r.default_band ? " checked" : ""}><label for="h${b}">${e(bandLabel(r, i))}</label>`).join("\n");
+  const panels = r.bands.map((b, i) => {
+    const x = ridesAt(r, b), label = bandLabel(r, i), small = b < r.show_any_below;
+    const picks = (p) => r.any_picks[p].map((name) => ({ name }));
+    return `            <div class="height-panel" id="rides-h${b}">
+              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.any} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}</small></p>
+              <div class="height-cols">
+              <div>
+${r.parks.length === 1 && small ? `              <p class="height-head">Rides they can do</p>
+${lists((p) => [...x.can].concat(r.any_height[p].map(anyRide)), b)}
+` : `${x.can.length ? `              <p class="height-head">Tall enough for</p>
+${lists((p) => x.can.filter((y) => y.park === p), b)}
+` : ""}${small ? `              <p class="height-head">Some of the rides with no minimum height</p>
+${lists(picks, b)}
+` : ""}              <p class="height-all">${r.any_sample && !small ? `Plus ${r.any_sample.map(e).join(", ")} and ${x.any - r.any_sample.length} more. ` : ""}<a href="#any-title">See all ${x.any} rides with no minimum height</a>${r.parks.length === 1 ? " (some need someone 14 or older)" : ""}</p>
+`}              </div>
+${x.next ? `              <div class="height-next">
+              <p class="height-head">Not yet: ${x.opens.length} more ride${x.opens.length === 1 ? " opens" : "s open"} up at ${x.next} inches</p>
+${lists((p) => x.opens.filter((y) => y.park === p), x.next)}
+              </div>
+` : ""}              </div>
+            </div>`;
+  }).join("\n");
+  // The full lists name the rule itself: by park, or at a single park by where the "someone 14 or older" rule ends.
+  const ruleGroups = (xs) => r.parks.length > 1 ? r.parks.map((p) => [p, xs.filter((x) => x.park === p)])
+    : [["", xs.filter((x) => !x.with14 && !x.with14_age)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
+      ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
+  const heights = [...new Set(r.rides.map((x) => x.min))];
+  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note ? ` <small>(${e(x.note)})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
+  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}</li>`).join("")}</ul>`;
+  // Two parks: a card each. One park: a short table, because its rule differs by ride.
+  const anyBlock = r.parks.length > 1 ? `        <div class="holiday-cards height-any-cards">
+${r.parks.map((p) => `          <article class="holiday-card${r.any_height[p].length > 12 ? " height-any-long" : ""}">
+            <h3>${e(p)}: ${r.any_height[p].length} rides</h3>
+            ${anyList(r.any_height[p].map(anyRide))}
+          </article>`).join("\n")}
+        </div>` : `        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <caption>No minimum height, but small kids need someone with them.</caption>
+            <thead><tr><th scope="col">Ride</th><th scope="col" class="height-left">Needs someone 14 or older</th></tr></thead>
+            <tbody>
+${r.any_height[r.parks[0]].map((x) => `              <tr><th scope="row">${e(x.name)}</th><td>${x.with14_age ? `under age ${x.with14_age}` : `under ${x.with14} in`}</td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>`;
+  const t = r.tickets;
+  const parts = ([adults, kids, free], price = t.adult) => [`${adults} at ${usd(price)}`, kids && `${kids} at ${usd(t.child)}`, free && `${free} free`].filter(Boolean).join(", ");
+  const ticketRows = t.rows.map(([who, n, price]) => `              <tr><th scope="row">${e(who)}<small>${parts(n, price)}</small></th><td class="holiday-cost">${usd(ticketTotal(t, n, price))}</td></tr>`).join("\n");
+  const ageRows = (t.ages ?? []).map(([who, what]) => `              <tr><th scope="row">${e(who)}</th><td>${e(what)}</td></tr>`).join("\n");
+  const strollerRows = r.stroller.rows.map(([a, b]) => `              <tr><th scope="row">${e(a)}</th><td>${e(b)}</td></tr>`).join("\n");
+  const notes = (r.dated_notes ?? []).filter(live);
+  const bullets = r.bullets.map((b) => (typeof b === "string" ? { text: b } : b)).filter(live);
+  const body = `    <main id="main" class="holiday-page brand-hero-beside">
+      <section class="page-hero">
+        <div class="container">
+          <div class="brand-hero-grid">
+          <div>
+          <p class="eyebrow">${e(r.place)} · Theme park</p>
+          <h1>${e(r.h1)}</h1>
+          <p>${e(r.lead)}</p>
+          <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(md(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
+          </div>
+          <!--park-hero-photo-->
+          </div>
+        </div>
+      </section>
+      <section id="holiday-answer" class="container answer-box height-box" aria-label="What your child can ride">
+        <fieldset class="height-picker">
+          <legend>How tall is your child, in inches?</legend>
+${radios}
+          <p class="height-hint">Between sizes? Round down. Two kids? Check both.</p>
+          <div class="height-panels">
+${panels}
+          </div>
+        </fieldset>
+        <div class="height-side">
+          <ul>
+${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
+            <li><strong>Closed rides:</strong> our counts include rides that may be shut for repairs. ${r.closures_line} All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="container page-section" aria-labelledby="heights-title">
+        <h2 id="heights-title">Every ride with a height rule</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <caption>${e(r.heights_caption)}</caption>
+            <thead><tr><th scope="col">Height</th><th scope="col" class="height-left">Rides</th></tr></thead>
+            <tbody>
+${heightRows}
+            </tbody>
+          </table>
+        </div>
+        <p class="holiday-note">${e(r.also)} Source: ${sources(r.heights_facts)} (read ${e(md(readOn(r.heights_facts)))}).</p>
+${notes.filter((x) => x.section === "heights").map((x) => `        <p>${x.text}</p>`).join("\n")}
+      </section>
+      <section class="container page-section" aria-labelledby="any-title">
+        <h2 id="any-title">${e(r.any_title)}</h2>
+${anyBlock}
+        <p class="holiday-note">${r.any_note ? `${e(r.any_note)} ` : ""}Sources: ${sources(r.any_facts)} (read ${e(md(readOn(r.any_facts)))}).</p>
+${notes.filter((x) => x.section !== "heights").map((x) => `        <p>${x.text}</p>`).join("\n")}
+      </section>
+      <section class="container page-section" aria-labelledby="stroller-title">
+        <h2 id="stroller-title">${e(r.stroller.title)}</h2>${r.stroller.verdict ? `
+        <p>${e(r.stroller.verdict)}</p>` : ""}
+        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <caption>${e(r.stroller.caption)}</caption>
+            <thead><tr><th scope="col">Option</th><th scope="col" class="height-left">${r.stroller.verdict ? "Cost or rule" : "Fee"}</th></tr></thead>
+            <tbody>
+${strollerRows}
+            </tbody>
+          </table>
+        </div>
+        <ul class="holiday-picks">
+${r.stroller.notes.map((n) => `          <li>${e(n)}</li>`).join("\n")}
+        </ul>
+        <p class="holiday-note">Sources: ${sources(r.stroller.facts)} (read ${e(md(readOn(r.stroller.facts)))}).</p>
+      </section>
+      <section class="container page-section" aria-labelledby="ticket-title">
+        <h2 id="ticket-title">When does a child need a ticket?</h2>
+        <p>${e(t.intro)}</p>
+${ageRows ? `        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <caption>${e(t.ages_caption)}</caption>
+            <thead><tr><th scope="col">Child</th><th scope="col" class="height-left">Ticket</th></tr></thead>
+            <tbody>
+${ageRows}
+            </tbody>
+          </table>
+        </div>
+` : ""}        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <caption>${e(t.caption)}</caption>
+            <thead><tr><th scope="col">Family</th><th scope="col">${e(t.total_head)}</th></tr></thead>
+            <tbody>
+${ticketRows}
+            </tbody>
+          </table>
+        </div>
+        <p class="holiday-note">${e(t.note)} Sources: ${sources(t.facts)} (read ${e(md(readOn(t.facts)))}).</p>
+      </section>
+      <section class="container page-section" aria-labelledby="tips-title">
+        <h2 id="tips-title">${e(r.tips_title)}</h2>
+        <div class="holiday-cards height-tips">
+${r.tips.map(([h, text]) => `          <article class="holiday-card">
+            <h3>${e(h)}</h3>
+            <p>${e(text)}</p>
+          </article>`).join("\n")}
+        </div>
+        <p class="holiday-note">Sources: ${sources(r.tips_facts)} (read ${e(md(readOn(r.tips_facts)))}).</p>
+      </section>
+      <section class="container page-section" aria-labelledby="more-title">
+        <h2 id="more-title">${e(r.links_title)}</h2>
+        <p>${r.links.map(([href, text]) => `<a href="${e(href)}">${e(text)}</a>`).join(" · ")}</p>
+      </section>
+      <section class="container trust-panel" id="how-we-check" aria-label="How we check">
+        <p><strong>How we check:</strong> heights, prices and ages come from ${e(r.resort)}'s own pages (last read ${e(md(lastRead))}, ${lastRead.slice(0, 4)}). We have not visited for this page. ${e(r.resort)} can change a rule at any time, so check its page before you go.</p>
+        <p>Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
+      </section>
+    </main>`;
+  const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${e(r.title)}</title>
+    <meta name="description" content="${e(r.description)}">
+    <link rel="canonical" href="${url}">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="./height-picker.css">
+  </head>
+  <body>
+    ${siteHeader("../", path)}
+${body}
+    ${siteFooter("../", path)}
+  </body>
+</html>
+`;
+  const img = imageLock[r.hero.slug];
+  const publicDomain = /^(CC0|Public domain)/i.test(img.license);
+  const photo = (loading) => `<img src="../${e(img.path)}"${r.hero.position ? ` style="object-position:${e(r.hero.position)}"` : ""} alt="${e(r.hero.alt)}" width="${img.width}" height="${img.height}" loading="${loading}"${loading === "eager" ? ' fetchpriority="high"' : ""} decoding="async">
+          <figcaption>${e(r.hero.caption)} Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license) : `<a href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
+  // As on the free museum day pages: beside the h1 from 1024px, a banner under the answer box below that.
+  return withLinkPreview(placeSitePageHero(html, path, photo("lazy")), path).replace("<!--park-hero-photo-->", () => `<figure class="licensed-photo brand-hero-photo">
+          ${photo("eager")}
+          </figure>`);
+}
+
+export function writeThemeParkPages(writeSite, today = easternDate()) {
+  for (const slug of THEME_PARKS) writeSite(themeParkPath(slug), themeParkPage(slug, today));
+}

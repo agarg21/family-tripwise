@@ -1,0 +1,54 @@
+/* Height picker on /theme-parks/ pages (page lane, D88). Radio buttons and CSS only; colors and sizes from the tokens in styles.css. */
+.height-box .height-picker { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-2); border: 0; margin: 0; padding: 0; min-width: 0; position: relative; }
+.height-picker legend { font-family: var(--font-head); font-size: var(--t-lg); font-weight: 800; color: var(--c-teal-900); padding: 0; margin-bottom: var(--s-2); }
+.height-picker input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.height-box .height-picker label { display: flex; width: auto; align-items: center; justify-content: center; min-height: 44px; margin: 0; padding: 0; border: 1px solid var(--c-teal-700); border-radius: var(--r-pill); background: var(--c-surface); color: var(--c-teal-700); font-size: var(--t-sm); font-weight: 700; line-height: 1.1; text-align: center; cursor: pointer; }
+.height-picker input:checked + label { background: var(--c-teal-700); color: var(--c-surface); }
+.height-picker input:focus-visible + label { outline: 3px solid var(--c-teal-900); outline-offset: 2px; }
+.height-box .height-hint { text-wrap: balance; grid-column: 1 / -1; margin: 0; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.height-panels { grid-column: 1 / -1; margin-top: var(--s-2); }
+.height-panel { display: none; }
+.height-picker:has(#h31:checked) #rides-h31, .height-picker:has(#h32:checked) #rides-h32, .height-picker:has(#h35:checked) #rides-h35, .height-picker:has(#h36:checked) #rides-h36,
+.height-picker:has(#h38:checked) #rides-h38, .height-picker:has(#h39:checked) #rides-h39, .height-picker:has(#h40:checked) #rides-h40, .height-picker:has(#h42:checked) #rides-h42,
+.height-picker:has(#h46:checked) #rides-h46, .height-picker:has(#h48:checked) #rides-h48, .height-picker:has(#h50:checked) #rides-h50, .height-picker:has(#h55:checked) #rides-h55 { display: block; }
+.height-panel .holiday-answer-figure { margin-bottom: var(--s-2); }
+.height-box .height-head { margin: var(--s-3) 0 var(--s-1); font-weight: 800; color: var(--c-teal-900); }
+.height-box .height-park { margin: 0; font-size: var(--t-sm); font-weight: 700; color: var(--c-ink-muted); }
+.height-lists { display: grid; gap: var(--s-3) var(--s-5); }
+.holiday-page .height-lists ul { list-style: none; margin: 0; padding: 0; max-width: none; }
+.height-lists li { padding: var(--s-1) 0; max-width: none; }
+.height-lists li small, .height-any li small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.height-box .height-all { max-width: none; margin: var(--s-3) 0 0; font-size: var(--t-sm); }
+.height-next { margin-top: var(--s-4); padding: var(--s-3); border-radius: var(--r-sm); background: var(--c-paper); border: 1px solid var(--c-line); }
+.height-box .height-next .height-head { text-wrap: balance; margin-top: 0; color: var(--c-ink-muted); }
+.height-next li { font-size: var(--t-sm); color: var(--c-ink-muted); padding: 2px 0; }
+.height-side { margin-top: var(--s-4); border-top: 1px solid var(--c-line); padding-top: var(--s-3); }
+.holiday-page .height-side ul { max-width: none; }
+.height-side li + li { margin-top: var(--s-2); }
+.height-any { margin: 0; padding-left: var(--s-4); }
+.height-any li { padding: 2px 0; }
+.holiday-page .holiday-table-wrap + .holiday-table-wrap { margin-top: var(--s-5); }
+.holiday-table thead th.height-left { text-align: left; }
+.holiday-table td small { color: var(--c-ink-muted); font-size: var(--t-sm); }
+@media (min-width: 640px) {
+  .height-lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .height-lists > div:only-child { grid-column: 1 / -1; }
+  .height-lists > div:only-child ul { columns: 2; column-gap: var(--s-5); }
+  .height-lists li, .height-any li { break-inside: avoid; }
+}
+@media (min-width: 760px) { .height-tips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) {
+  #holiday-answer.height-box { display: block; }
+  .height-box .height-picker { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .height-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-6); align-items: start; }
+  .holiday-page .height-side ul { columns: 2; column-gap: var(--s-7); }
+  .height-cols > div:only-child { grid-column: 1 / -1; }
+  .height-any-long { grid-column: span 2; }
+  .height-any-long ul { columns: 2; column-gap: var(--s-6); }
+  .height-side li { break-inside: avoid; }
+}
+/* Browsers without :has() can't switch panels, so they show every height, one after another. */
+@supports not selector(:has(*)) {
+  .height-picker label, .height-picker input, .height-hint { display: none !important; }
+  .height-panel { display: block; padding-bottom: var(--s-4); border-bottom: 1px solid var(--c-line); }
+}

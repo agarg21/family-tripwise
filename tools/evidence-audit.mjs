@@ -133,12 +133,12 @@ export async function inventory(config, { root = ROOT, today = easternDate() } =
     if (!path.startsWith(resolve(root, "site") + sep)) throw new Error("Unsafe sitemap path");
     const html = await readFile(path, "utf8");
     // /news/ stories (D88) are dated records with their own quotes and read dates (tools/news-pages.test.mjs).
-    // Page lane (D88): /free-museum-days/ facts each carry a source, quote and read date, checked by tools/free-museum-days.test.mjs.
+    // Page lane (D88): /free-museum-days/ facts each carry a source, quote and read date, checked by tools/free-museum-days.test.mjs; /theme-parks/ the same, by tools/theme-parks.test.mjs.
     // /this-week/ items, /holidays/ parks and /deals/ checks carry their own observed_on/expires_on and drop daily (tools/this-week.mjs);
     // their official links are not part of this weekly source audit, so expiry cannot change its inventory.
     // The city holiday-hours boxes also drop after Jan 3 (tools/page-generation/holiday-hours-box.mjs), so they are left out the same way.
     const audited = html.replace(/<!-- winter-hours:start -->[\s\S]*?<!-- winter-hours:end -->/, "");
-    const links = parsed.pathname === "/this-week/" || parsed.pathname.startsWith("/deals/") || parsed.pathname.startsWith("/holidays/") || parsed.pathname.startsWith("/free-museum-days/") || parsed.pathname.startsWith("/news/") ? [] : [...audited.matchAll(/\bhref=["'](https:\/\/[^"']+)["']/g)].map((m) => m[1].replace(/&amp;/g, "&"));
+    const links = parsed.pathname === "/this-week/" || parsed.pathname.startsWith("/deals/") || parsed.pathname.startsWith("/holidays/") || parsed.pathname.startsWith("/free-museum-days/") || parsed.pathname.startsWith("/theme-parks/") || parsed.pathname.startsWith("/news/") ? [] : [...audited.matchAll(/\bhref=["'](https:\/\/[^"']+)["']/g)].map((m) => m[1].replace(/&amp;/g, "&"));
     const approved = new Set();
     const excluded = new Set();
     for (const link of links) {

@@ -1,0 +1,479 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "disneyland",
+ "park": "Disneyland",
+ "resort": "Disney",
+ "place": "Anaheim, California",
+ "read": "2026-12-29",
+ "adds": "Pick a height and see both what the child can ride and what is still out of reach at both parks, next to the stroller rental price, the stroller size limit and the dollar cost of a child turning 3; the ranking height pages (deeparrival.com, mickeyvisit.com, Undercover Tourist) have no stroller price or ticket age beside the heights.",
+ "title": "Disneyland Height Requirements for Small Kids + Strollers",
+ "h1": "Disneyland with small kids: what they can ride at each height",
+ "description": "Pick your child's height to see what they can ride at Disneyland and California Adventure. Plus stroller rental prices and when kids need a ticket.",
+ "lead": "Pick your child's height to see the rides they can do at both parks. Below: stroller prices, and the birthday that means a ticket.",
+ "hero": {
+  "slug": "disneyland-sleeping-beauty-castle-2019",
+  "position": "50% 45%",
+  "alt": "Sleeping Beauty Castle at Disneyland Park in Anaheim, California, in 2019.",
+  "caption": "Sleeping Beauty Castle at Disneyland Park, in 2019."
+ },
+ "parks": [
+  "Disneyland Park",
+  "California Adventure"
+ ],
+ "bands": [
+  31,
+  32,
+  35,
+  38,
+  40,
+  42,
+  46,
+  48
+ ],
+ "default_band": 38,
+ "rides": [
+  {
+   "name": "Autopia",
+   "park": "Disneyland Park",
+   "min": 32,
+   "note": "A rider 54 in or taller must come along; 54 in to drive alone.",
+   "short": "under 54 in: with a rider 54 in or taller"
+  },
+  {
+   "name": "Luigi's Rollickin' Roadsters",
+   "park": "California Adventure",
+   "min": 32
+  },
+  {
+   "name": "Mater's Junkyard Jamboree",
+   "park": "California Adventure",
+   "min": 32
+  },
+  {
+   "name": "Chip 'n' Dale's GADGETcoaster",
+   "park": "Disneyland Park",
+   "min": 35
+  },
+  {
+   "name": "Millennium Falcon: Smugglers Run",
+   "park": "Disneyland Park",
+   "min": 38
+  },
+  {
+   "name": "Big Thunder Mountain Railroad",
+   "park": "Disneyland Park",
+   "min": 40
+  },
+  {
+   "name": "Space Mountain",
+   "park": "Disneyland Park",
+   "min": 40
+  },
+  {
+   "name": "Star Tours",
+   "park": "Disneyland Park",
+   "min": 40
+  },
+  {
+   "name": "Star Wars: Rise of the Resistance",
+   "park": "Disneyland Park",
+   "min": 40
+  },
+  {
+   "name": "Tiana's Bayou Adventure",
+   "park": "Disneyland Park",
+   "min": 40
+  },
+  {
+   "name": "Guardians of the Galaxy - Mission: BREAKOUT!",
+   "park": "California Adventure",
+   "min": 40
+  },
+  {
+   "name": "Jumpin' Jellyfish",
+   "park": "California Adventure",
+   "min": 40
+  },
+  {
+   "name": "Radiator Springs Racers",
+   "park": "California Adventure",
+   "min": 40
+  },
+  {
+   "name": "Silly Symphony Swings",
+   "park": "California Adventure",
+   "min": 40,
+   "note": "Two-seat swings only; a single swing needs 48 in.",
+   "short": "two-seat swings only",
+   "until": 48
+  },
+  {
+   "name": "Soarin' Across America",
+   "park": "California Adventure",
+   "min": 40
+  },
+  {
+   "name": "Matterhorn Bobsleds",
+   "park": "Disneyland Park",
+   "min": 42
+  },
+  {
+   "name": "Goofy's Sky School",
+   "park": "California Adventure",
+   "min": 42
+  },
+  {
+   "name": "Grizzly River Run",
+   "park": "California Adventure",
+   "min": 42
+  },
+  {
+   "name": "Indiana Jones Adventure",
+   "park": "Disneyland Park",
+   "min": 46
+  },
+  {
+   "name": "Incredicoaster",
+   "park": "California Adventure",
+   "min": 48
+  }
+ ],
+ "any_height": {
+  "Disneyland Park": [
+   "Alice in Wonderland",
+   "Astro Orbitor",
+   "Buzz Lightyear Astro Blasters",
+   "Casey Jr. Circus Train",
+   "Davy Crockett's Explorer Canoes",
+   "Disneyland Monorail",
+   "Disneyland Railroad",
+   "Dumbo the Flying Elephant",
+   "Finding Nemo Submarine Voyage",
+   "Haunted Mansion",
+   "it's a small world",
+   "Jungle Cruise",
+   "King Arthur Carrousel",
+   "Mad Tea Party",
+   "Main Street Vehicles",
+   "The Many Adventures of Winnie the Pooh",
+   "Mark Twain Riverboat",
+   "Mickey & Minnie's Runaway Railway",
+   "Mr. Toad's Wild Ride",
+   "Peter Pan's Flight",
+   "Pinocchio's Daring Journey",
+   "Pirates of the Caribbean",
+   "Roger Rabbit's Car Toon Spin",
+   "Sailing Ship Columbia",
+   "Snow White's Enchanted Wish",
+   "Storybook Land Canal Boats"
+  ],
+  "California Adventure": [
+   "Golden Zephyr",
+   "Inside Out Emotional Whirlwind",
+   "Jessie's Critter Carousel",
+   "The Little Mermaid - Ariel's Undersea Adventure",
+   "Monsters, Inc. Mike & Sulley to the Rescue!",
+   "Pixar Pal-A-Round",
+   "Toy Story Midway Mania!",
+   "WEB SLINGERS: A Spider-Man Adventure"
+  ]
+ },
+ "also": "The Redwood Creek Challenge Trail at California Adventure is a play area; only its rock wall and zip line have a height rule, 42 in.",
+ "bullets": [
+  "<strong>Stroller:</strong> $18 a day to rent a single, $36 a double, good in both parks. Your own can be up to 31 by 52 inches; wagons aren't allowed.",
+  "<strong>Ticket from age 3:</strong> 2-day tickets (one park a day) for 2 adults and kids 3 and 5 come to $1,300. With kids 2 and 5 it's $985, because age 2 and under is free. Everyone 3 and up also needs a park reservation.",
+  "<strong>Too short for one ride?</strong> Most rides offer Rider Switch: one adult waits with your child outside the line, then rides when the others are back."
+ ],
+ "stroller": {
+  "single": 18,
+  "double": 36,
+  "facts": [
+   "stroller",
+   "stroller-size"
+  ],
+  "rows": [
+   [
+    "Rent a single stroller",
+    "$18 a day"
+   ],
+   [
+    "Rent a double stroller",
+    "$36 a day"
+   ],
+   [
+    "Bring your own",
+    "No rental fee; up to 31 in wide and 52 in long"
+   ],
+   [
+    "Stroller wagon",
+    "Not allowed"
+   ]
+  ],
+  "notes": [
+   "Rent outside the gates, just east of the Disneyland Park main entrance. One rental works in both parks.",
+   "A rented stroller can't go on the parking trams or buses, so plan for tired legs at the end.",
+   "Staying at a Disneyland Resort hotel? Disney points guests to ScooterBug, which delivers rentals."
+  ],
+  "caption": "Posted rental price, and Disney's rules for your own stroller.",
+  "title": "Strollers: rent or bring?",
+  "verdict": "Bring yours if it fits the size limit: you skip the rental fee. Rent if you are traveling without one."
+ },
+ "tickets": {
+  "adult": 335,
+  "child": 315,
+  "facts": [
+   "tickets",
+   "under-3",
+   "reservation"
+  ],
+  "rows": [
+   [
+    "2 adults, kids 2 and 5",
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   [
+    "2 adults, kids 3 and 5",
+    [
+     2,
+     2,
+     0
+    ]
+   ]
+  ],
+  "note": "Disney's 2-day price is the same on any date: $335 at age 10 and up, $315 at ages 3-9. One-day prices change by date, so check the ticket calendar. Everyone 3 and up also needs a park reservation for each day.",
+  "intro": "From their third birthday. For this 2-day ticket, that birthday adds $315:",
+  "caption": "2-day tickets, one park a day. Our sum of Disney's posted prices.",
+  "total_head": "Tickets"
+ },
+ "tips": [
+  [
+   "Rider Switch",
+   "One adult waits with the child outside the line while the others ride. Then that adult takes a turn and can bring one more person. Tell a cast member at the ride entrance before you queue. Disney says most attractions offer it."
+  ],
+  [
+   "Baby Care Centers",
+   "Free, one in each park, with a nursing room, changing room, toddler-size toilets, high chairs and a microwave. At Disneyland Park it's at the end of Main Street, U.S.A., next to First Aid. At California Adventure it's by the Ghirardelli shop."
+  ]
+ ],
+ "tips_facts": [
+  "rider-switch",
+  "baby-care"
+ ],
+ "dated_notes": [
+  {
+   "until": "2027-01-20",
+   "fact": "mansion",
+   "text": "<strong>Haunted Mansion:</strong> on Dec 29 Disney listed hours for <a href=\"https://disneyland.disney.go.com/attractions/disneyland/haunted-mansion-holiday/\">its holiday version</a>. The classic ride <a href=\"https://disneyland.disney.go.com/attractions/disneyland/haunted-mansion/\">returns early in 2027</a>, with no date given."
+  }
+ ],
+ "links": [
+  [
+   "dollywood-with-small-kids.html",
+   "Dollywood with small kids: rides by height"
+  ],
+  [
+   "../deals/disneyland-southern-california-resident-tickets.html",
+   "Disneyland resident tickets: is the deal worth it?"
+  ],
+  [
+   "../things-to-do/san-diego-with-kids.html",
+   "Things to do in San Diego with kids"
+  ],
+  [
+   "../free-museum-days/los-angeles.html",
+   "Free museum days in Los Angeles"
+  ]
+ ],
+ "facts": [
+  {
+   "id": "heights",
+   "value": "Disneyland Park: Autopia 32 in with a rider 54 in or taller, 54 in alone; GADGETcoaster 35; Smugglers Run 38; Big Thunder, Space Mountain, Tiana's, Star Tours, Rise of the Resistance 40; Matterhorn 42; Indiana Jones 46. California Adventure: Mater's and Luigi's 32; Jumpin' Jellyfish, Guardians, Radiator Springs Racers, Soarin' Across America 40; Silly Symphony Swings 40 tandem, 48 single; Goofy's Sky School, Grizzly River Run 42; Redwood Creek rock wall and zip line 42; Incredicoaster 48",
+   "quote": "42 in (107 cm)",
+   "url": "https://disneyland.disney.go.com/faq/parks/height-requirements/",
+   "read": "2026-12-29",
+   "label": "Disney: height requirements"
+  },
+  {
+   "id": "any-dl",
+   "value": "Checked against the full attraction list: every ride this page labels Any Height is on it",
+   "quote": "38\" (97 cm) or Taller",
+   "url": "https://disneyland.disney.go.com/o/kid-friendly-rides-at-disneyland-park.html",
+   "read": "2026-12-29",
+   "label": "kid-friendly rides at Disneyland Park"
+  },
+  {
+   "id": "any-ca",
+   "value": "Rides labelled Any Height or All Ages, Any Height; Pixar Pal-A-Round's swinging and non-swinging gondolas counted once",
+   "quote": "All Ages, Any Height",
+   "url": "https://disneyland.disney.go.com/o/kid-friendly-rides-at-disney-california-adventure-park.html",
+   "read": "2026-12-29",
+   "label": "kid-friendly rides at California Adventure"
+  },
+  {
+   "id": "mansion",
+   "value": "Any Height; the classic version returns early in 2027",
+   "quote": "will return early in 2027",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/haunted-mansion/",
+   "read": "2026-12-29",
+   "label": "Haunted Mansion"
+  },
+  {
+   "id": "stroller",
+   "value": "single $18 a day; double $36 a day; rented outside the theme parks, just east of the Disneyland Park main entrance; use in both parks; ScooterBug delivers to Disneyland Resort hotel guests",
+   "quote": "$18.00 per day for one stroller",
+   "url": "https://disneyland.disney.go.com/guest-services/stroller-rental/",
+   "read": "2026-12-29",
+   "label": "Disney: stroller rental"
+  },
+  {
+   "id": "stroller-size",
+   "value": "up to 31 in wide by 52 in long; no wagons or stroller wagons; rented strollers not on parking lot trams or buses",
+   "quote": "and wagons are not permitted",
+   "url": "https://disneyland.disney.go.com/faq/parks/strollers/",
+   "read": "2026-12-29",
+   "label": "stroller rules"
+  },
+  {
+   "id": "tickets",
+   "value": "ages 2 and under no ticket; child ticket ages 3-9; adult ticket ages 10 and up; 2-day 1 park per day $335 adult, $315 child, same on any date; 1-day prices by tier",
+   "quote": "Ages 2 and under: No ticket required.",
+   "url": "https://disneyland.disney.go.com/faq/tickets/ticket-prices/",
+   "read": "2026-12-29",
+   "label": "Disney: ticket prices"
+  },
+  {
+   "id": "under-3",
+   "value": "under 3: no ticket or park reservation",
+   "quote": "Visiting the Disneyland Resort with Toddlers and Little Kids",
+   "url": "https://disneyland.disney.go.com/preschool/",
+   "read": "2026-12-29",
+   "label": "visiting with little kids"
+  },
+  {
+   "id": "rider-switch",
+   "value": "one party waits outside the queue; up to 2 people from the waiting party ride next; tell a cast member at the entrance; most attractions",
+   "quote": "is available at most attractions throughout the Disneyland Resort",
+   "url": "https://disneyland.disney.go.com/guest-services/rider-switch/",
+   "read": "2026-12-29",
+   "label": "Disney: Rider Switch"
+  },
+  {
+   "id": "baby-care",
+   "value": "free; both parks; nursing room, changing room, toddler-size toilets, highchairs, microwave; end of Main Street, U.S.A., next to First Aid; California Adventure next to Ghirardelli",
+   "quote": "next to First Aid",
+   "url": "https://disneyland.disney.go.com/guest-services/baby-center-lost-children/",
+   "read": "2026-12-29",
+   "label": "Baby Care Centers"
+  },
+  {
+   "id": "closures",
+   "value": "refurbishment schedule on the daily park hours calendar and in the app; can change without notice",
+   "quote": "subject to change without notice",
+   "url": "https://disneyland.disney.go.com/faq/parks/closures/",
+   "read": "2026-12-29",
+   "label": "closures"
+  },
+  {
+   "id": "reservation",
+   "label": "park reservations",
+   "value": "each guest age 3 and older needs a park reservation and a valid ticket for the same date and park, each day",
+   "quote": "required to have both a park reservation and valid ticket",
+   "url": "https://disneyland.disney.go.com/guest-services/park-reservations/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "list-dl",
+   "label": "Disney: all Disneyland Park attractions",
+   "value": "Rides labelled Any Height on the full attraction list (26): Alice in Wonderland, Astro Orbitor, Buzz Lightyear Astro Blasters, Casey Jr. Circus Train, Davy Crockett's Explorer Canoes, Disneyland Monorail, Disneyland Railroad, Dumbo the Flying Elephant, Finding Nemo Submarine Voyage, Haunted Mansion, it's a small world, Jungle Cruise, King Arthur Carrousel, Mad Tea Party, Main Street Vehicles, The Many Adventures of Winnie the Pooh, Mark Twain Riverboat, Mickey & Minnie's Runaway Railway, Mr. Toad's Wild Ride, Peter Pan's Flight, Pinocchio's Daring Journey, Pirates of the Caribbean, Roger Rabbit's Car Toon Spin, Sailing Ship Columbia, Snow White's Enchanted Wish, Storybook Land Canal Boats. Seasonal versions (Hyperspace Mountain, Haunted Mansion Holiday, it's a small world Holiday) count once with their ride.",
+   "quote": "Any Height",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "list-ca",
+   "label": "all California Adventure attractions",
+   "value": "Rides labelled Any Height on the full attraction list (8): Golden Zephyr, Inside Out Emotional Whirlwind, Jessie's Critter Carousel, The Little Mermaid - Ariel's Undersea Adventure, Monsters, Inc. Mike & Sulley to the Rescue!, Pixar Pal-A-Round, Toy Story Midway Mania!, WEB SLINGERS: A Spider-Man Adventure. Seasonal versions of Luigi's, Mater's, Guardians and Soarin' count once with their ride.",
+   "quote": "Any Height",
+   "url": "https://disneyland.disney.go.com/attractions/disney-california-adventure/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "runaway",
+   "label": "Mickey & Minnie's Runaway Railway",
+   "value": "Any Height",
+   "quote": "Any Height",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/mickey-minnies-runaway-railway/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "alice",
+   "label": "Alice in Wonderland",
+   "value": "Any Height",
+   "quote": "Any Height",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/alice-in-wonderland/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "toad",
+   "label": "Mr. Toad's Wild Ride",
+   "value": "Any Height",
+   "quote": "Any Height",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/mr-toads-wild-ride/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "monorail",
+   "label": "Disneyland Monorail",
+   "value": "Any Height",
+   "quote": "Any Height",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "mansion-holiday",
+   "label": "Haunted Mansion Holiday",
+   "value": "Any Height; operating hours listed for 2026-12-29",
+   "quote": "8:00 AM to 12:00 AM",
+   "url": "https://disneyland.disney.go.com/attractions/disneyland/haunted-mansion-holiday/",
+   "read": "2026-12-29"
+  }
+ ],
+ "show_any_below": 38,
+ "any_picks": {
+  "Disneyland Park": [
+   "Casey Jr. Circus Train",
+   "Dumbo the Flying Elephant",
+   "it's a small world",
+   "King Arthur Carrousel",
+   "Mickey & Minnie's Runaway Railway",
+   "Peter Pan's Flight"
+  ],
+  "California Adventure": [
+   "Jessie's Critter Carousel",
+   "The Little Mermaid - Ariel's Undersea Adventure",
+   "Monsters, Inc. Mike & Sulley to the Rescue!"
+  ]
+ },
+ "heights_caption": "Minimum height at both parks, in inches.",
+ "heights_facts": [
+  "heights"
+ ],
+ "any_facts": [
+  "list-dl",
+  "list-ca",
+  "mansion"
+ ],
+ "closures_line": "Disney lists repairs on its daily calendar and in its app: <a href=\"https://disneyland.disney.go.com/faq/parks/closures/\">how to check your dates</a>.",
+ "tips_title": "Rider Switch and baby care",
+ "any_sample": [
+  "Dumbo",
+  "Peter Pan's Flight",
+  "it's a small world"
+ ],
+ "any_title": "Rides with no minimum height",
+ "links_title": "Plan the rest of the trip"
+}
