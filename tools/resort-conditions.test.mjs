@@ -1182,6 +1182,10 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
   const spots = card({ new_24_at: { summit: 7, mid: 9 }, new_48: 16, base_at: { mid: 43 } });
   assert.match(spots, /own report: 7 in\. summit, 9 in\. mid-mountain past 24 h · 16 in\. past 48 h · snow depth 43 in\. mid-mountain/);
   assert.doesNotMatch(spots, /20 in\./);
+  // Deploy red 12-30: Tamarack's 24 h and 48 h spots matched, and two copies made the no-JS tile 32 words.
+  const twice = card({ new_24_at: { summit: 2, mid: 3 }, new_48_at: { summit: 2, mid: 3 } });
+  assert.match(twice, /own report: 2 in\. summit, 3 in\. mid-mountain past 24 and 48 h \(read/);
+  assert.doesNotMatch(twice, /past 48 h/);
   assert.match(card({ new_24_at: { summit: 0, mid: 0 }, base: [30] }), /About 20 in\.[\s\S]*own report: snow depth 30 in\./, "spots of 0 give way to NOAA");
   // S2 (D84, 12-29): the built page carries the same line while it is current at build time.
   assert.match(visible(resortPage("okemo", resortData(), "2026-12-19", f, at)).replace(/\s+/g, " "), /About 20 in\. fell in the last 24 hours/);

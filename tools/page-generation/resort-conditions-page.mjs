@@ -516,7 +516,10 @@ function siteSnow(r, today, observed = "") {
   const baseText = Array.isArray(live.base) ? `snow depth ${inch(live.base.join("–"))}` : live.base_at && typeof live.base_at === "object" ? `snow depth ${atSpots(live.base_at)}` : "";
   // One compact line, plainly past amounts with our read time (design + integrity reviews 11-30):
   // "0 in. past 24 h · 2 in. past 48 h · base 12–36 in. (read 1:41pm ET Nov 30)".
-  const parts = [amount("new_24") ? `${amount("new_24")} past 24 h` : "", amount("new_48") ? `${amount("new_48")} past 48 h` : "", baseText].filter(Boolean);
+  // The same amount in both windows says it once (Tamarack Dec 30: two per-spot copies made the no-JS tile 32 words).
+  const same = amount("new_24") && amount("new_24") === amount("new_48");
+  const parts = same ? [`${amount("new_24")} past 24 and 48 h`, baseText].filter(Boolean)
+    : [amount("new_24") ? `${amount("new_24")} past 24 h` : "", amount("new_48") ? `${amount("new_48")} past 48 h` : "", baseText].filter(Boolean);
   if (!parts.length) return "";
   // A day-old read says so, like the open tile (persona P3 12-29).
   // (The tile keeps ≤30 words: "yesterday" replaces the date.)
