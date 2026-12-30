@@ -5,8 +5,8 @@
  "short": "Delta",
  "adds": "One screen for lap baby, stroller, car seat, boarding zone and bassinet, with a worked cost for a flight abroad, the airline's own words and read dates. The results are Delta's own pages, split by question, and none pairs the 10% fare with the Zone 2 stroller boarding and the bassinet limits.",
  "title": "Delta Infant and Stroller Policy: Lap Baby Cost and Rules",
- "h1": "Flying Delta with a baby: free in the US, about 10% abroad",
- "description": "Delta's lap baby, stroller and car seat rules in one place: free in the US, about 10% of an adult fare abroad, when you board, and who gets a bassinet.",
+ "h1": "Flying Delta with a baby: free in the US, about 10% of the fare abroad",
+ "description": "Delta's lap baby, stroller and car seat rules in one place: free in the US, about 10% of an adult fare abroad, when you board, and the bassinet limits.",
  "lead": "A baby under 2 flies free on your lap inside the US, but you still have to add them to your ticket. Checking the stroller and car seat is free.",
  "hero": {
   "slug": "delta-air-lines-a321neo-boston-2025",
@@ -33,7 +33,7 @@
   [
    "Car seat",
    "Free to check",
-   "To use it on board, buy a seat or find an open one beside you."
+   "To use it on board, buy a seat or use an open one in your row."
   ],
   [
    "Boarding",
@@ -51,8 +51,8 @@
    "Delta wants a doctor's letter that says the baby can fly."
   ],
   [
-   "Long flight?",
-   "Some big planes have a free bassinet. There are only two per plane, and Delta doesn't guarantee one."
+   "Bassinet:",
+   "free on some widebody planes. There are only two per plane, and Delta doesn't guarantee one."
   ]
  ],
  "costs_caption": "One baby under 2, traveling with a ticketed adult.",
@@ -79,12 +79,12 @@
   ],
   [
    "Bassinet (SkyCot)",
-   "Some long-haul planes only. Request it.",
+   "Some widebody planes only. Request it.",
    "$0"
   ],
   [
    "Their own seat",
-   "Needed from age 2.",
+   "Lap babies must be under 2. A car seat on board needs a bought or open seat.",
    "Price of a ticket"
   ]
  ],
@@ -104,7 +104,7 @@
    "title": "Baby on your lap",
    "answer": "Free in the US, under age 2",
    "points": [
-    "Traveling with two babies under 2? The second one needs a seat.",
+    "One adult with two babies under 2? The second needs a seat. Two adults can each hold one.",
     "Under 7 days old, bring a doctor's approval letter.",
     "Abroad, expect about 10% of the adult fare plus taxes, and the baby needs a passport."
    ],
@@ -135,7 +135,7 @@
    "points": [
     "On board it must be FAA-approved and in a seat you bought or an open one in your row. Otherwise it's checked at the gate.",
     "A window seat is preferred. It can't go in a seat with an airbag seat belt or a Delta One flatbed.",
-    "Boosters can't be used during taxi, takeoff or landing.",
+    "Boosters: one Delta page says not allowed. Another says you can bring one but not use it for taxi, takeoff or landing. Ask.",
     "The FAA says an approved car seat is the safest place for a child under 2."
    ],
    "facts": [
@@ -149,7 +149,7 @@
    "title": "Boarding",
    "answer": "Zone 2 with a stroller or car seat",
    "points": [
-    "That's after first class and before most of the plane.",
+    "That's Zone 2 of 8, after Delta One and first class.",
     "The page ties early boarding to the gear, not to the baby's age."
    ],
    "words": "boarding",
@@ -160,9 +160,10 @@
   {
    "id": "bags",
    "title": "Diaper bag, pump and bassinet",
-   "answer": "Pump and cooler: free extra",
+   "answer": "Diaper bag: ask first",
    "points": [
-    "A diaper bag is on Delta's list of personal items. Delta says exceptions apply with a baby in arms, but not what they are on that page.",
+    "Delta counts a diaper bag as your personal item. It mentions exceptions for a baby in arms but doesn't say what they are.",
+    "A breast pump and its cooler are a free extra.",
     "The bassinet holds a baby under 25 pounds and up to 26 inches long. Ask for it ahead."
    ],
    "words": "bag",
@@ -176,7 +177,8 @@
  "ask": [
   "Can I bring a diaper bag on top of my own two bags?",
   "Is there a size or weight limit for my stroller?",
-  "Can I board early with a baby but no stroller?",
+  "Do I need proof of my baby's age? A copy of the birth certificate is easy to pack.",
+  "Will we all be seated together?",
   "What happens if my baby turns 2 before the flight home?"
  ],
  "steps": [
@@ -198,9 +200,11 @@
   ]
  ],
  "compare": {
-  "youngest": "Any age; doctor's letter under 7 days",
-  "bag": "Page isn't clear; ask",
-  "board": "Early in Zone 2, with a stroller or car seat"
+  "board": "Zone 2, with a stroller or car seat",
+  "abroad": "About 10% of the fare + taxes",
+  "gate": "Yes, to be checked there",
+  "youngest": "No minimum found; doctor's letter under 7 days",
+  "bag": "Ask first"
  },
  "facts": [
   {

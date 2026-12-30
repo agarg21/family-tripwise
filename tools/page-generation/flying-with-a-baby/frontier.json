@@ -5,9 +5,9 @@
  "short": "Frontier",
  "adds": "One screen for lap baby, stroller, car seat, boarding and baby bag, with the cost, the airline's own words and read dates, and what its pages leave out. Frontier's FAQ splits this over 8 pages, and the other results are copycat infant-help sites.",
  "title": "Frontier Airlines Infant and Stroller Policy, on One Page",
- "h1": "Flying Frontier with a baby: what's free, and what to know first",
+ "h1": "Flying Frontier with a baby: even a lap baby needs a boarding pass",
  "description": "Frontier's rules for a lap baby, stroller, car seat and diaper bag in one place: what's free, when families board, and what its pages don't say.",
- "lead": "A baby under 2 flies free on your lap inside the US. So do the stroller, the car seat and one extra bag for baby things.",
+ "lead": "A baby under 2 flies free on your lap inside the US. Checking a stroller and car seat is free too, and you get one extra bag for baby things.",
  "hero": {
   "slug": "frontier-airlines-a320neo-bwi",
   "position": "50% 45%",
@@ -20,93 +20,316 @@
   "small": "From 7 days old until they turn 2. One baby per adult."
  },
  "glance": [
-  ["Stroller", "Free to check", "It can go as far as the gate, and is checked there."],
-  ["Car seat", "Free to check", "To use it on board, buy the baby a seat."],
-  ["Boarding", "In the first group", "Families with a child under 2 preboard."],
-  ["Baby bag", "1 extra, free", "On top of your own personal item."]
+  [
+   "Stroller",
+   "Free to check",
+   "It can go as far as the gate, and is checked there."
+  ],
+  [
+   "Car seat",
+   "Free to check",
+   "To use it on board, buy the baby a seat."
+  ],
+  [
+   "Boarding",
+   "Before Group 1",
+   "Families with a child under 2 preboard."
+  ],
+  [
+   "Baby bag",
+   "1 extra, free",
+   "On top of your own personal item."
+  ]
  ],
  "bullets": [
-  ["Boarding pass:", "your baby needs one, even on your lap."],
-  ["Flying abroad:", "a lap baby is free but pays international taxes, due before your first flight."],
-  ["Turning 2:", "from age 2 a child needs their own seat and ticket."]
+  [
+   "Boarding pass:",
+   "your baby needs one, even on your lap."
+  ],
+  [
+   "Your own bags:",
+   "a personal item is free, but a full-size carry-on costs extra unless your bundle includes it."
+  ],
+  [
+   "Flying abroad:",
+   "a lap baby pays international taxes, due before your first flight."
+  ]
  ],
  "costs_caption": "One baby under 2, traveling with a ticketed adult.",
  "costs": [
-  ["On your lap, US flight", "", "$0"],
-  ["On your lap, flight abroad", "The page gives no amount. Look at the total before you pay.", "Taxes only"],
-  ["Stroller, checked", "", "$0"],
-  ["Car seat, checked", "", "$0"],
-  ["Extra bag, such as a diaper bag", "For the adult holding the baby.", "$0"],
-  ["Their own seat", "Needed to use a car seat on board, and from age 2.", "Price of a ticket"]
+  [
+   "On your lap, US flight",
+   "",
+   "$0"
+  ],
+  [
+   "On your lap, flight abroad",
+   "The page gives no amount. Look at the total before you pay.",
+   "Taxes only"
+  ],
+  [
+   "Stroller, checked",
+   "",
+   "$0"
+  ],
+  [
+   "Car seat, checked",
+   "",
+   "$0"
+  ],
+  [
+   "Extra bag, such as a diaper bag",
+   "For the adult holding the baby.",
+   "$0"
+  ],
+  [
+   "Your own carry-on bag",
+   "A personal item is free. Some bundles include the carry-on.",
+   "Extra; varies"
+  ],
+  [
+   "Their own seat",
+   "Needed to use a car seat on board, and from age 2.",
+   "Price of a ticket"
+  ]
  ],
- "costs_facts": ["lap", "small-child", "stroller"],
+ "costs_facts": [
+  "lap",
+  "small-child",
+  "stroller",
+  "fare-bags"
+ ],
  "cards": [
   {
    "id": "lap",
    "title": "Baby on your lap",
    "answer": "Free from 7 days old to age 2",
-   "points": ["One baby per adult. A second baby needs their own seat.", "Going abroad? Pay the baby's taxes before your first flight."],
+   "points": [
+    "Get a boarding pass for the baby, even though they're on your lap.",
+    "One adult with two babies under 2? The second needs a seat.",
+    "Going abroad? Pay the baby's taxes before your first flight.",
+    "Flying abroad, a baby needs their own travel documents, such as a passport."
+   ],
    "words": "lap",
-   "facts": ["lap", "small-child"]
+   "facts": [
+    "lap",
+    "small-child",
+    "pass",
+    "us-docs"
+   ]
   },
   {
    "id": "stroller",
    "title": "Stroller",
    "answer": "Free to check",
-   "points": ["Use it all the way to the gate if you like. Staff check it there.", "It can't come into the cabin."],
-   "words": "stroller-gate",
-   "facts": ["stroller", "stroller-gate"]
+   "points": [
+    "Use it all the way to the gate if you like. Staff check it there.",
+    "It can't come into the cabin."
+   ],
+   "facts": [
+    "stroller",
+    "stroller-gate"
+   ]
   },
   {
    "id": "car-seat",
    "title": "Car seat",
    "answer": "Free to check, or use it on board",
-   "points": ["On board, the baby needs a ticketed seat and the car seat needs an aircraft-approved label.", "Not in exit rows, the rows next to them, or the first row. Frontier suggests a window seat.", "Boosters aren't allowed for takeoff or landing.", "The FAA says an approved car seat is the safest place for a child under 2."],
+   "points": [
+    "On board, the baby needs a ticketed seat and the car seat needs an aircraft-approved label.",
+    "Not in exit rows, the rows next to them, or the first row. Frontier suggests a window seat.",
+    "Boosters aren't allowed for takeoff or landing.",
+    "The FAA says an approved car seat is the safest place for a child under 2."
+   ],
    "words": "crs",
-   "facts": ["crs", "crs-onboard", "crs-allowed", "us-safest"]
+   "facts": [
+    "crs",
+    "crs-onboard",
+    "crs-allowed",
+    "us-safest"
+   ]
   },
   {
    "id": "boarding",
    "title": "Boarding and sitting together",
-   "answer": "Under-2 families board first",
-   "points": ["You preboard, ahead of Group 1.", "A child 13 or younger sits next to an adult at no extra cost, if seats together are open when you book.", "Keep everyone on one reservation. Pick seats for all of you, or for none."],
+   "answer": "Under-2 families preboard",
+   "points": [
+    "You go before Group 1.",
+    "Frontier says it seats a child 13 or younger next to an adult at no extra cost, if seats together are open when you book and the plane's layout allows.",
+    "Keep everyone on one reservation. Pick seats for all of you, or for none."
+   ],
    "words": "together",
-   "facts": ["boarding", "together"]
+   "facts": [
+    "boarding",
+    "together"
+   ]
   },
   {
    "id": "bags",
    "title": "Diaper bag, milk and pump",
    "answer": "One extra bag, free",
-   "points": ["The adult with the lap baby gets a second personal item.", "A breast pump and breast milk don't count as your personal item.", "A personal item can be up to 14 x 18 x 8 inches, with straps and wheels."],
+   "points": [
+    "The adult with the lap baby gets a second personal item.",
+    "A personal item can be up to 14 x 18 x 8 inches, counting handles, straps and wheels.",
+    "A breast pump and breast milk don't count as your personal item.",
+    "A full-size carry-on costs extra unless your bundle includes one."
+   ],
    "words": "bag",
-   "facts": ["bag", "pump", "size"]
+   "facts": [
+    "bag",
+    "size",
+    "pump",
+    "fare-bags"
+   ]
   }
  ],
- "ask": ["Is there a size or weight limit for my stroller?", "Should I bring proof of my baby's age? A copy of the birth certificate is easy to pack.", "What happens if my baby turns 2 before the flight home?"],
+ "ask": [
+  "How do I add my lap baby to the booking?",
+  "Is there a size or weight limit for my stroller?",
+  "Should I bring proof of my baby's age? A copy of the birth certificate is easy to pack.",
+  "My baby turns 2 during the trip. Can I book a lap one way and a seat on the way back?"
+ ],
  "steps": [
-  ["Booking", "put everyone on one reservation, and buy the baby a seat if you want the car seat on board."],
-  ["Packing", "keep your own bag within 14 x 18 x 8 inches. The baby's bag is extra."],
-  ["Check-in", "get a boarding pass for the baby too."],
-  ["At the gate", "hand over the stroller and listen for preboarding."]
+  [
+   "Booking",
+   "put everyone on one reservation and tell Frontier about the lap baby. Buy a seat if you want the car seat on board."
+  ],
+  [
+   "Packing",
+   "keep both bags within 14 x 18 x 8 inches. Frontier counts the baby's bag as a second personal item."
+  ],
+  [
+   "Check-in",
+   "get a boarding pass for the baby too."
+  ],
+  [
+   "At the gate",
+   "hand over the stroller and listen for preboarding."
+  ]
  ],
  "compare": {
-  "youngest": "7 days old",
-  "bag": "1 extra, free",
-  "board": "Under-2 families board first"
+  "board": "Under-2 families preboard, before Group 1",
+  "abroad": "International taxes",
+  "gate": "Yes, to be checked there",
+  "youngest": "7 days",
+  "bag": "1 extra, free"
  },
  "facts": [
-  {"id": "lap", "label": "Frontier family page", "value": "7 days old to second birthday, free on an adult's lap, one per adult", "quote": "Only one child is allowed per adult lap.", "url": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true", "read": "2026-12-30"},
-  {"id": "small-child", "label": "Traveling with a small child", "value": "Under 2 free on a lap, at least 7 days old; children 2 and older need their own seat and ticket; lap children flying internationally pay international taxes before the first departure flight. Page modified 2026-09-17", "quote": "prior to boarding the originating departure flight", "url": "https://faq.flyfrontier.com/help/what-do-i-need-to-know-if-i-am-traveling-with-a-small-child", "read": "2026-12-30"},
-  {"id": "bag", "label": "Traveling with a small child", "value": "An adult with a lap infant may bring a second personal item, like a diaper bag, at no charge (1 extra)", "quote": "a second personal item, like a diaper bag, at no charge", "url": "https://faq.flyfrontier.com/help/what-do-i-need-to-know-if-i-am-traveling-with-a-small-child", "read": "2026-12-30"},
-  {"id": "crs-allowed", "label": "Traveling with a small child", "value": "Approved car seats or harnesses allowed on board; booster seats can be used in flight but not during takeoff or landing", "quote": "FAA-approved car seats or harnesses are allowed on board.", "url": "https://faq.flyfrontier.com/help/what-do-i-need-to-know-if-i-am-traveling-with-a-small-child", "read": "2026-12-30"},
-  {"id": "pass", "label": "Does my infant need a boarding pass?", "value": "Yes, a lap infant needs a boarding pass. Page modified 2026-02-20", "quote": "Yes. Even if your infant is flying on your lap", "url": "https://faq.flyfrontier.com/help/does-my-infant-need-a-boarding-pass", "read": "2026-12-30", "copy": "2026-10-02"},
-  {"id": "stroller", "label": "Stroller fee", "value": "Strollers and car seats are checked free: $0", "quote": "strollers and car seats can be checked for free", "url": "https://faq.flyfrontier.com/help/will-i-be-charged-a-fee-for-bringing-a-stroller", "read": "2026-12-30"},
-  {"id": "stroller-gate", "label": "Frontier family page", "value": "A stroller can go to the gate but has to be checked from there", "quote": "but it must be checked from there", "url": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true", "read": "2026-12-30"},
-  {"id": "crs", "label": "Car seats accepted on board", "value": "Label must show approval for motor vehicle and aircraft use; not in exit rows, the rows next to them or the first row; window suggested; CARES harness allowed", "quote": "approved for motor vehicle and aircraft use", "url": "https://faq.flyfrontier.com/help/what-child-restraint-systems-are-accepted-on-board", "read": "2026-12-30"},
-  {"id": "crs-onboard", "label": "Can I bring a car seat onboard?", "value": "A car seat can be used on board when a seat was bought for the child", "quote": "FAA-approved", "quote_is": "same page", "url": "https://faq.flyfrontier.com/help/can-i-bring-a-car-seat-onboard", "read": "2026-12-30"},
-  {"id": "boarding", "label": "Boarding process", "value": "Preboarding, before Group 1: customers with disabilities, active-duty military, families with children under 2, Elite Diamond. Page modified 2026-02-20", "quote": "Families traveling with children under 2 years old", "url": "https://faq.flyfrontier.com/help/frontier-boarding-process", "read": "2026-12-30"},
-  {"id": "together", "label": "Will my family be seated together?", "value": "Child 13 or younger next to an accompanying adult (over 13) at no extra cost, if all on one reservation, adjacent seats available at booking, seats selected or skipped for the whole group, and the aircraft layout allows. Page modified 2026-02-20", "quote": "You select or skip seats for the whole group (no mixing)", "url": "https://faq.flyfrontier.com/help/will-my-family-be-seated-together", "read": "2026-12-30", "copy": "2026-10-25"},
-  {"id": "pump", "label": "Nursing and baby items", "value": "Breast pumps and breast milk come in addition to the personal item. Page modified 2026-02-20", "quote": "can be brought in addition to your personal item", "url": "https://faq.flyfrontier.com/help/information-for-customers-who-are-nursing-or-traveling-with-formula-and-other-baby-items", "read": "2026-12-30"},
-  {"id": "size", "label": "Bag size limits", "value": "Personal item up to 14 x 18 x 8 inches including handles, wheels and straps. Page modified 2026-07-22", "quote": "no larger than 14” H x 18” W x 8” D", "url": "https://faq.flyfrontier.com/help/bags-seats-general-info-what-are-the-sizes-and-weight-limits-for-bags", "read": "2026-12-30", "copy": "2026-10-26"}
+  {
+   "id": "lap",
+   "label": "Frontier family page",
+   "value": "7 days old to second birthday, free on an adult's lap, one per adult",
+   "quote": "Only one child is allowed per adult lap.",
+   "url": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "small-child",
+   "label": "Traveling with a small child",
+   "value": "Under 2 free on a lap, at least 7 days old; children 2 and older need their own seat and ticket; lap children flying internationally pay international taxes before the first departure flight. Page modified 2026-09-17",
+   "quote": "prior to boarding the originating departure flight",
+   "url": "https://faq.flyfrontier.com/help/what-do-i-need-to-know-if-i-am-traveling-with-a-small-child",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "bag",
+   "label": "Traveling with a small child",
+   "value": "An adult with a lap infant may bring a second personal item, like a diaper bag, at no charge (1 extra)",
+   "quote": "a second personal item, like a diaper bag, at no charge",
+   "url": "https://faq.flyfrontier.com/help/what-do-i-need-to-know-if-i-am-traveling-with-a-small-child",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "crs-allowed",
+   "label": "Traveling with a small child",
+   "value": "Approved car seats or harnesses allowed on board; booster seats can be used in flight but not during takeoff or landing",
+   "quote": "FAA-approved car seats or harnesses are allowed on board.",
+   "url": "https://faq.flyfrontier.com/help/what-do-i-need-to-know-if-i-am-traveling-with-a-small-child",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "pass",
+   "label": "Does my infant need a boarding pass?",
+   "value": "Yes, a lap infant needs a boarding pass. Page modified 2026-02-20",
+   "quote": "Yes. Even if your infant is flying on your lap",
+   "url": "https://faq.flyfrontier.com/help/does-my-infant-need-a-boarding-pass",
+   "read": "2026-12-30",
+   "copy": "2026-10-02"
+  },
+  {
+   "id": "stroller",
+   "label": "Stroller fee",
+   "value": "Strollers and car seats are checked free: $0",
+   "quote": "strollers and car seats can be checked for free",
+   "url": "https://faq.flyfrontier.com/help/will-i-be-charged-a-fee-for-bringing-a-stroller",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "stroller-gate",
+   "label": "Frontier family page",
+   "value": "A stroller can go to the gate but has to be checked from there",
+   "quote": "but it must be checked from there",
+   "url": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "crs",
+   "label": "Car seats accepted on board",
+   "value": "Label must show approval for motor vehicle and aircraft use; not in exit rows, the rows next to them or the first row; window suggested; CARES harness allowed",
+   "quote": "approved for motor vehicle and aircraft use",
+   "url": "https://faq.flyfrontier.com/help/what-child-restraint-systems-are-accepted-on-board",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "crs-onboard",
+   "label": "Can I bring a car seat onboard?",
+   "value": "A car seat can be used on board when a seat was bought for the child",
+   "quote": "FAA-approved",
+   "quote_is": "same page",
+   "url": "https://faq.flyfrontier.com/help/can-i-bring-a-car-seat-onboard",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "boarding",
+   "label": "Boarding process",
+   "value": "Preboarding, before Group 1: customers with disabilities, active-duty military, families with children under 2, Elite Diamond. Page modified 2026-02-20",
+   "quote": "Families traveling with children under 2 years old",
+   "url": "https://faq.flyfrontier.com/help/frontier-boarding-process",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "together",
+   "label": "Will my family be seated together?",
+   "value": "Child 13 or younger next to an accompanying adult (over 13) at no extra cost, if all on one reservation, adjacent seats available at booking, seats selected or skipped for the whole group, and the aircraft layout allows. Page modified 2026-02-20",
+   "quote": "You select or skip seats for the whole group (no mixing)",
+   "url": "https://faq.flyfrontier.com/help/will-my-family-be-seated-together",
+   "read": "2026-12-30",
+   "copy": "2026-10-25"
+  },
+  {
+   "id": "pump",
+   "label": "Nursing and baby items",
+   "value": "Breast pumps and breast milk come in addition to the personal item. Page modified 2026-02-20",
+   "quote": "can be brought in addition to your personal item",
+   "url": "https://faq.flyfrontier.com/help/information-for-customers-who-are-nursing-or-traveling-with-formula-and-other-baby-items",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "size",
+   "label": "Bag size limits",
+   "value": "Personal item up to 14 x 18 x 8 inches including handles, wheels and straps. Page modified 2026-07-22",
+   "quote": "no larger than 14” H x 18” W x 8” D",
+   "url": "https://faq.flyfrontier.com/help/bags-seats-general-info-what-are-the-sizes-and-weight-limits-for-bags",
+   "read": "2026-12-30",
+   "copy": "2026-10-26"
+  },
+  {
+   "id": "fare-bags",
+   "label": "Bag options",
+   "value": "One personal item free with every ticket; a carry-on is bought individually or as part of a bundle (Economy, Premium and Business bundles include one)",
+   "quote": "Every ticket purchased through Frontier includes a free personal item.",
+   "url": "https://www.flyfrontier.com/travel/travel-info/bag-options?mobile=true",
+   "read": "2026-12-30"
+  }
  ]
 }

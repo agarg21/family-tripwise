@@ -32,7 +32,7 @@ test("every number in a card, the cost table and the short answer stands in the 
     const r = babyAirlineRecord(s), value = (ids) => ids.map((id) => r.facts.find((f) => f.id === id)).map((f) => `${f.value} ${f.quote}`).join(" ");
     for (const c of r.cards) {
       const known = new Set(numbers(value(c.facts)));
-      for (const n of numbers([c.title, c.answer, ...c.points].join(" "))) assert.ok(known.has(n), `${s} ${c.id}: ${n} is not in the facts it cites`);
+      for (const n of numbers([c.title, c.answer, ...c.points.map((p) => p.text ?? [p].flat().join(" "))].join(" "))) assert.ok(known.has(n), `${s} ${c.id}: ${n} is not in the facts it cites`);
     }
     const all = new Set(numbers(r.facts.map((f) => `${f.value} ${f.quote}`).join(" ")));
     if (r.example) {
@@ -42,6 +42,17 @@ test("every number in a card, the cost table and the short answer stands in the 
     }
     const rest = [r.title, r.h1, r.lead, r.description, Object.values(r.headline), r.glance, r.bullets, r.costs, r.ask, r.steps, Object.values(r.compare)].flat(9).join(" ").replace("3 Pages, 3 Rules", "");
     for (const n of numbers(rest)) assert.ok(all.has(n), `${s}: ${n} has no source`);
+  }
+});
+
+test("every fact a page rests on is cited or linked beside a rule, and old copies are said out loud", () => {
+  for (const s of BABY_AIRLINES) {
+    const r = babyAirlineRecord(s), html = babyAirlinePage(s), own = r.facts.filter((f) => !f.us && !f.linked_only);
+    const cited = new Set([...r.costs_facts, ...r.cards.flatMap((c) => c.facts)]);
+    for (const f of own) assert.ok(cited.has(f.id), `${s} ${f.id}: in the record but in no source line`);
+    for (const f of r.facts.filter((x) => x.linked_only)) assert.ok(!cited.has(f.id) && html.includes(f.url), `${s} ${f.id}: linked, not cited as read`);
+    const last = own.map((f) => f.read).sort().at(-1), age = (iso) => (Date.parse(last) - Date.parse(iso)) / 864e5;
+    if (own.every((f) => age(f.copy ?? f.read) > 30)) assert.ok(r.byline_note && r.copies_note, `${s}: every read is an old copy, and the page says so`);
   }
 });
 

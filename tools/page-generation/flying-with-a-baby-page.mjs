@@ -16,6 +16,8 @@ export function babyAirlineRecord(slug) {
   const r = read(`./flying-with-a-baby/${slug}.json`);
   return { ...r, facts: [...r.facts, ...usRules] };
 }
+// The comparison table: one column per rule on a wide screen, one labelled line per rule on a phone.
+const COMPARE = [["abroad", "Lap baby abroad"], ["gate", "Stroller to the gate"], ["youngest", "Youngest lap baby"], ["bag", "Bag for the baby"]];
 const imageLock = read("../images/commons-images.lock.json");
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -26,35 +28,42 @@ const mdy = (iso) => `${md(iso)}, ${iso.slice(0, 4)}`;
 export function babyAirlinePage(slug) {
   const r = babyAirlineRecord(slug), path = babyAirlinePath(slug), url = `https://familytripwise.com/${path}`;
   const fact = (id) => { const f = r.facts.find((x) => x.id === id); if (!f) throw new Error(`${slug}: no fact ${id}`); return f; };
-  // A source line names the page and, when the reader served a saved copy, that copy's own date.
-  const sources = (ids) => [...new Map(ids.map((id) => [fact(id).url, fact(id)])).values()].map((f) => `<a href="${e(f.url)}">${e(f.label)}</a>${f.copy && f.copy !== f.read ? ` (copy from ${e(md(f.copy))})` : ""}`).join(", ");
-  // The oldest read behind a line, so a partial re-read never makes the rest look fresher than it is.
-  const readOn = (ids) => ids.map((id) => fact(id).read).sort()[0];
-  const own = r.facts.filter((f) => !f.us);
-  const lastRead = own.map((f) => f.read).sort()[0];
-  const copies = own.map((f) => f.copy).filter(Boolean).sort();
+  // A source line names each page, and says so when the read behind it is older than the card's newest one: a saved copy, or an earlier read.
+  const newest = (ids) => ids.map((id) => fact(id).read).sort().at(-1);
+  const nb = (text) => e(text).replaceAll(" ", "&nbsp;");
+  const sources = (ids) => {
+    const last = newest(ids), seen = new Map();
+    for (const f of ids.map(fact)) { const note = f.copy && f.copy !== f.read ? `saved copy, ${md(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
+    return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${nb(note)})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
+  };
+  // Every fact of the airline's own that the page states; a page we could only link to (linked_only) is not one we read.
+  const own = r.facts.filter((f) => !f.us && !f.linked_only);
+  const lastRead = own.map((f) => f.read).sort().at(-1);
+  const copies = own.map((f) => f.copy).filter((c) => c && c !== lastRead).sort();
+  const federal = [...new Map(r.cards.flatMap((c) => c.facts).map(fact).filter((f) => f.us).map((f) => [f.url, f])).values()];
+  const point = (p) => (typeof p === "string" ? e(p) : Array.isArray(p) ? `<strong>${e(p[0])}</strong> ${e(p[1])}` : `${e(p.text)} <a href="${e(fact(p.link).url)}">${e(fact(p.link).label)}</a>.`).replace(/14 x 18 x 8 inches/g, '<span class="holiday-nowrap">14 x 18 x 8 inches</span>');
   const glance = r.glance.map(([term, strong, small]) => `            <div><dt>${e(term)}</dt><dd><strong>${e(strong)}</strong><small>${e(small)}</small></dd></div>`).join("\n");
   const costRows = r.costs.map(([item, note, cost]) => `              <tr><th scope="row">${e(item)}${note ? `<small>${e(note)}</small>` : ""}</th><td class="holiday-cost">${e(cost)}</td></tr>`).join("\n");
   const card = (c) => `          <article class="holiday-card" id="${e(c.id)}">
             <h3>${e(c.title)}</h3>
             <p class="holiday-figure holiday-figure-text">${e(c.answer)}</p>
             <ul>
-${c.points.map((p) => `              <li>${e(p)}</li>`).join("\n")}
+${c.points.map((p) => `              <li>${point(p)}</li>`).join("\n")}
             </ul>
 ${c.words ? `            <p class="airline-words"><span>${e(r.short)}'s words:</span> &ldquo;${e(fact(c.words).quote)}&rdquo;</p>
-` : ""}            <p class="holiday-source">Source: ${sources(c.facts)}. Read ${e(mdy(readOn(c.facts)))}.</p>
+` : ""}            <p class="holiday-source">Source: ${sources(c.facts)}</p>
           </article>`;
   const others = BABY_AIRLINES.map((s) => [s, s === slug ? r : babyAirlineRecord(s)]);
-  const compareRows = others.map(([s, x]) => `              <tr${s === slug ? ' class="airline-here"' : ""}><th scope="row">${s === slug ? e(x.short) : `<a href="./${s}.html">${e(x.short)}</a>`}<small>${e(x.compare.board)}</small></th><td>${e(x.compare.youngest)}</td><td>${e(x.compare.bag)}</td></tr>`).join("\n");
+  const compareRows = others.map(([s, x]) => `              <tr${s === slug ? ' class="airline-here"' : ""}><th scope="row">${s === slug ? e(x.short) : `<a href="./${s}.html">${e(x.short)}</a>`}<small>Boarding: ${e(x.compare.board)}</small></th>${COMPARE.map(([key, head]) => `<td data-label="${e(head)}">${e(x.compare[key])}</td>`).join("")}</tr>`).join("\n");
   const body = `    <main id="main" class="holiday-page brand-hero-beside">
       <section class="page-hero">
         <div class="container">
           <div class="brand-hero-grid">
           <div>
           <p class="eyebrow">${e(r.airline)} · Flying with a baby</p>
-          <h1>${e(r.h1).replace(/(\d)-(\w+)/g, '<span class="holiday-nowrap">$1-$2</span>')}</h1>
+          <h1>${e(r.h1).replace(/(\d+)-(\w+)/g, '<span class="holiday-nowrap">$1-$2</span>')}</h1>
           <p>${e(r.lead)}</p>
-          <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(mdy(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
+          <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${nb(mdy(lastRead))}</a>${r.byline_note ? ` ${e(r.byline_note)}` : ""}</p>
           </div>
           <!--airline-hero-photo-->
           </div>
@@ -83,7 +92,7 @@ ${costRows}
             </tbody>
           </table>
         </div>
-        <p class="holiday-note">Sources: ${sources(r.costs_facts)}. Read ${e(mdy(readOn(r.costs_facts)))}.</p>
+        <p class="holiday-note">Sources: ${sources(r.costs_facts)}</p>
       </section>
       <section class="container page-section" aria-labelledby="rules-title">
         <h2 id="rules-title">${e(r.short)}'s baby rules, one by one</h2>
@@ -91,7 +100,7 @@ ${costRows}
 ${r.cards.map(card).join("\n")}
           <article class="holiday-card airline-ask" id="ask">
             <h3>Ask ${e(r.short)} before you go</h3>
-            <p class="holiday-figure holiday-figure-text">Not clear on its pages</p>
+            <p class="holiday-figure holiday-figure-text">Not answered on the pages we read</p>
             <ul>
 ${r.ask.map((x) => `              <li>${e(x)}</li>`).join("\n")}
             </ul>
@@ -101,15 +110,15 @@ ${r.ask.map((x) => `              <li>${e(x)}</li>`).join("\n")}
       <section class="container page-section" aria-labelledby="plan-title">
         <h2 id="plan-title">Your ${e(r.short)} checklist</h2>
         <ol class="airline-steps">
-${r.steps.map(([when, text]) => `          <li><strong>${e(when)}:</strong> ${e(text)}</li>`).join("\n")}
+${r.steps.map(([when, text]) => `          <li><strong>${e(when)}:</strong> ${point(text)}</li>`).join("\n")}
         </ol>
       </section>
       <section class="container page-section" aria-labelledby="compare-title">
         <h2 id="compare-title">How ${e(r.short)} compares</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table airline-compare">
-            <caption>Under-2s on a lap fly free inside the US on all ${["", "", "two", "three", "four", "five"][others.length]}. These rules differ.</caption>
-            <thead><tr><th scope="col">Airline, and when you board</th><th scope="col">Youngest lap baby</th><th scope="col">Bag for the baby</th></tr></thead>
+            <caption>None of the ${["", "", "two", "three", "four", "five"][others.length]} makes you buy a seat for a lap baby under 2 inside the US, once the baby is old enough. These rules differ.${BABY_AIRLINES.includes("united") ? "" : " United is not covered yet."}</caption>
+            <thead><tr><th scope="col">Airline</th>${COMPARE.map(([, head]) => `<th scope="col">${e(head)}</th>`).join("")}</tr></thead>
             <tbody>
 ${compareRows}
             </tbody>
@@ -117,7 +126,7 @@ ${compareRows}
         </div>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> every rule comes from ${e(r.short)}'s own pages, read ${e(mdy(lastRead))}.${copies.length ? ` Some reached us as saved copies, the oldest from ${e(mdy(copies[0]))}.` : ""} Words in quotation marks are the airline's; the rest is our summary. We have not flown for this page.</p>
+        <p><strong>How we check:</strong> the airline's rules come from ${e(r.short)}'s own pages, read ${nb(mdy(lastRead))}.${r.copies_note ? ` ${e(r.copies_note)}` : copies.length ? ` Some reached us as saved copies, the oldest from ${nb(mdy(copies[0]))}.` : ""} US rules and safety advice come from ${federal.map((f) => e(f.by)).join(", ").replace(/, ([^,]+)$/, " and $1")}. Words in quotation marks are the airline's; the rest is our summary. We have not flown for this page.</p>
         <p>Gate staff make the final call, and rules change, so open the linked page before you fly. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;

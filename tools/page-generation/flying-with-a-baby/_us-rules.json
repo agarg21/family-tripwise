@@ -8,7 +8,8 @@
    "quote": "The safest place on an airplane for children under 2 years",
    "url": "https://www.faa.gov/travelers/fly_children/child_safety_seat_tips",
    "read": "2026-12-30",
-   "copy": "2026-12-30"
+   "copy": "2026-12-30",
+   "by": "the FAA"
   },
   {
    "id": "us-label",
@@ -18,7 +19,8 @@
    "quote": "This restraint is certified for use in motor vehicles and aircraft.",
    "url": "https://www.faa.gov/travelers/fly_children/child_safety_seat_tips",
    "read": "2026-12-30",
-   "copy": "2026-12-30"
+   "copy": "2026-12-30",
+   "by": "the FAA"
   },
   {
    "id": "us-rule",
@@ -28,7 +30,18 @@
    "quote": "no certificate holder may prohibit a child, if requested by the child's parent",
    "url": "https://www.law.cornell.edu/cfr/text/14/121.311",
    "read": "2026-12-30",
-   "copy": "2026-12-20"
+   "copy": "2026-12-20",
+   "by": "the federal rules (14 CFR 121.311)"
+  },
+  {
+   "id": "us-docs",
+   "us": true,
+   "label": "USA.gov, travel documents for children",
+   "value": "Every child, including a baby, needs their own travel documents for a trip abroad",
+   "quote": "All children, including infants, must have their own travel documents.",
+   "url": "https://www.usa.gov/travel-documents-children",
+   "read": "2026-12-30",
+   "by": "USA.gov"
   }
  ]
 }

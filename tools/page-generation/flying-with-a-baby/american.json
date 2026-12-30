@@ -6,8 +6,8 @@
  "adds": "One screen for lap baby, stroller, car seat, boarding and diaper bag, with the airline's own words and read dates, and the one thing no result points out: American's three pages give three different stroller rules, with one kind of stroller that passes all of them.",
  "title": "American Airlines Stroller and Infant Policy: 3 Pages, 3 Rules",
  "h1": "Flying American with a baby: the 20-pound stroller catch",
- "description": "American's lap baby, stroller, car seat and diaper bag rules in one place, plus where its own pages disagree on strollers and which kind fits them all.",
- "lead": "A lap baby is free inside the US. So is checking a stroller, but American's own pages disagree on whether you can take it to the gate.",
+ "description": "American's lap baby, stroller, car seat and diaper bag rules in one place, plus where its own three pages disagree on strollers.",
+ "lead": "You don't have to buy a seat for a lap baby, and checking a stroller is free. But American's own pages disagree on whether it can go to the gate.",
  "hero": {
   "slug": "american-airlines-a321neo-boston-2025",
   "position": "50% 55%",
@@ -15,15 +15,15 @@
   "caption": "An American Airbus A321neo landing at Boston, February 2025."
  },
  "headline": {
-  "label": "Baby on your lap, US flights",
+  "label": "Seat for a baby on your lap, US flights",
   "strong": "$0",
-  "small": "From 2 days old until they turn 2. One baby per adult."
+  "small": "From 2 days old until they turn 2. One baby per adult. American mentions a fee only for trips abroad."
  },
  "glance": [
   [
    "Stroller",
    "1 free to check",
-   "Under 20 pounds and folds small? That fits every rule we found. If not, plan on the ticket counter."
+   "Under 20 pounds, folds fully and fits the overhead bin? All three of its pages let it past the ticket counter. If not, see below."
   ],
   [
    "Car seat",
@@ -43,29 +43,29 @@
  ],
  "bullets": [
   [
-   "Only one item at the gate:",
-   "a stroller or a car seat, not both. Check the other at the counter."
+   "Only one gate check:",
+   "a stroller or a car seat, not both. A car seat you'll use on board isn't checked."
   ],
   [
    "Under 7 days old:",
-   "a doctor has to fill in American's medical form first."
+   "a doctor has to fill in American's medical form, and one page says to call American first."
   ],
   [
    "Turning 2 mid-trip:",
-   "from that day the child needs their own seat."
+   "one page says they need a seat for the rest of the trip. Another says a lap baby must be under 2 for the whole trip. Ask before you book."
   ]
  ],
  "costs_caption": "One baby under 2, traveling with a ticketed adult.",
  "costs": [
   [
    "On your lap, US flight",
-   "",
+   "No seat to buy. American mentions a fee only for trips abroad.",
    "$0"
   ],
   [
    "On your lap, flight abroad",
    "The page gives no amount. Look at the total before you pay.",
-   "Taxes, maybe part of a fare"
+   "Maybe taxes and part of a fare"
   ],
   [
    "1 stroller, checked",
@@ -78,8 +78,8 @@
    "$0"
   ],
   [
-   "Diaper bag, breast pump, milk cooler",
-   "On top of your own two bags.",
+   "Diaper bag, breast pump, small soft milk cooler",
+   "They don't count as your carry-on or personal item. 1 diaper bag per child.",
    "$0"
   ],
   [
@@ -90,6 +90,7 @@
  ],
  "costs_facts": [
   "lap",
+  "fee",
   "abroad",
   "stroller",
   "bag"
@@ -98,28 +99,45 @@
   {
    "id": "stroller",
    "title": "Stroller: three pages, three rules",
-   "answer": "Under 20 pounds and foldable is safest",
+   "answer": "Its pages disagree over 20 pounds",
    "points": [
-    "The contract: carry it on if it folds fully, is under 20 pounds and fits in the overhead bin. Every other stroller goes to the ticket counter.",
-    "The bag page: ticket counter if it's large, doesn't fold or is over 20 pounds.",
-    "The family page: ticket counter if it doesn't fold. Others can go to the gate.",
-    "Heavier stroller? Checking it at the counter fits all three."
+    [
+     "American's legal terms:",
+     "carry it on if it folds fully, is under 20 pounds and fits in the overhead bin. Every other stroller goes to the ticket counter."
+    ],
+    [
+     "The special items page:",
+     "ticket counter if it's large, doesn't fold or is over 20 pounds."
+    ],
+    [
+     "The family page:",
+     "ticket counter if it doesn't fold, or is a wagon without straps. Others can go to the gate."
+    ],
+    [
+     "Folds but weighs more?",
+     "Two pages say ticket counter and one says gate. Ask American which applies."
+    ],
+    [
+     "One gate check:",
+     "the family page allows 1 item, the stroller or the car seat (read Oct 14)."
+    ]
    ],
-   "words": "stroller-contract",
    "facts": [
     "stroller-contract",
     "stroller-bags",
-    "stroller"
+    "stroller",
+    "stroller-gate"
    ]
   },
   {
    "id": "lap",
    "title": "Baby on your lap",
-   "answer": "Free from 2 days old to age 2",
+   "answer": "No seat to buy, from 2 days old to age 2",
    "points": [
-    "One lap baby per adult. A parent can be any age; anyone else must be 16 or older.",
-    "Under 7 days old, a doctor has to complete a medical form.",
-    "Flights abroad can add taxes and part of the adult fare."
+    "One lap baby per adult. A parent can be any age; anyone else must be 16 or older. They have to sit in the same cabin.",
+    "Under 7 days old, a doctor has to complete a medical form. The family page also says to call American.",
+    "Flights abroad can add taxes and part of the adult fare.",
+    "Flying abroad, a baby needs their own travel documents, such as a passport."
    ],
    "words": "abroad",
    "facts": [
@@ -127,7 +145,10 @@
     "newborn",
     "adult",
     "two",
-    "abroad"
+    "fee",
+    "two-family",
+    "abroad",
+    "us-docs"
    ]
   },
   {
@@ -177,6 +198,7 @@
   }
  ],
  "ask": [
+  "How do I add my lap baby to the booking?",
   "My stroller folds but weighs over 20 pounds. Can I take it to the gate?",
   "Do I need proof of my baby's age? A copy of the birth certificate is easy to pack.",
   "How much will a lap baby cost on my flight abroad?"
@@ -184,31 +206,33 @@
  "steps": [
   [
    "Booking",
-   "buy the baby a seat if you want the car seat on board, or if they turn 2 before the flight home."
+   "tell American about the lap baby. Buy a seat if you want the car seat on board."
   ],
   [
    "Packing",
-   "fold and weigh the stroller. Under 20 pounds keeps your options open."
+   "fold, weigh and measure the stroller. The carry-on rule needs under 20 pounds, a full fold and a fit in the overhead bin."
   ],
   [
    "At the counter",
-   "check a heavy or non-folding stroller. If you have both, check the car seat or the stroller here."
+   "plan to check a stroller here if it's heavy, large or doesn't fold. Checking a car seat too? Do at least one of them here."
   ],
   [
    "At the gate",
-   "check one item at most, and ask about a bassinet on a 777 or 787."
+   "listen for family boarding, and ask about a bassinet on a 777 or 787."
   ]
  ],
  "compare": {
-  "youngest": "2 days old; doctor's form under 7 days",
-  "bag": "1 diaper bag, free",
-  "board": "Under-2 families board before Group 1"
+  "board": "Under-2 families board before Group 1",
+  "abroad": "Maybe taxes and part of a fare",
+  "gate": "Its pages disagree",
+  "youngest": "2 days; doctor's form under 7 days",
+  "bag": "1 diaper bag, free"
  },
  "facts": [
   {
    "id": "lap",
    "label": "Conditions of carriage",
-   "value": "One infant under 2 can travel in your lap ($0 for a seat in the US); no separate seat unless you use an FAA-approved car seat on board",
+   "value": "One infant under 2 can travel in your lap; no separate seat has to be bought ($0 for a seat) unless you use an FAA-approved car seat on board",
    "quote": "One infant under 2 can travel in your lap.",
    "url": "https://www.aa.com/web/i18n/customer-service/support/conditions-of-carriage.html",
    "read": "2026-12-30",
@@ -231,6 +255,25 @@
    "url": "https://www.aa.com/web/i18n/customer-service/support/conditions-of-carriage.html",
    "read": "2026-12-30",
    "copy": "2026-10-26"
+  },
+  {
+   "id": "fee",
+   "label": "Conditions of carriage",
+   "value": "A fee is mentioned only for infants traveling outside the U.S.",
+   "quote": "There may be a fee for infants traveling outside the U.S.",
+   "url": "https://www.aa.com/web/i18n/customer-service/support/conditions-of-carriage.html",
+   "read": "2026-12-30",
+   "copy": "2026-10-26"
+  },
+  {
+   "id": "two-family",
+   "label": "Traveling with children",
+   "value": "A lap baby must be under 2 for the whole trip; under 7 days old needs a doctor's letter and a call to American",
+   "quote": "Taxes and a percentage of the adult fare may apply.",
+   "quote_is": "same page",
+   "url": "https://www.aa.com/web/i18n/travel-info/special-assistance/traveling-children.html",
+   "read": "2026-12-30",
+   "copy": "2026-10-27"
   },
   {
    "id": "two",
@@ -263,12 +306,11 @@
   {
    "id": "stroller-gate",
    "label": "Traveling with children",
-   "value": "At most 1 of the 2 items (stroller or car seat) can be gate-checked (copy read 2026-10-14, docs/research/american-stroller-policy-conflict-2026-10-14.json)",
+   "value": "At most 1 of the 2 items (stroller or car seat) can be gate-checked (docs/research/american-stroller-policy-conflict-2026-10-14.json)",
    "quote": "Taxes and a percentage of the adult fare may apply.",
    "quote_is": "same page",
    "url": "https://www.aa.com/web/i18n/travel-info/special-assistance/traveling-children.html",
-   "read": "2026-12-30",
-   "copy": "2026-10-14"
+   "read": "2026-10-14"
   },
   {
    "id": "stroller-bags",
@@ -353,5 +395,7 @@
    "read": "2026-12-30",
    "copy": "2026-10-26"
   }
- ]
+ ],
+ "byline_note": "from October copies",
+ "copies_note": "All of American's pages reached us as saved copies from October 2026, so check the live page."
 }
