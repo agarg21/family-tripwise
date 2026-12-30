@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=22 (+DC free-Metro a45eba6f pending Dec 31 build)
-run: {id: 2026-12-30T22:04:13Z, started_at: 2026-12-30T22:04:13Z}
-last_public_release: 7b1fd78a 12-30 22Z Chicago NYE free CTA from CTA notice; before: 7800d116 S1c Buck Hill hours
+today: 2026-12-30 transactions=23 (+DC free-Metro a45eba6f pending Dec 31 build)
+run: none
+last_public_release: daf9bcd3 12-30 22Z SC8 Targhee check Dec 30; before: 7b1fd78a Chicago NYE free CTA (CTA notice)
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 22Z run (Dec 30 ET): Chicago holiday page NYE "Getting home late" now from CTA's own Dec 28 notice (free trains and buses 10 p.m. Dec 31-4 a.m. Jan 1; Red Line to Grand/State), live 7b1fd78a, persona 4.25, trend flag deleted. SC8 Grand Targhee stalled-cam check date Dec 30, live daf9bcd3 (integrity only, D85.1). NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; G26 Cancun; S1d.
 - 12-30 21Z run (Dec 30 ET): DC itinerary Dec 31 Metro note adds free rides 8 p.m. to 2 a.m. (WMATA, updated Dec 17, read Dec 20), pushed a45eba6f, tools only: live with the 05:17Z Dec 31 build, HOLDS Dec 31 verifies. Integrity PASS_WITH_P3, persona 4.0, D85.1. Trend flags SA/Chicago/Orlando NYE closed (already covered or competitor; DoSeum 2026 not on its own site). Stopped before S1d (M, would not finish). NEXT: verify a45eba6f; G05 sweep Dec 31; G26 Cancun; S1d.
-- 12-30 20Z run (Dec 30 ET): Ski S1c slice 2 live 7800d116: Buck Hill's 'Is it open today?' shows its posted lift hours (hours page read Dec 30, rows to Jan 6; HOLDS Jan 6 re-read). Beech, Lutsen not used (no own words they're running). Integrity PASS_WITH_P3, persona 3.92 PASS, D85.1 no design. 3 trend flags closed; SA and Chicago NYE flags open. NEXT: SA/Chicago NYE flags; G26 Cancun from 12-31; G05 sweep Dec 31; S1d.
