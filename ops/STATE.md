@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=20
+today: 2026-12-30 transactions=21
 run: {id: 2026-12-30T20:04:16Z, started_at: 2026-12-30T20:04:16Z}
-last_public_release: 8eaec06c 12-30 19Z D80 past-deals list on /deals/; before: 1ea3332d deploy-red fix (Tamarack snow tile)
+last_public_release: 7800d116 12-30 20Z S1c Buck Hill posted hours; before: 8eaec06c D80 past-deals list
 active: none
 
 ## Holds (what, unblock)
