@@ -191,8 +191,8 @@ ${shown.length ? `      <section class="container page-section" aria-labelledby=
 ${dayRows}
             </tbody>
           </table>
-        </div>${r.table_note && isLive(r.table_note, today) ? `
-        <p class="holiday-note">${nb(r.table_note.text)}</p>` : ""}${r.gap_note && isLive(r.gap_note, today) ? `
+        </div>${r.table_note ? `
+        <p class="holiday-note">${nb(liveText(r.table_note, today))}</p>` : ""}${r.gap_note && isLive(r.gap_note, today) ? `
         <p class="holiday-note">${nb(e(r.gap_note.text))}</p>` : ""}
       </section>
       <section class="container page-section" aria-labelledby="free-saves-title">

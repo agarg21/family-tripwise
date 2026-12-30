@@ -595,9 +595,15 @@
    }
   }
  ],
- "table_note": {
-  "text": "Also free for anyone: the Botanical Garden every day 7:30am-9am, and the Japanese Tea Garden 9am-10am on Mondays, Wednesdays and Fridays. Bay Area residents: the de Young and Legion of Honor, every Saturday (not March 6)."
- },
+ "table_note": [
+  {
+   "until": "2027-03-06",
+   "text": "Also free for anyone: the Botanical Garden every day 7:30am-9am, and the Japanese Tea Garden 9am-10am on Mondays, Wednesdays and Fridays. Bay Area residents: the de Young and Legion of Honor, every Saturday (not March 6)."
+  },
+  {
+   "text": "Also free for anyone: the Botanical Garden every day 7:30am-9am, and the Japanese Tea Garden 9am-10am on Mondays, Wednesdays and Fridays. Bay Area residents: the de Young and Legion of Honor, every Saturday."
+  }
+ ],
  "links": [
   [
    "../things-to-do/san-diego-with-kids.html",
