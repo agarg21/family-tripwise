@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=13
-run: {id: 2026-12-30T15:04:03Z, started_at: 2026-12-30T15:04:03Z}
-last_public_release: d8f4ad97 12-30 14Z ski R7 city guide links; before: 99f9ad57 ski R5 cam tile
+today: 2026-12-30 transactions=14
+run: none
+last_public_release: 70c6342e 12-30 15Z G27 ski city status from own reports; before: d8f4ad97 ski R7
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 15Z run (Dec 30 ET): G27 (D90) live 70c6342e: NYC, Boston, Chicago, DC ski guides take open status for 8 hills from each hill's own report (read Dec 29-30); OnTheSnow "about Dec 31" dates dropped (own pages give none). Integrity FAIL (P1 tests pinned Dec 28, P2 Thunder Ridge report age) then PASS_WITH_P3; source change only (D85.1). Trend flags SA Zoo dogs NYE and Chicago NYE (already on the page) closed. Deal check still waits on SWO Flash Sale. NEXT: ski R8; G26 Cancun from 12-31.
 - 12-30 14Z run (Dec 30 ET): ski R7 (D84) live d8f4ad97: Liberty, Massanutten, Wintergreen, Wisp link the DC ski guide, Wilmot Chicago, Brian Head Las Vegas ("More hills near <city>"); Sunapee, Crotched, Wildcat now Boston; Canaan Valley, Winterplace DC. Liberty directions from DC and Baltimore (its own page). Integrity PASS_WITH_P3 (fix, no design change: D85.1). Trend flags NYE forecast and Jazzfest closed on titles; SA Zoo flag left. NEXT: deal check; ski R8; G26 Cancun from 12-31.
-- 12-30 13Z run (Dec 30 ET): ski R5 (D84) live 99f9ad57: on all 85 resort pages the never-read cam tile ("No cam read from us yet ... accuracy check") is now "On the cams: <Resort>'s webcams" linking the resort's own cam page (no cam names: many are our reader's labels). Integrity PASS_WITH_P3 (cycle 2, after P2 on names), persona 3.92, design 4.0. Daily deal check still waits on deal-watch (SWO Flash Sale). NEXT: ski R7/R8; deal check; G26 Cancun from 12-31.

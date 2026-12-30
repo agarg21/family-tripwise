@@ -8,7 +8,7 @@ No year in slugs; refreshed in place. Trend fast lane (docs/plan/trend-fast-lane
 
 ## G27 No links to competing travel guides (owner D90, 12-29)
 open · M · owner: D90 Approved (pages that have them, this change only) · gate: none
-docs/plan/no-competitor-links-2026-12-29.md. Live through b9de0e2e (LV, Chicago teens, SD Christmas, all-domain sweep, ExploreBoston; list in ops/runs 12-29/12-30). List: tools/page-generation/competitor-guides.mjs (domain or domain/path entries); vegasexperience.com is Fremont Street Experience (official). Next: relink named-only facts to official pages where one exists (busiest pages first). Tests + integrity + live check (D85.1).
+docs/plan/no-competitor-links-2026-12-29.md. Live through b9de0e2e (LV, Chicago teens, SD Christmas, all-domain sweep, ExploreBoston; list in ops/runs 12-29/12-30). List: tools/page-generation/competitor-guides.mjs (domain or domain/path entries); vegasexperience.com is Fremont Street Experience (official). Ski city guides: 8 hills take status from their own reports (70c6342e, record docs/research/g27-ski-city-status-2026-12-30.md); OnTheSnow stays named for Blue Hills, Nashoba, Alpine Valley, Chestnut, Villa Olivia, Massanutten, Whitetail and as a source line on Wisp, Wintergreen, Liberty (re-read their own pages when they show a dated count). Next: relink named-only facts to official pages where one exists (busiest pages first). Tests + integrity + live check (D85.1).
 
 ## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
 open · L · owner: D71 Approved · gate: none
