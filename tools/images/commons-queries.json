@@ -1,22 +1,14 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
-  "limit": 24,
+  "note": "Branch only: news lane photo searches 2026-12-30 (Florida free museum day, Carlos Museum, Bishop Museum). Never merge.",
+  "limit": 16,
   "queries": [
-    {
-      "id": "d0",
-      "q": "Sleeping Beauty Castle Disneyland 2019"
-    },
-    {
-      "id": "d1",
-      "q": "Sleeping Beauty Castle Anaheim"
-    },
-    {
-      "id": "d2",
-      "q": "Pixar Pier Incredicoaster"
-    },
-    {
-      "id": "d3",
-      "q": "Disneyland California Main Street castle"
-    }
+    { "id": "f0", "q": "Glazer Children's Museum Tampa" },
+    { "id": "f1", "q": "Museum of Discovery and Science Fort Lauderdale" },
+    { "id": "f2", "q": "Florida Museum of Natural History Butterfly Rainforest" },
+    { "id": "f3", "q": "Tallahassee Museum" },
+    { "id": "f4", "q": "Florida Museum of Natural History Gainesville exhibit" },
+    { "id": "c0", "q": "Michael C. Carlos Museum" },
+    { "id": "c1", "q": "Carlos Museum Emory Egyptian" },
+    { "id": "b0", "q": "Bishop Museum Honolulu Hawaiian Hall" }
   ]
 }
