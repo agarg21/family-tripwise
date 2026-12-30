@@ -65,3 +65,7 @@ The family page (united.com .../traveling-with-children.html) needs JavaScript a
 - American now has three stroller rules, not two: the conditions of carriage let a folding stroller under 20 lb go in the overhead bin and send every other stroller to the counter.
 - US: FAA child_safety_seat_tips, 14 CFR 121.311 (law.cornell.edu), usa.gov/travel-documents-children (tools/page-generation/flying-with-a-baby/_us-rules.json).
 - United: traveling-with-children, courtesy-bags, carry-on-bags (two addresses), contract-of-carriage (two addresses) all returned only a "turn on JavaScript" notice.
+
+## United, third round (Dec 30, 3pm): HOLD
+- Four more official addresses gave only the "turn on JavaScript" notice: ual/en/US/fly/travel/baggage/infant.html (two hosts), web/en-US/content/contract.aspx, hemispheres/.../flying-with-kids.html. The agency ticket guide redirects to jetstream.united.com; a search there found no infant page.
+- Only vacations.united.com has text: an infant is under 2, can ride on a lap, some destinations add taxes. Nothing on the stroller, car seat or boarding, so a page can't answer its own title. Don't retry these addresses before Jan 6.
