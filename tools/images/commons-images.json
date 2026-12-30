@@ -582,6 +582,22 @@
     {
       "slug": "houston-hmns-tyrannosaurus-morian-hall",
       "file": "Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG"
+    },
+    {
+      "slug": "san-francisco-conservatory-of-flowers",
+      "file": "Conservatory_of_Flowers_in_Golden_Gate_Park,_San_Francisco.jpg",
+      "crop": [
+        4,
+        3
+      ]
+    },
+    {
+      "slug": "los-angeles-nhm-tyrannosaurus-triceratops",
+      "file": "Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
+      "crop": [
+        4,
+        3
+      ]
     }
   ]
 }

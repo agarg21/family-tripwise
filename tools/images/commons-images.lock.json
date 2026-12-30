@@ -1105,6 +1105,23 @@
     "credit": "Own work",
     "observed_on": "2026-10-29"
   },
+  "los-angeles-nhm-tyrannosaurus-triceratops": {
+    "file": "Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
+    "path": "images/los-angeles-nhm-tyrannosaurus-triceratops.webp",
+    "width": 1400,
+    "height": 1050,
+    "bytes": 196130,
+    "webp_quality": 62,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg/1920px-Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4032,
+    "original_height": 3024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Matthew Dillon",
+    "credit": "https://www.flickr.com/photos/ruggybear/31904519747/",
+    "observed_on": "2026-12-29"
+  },
   "mount-snow-winter": {
     "file": "MountSnowWinter.jpg",
     "path": "images/mount-snow-winter.webp",
@@ -1733,6 +1750,23 @@
     "artist": "Lance Anderson lanceanderson",
     "credit": "https://unsplash.com/photos/QZwf5yNopUo\n\narchive copy at the Wayback Machine",
     "observed_on": "2026-10-29"
+  },
+  "san-francisco-conservatory-of-flowers": {
+    "file": "Conservatory_of_Flowers_in_Golden_Gate_Park,_San_Francisco.jpg",
+    "path": "images/san-francisco-conservatory-of-flowers.webp",
+    "width": 893,
+    "height": 670,
+    "bytes": 199056,
+    "webp_quality": 68,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Conservatory_of_Flowers_in_Golden_Gate_Park,_San_Francisco.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Conservatory_of_Flowers_in_Golden_Gate_Park%2C_San_Francisco.jpg/1920px-Conservatory_of_Flowers_in_Golden_Gate_Park%2C_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 7000,
+    "original_height": 2441,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Two+two=4",
+    "credit": "Own work",
+    "observed_on": "2026-12-29"
   },
   "seaworld-orlando-lighthouse-2012": {
     "file": "SeaWorld_Orlando_001.jpg",

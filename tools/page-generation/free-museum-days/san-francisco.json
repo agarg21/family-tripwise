@@ -1,0 +1,622 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "san-francisco",
+ "city": "San Francisco",
+ "state": "California",
+ "read": "2026-12-29",
+ "who_labels": {
+  "bay": "Bay Area residents (9 counties)",
+  "city": "San Francisco residents"
+ },
+ "adds": "Sorts each free day by who really gets in (anyone, nine Bay Area counties, or San Francisco residents only), puts the next dates in order with what a family of 4 saves, leaves out the March week when the de Young's free days pause, and says plainly that four popular kids' museums list no free day; the ranking lists give undated rules, one of them last updated in January 2024.",
+ "title": "San Francisco Free Museum Days 2027: Dates for Families",
+ "h1": "Free museum days in San Francisco: the next dates with kids",
+ "description": "Next free days at San Francisco museums, gardens and the zoo: who gets in free, dates and hours, and what a family of 4 saves.",
+ "lead": [
+  {
+   "until": "2027-03-14",
+   "text": "Some free days are for anyone, some only for locals. Here are the next dates, who gets in, and what you save."
+  },
+  {
+   "text": "Some free days are for anyone, some only for locals. Here is who gets in free, and the places that never charge."
+  }
+ ],
+ "hero": {
+  "slug": "san-francisco-conservatory-of-flowers",
+  "position": "30% 25%",
+  "alt": "The white glass Conservatory of Flowers behind flower beds in Golden Gate Park, San Francisco.",
+  "caption": "The Conservatory of Flowers in Golden Gate Park, free on the first Tuesday of the month."
+ },
+ "visitor_chip": {
+  "label": "Free for anyone, any week",
+  "strong": "Randall Museum",
+  "small": "Live animals, model trains and a Toddler Tree House. Tuesday to Saturday, 10am-5pm, except legal holidays."
+ },
+ "small_kids": {
+  "venue": "zoo",
+  "label": "Biggest saving, for city residents",
+  "small": "Bring proof of a San Francisco address. A family of 4 normally pays $96 on a weekday."
+ },
+ "bullets": [
+  {
+   "text": "<strong>Local? Bring proof:</strong> a San Francisco address for the zoo and the gardens, any Bay Area address for the de Young and Legion of Honor.",
+   "until": "2027-03-03"
+  },
+  {
+   "text": "<strong>San Francisco residents</strong> get into Golden Gate Park's three paid gardens free every day."
+  },
+  {
+   "until": "2027-03-14",
+   "text": "<strong>Kids are already free</strong> at the de Young, Legion of Honor and SFMOMA (17 and under) and the Asian Art Museum (12 and under), so a free day there saves only the adult tickets."
+  },
+  {
+   "text": "<strong>No free day listed:</strong> California Academy of Sciences, Exploratorium, Bay Area Discovery Museum and Children's Creativity Museum. <a href=\"#free-unconfirmed-title\">What they cost</a>."
+  }
+ ],
+ "venues": [
+  {
+   "id": "zoo",
+   "name": "San Francisco Zoo & Gardens",
+   "short": "San Francisco Zoo",
+   "what": "Free day for city residents, first Wednesday",
+   "url": "https://www.sfzoo.org/event/sf-resident-free-day/",
+   "price": {
+    "adult": 29,
+    "child": 19,
+    "fact": "zoo-price",
+    "basis": "the San Francisco resident weekday price, 2 adults at $29 and 2 kids (2-11) at $19. Under 2 is free."
+   },
+   "kids": "Under 2 is free every day. Arrive early: the last entry is 3:30pm and the zoo closes at 4:30pm.",
+   "free": [
+    {
+     "who": "city",
+     "dates": [
+      "2027-01-06",
+      "2027-02-03",
+      "2027-03-03"
+     ],
+     "hours": "9:30am-3:30pm"
+    }
+   ],
+   "when_text": "First Wednesday of the month. Go in between 9:30am and 3:30pm. The zoo's event page runs to early March.",
+   "book": "The page asks for proof that you live in San Francisco, one ticket per ID. Check there how it handles kids without ID.",
+   "catch": "Parking still costs $15 on weekdays.",
+   "facts": [
+    {
+     "id": "zoo-free",
+     "value": "SF Resident Free Day, first Wednesday monthly until March 4, 2027; next January 6, 2027; 9:30-3:30; one per ID",
+     "quote": "San Francisco resident free days are every first Wednesday of the month.",
+     "url": "https://www.sfzoo.org/visit-the-zoo/tickets-hours/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "zoo-event",
+     "value": "next Jan 6, 2027, 9:30am-3:30pm; until March 4, 2027; one ticket per ID",
+     "quote": "until March 4, 2027",
+     "url": "https://www.sfzoo.org/event/sf-resident-free-day/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "zoo-price",
+     "value": "SF residents weekday/weekend: adult $29/$31, child 2-11 $19/$21; others $32/$34 and $22/$24; under 2 free; parking $15 weekday, $20 weekend; open 9:30am-4:30pm, last entry 3:30pm",
+     "quote": "Child (2-11): $19 / $21",
+     "url": "https://www.sfzoo.org/visit-the-zoo/tickets-hours/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "sfmoma",
+   "name": "SFMOMA",
+   "short": "SFMOMA",
+   "what": "Modern art, with a hands-on Co-Lab for kids",
+   "url": "https://www.sfmoma.org/free-days/",
+   "price": {
+    "adult": 30,
+    "child": 0,
+    "fact": "sfmoma-price",
+    "basis": "2 adults at $30. Kids 18 and under are free every day."
+   },
+   "kids": "Strollers are allowed in the galleries. The Floor 5 Co-Lab has hands-on activities.",
+   "who_when": {
+    "bay": "on Second Sundays",
+    "everyone": "on Family Day, March 28: up to 2 adults free with a child 18 or under"
+   },
+   "free": [
+    {
+     "who": "bay",
+     "dates": [
+      "2027-02-14",
+      "2027-03-14"
+     ],
+     "hours": "10am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-03-28"
+     ],
+     "hours": "10am-5pm"
+    }
+   ],
+   "when_text": [
+    {
+     "until": "2027-02-13",
+     "text": "Second Sundays start in February; Family Day is Sunday, March 28."
+    },
+    {
+     "text": "Second Sundays; Family Day is Sunday, March 28."
+    }
+   ],
+   "book": "Tickets open online about two weeks ahead, up to 2 adult tickets per booking. Kids need a free ticket too.",
+   "catch": "Exhibitions with a surcharge still need a paid ticket.",
+   "facts": [
+    {
+     "id": "sfmoma-free",
+     "value": "Free Second Sundays from February 2027, Bay Area residents of 9 counties, first listed February 14, 2027; Free Family Day March 28, 2027, up to two adults free with one child 18 and younger; tickets about two weeks ahead; limit 2 adult tickets; surcharged exhibitions extra",
+     "quote": "guests 18 and younger always enjoy free admission",
+     "url": "https://www.sfmoma.org/free-days/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "sfmoma-price",
+     "value": "adult $30; 18 and younger free; Mon-Tue and Fri-Sun 10am-5pm, Thu noon-8pm, closed Wednesday",
+     "quote": "Friday–Sunday: 10 a.m.–5 p.m.",
+     "url": "https://www.sfmoma.org/visit/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "sfmoma-kids",
+     "value": "strollers allowed in galleries; Floor 5 Co-Lab hands-on, needs admission; kids need a ticket",
+     "quote": "Kids 18 and under are always free",
+     "url": "https://www.sfmoma.org/visit/visiting-with-kids/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "de-young",
+   "name": "de Young and Legion of Honor",
+   "short": "de Young + Legion of Honor",
+   "what": "Two art museums, one free-day rule",
+   "url": "https://www.famsf.org/visit/free-reduced-admission",
+   "price": {
+    "adult": 25,
+    "child": 0,
+    "fact": "famsf-price",
+    "basis": "2 adults at $25. Kids 17 and under are free every day."
+   },
+   "kids": "Kids never pay for the permanent galleries. At 4:30pm each open day, those galleries are free for everyone, without a ticket, until 5:15pm.",
+   "who_when": {
+    "everyone": "on the first Tuesday",
+    "bay": "every Saturday"
+   },
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-05",
+      "2027-02-02"
+     ],
+     "hours": "9:30am-5:15pm"
+    }
+   ],
+   "when_text": [
+    {
+     "until": "2027-03-07",
+     "text": "First Tuesday of the month and every Saturday, 9:30am-5:15pm. We left out March 2: free days pause for the Bouquets to Art show, March 2-7."
+    },
+    {
+     "text": "First Tuesday of the month and every Saturday, 9:30am-5:15pm."
+    }
+   ],
+   "book": "Reserve online. On Saturdays bring a driver's license or a postmarked envelope that shows your county.",
+   "catch": "Permanent galleries only; special exhibitions cost full price.",
+   "facts": [
+    {
+     "id": "famsf-tuesday",
+     "value": "first Tuesday of every month free, all visitors, 9:30am-5:15pm",
+     "quote": "Free general admission the first Tuesday of every month",
+     "url": "https://www.famsf.org/press-room/the-fine-arts-museums-of-san-francisco-to-offer-free-admission-every-saturday-to-all-residents-of-the-bay-area",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "famsf-rules",
+     "value": "first Tuesday free for everyone; Saturdays free for 9 counties (license or postmarked envelope); 17 and under always free; permanent collection only; not during Bouquets to Art (read by the lane's first run, which saved the rule but not a sentence; the page title stands in as the quote)",
+     "quote": "Free + reduced admission",
+     "url": "https://www.famsf.org/visit/free-reduced-admission",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "famsf-saturday",
+     "value": "every Saturday, residents of 9 Bay Area counties, listed through December 31, 2027; reserve online; license or postmarked envelope; not during Bouquets to Art",
+     "quote": "Free Saturdays does not take place during Bouquets to Art",
+     "url": "https://www.famsf.org/events/free-saturdays-legion-of-honor",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "famsf-dy-saturday",
+     "value": "de Young Saturdays 9:30am-5:15pm; nine counties; reserve in advance online; ID onsite",
+     "quote": "be prepared to verify with ID onsite",
+     "url": "https://www.famsf.org/events/free-saturdays-de-young",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "famsf-price",
+     "value": "adults $25; 17 and under free; Tue-Sun 9:30am-5:15pm; free entry to the permanent collection at 4:30pm, no ticket",
+     "quote": "At 4:30 pm we offer free admission to our permanent collection",
+     "url": "https://www.famsf.org/visit/legion-tickets-hours",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "famsf-dy-price",
+     "value": "adults $25; 17 and under free; free permanent collection at 4:30pm daily, no ticket; closed Mondays",
+     "quote": "Youth (17 and under): Free",
+     "url": "https://www.famsf.org/visit/de-young-tickets-hours",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "bouquets",
+     "value": "Bouquets to Art runs March 2 to 7, 2027",
+     "quote": "March 2 – March 7, 2027",
+     "url": "https://www.famsf.org/exhibitions/bouquets-to-art-2027",
+     "read": "2026-12-29"
+    }
+   ],
+   "standing": {
+    "who": "bay",
+    "short": "Saturdays",
+    "until": "2027-12-31"
+   }
+  },
+  {
+   "id": "asian-art",
+   "name": "Asian Art Museum",
+   "short": "Asian Art Museum",
+   "what": "Free first Sunday of the month",
+   "url": "https://about.asianart.org/plan-your-visit/",
+   "price": {
+    "adult": 20,
+    "child": 0,
+    "fact": "asian-free",
+    "basis": "2 adults at $20. Kids 12 and under are free every day."
+   },
+   "kids": "Kids 12 and under are free any day it's open, Thursday to Monday.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-03",
+      "2027-02-07",
+      "2027-03-07"
+     ],
+     "hours": "10am-5pm"
+    }
+   ],
+   "when_text": "First Sunday of the month, 10am-5pm.",
+   "book": "The page we read doesn't say whether to book. Check it before a first Sunday.",
+   "catch": "Special exhibitions are $10 on free Sundays.",
+   "facts": [
+    {
+     "id": "asian-free",
+     "value": "adults $20; 12 and under free; first Sunday free, special exhibitions $10; Thu-Mon 10am-5pm",
+     "quote": "general admission is free",
+     "url": "https://about.asianart.org/plan-your-visit/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "tea-garden",
+   "name": "Japanese Tea Garden",
+   "short": "Japanese Tea Garden",
+   "what": "Free first hour, three mornings a week",
+   "url": "https://gggp.org/visit/admissions-hours/",
+   "price": {
+    "adult": 15,
+    "child": 3,
+    "about": true,
+    "fact": "tea-price",
+    "basis": "2 adults at $15 and 2 kids (5-11) at $3, the non-resident prices the city's tourism office listed in July 2025. The garden's own page didn't show us prices."
+   },
+   "kids": "A short, early outing: be at the gate at 9am.",
+   "standing": {
+    "who": "everyone",
+    "short": "Mon, Wed, Fri 9am-10am"
+   },
+   "free": [],
+   "when_text": "Monday, Wednesday and Friday, 9am-10am.",
+   "book": "The page doesn't mention booking for the free hour.",
+   "catch": "One hour only; after 10am visitors from outside the city pay.",
+   "facts": [
+    {
+     "id": "tea-free",
+     "value": "free Monday, Wednesday and Friday 9am-10am; open daily from 9am; residents always free",
+     "quote": "Free Hour Monday, Wednesday and Friday 9am – 10am.",
+     "url": "https://gggp.org/visit/admissions-hours/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "tea-price",
+     "value": "non-resident adult $15, child 5-11 $3, under 4 free; article updated July 24, 2025",
+     "quote": "$3 for non-resident children (age 5-11)",
+     "url": "https://www.sftravel.com/article/everything-you-need-to-know-about-japanese-tea-garden",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "conservatory",
+   "name": "Conservatory of Flowers",
+   "short": "Conservatory of Flowers",
+   "what": "Glasshouse of plants, free first Tuesday",
+   "url": "https://gggp.org/visit/admissions-hours/",
+   "price": null,
+   "price_note": "The garden's pages don't show us a dollar amount for visitors from outside San Francisco.",
+   "kids": "Indoors, so it works on a rainy day. Age 4 and under is always free.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-05",
+      "2027-02-02",
+      "2027-03-02"
+     ],
+     "hours": "10am-4:30pm"
+    }
+   ],
+   "when_text": "First Tuesday of the month, 10am-4:30pm.",
+   "book": "The free-day listing doesn't mention a booking.",
+   "catch": "The last entry is at 4pm.",
+   "facts": [
+    {
+     "id": "cof-free",
+     "value": "first Tuesday of every month, everyone; Jan 5, 2027 listed 10am-4:30pm; last entry 4pm; children 4 and under and SF residents always free",
+     "quote": "free admission on the first Tuesday of every month",
+     "url": "https://gggp.org/event/free-day-conservatory-of-flowers-11/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "cof-hours",
+     "value": "first Tuesday free; 10am-4:30pm, closed Wednesdays, last entry 4pm",
+     "quote": "Free Day: First Tuesday of the Month.",
+     "url": "https://gggp.org/visit/admissions-hours/",
+     "read": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "botanical",
+   "name": "San Francisco Botanical Garden",
+   "short": "Botanical Garden",
+   "what": "Outdoor gardens in Golden Gate Park",
+   "url": "https://gggp.org/visit/admissions-hours/",
+   "price": null,
+   "price_note": "The garden's pages don't show us a dollar amount for visitors from outside San Francisco.",
+   "kids": "The gate opens at 7:30am, which suits early risers: come before 9am and it's free any day.",
+   "standing": {
+    "who": "everyone",
+    "short": "daily 7:30am-9am"
+   },
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-01"
+     ],
+     "hours": "7:30am-4pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-12"
+     ],
+     "hours": "7:30am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-02-09"
+     ],
+     "hours": "7:30am-6pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-03-09"
+     ],
+     "hours": "7:30am-6pm"
+    }
+   ],
+   "when_text": "Every day 7:30am-9am, plus all day on the second Tuesday of the month and New Year's Day.",
+   "book": "The page doesn't mention booking for the free times.",
+   "catch": [
+    {
+     "until": "2027-01-01",
+     "text": "On January 1 its pages give both 4pm and 5pm as closing time, so arrive by 3pm."
+    },
+    {
+     "text": "The last entry is an hour before closing."
+    }
+   ],
+   "facts": [
+    {
+     "id": "sfbg-free",
+     "value": "free daily 7:30-9am, second Tuesday, Thanksgiving, Christmas, New Year's Day; last entry 5pm February to second Saturday in March, 4pm November to January; closes one hour after last entry",
+     "quote": "Free Times: Daily 7:30-9am; Second Tuesday of every month",
+     "url": "https://gggp.org/visit/admissions-hours/",
+     "read": "2026-12-29"
+    },
+    {
+     "id": "sfbg-jan",
+     "value": "January 1, 2027 free for everyone (header 7:30am-4pm; listing 7:30am-5pm, last entry 4pm); January 12 free 7:30am-5pm; children 4 and under and SF residents always free",
+     "quote": "Free Day: San Francisco Botanical Garden",
+     "url": "https://gggp.org/event/free-day-san-francisco-botanical-garden-20/",
+     "read": "2026-12-29"
+    }
+   ],
+   "chip_note": {
+    "until": "2027-01-01",
+    "text": "Arrive by 3pm."
+   }
+  }
+ ],
+ "visitors": {
+  "title": "Free or cheaper on any day",
+  "intro": "No free day that fits? Two of these never charge, and at the rest kids get in free:",
+  "rows": [
+   {
+    "name": "Randall Museum",
+    "cost": 0,
+    "note": "Always free, with free parking. Live animals, model trains and a Toddler Tree House. Tuesday to Saturday, 10am-5pm; closed legal holidays.",
+    "facts": [
+     "randall",
+     "randall-hours"
+    ]
+   },
+   {
+    "name": "Cable Car Museum",
+    "cost": 0,
+    "note": "Always free. Tuesday to Thursday 10am-4pm, Friday to Sunday 10am-5pm. Closed New Year's Day.",
+    "facts": [
+     "cablecar"
+    ]
+   },
+   {
+    "name": "Asian Art Museum",
+    "adult": 20,
+    "child": 0,
+    "note": "12 and under free every day; 2 adults at $20.",
+    "facts": [
+     "asian-free"
+    ]
+   },
+   {
+    "name": "de Young or Legion of Honor",
+    "adult": 25,
+    "child": 0,
+    "note": "17 and under free every day; 2 adults at $25, or nothing if you arrive at 4:30pm.",
+    "facts": [
+     "famsf-price"
+    ]
+   },
+   {
+    "name": "SFMOMA",
+    "adult": 30,
+    "child": 0,
+    "note": "18 and under free every day; 2 adults at $30. Closed Wednesdays.",
+    "facts": [
+     "sfmoma-price"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "id": "randall",
+    "value": "free; live animals, model trains, Toddler Tree House; Tue-Sat 10am-5pm",
+    "quote": "Admission is FREE",
+    "url": "https://randallmuseum.org/",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "randall-hours",
+    "value": "Tue-Sat 10am-5pm; closed legal holidays; free parking in a moderate-sized lot",
+    "quote": "Admission is Free.",
+    "url": "https://randallmuseum.org/about-us/directions-hours/",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "cablecar",
+    "value": "free; Tue-Thu 10am-4pm, Fri-Sun 10am-5pm; closed Mondays, New Year's Day, Thanksgiving, Christmas",
+    "quote": "Admission is Free.",
+    "url": "https://cablecarmuseum.org/info.html",
+    "read": "2026-12-29"
+   },
+   {
+    "id": "sf-residents",
+    "value": "SF residents free at all three gardens; ID with an SF address, or a utility bill or lease with photo ID",
+    "quote": "Admission to the Gardens is free to San Francisco residents, veterans",
+    "url": "https://gggp.org/tickets/",
+    "read": "2026-12-29"
+   }
+  ]
+ },
+ "boa": {
+  "text": "de Young and Legion of Honor",
+  "fact": {
+   "id": "boa",
+   "value": "first full weekend of each month; de Young, Legion of Honor",
+   "quote": "next eligible Museums on Us weekend is January 2nd and 3rd",
+   "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+   "read": "2026-12-29"
+  }
+ },
+ "unconfirmed_title": "Popular kids' museums that list no free day",
+ "unconfirmed_intro": "We read these four museums' ticket pages on December 29 and none lists a free day. This is what 2 adults and 2 kids (5 and 8) pay:",
+ "unconfirmed": [
+  {
+   "text": "<strong>California Academy of Sciences: $176</strong>, or $200 on peak days. Under 3 is free. <a href=\"https://www.calacademy.org/buy-tickets\">Tickets</a>",
+   "fact": {
+    "id": "calacademy",
+    "value": "adult $49, peak $55; child 3-12 $39, peak $45; 2 and under free; no free days listed; family of 4 $176, peak $200",
+    "quote": "Child (3–12): \"$39.00/$45.00 peak*\"",
+    "url": "https://www.calacademy.org/buy-tickets",
+    "read": "2026-12-29"
+   }
+  },
+  {
+   "text": "<strong>Exploratorium: about $140.</strong> Under 4 is free. Its <a href=\"https://www.exploratorium.edu/visit/reduced-rates\">reduced-rates page</a> covers library passes.",
+   "fact": {
+    "id": "exploratorium",
+    "value": "adult $39.95; youth 4-17 $29.95; 3 and under free; library passes (Discover & Go); no free days listed; family of 4 $139.80, about $140",
+    "quote": "$39.95",
+    "url": "https://www.exploratorium.edu/visit",
+    "read": "2026-12-29"
+   }
+  },
+  {
+   "text": "<strong>Bay Area Discovery Museum (Sausalito): $100.</strong> Under 1 is free. <a href=\"https://bayareadiscoverymuseum.org/plan-your-visit/\">Hours and tickets</a>",
+   "fact": {
+    "id": "badm",
+    "value": "adult $25; child 1-17 $25; under 1 free; no free day listed; family of 4 $100",
+    "quote": "Child (ages 1-17): $25",
+    "url": "https://bayareadiscoverymuseum.org/plan-your-visit/",
+    "read": "2026-12-29"
+   }
+  },
+  {
+   "text": "<strong>Children's Creativity Museum: $80.</strong> $20 for everyone aged 1 and up. <a href=\"https://creativity.org/hours-admission/\">Hours and tickets</a>",
+   "fact": {
+    "id": "ccm",
+    "value": "$20 for everyone age 1+; Wed-Sun 10am-4pm; no free day listed; family of 4 $80",
+    "quote": "$20 for everyone age 1+",
+    "url": "https://creativity.org/hours-admission/",
+    "read": "2026-12-29"
+   }
+  }
+ ],
+ "table_note": [
+  {
+   "until": "2027-03-06",
+   "text": "Also free for anyone: the Botanical Garden every day 7:30am-9am, and the Japanese Tea Garden 9am-10am on Mondays, Wednesdays and Fridays. Bay Area residents: the de Young and Legion of Honor, every Saturday (not March 6)."
+  },
+  {
+   "text": "Also free for anyone: the Botanical Garden every day 7:30am-9am, and the Japanese Tea Garden 9am-10am on Mondays, Wednesdays and Fridays. Bay Area residents: the de Young and Legion of Honor, every Saturday."
+  }
+ ],
+ "links": [
+  [
+   "../things-to-do/san-diego-with-kids.html",
+   "Things to do in San Diego with kids"
+  ],
+  [
+   "../family-itinerary/san-diego-with-kids.html",
+   "A San Diego itinerary with kids"
+  ]
+ ],
+ "links_title": "More California trips with kids",
+ "who_short": {
+  "bay": "Bay Area residents",
+  "city": "SF residents"
+ }
+}
