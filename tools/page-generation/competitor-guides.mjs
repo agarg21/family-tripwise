@@ -68,6 +68,7 @@ export const COMPETITOR_GUIDES = {
   "chulavistaliving.com": "Chula Vista Living",
   "washingtonparent.com": "Washington Parent",
   "vegasdailywire.com": "Vegas Daily Wire",
+  "exploreboston.com": "ExploreBoston",
   // A ticket seller's own ticket pages may stay linked (rule 4); its trip-planning blog may not.
   "undercovertourist.com/blog/": "Undercover Tourist"
 };

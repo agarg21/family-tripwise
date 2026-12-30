@@ -2577,7 +2577,7 @@
       "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m.",
       "cost": "Free: no charge is listed.",
       "booking": "The listings we read don't mention sign-up, so call your branch first: Egleston Square (617) 445-4340, South Boston (617) 268-0180, North End (617) 227-8135, Hyde Park (617) 361-2524.",
-      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per ExploreBoston, a local events site: Egleston Square has crafts, then live music with Little Groove at 11:20; South Boston has party hats, balloon games and a mini dance party; Hyde Park has stories and a craft, and isn't meant for large groups.",
+      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per the library's event pages: Egleston Square has live music with Little Groove at 11:20; South Boston has party hats, noisemakers, balloon games and a mini dance party. Per ExploreBoston, a local events site: Egleston Square also has crafts; Hyde Park has stories and a craft, and isn't meant for large groups.",
       "official_url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year",
       "source_label": "Boston Public Library events",
       "more_sources": [
@@ -2586,17 +2586,15 @@
           "url": "https://www.bpl.org/locations/egleston-square/"
         },
         {
-          "label": "ExploreBoston: Egleston Square",
-          "outside": true,
-          "url": "https://exploreboston.com/events/noon-years-eve-party-featuring-little-groove-at-the-egleston-square-branch/"
+          "label": "Boston Public Library: Egleston Square event (read Dec 29)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6aea33149d27a00045556fd7"
         },
         {
-          "label": "South Boston",
-          "outside": true,
-          "url": "https://exploreboston.com/events/noon-years-eve-party-at-the-south-boston-branch/"
+          "label": "South Boston event (read Dec 29)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6adf912d9dbc2b002c911ba2"
         },
         {
-          "label": "Hyde Park (all read Dec 20)",
+          "label": "ExploreBoston: Hyde Park (read Dec 20)",
           "outside": true,
           "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
         }
