@@ -2,7 +2,7 @@
   "note": "Our own posts' numbers from Zernio analytics (QUEUE G17). Public-safe summary: counts and watch metrics only. avg_watch_s is Reels only; skip_rate_pct is Instagram Reels only, Meta's estimate of views that left in the first 3 seconds; still_watching_3s is Facebook's share of plays still watching at 3 s. See README.md.",
   "month": "2026-11",
   "analytics_access": true,
-  "checked_on": "2026-12-29",
+  "checked_on": "2026-12-30",
   "posts": [
     {
       "entry_id": "2026-11-01-busch-gardens-tampa-2027-fun-card",
@@ -2786,9 +2786,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-27T17:12:09Z",
+      "metrics_as_of": "2026-12-30T20:30:32Z",
       "sync": "synced",
-      "checked_on": "2026-12-29"
+      "checked_on": "2026-12-30"
     },
     {
       "entry_id": "2026-11-25-orlando-gaylord-palms-coca-cola-caravan-2026",
@@ -2812,7 +2812,7 @@
       },
       "metrics_as_of": "2026-12-27T19:00:29Z",
       "sync": "synced",
-      "checked_on": "2026-12-29"
+      "checked_on": "2026-12-30"
     },
     {
       "entry_id": "2026-11-25-san-diego-mingei-skate-craft-2026",
@@ -2836,7 +2836,7 @@
       },
       "metrics_as_of": "2026-12-30T01:20:59Z",
       "sync": "synced",
-      "checked_on": "2026-12-29"
+      "checked_on": "2026-12-30"
     },
     {
       "entry_id": "2026-11-25-six-flags-fiesta-texas-2027-silver-pass",
@@ -2857,9 +2857,9 @@
         "link_clicks": 0,
         "engagement_rate_pct": 0
       },
-      "metrics_as_of": "2026-12-29T17:01:32Z",
+      "metrics_as_of": "2026-12-30T20:30:32Z",
       "sync": "synced",
-      "checked_on": "2026-12-29"
+      "checked_on": "2026-12-30"
     },
     {
       "entry_id": "2026-11-25-six-flags-fiesta-texas-2027-silver-pass",
@@ -2884,7 +2884,7 @@
       },
       "metrics_as_of": "2026-12-27T19:32:38Z",
       "sync": "synced",
-      "checked_on": "2026-12-29"
+      "checked_on": "2026-12-30"
     },
     {
       "entry_id": "2026-11-25-six-flags-fiesta-texas-2027-silver-pass",
@@ -2908,7 +2908,7 @@
       },
       "metrics_as_of": "2026-12-27T19:00:29Z",
       "sync": "synced",
-      "checked_on": "2026-12-29"
+      "checked_on": "2026-12-30"
     }
   ]
 }
