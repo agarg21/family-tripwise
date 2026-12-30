@@ -1,6 +1,40 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-a8aceda0d8",
+      "city": "Washington DC",
+      "title": "Things to do in the DC area: Noon Yards Eve, Comedy Jam … and more!",
+      "links": [
+        {
+          "outlet": "WTOP (DC)",
+          "url": "https://wtop.com/things-to-do-in-dc/2026/12/things-to-do-in-the-dc-area-noon-yards-eve-comedy-jam-and-more/",
+          "published": "2026-12-30T16:17Z"
+        }
+      ],
+      "first_seen": "2026-12-30T17:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC",
+          "family:family friendly",
+          "topic:fireworks"
+        ],
+        "novelty": [
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:noon yards"
+        ]
+      },
+      "matched_terms": [
+        "family friendly",
+        "fireworks"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
