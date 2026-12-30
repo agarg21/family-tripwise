@@ -76,5 +76,16 @@
   ],
   "blocked": [],
   "notes": "Day-ticket prices ($125 etc.) sit on separate lines from their labels, so none recorded. Greek Peak has no ticket windows; all tickets are online. The conditions page still showed last season's closing message.",
-  "publish": true
+  "publish": true,
+ "posted_hours": {
+  "url": "https://www.greekpeak.net/hours-of-operation/",
+  "observed_on": "2026-12-29",
+  "quote": "Tue–Sat: 8:30a-9p | Sun: 8:30a-5p | Mon: 9:30a-9p",
+  "operating_quote": "SKI SEASON IS OPEN",
+  "days": [
+   {"from": "2026-12-29", "to": "2027-01-02", "dow": [2, 3, 4, 5, 6], "hours": "8:30am to 9pm"},
+   {"from": "2027-01-03", "to": "2027-01-03", "dow": [0], "hours": "8:30am to 5pm"},
+   {"from": "2027-01-04", "to": "2027-01-04", "dow": [1], "hours": "9:30am to 9pm"}
+  ]
+ }
 }

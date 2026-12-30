@@ -100,5 +100,15 @@
   "https://www.snowtrails.com/TrailMap (error)"
  ],
  "notes": "Tickets must be booked online in advance; day ticket prices not printed on readable pages.",
- "publish": true
+ "publish": true,
+ "posted_hours": {
+  "url": "https://www.snowtrails.com/go-skiing/hours-and-rates",
+  "observed_on": "2026-12-29",
+  "quote": "We will continue with Peak Days 9a-9p thru Jan. 3rd.",
+  "operating_quote": "We are open with limited Lift, Terrain and Lift Ticket availability",
+  "days": [
+   {"from": "2026-12-26", "to": "2027-01-03", "hours": "9am to 9pm"},
+   {"from": "2027-01-04", "to": "2027-01-05", "dow": [1, 2], "hours": "10am to 9pm"}
+  ]
+ }
 }
