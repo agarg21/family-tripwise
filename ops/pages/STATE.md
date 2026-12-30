@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: 2026-12-30 14:45 ET
 today: 2026-12-30 pages=7
 template: 1 free museum days and 2 theme parks: first five live. Template 3 flying with a baby: American, Delta, Southwest, Frontier live 12-30 (2065903a); United missing
 next: United (5th airline). All its rule pages return only "turn on JavaScript" (list in research-flying-with-a-baby-2026-12-30.md): try one new search for an official page with text, then build, or hold. Owner asked on 12-30 if Alaska may be the 5th; do it only if he says yes (an ops/OWNER.md row)
