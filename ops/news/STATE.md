@@ -1,7 +1,7 @@
 # News lane state (keep ≤4 KB; overwrite)
 run: none
-today: 2026-12-29 stories=2
-total_stories: 2
+today: 2026-12-29 stories=3
+total_stories: 3
 pace: 3 a day to Jan 17; 5 from Jan 18 if gates hold (docs/plan/scale-tracks-2026-12-29.md)
 section: live since 2026-12-29 (b23ba474). Hub /news/, news-sitemap.xml, footer link, home card.
 
@@ -15,6 +15,6 @@ Avoid "Closed <Mon D-D, YYYY>" in titles: the freshness check fails the deploy o
 ## Open
 - Byline says "Editor: Apoorva Garg", not "reviewed by": stories go out before he reads them. Asked him 12-29; about page explains only "reviewed by" (operator page).
 - P3s: thumbnails on hub list cards (right half empty with one card); weekday names squeeze the parks table at 320 px; record the News page variant in docs/design/design-system.md (operator file).
-- Publish a third story before Jan 19 (keeps 3 inbound links per story on their own).
 
-last_run: 12-29 15:44-16:55 ET, first run. Built the section; 2 stories live. Integrity FAIL then PASS_WITH_P3 (2 cycles); parent 4.42 / 4.33 / hub 4.00; design 4.43 / 4.29 / 4.29.
+last_run: 12-29 19:25-19:51 ET. 1 story live (6c4bf99d): Hatteras-Ocracoke ferry toll. Integrity FAIL (pass holders listed as not affected) then PASS_WITH_P3 (2 cycles); parent 4.33; design 4.1. Day's pace of 3 met.
+Template gained an optional `prices` table {title, head, rows [route, before, now], after} and `photo.card_position` (share-card crop). SEA airport parking and Maine park pass pages refused the fetch: not used.

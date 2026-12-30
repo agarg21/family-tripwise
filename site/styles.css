@@ -3906,12 +3906,13 @@ section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin:
 .news-byline p { margin: 0; }
 .news-byline .news-time { margin-top: var(--s-1); font-size: var(--t-sm); color: var(--c-ink-muted); }
 .news-page main > .page-section { padding: var(--s-4) 0; }
-.news-page main > .page-section h2, .news-more h2, .news-lead h2 { font-size: var(--t-xl); margin: 0 0 var(--s-3); }
+.news-page main > .page-section h2, .news-more h2, .news-lead h2 { font-size: var(--t-xl); margin: 0 0 var(--s-3); text-wrap: balance; }
 .news-page .page-section ul:not(.news-list) { margin: 0; padding-left: var(--s-5); max-width: var(--w-read); }
 .news-page .page-section li + li { margin-top: var(--s-2); }
 .news-page .page-section p { margin: var(--s-3) 0 0; }
 .news-dates-table tbody th { white-space: nowrap; }
 .holiday-table.news-dates-table thead th:last-child { text-align: left; }
+.holiday-table.news-price-table :is(th, td):nth-child(2) { text-align: right; }
 .news-dates-table .news-past { color: var(--c-ink-muted); }
 .news-page .page-section .news-guide { margin-top: var(--s-5); }
 .news-page .news-guide a { display: inline-block; font-weight: 700; text-wrap: balance; }

@@ -537,6 +537,17 @@ function seasonLine(r, today, brief = false) {
     : ` Was set to open ${e(s.when.replace(" (a target date)", ""))} (${s.when.includes("(a target date)") ? "target; " : ""}${src}, ${read}).`;
 }
 
+/** S1c slice 2 (D84, ski-small-mountains S1): the lift hours a resort's own hours page posts for today, when we
+ * could read no count. Only a row naming today's date (and weekday, when it lists weekdays), and only for 7 days after
+ * the read: a schedule is what the resort planned, never a claim that lifts are turning (the tile says so). */
+export function postedHoursToday(r, today) {
+  const h = r.posted_hours;
+  if (!h || !today || !h.observed_on || ageDays(h.observed_on, today) < 0 || ageDays(h.observed_on, today) > 7) return null;
+  const dow = new Date(`${today}T12:00:00Z`).getUTCDay();
+  const row = (h.days ?? []).find((d) => d.from <= today && today <= d.to && (!d.dow || d.dow.includes(dow)));
+  return row ? { hours: row.hours, url: h.url, read: h.observed_on } : null;
+}
+
 /** Words a reader sees in a tile line (tags and entities stripped). */
 const tileWords = (h) => h.replace(/<[^>]+>/g, " ").replace(/&[#\w]+;/g, "x").split(/\s+/).filter(Boolean).length;
 
@@ -612,6 +623,12 @@ function readCard(r, read, today, fc = "", observed = "") {
         const early = season && r.opening && age > 1 && r.live.read_et.date < r.opening.date;
         return early ? `${season.trim()} We haven't read a lift count since. ${lead}` : `${lead} ${reader}${season}`;
       };
+      const ph = postedHoursToday(r, today);
+      if (ph && !(seasonLine(r, today) && r.opening && age > 1 && r.live.read_et.date < r.opening.date)) {
+        // The answer is the resort's own schedule for today, labelled as posted; the count line says what we could not read.
+        const src = (brief) => `From ${brief ? "its" : poss(r.name)} <a href="${e(ph.url)}">hours page</a> (read\u00a0${short(ph.read).replace(" ", "\u00a0")}): a schedule, not a live check. ${lead} ${reader}`;
+        return tile("Is it open today?", `Lift hours posted for today: ${e(ph.hours)}`, tileWords(src(false)) <= 30 ? src(false) : src(true));
+      }
       return tile("Is it open today?", "Check the resort", tileWords(line()) <= 30 ? line() : line(true));
     })()
   // No-JS forecast fallback, ≤30 words (G13 12-13 audit: Jay Peak/Killington tiles ran 34 words above the fold).
@@ -831,6 +848,8 @@ function researchRecord(rec) {
     // The resort's own "not open yet, no date" words (Snow Trails 12-19): a dated chip for 7 days after the read.
     ...(rec.not_open ? { status_note: rec.not_open.text, status_not_open: true, status_read: rec.not_open.observed_on } : {}),
     ...(rec.tz ? { tz: rec.tz, tz_label: rec.tz_label } : {}),
+    // S1c slice 2 (D84): the resort's own posted lift hours for named days, quoted from its hours page.
+    ...(rec.posted_hours ? { posted_hours: rec.posted_hours } : {}),
     ...(rec.cams_stalled ? { cams_stalled: { since: rec.cams_stalled.since, checked: rec.cams_stalled.checked } } : {}),
     // A derived lift status page is named as one, not as a snow report (integrity review 11-30).
     ...(/(terrain-and-lift|lift-and-terrain)-status\.aspx/.test(statusPageFor(rec) ?? "") ? { status_label: `${rec.name}'s lift and terrain status page` } : {}),
@@ -1075,7 +1094,7 @@ const DAY_KEYS = ["date", "temp_high_f", "temp_low_f", "wind_chill_low_f", "gust
 const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
 const slimForecast = (f) => ({ ...pick(f, ["snow_next24_in", "snow_next72_in", "precip_chance_next24_pct", "fetched_at", "source_url", "elev_ft"]), ...(Array.isArray(f.days) ? { days: f.days.map((d) => pick(d ?? {}, DAY_KEYS)) } : {}) });
 function clientConfig(slug, r, entry, read, now = new Date()) {
-  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "cams_stalled", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open", "research_only"];
+  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "cams_stalled", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open", "research_only", "posted_hours"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
     ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: slimForecast(entry.forecast) } : {}),
     ...(entry?.observed_snow && observedLine(entry.observed_snow, r, now) ? { observed: entry.observed_snow } : {}),
@@ -1124,6 +1143,7 @@ ${Object.entries(fns).map(([k, v]) => `  const ${k} = ${v};`).join("\n")}
   ${siteSnow}
   ${resortStatus}
   ${seasonLine}
+  ${postedHoursToday}
   ${readCard}
   ${camTable}
   const main = document.querySelector("[data-cam-read]");

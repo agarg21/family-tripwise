@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=21
-run: {id: 2026-12-30T00:04Z, started_at: 2026-12-30T00:04Z}
-last_public_release: 75628ad3 12-29 23Z ski S2 (85 resort pages + cam-read.js); before: 8a908685 ski R11
+today: 2026-12-29 transactions=25
+run: none
+last_public_release: f8f73772 12-30 03Z G27 Deep Arrival links (D90); before: 7848bf66 GA visit_app live defect
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-29 23Z run (Dec 29 ET): ski S2 (forecast part) live 75628ad3 (85 pages + cam-read.js): when the deploy's feed forecast is 12 h old or less, the NWS tile, NOAA "already fallen" line and "How cold, and will it rain?" table are in the page text (no-JS and crawlers; was "Forecast not loaded"); the script redraws on open and hides them at 12 h. Live checked JS off and on (Greek Peak, Hunter). Integrity FAIL c1 (P2: observed-only page never redrawn) -> PASS_WITH_P3 c2; persona 3.9 PASS (guide bar); design 4.0 PASS. S2 base-depth part still open. NEXT: trend flag t-fbfc8e8ef1 (NYC garden lights to Jan 3, verify official), S1c, S1d; G26 Hawaii from 12-30.
-- 12-29 22Z run (Dec 29 ET): ski R11 live 8a908685 (85 pages + cam-read.js): NOAA's first-issue snow number no longer headlines; until fetched_at is 6 h past period_end the tile says "Fresh snow overnight" with "early NOAA estimate: about X in., often revised" below (mock Hunter 16 in. early, 4 in. settled). Integrity PASS_WITH_P3, persona 4.0, design 4.1. DR6 to snowcam (issue time; "heavy" from early number). Warn: LV pool notice ends Jan 4 (seo-qa 7-day warning). NEXT: S1c (Okemo hours fallback), S1d, S2; G26 Hawaii from 12-30.
+- 12-30 03Z run (Dec 29 ET): G27 steps 1-2 live f8f73772 (D90): 3 Deep Arrival links replaced by City of Alexandria, Visit Alexandria and the ticket page (DC + SA Christmas pages); $11.50 Day Party stays a named unlinked claim; tools/competitor-links.test.mjs blocks deeparrival.com site-wide. Integrity PASS_WITH_P3. NEXT: G27 step 3 (SA Christmas page has 9 such links in holiday-cities.json: Incredible Texas, Best of Texas Guides, FunEx (Go Rio ages/prices), San Antonio Things To Do x4 (Light Park price, NYE), Fun 4 Alamo Kids; 3 sources already expired), G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.
+- 12-30 02Z run (Dec 29 ET): ski S1c slice 2 live 1531ef69 (Greek Peak, Snow Trails tile: "Lift hours posted for today" from their hours pages, read Dec 29, labelled a schedule); live defect GA in_app fixed 7848bf66 (visit_app event after config; live collect shows one page_view + visit_app ep.in_app). 2 trend flags dropped (NYC NYE prep video, SD Gaslamp rain: no family job). NEXT: G27 Deep Arrival links (D90), S1c more resorts/S1d, G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.

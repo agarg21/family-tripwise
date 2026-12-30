@@ -19,6 +19,7 @@ const numbers = (text) => [
 /** The copy a reader sees, without the photo credit, byline dates and links to other stories. */
 const storyCopy = (s) => [s.headline, s.title, s.description, s.what_changed, s.after, s.means_title, ...s.glance.flatMap((g) => [g.label, g.value, g.note]),
   ...(s.dates ? [s.dates.title, ...s.dates.head, s.dates.after.text ?? s.dates.after, ...s.dates.rows.map((r) => `${Number(r.date.slice(8))} ${r.occasion}`)] : []),
+  ...(s.prices ? [s.prices.title, ...s.prices.head, s.prices.after, ...s.prices.rows.flat()] : []),
   s.hub_line, ...s.means, ...s.do.map((x) => x.text ?? x), ...s.not_affected, ...s.links.map(([, t]) => t), s.photo.caption].filter(Boolean).map((x) => strip(x)).join(" . ");
 
 export function missingNumbers(s) {

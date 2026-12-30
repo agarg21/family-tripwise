@@ -15,8 +15,8 @@ export function newsOgHtml(s) {
   const data = readFileSync(join(root, "site", photo.path)).toString("base64");
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   * { box-sizing: border-box; margin: 0; }
-  body { width: 1200px; height: 630px; overflow: hidden; font-family: "DejaVu Sans", Arial, sans-serif; background: url(data:image/webp;base64,${data}) ${s.photo.focus ?? "center"} / cover; position: relative; }
-  .panel { position: absolute; left: 0; right: 0; bottom: 0; max-height: 400px; background: rgba(11,73,70,0.94); color: #fffaf2; padding: 30px 48px 28px; }
+  body { width: 1200px; height: 630px; overflow: hidden; font-family: "DejaVu Sans", Arial, sans-serif; background: url(data:image/webp;base64,${data}) ${s.photo.card_position ?? s.photo.focus ?? "center"} / cover no-repeat; position: relative; }
+  .panel { position: absolute; left: 0; right: 0; bottom: 0; max-height: 400px; background: rgba(11,73,70,${s.photo.card_position ? 1 : 0.94}); color: #fffaf2; padding: 30px 48px 28px; }
   .topic { font-size: 26px; font-weight: 800; color: #f0bd56; }
   h1 { font-size: ${s.headline.length > 70 ? 44 : 54}px; line-height: 1.16; margin-top: 10px; }
   .site { font-size: 24px; font-weight: 800; margin-top: 18px; }

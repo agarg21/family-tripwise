@@ -9500,10 +9500,6 @@
             {
               "label": "Thrill Data hours (independent, read Dec 19)",
               "url": "https://www.thrill-data.com/park-hours/seaworld-san-antonio"
-            },
-            {
-              "label": "Deep Arrival hours (independent, October data, read Dec 21)",
-              "url": "https://deeparrival.com/theme-parks/seaworld-san-antonio/park-hours/"
             }
           ],
           "extra_observed_on": "2026-12-15"
@@ -12609,7 +12605,7 @@
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": false,
-          "cost_note": "The fireworks are free to watch from Waterfront Park, per two local guides. The festival's own pages showed us no price.",
+          "cost_note": "The fireworks are free to watch from Waterfront Park, says the City of Alexandria (Dec 27). The festival's own pages showed us no Day Party price.",
           "kids": [
             "Family-friendly Day Party: six stages, one ticket for all of them; kids' performers and hands-on activities (per The Zebra)",
             "Magician Mike Rose at the Little Theatre of Alexandria, shows 3 to 7:30 p.m., ticketed by showtime (per The Zebra)",
@@ -12636,8 +12632,12 @@
               "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793"
             },
             {
-              "label": "Deep Arrival, Dec 5 (read Dec 17)",
-              "url": "https://deeparrival.com/news/first-night-alexandria-8-pm-midnight-fireworks-december-31-2026/"
+              "label": "Ticket page (read Dec 29)",
+              "url": "https://tickets.thezebra.org/events/first-night-alexandria-12-31-2026"
+            },
+            {
+              "label": "City of Alexandria: free fireworks, Dec 27 (read Dec 29)",
+              "url": "https://www.alexandriava.gov/news-citywide/2026-12-28/join-the-city-of-alexandria-for-free-new-years-eve-fireworks"
             },
             {
               "label": "Mommy Poppins listing (read Dec 17)",
@@ -12655,7 +12655,7 @@
           "outside_price": "≈ $46 for 4, per Deep Arrival (Dec 5)",
           "outside_first": true,
           "outside_glance": "for the Day Party",
-          "cost_priced": "Deep Arrival, a travel news site, gives the Day Party as $11.50 each with fees, free under 2 (Dec 5). Mommy Poppins lists $10, also free at 2 and under. Evening shows are separate tickets.",
+          "cost_priced": "Deep Arrival, a travel news site, gave the Day Party as $11.50 each with fees, free under 2 (Dec 5). Mommy Poppins lists $10, also free at 2 and under. The ticket page (read Dec 29) shows only $0 to $16.50 with fees across all First Night tickets. Evening shows are separate tickets.",
           "price_observed_on": "2026-12-17"
         },
         {
@@ -13026,7 +13026,7 @@
           },
           {
             "label": "Our New Year's Eve pick for ages 4 and 8",
-            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 for 4; the 3-hour gap is the hard part."
+            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 for 4 (per Deep Arrival, Dec 5; check live); the 3-hour gap is the hard part."
           },
           {
             "label": "No sign-up",
@@ -13042,7 +13042,7 @@
           },
           {
             "label": "Getting to the fireworks",
-            "text": "Old Town parking fills up (The NOVA Guide). A free trolley runs from King Street Metro toward City Hall, normally to 11 p.m. (Deep Arrival), so not after midnight."
+            "text": "Old Town parking fills up (The NOVA Guide). The free King Street Trolley runs from King Street Metro to City Hall, 11 a.m. to 11 p.m. on holidays too (Visit Alexandria, read Dec 29), so not after midnight."
           },
           {
             "label": "Metro home",
@@ -13084,8 +13084,8 @@
             "url": "https://secretdc.com/nbm-noon-years-eve/"
           },
           {
-            "label": "Deep Arrival, Dec 5",
-            "url": "https://deeparrival.com/news/first-night-alexandria-8-pm-midnight-fireworks-december-31-2026/"
+            "label": "Visit Alexandria: King Street Trolley (read Dec 29)",
+            "url": "https://visitalexandria.com/plan/king-street-trolley/"
           },
           {
             "label": "The NOVA Guide, Nov 13",
@@ -13465,6 +13465,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-29",
+          "until": "2027-01-03",
+          "name": "Free garden lights in Yonkers",
+          "text": "Untermyer Gardens lights its Walled Garden with over 150,000 lights, 4:30 to 8 p.m. nightly to Jan 3. Free, no reservation, free hot chocolate (gardens, Dec 29).",
+          "href": "#untermyer-illumination"
+        },
         {
           "href": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/",
           "name": "Family concert on Christmas Day",
@@ -15726,6 +15733,40 @@
             {
               "label": "Secret NYC, Dec 5 headline only, article not read (third party)",
               "url": "https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/"
+            }
+          ]
+        },
+        {
+          "id": "untermyer-illumination",
+          "name": "Grand Holiday Illumination at Untermyer Gardens, Yonkers",
+          "table_name": "Untermyer Gardens lights",
+          "place": "Untermyer Gardens, 945 North Broadway, Yonkers, Westchester",
+          "table_place": "Yonkers, NY, outside the city",
+          "dates": "Nightly to Sun Jan 3, 4:30 to 8 p.m., per the gardens (read Dec 29).",
+          "table_when": "Now to Jan 3, 4:30 to 8 p.m.",
+          "answer_when": "now to Jan 3, 4:30 to 8 p.m.",
+          "start_on": "2026-12-11",
+          "end_on": "2027-01-03",
+          "free": true,
+          "free_note": "no reservation needed",
+          "cost_note": "No ticket: admission is free and reservations are not required, per the gardens.",
+          "kids": [
+            "More than 150,000 lights in the Walled Garden, with holiday music, per the gardens",
+            "Free hot chocolate each evening, per the gardens",
+            "Opens at 4:30 p.m., before most bedtimes (our note)"
+          ],
+          "extra_label": "Getting there",
+          "extra": "Metro-North Hudson Line to Greystone, then a 15 to 20 minute walk, per MTA's Away guide (last season's listing). The gardens say parking is limited.",
+          "watch": "Only the Walled Garden is open; paths vary and there is water nearby, so hold small hands. The only restrooms are outside the Cola Center Community Building. No stroller or wheelchair notes are posted. Weather can close it: check the gardens' page the day you go.",
+          "observed_on": "2026-12-29",
+          "sources": [
+            {
+              "label": "Untermyer Gardens Conservancy: Grand Holiday Illumination 2026 (read Dec 29)",
+              "url": "https://untermyergardens.org/grand-holiday-illumination.html"
+            },
+            {
+              "label": "MTA Away: Grand Holiday Illumination, last season's listing (train and walk only)",
+              "url": "https://away.mta.info/events/grand-holiday-illumination-untermyer-gardens-yonkers"
             }
           ]
         },

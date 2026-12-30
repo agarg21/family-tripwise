@@ -278,3 +278,31 @@ test("S1c: with no count, the resort's own 'open today' or 'closed today' words 
   const night = { ...read, read_at: "2026-12-29T01:00:00.000Z", read_et: { date: "2026-12-28", time: "20:00" } };
   assert.doesNotMatch(visible(resortPage("okemo", data, "2026-12-28", null, new Date("2026-12-29T02:00:00Z"), { resorts: { okemo: night } })), /Open (today|yesterday)/, "a read outside lift hours never shows");
 });
+
+test("S1c slice 2: posted lift hours answer a no-count tile for the named day only, for 7 days after the read", async () => {
+  const { postedHoursToday } = await import("./page-generation/resort-conditions-page.mjs");
+  const ph = { url: "https://example.com/hours", quote: "Tue–Sat: 8:30a-9p | Sun: 8:30a-5p", operating_quote: "SKI SEASON IS OPEN", observed_on: "2026-12-29",
+    days: [{ from: "2026-12-29", to: "2027-01-02", dow: [2, 3, 4, 5, 6], hours: "8:30am to 9pm" }, { from: "2027-01-03", to: "2027-01-03", dow: [0], hours: "8:30am to 5pm" }] };
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2026-12-29").hours, "8:30am to 9pm");
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2027-01-03").hours, "8:30am to 5pm");
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2027-01-04"), null, "no row for the day");
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2026-12-28"), null, "before the read");
+  assert.equal(postedHoursToday({ posted_hours: { ...ph, days: [{ from: "2026-12-29", to: "2027-01-30", hours: "9am to 4pm" }] } }, "2027-01-06"), null, "older than 7 days");
+  assert.equal(postedHoursToday({ posted_hours: { ...ph, days: [{ from: "2026-12-29", to: "2027-01-02", dow: [6], hours: "9am to 4pm" }] } }, "2026-12-30"), null, "weekday must match");
+  assert.deepEqual(validateResearch({ ...rec([]), posted_hours: ph }), []);
+  assert.ok(validateResearch({ ...rec([]), posted_hours: { ...ph, quote: "" } }).some((x) => /posted_hours/.test(x)));
+  assert.ok(validateResearch({ ...rec([]), posted_hours: { ...ph, operating_quote: "" } }).some((x) => /posted_hours/.test(x)), "needs the resort's own words that it is running");
+  assert.ok(validateResearch({ ...rec([]), posted_hours: { ...ph, days: [{ from: "2026-12-29", to: "2026-12-30", hours: "open daily" }] } }).some((x) => /bad day row/.test(x)));
+  // Every research file with posted hours: on its read day with no count, the tile leads with that day's schedule,
+  // labelled as a schedule; with no row for the day it still says "Check the resort".
+  for (const slug of researchSlugs().filter((s) => researchFor(s).posted_hours && researchOnlySlugs().includes(s))) {
+    const h = researchFor(slug).posted_hours;
+    const day = h.days.map((d) => d.from).find((d) => d >= h.observed_on) ?? h.observed_on;
+    const want = postedHoursToday({ posted_hours: h }, day);
+    const tile = visible(resortPage(slug, undefined, day, null, new Date(`${day}T17:00:00Z`), { resorts: {} })).match(/Is it open today\?\s+([\s\S]{0,300})/)?.[1] ?? "";
+    assert.ok(want, `${slug}: no posted row for ${day}`);
+    assert.match(tile, new RegExp(`^Lift hours posted for today: ${want.hours}\\s+From [\\s\\S]*a schedule, not a live check\\.`), slug);
+    const late = visible(resortPage(slug, undefined, "2027-12-01", null, new Date("2027-12-01T17:00:00Z"), { resorts: {} }));
+    assert.doesNotMatch(late, /Lift hours posted for today/, slug);
+  }
+});

@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "f061388a868d2689c24df4f3da068c07f39981c5b463c05ed749ca498aa73d88",
+      "sha256": "b92ba8c488d5a038f2210809ac5d799beefd25a9899a17eb3ecc8a9a8b3c7b25",
       "lastmod": "2026-12-29"
     },
     "about.html": {
@@ -26,7 +26,7 @@
       "lastmod": "2026-11-08"
     },
     "this-week/index.html": {
-      "sha256": "7aaa16b5bc432e3972a6bf20212f73c1d1c6e7f001d946dc80e4c858388068b1",
+      "sha256": "7f12163386acd2fcbddbcf5102be7b42dc4bbc597019d73fcfc5e502da1df6d9",
       "lastmod": "2026-12-29"
     },
     "deals/index.html": {
@@ -78,15 +78,15 @@
       "lastmod": "2026-12-29"
     },
     "holidays/san-antonio-christmas-with-kids.html": {
-      "sha256": "3202a56f04ed11f689cc8ad475af4e5279258a93513a0d08f0853024217123dd",
+      "sha256": "00b5db80f9c59938526701bea5e77692f95a6c9a0d4a4ebbb91fa8819e5d4408",
       "lastmod": "2026-12-29"
     },
     "holidays/washington-dc-christmas-with-kids.html": {
-      "sha256": "c6cca73f6285e8f8c48b1b6d81d2d96e2a309dfc833107d589fe8d08e13ee4a8",
+      "sha256": "76d54d98997cd63d9e55edc691df2c3968af1718bad0670bc1291b660d9bf534",
       "lastmod": "2026-12-29"
     },
     "holidays/new-york-city-christmas-with-kids.html": {
-      "sha256": "87bf2f48a3d1a353cb8e10d36337000442c4580f0ece35cdd30429afd031b4f0",
+      "sha256": "0f28560c4f117edac93681b27f6d13e4a2e3096c65176872507eab08395b509d",
       "lastmod": "2026-12-29"
     },
     "holidays/chicago-christmas-with-kids.html": {
@@ -338,7 +338,7 @@
       "lastmod": "2026-12-29"
     },
     "ski/greek-peak-conditions.html": {
-      "sha256": "f91d9815348d7a40f36e643d5a712b067b0bcef19fd28abc390954ca089b906a",
+      "sha256": "4dd2e47120fd563b079a7630a1eb86c4099c4e138d7372162e9837b064b58e5d",
       "lastmod": "2026-12-29"
     },
     "ski/hidden-valley-pa-conditions.html": {
@@ -406,7 +406,7 @@
       "lastmod": "2026-12-29"
     },
     "ski/snow-trails-conditions.html": {
-      "sha256": "73145c534cad8d3ba2005c6fdbe6c6c42a2f2538fa4387cbb4ee50c1e7960988",
+      "sha256": "536a95c30d237e6a5c24f6a4cf8fae6de818b3daf277cb038393694ed5db3c32",
       "lastmod": "2026-12-29"
     },
     "ski/snowbasin-conditions.html": {
@@ -494,15 +494,19 @@
       "lastmod": "2026-12-29"
     },
     "news/index.html": {
-      "sha256": "c823c86d5f82e6750092e0fddfa41a581a0ad084abb02ffc5904ee30955bd2c0",
+      "sha256": "f12098db78bab0e03d8c339473fa255f56cc706ccc96267f0dcae0c4cc841771",
+      "lastmod": "2026-12-29"
+    },
+    "news/hatteras-ocracoke-ferry-toll-2027.html": {
+      "sha256": "5af2486a2f922b91e2eb7788b8ac971f09e0ff841ee053ed55823a77ad813417",
       "lastmod": "2026-12-29"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "883d35083560d8210c93ed0d8a7634c40f417cb110a3d77c935605700e7763fd",
+      "sha256": "9b1523701e06172fb5848687313a60faf5c469b9b2790664af3c3ec53fe9f4d9",
       "lastmod": "2026-12-29"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "8ffe34076a40c91febf788a2d46848382d8cb557a40669066d20f9b8f7efb191",
+      "sha256": "c1b93254861894ff4e81d0cb735d126e85d693a795c8489bc27d70adffdc5b3e",
       "lastmod": "2026-12-29"
     },
     "free-museum-days/chicago.html": {

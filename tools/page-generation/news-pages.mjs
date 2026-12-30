@@ -148,6 +148,18 @@ ${s.dates.rows.map((r) => `              <tr${r.date < today ? ' class="news-pas
         </div>
         ${current([s.dates.after], today).map((x) => `<p>${e(x)}</p>`).join("")}
       </section>
+` : ""}${s.prices ? `      <section class="container page-section" aria-labelledby="news-prices">
+        <h2 id="news-prices">${e(s.prices.title)}</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table news-price-table">
+            <thead><tr>${s.prices.head.map((h) => `<th scope="col">${e(h)}</th>`).join("")}</tr></thead>
+            <tbody>
+${s.prices.rows.map(([name, before, now]) => `              <tr><th scope="row">${e(name)}</th><td>${e(before)}</td><td class="holiday-cost">${e(now)}</td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <p>${e(s.prices.after)}</p>
+      </section>
 ` : ""}      <section class="container page-section" aria-labelledby="news-means">
         <h2 id="news-means">${e(s.means_title ?? "What it means for a family of 4")}</h2>
         ${bullets(s.means)}
