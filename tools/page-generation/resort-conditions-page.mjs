@@ -669,8 +669,13 @@ function readCard(r, read, today, fc = "", observed = "") {
   }
   const stall = stallApplies(read) ? stalledCams(r, today) : "";
   if (stall) return wrap(tile("What our webcam check shows", "Cam pictures not updating", `${stall} Its cam page also has video views; we don't read those.`), "");
+  // R5 (D84): never read (or not published) means our process is no answer: link the resort's own cam page.
+  // No cam names or counts here: many are our reader's own descriptive labels, not the resort's (integrity P2 12-30).
+  if (read.state === "none" && !read.js && !read.had && !r.history_below) {
+    return wrap(tile("On the cams", `<a href="${e(r.cam_page)}">${poss(r.name)} webcams</a>`, "Its own webcam pictures: look at today's snow before you go."), "");
+  }
   if (read.state === "none") {
-    return wrap(tile("What our webcam check shows", "No cam read right now", `${read.js ? "" : r.history_below || read.had ? "No recent cam read from us. " : "No cam read from us yet. "}${e(read.reason)}${hist}`), "");
+    return wrap(tile("What our webcam check shows", "No cam read right now", `${read.js ? "" : "No recent cam read from us. "}${e(read.reason)}${hist}`), "");
   }
   if (read.status === "No read" || !read.cams_used) {
     return wrap(tile("What our webcam check shows", "No cam read right now", `Our program could not read the pictures (checked ${e(localTime(read.read_at, r))} ${zoneLabel(r)}).${hist}`), "");

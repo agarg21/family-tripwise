@@ -21,7 +21,9 @@ test("resort data validates", () => {
 test("no feed or an unpublished resort shows No read and no condition claims", () => {
   for (const f of [null, feed({ publish: false })]) {
     const html = visible(resortPage("okemo", resortData(), "2026-11-14", f, now));
-    assert.match(html, /No cam read from us yet/);
+    // R5 (D84): no read yet names the resort's own cam and links it, not our process.
+    assert.match(html, /On the cams\s+Okemo(?:'|&#39;)s webcams\s+Its own webcam pictures: look at today(?:'|&#39;)s snow before you go\./);
+    assert.doesNotMatch(html, /No cam read from us yet|accuracy check/);
     assert.doesNotMatch(html, /Fresh snow:|Snow stake:|Looks good/);
     assert.match(html, /Opens Sat, Nov 21 at 9 a.m./);
   }
@@ -120,7 +122,7 @@ test("the resort's own status leads with a short dated chip (persona review 11-1
   const data = resortData();
   const ms = visible(resortPage("mount-snow", data, "2026-11-23"));
   assert.match(ms, /Is it open\?\s+No lifts open when we checked Nov\s23\s*Mount Snow&#39;s\s+lift and terrain status page\s+showed 0 of 19 lifts/);
-  assert.ok(ms.indexOf("Is it open?") < ms.indexOf("What our webcam check shows"), "status before the cam read");
+  assert.ok(ms.indexOf("Is it open?") < ms.indexOf("On the cams"), "status before the cam tile");
   assert.doesNotMatch(visible(resortPage("mount-snow", data, "2026-12-01", null, new Date("2026-12-01T15:30:00Z"), NO_CODE_READS)), /No lifts open/, "the hand-typed lift count drops 7 days after its read");
   const ok = visible(resortPage("okemo", data, "2026-11-16"));
   assert.match(ok, /Not open yet\s*Opens Sat, Nov 21 at 9 a.m./);
@@ -269,7 +271,7 @@ test("page script: fetches the feed once on open (no cookies, no referrer), draw
   const drawn = drawnRead("okemo", resortData(), "2026-12-19", feed(), now).card;
   assert.equal((await run(built, () => ({ ok: false, status: 503 }))).card, drawn, "fetch failure keeps the deploy-time read");
   assert.equal((await run(built, ok(feed({ read_at: "2026-12-19T14:00:00Z", status: "Busy" })))).card, drawn, "an older fetched read is ignored");
-  assert.match((await run(built, ok(feed({ publish: false })))).card, /No cam read from us yet/, "an unpublished resort in the newer feed hides the read");
+  assert.match((await run(built, ok(feed({ publish: false })))).card, /On the cams[\s\S]*mountain-cams\.aspx">Okemo(?:'|&#39;)s webcams<\/a>/, "an unpublished resort in the newer feed hides the read");
   // No new fetch result: the minute timer re-ages the read past 6 hours (integrity review 11-16).
   {
     const config = unescape(built.match(/data-cam-read="([^"]+)"/)[1]);
@@ -966,7 +968,7 @@ test("NWS snow forecast (D61): drawn only while 12 hours old or less, labelled a
   assert.match(visible(drawnRead("okemo", resortData(), "2026-12-19", withRead, now).card), /New snow coming\?[\s\S]*NWS/);
   const unpublished = feed({ publish: false, forecast: fc() });
   const dark = visible(drawnRead("okemo", resortData(), "2026-12-19", unpublished, now).card);
-  assert.match(dark, /New snow coming\?[\s\S]*No cam read from us yet/);
+  assert.match(dark, /New snow coming\?[\s\S]*On the cams\s+Okemo(?:'|&#39;)s webcams/);
   for (const f of [withRead, unpublished]) assert.match(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /New snow coming\?[\s\S]*next 24 hours[\s\S]*NWS\s+8:18am ET/);
   for (const f of [feed({ forecast: fc({ fetched_at: "2026-12-19T03:30:00Z" }) }), feed({ publish: false, forecast: fc({ fetched_at: "2026-12-19T03:30:00Z" }) })]) assert.doesNotMatch(visible(resortPage("okemo", resortData(), "2026-12-19", f, now)), /next 24 hours|NWS \d/, "over 12 hours old at build: not in the page text");
   // Page script: a stored forecast draws on an unpublished page, and is dropped once 12 hours old.
