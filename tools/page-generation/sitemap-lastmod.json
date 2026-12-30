@@ -2,8 +2,8 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "b92ba8c488d5a038f2210809ac5d799beefd25a9899a17eb3ecc8a9a8b3c7b25",
-      "lastmod": "2026-12-29"
+      "sha256": "1bd5d235b5df41021395b3e408d9a500ebdbb17417b5b8a654730b33a463840d",
+      "lastmod": "2026-12-30"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -498,20 +498,32 @@
       "lastmod": "2026-12-30"
     },
     "news/index.html": {
-      "sha256": "f12098db78bab0e03d8c339473fa255f56cc706ccc96267f0dcae0c4cc841771",
-      "lastmod": "2026-12-29"
+      "sha256": "3e3a6fd954aa1d248353389587b98f7336e4886d0c3b6f1082e3346387709275",
+      "lastmod": "2026-12-30"
+    },
+    "news/bishop-museum-honolulu-free-friday-nights-2027.html": {
+      "sha256": "b8328bcf38cb090409da094feed16c4eeb1b781ef6336af63c6c23ffcdc0ab0b",
+      "lastmod": "2026-12-30"
+    },
+    "news/carlos-museum-atlanta-free-admission-2027.html": {
+      "sha256": "6eb77cb1a5116b6d35a3c7c02beea6ee57adef07bdc4ad303b8928ade3d71378",
+      "lastmod": "2026-12-30"
+    },
+    "news/florida-free-museum-day-january-4-2027.html": {
+      "sha256": "840971cd9fe45ba110f6cd4157fa83e46104d65720995dd7e7cbabaf73fff936",
+      "lastmod": "2026-12-30"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "5af2486a2f922b91e2eb7788b8ac971f09e0ff841ee053ed55823a77ad813417",
-      "lastmod": "2026-12-29"
+      "sha256": "59f3b6d63fc39260792516977c0c44424eaf20918d18a4129590e63b58d8faa9",
+      "lastmod": "2026-12-30"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "9b1523701e06172fb5848687313a60faf5c469b9b2790664af3c3ec53fe9f4d9",
-      "lastmod": "2026-12-29"
+      "sha256": "5696cacc6703286e98a9137d2014bfc1f04f1656454480bf0e05deef6b4da26a",
+      "lastmod": "2026-12-30"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "c1b93254861894ff4e81d0cb735d126e85d693a795c8489bc27d70adffdc5b3e",
-      "lastmod": "2026-12-29"
+      "sha256": "aa69b1ef95260c33a987991b3b5b3104ac09e15babfd00e5dd74c2fdb5bd8cb3",
+      "lastmod": "2026-12-30"
     },
     "free-museum-days/chicago.html": {
       "sha256": "00a7504ed9296f251b39976dca51c512fa477bab583bf40540f241020c25db24",

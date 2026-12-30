@@ -38,13 +38,15 @@ export const newsUrls = (stories = readNewsStories()) => (stories.length ? [news
 export const passed = (s, today) => Boolean(s.ends_on) && today > s.ends_on;
 /** Headline HTML that never splits "Jan 18" or "5 free days" across two lines. */
 const head = (s) => e(s.headline).replace(/\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*) (\d)/g, "$1&nbsp;$2").replace(/(\d) to (\d)/g, "$1&nbsp;to&nbsp;$2").replace(/\b(\d+) free days\b/g, "$1&nbsp;free&nbsp;days");
+/** Table heads and short labels: keep "Jan 4" on one line. */
+const nbDate = (v) => e(v).replace(/\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*) (\d)/g, "$1&nbsp;$2");
 /** A bullet is a string, or { text, until }: advice that leaves the page after its last date. */
 const current = (items, today) => items.filter((x) => typeof x === "string" || today <= x.until).map((x) => x.text ?? x);
 /** "@next_date" in a glance value becomes the first listed date that has not passed. */
 function glanceValue(s, value, today) {
   if (value !== "@next_date") return value;
   const next = s.dates.rows.find((r) => r.date >= today);
-  return next ? shortDay(next.date) : "None left";
+  return next ? `${shortDay(next.date)}${next.tbc ? ", to be confirmed" : ""}` : "None left";
 }
 
 // The AI author and the accountable editor by name (owner D63). Stories go out the same day without waiting for
@@ -55,7 +57,8 @@ const byline = (s) => `<p class="contributor-credit">By <a href="../${milesContr
 function photoFigure(s, { lazy = false } = {}) {
   const img = imageLock[s.photo.slug];
   if (!img) throw new Error(`news ${s.slug}: photo ${s.photo.slug} is not self-hosted`);
-  const licence = img.license_url ? `<a href="${e(img.license_url)}">${e(img.license)}</a>` : e(img.license);
+  const name = img.license === "CC0" ? "CC0 (public domain)" : img.license;
+  const licence = img.license_url ? `<a href="${e(img.license_url)}">${e(name)}</a>` : e(name);
   return `<figure class="licensed-photo hero-photo">
           <img src="../${e(img.path)}"${s.photo.focus ? ` style="object-position:${e(s.photo.focus)}"` : ""} alt="${e(s.photo.alt)}" width="${img.width}" height="${img.height}" ${lazy ? 'loading="lazy"' : 'loading="eager" fetchpriority="high"'} decoding="async">
           <figcaption>${e(s.photo.caption)} Photo: ${e(img.artist.split(" from ")[0])} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${licence}. Resized and cropped.</figcaption>
@@ -142,7 +145,7 @@ ${s.dates ? `      <section class="container page-section" aria-labelledby="news
           <table class="holiday-table news-dates-table">
             <thead><tr>${s.dates.head.map((h) => `<th scope="col">${e(h)}</th>`).join("")}</tr></thead>
             <tbody>
-${s.dates.rows.map((r) => `              <tr${r.date < today ? ' class="news-past"' : ""}><th scope="row">${e(shortMonthDay(r.date))}${r.date < today ? "<small>Passed</small>" : ""}</th><td>${e(weekday(r.date))}</td><td>${e(r.occasion)}</td></tr>`).join("\n")}
+${s.dates.rows.map((r) => `              <tr${r.date < today ? ' class="news-past"' : ""}><th scope="row">${e(shortMonthDay(r.date))}${r.date < today ? "<small>Passed</small>" : ""}</th>${s.dates.hide_day ? "" : `<td>${e(weekday(r.date))}</td>`}<td>${e(r.occasion)}</td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>
@@ -152,7 +155,7 @@ ${s.dates.rows.map((r) => `              <tr${r.date < today ? ' class="news-pas
         <h2 id="news-prices">${e(s.prices.title)}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table news-price-table">
-            <thead><tr>${s.prices.head.map((h) => `<th scope="col">${e(h)}</th>`).join("")}</tr></thead>
+            <thead><tr>${s.prices.head.map((h) => `<th scope="col">${nbDate(h)}</th>`).join("")}</tr></thead>
             <tbody>
 ${s.prices.rows.map(([name, before, now]) => `              <tr><th scope="row">${e(name)}</th><td>${e(before)}</td><td class="holiday-cost">${e(now)}</td></tr>`).join("\n")}
             </tbody>
@@ -160,22 +163,29 @@ ${s.prices.rows.map(([name, before, now]) => `              <tr><th scope="row">
         </div>
         <p>${e(s.prices.after)}</p>
       </section>
+` : ""}${s.places ? `      <section class="container page-section news-places" aria-labelledby="news-places">
+        <h2 id="news-places">${e(s.places.title)}</h2>
+        <p>${e(s.places.intro)}</p>
+        <details class="ds-card-more"><summary>See the full list</summary>
+          ${bullets(s.places.rows.map(([area, names]) => `<strong>${e(area)}:</strong> ${e(names)}`))}
+        </details>
+      </section>
 ` : ""}      <section class="container page-section" aria-labelledby="news-means">
         <h2 id="news-means">${e(s.means_title ?? "What it means for a family of 4")}</h2>
         ${bullets(s.means)}
       </section>
-      <section class="container page-section" aria-labelledby="news-do">
+${current(s.do, today).length ? `      <section class="container page-section" aria-labelledby="news-do">
         <h2 id="news-do">What to do</h2>
         ${bullets(current(s.do, today))}
       </section>
-      <section class="container page-section" aria-labelledby="news-not">
+` : ""}      <section class="container page-section" aria-labelledby="news-not">
         <h2 id="news-not">Who it doesn&#39;t affect</h2>
         ${bullets(s.not_affected)}
         ${s.links.map(([href, text]) => `<p class="news-guide"><a href="../${e(href)}">${e(text)}</a></p>`).join("\n        ")}
       </section>
       <section class="container trust-panel news-sources" id="how-we-check" aria-label="Sources">
         <p><strong>Source:</strong> <a href="${e(primary.url)}">${e(primary.name)}</a>, read ${e(longDate(primary.read_on))}.</p>
-        <details class="ds-card-more"><summary>All ${s.sources.length} official pages we read</summary>
+        <details class="ds-card-more"><summary>${s.sources.length === 2 ? "Both" : `All ${s.sources.length}`} official pages we read</summary>
           <ul>
 ${s.sources.map((x) => `            <li><a href="${e(x.url)}">${e(x.name)}</a>, read ${e(longDate(x.read_on))}</li>`).join("\n")}
           </ul>

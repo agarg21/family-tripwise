@@ -1,0 +1,325 @@
+{
+  "slug": "carlos-museum-atlanta-free-admission-2027",
+  "topic": "Atlanta",
+  "headline": "Atlanta's Carlos Museum is free for everyone from Jan 6, 2027",
+  "title": "Carlos Museum Atlanta Free Admission Starts Jan 6, 2027",
+  "description": "Emory's Carlos Museum in Atlanta drops its ticket price on January 6, 2027. A family of 4 paid up to $36. New hours, parking costs and free kids' days.",
+  "published_at": "2026-12-30T07:49:00-05:00",
+  "updated_at": "2026-12-30T07:49:00-05:00",
+  "photo": {
+    "slug": "atlanta-carlos-museum-entrance-2010",
+    "focus": "50% 30%",
+    "alt": "The white marble front of the Michael C. Carlos Museum, with a path across a lawn to its doors.",
+    "caption": "The Michael C. Carlos Museum on Emory's campus, July 2010 (an older photo).",
+    "numbers": [
+      "2010"
+    ],
+    "basis": "Wikimedia Commons date read by the photo search 2026-12-30: 2010-07-09"
+  },
+  "what_changed": "The Michael C. Carlos Museum, Emory University's art and ancient history museum in Atlanta, stops charging admission on Wednesday, January 6, 2027. Special exhibitions are free too.",
+  "glance": [
+    {
+      "label": "Family of 4",
+      "value": "$0",
+      "note": "Was $36 with 2 kids aged 6 to 17, or $20 with 2 kids under 6."
+    },
+    {
+      "label": "Free from",
+      "value": "Wed, Jan 6",
+      "note": "Every open day, for everyone. No end date is given."
+    },
+    {
+      "label": "New hours",
+      "value": "Wed to Sun",
+      "note": "Wednesday to Saturday 10 a.m. to 5 p.m., Sunday 12 to 5 p.m. From January 6, closed Tuesdays too."
+    }
+  ],
+  "prices": {
+    "title": "What tickets cost",
+    "head": [
+      "Visitor",
+      "Old price",
+      "From Jan 6"
+    ],
+    "rows": [
+      [
+        "Adult",
+        "$10",
+        "Free"
+      ],
+      [
+        "Child 6 to 17, or senior",
+        "$8",
+        "Free"
+      ],
+      [
+        "Child 5 and under",
+        "Free",
+        "Free"
+      ],
+      [
+        "Family of 4, kids 6 to 17",
+        "$36",
+        "Free"
+      ]
+    ],
+    "after": "Old prices are from the museum's visit page, read December 29."
+  },
+  "means": [
+    "<strong>Go on a weekend and the whole visit can cost $0.</strong> The 2 visitor decks the museum lists, Fishburne and Oxford Road, are free on Saturday and Sunday.",
+    "<strong>On a weekday, parking is the cost.</strong> The decks charge $9 for 1 to 2 hours and $11 for 2 to 3 hours in the daytime.",
+    "<strong>There is something for kids to do.</strong> The museum lends free activity packs and family guides at its information desk. One Sunday a month in the academic year, families can also make art for free."
+  ],
+  "do": [
+    {
+      "text": "<strong>Planning a visit before January 6?</strong> Wait if you can. The old prices apply until then.",
+      "until": "2027-01-05"
+    },
+    {
+      "text": "<strong>Want art making too?</strong> Sunday FUNdays run 12 to 4 p.m. with no sign-up. Dates listed: February 7, March 7 and April 4.",
+      "until": "2027-04-04"
+    },
+    {
+      "text": "<strong>Kids aged 3 to 6?</strong> Artful Stories pairs a picture book with an art project, 10 to 11 a.m. on January 16, February 20, March 20 and April 17.",
+      "until": "2027-04-17"
+    },
+    "<strong>Check the <a href=\"https://carlos.emory.edu/childrens-and-family-programs\">family page</a></strong> for dates, sign-up and cost. On December 30 it gave no price for Artful Stories.",
+    "<strong>Go often?</strong> Membership becomes free as well, with early sign-up for some programs."
+  ],
+  "not_affected": [
+    "Kids 5 and under, and college students with ID: they already got in free.",
+    "School and adult groups: guided tours still have a fee and need 2 weeks' notice."
+  ],
+  "links": [
+    [
+      "news/national-park-free-days-2027.html",
+      "More free days out: the 2027 dates when national parks are free"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "news",
+      "name": "Emory University news release, December 16",
+      "url": "https://news.emory.edu/stories/2026/12/carlos-museum-offer-free-admission-and-membership-beginning-january",
+      "read_on": "2026-12-30",
+      "primary": true
+    },
+    {
+      "id": "visit",
+      "name": "Carlos Museum, hours and admission",
+      "url": "https://carlos.emory.edu/visit",
+      "read_on": "2026-12-29"
+    },
+    {
+      "id": "family",
+      "name": "Carlos Museum, children's and family programs",
+      "url": "https://carlos.emory.edu/childrens-and-family-programs",
+      "read_on": "2026-12-30"
+    },
+    {
+      "id": "parking",
+      "name": "Carlos Museum, directions and parking",
+      "url": "https://carlos.emory.edu/parking",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "facts": [
+    {
+      "says": "Headline",
+      "quote": "Carlos Museum to offer free admission and membership beginning in January",
+      "source": "news"
+    },
+    {
+      "says": "Start",
+      "quote": "beginning Wednesday, Jan. 6, 2027",
+      "source": "news"
+    },
+    {
+      "says": "What is free",
+      "quote": "free admission will extend to all museum collections and temporary exhibitions",
+      "source": "news"
+    },
+    {
+      "says": "Membership",
+      "quote": "museum membership will also be free",
+      "source": "news"
+    },
+    {
+      "says": "Member perks",
+      "quote": "invitations to members-only events, priority registration for select programs",
+      "source": "news"
+    },
+    {
+      "says": "New hours, weekdays and Saturday",
+      "quote": "Wednesday through Saturday from 10 a.m.-5 p.m.",
+      "source": "news"
+    },
+    {
+      "says": "New hours, Sunday",
+      "quote": "Sunday from 12-5 p.m.",
+      "source": "news"
+    },
+    {
+      "says": "Tours cost",
+      "quote": "There will be a fee for K-12 and adult groups.",
+      "source": "news"
+    },
+    {
+      "says": "Tours need notice",
+      "quote": "at least two weeks' advance registration",
+      "source": "news"
+    },
+    {
+      "says": "Old hours included Tuesday",
+      "quote": "Tuesday - Saturday 10 a.m. – 5 p.m.",
+      "source": "visit"
+    },
+    {
+      "says": "Old adult price",
+      "quote": "$10 | Adults",
+      "source": "visit"
+    },
+    {
+      "says": "Old child and senior price",
+      "quote": "$8 | Seniors and children ages 6-17",
+      "source": "visit"
+    },
+    {
+      "says": "Already free",
+      "quote": "Children ages 5 and under",
+      "source": "visit"
+    },
+    {
+      "says": "Already free",
+      "quote": "College and university students with valid ID",
+      "source": "visit"
+    },
+    {
+      "says": "Sunday FUNdays",
+      "quote": "free admission and drop-in studio activities for families from 12 - 4 p.m.",
+      "source": "family"
+    },
+    {
+      "says": "Sunday FUNday hours (first Sunday of the month in the academic year)",
+      "quote": "12 PM - 4 PM",
+      "source": "family"
+    },
+    {
+      "says": "Sunday FUNday",
+      "quote": "Feb. 7, 2027",
+      "source": "family"
+    },
+    {
+      "says": "Sunday FUNday",
+      "quote": "Mar. 7, 2027",
+      "source": "family"
+    },
+    {
+      "says": "Sunday FUNday",
+      "quote": "Apr. 4, 2027",
+      "source": "family"
+    },
+    {
+      "says": "Artful Stories ages",
+      "quote": "Artful Stories for ages 3-6",
+      "source": "family"
+    },
+    {
+      "says": "Artful Stories time",
+      "quote": "10 AM - 11 AM",
+      "source": "family"
+    },
+    {
+      "says": "Artful Stories",
+      "quote": "Jan. 16, 2027",
+      "source": "family"
+    },
+    {
+      "says": "Artful Stories",
+      "quote": "Feb. 20, 2027",
+      "source": "family"
+    },
+    {
+      "says": "Artful Stories",
+      "quote": "Mar. 20, 2027",
+      "source": "family"
+    },
+    {
+      "says": "Artful Stories",
+      "quote": "Apr. 17, 2027",
+      "source": "family"
+    },
+    {
+      "says": "SmARTy Packs",
+      "quote": "check out from the information desk on Level One at no charge",
+      "source": "family"
+    },
+    {
+      "says": "Family Guides",
+      "quote": "available at no charge at the Information Desk on Level One",
+      "source": "family"
+    },
+    {
+      "says": "Sunday FUNdays, during the academic year",
+      "quote": "hands-on artmaking for families one Sunday each month",
+      "source": "news"
+    },
+    {
+      "says": "Fishburne Deck",
+      "quote": "Fishburne Deck parking is free after 5 PM Monday through Friday and on weekends",
+      "source": "parking"
+    },
+    {
+      "says": "Oxford Road deck",
+      "quote": "free after 7 PM Monday through Friday and on weekends",
+      "source": "parking"
+    },
+    {
+      "says": "Parking, 1 to 2 hours",
+      "quote": "$9 | 1 — 2 hours",
+      "source": "parking"
+    },
+    {
+      "says": "Parking, 2 to 3 hours",
+      "quote": "$11 | 2 — 3 hours",
+      "source": "parking"
+    }
+  ],
+  "computed": [
+    {
+      "value": "36",
+      "how": "2 x $10 + 2 x $8 = $36"
+    },
+    {
+      "value": "20",
+      "how": "2 x $10, kids 5 and under free = $20"
+    },
+    {
+      "value": "0",
+      "how": "4 x $0 from January 6; weekend parking also $0"
+    },
+    {
+      "value": "4",
+      "how": "family of 4: 2 adults and 2 kids"
+    },
+    {
+      "value": "2",
+      "how": "2 visitor decks named on the parking page: Fishburne and Oxford Road; 2 adults, 2 kids"
+    },
+    {
+      "value": "29",
+      "how": "visit page read December 29, 2026",
+      "dates": [
+        "12-29"
+      ]
+    },
+    {
+      "value": "30",
+      "how": "family page read December 30, 2026",
+      "dates": [
+        "12-30"
+      ]
+    }
+  ],
+  "hub_line": "A family of 4 used to pay $36. Weekend parking is free"
+}

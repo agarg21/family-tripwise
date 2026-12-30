@@ -16,6 +16,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-17"
   },
+  "atlanta-carlos-museum-entrance-2010": {
+    "file": "Michael_C._Carlos_Museum,_Atlanta_(10453374255).jpg",
+    "path": "images/atlanta-carlos-museum-entrance-2010.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 179354,
+    "webp_quality": 74,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Michael_C._Carlos_Museum,_Atlanta_(10453374255).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Michael_C._Carlos_Museum%2C_Atlanta_%2810453374255%29.jpg/1920px-Michael_C._Carlos_Museum%2C_Atlanta_%2810453374255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4752,
+    "original_height": 3168,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gary Todd from Xinzheng, China",
+    "credit": "Michael C. Carlos Museum, Atlanta",
+    "observed_on": "2026-12-30"
+  },
   "atlantis-mayan-temple-slides": {
     "file": "Mayan_Temple_Slides_at_Atlantis_1.jpg",
     "path": "images/atlantis-mayan-temple-slides.webp",
@@ -646,6 +663,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-05"
   },
+  "florida-museum-shark-jaws-2024": {
+    "file": "Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville,_Florida,_US,_on_13_March_2024.jpg",
+    "path": "images/florida-museum-shark-jaws-2024.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 108968,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville,_Florida,_US,_on_13_March_2024.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville%2C_Florida%2C_US%2C_on_13_March_2024.jpg/1920px-Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville%2C_Florida%2C_US%2C_on_13_March_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5184,
+    "original_height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MatthewHoobin",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
   "grand-canyon-mather-point-view": {
     "file": "Grand_Canyon_-_South_Rim_-_Mather_Point_(50720710687).jpg",
     "path": "images/grand-canyon-mather-point-view.webp",
@@ -747,6 +781,23 @@
     "artist": "Aidanmcl",
     "credit": "Own work",
     "observed_on": "2026-11-18"
+  },
+  "honolulu-bishop-museum-hawaiian-hall-2015": {
+    "file": "Bishop_Museum_-_Hawaiian_Hall_(22471241648).jpg",
+    "path": "images/honolulu-bishop-museum-hawaiian-hall-2015.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 193160,
+    "webp_quality": 56,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bishop_Museum_-_Hawaiian_Hall_(22471241648).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bishop_Museum_-_Hawaiian_Hall_%2822471241648%29.jpg/1920px-Bishop_Museum_-_Hawaiian_Hall_%2822471241648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5472,
+    "original_height": 3648,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Daniel Ramirez from Honolulu, USA",
+    "credit": "Bishop Museum - Hawaiian Hall",
+    "observed_on": "2026-12-30"
   },
   "hotel-del-coronado-christmas-2010": {
     "file": "Christmas_at_the_Hotel_del_Coronado_-_5272734020.jpg",

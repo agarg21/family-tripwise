@@ -1,0 +1,334 @@
+{
+  "slug": "bishop-museum-honolulu-free-friday-nights-2027",
+  "topic": "Honolulu",
+  "headline": "Honolulu's Bishop Museum goes free one Friday night a month from Jan 8, 2027",
+  "title": "Bishop Museum Free Friday Nights Start Jan 8, 2027",
+  "description": "Bishop Museum in Honolulu is free on the second Friday night of each month from January 8, 2027. A family of 4 normally pays $119.80 or more.",
+  "published_at": "2026-12-30T07:49:00-05:00",
+  "updated_at": "2026-12-30T07:49:00-05:00",
+  "ends_on": "2027-12-10",
+  "photo": {
+    "slug": "honolulu-bishop-museum-hawaiian-hall-2015",
+    "focus": "60% 15%",
+    "alt": "A life-size whale hangs over a grass house and wooden canoes in the museum's Hawaiian Hall.",
+    "caption": "Hawaiian Hall at Bishop Museum, July 2015 (an older photo).",
+    "numbers": [
+      "2015"
+    ],
+    "basis": "Wikimedia Commons date read by the photo search 2026-12-30: 2015-07-02"
+  },
+  "what_changed": "Bishop Museum, Hawaii's big history and science museum, opens free on Friday, January 8, 2027, 5 to 9 p.m., galleries included, with a night market. It repeats on the second Friday of each month.",
+  "glance": [
+    {
+      "label": "Family of 4",
+      "value": "$0",
+      "note": "A daytime visit costs $119.80 to $139.80 for 2 adults and 2 kids aged 4 to 17."
+    },
+    {
+      "label": "Next free night",
+      "value": "@next_date",
+      "note": "5 to 9 p.m., on the second Friday of each month."
+    },
+    {
+      "label": "Parking",
+      "value": "Free",
+      "note": "On market nights."
+    }
+  ],
+  "dates": {
+    "title": "Free Friday nights in 2027",
+    "head": [
+      "Date",
+      "What's on"
+    ],
+    "hide_day": true,
+    "rows": [
+      {
+        "date": "2027-01-08",
+        "occasion": "First free night"
+      },
+      {
+        "date": "2027-02-12",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-03-12",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-04-09",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-05-14",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-06-11",
+        "occasion": "Night market, celebrating the Cats & Dogs exhibition"
+      },
+      {
+        "date": "2027-07-09",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-08-13",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-09-10",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-10-08",
+        "occasion": "Night market, celebrating the Cars in Paradise exhibition"
+      },
+      {
+        "date": "2027-11-12",
+        "occasion": "Night market"
+      },
+      {
+        "date": "2027-12-10",
+        "occasion": "Date to be confirmed",
+        "tbc": true
+      }
+    ],
+    "after": "January to November dates are from the museum's release. For December it prints \"Friday, Dec. 12\", but that is a Sunday. The second Friday is December 10, so check before you go."
+  },
+  "means": [
+    "<strong>You see the museum, not just the market.</strong> Galleries and exhibitions are open free, including Hawaiian Hall and the Mamiya Science Adventure Center.",
+    "<strong>Bring money for dinner.</strong> There are food vendors, local craft stalls and live Hawaiian music. The museum doesn't say any food is free.",
+    "<strong>Hawaii residents save too.</strong> Their daytime price for the same family is $71.80 to $91.80."
+  ],
+  "do": [
+    "<strong>Little kids? Arrive at 5 p.m.</strong> and see the galleries first.",
+    "<strong>Check your date</strong> in the <a href=\"https://news.bishopmuseum.org/releases/bishop-museum-announces-free-monthly-event-january-2027\">museum's release</a> (we read it December 30) or on its calendar. The event is called the Kaiwi‘ula Night Market.",
+    "<strong>Want the planetarium?</strong> The release doesn't say if shows are free that night. In the daytime they cost $3 each on top of admission.",
+    "<strong>Not there on a second Friday?</strong> Compare days on the <a href=\"https://www.bishopmuseum.org/visit/tickets/\">ticket page</a> (we read it December 29), because prices change with the day and season."
+  ],
+  "not_affected": [
+    "Daytime visits, 9 a.m. to 5 p.m.: you still need tickets.",
+    "Families with a SNAP card: up to 4 people already get in for $0."
+  ],
+  "links": [
+    [
+      "cheapest-time/hawaii.html",
+      "The cheapest time to visit Hawaii with a family"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "name": "Bishop Museum news release, December 10",
+      "url": "https://news.bishopmuseum.org/releases/bishop-museum-announces-free-monthly-event-january-2027",
+      "read_on": "2026-12-30",
+      "primary": true
+    },
+    {
+      "id": "tickets",
+      "name": "Bishop Museum, ticket information",
+      "url": "https://www.bishopmuseum.org/visit/tickets/",
+      "read_on": "2026-12-29"
+    }
+  ],
+  "facts": [
+    {
+      "says": "Name",
+      "quote": "Kaiwi‘ula Night Market at Bishop Museum",
+      "source": "release"
+    },
+    {
+      "says": "First night",
+      "quote": "scheduled for Friday, Jan. 8, 2027 from 5-9 p.m.",
+      "source": "release"
+    },
+    {
+      "says": "How often",
+      "quote": "held every second Friday of the month",
+      "source": "release"
+    },
+    {
+      "says": "What is free",
+      "quote": "free admission, free parking, and free access to Museum galleries and exhibitions",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, Feb. 12, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, March 12, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, April 9, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, May 14, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, June 11, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, July 9, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, Aug. 13, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, Sept. 10, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, Oct. 8, 2027",
+      "source": "release"
+    },
+    {
+      "says": "Night market listed",
+      "quote": "Friday, Nov. 12, 2027",
+      "source": "release"
+    },
+    {
+      "says": "December as printed; Dec 12, 2027 is a Sunday",
+      "quote": "Friday, Dec. 12, 2027",
+      "source": "release"
+    },
+    {
+      "says": "March 12 market note",
+      "quote": "Celebrating the opening of ʻIke Aku, ʻIke Mai: Art x Science x Biodiversity",
+      "source": "release"
+    },
+    {
+      "says": "June 11 market note",
+      "quote": "Celebrating the opening of Cats & Dogs",
+      "source": "release"
+    },
+    {
+      "says": "October 8 market note",
+      "quote": "Celebrating the opening of Cars in Paradise",
+      "source": "release"
+    },
+    {
+      "says": "What is there",
+      "quote": "local artisans, makers, craftspeople, food vendors",
+      "source": "release"
+    },
+    {
+      "says": "Music",
+      "quote": "live Hawaiian music performed by new, up-and-coming artists",
+      "source": "release"
+    },
+    {
+      "says": "Galleries named as open: Hawaiian Hall and Mamiya Science Adventure Center",
+      "quote": "Mamiya Science Adventure Center",
+      "source": "release"
+    },
+    {
+      "says": "Daytime price range: adult, senior 65+, youth 4–17",
+      "quote": "$33.95 – $38.95 | $30.95 – $35.95 | $25.95 – $30.95",
+      "source": "tickets"
+    },
+    {
+      "says": "Hawaii resident (kamaʻāina) range: adult, senior, youth",
+      "quote": "$19.95 – $24.95 | $17.95 – $22.95 | $15.95 – $20.95",
+      "source": "tickets"
+    },
+    {
+      "says": "Youth ages",
+      "quote": "Youth 4–17",
+      "source": "tickets"
+    },
+    {
+      "says": "Prices move",
+      "quote": "dynamic and subject to change depending on the day of the week",
+      "source": "tickets"
+    },
+    {
+      "says": "Planetarium",
+      "quote": "Planetarium tickets are $3 and can be purchased onsite",
+      "source": "tickets"
+    },
+    {
+      "says": "Daytime hours",
+      "quote": "OPEN DAILY 9 AM – 5 PM",
+      "source": "tickets"
+    },
+    {
+      "says": "SNAP card: free entry for up to four people",
+      "quote": "up to four people",
+      "source": "tickets"
+    },
+    {
+      "says": "SNAP price",
+      "quote": "$0.00",
+      "source": "tickets"
+    }
+  ],
+  "computed": [
+    {
+      "value": "119.80",
+      "how": "2 x $33.95 + 2 x $25.95 = $119.80"
+    },
+    {
+      "value": "139.80",
+      "how": "2 x $38.95 + 2 x $30.95 = $139.80"
+    },
+    {
+      "value": "71.80",
+      "how": "2 x $19.95 + 2 x $15.95 = $71.80"
+    },
+    {
+      "value": "91.80",
+      "how": "2 x $24.95 + 2 x $20.95 = $91.80"
+    },
+    {
+      "value": "29",
+      "how": "ticket page read December 29, 2026",
+      "dates": [
+        "12-29"
+      ]
+    },
+    {
+      "value": "30",
+      "how": "release read December 30, 2026",
+      "dates": [
+        "12-30"
+      ]
+    },
+    {
+      "value": "0",
+      "how": "free admission and parking"
+    },
+    {
+      "value": "2",
+      "how": "2 adults and 2 kids"
+    },
+    {
+      "value": "4",
+      "how": "family of 4"
+    },
+    {
+      "value": "10",
+      "how": "second Friday of December 2027 (Dec 3 is the first); the release prints Dec. 12, a Sunday",
+      "dates": [
+        "12-10"
+      ]
+    }
+  ],
+  "after": "the free Friday nights we listed for 2027 have passed. Check the museum's calendar for new dates.",
+  "hub_line": "$0 for a family of 4. A daytime visit costs $119.80 or more"
+}

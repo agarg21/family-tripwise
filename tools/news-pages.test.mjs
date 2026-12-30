@@ -20,6 +20,7 @@ const numbers = (text) => [
 const storyCopy = (s) => [s.headline, s.title, s.description, s.what_changed, s.after, s.means_title, ...s.glance.flatMap((g) => [g.label, g.value, g.note]),
   ...(s.dates ? [s.dates.title, ...s.dates.head, s.dates.after.text ?? s.dates.after, ...s.dates.rows.map((r) => `${Number(r.date.slice(8))} ${r.occasion}`)] : []),
   ...(s.prices ? [s.prices.title, ...s.prices.head, s.prices.after, ...s.prices.rows.flat()] : []),
+  ...(s.places ? [s.places.title, s.places.intro, ...s.places.rows.flat()] : []),
   s.hub_line, ...s.means, ...s.do.map((x) => x.text ?? x), ...s.not_affected, ...s.links.map(([, t]) => t), s.photo.caption].filter(Boolean).map((x) => strip(x)).join(" . ");
 
 export function missingNumbers(s) {
@@ -73,11 +74,11 @@ test("sources: one primary, https, read before publishing, linked on the page wi
   }
 });
 
-// Story copy only: the photo credit, byline, source list and links to other stories are not counted.
+// Story copy only: the photo credit, byline, collapsed list of places, source list and links to other stories are not counted.
 test("shape: 200 to 500 words, unique slugs, short head, credited photo, card and one helpful link", () => {
   assert.equal(new Set(stories.map((s) => s.slug)).size, stories.length);
   for (const s of stories) {
-    const words = strip(newsStoryPage(s).match(/<main[\s\S]*<\/main>/)[0].replace(/<(nav class="container news-more|section class="container trust-panel|section class="container media-section)[\s\S]*?<\/(?:nav|section)>/g, " ")).split(" ").filter((w) => /[A-Za-z0-9]/.test(w)).length;
+    const words = strip(newsStoryPage(s).match(/<main[\s\S]*<\/main>/)[0].replace(/<details[\s\S]*?<\/details>/g, " ").replace(/<(nav class="container news-more|section class="container trust-panel|section class="container media-section)[\s\S]*?<\/(?:nav|section)>/g, " ")).split(" ").filter((w) => /[A-Za-z0-9]/.test(w)).length;
     assert.ok(words >= 200 && words <= 500, `${s.slug}: ${words} words`);
     assert.ok(s.title.length <= 65 && s.description.length <= 155 && s.headline.length <= 110, s.slug);
     assert.match(s.slug, /^[a-z0-9-]+$/);
