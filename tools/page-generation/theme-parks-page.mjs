@@ -52,8 +52,8 @@ export function themeParkPage(slug, today = easternDate()) {
   const anyRide = (x) => (typeof x === "string" ? { name: x } : x);
   // One ride per line, a column per park; a single park's columns are "no companion needed" and "with someone 14 or older".
   const lists = (byPark, band) => {
-    const byRule = (xs) => [[NO_RULE, xs.filter((x) => !needsOlder(x, band) && !(band < x.driver))], ...[...new Set(xs.map((x) => (band < x.driver ? x.driver : 0)))].filter(Boolean).map((h) => [`With a driver ${h} in or taller`, xs.filter((x) => x.driver === h)]),
-      [OLDER, xs.filter((x) => needsOlder(x, band))]];
+    const byRule = (xs) => [[NO_RULE, xs.filter((x) => !needsOlder(x, band) && !(band < x.driver))], [OLDER, xs.filter((x) => needsOlder(x, band))],
+      ...[...new Set(xs.map((x) => (band < x.driver ? x.driver : 0)))].filter(Boolean).map((h) => [`With a driver ${h} in or taller`, xs.filter((x) => x.driver === h)])];
     const cols = (r.parks.length > 1 ? r.parks.map((p) => [p, byPark(p)]) : byRule(byPark(r.parks[0]))).filter(([, xs]) => xs.length);
     const small = (x) => [conditionAt(x, band), x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
     return `              <div class="height-lists">
@@ -74,7 +74,7 @@ ${lists((p) => [...x.can].concat(r.any_height[p].map(anyRide)), b)}
 ${lists((p) => x.can.filter((y) => y.park === p), b)}
 ` : ""}${small ? `              <p class="height-head">Some of the rides with no minimum height</p>
 ${lists(picks, b)}
-` : ""}              <p class="height-all">${r.any_sample && !small ? `Plus ${r.any_sample.map(e).join(", ")} and ${x.any - r.any_sample.length} more: ` : ""}<a href="#any-title">all ${x.any} rides with no minimum height</a>${r.parks.length === 1 ? " (some need someone 14 or older)" : ""}</p>
+` : ""}              <p class="height-all">${r.any_sample && !small ? `Plus ${r.any_sample.map(e).join(", ")} and ${x.any - r.any_sample.length} more. ` : ""}<a href="#any-title">See all ${x.any} rides with no minimum height</a>${r.parks.length === 1 ? " (some need someone 14 or older)" : ""}</p>
 `}              </div>
 ${x.next ? `              <div class="height-next">
               <p class="height-head">Not yet: ${x.opens.length} more ride${x.opens.length === 1 ? " opens" : "s open"} up at ${x.next} inches</p>
@@ -130,7 +130,7 @@ ${r.any_height[r.parks[0]].map((x) => `              <tr><th scope="row">${e(x.n
         <fieldset class="height-picker">
           <legend>How tall is your child, in inches?</legend>
 ${radios}
-          <p class="height-hint">In between? Round down. Two kids? Check each height.</p>
+          <p class="height-hint">Round down. Two kids? Check both heights.</p>
           <div class="height-panels">
 ${panels}
           </div>
@@ -204,7 +204,7 @@ ${ticketRows}
       </section>
       <section class="container page-section" aria-labelledby="tips-title">
         <h2 id="tips-title">${e(r.tips_title)}</h2>
-        <div class="holiday-cards">
+        <div class="holiday-cards height-tips">
 ${r.tips.map(([h, text]) => `          <article class="holiday-card">
             <h3>${e(h)}</h3>
             <p>${e(text)}</p>

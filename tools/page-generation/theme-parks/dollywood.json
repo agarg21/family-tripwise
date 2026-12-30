@@ -90,7 +90,7 @@
    "with14": 48,
    "closed": {
     "until": "2027-03-10",
-    "text": "marked closed Dec 29"
+    "text": "closed when checked (Dec 29, 2026)"
    }
   },
   {
@@ -134,7 +134,7 @@
    "min": 42,
    "closed": {
     "until": "2027-03-10",
-    "text": "marked closed Dec 29"
+    "text": "closed when checked (Dec 29, 2026)"
    }
   },
   {
@@ -294,8 +294,8 @@
     "Pays a child price. Dollywood's ticket pages don't show the amount, so check at checkout."
    ],
    [
-    "Ages 10 to 61",
-    "Pays the adult price."
+    "Ages 10 to 61",
+    "Pays the adult price (ages from the season pass page)."
    ]
   ],
   "caption": "2 adults and kids 2 and 4, before tax. Our sums of Dollywood's posted prices.",
@@ -310,7 +310,7 @@
     ]
    ],
    [
-    "One day, from (2026 prices)",
+    "One day, estimate from 2026 prices",
     [
      2,
      0,
@@ -319,7 +319,7 @@
     94.99
    ]
   ],
-  "note": "The 2027 Silver pass is $169.99 for ages 10-61, plus tax. 2027 one-day tickets weren't listed on Dec 29, so that row is an estimate from the lowest 2026 adult price, $94.99.",
+  "note": "The 2027 Silver pass is $169.99 for ages 10-61, plus tax. 2027 one-day tickets weren't listed on Dec 29, so that row is an estimate from the lowest 2026 adult price, $94.99. At these prices, the passes cost less than two one-day visits.",
   "facts": [
    "free",
    "prek",
@@ -348,7 +348,7 @@
    "section": "heights",
    "until": "2027-03-10",
    "fact": "river-closed",
-   "text": "<strong>Closed for the rest of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a> (their pages, read Dec 29)."
+   "text": "<strong>Closed for the rest of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a> (their pages, read Dec 29, 2026)."
   }
  ],
  "links": [
@@ -473,7 +473,7 @@
   {
    "id": "h-night",
    "label": "NightFlight Expedition",
-   "value": "Min 39 inches",
+   "value": "Min 39 inches; no companion note",
    "quote": "Minimum Height Requirement of 39 in.",
    "url": "https://www.dollywood.com/themepark/rides/nightflight-expedition/",
    "read": "2026-12-29"
