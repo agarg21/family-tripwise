@@ -75,9 +75,11 @@ export function dealRealitySummary(rows) {
   };
 }
 
-const offerCell = (r, extra = "") => `<th scope="row"><a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a><small>${r.check.v2?.eligibility ? `<strong>${e(r.check.v2.eligibility)}</strong> · ` : ""}${e(r.check.category)} · seen ${e(short(r.observed_on))} · ${r.ended ? "ended" : `open until ${e(short(r.expires_on))}`}</small>${extra}</th>`;
+const offerCell = (r, extra = "") => `<th scope="row"><a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a><small>${r.check.v2?.eligibility ? `<strong>${e(r.check.v2.eligibility)}</strong> · ` : ""}${e(r.check.category)} · seen ${e(short(r.observed_on))} · ${r.ended ? "ended" : (r.check.deadline_stated === false ? "open, no end date posted" : `open until ${e(short(r.expires_on))}`)}</small>${extra}</th>`;
 const pricedRow = (r) => `              <tr>${offerCell(r, `<small>For ${e(r.unit)}</small>`)}<td class="holiday-cost">${usd(r.without)}<small>with it ${usd(r.with)}</small></td><td class="holiday-cost">${r.save >= 0 ? `${usd(r.save)}<small>${Math.round(r.save_pct)}%</small>` : `+${usd(-r.save)}<small>${Math.round(-r.save_pct)}% more</small>`}</td></tr>`;
 const unpricedRow = (r) => `              <tr>${offerCell(r)}<td>${e(r.why)}</td></tr>`;
+
+const listAnd = (xs) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
 
 export function dealRealityPage(checks = readDealChecks(), today = easternDate()) {
   const rows = dealRealityRows(checks, today);
@@ -86,9 +88,9 @@ export function dealRealityPage(checks = readDealChecks(), today = easternDate()
   const unpriced = rows.filter((r) => !r.priced);
   const more = s.costMore[0];
   const seen = `${longDate(s.first).replace(/, \d{4}$/, "")} to ${longDate(s.last)}`;
-  const openLink = (r) => `<a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a> until ${e(short(r.expires_on))}${r.priced ? "" : " (offer page shows no price for 4)"}`;
+  const openLink = (r) => `<a href="./${e(dealPagePath(r.check).replace(/^deals\//, ""))}">${e(r.check.operator)}</a> ${r.check.deadline_stated === false ? "(no end date posted)" : `until ${e(short(r.expires_on))}`}${r.priced ? "" : " (offer page shows no price for 4)"}`;
   const openLine = s.open.length
-    ? `Still open: ${s.open.map(openLink).join(" and ")}. The rest have ended.`
+    ? `Still open: ${listAnd(s.open.map(openLink))}. The rest have ended.`
     : "All of these offers have ended.";
   const title = "Holiday Family Travel Deals, Checked: Which Ones Saved a Family of 4?";
   const description = `Of ${s.total} holiday family travel offers we checked, ${s.real} of ${s.priced} we could price saved a family of 4 at least ${REAL_DEAL_MIN_PCT}% (median ${s.medianPct}%); ${s.unpriced} offer pages showed no price for 4.`;

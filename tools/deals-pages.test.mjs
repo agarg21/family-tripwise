@@ -16,6 +16,8 @@ const lastRead = (c) => [c.observed_on, ...(c.v2?.extra_sources ?? []).map((s) =
 const swoNov28 = (c) => {
   const s = structuredClone(c);
   const src = (label, url) => ({ label, url, observed_on: "2026-11-28" });
+  // Sources first read after Nov 28 (the Dec 28 offers-page re-read) were not known yet.
+  s.v2.extra_sources = s.v2.extra_sources.filter((x) => x.observed_on <= "2026-11-28");
   Object.assign(s, { observed_on: "2026-11-28", expires_on: "2026-11-30", official_url: "https://seaworld.com/orlando/tickets/fun-card-b/", source_label: "SeaWorld Orlando 2027 Fun Card page", hub_deadline: "none in the official page text (checked November 28, 2026); now labelled Cyber Monday; the banner file name says Nov 30, so it may end then.", expires_note: "no end date in the page text; relabelled Cyber Monday on Nov 28; a banner file name says Nov 30" });
   s.score.scored_on = "2026-11-28";
   s.terms = s.terms.map(([k, v]) => [k, k.startsWith("Our estimate") ? "On USD 61.99 day tickets and USD 104.99 cards: 1 visit USD 248 vs USD 420, so a day ticket is cheaper; 2 visits USD 496 vs USD 420, about USD 76 saved; 3 visits USD 744 vs USD 420, about USD 324 saved." : v]);

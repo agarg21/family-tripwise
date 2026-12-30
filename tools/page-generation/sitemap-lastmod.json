@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "1bd5d235b5df41021395b3e408d9a500ebdbb17417b5b8a654730b33a463840d",
+      "sha256": "e15a3a2c8cdcb4b63f28797e252b6b8211b7baa89eeac2f7ef8a97785360e2f3",
       "lastmod": "2026-12-30"
     },
     "about.html": {
@@ -30,16 +30,16 @@
       "lastmod": "2026-12-30"
     },
     "deals/index.html": {
-      "sha256": "e2c19971f633202830c656e1cc2105696d068d44fb63a4a7bfe860efe4dfdbfb",
-      "lastmod": "2026-12-28"
+      "sha256": "5b74645b9aac07d1242a5bfcc7ab7541bfb1ac71d00d23b8de32e5b03999db16",
+      "lastmod": "2026-12-30"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "5675e33cf16c7c22cc3a89ad5abaed167c47a09e1f354cd8ae9ed78934fb62e1",
-      "lastmod": "2026-12-29"
+      "sha256": "135adc2aacecfd21fef5b86112c55d8d6551dd6987edc6bdb6faa326a457670d",
+      "lastmod": "2026-12-30"
     },
     "deals/seaworld-passes.html": {
-      "sha256": "e69e2863373cc30658fe4839fe295b8f2153f5a3358efaba7fee5f3f0e46565e",
-      "lastmod": "2026-12-26"
+      "sha256": "8b61c9e834fd459705fcd2a9a7123fb0ff407af15c64084e2fc5d611ff13ceee",
+      "lastmod": "2026-12-30"
     },
     "deals/six-flags-passes.html": {
       "sha256": "b3fe269f0ec92d697a45222af1ebf47b38251e53f5510f5b60ff6d96f47e2f9b",
@@ -58,15 +58,19 @@
       "lastmod": "2026-12-26"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "ccf7a57f41291ce48c193a319dba6854f31567f84e7988853c49bdca09440cf6",
-      "lastmod": "2026-12-28"
+      "sha256": "b4ef2862b6c87c19b87e24dc882af8d1faf01168eaf1993cba0bb35d8e0e7541",
+      "lastmod": "2026-12-30"
+    },
+    "deals/seaworld-orlando-2027-fun-card.html": {
+      "sha256": "153b5bce91395e8ce99faa5fd77418b24b1709c21bbf07e2a1812b829cde3f52",
+      "lastmod": "2026-12-30"
     },
     "deals/disneyland-southern-california-resident-tickets.html": {
-      "sha256": "d693e0e0462b3db44c80cba980d1444a1ca237e7bde9768f7e5289cc3bfefa96",
+      "sha256": "2c69531f509f031a8e05c14584e74597dfc3ba936bd685a105834146eb47da4f",
       "lastmod": "2026-12-30"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
-      "sha256": "0b6e721a0fa2fc3b8073832c22bc0d87a62db6802b4b7bdba0c6b0b8d77923e8",
+      "sha256": "feaec03e0ca040c786f9cc6f6c3c29895ba7a04a4f6a5d6db10f265046c9c8d2",
       "lastmod": "2026-12-30"
     },
     "holidays/san-diego-christmas-with-kids.html": {
@@ -474,8 +478,8 @@
       "lastmod": "2026-12-28"
     },
     "deals/holiday-family-travel-deals-checked.html": {
-      "sha256": "38d6b0f0233d4ddd0eac8f0fa5c9106d03cf06a80fb9b02675188cd00ec1fd98",
-      "lastmod": "2026-12-28"
+      "sha256": "388cdd00c5de0141ba16348aa3f047ab660878df237861c2e8618489103805ec",
+      "lastmod": "2026-12-30"
     },
     "findings/index.html": {
       "sha256": "a6c8a36f7cd4da816bde1c5db34280a6e478ae55b3e4a17569c934a4b700ead3",
