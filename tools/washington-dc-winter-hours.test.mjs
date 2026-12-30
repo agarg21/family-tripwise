@@ -42,6 +42,9 @@ test("Metro track work shows to Dec 30, New Year's Eve hours on Dec 31 only, the
   assert.match(on("2026-12-30"), /track work slows most lines\. Take Orange/);
   assert.doesNotMatch(on("2026-12-31"), /track work|Foggy Bottom/i);
   assert.match(on("2026-12-31"), /New Year&#39;s Eve:|New Year's Eve:/);
+  assert.match(on("2026-12-31"), /rides are free from 8 p\.m\. to 2 a\.m\./);
+  assert.match(on("2026-12-31"), /holiday-service-information-for-christmas-and-new-year-s-eve--fa\.html/);
+  assert.doesNotMatch(on("2026-12-30"), /rides are free/);
   assert.doesNotMatch(on("2027-01-01"), /Metro/);
   assert.match(washingtonDcItineraryPage("2026-12-28"), /Some trains are slower/);
   assert.doesNotMatch(washingtonDcItineraryPage("2027-01-01"), /Metro holiday note/);

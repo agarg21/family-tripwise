@@ -30,14 +30,16 @@ const ORDER = ["Order closing federal offices on Dec 24, 2026", "https://www.fed
 // Metro holiday service (docs/research/dc-metro-holiday-service-2026-12-17.md): track work Dec 18-30, then the New Year's Eve hours.
 const METRO_WORK = "https://www.wmata.com/ride/alerts-and-advisories/winter-2026-major-construction.html";
 const METRO_NYE = "https://www.wmata.com/events/new-year-s-eve-2026.html";
+// Free fares 8 p.m.-2 a.m. Dec 31: Metro news page "Updated: 12/17/2026", read Dec 20 (docs/research/holiday-jan1-3-nyc-dc-sd-2026-12-20.md).
+const METRO_FREE = "https://www.wmata.com/news/holiday-service-information-for-christmas-and-new-year-s-eve--fa.html";
 export function dcMetroHoliday(today = buildDay()) {
   if (today <= "2026-12-30") return {
     lines: [["Metro (subway) to Dec\u00a030:", `${today <= "2026-12-19" ? "track work slows Green trains and cuts the Yellow Line short from the night of Dec\u00a018. From Dec\u00a020, take" : "track work slows most lines. Take"} Orange or Silver to the Mall museums (Smithsonian or Federal Triangle station), each about every 20 minutes. Blue won't go that far.`, ["Metro changes", METRO_WORK]]],
     sources: [["Metro winter track work", METRO_WORK, "Dec 17"]]
   };
   if (today === "2026-12-31") return {
-    lines: [["Metro on New Year's Eve:", "trains run 5 a.m. to 2 a.m., but the last one differs by station, so check yours.", ["Metro's page", METRO_NYE]]],
-    sources: [["Metro New Year's Eve hours", METRO_NYE, "Dec 17"]]
+    lines: [["Metro on New Year's Eve:", "rides are free from 8 p.m. to 2 a.m. Trains run 5 a.m. to 2 a.m., but the last one differs by station, so check yours.", ["Metro's page", METRO_NYE], ["Free rides", METRO_FREE]]],
+    sources: [["Metro New Year's Eve hours", METRO_NYE, "Dec 17"], ["Metro free rides notice, updated Dec 17", METRO_FREE, "Dec 20"]]
   };
   return { lines: [], sources: [] };
 }
