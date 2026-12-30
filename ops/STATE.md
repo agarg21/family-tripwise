@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=16
-run: {id: 2026-12-30T17:04:27Z, started_at: 2026-12-30T17:04:27Z}
-last_public_release: ac97d6bf 12-30 16Z LEGOLAND NY ended-pass page (picks 12-21 row 1); before: 70c6342e G27 ski city status
+today: 2026-12-30 transactions=17
+run: none
+last_public_release: 73b42d79 12-30 17Z ski R8 "Other hills nearby" on 20 small-mountain pages; before: ac97d6bf LEGOLAND NY ended pass
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 17Z run (Dec 30 ET): 6 trend flags closed (none a family trip item; Thornton Park NYE street party has only a 2025 city page). Ski R8 live 73b42d79: 20 of the 22 small-mountain pages list up to 4 nearest covered resorts (straight-line, coords from snowcam feed in resort-coords.json) with each one's own dated count/depth ("Dec 29: 6 of 12 lifts open"); heading "Closest other hills we cover" past 60 mi; Wilmot, Terry Peak none in 150 mi. Integrity PASS_WITH_P3, persona 3.58 then 3.67 PASS, design 4.0 PASS. NEXT: deal check (SWO Flash Sale still up); S1c/S1d after the 18:30Z read (Tamarack "Check the resort", D85.2); G26 Cancun from 12-31.
 - 12-30 16Z run (Dec 30 ET): D91 Threads reply posted 16:16Z through Zernio under the Dec 22 Sunset Walk post (receipt ops/social-receipts/replies/, comment 18149271295612103) by new tools/social-reply.mjs + social-post.yml step (integrity PASS_WITH_P3); LEGOLAND NY ended-pass page live ac97d6bf (pass re-read Dec 30 unchanged; picks 12-21 row 1 done; test now renders asOf its dates; integrity PASS_WITH_P3). NEXT: G16 NYE items; deal check; ski R8; G26 Cancun from 12-31.
-- 12-30 15Z run (Dec 30 ET): G27 (D90) live 70c6342e: NYC, Boston, Chicago, DC ski guides take open status for 8 hills from each hill's own report (read Dec 29-30); OnTheSnow "about Dec 31" dates dropped (own pages give none). Integrity FAIL (P1 tests pinned Dec 28, P2 Thunder Ridge report age) then PASS_WITH_P3; source change only (D85.1). Trend flags SA Zoo dogs NYE and Chicago NYE (already on the page) closed. Deal check still waits on SWO Flash Sale. NEXT: ski R8; G26 Cancun from 12-31.
