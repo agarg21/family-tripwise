@@ -15,15 +15,15 @@
   "caption": "An American Airbus A321neo landing at Boston, February 2025."
  },
  "headline": {
-  "label": "Seat for a baby on your lap, US flights",
+  "label": "Baby on your lap, US flights",
   "strong": "$0",
-  "small": "From 2 days old until they turn 2. One baby per adult. American mentions a fee only for trips abroad."
+  "small": "No seat to buy. From 2 days old until they turn 2, one per adult. The American pages we read mention a fee only for trips abroad."
  },
  "glance": [
   [
    "Stroller",
    "1 free to check",
-   "Under 20 pounds, folds fully and fits the overhead bin? All three of its pages let it past the ticket counter. If not, see below."
+   "Under 20 pounds, folds fully and fits the overhead bin? All three pages let it past the counter. If not, expect to check it or ask."
   ],
   [
    "Car seat",
@@ -59,7 +59,7 @@
  "costs": [
   [
    "On your lap, US flight",
-   "No seat to buy. American mentions a fee only for trips abroad.",
+   "No seat to buy. The American pages we read mention a fee only for trips abroad.",
    "$0"
   ],
   [
@@ -199,9 +199,10 @@
  ],
  "ask": [
   "How do I add my lap baby to the booking?",
+  "Does my lap baby need a boarding pass?",
   "My stroller folds but weighs over 20 pounds. Can I take it to the gate?",
   "Do I need proof of my baby's age? A copy of the birth certificate is easy to pack.",
-  "How much will a lap baby cost on my flight abroad?"
+  "What will my lap baby cost on a flight abroad, and what if they turn 2 mid-trip?"
  ],
  "steps": [
   [
@@ -210,7 +211,7 @@
   ],
   [
    "Packing",
-   "fold, weigh and measure the stroller. The carry-on rule needs under 20 pounds, a full fold and a fit in the overhead bin."
+   "fold, weigh and measure the stroller. The carry-on rule needs under 20 pounds, a full fold and a fit in the overhead bin. Going abroad, pack the baby's passport."
   ],
   [
    "At the counter",

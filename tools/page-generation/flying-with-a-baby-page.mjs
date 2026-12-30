@@ -34,11 +34,12 @@ export function babyAirlinePage(slug) {
   const sources = (ids) => {
     const last = newest(ids), seen = new Map();
     for (const f of ids.map(fact)) { const note = f.copy && f.copy !== f.read ? `saved copy, ${md(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
-    return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${nb(note)})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
+    return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${e(note).replace(/ (\d+)$/, "&nbsp;$1")})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
   };
   // Every fact of the airline's own that the page states; a page we could only link to (linked_only) is not one we read.
   const own = r.facts.filter((f) => !f.us && !f.linked_only);
   const lastRead = own.map((f) => f.read).sort().at(-1);
+  const firstRead = own.map((f) => f.read).sort()[0];
   const copies = own.map((f) => f.copy).filter((c) => c && c !== lastRead).sort();
   const federal = [...new Map(r.cards.flatMap((c) => c.facts).map(fact).filter((f) => f.us).map((f) => [f.url, f])).values()];
   const point = (p) => (typeof p === "string" ? e(p) : Array.isArray(p) ? `<strong>${e(p[0])}</strong> ${e(p[1])}` : `${e(p.text)} <a href="${e(fact(p.link).url)}">${e(fact(p.link).label)}</a>.`).replace(/14 x 18 x 8 inches/g, '<span class="holiday-nowrap">14 x 18 x 8 inches</span>');
@@ -54,7 +55,7 @@ ${c.words ? `            <p class="airline-words"><span>${e(r.short)}'s words:</
 ` : ""}            <p class="holiday-source">Source: ${sources(c.facts)}</p>
           </article>`;
   const others = BABY_AIRLINES.map((s) => [s, s === slug ? r : babyAirlineRecord(s)]);
-  const compareRows = others.map(([s, x]) => `              <tr${s === slug ? ' class="airline-here"' : ""}><th scope="row">${s === slug ? e(x.short) : `<a href="./${s}.html">${e(x.short)}</a>`}<small>Boarding: ${e(x.compare.board)}</small></th>${COMPARE.map(([key, head]) => `<td data-label="${e(head)}">${e(x.compare[key])}</td>`).join("")}</tr>`).join("\n");
+  const compareRows = others.map(([s, x]) => `              <tr${s === slug ? ' class="airline-here"' : ""}><th scope="row">${s === slug ? e(x.short) : `<a href="./${s}.html">${e(x.short)}</a>`}<small>Boarding: ${e(x.compare.board)}</small></th>${COMPARE.map(([key, head]) => `<td data-label="${e(head)}">${e(x.compare[key]).replace(/(\d+) days/g, "$1&nbsp;days")}</td>`).join("")}</tr>`).join("\n");
   const body = `    <main id="main" class="holiday-page brand-hero-beside">
       <section class="page-hero">
         <div class="container">
@@ -117,7 +118,7 @@ ${r.steps.map(([when, text]) => `          <li><strong>${e(when)}:</strong> ${po
         <h2 id="compare-title">How ${e(r.short)} compares</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table airline-compare">
-            <caption>None of the ${["", "", "two", "three", "four", "five"][others.length]} makes you buy a seat for a lap baby under 2 inside the US, once the baby is old enough. These rules differ.${BABY_AIRLINES.includes("united") ? "" : " United is not covered yet."}</caption>
+            <caption>None of the ${["", "", "two", "three", "four", "five"][others.length]} makes you buy a seat for a lap baby under 2 on a US flight. Minimum ages and paperwork differ.${BABY_AIRLINES.includes("united") ? "" : " United is not covered yet."}</caption>
             <thead><tr><th scope="col">Airline</th>${COMPARE.map(([, head]) => `<th scope="col">${e(head)}</th>`).join("")}</tr></thead>
             <tbody>
 ${compareRows}
@@ -126,7 +127,7 @@ ${compareRows}
         </div>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> the airline's rules come from ${e(r.short)}'s own pages, read ${nb(mdy(lastRead))}.${r.copies_note ? ` ${e(r.copies_note)}` : copies.length ? ` Some reached us as saved copies, the oldest from ${nb(mdy(copies[0]))}.` : ""} US rules and safety advice come from ${federal.map((f) => e(f.by)).join(", ").replace(/, ([^,]+)$/, " and $1")}. Words in quotation marks are the airline's; the rest is our summary. We have not flown for this page.</p>
+        <p><strong>How we check:</strong> the airline's rules come from ${e(r.short)}'s own pages, read ${firstRead === lastRead ? "" : `${nb(md(firstRead))} to `}${nb(mdy(lastRead))}.${r.copies_note ? ` ${e(r.copies_note)}` : copies.length ? ` Some reached us as saved copies, the oldest from ${nb(mdy(copies[0]))}.` : ""} US rules and safety advice come from ${federal.map((f) => e(f.by)).join(", ").replace(/, ([^,]+)$/, " and $1")}. Words in quotation marks are the airline's; the rest is our summary. We have not flown for this page.</p>
         <p>Gate staff make the final call, and rules change, so open the linked page before you fly. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;

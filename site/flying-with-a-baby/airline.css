@@ -30,7 +30,7 @@
   .airline-compare :is(tbody, tr, th, td) { display: block; }
   .airline-compare tbody tr { padding: var(--s-3) 0; border-bottom: 1px solid var(--c-line); }
   .airline-compare tbody :is(th, td) { padding: var(--s-1) var(--s-3); border-bottom: 0; }
-  .airline-compare td { display: grid; grid-template-columns: 8rem minmax(0, 1fr); column-gap: var(--s-3); }
+  .airline-compare td { display: grid; grid-template-columns: 8rem minmax(0, 1fr); column-gap: var(--s-3); align-items: baseline; }
   .airline-compare td::before { content: attr(data-label); font-size: var(--t-sm); font-weight: 700; color: var(--c-ink-muted); }
   .airline-compare .airline-here { box-shadow: inset 4px 0 0 var(--c-teal-700); }
   .airline-compare .airline-here th { box-shadow: none; }
