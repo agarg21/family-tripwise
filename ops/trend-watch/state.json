@@ -41,12 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l8f3287b064d5": "2026-12-30T00:00Z",
-    "t4862e81d9bf3": "2026-12-30T00:00Z",
-    "l9a07aa09f9f0": "2026-12-30T00:00Z",
-    "t9741dad41d91": "2026-12-30T00:00Z",
-    "l1631e5ef0ed2": "2026-12-30T00:00Z",
-    "t7d9c1e6d2432": "2026-12-30T00:00Z",
     "ld1b74a8f023b": "2026-12-30T01:00Z",
     "t4594873c8f80": "2026-12-30T01:00Z",
     "lb794e8e26ab9": "2026-12-30T05:00Z",
@@ -436,9 +430,21 @@
     "l07692220c8e5": "2027-01-03T23:00Z",
     "t447e0eae41ef": "2027-01-03T23:00Z",
     "l687cb3a4755b": "2027-01-03T23:00Z",
-    "ta3dd4588d4e4": "2027-01-03T23:00Z"
+    "ta3dd4588d4e4": "2027-01-03T23:00Z",
+    "l8987b0583216": "2027-01-04T00:00Z",
+    "t72045e6b9d2e": "2027-01-04T00:00Z",
+    "lcda755a4814c": "2027-01-04T00:00Z",
+    "t4f8fd4647a99": "2027-01-04T00:00Z",
+    "le5b2fcbc525c": "2027-01-04T00:00Z",
+    "tff04568ce48f": "2027-01-04T00:00Z",
+    "l3d56f793d3f4": "2027-01-04T00:00Z",
+    "td7cc0d4c8aae": "2027-01-04T00:00Z"
   },
   "recent": [
+    {"k":"e5b2fcbc525c","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego-free-transit-ny-eve/","h":"San Diego Transit offers free rides and late service","p":"2026-12-30T00:03Z","fs":"2026-12-30T00:04Z","t":"2026-12-30T00:03Z","s":8,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["announced","published<24h"],"actionable":["date:december 31","price:free"]},"f":"t-d955d219aa","pr":"normal"},
+    {"k":"3d56f793d3f4","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/cuban-native-restaurant-owner-hopes-u-s-airstrikes-will-lead-to-regime-change","h":"Cuban native, restaurant owner hopes U.S. airstrikes will lead to regime change","p":"2026-12-29T23:55Z","fs":"2026-12-30T00:04Z","t":"2026-12-29T23:55Z","s":3,"g":{"fit":["city:San Diego (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"8987b0583216","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/annual-new-years-eve-confetti-test-held-in-times-square/","h":"Annual New Year's Eve confetti test held in Times Square","p":"2026-12-29T23:04Z","fs":"2026-12-30T00:04Z","t":"2026-12-29T23:04Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"]},
+    {"k":"cda755a4814c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/first-alert-weather-light-snow-overnight-in-new-york-122926/","h":"First Alert Weather: Light snow overnight in New York - 12/29/26","p":"2026-12-29T23:01Z","fs":"2026-12-30T00:04Z","t":"2026-12-29T23:01Z","s":7,"g":{"fit":["city:New York City","topic:snow"],"novelty":["first","new","published<24h"],"actionable":["date:12/29"]},"f":"t-a285974b91","pr":"normal"},
     {"k":"687cb3a4755b","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/web-article-how-6-small-businesses-at-dcs-union-station-embrace-kwanzaa-principles-year-round/","h":"How 6 small businesses at DC's Union Station embrace Kwanzaa principles year-round","p":"2026-12-29T22:53Z","fs":"2026-12-29T23:04Z","t":"2026-12-29T22:53Z","s":4,"g":{"fit":["city:Washington DC","topic:kwanzaa"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"07692220c8e5","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/free-gatsby-era-garden-30-minutes-nyc-still-january-3/","h":"This free Gatsby-era garden just 30 minutes from NYC is still glowing with thousands of holiday lights — but only until…","p":"2026-12-29T22:21Z","fs":"2026-12-29T23:04Z","t":"2026-12-29T22:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday lights,holiday,light display"],"novelty":["published<24h"],"actionable":["date:january 3","price:free"]},"b":["instagram"],"f":"t-fbfc8e8ef1","pr":"normal"},
     {"k":"e506f72947c5","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/what-bexar-countys-nonprofits-have-taught-me/","h":"What Bexar County's nonprofits have taught me","p":"2026-12-29T21:00Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T21:00Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","2026","published<24h"],"actionable":["date:december 29"]},"f":"t-1596fa0a0b","pr":"normal"},
@@ -465,10 +471,6 @@
     {"k":"31ec5a225b8e","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/floating-christmas-tree-at-newport-marina-near-nyc/","h":"Floating Christmas tree at Newport Marina near NYC","p":"2026-12-29T12:36Z","fs":"2026-12-29T13:04Z","t":"2026-12-29T12:36Z","s":6,"g":{"fit":["city:New York City","topic:christmas"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"b375f5fd4467","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/florida-puerto-rican-parade-opens-2027-scholarship-applications/PKY6E6WJHZHFLDPGNT5VVZ3SFM/","h":"Florida Puerto Rican Parade opens 2027 scholarship applications","p":"2026-12-29T12:11Z","fs":"2026-12-29T13:04Z","t":"2026-12-29T12:11Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:parade"],"novelty":["opens","published<24h"],"actionable":["place:florida puerto rican parade"]},"e":["florida puerto rican parade"]},
     {"k":"c3a88f04bae0","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (articles)","u":"https://www.choosechicago.com/blog/special-events/things-to-do-in-chicago-this-weekend/","h":"Things to do in Chicago this weekend: New Year's Eve weekend","p":"2026-12-29T12:00Z","fs":"2026-12-29T16:04Z","t":"2026-12-29T12:00Z","s":8,"g":{"fit":["city:Chicago","topic:new year's eve,fireworks"],"novelty":["new","published<24h"],"actionable":["date:this weekend","price:free"]},"f":"t-f3518eda30","pr":"normal"},
-    {"k":"79f8f63f54fc","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/times-square-confetti-test-happening-ahead-of-new-years-eve/","h":"Times Square confetti test happening ahead of New Year's Eve","p":"2026-12-29T11:43Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T11:43Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-e3c361b225","pr":"normal"},
-    {"k":"e39a3d267340","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/news/go-ahead-just-try-booking-a-nyc-hotel-room-for-new-years-eve","h":"Go ahead, just try booking a NYC hotel room for New Year's Eve","p":"2026-12-29T11:30Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T11:30Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-e3c361b225","pr":"normal"},
-    {"k":"05e191fd4dbe","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/florida/2026/12/29/floridas-latest-tax-holiday-ends-this-week-heres-what-you-can-grab/","h":"Florida's latest tax holiday ends this week. Here's what you can grab","p":"2026-12-29T10:00Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T10:00Z","s":4,"g":{"fit":["city:Orlando (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":["price:free"]}},
-    {"k":"d239999ea35d","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/29/bcso-finds-20k-worth-of-stolen-fireworks-after-posts-to-social-media/","h":"BCSO finds $20K worth of stolen fireworks after posts to social media","p":"2026-12-29T04:27Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:27Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:fireworks"],"novelty":["published<24h"],"actionable":["price:$2"]}},
-    {"k":"04f25b7bfb9c","c":"Chicago","o":"wgntv.com","n":"WGN-TV (Chicago news)","u":"https://wgntv.com/news/chicago-news/chicago-restaurant-owner-views-u-s-strikes-on-cuba-as-hope-for-family/","h":"Chicago restaurant owner views U.S. strikes on Cuba as hope for family","p":"2026-12-29T04:18Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T04:18Z","s":4,"g":{"fit":["city:Chicago","family:family"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"79f8f63f54fc","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/times-square-confetti-test-happening-ahead-of-new-years-eve/","h":"Times Square confetti test happening ahead of New Year's Eve","p":"2026-12-29T11:43Z","fs":"2026-12-29T12:04Z","t":"2026-12-29T11:43Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-e3c361b225","pr":"normal"}
   ]
 }
