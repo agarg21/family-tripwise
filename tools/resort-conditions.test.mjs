@@ -140,7 +140,9 @@ test("the resort's own status leads with a short dated chip (persona review 11-1
 
 test("Hunter: no opening date, no childcare prices, older lesson read dated, four cams named", () => {
   const html = visible(resortPage("hunter-mountain", resortData(), "2026-11-15"));
-  assert.doesNotMatch(html, /Not open yet|Opens |\$\d|too old to show/);
+  // Hunter's own answer; the "Other hills nearby" tiles carry other resorts' openings (R8).
+  assert.doesNotMatch(html.replace(/Other hills nearby[\s\S]*?Getting there/, ""), /Not open yet|Opens |\$\d|too old to show/);
+  assert.match(html, /Other hills nearby/);
   assert.match(html, /childcare is not available/);
   assert.match(html, /Hunter first-timer lessons\s+\(read Nov 10\)/);
   assert.match(html, /Base Area, Midstation, Hunter East, Summit Cam/);
@@ -1499,4 +1501,28 @@ test("R7: every city guide named for resort pages exists and every guide-listed 
       assert.notEqual(cityGuideLine(slug, { town: "" }), "", slug);
     }
   }
+});
+
+test("R8 nearby hills: nearest covered resorts, absolute dates, small mountains only", async () => {
+  const m = await import("./page-generation/resort-conditions-page.mjs");
+  const data = m.resortData();
+  const all = new Set(m.allResortSlugs(data));
+  assert.equal(m.nearbyResorts("windham", data)[0].slug, "hunter-mountain");
+  for (const s of m.SMALL_MOUNTAIN_TITLES) for (const n of m.nearbyResorts(s, data)) {
+    assert.ok(all.has(n.slug) && n.slug !== s, `${s} -> ${n.slug}`);
+    assert.ok(n.mi <= m.NEARBY_MAX_MI);
+  }
+  const status = { resorts: { "hunter-mountain": { read_at: "2026-12-29T18:32:43Z", read_et: { date: "2026-12-29", time: "13:32" }, lifts: [6, 12], base: [30, 45] } } };
+  const n = m.nearbyStatus("hunter-mountain", data, "2026-12-30", status);
+  assert.equal(n.lines.length, 1);
+  assert.match(n.lines[0], /^6 of 12 lifts open · snow depth 30–45\u00a0in\. <small>\(its page, 1:32pm ET Dec 29\)<\/small>$/);
+  assert.doesNotMatch(n.lines.join(" "), /today|yesterday/);
+  // A read older than a day gives no count and no depth.
+  const old = m.nearbyStatus("hunter-mountain", data, "2027-01-02", status);
+  assert.doesNotMatch(old.lines.join(" "), /of 12 lifts|snow depth/i);
+  assert.equal(m.nearbySection("vail", {}, data, "2026-12-30", status), "");
+  const sec = m.nearbySection("windham", {}, data, "2026-12-30", status);
+  assert.match(sec, /<h2 id="nearby-title">Other hills nearby<\/h2>/);
+  assert.match(sec, /href="\.\/hunter-mountain-conditions\.html">Hunter Mountain<\/a>/);
+  assert.match(sec, /Under 10 miles away, New York/);
 });

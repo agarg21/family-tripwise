@@ -565,6 +565,69 @@ function resortStatus(r, today) {
   return { chip, variant: n === 0 || (typeof n !== "number" && r.status_not_open) ? "skip" : "neutral", text: chip ? `${e(r.status_note)}.` : `${e(r.status_note)} (checked\u00a0${nb(read)}).` };
 }
 
+/** R8 (D84, ski-small-mountains-2027-01.md): the nearest other resorts we cover, each with its own dated
+ * "open?" answer and snow depth from the same daily read, linked. Straight-line distance from the snowcam
+ * feed's map points (resort-coords.json), so it never claims a drive time. Small-mountain pages first. */
+const coords = JSON.parse(readFileSync(new URL("./resort-coords.json", import.meta.url), "utf8")).resorts;
+const miles = ([a, b], [c, d]) => {
+  const rad = Math.PI / 180, x = Math.sin(((c - a) * rad) / 2) ** 2 + Math.cos(a * rad) * Math.cos(c * rad) * Math.sin(((d - b) * rad) / 2) ** 2;
+  return 3958.8 * 2 * Math.asin(Math.sqrt(x));
+};
+export const NEARBY_MAX_MI = 150;
+export function nearbyResorts(slug, data = resortData(), max = 4) {
+  const here = coords[slug];
+  if (!here) return [];
+  return allResortSlugs(data).filter((s) => s !== slug && coords[s]).map((s) => ({ slug: s, mi: miles(here, coords[s]) }))
+    .filter((x) => x.mi <= NEARBY_MAX_MI).sort((a, b) => a.mi - b.mi).slice(0, max);
+}
+/** One neighbour's line: the same answer its own page leads with, with absolute dates (this page is not rebuilt
+ * when the neighbour's read changes, so no "today"/"yesterday"). */
+export function nearbyStatus(slug, data, today, status) {
+  const rec = researchFor(slug);
+  const hand = currentHand(data.resorts[slug], today);
+  const nb = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
+  const live = liveStatus(nb, today);
+  const st = resortStatus(nb, today);
+  const at = nb.live?.read_at ? `${localTime(nb.live.read_at, nb)} ${zoneLabel(nb)} ${short(localDay(nb.live.read_at, nb))}` : "";
+  const plain = (c) => c.replace(/ as of yesterday$| yesterday$| today$/, "");
+  const read = nb.live;
+  const fresh = read?.read_et && ageDays(read.read_et.date, today) >= 0 && ageDays(read.read_et.date, today) <= 1;
+  const depth = !fresh ? "" : Array.isArray(read.base) ? `${read.base.join("\u2013")}\u00a0in.` : read.base_at && typeof read.base_at === "object" ? Object.entries(read.base_at).map(([k, v]) => `${v}\u00a0in. ${k === "mid" ? "mid-mountain" : k}`).join(", ") : "";
+  const when = `<small>(its page, ${e(at)})</small>`;
+  const snow = depth ? `snow depth ${e(depth)}` : "";
+  const lines = [];
+  if (st?.chip && live && st.chip === live.chip && st.text === live.text) lines.push(`${e(plain(st.chip))}${snow ? ` \u00b7 ${snow}` : ""} ${when}`);
+  else {
+    const ph = !st?.chip && postedHoursToday(nb, today);
+    lines.push(st?.chip ? e(st.chip) : ph ? `Lift hours posted for ${short(today)}: ${e(ph.hours)}` : "No lift count we could read");
+    // A dated opening line ("Opens Fri, Dec 19 (Windham's hours page, read Dec 1).") goes under its chip; hand counts carry their date in the chip.
+    if (st?.chip && /^<strong>Opens /.test(st.text ?? "")) lines.push(st.text);
+    if (snow) lines.push(`${snow[0].toUpperCase()}${snow.slice(1)} ${when}`);
+  }
+  return { name: nb.name, state: (nb.town ?? "").split(",").pop().trim(), lines };
+}
+export function nearbySection(slug, r, data, today, status) {
+  if (!SMALL_MOUNTAINS.includes(slug)) return "";
+  const list = nearbyResorts(slug, data);
+  if (!list.length) return "";
+  const tiles = list.map(({ slug: s, mi }) => {
+    const n = nearbyStatus(s, data, today, status);
+    return `<div class="ski-tile">
+            <p class="cam-read-label">${mi < 10 ? "Under 10" : `About ${Math.round(mi / 5) * 5}`} miles away${n.state ? `, ${e(n.state)}` : ""}</p>
+            <p class="ski-tile-big"><a href="./${s}-conditions.html">${e(n.name)}</a></p>
+            ${n.lines.map((l) => `<p class="ski-tile-meta">${l}</p>`).join("\n            ")}
+          </div>`;
+  }).join("\n          ");
+  return `      <section class="container page-section" aria-labelledby="nearby-title">
+        <h2 id="nearby-title">Other hills nearby</h2>
+        <p>The closest other resorts we cover, measured in a straight line (the drive is longer), with what each one's own page said when we last read it.</p>
+        <div class="ski-tiles ski-nearby">
+          ${tiles}
+        </div>
+      </section>
+`;
+}
+
 /** The resort's own posted season opening, for 7 days once that date has passed (G19 row 4 P2, 12-07): a dated statement of
  * what the resort posted, never a claim that it opened or is open today. Built in resortPage as r.season_open. */
 function seasonLine(r, today, brief = false) {
@@ -1103,7 +1166,7 @@ ${deals ? `      <section class="container page-section" aria-labelledby="deals-
           ${deals}
         </dl>
       </section>
-` : ""}      <section class="container page-section" aria-labelledby="getting-title">
+` : ""}${nearbySection(slug, r, data, today, status)}      <section class="container page-section" aria-labelledby="getting-title">
         <h2 id="getting-title">${e(r.getting_heading ?? (hand ? "Getting there from New York City" : "Getting there"))}</h2>
         ${travel ? `<dl class="hotel-facts ski-facts">
           ${travel}
