@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: started 2026-12-30 10:45 ET
 today: 2026-12-30 pages=3
 template: 1 free museum days and 2 theme parks: first five of each live (Cedar Point 12-30, 6478bb4d). Template 3 flying with a baby: researched, not built
 next: build template 3 on q/pages-flying: generator, tests and Frontier first (all answers read), then Delta, Southwest, American, United. Facts, quotes and build notes: ops/pages/research-flying-with-a-baby-2026-12-30.md (reads good to Jan 6)
