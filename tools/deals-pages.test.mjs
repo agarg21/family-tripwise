@@ -847,3 +847,27 @@ test("Black Friday soonest line counts unpriced sales with earlier posted deadli
   assert.match(dec2, /LEGOLAND New York Resort<\/a>, book by December 2\.<\/p>$/);
   assert.doesNotMatch(dec2, /earlier deadline/);
 });
+
+// OWNER D80 (2026-12-28): ended checks move by themselves into a collapsed "Past deals we checked" list at the
+// bottom of /deals/ (above How we check), newest first, past tense, each linking its own page; open ones never do.
+test("D80 past deals list on /deals/", () => {
+  const day = "2026-12-28";
+  const hub = dealsHubPage(asOf(day), day);
+  const past = hub.split('aria-labelledby="deals-past-title"')[1]?.split("</section>")[0] ?? "";
+  assert.ok(hub.indexOf("deals-past-title") < hub.indexOf("How we check:"), "past list sits above How we check");
+  assert.match(past, /<details class="deals-other">\s*<summary>Show \d+ past deals<\/summary>/);
+  const ended = asOf(day).filter((c) => c.expires_on < day);
+  assert.match(hub, new RegExp(`Past deals we checked \\(${ended.length}\\)`));
+  for (const c of ended) assert.ok(past.includes(`href="./${c.id}.html"`), `${c.id} listed`);
+  assert.doesNotMatch(past, /disneyland-southern-california-resident-tickets|club-med-all-inclusive-kids-under-4/, "open checks stay out");
+  const ids = [...past.matchAll(/href="\.\/([a-z0-9-]+)\.html"/g)].map((m) => m[1]);
+  const exp = ids.map((id) => ended.find((c) => c.id === id).expires_on);
+  assert.deepEqual(exp, [...exp].sort().reverse(), "newest first");
+  assert.match(past, /Six Flags Great America<\/a>.*?Checked Dec 23 · ended Dec 27.*?≈ \$196 <small>\(36%\)<\/small>/s);
+  assert.match(past, /Royal Caribbean<\/a>.*?Couldn&#39;t be priced/s);
+  assert.match(past, /Busch Gardens Tampa Bay<\/a>.*?Checked Dec 18 · no end date posted; off our list Dec 25/s, "no stated deadline never reads as ended");
+  assert.match(past, /LEGOLAND California Resort<\/a>.*?Priced with a hotel rate for dates now past.*?Not shown/s, "no estimate built on a past hotel stay");
+  assert.doesNotMatch(past, /Book by|Buy now|open now/i);
+  // Before anything ends there is no list.
+  assert.doesNotMatch(dealsHubPage(asOf("2026-10-28"), "2026-10-28"), /deals-past-title/);
+});

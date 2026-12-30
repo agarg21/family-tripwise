@@ -731,6 +731,53 @@ function hubCard(check, today = easternDate()) {
           </article>`;
 }
 
+// OWNER D80 (2026-12-28): a collapsed "Past deals we checked" list at the bottom of /deals/, above "How we check".
+// One row per ended check (from expires_on, so a deal moves here by itself), newest first, each linking to its
+// own ended page. Savings are the check's own dated estimate while it ran, in the past tense; a side that relied on
+// a hotel price for stay dates now past is not shown. No canonical, sitemap or indexability change (D46).
+export function pastDealsSection(checks, today = easternDate()) {
+  const ended = checks.filter((c) => isEnded(c, today))
+    .sort((a, b) => b.expires_on.localeCompare(a.expires_on) || b.observed_on.localeCompare(a.observed_on) || a.id.localeCompare(b.id));
+  if (!ended.length) return "";
+  const shortD = (iso) => longDate(iso).replace(/^([A-Z][a-z]{2})[a-z]+/, "$1").replace(/, \d{4}$/, "");
+  const saved = (c) => {
+    const r = spendSave(c, today);
+    const s = r?.sides;
+    if (!s) return { cell: "Couldn't be priced", note: "We saw no price for a family of 4" };
+    if (s.without.stale || s.with.stale) return { cell: "Not shown", note: "Priced with a hotel rate for dates now past" };
+    const A = s.without.total, B = s.with.total, save = A - B, pct = Math.round((save / A) * 100);
+    const over = `For ${c.v2.spend_save.unit_short}`;
+    if (save <= 0) return { cell: save === 0 ? "$0" : `≈ ${usd(-save)} more`, note: `${over}; not cheaper` };
+    return { cell: `≈ ${usd(save)} <small>(${pct}%)</small>`, note: save / A < REAL_DEAL_MIN_PCT / 100 ? `${over}; under ${REAL_DEAL_MIN_PCT}%, not a real deal` : over, html: true };
+  };
+  const row = (c) => {
+    const offer = (c.v2?.headline ?? c.title).replace(new RegExp(`^${c.operator.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}:\\s*`), "")
+      .replace(/,?\s*\(?(?:last chance to )?(?:buy|book) by [^),]*\)?/i, "").replace(/:\s*$/, "").replace(/^[a-z]/, (ch) => ch.toUpperCase());
+    const ran = `Checked ${shortD(c.observed_on)} · ${c.deadline_stated === false ? "no end date posted; off our list" : "ended"} ${shortD(c.expires_on)}`;
+    const s = saved(c);
+    return `<tr><th scope="row"><a href="./${e(c.id)}.html">${e(c.operator)}</a><small>${e(offer)}</small><small>${e(ran)} · ${e(s.note)}</small></th><td${s.html ? ' class="bf-save"' : ""}>${s.html ? s.cell.replace(/^≈ \$[\d,.]+/, (m) => e(m)) : e(s.cell)}</td></tr>`;
+  };
+  const years = [...new Set(ended.map((c) => c.expires_on.slice(0, 4)))];
+  const table = (cs, caption) => `<div class="table-wrap">
+            <table class="bf-table past-deals">
+              <caption>${caption}</caption>
+              <thead><tr><th scope="col">Past offer</th><th scope="col">Saved for 4 (est.)</th></tr></thead>
+              <tbody>${cs.map(row).join("")}</tbody>
+            </table>
+          </div>`;
+  const note = "Newest first. Savings are our estimate while each ran, for 2 adults and 2 kids, from prices read on the dates shown.";
+  const tables = years.map((y) => table(ended.filter((c) => c.expires_on.startsWith(y)), `Ended in ${y}. ${note}`)).join("\n          ");
+  return `
+      <section class="container page-section" aria-labelledby="deals-past-title">
+        <h2 id="deals-past-title">Past deals we checked (${ended.length})</h2>
+        <p>These offers have ended or are off our list. Each row shows what it saved a family of 4 while it ran, or why we could not price it.</p>
+        <details class="deals-other">
+          <summary>Show ${ended.length} past deals</summary>
+          ${tables}
+        </details>
+      </section>`;
+}
+
 export function dealsHubPage(checks, today = easternDate()) {
   const problems = validateDealChecks(checks, { today });
   if (problems.length) throw new Error(`deal-checks.json is not publishable:\n${problems.join("\n")}`);
@@ -785,7 +832,7 @@ ${today <= CHRISTMAS_UNTIL ? `        <h3 class="hub-links-title">Christmas with
         <div class="home-chips">${holidayGuides.map(([path, label]) => `<a class="home-chip" href="../${path}">${e(label)}</a>`).join("")}<a class="home-chip" href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices</a></div>
 ` : ""}        <p class="fresh-guide-link">What we found this holiday season: <a href="./holiday-family-travel-deals-checked.html">which holiday deals saved a family of 4</a> and <a href="../findings/theme-park-passes-black-friday-prices.html">whether Black Friday was the cheapest time to buy a pass</a>.</p>
         <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
-      </section>${others}
+      </section>${others}${pastDealsSection(checks, today)}
 ${trustPanel}
     </main>`;
   return placeSitePageHero(page({
