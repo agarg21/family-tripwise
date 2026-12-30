@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "sd-10-peak",
+   "keyword": "Homewood Suites San Diego Downtown Bayside",
+   "location_coordinate": "32.7100,-117.1650",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Homewood"
+  },
+  {
+   "label": "sd-10-later",
+   "keyword": "Homewood Suites San Diego Downtown Bayside",
+   "location_coordinate": "32.7100,-117.1650",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Homewood"
+  },
+  {
+   "label": "sd-11-peak",
+   "keyword": "Grand Pacific Palisades Resort",
+   "location_coordinate": "33.1270,-117.3150",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Palisades"
+  },
+  {
+   "label": "sd-11-later",
+   "keyword": "Grand Pacific Palisades Resort",
+   "location_coordinate": "33.1270,-117.3150",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Palisades"
+  },
+  {
+   "label": "sd-12-peak",
+   "keyword": "Residence Inn San Diego Carlsbad",
+   "location_coordinate": "33.1360,-117.2780",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Carlsbad"
+  },
+  {
+   "label": "sd-12-later",
+   "keyword": "Residence Inn San Diego Carlsbad",
+   "location_coordinate": "33.1360,-117.2780",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Carlsbad"
+  },
+  {
+   "label": "sd-13-peak",
+   "keyword": "Residence Inn San Diego La Jolla",
+   "location_coordinate": "32.8740,-117.2270",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "La Jolla"
+  },
+  {
+   "label": "sd-13-later",
+   "keyword": "Residence Inn San Diego La Jolla",
+   "location_coordinate": "32.8740,-117.2270",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "La Jolla"
+  }
+ ]
+}

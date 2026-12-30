@@ -1,0 +1,758 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "dollywood",
+ "park": "Dollywood",
+ "resort": "Dollywood",
+ "place": "Pigeon Forge, Tennessee",
+ "read": "2026-12-29",
+ "adds": "Pick a height and see both what the child can ride, with which rides need someone 14 or older along, and what is still out of reach; next to who gets in free in 2027 by birth year (age 3 and under, plus the free Pre-K season pass for 2022 and 2023 births) and the stroller rental price. The ranking height charts (deeparrival.com, thrillzing.com) have no stroller price or free-pass rule beside the heights.",
+ "title": "Dollywood Height Requirements + Which Kids Get In Free",
+ "h1": "Dollywood with small kids: what they can ride at each height",
+ "description": "Pick your child's height to see what they can ride at Dollywood. Plus who gets in free in 2027 by birth year, and what a stroller costs to rent.",
+ "lead": "Pick your child's height to see their rides. Below: which kids get in free in 2027, and what a stroller costs.",
+ "hero": {
+  "slug": "dollywood-express-wildwood-grove",
+  "position": "50% 50%",
+  "alt": "The Dollywood Express steam train passing Wildwood Grove at Dollywood in Pigeon Forge, Tennessee.",
+  "caption": "The Dollywood Express steam train at Wildwood Grove."
+ },
+ "parks": [
+  "Dollywood"
+ ],
+ "bands": [
+  35,
+  36,
+  39,
+  40,
+  42,
+  48,
+  50,
+  55
+ ],
+ "default_band": 36,
+ "show_any_below": 39,
+ "rides": [
+  {
+   "name": "Busy Bees",
+   "park": "Dollywood",
+   "min": 36
+  },
+  {
+   "name": "Lucky Ducky",
+   "park": "Dollywood",
+   "min": 36
+  },
+  {
+   "name": "Piggy Parade",
+   "park": "Dollywood",
+   "min": 36
+  },
+  {
+   "name": "Black Bear Trail",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 42
+  },
+  {
+   "name": "Shooting Star",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 42
+  },
+  {
+   "name": "Whistle Punk Chaser",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 42
+  },
+  {
+   "name": "Great Tree Swing",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 48
+  },
+  {
+   "name": "The Mad Mockingbird",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 48
+  },
+  {
+   "name": "The Scrambler",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 48
+  },
+  {
+   "name": "Smoky Mountain River Rampage",
+   "park": "Dollywood",
+   "min": 36,
+   "with14": 48,
+   "closed": {
+    "until": "2027-03-10",
+    "text": "closed for the rest of 2026"
+   }
+  },
+  {
+   "name": "NightFlight Expedition",
+   "park": "Dollywood",
+   "min": 39
+  },
+  {
+   "name": "Big Bear Mountain",
+   "park": "Dollywood",
+   "min": 39,
+   "with14": 48
+  },
+  {
+   "name": "FireChaser Express",
+   "park": "Dollywood",
+   "min": 39,
+   "with14": 48
+  },
+  {
+   "name": "Dragonflier",
+   "park": "Dollywood",
+   "min": 39,
+   "with14": 48,
+   "note": "81 in maximum"
+  },
+  {
+   "name": "Lumberjack Lifts",
+   "park": "Dollywood",
+   "min": 40,
+   "with14": 48
+  },
+  {
+   "name": "Blazing Fury",
+   "park": "Dollywood",
+   "min": 42
+  },
+  {
+   "name": "Daredevil Falls",
+   "park": "Dollywood",
+   "min": 42,
+   "closed": {
+    "until": "2027-03-10",
+    "text": "closed for the rest of 2026"
+   }
+  },
+  {
+   "name": "Demolition Derby",
+   "park": "Dollywood",
+   "min": 42,
+   "note": "under 48 in: with a driver 48 in or taller",
+   "driver": 48
+  },
+  {
+   "name": "Sky Rider",
+   "park": "Dollywood",
+   "min": 42,
+   "with14": 48
+  },
+  {
+   "name": "The Waltzing Swinger",
+   "park": "Dollywood",
+   "min": 42,
+   "with14": 48
+  },
+  {
+   "name": "Barnstormer",
+   "park": "Dollywood",
+   "min": 48
+  },
+  {
+   "name": "Lightning Rod",
+   "park": "Dollywood",
+   "min": 48
+  },
+  {
+   "name": "Mystery Mine",
+   "park": "Dollywood",
+   "min": 48
+  },
+  {
+   "name": "Tennessee Tornado",
+   "park": "Dollywood",
+   "min": 48
+  },
+  {
+   "name": "Thunderhead",
+   "park": "Dollywood",
+   "min": 48
+  },
+  {
+   "name": "Wild Eagle",
+   "park": "Dollywood",
+   "min": 50,
+   "note": "78 in maximum"
+  },
+  {
+   "name": "Drop Line",
+   "park": "Dollywood",
+   "min": 55
+  }
+ ],
+ "any_height": {
+  "Dollywood": [
+   {
+    "name": "Dollywood Express",
+    "with14_age": 12
+   },
+   {
+    "name": "Frogs & Fireflies",
+    "with14": 36
+   },
+   {
+    "name": "Lemon Twist",
+    "with14": 48
+   },
+   {
+    "name": "Rockin' Roadway",
+    "with14": 42
+   },
+   {
+    "name": "The Amazing Flying Elephants",
+    "with14": 48
+   },
+   {
+    "name": "Treetop Tower",
+    "with14": 42
+   },
+   {
+    "name": "Village Carousel",
+    "with14": 42
+   }
+  ]
+ },
+ "also": "Play areas have no height rule: Firehouse Fun Yard, Granny's Garden, Hidden Hollow, Lil' Pilots Playground and Wildwood Creek.",
+ "heights_caption": "Minimum height, in inches.",
+ "heights_facts": [
+  "heights",
+  "list"
+ ],
+ "any_facts": [
+  "heights",
+  "h-carousel",
+  "h-lemon"
+ ],
+ "any_title": "Rides with no minimum height",
+ "any_note": "For Village Carousel we use the stricter rule on its own page; Dollywood's height chart says under 36 in.",
+ "links_title": "Other theme parks",
+ "closures_line": "Dollywood marks closed rides on <a href=\"https://www.dollywood.com/themepark/rides/\">its ride list</a>.",
+ "bullets": [
+  {
+   "until": "2027-12-19",
+   "text": "<strong>Born in 2022 or later? Free for the 2027 season.</strong> Age 3 and under gets in free. Kids born in 2022 or 2023 need the free Pre-K season pass: register online before you go."
+  },
+  "<strong>Stroller:</strong> $18 to rent a single, $20 a double.",
+  {
+   "until": "2027-03-10",
+   "text": "<strong>Next season:</strong> opens to everyone on <a href=\"https://www.dollywood.com/blog/whats-new-in-2027/\">March 11, 2027</a>."
+  }
+ ],
+ "stroller": {
+  "title": "Stroller rental prices",
+  "caption": "Posted rental fee. Dollywood's FAQ doesn't say if it is per day.",
+  "single": 18,
+  "double": 20,
+  "facts": [
+   "stroller",
+   "baby-blog"
+  ],
+  "rows": [
+   [
+    "Rent a single stroller",
+    "$18"
+   ],
+   [
+    "Rent a double stroller",
+    "$20"
+   ]
+  ],
+  "notes": [
+   "A double costs only a little more than a single, so it is the easy pick for two kids.",
+   "Traveling with a baby? Dollywood's own 2022 blog post says its rental strollers are made for older children, so bring yours.",
+   "We found no size rule for your own stroller on the pages we read. Ask Dollywood if yours is a wagon or extra wide."
+  ]
+ },
+ "tickets": {
+  "adult": 169.99,
+  "intro": "It goes by birth year. For the 2027 season, kids born in 2022 or later don't pay:",
+  "ages_caption": "Who pays at Dollywood in the 2027 season.",
+  "ages": [
+   [
+    "Born 2024 or later",
+    "Free. They are 3 or younger all year."
+   ],
+   [
+    "Born 2022 or 2023",
+    "Free with the 2027 Pre-K Imagination Season Pass. Register online before you visit; the pages we read give no deadline."
+   ],
+   [
+    "Born 2021 or earlier, under 10",
+    "Pays a child price. Dollywood's ticket pages don't show the amount, so check at checkout."
+   ],
+   [
+    "Ages 10 to 61",
+    "Pays the adult price (ages from the season pass page)."
+   ]
+  ],
+  "caption": "2 adults and kids 2 and 4, before tax. Our sums of Dollywood's posted prices.",
+  "total_head": "Total",
+  "rows": [
+   [
+    "2027 Silver season passes",
+    [
+     2,
+     0,
+     2
+    ]
+   ],
+   [
+    "One day, estimate from 2026 prices",
+    [
+     2,
+     0,
+     2
+    ],
+    94.99
+   ]
+  ],
+  "note": "The 2027 Silver pass is $169.99 for ages 10-61, plus tax. 2027 one-day tickets weren't listed on Dec 29, so that row is an estimate from the lowest 2026 adult price, $94.99. At these prices, the passes cost less than two one-day visits.",
+  "facts": [
+   "free",
+   "prek",
+   "pass",
+   "one-day"
+  ]
+ },
+ "tips_title": "Height wristband, Parent Swap and baby care",
+ "tips": [
+  [
+   "Get a height wristband first",
+   "The Ride Measuring Center is just left of the entrance turnstiles. A host measures your child and gives them a color-coded band that shows which rides they are tall enough for."
+  ],
+  [
+   "Parent Swap and baby care",
+   "Dollywood runs a Parent Swap program for its rides; ask the ride host before you line up. The Baby Care Center is in the Showstreet area."
+  ]
+ ],
+ "tips_facts": [
+  "measure",
+  "swap",
+  "baby-care"
+ ],
+ "dated_notes": [
+  {
+   "section": "heights",
+   "until": "2027-03-10",
+   "fact": "river-closed",
+   "text": "<strong>Closed for the rest of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a>."
+  }
+ ],
+ "links": [
+  [
+   "cedar-point-with-small-kids.html",
+   "Cedar Point with small kids: rides by height"
+  ],
+  [
+   "walt-disney-world-with-small-kids.html",
+   "Disney World with small kids: rides by height"
+  ],
+  [
+   "universal-orlando-with-small-kids.html",
+   "Universal Orlando with small kids: rides by height"
+  ],
+  [
+   "disneyland-with-small-kids.html",
+   "Disneyland with small kids: rides by height"
+  ],
+  [
+   "../deals/six-flags-passes.html",
+   "Six Flags passes: which one is worth it?"
+  ],
+  [
+   "../deals/seaworld-passes.html",
+   "SeaWorld passes compared"
+  ]
+ ],
+ "facts": [
+  {
+   "id": "heights",
+   "label": "Dollywood: height requirements",
+   "value": "Drop Line 55; Wild Eagle 50 (max 78); Tennessee Tornado, Lightning Rod, Barnstormer, Mystery Mine, Thunderhead 48; Blazing Fury, Daredevil Falls 42; Demolition Derby 42 (driver 48); Sky Rider, Waltzing Swinger 42*; Lumberjack Lifts 40*; NightFlight Expedition 39; Dragonflier (max 81), Big Bear Mountain, FireChaser Express 39*; Black Bear Trail, Shooting Star, Whistle Punk Chaser 36**; Great Tree Swing, Mad Mockingbird, Scrambler, Smoky Mountain River Rampage 36*; Busy Bees, Lucky Ducky, Piggy Parade 36. No minimum: Lemon Twist*, Amazing Flying Elephants*; Rockin' Roadway, Treetop Tower**; Village Carousel (this chart read: under 36; its own ride page says under 42, which the page uses); Frogs & Fireflies (under 36 with someone 14+); Dollywood Express (under 12 with someone 14+); play areas Firehouse Fun Yard, Granny's Garden, Pig Pen, Lil' Pilots Playground, Hidden Hollow, Wildwood Creek. *under 48, **under 42: with someone 14 or older",
+   "quote": "(numbers read from the chart; wording not kept)",
+   "url": "https://www.dollywood.com/blog/dollywood-height-requirements/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "list",
+   "label": "full ride list",
+   "value": "45 attractions listed; Pig Pen is on the height chart but not on this list, so the page leaves it out; every ride on it is in the height chart. Daredevil Falls and Smoky Mountain River Rampage marked Temporarily Closed",
+   "quote": "Temporarily Closed",
+   "url": "https://www.dollywood.com/themepark/rides/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-tornado",
+   "label": "Tennessee Tornado",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min: 48 inches",
+   "url": "https://www.dollywood.com/themepark/rides/tennessee-tornado/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-mine",
+   "label": "Mystery Mine",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min: 48 inches",
+   "url": "https://www.dollywood.com/themepark/rides/mystery-mine/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-thunder",
+   "label": "Thunderhead",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min: 48 inches",
+   "url": "https://www.dollywood.com/themepark/rides/thunderhead/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-eagle",
+   "label": "Wild Eagle",
+   "value": "Min 50 inches; max 78 inches; no companion note",
+   "quote": "Min: 50 inches",
+   "url": "https://www.dollywood.com/themepark/rides/wild-eagle/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-rod",
+   "label": "Lightning Rod",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min: 48 inches",
+   "url": "https://www.dollywood.com/themepark/rides/lightningrod/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-barn",
+   "label": "Barnstormer",
+   "value": "Min 48 inches; no companion note",
+   "quote": "Min: 48 inches",
+   "url": "https://www.dollywood.com/themepark/rides/Barnstormer",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-daredevil",
+   "label": "Daredevil Falls",
+   "value": "Min 42 inches; no companion note",
+   "quote": "Min: 42 inches",
+   "url": "https://www.dollywood.com/themepark/rides/daredevil-falls/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-drop",
+   "label": "Drop Line",
+   "value": "Min 55 inches; no companion note",
+   "quote": "Min: 55 inches",
+   "url": "https://www.dollywood.com/themepark/rides/dropline/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "daredevil-closed",
+   "label": "Daredevil Falls",
+   "value": "closed for the rest of the 2026 season",
+   "quote": "currently closed for the remainder of the 2026 season",
+   "url": "https://www.dollywood.com/themepark/rides/daredevil-falls/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-ducky",
+   "label": "Lucky Ducky",
+   "value": "Min 36 inches; no companion note",
+   "quote": "Min: 36 inches",
+   "url": "https://www.dollywood.com/themepark/rides/lucky-ducky/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-bear",
+   "label": "Black Bear Trail",
+   "value": "Min 36 inches; under 42 in with someone 14 or older",
+   "quote": "Under 42 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/black-bear-trail/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-night",
+   "label": "NightFlight Expedition",
+   "value": "Min 39 inches; no companion note",
+   "quote": "Minimum Height Requirement of 39 in.",
+   "url": "https://www.dollywood.com/themepark/rides/nightflight-expedition/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-derby",
+   "label": "Demolition Derby",
+   "value": "Min 42 inches; under 48 in cannot drive",
+   "quote": "Must be driven by someone at least 48 in. tall.",
+   "url": "https://www.dollywood.com/themepark/rides/demolition-derby/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-bees",
+   "label": "Busy Bees",
+   "value": "Min 36 inches; no companion note",
+   "quote": "Min: 36 inches",
+   "url": "https://www.dollywood.com/themepark/rides/busy-bees/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-piggy",
+   "label": "Piggy Parade",
+   "value": "Min 36 inches; no companion note",
+   "quote": "Min: 36 inches",
+   "url": "https://www.dollywood.com/themepark/rides/piggy-parade/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-whistle",
+   "label": "Whistle Punk Chaser",
+   "value": "Min 36 inches; under 42 in with someone 14 or older",
+   "quote": "Under 42 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/whistle-punk-chaser/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-star",
+   "label": "Shooting Star",
+   "value": "Min 36 inches; under 42 in with someone 14 or older",
+   "quote": "Under 42 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/Shooting-Star",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-scrambler",
+   "label": "The Scrambler",
+   "value": "Min 36 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/scrambler/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-tree",
+   "label": "Great Tree Swing",
+   "value": "Min 36 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/great-tree-swing/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-mock",
+   "label": "The Mad Mockingbird",
+   "value": "Min 36 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/mad-mockingbird/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-river",
+   "label": "Smoky Mountain River Rampage",
+   "value": "Min 36 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-firechaser",
+   "label": "FireChaser Express",
+   "value": "Min 39 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/firechaser-express/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-dragon",
+   "label": "Dragonflier",
+   "value": "Min 39 inches; max 81 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/dragonflier/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-bbm",
+   "label": "Big Bear Mountain",
+   "value": "Min 39 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/big-bear-mountain/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-lift",
+   "label": "Lumberjack Lifts",
+   "value": "Min 40 inches; under 48 in with someone 14 or older",
+   "quote": "Less than 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/lumberjack-lifts/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-fury",
+   "label": "Blazing Fury",
+   "value": "Min 42 inches; no companion note",
+   "quote": "Min: 42 inches",
+   "url": "https://www.dollywood.com/themepark/rides/blazing-fury/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-waltz",
+   "label": "The Waltzing Swinger",
+   "value": "Min 42 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/waltzing-swinger/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-sky",
+   "label": "Sky Rider",
+   "value": "Min 42 inches; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/sky-rider/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-rockin",
+   "label": "Rockin' Roadway",
+   "value": "No min; under 42 in with someone 14 or older",
+   "quote": "Under 42 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/rockin-roadway/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-elephants",
+   "label": "The Amazing Flying Elephants",
+   "value": "No min; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/amazing-flying-elephants/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-tower",
+   "label": "Treetop Tower",
+   "value": "No min; under 42 in with someone 14 or older",
+   "quote": "Under 42 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/treetop-tower/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-carousel",
+   "label": "Village Carousel",
+   "value": "No min; under 42 in with someone 14 or older",
+   "quote": "Under 42 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/Village-Carousel",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-frogs",
+   "label": "Frogs & Fireflies",
+   "value": "No min; under 36 in with someone 14 or older",
+   "quote": "Under 36 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/frogs-and-fireflies/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "h-lemon",
+   "label": "Lemon Twist",
+   "value": "No min; under 48 in with someone 14 or older",
+   "quote": "Under 48 in. must be accompanied by someone 14 or older.",
+   "url": "https://www.dollywood.com/themepark/rides/lemon-twist/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "river-closed",
+   "label": "Smoky Mountain River Rampage",
+   "value": "closed for the rest of the 2026 season",
+   "quote": "currently closed for the remainder of the 2026 season",
+   "url": "https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "stroller",
+   "label": "Dollywood: FAQ",
+   "value": "single $18; double $20",
+   "quote": "The fee is $18 for a single; $20 for a double.",
+   "url": "https://www.dollywood.com/themepark/guest-services/faqs/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "baby-blog",
+   "label": "Dollywood blog, May 2022",
+   "value": "rental strollers are for older children (post of May 24, 2022)",
+   "quote": "The strollers you can rent are designed for older children.",
+   "url": "https://dollywood.com/blog/visiting-dollywood-with-a-baby-in-tow/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "free",
+   "label": "Dollywood: Pre-K pass",
+   "value": "children 3 and younger are free",
+   "quote": "Children 3 and younger are free",
+   "url": "https://www.dollywood.com/tickets/season-passes/pre-k-pass/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "prek",
+   "label": "how to register",
+   "value": "children born in 2022 or 2023 can register for a free 2027 Pre-K Imagination Season Pass; no deadline stated on this page; the Pre-K pass page (read the same day) says register online before visiting",
+   "quote": "Children born in 2022 or 2023 are now eligible to register",
+   "url": "https://dollywood.com/tickets/season-passes/new-or-renew",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "pass",
+   "label": "season passes",
+   "value": "2027 Silver pass $169.99, adult ages 10-61, plus tax, visits March 10 to Dec. 19, 2027; Summer Fun pass $134.99, April 19 to Sept. 10; child and senior pricing available, amounts not listed",
+   "quote": "Regular Adult Price (ages 10-61)",
+   "url": "https://www.dollywood.com/tickets/season-passes/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "one-day",
+   "label": "daily tickets",
+   "value": "2026 season: 1-day from $94.99 adult plus tax; child and senior discount available, amounts not listed; no 2027 daily tickets listed",
+   "quote": "Child & senior discount available.",
+   "url": "https://www.dollywood.com/tickets/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "season",
+   "label": "2027 season",
+   "value": "2027 season opens March 10 for season passholders, March 11, 2027 for everyone",
+   "quote": "opens March 10 for Season Passholders and March 11 for everyone",
+   "url": "https://www.dollywood.com/blog/whats-new-in-2027/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "measure",
+   "label": "Dollywood: know before you go",
+   "value": "Ride Measuring Center just left of the entrance turnstiles; color-coded wristband showing which rides the child is tall enough for",
+   "quote": "Ride Measuring Center",
+   "url": "https://www.dollywood.com/today/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "swap",
+   "label": "contact page",
+   "value": "Parent Swap program; a host measures the child and gives a color-coded wristband",
+   "quote": "\"Parent Swap\" program provides hassle-free boarding of rides and attractions.",
+   "url": "https://www.dollywood.com/contact-us/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "baby-care",
+   "label": "FAQ",
+   "value": "Baby Care Center in Showstreet",
+   "quote": "Baby Care Center",
+   "url": "https://www.dollywood.com/themepark/guest-services/faqs/",
+   "read": "2026-12-29"
+  }
+ ]
+}

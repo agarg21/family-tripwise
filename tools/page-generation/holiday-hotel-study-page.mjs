@@ -215,7 +215,7 @@ ${live ? past.map((p) => pastSection(p, false, today)).join("\n") : ""}
       <section class="container page-section" aria-labelledby="study-next-title">
         <h2 id="study-next-title">Planning a holiday trip?</h2>
         ${pastLead ? `<p>Family hotels by city, with room details: ${STUDY_CITIES.map((c) => `<a href="../${e(c.page)}">${e(c.name).replaceAll(" ", "&nbsp;")}</a>`).join("&nbsp;· ")}.</p>
-        ` : ""}<p>Holiday outings and their family-of-4 costs: <a href="../holidays/theme-park-christmas-events-with-kids.html">theme park Christmas events</a> · <a href="../holidays/new-york-city-christmas-with-kids.html">Christmas in New York City</a> · <a href="../holidays/chicago-christmas-with-kids.html">Christmas in Chicago</a> · <a href="../deals/index.html">family travel deals</a>.</p>
+        ` : ""}<p>Holiday outings and their family-of-4 costs: <a href="../holidays/theme-park-christmas-events-with-kids.html">theme park Christmas events</a> · <a href="../holidays/new-york-city-christmas-with-kids.html">Christmas in New York City</a> · <a href="../holidays/chicago-christmas-with-kids.html">Christmas in Chicago</a> · <a href="../deals/index.html">family travel deals</a> · <a href="../deals/holiday-family-travel-deals-checked.html">holiday deals, checked</a>.</p>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
         <p><strong>How we check:</strong> Google Hotels prices for 2 adults and kids 5 and 8, seen ${e(seenText)}. Estimates in US dollars, not quotes; we have not stayed at these hotels.</p>

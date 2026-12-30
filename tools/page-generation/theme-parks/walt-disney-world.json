@@ -1,0 +1,503 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site. Rides read Dec 29 (ops/pages/research-theme-parks-2026-12-29.md).",
+ "slug": "walt-disney-world",
+ "park": "Walt Disney World",
+ "resort": "Disney",
+ "place": "Near Orlando, Florida",
+ "read": "2026-12-29",
+ "adds": "Pick a height and see what a child can ride across all four parks at once, plus a table of which park has the most rides for that height, next to the stroller rental price and the size limit; the ranking height pages (Undercover Tourist, Mouse Hacking, Mickey Visit) are charts listed park by park that leave the counting to the parent.",
+ "title": "Disney World Height Requirements for Small Kids, by Park",
+ "h1": "Disney World with small kids: what they can ride at each height",
+ "description": "Pick your child's height to see what they can ride at all four Disney World parks, and which park suits them. Plus stroller prices and ticket ages.",
+ "lead": "Pick your child's height to see their rides at all four parks. Below: which park suits them best, and what a stroller costs.",
+ "hero": {
+  "slug": "walt-disney-world-cinderella-castle-2021",
+  "position": "50% 25%",
+  "alt": "Cinderella Castle at the end of Main Street, U.S.A., at Magic Kingdom, Walt Disney World, in 2021.",
+  "caption": "Cinderella Castle at Magic Kingdom, in 2021."
+ },
+ "parks": [
+  "Magic Kingdom",
+  "EPCOT",
+  "Hollywood Studios",
+  "Animal Kingdom"
+ ],
+ "bands": [
+  31,
+  32,
+  35,
+  38,
+  40,
+  42,
+  44,
+  48
+ ],
+ "default_band": 38,
+ "show_any_below": 38,
+ "rides": [
+  {
+   "name": "Tomorrowland Speedway",
+   "park": "Magic Kingdom",
+   "min": 32,
+   "note": "A rider 54 in or taller must come along; 54 in to drive alone.",
+   "short": "under 54 in: with a rider 54 in or taller"
+  },
+  {
+   "name": "Alien Swirling Saucers",
+   "park": "Hollywood Studios",
+   "min": 32
+  },
+  {
+   "name": "The Barnstormer",
+   "park": "Magic Kingdom",
+   "min": 35
+  },
+  {
+   "name": "Big Thunder Mountain Railroad",
+   "park": "Magic Kingdom",
+   "min": 38
+  },
+  {
+   "name": "Seven Dwarfs Mine Train",
+   "park": "Magic Kingdom",
+   "min": 38
+  },
+  {
+   "name": "Millennium Falcon: Smugglers Run",
+   "park": "Hollywood Studios",
+   "min": 38
+  },
+  {
+   "name": "Slinky Dog Dash",
+   "park": "Hollywood Studios",
+   "min": 38
+  },
+  {
+   "name": "Kali River Rapids",
+   "park": "Animal Kingdom",
+   "min": 38
+  },
+  {
+   "name": "Tiana's Bayou Adventure",
+   "park": "Magic Kingdom",
+   "min": 40
+  },
+  {
+   "name": "Mission: SPACE",
+   "park": "EPCOT",
+   "min": 40
+  },
+  {
+   "name": "Soarin' Across America",
+   "park": "EPCOT",
+   "min": 40
+  },
+  {
+   "name": "Test Track",
+   "park": "EPCOT",
+   "min": 40
+  },
+  {
+   "name": "Star Tours",
+   "park": "Hollywood Studios",
+   "min": 40
+  },
+  {
+   "name": "Star Wars: Rise of the Resistance",
+   "park": "Hollywood Studios",
+   "min": 40
+  },
+  {
+   "name": "The Twilight Zone Tower of Terror",
+   "park": "Hollywood Studios",
+   "min": 40
+  },
+  {
+   "name": "Guardians of the Galaxy: Cosmic Rewind",
+   "park": "EPCOT",
+   "min": 42
+  },
+  {
+   "name": "Space Mountain",
+   "park": "Magic Kingdom",
+   "min": 44
+  },
+  {
+   "name": "Avatar Flight of Passage",
+   "park": "Animal Kingdom",
+   "min": 44
+  },
+  {
+   "name": "Expedition Everest",
+   "park": "Animal Kingdom",
+   "min": 44
+  },
+  {
+   "name": "TRON Lightcycle / Run",
+   "park": "Magic Kingdom",
+   "min": 48
+  },
+  {
+   "name": "Rock 'n' Roller Coaster Starring The Muppets",
+   "park": "Hollywood Studios",
+   "min": 48
+  }
+ ],
+ "any_height": {
+  "Magic Kingdom": [
+   "Astro Orbiter",
+   "Buzz Lightyear's Space Ranger Spin",
+   "Dumbo the Flying Elephant",
+   "Haunted Mansion",
+   "it's a small world",
+   "Jungle Cruise",
+   "Mad Tea Party",
+   "The Magic Carpets of Aladdin",
+   "Main Street Vehicles",
+   "The Many Adventures of Winnie the Pooh",
+   "Peter Pan's Flight",
+   "Pirates of the Caribbean",
+   "Prince Charming Regal Carrousel",
+   "Tomorrowland Transit Authority PeopleMover",
+   "Under the Sea ~ Journey of The Little Mermaid",
+   "Walt Disney World Railroad"
+  ],
+  "EPCOT": [
+   "Frozen Ever After",
+   "Gran Fiesta Tour",
+   "Journey Into Imagination With Figment",
+   "Living with the Land",
+   "Remy's Ratatouille Adventure",
+   "The Seas with Nemo & Friends",
+   "Spaceship Earth"
+  ],
+  "Hollywood Studios": [
+   "Mickey & Minnie's Runaway Railway",
+   "Toy Story Mania!"
+  ],
+  "Animal Kingdom": [
+   "Kilimanjaro Safaris",
+   "Na'vi River Journey",
+   "Wildlife Express Train"
+  ]
+ },
+ "any_picks": {
+  "Magic Kingdom": [
+   "Dumbo the Flying Elephant",
+   "it's a small world",
+   "Peter Pan's Flight"
+  ],
+  "EPCOT": [
+   "Frozen Ever After",
+   "Remy's Ratatouille Adventure"
+  ],
+  "Hollywood Studios": [
+   "Mickey & Minnie's Runaway Railway",
+   "Toy Story Mania!"
+  ],
+  "Animal Kingdom": [
+   "Kilimanjaro Safaris",
+   "Na'vi River Journey"
+  ]
+ },
+ "any_sample": [
+  "Dumbo",
+  "Peter Pan's Flight",
+  "Kilimanjaro Safaris"
+ ],
+ "park_table": {
+  "title": "Which park has the most rides for your child?",
+  "verdict": "Magic Kingdom, at every height, with EPCOT second. Hollywood Studios gains the most by 40 inches: 2 rides under 32, then 8. If your child is not there yet, consider saving it for a later trip.",
+  "caption": "Rides your child is tall enough for, by height in inches. For heights in between, use the picker above.",
+  "bands": [
+   31,
+   38,
+   40,
+   44,
+   48
+  ],
+  "note": "Our count from Disney's height rules and attraction lists. Ride count only: we don't count shows, play areas or character meets."
+ },
+ "heights_caption": "Minimum height at all four parks, in inches.",
+ "heights_facts": [
+  "heights"
+ ],
+ "also": "Heights can change, so check the sign at the ride.",
+ "any_title": "Rides with no minimum height",
+ "any_facts": [
+  "heights",
+  "park-rules",
+  "list-mk",
+  "list-ep",
+  "list-hs",
+  "list-ak"
+ ],
+ "any_note": "Children under 7 must board with someone 14 or older. Jungle Cruise becomes Jingle Cruise for the holidays; we count it once.",
+ "closures_line": "Disney lists them on its daily calendar under \"Closed for Refurbishment\": <a href=\"https://plandisney.disney.go.com/question/go-find-rides-closed-during-time-sept-october-disney-643818/\">how to find it</a>.",
+ "bullets": [
+  "<strong>Stroller:</strong> $15 a day to rent a single, $31 a double, or $13 and $27 a day if you rent for your whole stay. Your own can be up to 31 by 52 inches; wagons aren't allowed.",
+  "<strong>Ticket from age 3:</strong> age 2 and under is free. Ages 3 to 9 need a child ticket, 10 and up an adult one.",
+  "<strong>Under age 7?</strong> Disney says they must board every ride with someone 14 or older.",
+  "<strong>Too short for one ride?</strong> Most rides offer Rider Switch: one adult waits with your child outside the line, then rides when the others are back."
+ ],
+ "stroller": {
+  "single": 15,
+  "double": 31,
+  "title": "Strollers: rent or bring?",
+  "verdict": "Bring yours if you can: Disney's rental stays inside the park, so it won't help at the parking lot, the bus stop or your hotel.",
+  "caption": "Posted rental price, and Disney's rules for your own stroller.",
+  "rows": [
+   [
+    "Rent a single (up to 50 lb)",
+    "$15 a day, or $13 a day for your whole stay"
+   ],
+   [
+    "Rent a double (up to 100 lb)",
+    "$31 a day, or $27 a day for your whole stay"
+   ],
+   [
+    "Bring your own",
+    "No rental fee; up to 31 in wide and 52 in long"
+   ],
+   [
+    "Stroller wagon",
+    "Not allowed"
+   ]
+  ],
+  "notes": [
+   "Changing parks the same day? Disney says to show your receipt at the second park for a replacement.",
+   "Disney buses: fold your stroller and keep it out of the aisle. On parking lot trams, your child has to come out of the stroller.",
+   "Staying at a Disney hotel? Disney points guests to ScooterBug, which delivers rentals there."
+  ],
+  "facts": [
+   "stroller",
+   "stroller-size",
+   "bus"
+  ]
+ },
+ "tickets": {
+  "facts": [
+   "ages",
+   "ages-water",
+   "ticket-prices"
+  ],
+  "intro": "From age 3. Disney sells child tickets for ages 3 to 9 and adult tickets from age 10.",
+  "ages_caption": "Who needs a theme park ticket.",
+  "ages": [
+   [
+    "Age 2 and under",
+    "Free, no ticket"
+   ],
+   [
+    "Ages 3 to 9",
+    "Child ticket"
+   ],
+   [
+    "Age 10 and up",
+    "Adult ticket"
+   ]
+  ],
+  "note": "Ticket prices change by date and by park, so we don't print one here."
+ },
+ "tips_title": "Rider Switch and baby care",
+ "tips": [
+  [
+   "Rider Switch",
+   "Go to the ride entrance together and tell a cast member. One group rides while an adult waits with the child outside the line. Then up to two people from the waiting group ride without standing in the regular line."
+  ],
+  [
+   "Baby Care Centers",
+   "Free, one in each of the four parks, open during park hours. Each has a nursing room, changing tables, high chairs, a microwave and a sink. They sell diapers, wipes, formula and baby food."
+  ]
+ ],
+ "tips_facts": [
+  "rider-switch",
+  "baby-care"
+ ],
+ "dated_notes": [
+  {
+   "until": "2027-05-31",
+   "fact": "carousel",
+   "text": "<strong>Carousel of Progress:</strong> this Magic Kingdom show is temporarily closed, and Disney expects it back in <a href=\"https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-carousel-of-progress/\">late spring 2027</a>. We don't count it as a ride."
+  },
+  {
+   "until": "2027-05-21",
+   "section": "tickets",
+   "fact": "offer",
+   "text": "<strong>Current offer:</strong> Disney+ Perks members can buy a <a href=\"https://disneyworld.disney.go.com/special-offers/\">3-day ticket from $325 plus tax</a>, one park a day, starting January 11 to May 21, 2027, and used within 5 days (read Dec 29). It leaves out Magic Kingdom, the park with the most rides for small kids. Disney's offer page doesn't show a child price."
+  }
+ ],
+ "links_title": "Plan the rest of the trip",
+ "links": [
+  [
+   "universal-orlando-with-small-kids.html",
+   "Universal Orlando with small kids: rides by height"
+  ],
+  [
+   "../things-to-do/orlando-with-kids.html",
+   "Things to do in Orlando with kids"
+  ],
+  [
+   "../where-to-stay/orlando-family-hotels.html",
+   "Orlando family hotels"
+  ],
+  [
+   "disneyland-with-small-kids.html",
+   "Disneyland with small kids: rides by height"
+  ],
+  [
+   "dollywood-with-small-kids.html",
+   "Dollywood with small kids: rides by height"
+  ],
+  [
+   "cedar-point-with-small-kids.html",
+   "Cedar Point with small kids: rides by height"
+  ]
+ ],
+ "facts": [
+  {
+   "id": "heights",
+   "label": "Disney: height requirements",
+   "value": "Magic Kingdom: Tomorrowland Speedway 32 in with a rider 54 in or taller, 54 in alone; The Barnstormer 35; Big Thunder Mountain Railroad, Seven Dwarfs Mine Train 38; Tiana's Bayou Adventure 40; Space Mountain 44; TRON Lightcycle / Run 48. EPCOT: Mission: SPACE, Soarin' Across America, Test Track 40; Guardians of the Galaxy: Cosmic Rewind 42. Hollywood Studios: Alien Swirling Saucers 32; Millennium Falcon: Smugglers Run, Slinky Dog Dash 38; Star Tours, Star Wars: Rise of the Resistance, The Twilight Zone Tower of Terror 40; Rock 'n' Roller Coaster Starring The Muppets 48. Animal Kingdom: Kali River Rapids 38; Avatar Flight of Passage, Expedition Everest 44",
+   "quote": "Any Height",
+   "url": "https://disneyworld.disney.go.com/faq/parks/height-requirements/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "heights-check",
+   "label": "planDisney: height requirements for the four parks",
+   "value": "Second Disney source (answer of Feb 14, 2026; page copy of Dec 2): same heights for Speedway 32, Barnstormer 35, Seven Dwarfs 38, Tiana's 40, Space Mountain 44, TRON 48; Mission: SPACE, Soarin', Test Track 40, Cosmic Rewind 42; Saucers 32, Smugglers Run and Slinky 38, Star Tours, Rise and Tower 40, Rock 'n' Roller Coaster 48; Kali 38, Flight of Passage and Everest 44. Big Thunder, Buzz Lightyear, Figment and Main Street Vehicles are not on that list",
+   "quote": "TRON Lightcycle / Run",
+   "url": "https://plandisney.disney.go.com/question/rides-height-requirements-four-parks-walt-disney-world-632125/",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "list-mk",
+   "label": "all Magic Kingdom attractions",
+   "value": "Rides labelled Any Height (16): Astro Orbiter, Buzz Lightyear's Space Ranger Spin, Dumbo the Flying Elephant, Haunted Mansion, it's a small world, Jungle Cruise, Mad Tea Party, The Magic Carpets of Aladdin, Main Street Vehicles, The Many Adventures of Winnie the Pooh, Peter Pan's Flight, Pirates of the Caribbean, Prince Charming Regal Carrousel, Tomorrowland Transit Authority PeopleMover, Under the Sea ~ Journey of The Little Mermaid, Walt Disney World Railroad. The railroad's three stations count once. Jungle Cruise becomes Jingle Cruise in season.",
+   "quote": "Any Height",
+   "url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "list-ep",
+   "label": "all attractions",
+   "value": "Rides labelled Any Height (7): Frozen Ever After, Gran Fiesta Tour, Journey Into Imagination With Figment, Living with the Land, Remy's Ratatouille Adventure, The Seas with Nemo & Friends, Spaceship Earth. Journey of Water is a walk-through, not a ride.",
+   "quote": "Any Height",
+   "url": "https://disneyworld.disney.go.com/attractions/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "list-hs",
+   "label": "Hollywood Studios",
+   "value": "Rides labelled Any Height (2): Mickey & Minnie's Runaway Railway, Toy Story Mania!",
+   "quote": "Any Height",
+   "url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "list-ak",
+   "label": "Animal Kingdom",
+   "value": "Rides labelled Any Height (3): Kilimanjaro Safaris, Na'vi River Journey, Wildlife Express Train",
+   "quote": "Any Height",
+   "url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "carousel",
+   "label": "Carousel of Progress",
+   "value": "A show, Any Height; temporarily unavailable, expected to reopen in late spring 2027",
+   "quote": "classic Audio-Animatronics show",
+   "url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-carousel-of-progress/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "closures",
+   "label": "planDisney: finding ride closures",
+   "value": "Answer of Aug 23, 2026: Disney's day calendar has a Closed for Refurbishment link under each park; updated often; attractions can close without notice",
+   "quote": "Closed for Refurbishment",
+   "url": "https://plandisney.disney.go.com/question/go-find-rides-closed-during-time-sept-october-disney-643818/",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "stroller",
+   "label": "Disney: stroller rental",
+   "value": "single $15 a day, $13 a day for the length of stay, up to 50 lb; double $31 a day, $27 a day for the length of stay, up to 100 lb; rentals stay in the parks; receipt gets a replacement at a second park the same day; ScooterBug delivers to Disney Resort hotels",
+   "quote": "Strollers cannot be removed from the parks.",
+   "url": "https://disneyworld.disney.go.com/guest-services/stroller-rentals/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "stroller-size",
+   "label": "stroller rules",
+   "value": "larger than 31 in wide or 52 in long not permitted; stroller wagons not permitted; children come out of the stroller on parking lot trams",
+   "quote": "Stroller wagons are also not permitted.",
+   "url": "https://disneyworld.disney.go.com/faq/parks/strollers/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "bus",
+   "label": "Disney buses",
+   "value": "strollers folded and out of the aisle on Disney buses",
+   "quote": "All strollers must be folded and stowed out of the aisle.",
+   "url": "https://disneyworld.disney.go.com/guest-services/bus-transportation/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "ages",
+   "label": "planDisney: ticket ages",
+   "value": "Answer of Nov 29, 2024: ages 2 and under free; child ticket ages 3 to 9; adult ticket from age 10. Same rule in an Aug 20, 2026 planDisney answer (kids-free-purchase-ticket-toddler-not-required-643671): under 3 no ticket, free",
+   "quote": "children aged two and under are free",
+   "url": "https://plandisney.disney.go.com/question/ages-children-paid-595522/",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "ages-water",
+   "label": "Disney: water park ticket ages",
+   "value": "The same age bands on Disney's own ticket page: ages 10+, ages 3-9, under 3 no ticket (water parks)",
+   "quote": "children younger than age 3 don't need a ticket",
+   "url": "https://disneyworld.disney.go.com/tickets/water-parks/",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "park-rules",
+   "label": "Disney: park rules",
+   "value": "children under age 7 must be with a person age 14 or older to board an attraction; guests under 14 need someone 14 or older to enter a park; strollers over 31 in wide and 52 in long, stroller wagons and wagons prohibited",
+   "quote": "children under age 7 must be accompanied by a person age 14 or older",
+   "url": "https://disneyworld.disney.go.com/park-rules/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "ticket-prices",
+   "label": "planDisney: ticket prices",
+   "value": "Answer of Oct 19, 2026: one-day prices vary by date and park and may change. The dollar prices in it were for Dec 2026 dates that have passed, so the page does not use them",
+   "quote": "Cost of child ticket for one day December 25 or 26?",
+   "url": "https://plandisney.disney.go.com/question/cost-child-ticket-one-day-december-646871/",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "offer",
+   "label": "Disney: special offers",
+   "value": "Disney+ Perks 3-Day, 3-Park Ticket: from $325 plus tax in total ($109 a day); start dates January 11 to May 21, 2027; used within 5 days; Hollywood Studios, EPCOT and Animal Kingdom, one a day; not valid at Magic Kingdom; ages not stated",
+   "quote": "Not valid for Magic Kingdom.",
+   "url": "https://disneyworld.disney.go.com/special-offers/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "rider-switch",
+   "label": "Disney: Rider Switch",
+   "value": "whole group tells a cast member at the entrance; Party A rides while Party B waits outside the queue; up to 2 people from Party B then ride without the standard queue; available at most attractions",
+   "quote": "Rider Switch",
+   "url": "https://disneyworld.disney.go.com/guest-services/rider-switch/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "baby-care",
+   "label": "Baby Care Centers",
+   "value": "one in each of the four theme parks; free; nursing room, changing tables, high chairs, microwave and sink; sells diapers, wipes, formula, baby food; open during regular park hours",
+   "quote": "complimentary to use",
+   "url": "https://disneyworld.disney.go.com/guest-services/baby-care-centers/",
+   "read": "2026-12-29"
+  }
+ ]
+}

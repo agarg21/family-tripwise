@@ -1,5 +1,7 @@
 # Ski resort sprint (owner D64, 2026-11-29)
 
+> 2026-12-28 (owner D84): no new resort pages. Improvements to the live 85: ski-small-mountains-2027-01.md.
+
 Goal: within 2 days, every resort snowcam reads (105) has a crisp Family Tripwise conditions page built from one template and one data file per resort.
 
 ## Research record (one file per resort)

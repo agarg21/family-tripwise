@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "bos-07-peak",
+   "keyword": "Seaport Hotel Boston",
+   "location_coordinate": "42.3487,-71.0420",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Seaport Hotel"
+  },
+  {
+   "label": "bos-07-later",
+   "keyword": "Seaport Hotel Boston",
+   "location_coordinate": "42.3487,-71.0420",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Seaport Hotel"
+  },
+  {
+   "label": "bos-08-peak",
+   "keyword": "Mandarin Oriental Boston",
+   "location_coordinate": "42.3480,-71.0825",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Mandarin"
+  },
+  {
+   "label": "bos-08-later",
+   "keyword": "Mandarin Oriental Boston",
+   "location_coordinate": "42.3480,-71.0825",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Mandarin"
+  },
+  {
+   "label": "bos-09-peak",
+   "keyword": "Boston Marriott Long Wharf",
+   "location_coordinate": "42.3600,-71.0500",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Long Wharf"
+  },
+  {
+   "label": "bos-09-later",
+   "keyword": "Boston Marriott Long Wharf",
+   "location_coordinate": "42.3600,-71.0500",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Long Wharf"
+  },
+  {
+   "label": "bos-10-peak",
+   "keyword": "Hyatt Regency Boston Harbor",
+   "location_coordinate": "42.3610,-71.0230",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Regency Boston Harbor"
+  },
+  {
+   "label": "bos-10-later",
+   "keyword": "Hyatt Regency Boston Harbor",
+   "location_coordinate": "42.3610,-71.0230",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Regency Boston Harbor"
+  }
+ ]
+}

@@ -1,3 +1,4 @@
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 // /this-week/ (QUEUE G01, OWNER D11): dated family events, deadlines and news per city.
 // One validated data file (fresh-items.json) feeds the page. Items past expires_on (America/New_York)
 // are never rendered, and the page shows no build date, so its content changes only when items
@@ -235,7 +236,7 @@ export function thisWeekPage(items, today = easternDate()) {
         <div class="container">
           <p class="eyebrow">This week</p>
           <h1>Family Holiday Events and Deadlines, by City</h1>
-          <p>November to January, with dates and costs where they are published.</p>
+          <p>November to February, with dates and costs where they are published.</p>
           ${contributorCredit()}
         </div>
       </section>
@@ -256,7 +257,7 @@ ${withoutItems.length ? `      <section class="container fresh-none" aria-label=
         </details>
       </section>
     </main>`;
-  return placeSitePageHero(withLinkPreview(`<!doctype html>
+  return unlinkCompetitorGuides(placeSitePageHero(withLinkPreview(`<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -272,7 +273,7 @@ ${body}
     ${siteFooter("../", thisWeekPath)}
   </body>
 </html>
-`), thisWeekPath);
+`), thisWeekPath));
 }
 
 export function writeThisWeekPage(writeSite, today = easternDate()) {

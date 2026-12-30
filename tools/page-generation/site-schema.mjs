@@ -90,7 +90,7 @@ export function siteSchema(html, pagePath, { ledger = readLedger() } = {}) {
 /** Adds (or refreshes) the page's site schema tag just before </body>. withLinkPreview() calls it, so every
  * generator that adds link previews writes the tag too; pagePath may be omitted (taken from the canonical). */
 export function withSiteSchema(html, pagePath, options) {
-  const clean = withSiteIcons(html.replace(TAG_RE, ""), pagePath);
+  const clean = withSiteAnalytics(withSiteIcons(html.replace(TAG_RE, ""), pagePath), pagePath);
   const schema = siteSchema(clean, pagePath, options);
   if (!schema || !/<\/body>/i.test(clean)) return clean;
   const tag = `<script type="application/ld+json" data-site-schema>${JSON.stringify(schema).replaceAll("<", "\\u003c")}</script>`;
@@ -118,6 +118,21 @@ function withSiteIcons(html, pagePath) {
   pagePath ??= clean.match(/<link rel="canonical" href="https:\/\/familytripwise\.com\/([^"#?]*)"/)?.[1]?.replace(/^$/, "index.html");
   if (/<link rel="icon"/.test(clean) || !/<\/head>/i.test(clean) || pagePath === undefined) return clean;
   return /<meta charset="utf-8"\s*\/?>/i.test(clean) ? clean.replace(/(<meta charset="utf-8"\s*\/?>)/i, `$1${siteIcons(pagePath)}`) : clean.replace(/<\/head>/i, `${siteIcons(pagePath)}</head>`);
+}
+
+// Google Analytics (owner D69, 2026-12-24; docs/plan/analytics-2026-12.md): one deferred same-site script,
+// site/analytics.js, which itself loads gtag only on familytripwise.com and never under navigator.webdriver.
+// Linked relative to each page, added and replaced with the site schema; redirect stubs get none.
+const ANALYTICS_RE = /<script [^>]*data-site-analytics><\/script>/g;
+export function siteAnalytics(pagePath) {
+  const up = "../".repeat(Math.max(0, String(pagePath ?? "").split("/").length - 1)) || "./";
+  return `<script src="${up}analytics.js" defer data-site-analytics></script>`;
+}
+function withSiteAnalytics(html, pagePath) {
+  const clean = html.replace(ANALYTICS_RE, "");
+  pagePath ??= clean.match(/<link rel="canonical" href="https:\/\/familytripwise\.com\/([^"#?]*)"/)?.[1]?.replace(/^$/, "index.html");
+  if (!/<\/head>/i.test(clean) || pagePath === undefined || /http-equiv="refresh"/i.test(clean)) return clean;
+  return clean.replace(/<\/head>/i, `${siteAnalytics(pagePath)}</head>`);
 }
 
 /** Final generation pass (after writeSitemap, so dateModified reads today's ledger): every page in site/. */

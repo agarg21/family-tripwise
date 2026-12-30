@@ -46,7 +46,11 @@ function preflight(input) {
     // Optional SERP settings (Conditions Now, owner 2026-12-09): a city location and mobile device, defaults US/desktop.
     serp_location_name: Object.hasOwn(input, "serp_location_name") ? ownData(input, "serp_location_name") : null,
     serp_device: Object.hasOwn(input, "serp_device") ? ownData(input, "serp_device") : "desktop",
+    // Optional market (Conditions Now worldwide demand, owner 2026-12-24): keyword volumes for another country; SERPs stay US-only.
+    market: Object.hasOwn(input, "market") ? ownData(input, "market") : "US",
   });
+  if (!Object.hasOwn(MARKETS, batch.market)) throw new Error("Invalid market");
+  if (batch.market !== "US" && (batch.serp_keywords.length || batch.domains.length || batch.serp_location_name !== null)) throw new Error("Non-US market supports keywords only");
   if (batch.serp_location_name !== null && !/^[A-Za-z .'-]+,[A-Za-z .'-]+,United States$/.test(batch.serp_location_name)) throw new Error("Invalid SERP location");
   if (!["desktop", "mobile"].includes(batch.serp_device)) throw new Error("Invalid SERP device");
   if (batch.domains.some((d) => !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d))) throw new Error("Invalid research domain");
@@ -57,6 +61,7 @@ function preflight(input) {
   if (batch.batch_ceiling_usd !== 0.5 || batch.prior_spend_usd + reserved > batch.cumulative_ceiling_usd || reserved > batch.batch_ceiling_usd) throw new Error("Budget preflight failed");
   return { batch, reserved };
 }
+export const MARKETS = Object.freeze({ US: [2840, "en"], CA: [2124, "en"], GB: [2826, "en"], AU: [2036, "en"], NZ: [2554, "en"], NO: [2578, "nb"], CH: [2756, "de"], AT: [2040, "de"] });
 export function validateBatch(batch) {
   return preflight(batch).reserved;
 }
@@ -92,7 +97,7 @@ function loadAuth(raw) {
 export async function runBatch(batch, output, { auth, fetcher = fetch } = {}) {
   batch = preflight(batch).batch;
   try { await access(output); throw new Error("Output already exists; do not repeat a potentially billed batch"); } catch (e) { if (e.code !== "ENOENT") throw e; }
-  const report = { schema_version: 1, action: batch.action, action_source: batch.action_source, collected_at: new Date().toISOString(), market: "US", location_code: 2840, language_code: "en", budget: { batch_ceiling_usd: 0.5, cumulative_ceiling_usd: batch.cumulative_ceiling_usd, prior_spend_usd: batch.prior_spend_usd }, calls: [], keywords: [], serps: [], limitations: ["Provider estimates, not people or traffic forecasts", "Null metrics are unknown, not zero", "KD zero is not proof of easy ranking", "Monthly history can lag launches; seasonality is not trend proof", "No paid automatic retries; unknown outcomes require reconciliation"] };
+  const report = { schema_version: 1, action: batch.action, action_source: batch.action_source, collected_at: new Date().toISOString(), market: batch.market, location_code: MARKETS[batch.market][0], language_code: MARKETS[batch.market][1], budget: { batch_ceiling_usd: 0.5, cumulative_ceiling_usd: batch.cumulative_ceiling_usd, prior_spend_usd: batch.prior_spend_usd }, calls: [], keywords: [], serps: [], limitations: ["Provider estimates, not people or traffic forecasts", "Null metrics are unknown, not zero", "KD zero is not proof of easy ranking", "Monthly history can lag launches; seasonality is not trend proof", "No paid automatic retries; unknown outcomes require reconciliation"] };
   const save = async () => { await mkdir(dirname(output), { recursive: true }); await writeFile(output, JSON.stringify(report, null, 2) + "\n"); };
   await save();
   async function call(endpoint, payload, label) {
@@ -119,7 +124,7 @@ export async function runBatch(batch, output, { auth, fetcher = fetch } = {}) {
       return json;
     } catch { await save(); throw new Error(`Stopped ${label}: see public-safe call status; no automatic paid retry`); }
   }
-  const base = { location_code: 2840, language_code: "en" };
+  const base = { location_code: MARKETS[batch.market][0], language_code: MARKETS[batch.market][1] };
   report.keywords = keywordRows(await call("dataforseo_labs/google/keyword_overview/live", { ...base, keywords: batch.keywords, include_clickstream_data: false }, "keyword-overview"), batch.keywords); await save();
   for (const keyword of batch.serp_keywords) { const where = batch.serp_location_name ? { location_name: batch.serp_location_name, language_code: "en" } : base;
     report.serp_settings = { location: batch.serp_location_name ?? "United States", device: batch.serp_device };
@@ -161,11 +166,12 @@ export async function cumulativeSpend(dir) {
 // keywords; budget fields come from code and the receipt ledger, never from the request.
 export async function requestBatch(request, researchDir) {
   if (!request || typeof request !== "object" || Array.isArray(request)) throw new Error("Invalid research request");
-  for (const key of Object.keys(request)) if (!["action", "keywords", "serp_keywords", "domains", "purpose", "serp_location_name", "serp_device"].includes(key)) throw new Error(`Unexpected request field ${key}`);
+  for (const key of Object.keys(request)) if (!["action", "keywords", "serp_keywords", "domains", "purpose", "serp_location_name", "serp_device", "market"].includes(key)) throw new Error(`Unexpected request field ${key}`);
   if (request.purpose !== undefined && (typeof request.purpose !== "string" || request.purpose.length > 300)) throw new Error("Request purpose must be a short string");
   return { action: request.action, keywords: request.keywords, serp_keywords: request.serp_keywords ?? [], domains: request.domains ?? [],
     ...(Object.hasOwn(request, "serp_location_name") ? { serp_location_name: request.serp_location_name } : {}),
     ...(Object.hasOwn(request, "serp_device") ? { serp_device: request.serp_device } : {}),
+    ...(Object.hasOwn(request, "market") ? { market: request.market } : {}),
     prior_spend_usd: Math.max(await cumulativeSpend(researchDir), RECORDED_SPEND_FLOOR_USD), cumulative_ceiling_usd: APPROVED_CUMULATIVE_CEILING_USD, batch_ceiling_usd: 0.5 };
 }
 function envAuth() {

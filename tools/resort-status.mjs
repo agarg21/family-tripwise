@@ -44,7 +44,16 @@ export function parseSnow(lines) {
   // dropped rather than guessed (integrity: Diamond Peak lists "24HR | 30"" and "New Snow 24H Total | 0").
   const got = { new_24: [], new_48: [], base: [], site_status: [] };
   const UNIT = String.raw`\s*(?:"|”|in\b|inches)`;
-  const H = (n) => String.raw`(?:${n} ?h(?:ours?|rs?)?|last ${n} hours|past ${n} hours|${n}-hour|new snow ${n} ?h(?:ours?|rs?)?(?: total)?)(?: snow(?:fall)?| total)?`;
+  // S1b (R6, 12-29): "Last 24 hrs." (Wisp, Wintergreen), "Last 48hr" and "New Snow (24H)" (Terry Peak) too.
+  const H = (n) => String.raw`(?:${n} ?h(?:ours?|rs?)?\.?|(?:last|past) ${n} ?h(?:ours?|rs?)?\.?|${n}-hour|new snow \(?${n} ?h(?:ours?|rs?)?\)?(?: total)?)(?: snow(?:fall)?| total)?`;
+  // Base labels: "Base", "Base Depth", "Base Area Depth", and (S1b) "Current Base" (Wisp, Wintergreen), "Snow Base" (Mt.
+  // Ashland, Winterplace "Snow Base:"), "Settled Base" (Whitefish).
+  const B = String.raw`(?:(?:current|snow|settled) )?base(?: depth)?:?|base area depth`;
+  // A value for one named spot ("24 HRS Summit | 7"", "Mid Base Depth | 43", Tamarack) is kept per spot, never merged
+  // into the resort's one number (owner session R6: name the spot when a resort lists several).
+  const SPOT = String.raw`(summit|mid(?:[- ]mountain)?)`;
+  const spotOf = (x) => (/^summit$/i.test(x) ? "summit" : "mid");
+  const spots = { new_24: {}, new_48: {}, base: {} };
   // Every labelled number counts toward the conflict check, with or without a unit (integrity 11-30, Diamond
   // Peak "Base | 12"" and "Base Depth | 6"); only a value with an inch unit can be shown.
   const seen = { new_24: [], new_48: [], base: [] };
@@ -52,13 +61,18 @@ export function parseSnow(lines) {
     let m;
     if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)\b`, "i")))) seen.new_24.push(String(Number(m[1])));
     else if ((m = l.match(new RegExp(String.raw`^${H(48)}\s*\|\s*(\d+(?:\.\d+)?)\b`, "i")))) seen.new_48.push(String(Number(m[1])));
-    else if ((m = l.match(/^(?:base(?: depth)?|base area depth)\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?/i))) seen.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    else if ((m = l.match(new RegExp(String.raw`^(?:${B})\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?`, "i")))) seen.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    // Spot values: every labelled number counts toward that spot's conflict check; only one with an inch unit is kept.
+    else if ((m = l.match(new RegExp(String.raw`^(?:${H(24)}\s+${SPOT}|${H(48)}\s+${SPOT}|${SPOT} (?:${B}))\s*\|\s*(\d+(?:\.\d+)?)(${UNIT})?\s*$`, "i")))) {
+      const k = m[1] ? "new_24" : m[2] ? "new_48" : "base", spot = spotOf(m[1] || m[2] || m[3]);
+      (spots[k][spot] ??= []).push(m[5] ? Number(m[4]) : null);
+    }
   }
   for (const l of lines ?? []) {
     let m;
     if ((m = l.match(new RegExp(String.raw`^${H(24)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_24.push(Number(m[1]));
     else if ((m = l.match(new RegExp(String.raw`^${H(48)}\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i")))) got.new_48.push(Number(m[1]));
-    else if ((m = l.match(new RegExp(String.raw`^(?:base(?: depth)?|base area depth)\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?${UNIT}`, "i")))) got.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
+    else if ((m = l.match(new RegExp(String.raw`^(?:${B})\s*\|\s*(\d+)\s*(?:(?:-|–)\s*(\d+))?${UNIT}`, "i")))) got.base.push(m[2] ? `${m[1]}-${m[2]}` : m[1]);
     else if ((m = l.match(/^script (?:total24hr|newSnow24Hours?|snow24h(?:ours)?): (\d+(?:\.\d+)?)$/i))) got.new_24.push(Number(m[1]));
     else if ((m = l.match(/^script (?:total48hr|newSnow48Hours?|snow48h(?:ours)?): (\d+(?:\.\d+)?)$/i))) got.new_48.push(Number(m[1]));
     else if ((m = l.match(/^script (?:baseDepth|base): (\d+(?:\.\d+)?)$/i))) got.base.push(m[1]);
@@ -71,6 +85,32 @@ export function parseSnow(lines) {
   // "Uphill travel is closed" doesn't count).
   if (got.site_status.length && !(lines ?? []).some((l) => !l.startsWith("script ") && (l.trim().toLowerCase() === got.site_status[0] || (got.site_status[0] === "closed" && /not be able to open/i.test(l))))) got.site_status = [];
   const out = {};
+  // The resort's own "not open yet this season" line (S1a R3, Liberty 12-28). Only words about a season that has not
+  // started ("Opening Day Announcement", "not yet open for the season"); a bare "Closed" or "closed for the season"
+  // (which also ends a season) never counts.
+  // A line about one part of the resort (tubing, a park, a lodge) or a leftover news link never counts (integrity P2 12-29).
+  const notYet = (lines ?? []).find((l) => !l.startsWith("script ") && l.length <= 120
+    && !/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|read (?:the|our|more))\b/i.test(l)
+    && /\bstay tuned for (?:our |the )?opening day announcement\b|\bnot (?:yet )?open(?:ed)? (?:yet )?for the (?:(?:\d{2}|\d{4})(?:[-\/]\d{2,4})? )?(?:winter )?season\b|\bopening day (?:is )?(?:tbd|to be announced)\b/i.test(l));
+  if (notYet) out.season_not_open = notYet;
+  // S1c (12-29): the resort's own words that the whole mountain is open or closed today ("Lifts open today at 8 AM." Okemo;
+  // "All mountain terrain is open today" Bogus Basin; "... Will be Closed to all Guests Today" Mt. Ashland). The line must
+  // say "today", name the lifts, terrain, mountain or guests, and not be about one part (gondola, tubing, a bar), a
+  // question ("are open today?") or a news teaser. Open and closed lines together, or a site status that disagrees: none.
+  const today = { open: [], closed: [] };
+  for (const l of lines ?? []) {
+    if (l.startsWith("script ") || l.length > 120 || /\?\s*$/.test(l)) continue;
+    if (/\b(tub(e|ing)|terrain parks?|parks?|uphill|lodges?|bik(e|es|ing)|golf|zip|coaster|rentals?|lessons?|school|gondola|tram|chair ?\d|lift|room|club|kids|beginner|upper|lower|opening day|parts? of|some|several|select|below|above|on the mountain|passholders?|members?|only|bar|grill|caf[eé]|espresso|restaurant|nordic|snowshoe|night skiing|read (?:the|our|more)|click here|learn more)\b/i.test(l)) continue;
+    // Open: a sentence, not a stat label ("Lifts Open Today | 0", "Lifts open today: 0 of 7"; integrity P2 12-29): a verb
+    // before "open today" or a clock time after it, and no count or table cell on the line.
+    if (/\|/.test(l) || /open today\s*[:|]?\s*\d|\d+\s*(?:of|\/)\s*\d+/i.test(l)) continue;
+    if (/\b(?:lifts|all (?:mountain )?terrain|the mountain|the slopes|the ski area|the resort)\b(?:[^.!?]{0,20}\b(?:is|are|will be)\s+open today\b|\s+open today\s+(?:at|from)\s+\d)/i.test(l) && !/\b(not|won'?t|closed|no lifts)\b/i.test(l)) today.open.push(l);
+    else if (/\bclosed (?:to all guests |to the public |for operations )?today\b/i.test(l) && /\b(?:the mountain|the resort|the ski area|all lifts|all terrain)\s+(?:is |are |will be )?closed\b|closed to all guests\b|\b(?:mt\.?|mount) [a-z]+ will be closed\b/i.test(l)) today.closed.push(l);  // the whole mountain is the subject (integrity P2 12-29)
+  }
+  const state = today.open.length && !today.closed.length ? "open" : today.closed.length && !today.open.length ? "closed" : null;
+  if (state && !(out.site_status && out.site_status !== state) && !(got.site_status.length && got.site_status[0] !== state)) {
+    out.today_words = { state, quote: today[state][0].replace(/[\s\u{1F300}-\u{1FAFF}\u2600-\u27BF\uFE0F]+$/u, "").trim() };
+  }
   // More than 24" in a day is implausible unless the 48-hour figure backs it.
   if (got.new_24.some((x) => x > 24) && !got.new_48.some((x) => x >= Math.max(...got.new_24))) got.new_24 = [];
   // More new snow in a day or two than the page's own season total is impossible (Sipapu, SC2 12-19: "24 Hr | 24"" beside
@@ -78,6 +118,24 @@ export function parseSnow(lines) {
   const season = (lines ?? []).map((l) => l.match(new RegExp(String.raw`^season total\s*\|\s*(\d+(?:\.\d+)?)${UNIT}`, "i"))).filter(Boolean).map((m) => Number(m[1]));
   // A season total of 0 is a page nobody updates (Wintergreen), so it is not compared.
   if (season.some((x) => x > 0)) for (const k of ["new_24", "new_48"]) if (got[k].some((x) => x > Math.max(...season))) got[k] = [];
+  // Spot values with no plain value for the same field: one number when every spot agrees, else each spot named
+  // ("new_24_at": {summit: 7, mid: 9}). A spot whose values disagree or lack an inch unit drops the whole field; the
+  // same plausibility rules as the plain numbers apply.
+  const seasonMax = season.some((x) => x > 0) ? Math.max(...season) : Infinity;
+  for (const [k, bySpot] of Object.entries(spots)) {
+    if (!Object.keys(bySpot).length || got[k].length || seen[k].length) continue;
+    const vals = Object.values(bySpot);
+    if (vals.some((v) => v.includes(null) || new Set(v).size !== 1)) continue;
+    const one = Object.fromEntries(Object.entries(bySpot).map(([sp, v]) => [sp, v[0]]));
+    const listed = Object.keys(one).length;
+    if (k === "base") { for (const sp of Object.keys(one)) if (!(one[sp] > 0)) delete one[sp]; if (!Object.keys(one).length) continue; }
+    else if (Object.values(one).some((x) => x > seasonMax || (k === "new_24" && x > 24))) continue;
+    // One plain number only when two or more spots were listed and every one agrees; a lone spot (or one left after a
+    // 0 base is dropped) keeps its name (integrity P2 12-29: "Mid Base Depth | 43"" is not the resort's base).
+    const uniq = [...new Set(Object.values(one))];
+    if (listed >= 2 && Object.keys(one).length === listed && uniq.length === 1) out[k] = k === "base" ? [uniq[0]] : uniq[0];
+    else out[`${k}_at`] = one;
+  }
   for (const [k, v] of Object.entries(got)) {
     const uniq = [...new Set(v.map(String))];
     if (uniq.length !== 1) continue;
@@ -97,6 +155,8 @@ export function crossCheckSnow(entry, observed) {
   if (typeof inches !== "number" || !Number.isFinite(inches) || !(gap >= 0 && gap <= 12)) return entry;
   const bad = { new_24: (x) => (x === 0 && inches >= 1) || (x >= 6 && inches < 0.5), new_48: (x) => x === 0 && inches >= 1 };
   const dropped = Object.fromEntries(Object.entries(bad).filter(([k, test]) => typeof entry[k] === "number" && test(entry[k])).map(([k]) => [k, entry[k]]));
+  // Per-spot values (S1b): one implausible spot drops that field's spots together.
+  for (const [k, test] of Object.entries(bad)) if (entry[`${k}_at`] && Object.values(entry[`${k}_at`]).some(test)) dropped[`${k}_at`] = entry[`${k}_at`];
   if (!Object.keys(dropped).length) return entry;
   for (const k of Object.keys(dropped)) delete entry[k];
   entry.snow_dropped = { ...dropped, noaa_24h_in: inches, noaa_period_end: observed.period_end };
@@ -240,10 +300,10 @@ async function main() {
       const r = status.resorts?.[slug];
       if (!r || r.read_et?.date !== k.read_et?.date) continue;
       const before = r.snow_dropped;
-      for (const f of ["new_24", "new_48", "base", "site_status", "snow_dropped"]) delete r[f];
+      for (const f of ["new_24", "new_48", "base", "new_24_at", "new_48_at", "base_at", "site_status", "snow_dropped", "season_not_open", "today_words"]) delete r[f];
       crossCheckSnow(Object.assign(r, parseSnow(k.lines)), observed(slug));
       // A drop made at read time stands when the feed no longer has that morning's period.
-      if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; r.snow_dropped = before; }
+      if (before && !r.snow_dropped) { for (const f of ["new_24", "new_48"]) if (r[f] === before[f]) delete r[f]; for (const f of ["new_24_at", "new_48_at"]) if (before[f]) delete r[f]; r.snow_dropped = before; }
       n++;
     }
     fs.writeFileSync(OUT, `${JSON.stringify(status, null, 2)}\n`);

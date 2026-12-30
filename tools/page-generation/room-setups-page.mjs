@@ -7,6 +7,7 @@
 // city's stated weekend (`weekend`; receipts in `page.price_receipts`). Google does not say which room it
 // priced, so the price is the cheapest room Google showed for 4, not necessarily the family room on the card. Prices drop
 // 7 days before the first night (tools/this-week.mjs re-renders the page daily).
+import { withInterviewBox } from "./interview-box.mjs";
 import { readFileSync, existsSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
 import { siteHeader, siteEnd, addHolidayLink } from "./site-chrome.mjs";
@@ -177,6 +178,10 @@ const readRange = (data) => {
   return first && first < data.read_on ? first : null;
 };
 export function roomSetupsPage(data, today = process.env.FT_BUILD_DATE || easternDate()) {
+  return withInterviewBox(data.path, roomSetupsPageBody(data, today), today);
+}
+
+function roomSetupsPageBody(data, today) {
   validateRoomSetups(data);
   const early = readRange(data), booking = data.hotels.some((h) => sourcesOf(h).some((s) => s?.kind === "booking"));
   const where = booking ? "on each hotel's page or a named booking site" : "on each hotel's own page";
@@ -195,7 +200,7 @@ export function roomSetupsPage(data, today = process.env.FT_BUILD_DATE || easter
   const season = pg.season_note && today < pg.season_note.until ? `<p class="price-catch"><strong>${raw(pg.season_note.label)}:</strong> ${raw(pg.season_note.text)}</p>` : "";
   const description = pg.description.replaceAll("{n}", n);
   const glance = priced.length && both.length
-    ? `<p class="price-answer-label">Family of 4 (${e(partyShort(data))}) · ${e(data.weekend.label)}</p><p class="price-figure">About ${e(dollars(Math.min(...both)))}–${e(dollars(Math.max(...both)))} a\u00a0night</p>${hasExtras ? `<p class="price-basis">Cheapest room for 4 at the ${both.length} hotels Google priced for both nights, seen ${e(dayList(bothSeen))}, ${e(seenYear)}. Maybe not the family room. Estimate: taxes and hotel fees may be extra.</p>` : `<p class="price-basis">Cheapest room Google showed for 4 · seen ${e(seen[0] === seen.at(-1) ? monthDay(seen[0]) : `${monthDay(seen[0])}–${seen[0].slice(0, 7) === seen.at(-1).slice(0, 7) ? seen.at(-1).slice(8).replace(/^0/, "") : monthDay(seen.at(-1))}`)}, ${e(seenYear)} · maybe not the family room · estimate, taxes and fees may be extra${priced.some((h) => !prices[h.id].both) ? " · Friday-only or Saturday-only prices left out" : ""}.</p>`}`
+    ? `<p class="price-answer-label">Family of 4 (${e(partyShort(data))}) · ${e(data.weekend.label)}</p><p class="price-figure">About ${e(dollars(Math.min(...both)))}–${e(dollars(Math.max(...both)))} a\u00a0night</p>${hasExtras ? `<p class="price-basis">Cheapest 4-person room at ${both.length} hotels Google priced both nights, seen ${e(dayList(bothSeen))}, ${e(seenYear)}. Estimate, maybe not the family room; taxes, hotel fees may be extra.</p>` : `<p class="price-basis">Cheapest room Google showed for 4 · seen ${e(seen[0] === seen.at(-1) ? monthDay(seen[0]) : `${monthDay(seen[0])}–${seen[0].slice(0, 7) === seen.at(-1).slice(0, 7) ? seen.at(-1).slice(8).replace(/^0/, "") : monthDay(seen.at(-1))}`)}, ${e(seenYear)} · maybe not the family room · estimate, taxes and fees may be extra${priced.some((h) => !prices[h.id].both) ? " · Friday-only or Saturday-only prices left out" : ""}.</p>`}`
     : `<p class="price-answer-label">Family of 4 (${e(partyShort(data))})</p><p class="price-figure">Check live rates</p><p class="price-basis">No current Google prices for these hotels. Enter every child's age when you search.</p>`;
   const from = (k) => { if (hasExtras) return ""; const ps = data.hotels.filter((h) => h.setups.includes(k) && prices[h.id]?.both).map((h) => prices[h.id].average); return ps.length ? `, from ≈\u00a0${dollars(Math.min(...ps))}` : ""; };
   const picks = keys.map((k) => `<li><span class="pick-chip">${e(data.setups[k].short)}</span> <span>${link(`#${k}`, `${count(k)} hotel${count(k) === 1 ? "" : "s"}`)}${e(from(k))}</span></li>`).join("");

@@ -33,6 +33,13 @@ import { holidayCityUrls } from "./page-generation/holiday-city-page.mjs";
 import { skiUrls } from "./page-generation/ski-page.mjs";
 import { resortUrls } from "./page-generation/resort-conditions-page.mjs";
 import { holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page.mjs";
+import { dealRealityUrl } from "./page-generation/deal-reality-check-page.mjs";
+import { findingsUrl } from "./page-generation/findings-hub-page.mjs";
+import { passPricesUrl } from "./page-generation/pass-prices-finding-page.mjs";
+import { cheapestTimeUrls } from "./page-generation/cheapest-time-page.mjs";
+import { newsUrls } from "./page-generation/news-pages.mjs";
+import { freeMuseumUrls } from "./page-generation/free-museum-days-page.mjs";
+import { themeParkUrls } from "./page-generation/theme-parks-page.mjs";
 import { roomSetupsUrls } from "./page-generation/room-setups-page.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
@@ -96,11 +103,23 @@ export async function maintenanceReport({ root = ROOT, today = easternDate() } =
   // /deals/ checks carry observed_on and expires_on; ended checks leave the hub daily (tools/this-week.mjs).
   // Ended checks leave the sitemap (OWNER D46 #5): the group is the deal URLs the sitemap lists.
   groups["deal-checks-daily-expiry"] = allDealUrls().filter(url => urls.includes(url));
+  // R3 L1 (D72): the holiday deals finding is built from the same checks; each row's open/ended status follows its end date daily.
+  groups["deal-checks-daily-expiry"].push(dealRealityUrl);
   // Theme park Christmas events: each park carries observed dates; ended parks drop and old prices show "check live" daily (tools/this-week.mjs).
   groups["holiday-parks-daily-expiry"] = [holidayParksUrl, ...holidayCityUrls(), ...skiUrls(), ...resortUrls()];
   // R1 step 6: holiday hotel study; each weekend leaves 7 days before it starts (tools/this-week.mjs re-renders daily).
   // Room-setups pages (owner D60): their family-of-4 weekend prices leave 7 days before the stay, re-rendered daily.
-  groups["hotel-study-weekend-expiry"] = [holidayHotelStudyUrl, ...roomSetupsUrls()];
+  groups["hotel-study-weekend-expiry"] = [holidayHotelStudyUrl, findingsUrl, ...roomSetupsUrls()];
+  // G26 (D87): cheapest-time pages; each weekend leaves 7 days before it starts (tools/this-week.mjs re-renders daily).
+  groups["hotel-study-weekend-expiry"].push(...cheapestTimeUrls());
+  // Page lane (D88): free museum days; each date leaves the day after it passes, on every full build (daily deploy).
+  groups["free-museum-days-daily-expiry"] = freeMuseumUrls();
+  // Page lane (D88): theme parks with small kids; dated notes leave on their own, facts carry read dates (tools/theme-parks.test.mjs).
+  groups["theme-parks-dated-records"] = themeParkUrls();
+  // R3 D73: Black Friday pass prices, frozen dated past reads (black-friday-pass-prices.json); refreshed in place each November.
+  groups["frozen-dated-finding"] = [passPricesUrl];
+  // D88: news stories: one dated record each (tools/page-generation/news-stories/), facts quoted with read dates.
+  groups["news-dated-records"] = newsUrls();
   const dc = screenRoomPack(dcPack, dcPack.scenario, today, dcPrices);
   // A historical report cannot screen a pack that had not yet been observed.
   const bostonPack = bostonPackForDate(today);

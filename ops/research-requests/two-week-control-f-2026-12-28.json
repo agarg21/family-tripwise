@@ -1,0 +1,58 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift control weekends (owner D78), added after the first read: is Feb 26-28 itself unusual in Boston and Orlando?",
+ "hotel_searches": [
+  {
+   "label": "orl-10-jan29",
+   "keyword": "Embassy Suites by Hilton Orlando Lake Buena Vista South",
+   "location_coordinate": "28.3330,-81.5370",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Embassy Suites"
+  },
+  {
+   "label": "orl-10-mar05",
+   "keyword": "Embassy Suites by Hilton Orlando Lake Buena Vista South",
+   "location_coordinate": "28.3330,-81.5370",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Embassy Suites"
+  },
+  {
+   "label": "orl-11-jan29",
+   "keyword": "Wyndham Grand Orlando Resort Bonnet Creek",
+   "location_coordinate": "28.3740,-81.5280",
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Wyndham Grand"
+  },
+  {
+   "label": "orl-11-mar05",
+   "keyword": "Wyndham Grand Orlando Resort Bonnet Creek",
+   "location_coordinate": "28.3740,-81.5280",
+   "check_in": "2027-03-05",
+   "check_out": "2027-03-07",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Wyndham Grand"
+  }
+ ]
+}

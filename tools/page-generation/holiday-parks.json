@@ -13,10 +13,10 @@
       "dates": "Select nights to Jan 3",
       "admission": "separate",
       "ticket_each": 69.99,
-      "price_note": "$69.99 each for the Christmas Town Any Day Ticket, ages 3 and up: one visit on any open day through Jan 3. The gate price is $91.99. Tax and fees extra. On Dec 13 the park also sold tickets for one chosen date from $33.99 each (≈ $136 for 4). We have not re-read that price, so look for it before you buy.",
-      "price_observed_on": "2026-12-15",
-      "price_until": "2026-12-25",
-      "figure_label": "any-day ticket, sale end not posted (one-date tickets were ≈ $136 when we looked Dec 13)",
+      "price_note": "$69.99 each for the Christmas Town Any Day Ticket, ages 3 and up: one visit on any open day through Jan 3. The gate price is $91.99. Tax and fees extra. Tickets for one chosen date started at $44.99 each when we read the page (≈ $180 for 4); your date can cost more. The sale has no posted end date.",
+      "price_observed_on": "2026-12-22",
+      "price_until": "2026-12-29",
+      "figure_label": "any-day ticket, sale end not posted; one chosen date from ≈ $180",
       "price_source_label": "Busch Gardens Williamsburg limited-time offers page",
       "price_source_url": "https://buschgardens.com/williamsburg/limited-time-offers/",
       "kids": [
@@ -38,11 +38,11 @@
       "table_note": [
         {
           "text": "event ticket, any-day price",
-          "until": "2026-12-25"
+          "until": "2026-12-29"
         },
         {
           "text": "event ticket",
-          "from": "2026-12-26",
+          "from": "2026-12-30",
           "until": "2027-01-03"
         }
       ],
@@ -56,10 +56,6 @@
           "status": "open",
           "hours": "3 to 10 p.m."
         }
-      },
-      "cheaper_note": {
-        "text": "may be lower: one-date tickets were ≈ $136 on Dec 13",
-        "until": "2026-12-25"
       },
       "any_day": true,
       "ticket_url": "https://buschgardens.com/williamsburg/limited-time-offers/",
@@ -129,7 +125,7 @@
       "source_url": "https://seaworld.com/san-diego/events/christmas/",
       "price_source_label": "SeaWorld San Diego limited-time offers page",
       "price_source_url": "https://seaworld.com/san-diego/tickets/limited-time-offers/",
-      "price_observed_on": "2026-12-14",
+      "price_observed_on": "2026-12-21",
       "observed_on": "2026-12-15",
       "xmas": {
         "confirm": true,
@@ -257,7 +253,7 @@
       "price_source_label": "Hersheypark Tickets page",
       "price_source_url": "https://www.hersheypark.com/tickets-and-passes/tickets",
       "price_observed_on": "2026-12-15",
-      "table_note": "parking included",
+      "table_note": "any open day, parking included",
       "xmas": {
         "dec24": {
           "status": "open",
@@ -280,7 +276,10 @@
           "read": "2026-12-19"
         }
       ],
-      "ticket_url": "https://www.hersheypark.com/tickets-and-passes/tickets"
+      "ticket_url": "https://www.hersheypark.com/tickets-and-passes/tickets",
+      "any_day": true,
+      "figure_label": "any open day to Jan 3",
+      "parking_included": "4-Pack"
     },
     {
       "id": "seaworld-orlando",
@@ -299,6 +298,15 @@
         {
           "text": "Fireworks at park close, nightly until Jan 1",
           "until": "2027-01-01"
+        },
+        {
+          "text": "Kwanzaa kinara lightings nightly, Dec 26 to Jan 1",
+          "until": "2027-01-01"
+        },
+        {
+          "text": "Three Kings Celebration from Jan 2: special shows and extended lights",
+          "from": "2027-01-02",
+          "until": "2027-01-04"
         }
       ],
       "extra": "Parking. Dinner with Santa, ≈ $128 for our family of 4 ($44 per adult, $19.99 ages 3 to 9, read Dec 13), on select nights.",
@@ -307,10 +315,10 @@
       "source_url": "https://seaworld.com/orlando/events/christmas-celebration/",
       "price_source_label": "SeaWorld Orlando limited-time offers page",
       "price_source_url": "https://seaworld.com/orlando/limited-time-offers/",
-      "price_observed_on": "2026-12-15",
-      "observed_on": "2026-12-15",
+      "price_observed_on": "2026-12-22",
+      "observed_on": "2026-12-26",
       "pass_check": "seaworld-orlando-2027-fun-card",
-      "date_note": "The page's FAQ gives the ice show as Nov 7 to Jan 5.",
+      "date_note": "Ice show: select dates to Jan 4 on the event page (read Dec 26); the FAQ said Jan 5 (read Dec 15).",
       "xmas": {
         "confirm": true,
         "note": "Hours are from Thrill Data, an independent tracker.",
@@ -333,9 +341,18 @@
           "label": "Thrill Data hours",
           "url": "https://www.thrill-data.com/park-hours/seaworld-orlando",
           "read": "2026-12-19"
+        },
+        {
+          "label": "Thrill Data prices",
+          "url": "https://www.thrill-data.com/ticket-prices",
+          "read": "2026-12-20"
         }
       ],
-      "ticket_url": "https://seaworld.com/orlando/limited-time-offers/"
+      "ticket_url": "https://seaworld.com/orlando/limited-time-offers/",
+      "busy": {
+        "top_each": 120,
+        "until": "2026-12-31"
+      }
     },
     {
       "id": "busch-gardens-tampa",
@@ -372,7 +389,7 @@
       "source_url": "https://buschgardens.com/tampa/events/christmas-town/",
       "observed_on": "2026-12-15",
       "pass_check": "busch-gardens-tampa-2027-fun-card",
-      "price_observed_on": "2026-12-15",
+      "price_observed_on": "2026-12-22",
       "price_source_url": "https://buschgardens.com/tampa/limited-time-offers/",
       "price_source_label": "Busch Gardens Tampa Bay limited-time offers page",
       "date_note": "One FAQ answer says the event runs through Jan 5.",
@@ -397,8 +414,17 @@
           "label": "Thrill Data hours",
           "url": "https://www.thrill-data.com/park-hours/busch-gardens-tampa",
           "read": "2026-12-19"
+        },
+        {
+          "label": "Thrill Data prices",
+          "url": "https://www.thrill-data.com/ticket-prices",
+          "read": "2026-12-20"
         }
-      ]
+      ],
+      "busy": {
+        "top_each": 120,
+        "until": "2026-12-31"
+      }
     },
     {
       "id": "legoland-california",
@@ -497,7 +523,7 @@
       "observed_on": "2026-12-15",
       "price_source_label": "LEGOLAND Florida tickets page",
       "price_source_url": "https://www.legoland.com/florida/tickets-passes/tickets/",
-      "price_observed_on": "2026-12-07",
+      "price_observed_on": "2026-12-21",
       "figure_label": "gate $129 each (≈ $516 for 4)",
       "price_until": "2027-01-03",
       "sale_ends": "2027-01-03",
@@ -539,7 +565,7 @@
       "end_on": "2027-01-03",
       "dates": [
         {
-          "text": "Select dates to Jan 3; Dec 18, 21, 22 and 24 were added",
+          "text": "Select dates to Jan 3; Dec 21, 22 and 24 were added",
           "until": "2026-12-24"
         },
         {
@@ -550,34 +576,36 @@
       ],
       "admission": "included",
       "ticket_each": 39,
-      "price_note": "From $39 each online, plus a processing fee of up to $9.99 and tax. The event runs on select dates, and your date can cost more.",
+      "price_note": "Family 4 Pack: 4 tickets with parking, from $39 each online, plus a processing fee of up to $9.99 and tax. A single ticket also starts at $39, with no parking listed. The event runs on select dates, and your date can cost more.",
       "kids": [
         "Visit Santa at St. Nick's Pics",
         "Write to Santa at the Post Office",
         "Snowflake and Tinsel's snow party"
       ],
-      "extra": "Food, drinks, s'mores and cookie decorating. We saw no parking price.",
+      "extra": "Food, drinks, s'mores and cookie decorating. Parking, unless you buy the Family 4 Pack, which includes it.",
       "source_label": "Six Flags Great Adventure Holiday in the Park page",
       "source_url": "https://www.sixflags.com/greatadventure/events/holiday-in-the-park",
-      "observed_on": "2026-12-15",
+      "observed_on": "2026-12-22",
       "price_source_label": "Six Flags Great Adventure Daily Tickets page",
       "price_source_url": "https://www.sixflags.com/greatadventure/daily-tickets",
-      "price_observed_on": "2026-12-14",
-      "table_note": "plus processing fee",
+      "price_observed_on": "2026-12-19",
+      "table_note": "4-pack with parking",
       "watch": [
         {
-          "text": "Christmas Eve was added this season. Attractions Magazine reported 1 to 7 p.m. (Nov 30); the park's own post gives no hours, so confirm.",
+          "text": "Christmas Eve was added this season. The park's own pages give no hours for it, so confirm before you drive.",
           "until": "2026-12-24"
         }
       ],
       "date_note": "Any added dates named are from Six Flags' blog post (copy of Dec 13).",
       "xmas": {
+        "confirm": true,
+        "note": "The park says it opens on Christmas Eve but posts no hours. Two independent guides (Dec 16) list 1 to 7 p.m. that day and say it closes on Christmas Day.",
         "dec24": {
           "status": "open",
-          "hours": "hours not posted"
+          "hours": "1 to 7 p.m."
         },
         "dec25": {
-          "status": "unread"
+          "status": "closed"
         }
       },
       "calendar_url": "https://www.sixflags.com/greatadventure/park-hours",
@@ -591,9 +619,21 @@
           "label": "Thrill Data hours",
           "url": "https://www.thrill-data.com/park-hours/great-adventure",
           "read": "2026-12-19"
+        },
+        {
+          "label": "park.fan guide, Dec 16",
+          "url": "https://park.fan/en/news/six-flags-great-adventure-christmas-eve-2026",
+          "read": "2026-12-22"
+        },
+        {
+          "label": "Haunted Attraction Network guide, Dec 16",
+          "url": "https://hauntedattractionnetwork.com/six-flags-great-adventure-holiday-in-the-park/",
+          "read": "2026-12-22"
         }
       ],
-      "ticket_url": "https://www.sixflags.com/greatadventure/daily-tickets"
+      "ticket_url": "https://www.sixflags.com/greatadventure/daily-tickets",
+      "parking_included": "4-pack",
+      "figure_label": "4-pack with parking, lowest price we saw"
     },
     {
       "id": "silver-dollar-city",
@@ -721,7 +761,7 @@
       "observed_on": "2026-12-15",
       "price_source_label": "Knott's Berry Farm daily tickets page",
       "price_source_url": "https://www.sixflags.com/knotts/daily-tickets",
-      "price_observed_on": "2026-12-14",
+      "price_observed_on": "2026-12-20",
       "xmas": {
         "confirm": true,
         "note": "Hours are from Thrill Data, an independent tracker; two guides say the park closes on Christmas Day.",
@@ -754,9 +794,18 @@
           "label": "park.fan guide",
           "url": "https://park.fan/en/news/knotts-merry-farm-2026",
           "read": "2026-12-19"
+        },
+        {
+          "label": "Thrill Data prices",
+          "url": "https://www.thrill-data.com/ticket-prices",
+          "read": "2026-12-20"
         }
       ],
-      "ticket_url": "https://www.sixflags.com/knotts/daily-tickets"
+      "ticket_url": "https://www.sixflags.com/knotts/daily-tickets",
+      "busy": {
+        "top_each": 101,
+        "until": "2026-12-31"
+      }
     },
     {
       "id": "universal-orlando",
@@ -775,14 +824,46 @@
         "Lights on Hogwarts castle every evening"
       ],
       "extra": "Parking, tax and Express passes (from $119.99 each). Breakfast with the Grinch: $64.99 adults, $38.99 kids, plus tax.",
-      "watch": "Universal says holiday events come with tickets at Universal Studios Florida and Islands of Adventure; it doesn't say so for Epic Universe.",
+      "watch": [
+        {
+          "text": "Thrill Data, an independent tracker, showed no one-day Epic Universe price for Dec 21, 22 or 25, so check that your date is on sale.",
+          "until": "2026-12-22"
+        },
+        {
+          "text": "Thrill Data, an independent tracker, showed no one-day Epic Universe price for Dec 25, so check that your date is on sale.",
+          "from": "2026-12-23",
+          "until": "2026-12-25"
+        },
+        {
+          "text": "New Year's dates cost more: Epic Universe was $230 an adult for Jan 1 and 2 and $200 for Jan 3, per Thrill Data (read Dec 20).",
+          "from": "2027-01-01",
+          "until": "2027-01-02"
+        },
+        {
+          "text": "Epic Universe was $200 an adult for Jan 3, per Thrill Data (read Dec 20).",
+          "from": "2027-01-03",
+          "until": "2027-01-03"
+        },
+        "Universal says holiday events come with tickets at Universal Studios Florida and Islands of Adventure; it doesn't say so for Epic Universe."
+      ],
       "source_label": "Universal's guide to the holidays",
       "source_url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/",
       "observed_on": "2026-11-14",
       "price_source_label": "Universal Orlando tickets page",
       "price_source_url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
       "price_observed_on": "2026-12-19",
-      "table_note": "lowest date, 1 park",
+      "table_note": [
+        {
+          "text": "lowest date, 1 park; Epic Universe ≈ $920 on Jan 1 and 2",
+          "until": "2027-01-02",
+          "from": "2027-01-01"
+        },
+        {
+          "text": "lowest date, 1 park",
+          "from": "2027-01-03",
+          "until": "2027-01-03"
+        }
+      ],
       "calendar_url": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
       "xmas": {
         "confirm": true,
@@ -815,6 +896,11 @@
       },
       "more_sources": [
         {
+          "label": "Thrill Data, Epic Universe prices",
+          "url": "https://www.thrill-data.com/epic-universe-tickets/",
+          "read": "2026-12-20"
+        },
+        {
           "label": "Universal holiday tickets page (breakfast)",
           "url": "https://www.universalorlando.com/web/en/us/holidays/tickets",
           "read": "2026-12-19"
@@ -830,7 +916,58 @@
           "read": "2026-12-19"
         }
       ],
-      "ticket_url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
+      "ticket_url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
+      "peak": {
+        "from": "2026-12-21",
+        "until": "2026-12-31",
+        "ticket_each": 169.99,
+        "top": {
+          "name": "Epic Universe",
+          "adult": 230,
+          "child": 230
+        },
+        "reported_price": true,
+        "price_until": "2026-12-31",
+        "price_over": "the price we had was for Dec 21 to 31",
+        "figure_label": "Dec 21 to 31, adult price, Studios or Islands (Epic Universe up to ≈ $920)",
+        "table_note": "one park; Epic Universe up to ≈ $920",
+        "price_note": "One day, one park, Dec 21 to 31, before tax: $169.99 to $179.99 an adult at Universal Studios Florida or Islands of Adventure (≈ $680 to $720 for 4), and up to $230 at Epic Universe (≈ $920). These come from two independent sites. We counted 4 adult prices; kids 3 to 9 pay about $5 less on the lowest-price dates. Universal's own page only says \"from\" $124.99, or $139.99 at Epic Universe.",
+        "price_source_label": "Favorite Grampy Travels prices",
+        "price_source_url": "https://favoritegrampytravels.com/universal-orlando-ticket-prices/",
+        "price_observed_on": "2026-12-20",
+        "more_sources": [
+          {
+            "label": "Universal Orlando tickets page",
+            "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
+            "read": "2026-12-19"
+          },
+          {
+            "label": "Whistle While You Work, child prices",
+            "url": "https://whistlewhileyouwork.com/guides/universal-orlando-tickets/",
+            "read": "2026-12-20"
+          },
+          {
+            "label": "Thrill Data, Epic Universe prices",
+            "url": "https://www.thrill-data.com/epic-universe-tickets/",
+            "read": "2026-12-20"
+          },
+          {
+            "label": "Universal holiday tickets page (breakfast)",
+            "url": "https://www.universalorlando.com/web/en/us/holidays/tickets",
+            "read": "2026-12-19"
+          },
+          {
+            "label": "Thrill Data hours",
+            "url": "https://www.thrill-data.com/park-hours/universal-studios",
+            "read": "2026-12-19"
+          },
+          {
+            "label": "Rope Drop News hours",
+            "url": "https://ropedropnews.com/news/universal-orlando-december-2026-hours",
+            "read": "2026-12-19"
+          }
+        ]
+      }
     },
     {
       "id": "walt-disney-world",
@@ -846,7 +983,7 @@
           "until": "2026-12-25"
         },
         {
-          "text": "Magic Kingdom one-day tickets are sold out for Dec 31, news sites say.",
+          "text": "Magic Kingdom one-day tickets for Dec 31 sold out, news sites said Dec 3.",
           "from": "2026-12-26",
           "until": "2026-12-31"
         }
@@ -910,7 +1047,7 @@
       "price_observed_on": "2026-12-19",
       "table_note": [
         {
-          "text": "Animal Kingdom, Dec 24 to 30, per news sites; Magic Kingdom ≈ $846",
+          "text": "Animal Kingdom, Dec 24 to 30; Magic Kingdom ≈ $846",
           "until": "2026-12-30"
         }
       ],
@@ -1005,7 +1142,7 @@
       "price_observed_on": "2026-12-03",
       "table_note": [
         {
-          "text": "1 park, Dec 22 to Jan 2, per a Disney price site",
+          "text": "one park, Dec 22 to Jan 2",
           "until": "2027-01-02"
         }
       ],

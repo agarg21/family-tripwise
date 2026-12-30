@@ -25,75 +25,80 @@
       "text": "For 26/27, lodging guests staying 2+ nights get free lift tickets for kids 6-12 with an adult lift ticket purchase.",
       "quote": "For the the 26/27 season, lodging guests staying 2 nights or more can get free lift tickets for children ages 6-12 FREE with the purchase of an Adult Lift Ticket!",
       "url": "https://www.grandtarghee.com/stay/accommodation/packages-specials",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "child_ticket_ages",
       "text": "Kids ski free applies to ages 6-12 with 2+ nights of lodging.",
       "quote": "Kids 6-12 Ski for free with purchase of 2+ nights of lodging",
       "url": "https://www.grandtarghee.com/stay/accommodation/packages-specials",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "deal",
       "text": "Lodging guests get a free half-day lift ticket and rentals on arrival day, plus 15% off lodging for a limited time in December.",
       "quote": "Book a qualifying winter getaway at Grand Targhee and enjoy a complimentary half-day lift ticket and rentals on your arrival day. And for a limited time this December, save 15% on lodging.",
       "url": "https://www.grandtarghee.com/stay/accommodation/packages-specials",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "deal",
       "text": "Start Me Up Package: beginners save 25% on lessons, rentals and beginner lift access, plus 25% off regular-priced lodging.",
       "quote": "With Grand Targhee's Start Me Up Package, beginners can save 25% on lessons, rentals, and beginner lift access, plus unlock 25% off regular-priced lodging when they book the package",
       "url": "https://www.grandtarghee.com/stay/accommodation/packages-specials",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "deal",
-      "text": "Up to $500 off airfare per person when booking flights, lodging and a qualifying activity through Jackson Hole Resort Reservations; book before November 30th for an extra $100.",
+      "text": "Up to $500 off airfare per person when booking flights, lodging and a qualifying activity through Jackson Hole Resort Reservations.",
       "value": "up to $500",
-      "price_basis": "per person, air credit when bundling roundtrip flights, lodging and a qualifying activity; book before November 30th for extra $100",
-      "quote": "Receive up to $500 off your airfare per person when you book your roundtrip flights, lodging and a qualifying activity through Jackson Hole Resort Reservations. Book before November 30th and receive an extra $100",
+      "price_basis": "per person, air credit when bundling roundtrip flights, lodging and a qualifying activity",
+      "quote": "Receive up to $500 off your airfare per person when you book your roundtrip flights, lodging and a qualifying activity through Jackson Hole Resort Reservations.",
       "url": "https://www.grandtarghee.com/stay/accommodation/packages-specials",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "season_pass",
       "text": "Mountain Collective Pass is listed on the resort's tickets and passes menu.",
       "quote": "Mountain Collective Pass",
       "url": "https://www.grandtarghee.com/",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "nearest_airport",
       "text": "Jackson Hole Airport and Idaho Falls Airport are both about 1.5 hours' drive from the resort.",
       "quote": "The drive between Jackson Hole Airport or the Idaho Falls Airport and Grand Targhee Resort is about 1.5 hours.",
       "url": "https://www.grandtarghee.com/stay/getting-here/getting-to-the-ghee",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "drive_estimate",
       "text": "Resort is 45 miles from Jackson Hole, 83 miles from Idaho Falls and under four hours from Bozeman.",
       "quote": "Grand Targhee Resort is 45 miles from Jackson Hole, Wyoming; 83 miles from Idaho Falls, Idaho; and under four hours from Bozeman, Montana.",
       "url": "https://www.grandtarghee.com/stay/getting-here/getting-to-the-ghee",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "shuttle",
       "text": "Grand Targhee lists a Teton Valley Shuttle Service.",
       "quote": "Teton Valley Shuttle Service",
       "url": "https://www.grandtarghee.com/",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     },
     {
       "field": "beginner_area",
       "text": "The resort publishes a Kids Zone map for 2027.",
       "quote": "Kids Zone Map 2027",
       "url": "https://www.grandtarghee.com/mountain/mountain-info/trail-maps",
-      "observed_on": "2026-12-19"
+      "observed_on": "2026-12-26"
     }
   ],
   "blocked": [],
   "notes": "Fetched pages were mostly summer pages; winter ticket and lesson prices not in text. Resort sits on the Wyoming side near Alta, with Idaho mailing address.",
-  "publish": true
+  "publish": true,
+  "cams_stalled": {
+    "since": "2026-12-09",
+    "checked": "2026-12-24",
+    "source": "snowcam operator, ops/data-requests.md SC8: summit, Colter, Dreamcatcher and snow-stick stills and the YouTube still have served one image each since Dec 9 about 18:45Z (origin Last-Modified checked 2026-12-24 05:30Z); live views play from a signed video player"
+  }
 }

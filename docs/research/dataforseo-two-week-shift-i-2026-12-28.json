@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "kind": "hotel-prices",
+  "action": "G23",
+  "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+  "collected_at": "2026-12-28T11:23:21.701Z",
+  "provider": "DataForSEO Google Hotels",
+  "endpoint": "business_data/google/hotel_searches/live",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 11.894360000000004
+  },
+  "calls": [
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-05-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-05-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-06-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-06-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-07-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-07-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-08-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "orl-08-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    }
+  ],
+  "searches": [
+    {
+      "label": "orl-05-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Margaritaville Resort Orlando",
+      "location": {
+        "location_coordinate": "28.3365,-81.5968"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:26 +00:00",
+      "match": "Margaritaville Resort Orlando",
+      "matched": [
+        {
+          "title": "Margaritaville Resort Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 314,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Margaritaville Resort Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 314,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-05-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Margaritaville Resort Orlando",
+      "location": {
+        "location_coordinate": "28.3365,-81.5968"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:31 +00:00",
+      "match": "Margaritaville Resort Orlando",
+      "matched": [
+        {
+          "title": "Margaritaville Resort Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 322,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Margaritaville Resort Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 322,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-06-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Residence Inn Orlando at SeaWorld",
+      "location": {
+        "location_coordinate": "28.4075,-81.4580"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:36 +00:00",
+      "match": "Residence Inn",
+      "matched": [
+        {
+          "title": "Residence Inn by Marriott Orlando at SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 303,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Residence Inn by Marriott Orlando at SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 303,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-06-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Residence Inn Orlando at SeaWorld",
+      "location": {
+        "location_coordinate": "28.4075,-81.4580"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:47 +00:00",
+      "match": "Residence Inn",
+      "matched": [
+        {
+          "title": "Residence Inn by Marriott Orlando at SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 188,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Residence Inn by Marriott Orlando at SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 188,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-07-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Hyatt House Across from Universal Orlando Resort",
+      "location": {
+        "location_coordinate": "28.4686,-81.4570"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:23:57 +00:00",
+      "match": "Hyatt House",
+      "matched": [
+        {
+          "title": "Hyatt House across from Universal Orlando Resort™",
+          "stars": 3,
+          "is_paid": false,
+          "price": 342,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Hyatt House across from Universal Orlando Resort™",
+          "stars": 3,
+          "is_paid": false,
+          "price": 342,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-07-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Hyatt House Across from Universal Orlando Resort",
+      "location": {
+        "location_coordinate": "28.4686,-81.4570"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:24:02 +00:00",
+      "match": "Hyatt House",
+      "matched": [
+        {
+          "title": "Hyatt House across from Universal Orlando Resort™",
+          "stars": 3,
+          "is_paid": false,
+          "price": 283,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Hyatt House across from Universal Orlando Resort™",
+          "stars": 3,
+          "is_paid": false,
+          "price": 283,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-08-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Marriott's Cypress Harbour Villas",
+      "location": {
+        "location_coordinate": "28.4005,-81.4560"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:24:10 +00:00",
+      "match": "Cypress Harbour",
+      "matched": [
+        {
+          "title": "Marriott's Cypress Harbour Villas",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Marriott's Cypress Harbour Villas",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Grande Vista",
+          "stars": 4,
+          "is_paid": false,
+          "price": 309,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Harbour Lake",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Courtyard by Marriott Orlando Lake Buena Vista in the Marriott Village",
+          "stars": 3,
+          "is_paid": false,
+          "price": 153,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "28% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Imperial Palms Villas",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Sheraton Vistana Villages Resort Villas, I-Drive/Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 338,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Royal Palms",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Villatel Resort Orlando, Apartments by Marriott Bonvoy",
+          "stars": 4,
+          "is_paid": false,
+          "price": 394,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Sabal Palms",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott Orlando at SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 303,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Renaissance Orlando at SeaWorld®",
+          "stars": 4,
+          "is_paid": false,
+          "price": 451,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "28% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Courtyard by Marriott Orlando Lake Buena Vista at Vista Centre",
+          "stars": 4,
+          "is_paid": false,
+          "price": 168,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "SpringHill Suites by Marriott Orlando at Millenia",
+          "stars": 3,
+          "is_paid": false,
+          "price": 276,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "29% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "TownePlace Suites by Marriott Orlando at SeaWorld®",
+          "stars": 3,
+          "is_paid": false,
+          "price": 242,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Lakeshore Reserve",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Aloft by Marriott Orlando Lake Buena Vista",
+          "stars": 3,
+          "is_paid": false,
+          "price": 228,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Fairfield by Marriott Inn & Suites Orlando Kissimmee/Celebration",
+          "stars": 3,
+          "is_paid": false,
+          "price": 188,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "25% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Sheraton Orlando Lake Buena Vista Resort",
+          "stars": 4,
+          "is_paid": false,
+          "price": 203,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "orl-08-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Marriott's Cypress Harbour Villas",
+      "location": {
+        "location_coordinate": "28.4005,-81.4560"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:24:15 +00:00",
+      "match": "Cypress Harbour",
+      "matched": [
+        {
+          "title": "Marriott's Cypress Harbour Villas",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Marriott's Cypress Harbour Villas",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Grande Vista",
+          "stars": 4,
+          "is_paid": false,
+          "price": 212,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "16% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Harbour Lake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 379,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Sheraton Vistana Villages Resort Villas, I-Drive/Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 169,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Imperial Palms Villas",
+          "stars": 4,
+          "is_paid": false,
+          "price": 488,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Courtyard by Marriott Orlando Lake Buena Vista in the Marriott Village",
+          "stars": 3,
+          "is_paid": false,
+          "price": 173,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "16% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Lakeshore Reserve",
+          "stars": 3,
+          "is_paid": false,
+          "price": 342,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "41% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "TownePlace Suites by Marriott Orlando at SeaWorld®",
+          "stars": 3,
+          "is_paid": false,
+          "price": 182,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "22% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott Orlando at SeaWorld",
+          "stars": 3,
+          "is_paid": false,
+          "price": 212,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Villatel Resort Orlando, Apartments by Marriott Bonvoy",
+          "stars": 4,
+          "is_paid": false,
+          "price": 353,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Renaissance Orlando at SeaWorld®",
+          "stars": 4,
+          "is_paid": false,
+          "price": 388,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "22% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Royal Palms",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Marriott's Sabal Palms",
+          "stars": 4,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "TownePlace Suites by Marriott Orlando at FLAMINGO CROSSINGS® Town Center/Western Entrance",
+          "stars": 3,
+          "is_paid": false,
+          "price": 227,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Sheraton Vistana Resort Villas, Lake Buena Vista/Orlando",
+          "stars": 4,
+          "is_paid": false,
+          "price": 296,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Courtyard by Marriott Orlando Lake Buena Vista at Vista Centre",
+          "stars": 4,
+          "is_paid": false,
+          "price": 154,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Aloft by Marriott Orlando Lake Buena Vista",
+          "stars": 3,
+          "is_paid": false,
+          "price": 196,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Sheraton Orlando Lake Buena Vista Resort",
+          "stars": 4,
+          "is_paid": false,
+          "price": 204,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    }
+  ],
+  "limitations": [
+    "Google Hotels listing prices collected by DataForSEO for the stated party and dates; not booking quotes and not checked on the hotel's own site",
+    "The provider does not state whether price is per night or for the whole stay; compare a 1-night and a multi-night search of the same hotel before using it",
+    "Taxes, resort fees and other mandatory charges may or may not be included; treat them as unknown",
+    "Null prices (provider 0, read by us as no price shown) are unknown, not free; a listing can change within minutes",
+    "discount_text and price_without_discount are Google's own comparisons, not verified savings; never publish them as a deal's savings",
+    "matched rows are a title substring match: use a figure only when exactly one unpaid row matches the named hotel",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "total_cost_usd": 0.032,
+  "completed_at": "2026-12-28T11:24:15.966Z"
+}

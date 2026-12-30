@@ -24,9 +24,10 @@ test("short answer leads with the plan, the weekday/stroller catch and observed 
   assert.equal((box.match(/<p>/g) || []).length, 3);
   assert.match(box, /closed Tuesdays/);
   assert.match(box, /Wednesday–Sunday only/);
-  assert.match(box, /\$33 adult \/ \$28 age 3–11/);
-  assert.match(box, /Aquarium prices: check its ticket site/);
-  assert.doesNotMatch(box, /Aquarium[^.]*(USD|\$\d)/);
+  assert.match(box, /Museum of Science \$122 and Children's Museum \$96/);
+  // Aquarium: 2 x $39.95 + 2 x $30.95 (ticket page read Dec 25) = $141.80; with the Museum of Science $122 = $263.80.
+  assert.match(box, /Swap in the Aquarium \(≈ \$142\) for the Children's Museum: ≈ \$264/);
+  assert.doesNotMatch(box, /USD|check its ticket site/);
 });
 
 test("every venue card carries an official source and the observation date; research record lists every source", () => {
@@ -38,6 +39,10 @@ test("every venue card carries an official source and the observation date; rese
     assert.match(card, venue.checkedOn ? /Official visitor page<\/a> checked December 17, 2026/ : /Official fact, checked December 5, 2026/);
     assert.ok(research.includes(venue.source), venue.source);
     if (venue.extraSource) assert.ok(research.includes(venue.extraSource[0]), venue.extraSource[0]);
+    if (venue.priceSource) {
+      assert.ok(read("docs/research/boston-aquarium-prices-2026-12-25.md").includes(venue.priceSource[0]), venue.priceSource[0]);
+      assert.ok(card.includes(`href="${venue.priceSource[0]}"`) && card.includes("Ticket prices</a> checked December 25, 2026"), venue.id);
+    }
   }
   assert.ok(research.includes(bostonTransit.source));
   assert.ok(html.includes(`href="${bostonTransit.source}"`));
@@ -57,8 +62,10 @@ test("maintenance clock is dated and never renews facts", () => {
   assert.equal(bostonItineraryMaintenance("2026-10-26").evidence_state, "not-yet-observed-at-report-date");
   const after = bostonItineraryMaintenance("2026-12-20");
   assert.equal(after.automatic_fact_renewal, false);
-  assert.ok(after.official.every((row) => row.freshness.state === (row.checked_on === "2026-12-05" ? "review-due" : "within-review-interval")));
-  assert.ok(after.official.every((row) => row.checked_on === (row.url === "https://www.neaq.org/visit/" ? "2026-12-17" : "2026-12-05")));
+  assert.ok(after.official.filter((row) => row.checked_on <= "2026-12-20").every((row) => row.freshness.state === (row.checked_on === "2026-12-05" ? "review-due" : "within-review-interval")));
+  assert.ok(bostonItineraryMaintenance("2026-12-26").official.filter((row) => row.checked_on === "2026-12-25").every((row) => row.freshness.state === "within-review-interval"));
+  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25" };
+  assert.ok(after.official.every((row) => row.checked_on === (later[row.url] ?? "2026-12-05")));
   assert.ok(bostonItineraryMaintenance("2026-12-14").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
   assert.ok(bostonItineraryMaintenance("2026-12-05").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
 });

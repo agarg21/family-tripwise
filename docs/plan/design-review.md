@@ -26,6 +26,8 @@ Severity: P0 broken (overflow, missing image, unreadable); P1 fails a rubric ite
 **Steady reviews (2026-11-04)**: keep the same reviewer for a page's later cycles and give it the previous findings and what changed; capture screenshots only after lazy images load (scroll the page first); review the final build, never one before the last edits; a finding the previous cycle accepted is not raised as new unless the page changed there.
 **Pass**: no item below 3, first phone screen ≥4, average ≥4, no P0–P2 open. Fix and re-review at most 3 cycles; record scores in the run notes (and `ops/page-reviews.json` once QUEUE G13 creates it).
 
+**D85 (2026-12-28):** score the page as a visitor sees it, with JavaScript on and live data loaded. Mark each finding `new` (caused by this change) or `old`. A bug fix with no design change is not held for `old` findings; queue them. A page that does not answer its own title fails.
+
 ## Weekly contact sheet (owner taste check)
 `node tools/design-sheet.mjs` renders first-screen thumbnails of the main templates at 390 and 1280 px into a scratch folder. The weekly site review (QUEUE G13) runs it, the design reviewer scores the sheet, and owner sessions share it with the owner. Owner comments become new reference examples (good or bad) in `docs/design/reference/README.md`.
 

@@ -10,6 +10,7 @@ import { CHRISTMAS_UNTIL, holidayGuides, siteHeader, siteFooter } from "./site-c
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 // Free licences only: no NonCommercial or NoDerivatives photos (OWNER D17).
@@ -782,7 +783,8 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <div class="home-chips">${PASS_BRANDS.map((b) => `<a class="home-chip" href="./${e(b.slug)}.html">${e(b.name)}</a>`).join("")}</div>
 ${today <= CHRISTMAS_UNTIL ? `        <h3 class="hub-links-title">Christmas with kids</h3>
         <div class="home-chips">${holidayGuides.map(([path, label]) => `<a class="home-chip" href="../${path}">${e(label)}</a>`).join("")}<a class="home-chip" href="../holidays/holiday-hotel-prices-family-of-4.html">Holiday hotel prices</a></div>
-` : ""}        <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
+` : ""}        <p class="fresh-guide-link">What we found this holiday season: <a href="./holiday-family-travel-deals-checked.html">which holiday deals saved a family of 4</a> and <a href="../findings/theme-park-passes-black-friday-prices.html">whether Black Friday was the cheapest time to buy a pass</a>.</p>
+        <p class="fresh-guide-link">Looking for dated events? See <a href="../this-week/">this week's family events</a>.</p>
       </section>${others}
 ${trustPanel}
     </main>`;
@@ -1385,7 +1387,7 @@ ${savers ? `      <section id="deals-answer" class="container answer-box deals-s
         <p class="savers-note">${topPasses ? "Estimates for 2 adults and 2 kids, visiting by the end of 2027, against the lowest ticket prices we saw. Tickets only: no tax, fees, parking or travel. You save this only if you use every visit." : `Estimates for 2 adults and 2 kids, against ${passes === real.length ? "buying tickets for the same visits" : "booking the same trip without the offer"}. Passes save this only if you use all the visits.`}</p>
         <ul class="savers" role="list">${savers}</ul>${littleKids.length === 2 ? `
         <p class="bf-soonest"><strong>Kids under 6?</strong> <a href="#${e(littleKids[0].id)}">${e(littleKids[0].operator.replace(/ Resort$/, ""))}</a>, aimed at ages 2 to 12, saves ≈\u00a0${e(usd(saving(littleKids[0])))} over ${e(littleKids[0].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}. <a href="#${e(littleKids[1].id)}">${e(littleKids[1].operator)}</a>, built around Sesame Street, saves ≈\u00a0${e(usd(saving(littleKids[1])))} over ${e(littleKids[1].v2.spend_save.unit_short.replace(/^(\d+) park /, "$1 "))}.</p>` : ""}${soonest ? `
-        <p class="bf-soonest">${mayEndFirst.length ? `<strong>Book first:</strong> ${mayEndFirst.map((c) => `${e(c.operator)} ${e(c.v2.saver_flag.replace(/^May/, "may"))}`).join("; ")} (no firm end date posted). ` : ""}<strong>Earliest posted deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.${soonerLine}</p>` : ""}
+        <p class="bf-soonest">${mayEndFirst.length ? `<strong>Book first:</strong> ${mayEndFirst.map((c) => `${e(c.operator)} ${e(c.v2.saver_flag.replace(/^May/, "may"))}`).join("; ")} (no firm end date posted). ` : ""}<strong>Earliest ${soonerLine ? "priced" : "firm"} deadline:</strong> <a href="./${e(soonest.id)}.html">${e(soonest.operator)}</a>, book by ${e(shortDate(soonest.expires_on))}.${soonerLine}</p>` : ""}
       </section>
 ` : recap ? `      <section id="deals-answer" class="container answer-box deals-savers" aria-label="Biggest Black Friday ${saleYear} savings we priced, past prices">
         ${worthLine || passLine}
@@ -1436,6 +1438,7 @@ ${waitRisk ? `          <li><strong>Waiting can cost you.</strong> ${e(waitRisk)
           <li><strong>Add what the headline leaves out:</strong> taxes, resort fees, parking and required tips.</li>
           <li><strong>Read the book-by and travel dates,</strong> including blackout dates around school holidays.</li>
         </ol>
+        <p>We did this for every holiday offer we checked this season: <a href="./holiday-family-travel-deals-checked.html">which holiday deals saved a family of 4</a>.</p>
       </section>
 ${unpricedCount ? `      <section class="container page-section" aria-labelledby="bf-unpriced-title">
         <h2 id="bf-unpriced-title">Big sales we can't price yet (${unpricedCount})</h2>
@@ -1514,7 +1517,12 @@ function totalSection(check) {
   return `<p><strong>Not observed. Check live.</strong> We did not see a total for a family of 4 on named dates on the official site, so we show none. Use the terms above and the checklist below when you price your own dates.</p>`;
 }
 
+// Owner D90: a deal page names a competing guide as a source in plain text, never as a link.
 export function dealCheckPage(checks, check, today = easternDate()) {
+  return unlinkCompetitorGuides(dealCheckPageLinked(checks, check, today));
+}
+
+function dealCheckPageLinked(checks, check, today) {
   const problems = validateDealChecks(checks, { today });
   if (problems.length) throw new Error(`deal-checks.json is not publishable:\n${problems.join("\n")}`);
   const ended = isEnded(check, today);

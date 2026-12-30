@@ -172,8 +172,26 @@
       ],
       "source_label": "Royal Caribbean promotion terms",
       "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions",
-      "observed_on": "2026-12-11",
+      "observed_on": "2026-12-26",
       "list_until": "2027-01-04"
+    },
+    {
+      "operator": "Royal Caribbean Dash For Deals, cruises",
+      "deadline": "book Dec 22 to 28, 2026",
+      "kind": "Cruise sale",
+      "text": "Book Dec 22 to 28 for cruises leaving Dec 23 or later. Instant savings per cabin, not per person: $225 Inside or Ocean View, $300 Balcony, $850 Suite on 6+ nights; $125, $200 and $400 on 5 nights or less. The terms say it combines with the free 3rd and 4th fares and the 60% off the 2nd guest (the Dec 8 to Jan 4 sale); confirm when booking. The free 3rd and 4th fares skip sailings Dec 17, 2026 to Jan 4, 2027, spring break and summer. Not with Crown & Anchor member discounts. Taxes, fees and port costs apply to all 4 guests. Eligible ports and ships not listed. No fares shown, so we can't total it.",
+      "lines": [
+        "Book Dec 22 to 28 for cruises leaving Dec 23 or later.",
+        "Instant savings per cabin, not per person: $225 Inside or Ocean View, $300 Balcony, $850 Suite on 6+ nights.",
+        "On 5 nights or less: $125 Inside or Ocean View, $200 Balcony, $400 Suite. Not with Crown & Anchor member discounts.",
+        "The terms say it combines with the free 3rd and 4th fares and the 60% off the 2nd guest (Dec 8 to Jan 4 sale); confirm when booking.",
+        "The free 3rd and 4th fares skip sailings Dec 17, 2026 to Jan 4, 2027, spring break and summer.",
+        "Taxes, fees and port costs apply to all 4 guests. Eligible ports and ships not listed. No fares shown, so we can't total it."
+      ],
+      "source_label": "Royal Caribbean promotion terms",
+      "url": "https://www.royalcaribbean.com/terms-and-conditions/promotions",
+      "observed_on": "2026-12-26",
+      "list_until": "2026-12-28"
     },
     {
       "operator": "Royal Caribbean Last Chance sale, cruises",
@@ -297,6 +315,23 @@
       "url": "https://www.ncl.com/cruise-deals/promotion-terms",
       "observed_on": "2026-12-16",
       "list_until": "2026-12-21"
+    },
+    {
+      "operator": "Norwegian Cruise Line: \"50% off\" sale, book by Dec 27",
+      "deadline": "book by Sun Dec 27, 11:59 p.m. ET",
+      "kind": "Cruise sale",
+      "text": "Advertised: 50% off all cruises, booked Dec 22 to 27, 2026, on all sailings open for sale, for every guest in the cabin. No fares are shown, and the terms don't say which fare the 50% comes off, so we can't say what a family of 4 saves. The catch: kids as guests 3 and 4 sail free only on select sailings, with guests 1 and 2 at full fare. Unclear if that combines with the 50%. Same dates, select sailings: \"up to $1,000\" is onboard credit, not money off, and only The Haven, 10+ nights. Inside to balcony cabins get $80 to $120 for 6-9 nights. Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees, port charges and service charges for all 4.",
+      "lines": [
+        "Advertised: 50% off all cruises, booked Dec 22 to 27, 2026, on all sailings open for sale, for every guest in the cabin.",
+        "No fares are shown, and the terms don't say which fare the 50% comes off, so we can't say what a family of 4 saves.",
+        "The catch: kids as guests 3 and 4 sail free only on select sailings, with guests 1 and 2 at full fare. Unclear if that combines with the 50%.",
+        "Same dates, select sailings: \"up to $1,000\" is onboard credit, not money off, and only The Haven, 10+ nights. Inside to balcony cabins get $80 to $120 for 6-9 nights.",
+        "Ask for a quote for 2 adults + 2 kids in one cabin, with taxes, fees, port charges and service charges for all 4."
+      ],
+      "source_label": "Norwegian promotion terms",
+      "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+      "observed_on": "2026-12-24",
+      "list_until": "2026-12-27"
     },
     {
       "operator": "LEGOLAND California, Carlsbad, CA",

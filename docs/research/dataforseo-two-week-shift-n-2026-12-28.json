@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "kind": "hotel-prices",
+  "action": "G23",
+  "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+  "collected_at": "2026-12-28T11:27:23.027Z",
+  "provider": "DataForSEO Google Hotels",
+  "endpoint": "business_data/google/hotel_searches/live",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 12.054360000000004
+  },
+  "calls": [
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-14-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-14-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    }
+  ],
+  "searches": [
+    {
+      "label": "sd-14-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+      "location": {
+        "location_coordinate": "32.7630,-117.1580"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:27:26 +00:00",
+      "match": "Mission Valley",
+      "matched": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 270,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "26% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 270,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "26% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Hotel Circle/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 307,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Airport-Liberty Station",
+          "stars": 3,
+          "is_paid": false,
+          "price": 348,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 436,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "18% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego-Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 358,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Central",
+          "stars": 3,
+          "is_paid": false,
+          "price": 409,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton Chula Vista Eastlake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 325,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-14-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+      "location": {
+        "location_coordinate": "32.7630,-117.1580"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:27:38 +00:00",
+      "match": "Mission Valley",
+      "matched": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 284,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 284,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 239,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "32% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Airport-Liberty Station",
+          "stars": 3,
+          "is_paid": false,
+          "price": 252,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Hotel Circle/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 267,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego-Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 247,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Central",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton Chula Vista Eastlake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 458,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    }
+  ],
+  "limitations": [
+    "Google Hotels listing prices collected by DataForSEO for the stated party and dates; not booking quotes and not checked on the hotel's own site",
+    "The provider does not state whether price is per night or for the whole stay; compare a 1-night and a multi-night search of the same hotel before using it",
+    "Taxes, resort fees and other mandatory charges may or may not be included; treat them as unknown",
+    "Null prices (provider 0, read by us as no price shown) are unknown, not free; a listing can change within minutes",
+    "discount_text and price_without_discount are Google's own comparisons, not verified savings; never publish them as a deal's savings",
+    "matched rows are a title substring match: use a figure only when exactly one unpaid row matches the named hotel",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "total_cost_usd": 0.008,
+  "completed_at": "2026-12-28T11:27:38.713Z"
+}

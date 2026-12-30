@@ -208,6 +208,12 @@ function skiHubRelated(prefix, current) {
   const REGION = { Vermont: "Northeast", NY: "Northeast", "New Hampshire": "Northeast", Maine: "Northeast", Pennsylvania: "Mid-Atlantic", Colorado: "Rockies", Utah: "Rockies", Wyoming: "Rockies", Idaho: "Rockies", Oregon: "Pacific Northwest", Washington: "Pacific Northwest", California: "West Coast" };
   const hand = destinations.filter((d) => !d.skiHub).flatMap((d) => d.guides).filter(([p]) => /^ski\/.+-conditions\.html$/.test(p))
     .map(([p, l]) => ({ p, l, st: l.match(/\(([^)]+)\)/)?.[1] })).map((m) => ({ ...m, r: REGION[m.st] ?? "" }));
+  // S5: the hand-kept resorts left the footer, so among resorts in the same state or region they come first, a
+  // state's only hand-kept resort (Jackson Hole, Bogus Basin) before states with many (inbound links; tests: >= 3).
+  // Far resorts (score 2) keep the old order: research pages first.
+  const perState = (st) => hand.filter((m) => m.st === st).length;
+  hand.sort((a, b) => perState(a.st) - perState(b.st));
+  const isHand = new Set(hand.map((m) => m.p));
   const meta = [...researchGuides().map(([p, l, r]) => ({ p, l, r, st: l.match(/\(([^)]+)\)/)?.[1] })), ...hand];
   const me = meta.find((m) => m.p === current);
   const score = (m) => (!me ? 2 : m.st === me.st ? 0 : m.r === me.r ? 1 : 2);
@@ -215,7 +221,7 @@ function skiHubRelated(prefix, current) {
   const own = researchGuides().map(([p]) => p);
   const at = own.indexOf(current);
   const sides = at < 0 ? [] : [own[at - 1], own[at + 1]].filter(Boolean);
-  const ranked = meta.filter((m) => m.p !== current && !sides.includes(m.p)).map((m, i) => [m, i]).sort(([a, i], [b, j]) => score(a) - score(b) || i - j).map(([m]) => m);
+  const ranked = meta.filter((m) => m.p !== current && !sides.includes(m.p)).map((m, i) => [m, i]).sort(([a, i], [b, j]) => score(a) - score(b) || (score(a) < 2 ? isHand.has(b.p) - isHand.has(a.p) : 0) || i - j).map(([m]) => m);
   const near = [...sides.map((p) => meta.find((m) => m.p === p)), ...ranked].slice(0, 12);
   return `<nav class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">More ski conditions</h2><ul>${near.map((m) => `<li>${link(prefix, m.p, camPill(m.l), current)}</li>`).join("")}</ul><p class="related-hub">${link(prefix, "ski/index.html", "All ski resort conditions, by region", current)}</p></nav>`;
 }
@@ -277,23 +283,60 @@ export function relatedGuides(prefix, current) {
 const defaultNote = "Family Tripwise uses research-based planning notes. Hotel fees, hours, policies, closures, and transit conditions can change, so verify important details before booking.";
 
 // Ski conditions pages sit in the NYC guide set for links; east = the NYC-area states, everything else west.
+// S5 (owner D84, 2026-12-28): the footer's ski rows link the first 22 small-mountain pages, not the famous
+// hand-kept resorts (Breckenridge, Vail, Park City...), which stay linked from the /ski/ hub and nearby-resort lists.
+export const SMALL_MOUNTAINS = ["holiday-valley", "seven-springs", "windham", "hunter-mountain", "bear-creek", "greek-peak",
+  "massanutten", "wintergreen", "liberty", "bromley", "hidden-valley-pa", "jack-frost-big-boulder", "beech-mountain", "snow-trails",
+  "afton-alps", "buck-hill", "wilmot", "lutsen-mountains", "terry-peak", "tamarack", "mount-sunapee", "wisp"];
+const SMALL_EAST = /\((NY|Pennsylvania|Vermont|New Hampshire|Maine|Maryland|Virginia|West Virginia|North Carolina|Massachusetts|Connecticut)\)/;
+
 export function skiRegion(p, label) {
   return /\((Vermont|NY|Pennsylvania|New Hampshire|Maine)\)/.test(label) || !/-conditions\.html$/.test(p) ? "east" : "west";
 }
+
+// Page lane (owner D88): one footer row; tools/free-museum-days.test.mjs keeps it equal to the pages that exist.
+export const FREE_MUSEUM_GUIDES = [
+  ["free-museum-days/chicago.html", "Chicago"],
+  ["free-museum-days/new-york-city.html", "New York City"],
+  ["free-museum-days/houston.html", "Houston"],
+  ["free-museum-days/san-francisco.html", "San Francisco"],
+  ["free-museum-days/los-angeles.html", "Los Angeles"]
+];
+
+// Page lane (owner D88), template 2; tools/theme-parks.test.mjs keeps it equal to the pages that exist.
+export const THEME_PARK_GUIDES = [
+  ["theme-parks/disneyland-with-small-kids.html", "Disneyland"],
+  ["theme-parks/walt-disney-world-with-small-kids.html", "Walt Disney World"],
+  ["theme-parks/universal-orlando-with-small-kids.html", "Universal Orlando"],
+  ["theme-parks/dollywood-with-small-kids.html", "Dollywood"],
+  ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"]
+];
+
+// G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.
+export const CHEAPEST_TIME_GUIDES = [
+  ["cheapest-time/new-york-city.html", "New York City"],
+  ["cheapest-time/las-vegas.html", "Las Vegas"],
+  ["cheapest-time/hawaii.html", "Hawaii"]
+];
 
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   // The footer lists the ski conditions pages on their own eastern and western lines, not under
   // "New York City:" (persona/design P2, repeat 11-16 to 11-18: a Utah page's footer filed it under NYC).
   const isCam = ([p]) => /^ski\/.+-conditions\.html$/.test(p);
   const row = (name, guides) => `<li><span class="guide-directory-city">${escHtml(name)}:</span> ${guides.map(([p, label]) => link(prefix, p, label, current)).join('<span aria-hidden="true"> · </span>')}</li>`;
-  const cams = destinations.filter((d) => !d.skiHub).flatMap((d) => d.guides.filter(isCam));
+  const all = destinations.flatMap((d) => d.guides);
+  const small = SMALL_MOUNTAINS.map((slug) => all.find(([p]) => p === `ski/${slug}-conditions.html`)).filter(Boolean)
+    .sort(([, a], [, b]) => a.localeCompare(b));
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
-    .concat([["Eastern ski conditions", "east"], ["Western ski conditions", "west"]].map(([name, r]) => {
-      const list = cams.filter(([p, label]) => skiRegion(p, label) === r).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
+    .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
+    .concat(row("Theme parks with small kids", THEME_PARK_GUIDES))
+    .concat(row("Cheapest time to go", CHEAPEST_TIME_GUIDES))
+    .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
+      const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
       return list.length ? row(name, list) : "";
     }))
     .join("");
-  return `<footer class="site-footer"><p>${escHtml(note)}</p><nav class="guide-directory" aria-label="All family guides"><h2>All family guides</h2><ul>${directory}</ul></nav><p class="footer-links">${link(prefix, "about.html", "How our family travel guides are built", current)}<span aria-hidden="true"> · </span>${link(prefix, "privacy.html", "Privacy", current)}<span aria-hidden="true"> · </span>${link(prefix, "terms.html", "Terms", current)}</p></footer>`;
+  return `<footer class="site-footer"><p>${escHtml(note)}</p><nav class="guide-directory" aria-label="All family guides"><h2>All family guides</h2><ul>${directory}</ul></nav><p class="footer-links">${link(prefix, "news/", "Family travel news", current)}<span aria-hidden="true"> · </span>${link(prefix, "findings/", "What we found", current)}<span aria-hidden="true"> · </span>${link(prefix, "about.html", "How our family travel guides are built", current)}<span aria-hidden="true"> · </span>${link(prefix, "privacy.html", "Privacy", current)}<span aria-hidden="true"> · </span>${link(prefix, "terms.html", "Terms", current)}</p></footer>`;
 }
 
 // Related guides plus footer, for templates that end their page with the footer.

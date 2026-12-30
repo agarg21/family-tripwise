@@ -16,6 +16,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-17"
   },
+  "atlanta-carlos-museum-entrance-2010": {
+    "file": "Michael_C._Carlos_Museum,_Atlanta_(10453374255).jpg",
+    "path": "images/atlanta-carlos-museum-entrance-2010.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 179354,
+    "webp_quality": 74,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Michael_C._Carlos_Museum,_Atlanta_(10453374255).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Michael_C._Carlos_Museum%2C_Atlanta_%2810453374255%29.jpg/1920px-Michael_C._Carlos_Museum%2C_Atlanta_%2810453374255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4752,
+    "original_height": 3168,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gary Todd from Xinzheng, China",
+    "credit": "Michael C. Carlos Museum, Atlanta",
+    "observed_on": "2026-12-30"
+  },
   "atlantis-mayan-temple-slides": {
     "file": "Mayan_Temple_Slides_at_Atlantis_1.jpg",
     "path": "images/atlantis-mayan-temple-slides.webp",
@@ -305,6 +322,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-15"
   },
+  "cedar-point-midway-carousel": {
+    "file": "Midway_Carousel_at_Cedar_Point.jpg",
+    "path": "images/cedar-point-midway-carousel.webp",
+    "width": 1024,
+    "height": 769,
+    "bytes": 91122,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Midway_Carousel_at_Cedar_Point.jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/7/73/Midway_Carousel_at_Cedar_Point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "original_width": 1024,
+    "original_height": 769,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "matt44053 on Flickr",
+    "credit": "https://www.flickr.com/photos/matt44053/3244646877/",
+    "observed_on": "2026-12-30"
+  },
   "chestnut-mountain-mississippi-2016": {
     "file": "Chestnut_Mountain_.jpg",
     "path": "images/chestnut-mountain-mississippi-2016.webp",
@@ -578,6 +612,23 @@
     "credit": "Own work",
     "observed_on": "2026-12-18"
   },
+  "dollywood-express-wildwood-grove": {
+    "file": "Dollywood_Express_192_Wildwood_Grove.jpg",
+    "path": "images/dollywood-express-wildwood-grove.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 190928,
+    "webp_quality": 50,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Dollywood_Express_192_Wildwood_Grove.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dollywood_Express_192_Wildwood_Grove.jpg/1920px-Dollywood_Express_192_Wildwood_Grove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 6000,
+    "original_height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Trirrfan9101",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
   "dyker-heights-lights-2015": {
     "file": "Dyker_Heights_Christmas_Lights_December_2015_(5).jpg",
     "path": "images/dyker-heights-lights-2015.webp",
@@ -611,6 +662,40 @@
     "artist": "Rachel L'Heureux",
     "credit": "Own work",
     "observed_on": "2026-11-05"
+  },
+  "florida-museum-shark-jaws-2024": {
+    "file": "Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville,_Florida,_US,_on_13_March_2024.jpg",
+    "path": "images/florida-museum-shark-jaws-2024.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 108968,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville,_Florida,_US,_on_13_March_2024.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville%2C_Florida%2C_US%2C_on_13_March_2024.jpg/1920px-Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville%2C_Florida%2C_US%2C_on_13_March_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5184,
+    "original_height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MatthewHoobin",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
+  "grand-canyon-mather-point-view": {
+    "file": "Grand_Canyon_-_South_Rim_-_Mather_Point_(50720710687).jpg",
+    "path": "images/grand-canyon-mather-point-view.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 198744,
+    "webp_quality": 56,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_-_South_Rim_-_Mather_Point_(50720710687).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Grand_Canyon_-_South_Rim_-_Mather_Point_%2850720710687%29.jpg/1920px-Grand_Canyon_-_South_Rim_-_Mather_Point_%2850720710687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 6000,
+    "original_height": 3375,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "G. Lamar",
+    "credit": "Grand Canyon - South Rim - Mather Point",
+    "observed_on": "2026-12-29"
   },
   "grand-central-concourse-2024": {
     "file": "Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg",
@@ -646,6 +731,23 @@
     "credit": "Great Wolf Lodge indoor water park\n\nUploaded by SchuminWeb",
     "observed_on": "2026-11-02"
   },
+  "hatteras-ocracoke-ferry-roanoke": {
+    "file": "North_Carolina_Hatteras_Class_ferry_Roanoke.jpg",
+    "path": "images/hatteras-ocracoke-ferry-roanoke.webp",
+    "width": 1600,
+    "height": 1087,
+    "bytes": 123634,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:North_Carolina_Hatteras_Class_ferry_Roanoke.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/North_Carolina_Hatteras_Class_ferry_Roanoke.jpg/1920px-North_Carolina_Hatteras_Class_ferry_Roanoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 3311,
+    "original_height": 2248,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dbking",
+    "credit": "originally posted to Flickr as _MG_0968",
+    "observed_on": "2026-12-30"
+  },
   "heavenly-chairlift": {
     "file": "Heavenly_Lift.jpg",
     "path": "images/heavenly-chairlift.webp",
@@ -680,6 +782,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-18"
   },
+  "honolulu-bishop-museum-hawaiian-hall-2015": {
+    "file": "Bishop_Museum_-_Hawaiian_Hall_(22471241648).jpg",
+    "path": "images/honolulu-bishop-museum-hawaiian-hall-2015.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 193160,
+    "webp_quality": 56,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bishop_Museum_-_Hawaiian_Hall_(22471241648).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bishop_Museum_-_Hawaiian_Hall_%2822471241648%29.jpg/1920px-Bishop_Museum_-_Hawaiian_Hall_%2822471241648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5472,
+    "original_height": 3648,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Daniel Ramirez from Honolulu, USA",
+    "credit": "Bishop Museum - Hawaiian Hall",
+    "observed_on": "2026-12-30"
+  },
   "hotel-del-coronado-christmas-2010": {
     "file": "Christmas_at_the_Hotel_del_Coronado_-_5272734020.jpg",
     "path": "images/hotel-del-coronado-christmas-2010.webp",
@@ -697,6 +816,23 @@
     "credit": "https://www.flickr.com/photos/41005487@N00/5272734020/",
     "observed_on": "2026-12-17"
   },
+  "houston-hmns-tyrannosaurus-morian-hall": {
+    "file": "Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG",
+    "path": "images/houston-hmns-tyrannosaurus-morian-hall.webp",
+    "width": 1600,
+    "height": 1038,
+    "bytes": 162760,
+    "webp_quality": 74,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG/1920px-Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5908,
+    "original_height": 3830,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Agsftw",
+    "credit": "Own work",
+    "observed_on": "2026-12-29"
+  },
   "hunter-kaatskill-flyer-lift": {
     "file": "Kaatskill_Flyer_Chairlift_at_Windham_Mountain_Resort.jpg",
     "path": "images/hunter-kaatskill-flyer-lift.webp",
@@ -713,6 +849,23 @@
     "artist": "CurlingMan13",
     "credit": "Own work",
     "observed_on": "2026-11-10"
+  },
+  "indianapolis-childrens-museum-2015": {
+    "file": "Indianapolis_Childrens_Museum_8-5-2015-7.jpg",
+    "path": "images/indianapolis-childrens-museum-2015.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 170132,
+    "webp_quality": 74,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Indianapolis_Childrens_Museum_8-5-2015-7.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Indianapolis_Childrens_Museum_8-5-2015-7.jpg/1920px-Indianapolis_Childrens_Museum_8-5-2015-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5159,
+    "original_height": 3440,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Josh Grenier",
+    "credit": "https://www.flickr.com/photos/jdg32373/21629080744/",
+    "observed_on": "2026-12-29"
   },
   "jackson-hole-aerial-tram": {
     "file": "Jackson_hole_new_tram.jpg",
@@ -1054,6 +1207,23 @@
     "credit": "Own work",
     "observed_on": "2026-10-29"
   },
+  "los-angeles-nhm-tyrannosaurus-triceratops": {
+    "file": "Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
+    "path": "images/los-angeles-nhm-tyrannosaurus-triceratops.webp",
+    "width": 1400,
+    "height": 1050,
+    "bytes": 196130,
+    "webp_quality": 62,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg/1920px-Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4032,
+    "original_height": 3024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Matthew Dillon",
+    "credit": "https://www.flickr.com/photos/ruggybear/31904519747/",
+    "observed_on": "2026-12-29"
+  },
   "mount-snow-winter": {
     "file": "MountSnowWinter.jpg",
     "path": "images/mount-snow-winter.webp",
@@ -1087,6 +1257,23 @@
     "artist": "K50 Dude",
     "credit": "Own work (Original text: I created this work entirely by myself.)",
     "observed_on": "2026-11-17"
+  },
+  "new-york-city-amnh-blue-whale-2012": {
+    "file": "Marine_Life_Hall,_American_Museum_of_Natural_History_(7356570628).jpg",
+    "path": "images/new-york-city-amnh-blue-whale-2012.webp",
+    "width": 1364,
+    "height": 906,
+    "bytes": 89446,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Marine_Life_Hall,_American_Museum_of_Natural_History_(7356570628).jpg",
+    "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/2/20/Marine_Life_Hall%2C_American_Museum_of_Natural_History_%287356570628%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "original_width": 1364,
+    "original_height": 906,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+    "credit": "Marine Life Hall, American Museum of Natural History",
+    "observed_on": "2026-12-29"
   },
   "new-york-city-brooklyn-bridge-park-skyline-2014": {
     "file": "Manhattan_Skyline_from_Brooklyn_Bridge_Park.jpg",
@@ -1666,6 +1853,23 @@
     "credit": "https://unsplash.com/photos/QZwf5yNopUo\n\narchive copy at the Wayback Machine",
     "observed_on": "2026-10-29"
   },
+  "san-francisco-conservatory-of-flowers": {
+    "file": "Conservatory_of_Flowers_in_Golden_Gate_Park,_San_Francisco.jpg",
+    "path": "images/san-francisco-conservatory-of-flowers.webp",
+    "width": 893,
+    "height": 670,
+    "bytes": 199056,
+    "webp_quality": 68,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Conservatory_of_Flowers_in_Golden_Gate_Park,_San_Francisco.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Conservatory_of_Flowers_in_Golden_Gate_Park%2C_San_Francisco.jpg/1920px-Conservatory_of_Flowers_in_Golden_Gate_Park%2C_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 7000,
+    "original_height": 2441,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Two+two=4",
+    "credit": "Own work",
+    "observed_on": "2026-12-29"
+  },
   "seaworld-orlando-lighthouse-2012": {
     "file": "SeaWorld_Orlando_001.jpg",
     "path": "images/seaworld-orlando-lighthouse-2012.webp",
@@ -2023,6 +2227,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-24"
   },
+  "universal-orlando-epic-universe-entrance-2025": {
+    "file": "Chronos_Tower_Front_Epic_Universe.jpg",
+    "path": "images/universal-orlando-epic-universe-entrance-2025.webp",
+    "width": 1600,
+    "height": 898,
+    "bytes": 195834,
+    "webp_quality": 68,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chronos_Tower_Front_Epic_Universe.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Chronos_Tower_Front_Epic_Universe.jpg/1920px-Chronos_Tower_Front_Epic_Universe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4000,
+    "original_height": 2244,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gfgbeach",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
   "vail-mountaintop-express": {
     "file": "MountaintopExpress_Vail.JPG",
     "path": "images/vail-mountaintop-express.webp",
@@ -2056,6 +2277,40 @@
     "artist": "ROxBo at English Wikipedia",
     "credit": "Transferred from en.wikipedia to Commons by Bidgee using CommonsHelper.",
     "observed_on": "2026-11-24"
+  },
+  "waikiki-beach-diamond-head-2024": {
+    "file": "Waikiki_Beach_(2024)-L1004709.jpg",
+    "path": "images/waikiki-beach-diamond-head-2024.webp",
+    "width": 1400,
+    "height": 929,
+    "bytes": 191172,
+    "webp_quality": 62,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Waikiki_Beach_(2024)-L1004709.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Waikiki_Beach_%282024%29-L1004709.jpg/1920px-Waikiki_Beach_%282024%29-L1004709.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 8487,
+    "original_height": 5637,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Frank Schulenburg",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
+  "walt-disney-world-cinderella-castle-2021": {
+    "file": "Cinderella_Castle_January_2021.jpg",
+    "path": "images/walt-disney-world-cinderella-castle-2021.webp",
+    "width": 1600,
+    "height": 1064,
+    "bytes": 171898,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle_January_2021.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cinderella_Castle_January_2021.jpg/1920px-Cinderella_Castle_January_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 6016,
+    "original_height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Backattaxk251",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
   },
   "washington-dc-national-mall": {
     "file": "WashingtonDCMallAerialNavyPhoto.jpg",

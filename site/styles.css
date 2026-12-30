@@ -3158,6 +3158,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-plan > .holiday-news-more { max-width: none; margin-top: var(--s-3); }
 .holiday-news-more summary { cursor: pointer; font-weight: 700; color: var(--c-teal-700); font-size: var(--t-sm); padding: var(--s-2) 0; }
 .holiday-news-more ul { margin-top: var(--s-2); }
+.holiday-day-fold { max-width: none; border-top: 1px solid var(--c-line); }
+.holiday-day-fold summary { min-height: 44px; }
 .holiday-table-city caption span { display: block; max-width: var(--w-read); }
 @media (max-width: 480px) {
   .holiday-table-city th:nth-child(2), .holiday-table-city td.holiday-when { display: none; }
@@ -3172,6 +3174,8 @@ main:has(.answer-box[data-plan]) .licensed-photo figcaption {
 .holiday-answer-figure strong { display: block; font-family: var(--font-head); font-size: var(--t-num); font-weight: 800; color: var(--c-teal-900); line-height: 1.2; }
 .holiday-answer-figure small { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); max-width: var(--w-read); margin-top: var(--s-1); text-wrap: pretty; }
 .holiday-page #holiday-answer li { text-wrap: pretty; }
+.holiday-answer-figures { margin-bottom: var(--s-4); }
+#holiday-answer .holiday-answer-figures .holiday-answer-figure + .holiday-answer-figure { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--c-line); }
 /* Plans by date: one short row per date in the city answer box (12-20; scoped, because outing cards use .holiday-dates for their When line); beside the bullets from 900px. */
 #holiday-answer .holiday-dates { margin: var(--s-4) 0; }
 #holiday-answer .holiday-dates p { margin: 0 0 var(--s-2); }
@@ -3626,7 +3630,7 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 .ski-cost .ski-cost-total { margin: var(--s-1) 0 var(--s-2); font-size: var(--t-num); line-height: 1.1; }
 .ski-cost-known { margin: var(--s-2) 0; padding-left: var(--s-5); }
 .ski-cost-known small { display: block; color: var(--c-ink-muted); font-size: var(--t-sm); }
-.holiday-table th.ski-hub-facts, .holiday-table td.ski-hub-facts { text-align: left; }
+.holiday-table thead th.ski-hub-facts, .holiday-table td.ski-hub-facts { text-align: left; }
 .ski-links .button.secondary, .holiday-download .button.secondary, .holiday-ticket .button.secondary { border: 1px solid var(--c-teal-700); color: var(--c-teal-700); background: var(--c-surface); }
 .ski-facts { align-items: start; max-width: 640px; }
 .ski-facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
@@ -3668,6 +3672,26 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
   .ski-tile { display: block; }
 }
 .ski-kids-details + .review-more { margin-top: var(--s-2); }
+/* Ski-day outlook (SC6, 2026-12-21): day, temperature, wind chill, rain or snow in ski hours; four columns fit a 320 px phone. */
+.ski-days ul { max-width: 640px; }
+.ski-days ul { margin: 0 0 var(--s-3); padding-left: var(--s-5); }
+.holiday-table.ski-days-table thead th, .holiday-table.ski-days-table td { text-align: left; }
+.ski-days-table td:nth-child(2), .ski-days-table td:nth-child(3) { white-space: nowrap; }
+.ski-days .holiday-source { font-size: var(--t-sm); }
+.ski-days-table td.ski-day-rain, .ski-days-table td.ski-day-cold { color: var(--c-coral-700); font-weight: 700; }
+.ski-days-table td small { font-size: var(--t-sm); font-weight: 400; color: var(--c-ink-muted); }
+@media (max-width: 400px) { .holiday-table.ski-days-table th, .holiday-table.ski-days-table td { padding: var(--s-2) var(--s-1); } }
+@media (max-width: 360px) { .holiday-table.ski-days-table th, .holiday-table.ski-days-table td { padding: var(--s-2) 2px; font-size: var(--t-sm); } }
+.holiday-table.ski-days-table :is(th, td):nth-child(3) { padding-left: var(--s-3); }
+/* Ski hub outlook (SC6): rain and cold by region, one line per resort; drawn by hub-forecast.js. */
+.holiday-table.ski-rain-table td:nth-child(n) { white-space: normal; }
+.ski-rain-day { display: block; white-space: nowrap; }
+.ski-page .page-hero p.ski-rain-lead { margin: var(--s-3) 0 var(--s-4); color: var(--c-ink); }
+@media (min-width: 361px) { .ski-rain-table small a { white-space: nowrap; } }
+@media (max-width: 600px) { main.ski-page.brand-hero-beside figure.hero-photo img { aspect-ratio: 5 / 3; } }
+.ski-region-outlook { margin: 0 0 var(--s-3); }
+.ski-row-outlook { display: block; margin-top: var(--s-1); font-size: var(--t-sm); color: var(--c-ink-muted); }
+.ski-row-outlook strong { color: var(--c-coral-700); }
 
 /* G13 (2026-12-15) Chicago and New York City hotels: price with nightly fee, room for 4 and parking. Phones show three columns without sideways scrolling; parking stays in each hotel card. */
 #hotel-comparison[data-glance-first] .hotel-comparison.chi-compare { min-width: 0; width: 100%; table-layout: fixed; }
@@ -3814,3 +3838,118 @@ main:has(#las-vegas-itinerary-answer) #las-vegas-itinerary-answer .plan-basis + 
 .itinerary-simple .detail-card h3 { font-size: var(--t-lg); line-height: 1.3; }
 .itinerary-simple h1 { text-wrap: balance; }
 @media (max-width: 959px) { .itinerary-simple .detail-card-grid { grid-template-columns: minmax(0, 1fr); } }
+/* San Diego with kids: section headings below the page title, and closer sections. */
+main:has(#san-diego-family-constraint-router) h2 { font-size: var(--t-xl); line-height: 1.3; text-wrap: balance; }
+main:has(#san-diego-family-constraint-router) > :is(.page-section, .band) { padding-block: var(--s-6); }
+
+/* Parent interview box (owner D75, QUEUE G25; tools/page-generation/interview-box.mjs). Drops after 2027-01-31. */
+.interview-section { padding-top: var(--s-5); padding-bottom: var(--s-5); }
+.interview-box { max-width: var(--w-box); background: var(--c-mint-100); border-left: 4px solid var(--c-teal-700); border-radius: var(--r-md); padding: var(--s-4) var(--s-5); }
+.interview-box h2 { margin: 0 0 var(--s-2); font-size: var(--t-lg); }
+.interview-box p { margin: 0 0 var(--s-3); }
+.interview-box .interview-small { margin: 0; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.interview-button { display: inline-flex; align-items: center; min-height: 44px; padding: var(--s-2) var(--s-5); border-radius: var(--r-pill); background: var(--c-teal-700); color: var(--c-surface); font-weight: 700; text-decoration: none; }
+.interview-button:hover, .interview-button:focus-visible { background: var(--c-teal-900); color: var(--c-surface); }
+@media (max-width: 479px) { .interview-box { padding: var(--s-4); } }
+/* Page link colors (.dc-page a, .orlando-page a) and page h2 sizes must not reach the box (design review 12-28). */
+section#parent-interviews h2 { font-size: var(--t-lg); line-height: 1.3; margin: 0 0 var(--s-2); }
+#parent-interviews .interview-button, #parent-interviews .interview-button:hover, #parent-interviews .interview-button:focus-visible { color: var(--c-surface); }
+#parent-interviews .interview-button:hover, #parent-interviews .interview-button:focus-visible { background: var(--c-teal-900); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* /findings/ hub (D74, design review 12-28): the answer heading stays below the h1 and the figures; space under the hero. */
+#findings-answer { margin-top: var(--s-5); }
+#findings-answer h2, .answer-box h2[id^="findings-title-"] { font-size: var(--t-xl); }
+
+/* Pass-price dot chart (findings/theme-park-passes-black-friday-prices.html, D73) */
+.pass-chart { margin: var(--s-4) 0 0; }
+.pass-chart figcaption { font-size: var(--t-sm); color: var(--c-ink-muted); margin-bottom: var(--s-3); }
+.pass-chart ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.pass-chart li { display: grid; grid-template-columns: minmax(0, 11rem) 1fr; gap: var(--s-3); align-items: center; }
+.pass-chart-name { font-size: var(--t-sm); font-weight: 600; }
+.pass-chart-name small { display: block; font-weight: 400; color: var(--c-ink-muted); }
+.pass-track { position: relative; height: var(--s-5); border-bottom: 2px solid var(--c-line); }
+.pass-dot { position: absolute; top: 100%; width: 14px; height: 14px; margin-left: -7px; margin-top: -7px; border-radius: var(--r-pill); border: 2px solid var(--c-surface); }
+.pass-dot.pass-bf { width: 20px; height: 20px; margin-left: -10px; margin-top: -10px; background: transparent; border: 4px solid var(--c-coral-700); }
+.pass-pre, .pass-dot.pass-pre { background: var(--c-teal-700); }
+.pass-dec, .pass-dot.pass-dec { background: var(--c-sun-400); }
+.pass-key { display: inline-flex; align-items: center; gap: var(--s-1); font-weight: 600; color: var(--c-ink); background: none; }
+.pass-key::before { content: ""; width: 12px; height: 12px; border-radius: var(--r-pill); background: var(--c-teal-700); }
+.pass-key.pass-bf::before { background: transparent; border: 3px solid var(--c-coral-700); width: 8px; height: 8px; }
+.pass-key.pass-dec::before { background: var(--c-sun-400); }
+@media (max-width: 480px) { .pass-chart li { grid-template-columns: 1fr; gap: var(--s-1); } }
+.pass-table .pass-change { display: block; font-size: var(--t-sm); color: var(--c-coral-700); }
+.pass-table td:not(.holiday-cost) { text-align: right; color: var(--c-ink-muted); font-size: var(--t-sm); }
+@media (max-width: 480px) {
+  .pass-table th, .pass-table td { padding: var(--s-2) var(--s-1); }
+  .pass-table .holiday-cost { white-space: normal; font-size: var(--t-sm); }
+  .pass-table thead th:first-child { width: 34%; }
+}
+@media (max-width: 360px) {
+  .pass-table th, .pass-table td, .pass-table .holiday-cost, .pass-table tbody th small { font-size: var(--t-xs); }
+  .pass-table th, .pass-table td { padding: var(--s-2) 2px; }
+}
+.pass-table thead th:not(:first-child) { text-align: right; }
+.pass-table .pass-change.pass-same { color: var(--c-ink-muted); }
+.pass-table .pass-change.pass-less { color: var(--c-save-700); }
+.pass-axis .pass-axis-scale { display: flex; justify-content: space-between; font-size: var(--t-xs); color: var(--c-ink-muted); margin-top: calc(-1 * var(--s-2)); }
+.pass-chart .pass-track { margin-bottom: var(--s-2); }
+
+/* /news/ (owner D88; tools/page-generation/news-pages.mjs) */
+.news-page .page-hero p:not(.eyebrow) { max-width: var(--w-read); }
+.news-page .page-hero .eyebrow a { color: inherit; }
+.news-page #news-answer { margin-top: var(--s-4); }
+.news-page #news-answer .news-over { margin-bottom: var(--s-4); }
+.news-page #news-answer .holiday-answer-figures, .news-page #news-answer .holiday-answer-figure:last-child { margin-bottom: 0; }
+.news-page #news-answer .holiday-answer-figure strong { overflow-wrap: normal; margin-top: 2px; }
+/* A story is one reading column: text, answer box, photo and sources share its edges. */
+.news-story main > .container, .news-story .page-hero > .container { max-width: var(--w-box); margin-left: auto; margin-right: auto; }
+.news-story .page-section ul:not(.news-list), .news-story .page-section p, .news-story .news-sources p { max-width: none; }
+.news-byline { margin-top: var(--s-3); }
+.news-byline p { margin: 0; }
+.news-byline .news-time { margin-top: var(--s-1); font-size: var(--t-sm); color: var(--c-ink-muted); }
+.news-page main > .page-section { padding: var(--s-4) 0; }
+.news-page main > .page-section h2, .news-more h2, .news-lead h2 { font-size: var(--t-xl); margin: 0 0 var(--s-3); text-wrap: balance; }
+.news-page .page-section ul:not(.news-list) { margin: 0; padding-left: var(--s-5); max-width: var(--w-read); }
+.news-page .page-section li + li { margin-top: var(--s-2); }
+.news-page .page-section p { margin: var(--s-3) 0 0; }
+.news-dates-table tbody th { white-space: nowrap; }
+.holiday-table.news-dates-table thead th:last-child { text-align: left; }
+.holiday-table.news-price-table :is(th, td):nth-child(2) { text-align: right; }
+.news-dates-table .news-past { color: var(--c-ink-muted); }
+.news-page .page-section .news-guide { margin-top: var(--s-5); }
+.news-page .news-guide a { display: inline-block; font-weight: 700; text-wrap: balance; }
+.news-page .news-sources { display: block; }
+.news-page .news-sources p { max-width: var(--w-read); }
+.news-page .news-sources p + p, .news-page .news-sources details + p { margin-top: var(--s-3); }
+.news-page :is(.news-sources, .news-places) .ds-card-more { margin-top: var(--s-2); }
+.news-page :is(.news-sources, .news-places) .ds-card-more summary { cursor: pointer; padding: var(--s-2) 0; font-size: var(--t-sm); font-weight: 700; color: var(--c-teal-700); }
+.news-story .news-sources :is(p, li) { font-size: var(--t-sm); }
+.news-page .news-how { margin-bottom: var(--s-7); }
+.news-page figure.hero-photo figcaption { max-width: none; }
+.news-page .page-hero .eyebrow a { display: inline-block; padding: var(--s-1) 0; }
+.news-meta + h2, .news-meta + h3 { text-wrap: balance; }
+.news-page p.news-key, .news-page .news-list p.news-key { margin-top: var(--s-2); font-weight: 700; color: var(--c-teal-900); }
+.news-page .media-section { margin-bottom: var(--s-4); }
+.news-page .news-more { display: block; padding: var(--s-4) 0 var(--s-6); }
+.news-more ul { margin: 0; padding: 0; list-style: none; }
+.news-more li + li { margin-top: var(--s-3); }
+.news-page .news-more a { display: inline-block; font-size: var(--t-base); font-weight: 700; color: var(--c-ink); text-wrap: balance; }
+.news-more span, .news-meta { display: block; font-size: var(--t-sm); color: var(--c-ink-muted); }
+.news-lead { display: grid; gap: var(--s-4); margin-top: var(--s-4); margin-bottom: var(--s-5); }
+.news-lead p { margin: 0; }
+.news-lead h2 { margin: var(--s-1) 0 var(--s-2); text-wrap: balance; line-height: 1.25; }
+.news-list { display: grid; gap: var(--s-4); margin: 0; padding: 0; list-style: none; }
+.news-list li:only-child { grid-column: 1 / -1; }
+.news-list li { max-width: none; background: var(--c-surface); border-radius: var(--r-md); box-shadow: var(--shadow-card); padding: var(--s-4); }
+.news-page .news-list + .trust-panel { margin-top: var(--s-5); }
+.news-page .news-list li + li, .news-page .news-list p { margin-top: 0; }
+.news-list h3 { margin: var(--s-1) 0 var(--s-2); font-size: var(--t-lg); }
+@media (max-width: 759px) {
+  .news-page #news-answer .holiday-answer-figure + .holiday-answer-figure { padding-top: var(--s-2); border-top: 1px solid var(--c-line); }
+  .news-page #news-answer .holiday-answer-figure { margin-bottom: var(--s-2); }
+}
+@media (min-width: 760px) {
+  .news-page #news-answer .holiday-answer-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-5); }
+  .news-lead { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+  .news-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

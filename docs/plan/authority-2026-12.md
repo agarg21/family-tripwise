@@ -18,7 +18,7 @@ Each one is a page with a one-line finding, a small table, the method, the party
 | 6 | Resort snow reports vs what the cams show | daily status reads + snowcam reads | Feb, only after cam accuracy is documented | ski writers |
 
 ## 3. Distribution
-- Journalist requests: owner joins Source of Sources and Qwoted (OWNER T4). Owner session scans daily, drafts answers from our data; owner edits in his own words and sends.
+- Journalist requests: Qwoted and Featured only; Rhea scans and drafts from our data, owner edits in his own words and sends. Not Source of Sources (its founder refused AI use of its emails, 2026-12-22).
 - Pitches: 20–30 named writers per finding, one short specific email each, drafted by the owner session; each sent from the owner's email only after his OK. No names or addresses committed (public repo).
 - Our own channels: post each finding on the site's social accounts within the QUEUE G03/G04 caps.
 - Not allowed: paid links, directories, guest-post or link swaps, automated or bulk outreach, Reddit or local Facebook group posting, presenting Miles (AI) as a human source.

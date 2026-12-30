@@ -131,7 +131,7 @@
             },
             {
               "label": "One big outing",
-              "text": "{link:legoland-bricktacular|LEGOLAND}, 10 a.m. to 7 p.m., {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. and fireworks nightly. Or {link:jungle-bells|the San Diego Zoo} to 8 p.m., with Santa from noon, {cost:jungle-bells}; it's also our Christmas Day plan."
+              "text": "{link:legoland-bricktacular|LEGOLAND}, 10 a.m. to 7 p.m., {cost:legoland-bricktacular} online, with snow at the LEGO tree at 5 p.m. and fireworks nightly. Or {link:jungle-bells|the San Diego Zoo}, 9 a.m. to 8 p.m., with Santa from noon, {cost:jungle-bells}; it's also our Christmas Day plan."
             }
           ],
           "bullet": [
@@ -347,7 +347,7 @@
               "steps": [
                 {
                   "at": "Early afternoon",
-                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. It opens at 9 a.m., per KPBS radio, so go earlier if your kids can last to the lights."
+                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. It opens at 9 a.m., per the zoo's page (read Dec 27), so go earlier if your kids can last to the lights."
                 },
                 {
                   "at": "5 p.m.",
@@ -438,7 +438,7 @@
               "steps": [
                 {
                   "at": "Early afternoon",
-                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. An afternoon start helps kids last until the lights. It opens at 9 a.m., per KPBS radio."
+                  "text": "{link:jungle-bells|the San Diego Zoo}, {cost:jungle-bells}, plus $16 parking. An afternoon start helps kids last until the lights. It opens at 9 a.m., per the zoo's page (read Dec 27)."
                 },
                 {
                   "at": "5 p.m.",
@@ -578,9 +578,7 @@
         "until": "2026-12-25",
         "eve_unknown": true,
         "unknown_short": {
-          "lightscape": "Lightscape (Botanic Garden, Encinitas)",
-          "ice-gaylord-pacific": "ice! at Gaylord Pacific",
-          "old-globe-grinch": "the Grinch musical"
+          "lightscape": "Lightscape (Encinitas; its garden closes Dec 25, last entry 2 p.m. Dec 24)"
         },
         "items": [
           {
@@ -647,9 +645,10 @@
           {
             "id": "seaworld-christmas",
             "short": "SeaWorld Christmas Celebration",
-            "dec24": "park hours not posted",
+            "dec24": "likely 9 a.m. to 9 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
             "dec25": "open",
-            "dec25_note": "park hours not posted"
+            "dec25_note": "likely 9 a.m. to 9 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
+            "read": "2026-12-21"
           },
           {
             "id": "wild-holidays",
@@ -666,10 +665,35 @@
             "dec24": "closed",
             "dec25": "closed",
             "dec25_note": "museum closed"
+          },
+          {
+            "id": "ice-gaylord-pacific",
+            "short": "ice! at Gaylord Pacific",
+            "dec24": "9 a.m. to 8:45 p.m., per San Diego Family",
+            "dec25": "open",
+            "dec25_note": "9 a.m. to 8:45 p.m., per San Diego Family",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "old-globe-grinch",
+            "short": "The Grinch musical (Old Globe)",
+            "dec24": "shows at 10:30 a.m. and 2 p.m., per San Diego Tourism",
+            "dec25": "closed",
+            "dec25_note": "no show listed",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "coastal-christmas",
+            "short": "Coastal Christmas (Del Mar)",
+            "dec24": "closed",
+            "dec24_note": "back Dec 26, its last night",
+            "dec25": "closed",
+            "dec25_note": "back Dec 26, its last night",
+            "read": "2026-12-21"
           }
         ],
         "by_day": true,
-        "by_day_note": "LEGOLAND, SeaWorld, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm.",
+        "by_day_note": "LEGOLAND, the Hotel del and Christmas Card Lane list these days in their daily schedules without naming the holiday, so confirm.",
         "cost_groups": true,
         "hours_source": "From the organizers' pages unless noted"
       },
@@ -975,9 +999,9 @@
             "Giant character balloons, floats, marching bands and drill teams",
             "Morning parade (8 a.m.), so plan an early start: roads close at 6:30 a.m. and a 5K run/walk goes first at 7:45"
           ],
-          "extra": "Parking is limited; the organizer suggests transit or the San Diego Trolley.",
+          "extra": "Parking is limited. MTS names these trolley stops: Seaport Village (Green Line), Santa Fe Depot or County Center/Little Italy (Green or Blue), Courthouse (Orange). MTS has free parking at lots along the lines.",
           "extra_label": "Getting there",
-          "watch": "Roads close 6:30 to 11:45 a.m.: North Harbor Drive (Grape St to Pacific Hwy) and Pacific Hwy (W Broadway to W Harbor Dr). The organizer gives no start point, end point or run time.",
+          "watch": "Roads close 6:30 to 11:45 a.m.: North Harbor Drive (Grape St to Pacific Hwy) and Pacific Hwy (W Broadway to W Harbor Dr). The organizer gives no start point, end point or run time. The Holiday Bowl game is at 2 p.m. at Snapdragon Stadium; MTS adds Green Line trips there from 11:45 a.m.",
           "observed_on": "2026-12-07",
           "sources": [
             {
@@ -987,9 +1011,55 @@
             {
               "label": "Visit San Diego event listing",
               "url": "https://www.sandiego.org/events-festivals/san-diego-holiday-bowl-parade/be738643cb4b11f1a7f2"
+            },
+            {
+              "label": "MTS parade rider page (read Dec 23)",
+              "url": "https://www.sdmts.com/rider-info/events/holiday-bowl-parade"
+            },
+            {
+              "label": "MTS Holiday Bowl game page (read Dec 23)",
+              "url": "https://www.sdmts.com/rider-info/events/holiday-bowl-game-0"
             }
           ],
           "event_markup": {
+            "locality": "San Diego",
+            "region": "CA"
+          }
+        },
+        {
+          "id": "worldbeat-kwanzaa",
+          "name": "Kwanzaa nights at the WorldBeat Center",
+          "place": "WorldBeat Center, 2100 Park Blvd, San Diego",
+          "table_place": "WorldBeat Center, Park Blvd",
+          "dates": "Nightly Sat Dec 26 to Wed Dec 30, 2026: Dec 26 doors 6:30 p.m. (to 9:30); Dec 27 to 30, 6 to 9 p.m.",
+          "table_when": "Nightly to Dec 30, 6 to 9 p.m.",
+          "answer_when": "nightly to Dec 30",
+          "start_on": "2026-12-26",
+          "end_on": "2026-12-30",
+          "free": true,
+          "free_note": "RSVP online",
+          "cost_note": "The center says \"All events are free, family-friendly, and open to the public.\" It asks you to RSVP ahead on Humanitix.",
+          "kids": [
+            "African drumming, music and a candle lighting each night, one of Kwanzaa's seven principles a night",
+            "A shared Karamu meal (black-eyed peas, gumbo, corn muffins); the page doesn't say if food costs extra",
+            "Runs to 9 p.m., so come at the start with small kids"
+          ],
+          "extra_label": "Getting there",
+          "extra": "No parking or stroller notes are posted.",
+          "watch": "The page lists no ages and no kids-only activity on these nights. Its kids' Kwanzaa camp was Sat Dec 26 only.",
+          "observed_on": "2026-12-26",
+          "sources": [
+            {
+              "label": "WorldBeat Center Kwanzaa page (read Dec 26)",
+              "url": "https://www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/"
+            },
+            {
+              "label": "WorldBeat Center events list (read Dec 26)",
+              "url": "https://www.worldbeatcenter.org/events/"
+            }
+          ],
+          "event_markup": {
+            "street": "2100 Park Blvd",
             "locality": "San Diego",
             "region": "CA"
           }
@@ -1050,7 +1120,13 @@
           "dates": "Nov 20, 2026 to Jan 3, 2027",
           "start_on": "2026-11-20",
           "end_on": "2027-01-03",
-          "table_when": "Nov 20 to Jan 3",
+          "table_when": [
+            "Nov 20 to Jan 3",
+            {
+              "text": "(Dec 24-25: check)",
+              "until": "2026-12-25"
+            }
+          ],
           "cost_low": 92,
           "cost_high": 92,
           "cost_from": true,
@@ -1063,7 +1139,13 @@
           "extra_stale": "Parking costs extra; check live.",
           "cost_note": "Prices vary by visit date. Children 2 and under are free. The page doesn't say what age counts as a child. Sales are final; exchanges up to 48 hours ahead, with fees.",
           "cost_priced": "Adults from $28, children from $18.",
-          "watch": "2026 hours aren't posted; KPBS lists a 5 p.m. daily start. The garden's FAQ, still headed 2024, says strollers are allowed, the trail has slopes (one steep), dirt stretches and short stairs, with routes around the stairs, and it runs rain or shine. That 2024 FAQ also says it closed on Christmas Eve and Christmas Day; nothing is posted for 2026.",
+          "watch": [
+            {
+              "text": "Dec 24 and 25: the garden's hours page (as of Dec 22, no year shown) says it is closed all day Dec 25, with last entry at 2 p.m. Dec 24. It doesn't name Lightscape; the 2024 FAQ said Lightscape closed both days. Check first.",
+              "until": "2026-12-25"
+            },
+            "2026 hours aren't posted; KPBS lists a 5 p.m. start. The 2024 FAQ says strollers are allowed: slopes (one steep), dirt stretches and short stairs, with routes around them. It runs rain or shine."
+          ],
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -1073,6 +1155,10 @@
             {
               "label": "Lightscape FAQs (headed 2024)",
               "url": "https://sdbg.org/lightscape/lightscape-faqs/"
+            },
+            {
+              "label": "Garden hours (as of Dec 22)",
+              "url": "https://sdbg.org/hours-admissions/"
             },
             {
               "label": "KPBS listing (read Nov 4)",
@@ -1088,9 +1174,69 @@
           "id": "coastal-christmas",
           "name": "Coastal Christmas at the Del Mar Fairgrounds",
           "place": "Del Mar Fairgrounds, Del Mar (North County coast)",
-          "dates": "Dec 11 to 26, 2026 (end date per the ticket seller), 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
-          "table_when": "Dec 11 to 26, 4-9 p.m.",
-          "answer_when": "to Dec 26, 4-9 p.m.; lights from about 5:30",
+          "dates": [
+            {
+              "text": "Last nights: Dec 21, 22, 23 and 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Last nights: Dec 22, 23 and 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Last nights: Dec 23 and 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Last night: Sat Dec 26, 2026, 4 to 9 p.m.; the light trail turns on at dusk, about 5:30 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
+          ],
+          "table_when": [
+            {
+              "text": "Dec 21 to 23 and 26, 4-9 p.m.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 22, 23 and 26, 4-9 p.m.",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 23 and 26, 4-9 p.m.",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Sat Dec 26, 4-9 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
+          ],
+          "answer_when": [
+            {
+              "text": "Dec 21 to 23 and 26, 4-9 p.m.; lights from about 5:30",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Dec 22, 23 and 26, 4-9 p.m.; lights from about 5:30",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "Dec 23 and 26, 4-9 p.m.; lights from about 5:30",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Sat Dec 26, 4-9 p.m.; lights from about 5:30",
+              "from": "2026-12-24",
+              "until": "2026-12-26"
+            }
+          ],
           "start_on": "2026-12-11",
           "end_on": "2026-12-26",
           "free": false,
@@ -1108,7 +1254,18 @@
           ],
           "extra": "Parking $20 a car ($36 VIP), skating $15 and Frosty's Fun Zone rides $20, each plus a booking fee.",
           "extra_stale": "Parking, skating and ride tickets cost extra; check live.",
-          "watch": "Rain or shine; no refunds within 48 hours unless you buy purchase protection. No outside food (sealed water only). No stroller rules or closed nights posted; the official site gives no closing date, so Dec 26 is the ticket seller's.",
+          "watch": [
+            "Rain or shine; no refunds within 48 hours unless you buy purchase protection. No outside food (sealed water only). No stroller rules posted.",
+            {
+              "text": "Not on Dec 24 or 25: after tonight, its site lists only Dec 22, 23 and 26.",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "Not on Dec 24 or 25: its site listed only Dec 22, 23 and 26 as the nights left (read Dec 21).",
+              "from": "2026-12-22",
+              "until": "2026-12-25"
+            }
+          ],
           "observed_on": "2026-12-14",
           "sources": [
             {
@@ -1116,7 +1273,7 @@
               "url": "https://www.coastalchristmasdelmar.com/"
             },
             {
-              "label": "Coastal Christmas FAQ (read Dec 14)",
+              "label": "Coastal Christmas FAQ (nights left, read Dec 21)",
               "url": "https://www.coastalchristmasdelmar.com/faq"
             },
             {
@@ -1350,7 +1507,13 @@
           "id": "seaworld-christmas",
           "name": "SeaWorld Christmas Celebration",
           "place": "SeaWorld San Diego, Mission Bay",
-          "dates": "Daily Nov 13, 2026 to Jan 3, 2027",
+          "dates": [
+            "Daily Nov 13, 2026 to Jan 3, 2027.",
+            {
+              "text": "Dec 24 and 25: likely 9 a.m. to 9 p.m., per Thrill Data, an independent site. A local guide also says it opens. Confirm with the park.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-13",
           "end_on": "2027-01-03",
           "table_when": "Nov 13 to Jan 3",
@@ -1381,14 +1544,18 @@
           "cost_note": "Included with park admission. Your date can cost more.",
           "watch": [
             {
-              "text": "The page lists the event daily to Jan 3 but gives no Christmas Eve or Christmas Day hours.",
-              "until": "2026-12-25"
+              "text": "Dec 26 to 31: likely 9 a.m. to 10 p.m., per Thrill Data, an independent site. We couldn't read SeaWorld's own calendar, so check it for your date.",
+              "until": "2026-12-31"
             },
             {
               "text": "Dec 31: fireworks at 9 p.m. The DJ party (5 p.m. to park close) is included with admission; the page doesn't say whether the fireworks are, so check. The Family Bash is at Nautilus Pavilion with food and 9 p.m. fireworks viewing.",
               "until": "2026-12-31"
             },
-            "We couldn't read daily park hours: check the park calendar."
+            {
+              "text": "We couldn't read daily park hours: check the park calendar.",
+              "from": "2027-01-01",
+              "until": "2027-01-03"
+            }
           ],
           "observed_on": "2026-12-15",
           "sources": [
@@ -1408,6 +1575,15 @@
               "label": "SeaWorld New Year's Eve (read Dec 5)",
               "url": "https://seaworld.com/san-diego/events/new-years-eve/",
               "until": "2026-12-31"
+            },
+            {
+              "label": "Thrill Data hours (independent, read Dec 21)",
+              "url": "https://www.thrill-data.com/park-hours/seaworld-san-diego"
+            },
+            {
+              "label": "La Jolla Mom, open Dec 24 and 25 (local guide, read Dec 21)",
+              "url": "https://lajollamom.com/san-diego-holiday-events-christmas/",
+              "until": "2026-12-25"
             }
           ],
           "price_observed_on": "2026-12-14"
@@ -1426,13 +1602,22 @@
           "cost_read": "price checked Dec 14",
           "price_observed_on": "2026-12-14",
           "kids": [
-            "Light shows from 5 p.m., kids' stage shows and roaming performers",
+            "Short kids' shows from 3 p.m. (15 to 30 minutes each), light shows from 5 to 8 p.m.",
             "Santa's Factory photo spot at Treetops Plaza"
           ],
           "extra": "Parking $16 a car. The page doesn't say if Santa photos cost extra.",
           "extra_stale": "Parking costs extra. The page doesn't say if Santa photos cost extra.",
           "cost_note": "Activities are included with every zoo ticket, except on Dec 24.",
           "watch": [
+            {
+              "text": "Zoo hours: 9 a.m. to 8 p.m. through Dec 23, per the zoo, which had posted none after that on Dec 21. KPBS, the local public radio station, lists the same hours for Dec 25 to Jan 3.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Zoo hours: 9 a.m. to 8 p.m. through Jan 3, per the zoo's page read Dec 27.",
+              "from": "2026-12-27",
+              "until": "2027-01-03"
+            },
             {
               "text": "Santa is also there on Nov 27 to 29 and some December weekends, noon to 4 or 6 p.m.",
               "until": "2026-11-29"
@@ -1447,24 +1632,35 @@
               "until": "2026-12-13"
             },
             {
-              "text": "Santa's Factory: Dec 18 to 23, noon to 8 p.m.",
+              "text": "Santa's Factory: noon to 8 p.m. through Dec 23 and on Christmas Day; Christmas Eve, noon to 4 p.m.",
               "until": "2026-12-23"
             },
             {
               "text": "Santa's Factory: Christmas Eve noon to 4 p.m. (no Jungle Bells that night); Christmas Day noon to 8 p.m.",
+              "from": "2026-12-24",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "Santa's Factory: Christmas Day noon to 8 p.m.",
+              "from": "2026-12-25",
               "until": "2026-12-25"
             },
             "We didn't confirm which Value Days fall in these dates.",
-            "KPBS, the local public radio station, lists the zoo open 9 a.m. to 8 p.m. on Jungle Bells days, which leave out Dec 24.",
+            {
+              "text": "KPBS, the local public radio station, lists the zoo open 9 a.m. to 8 p.m. on Jungle Bells days, which leave out Dec 24.",
+              "from": "2026-12-24",
+              "until": "2026-12-24"
+            },
             {
               "text": "The zoo's own site showed no hours for Christmas Eve or Christmas Day.",
+              "from": "2026-12-24",
               "until": "2026-12-25"
             }
           ],
           "observed_on": "2026-12-14",
           "sources": [
             {
-              "label": "Jungle Bells (read Dec 14)",
+              "label": "Jungle Bells (read Dec 21)",
               "url": "https://zoo.sandiegozoo.org/jungle-bells"
             },
             {
@@ -1472,7 +1668,7 @@
               "url": "https://zoo.sandiegozoo.org/tickets"
             },
             {
-              "label": "Zoo parking (read Dec 14)",
+              "label": "Zoo hours (read Dec 27) and parking (read Dec 21)",
               "url": "https://zoo.sandiegozoo.org/plan-your-visit"
             },
             {
@@ -1701,6 +1897,10 @@
           ],
           "cost_note": "Activities are included with admission or membership.",
           "watch": [
+            {
+              "text": "Park hours: 9 a.m. to 8 p.m. through Dec 23; none posted after that when read Dec 21.",
+              "until": "2026-12-23"
+            },
             "Many habitats and the Africa Tram close before dark; the park suggests arriving early.",
             {
               "text": "No Wild Holidays evenings on Christmas Eve or Christmas Day (not on its dates).",
@@ -1719,7 +1919,7 @@
               "url": "https://sdzsafaripark.org/tickets"
             },
             {
-              "label": "Park parking (read Dec 15)",
+              "label": "Park hours and parking (read Dec 21)",
               "url": "https://sdzsafaripark.org/plan-your-visit"
             }
           ],
@@ -2131,7 +2331,13 @@
             "Ages 3 and up. Under 3 only at 10:30 a.m. \"All-Ages\" shows, with a free lap ticket from the box office, (619) 234‑5623"
           ],
           "extra": "Parking; no price on the pages we read.",
-          "watch": "Every child needs a ticket, and ages 12 and under need an adult with them. We couldn't see which dates are sold out.",
+          "watch": [
+            {
+              "text": "Christmas Eve shows are 10:30 a.m. and 2 p.m., per San Diego Tourism; none is listed on Christmas Day.",
+              "until": "2026-12-25"
+            },
+            "Every child needs a ticket, and ages 12 and under need an adult with them. We couldn't see which dates are sold out."
+          ],
           "observed_on": "2026-12-18",
           "sources": [
             {
@@ -2141,6 +2347,11 @@
             {
               "label": "The Old Globe: cast announcement (starting prices)",
               "url": "https://www.theoldglobe.org/news--media/latest-news/press-release-page/2026/dr.-seusss-how-the-grinch-stole-christmas-cast-and-creatives-announcement/"
+            },
+            {
+              "label": "San Diego Tourism listing, showtimes (read Dec 21)",
+              "url": "https://www.sandiego.org/events-festivals/how-the-grinch-stole-christmas/75491d73da8e11f1a7f2",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -2169,7 +2380,7 @@
           "watch": [
             "Under 18 needs a paying adult. Strollers are parked outside the exhibit.",
             {
-              "text": "We found no Christmas Eve or Christmas Day hours; check the ticket calendar.",
+              "text": "San Diego Family lists it on Dec 24 and Dec 25, with its usual 9 a.m. to 8:45 p.m. hours. The resort's own holiday hours don't load for us, so check the ticket calendar.",
               "until": "2026-12-25"
             }
           ],
@@ -2194,6 +2405,11 @@
             {
               "label": "Chula Vista Living (order fee, third party)",
               "url": "https://chulavistaliving.com/gaylord-pacific-winter-wonderland-2026/"
+            },
+            {
+              "label": "San Diego Family listing, Dec 24 and 25 (read Dec 21)",
+              "url": "https://www.sandiegofamily.com/things-to-do/events-calendar/event/54388-ice-featuring-a-charlie-brown-christmas-at-gaylord-pacific",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -2268,7 +2484,7 @@
         {
           "id": "jungle-bells",
           "label": "Open Christmas Day",
-          "note": "at the zoo, with Santa and light shows; 7 more places",
+          "note": "at the zoo, with Santa and light shows; 8 more places",
           "until": "2026-12-25",
           "days_link": true
         }
@@ -2331,9 +2547,23 @@
         },
         {
           "from": "2026-12-22",
+          "until": "2026-12-22",
+          "name": "Coastal Christmas in Del Mar",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Three nights left: Dec 22, 23 and 26. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
+          "href": "#coastal-christmas"
+        },
+        {
+          "from": "2026-12-23",
+          "until": "2026-12-23",
+          "name": "Coastal Christmas in Del Mar",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. Two nights left: Dec 23 and 26. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
+          "href": "#coastal-christmas"
+        },
+        {
+          "from": "2026-12-24",
           "until": "2026-12-26",
           "name": "Coastal Christmas in Del Mar",
-          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m., to Dec 26 per the ticket seller. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
+          "text": "Light trail and Santa photos at the Del Mar Fairgrounds, 4 to 9 p.m. One night left: Sat Dec 26. Tickets for 4 from ≈ $80 on select nights, plus fees, per KPBS; other nights may cost more.",
           "href": "#coastal-christmas"
         },
         {
@@ -2348,6 +2578,20 @@
           "name": "Holiday Bowl Parade",
           "text": "Mon Dec 28 at 8 a.m. on the downtown bayfront: giant balloons, floats and bands. Watching from the street is free.",
           "href": "#holiday-bowl-parade"
+        },
+        {
+          "from": "2026-12-26",
+          "until": "2026-12-26",
+          "name": "Free nightly to Dec 30: Kwanzaa nights at the WorldBeat Center",
+          "text": "Drumming, music and a candle lighting. Tonight from 6:30 p.m.; Dec 27 to 30, 6 to 9 p.m. Free and family-friendly; RSVP online.",
+          "href": "#worldbeat-kwanzaa"
+        },
+        {
+          "from": "2026-12-27",
+          "until": "2026-12-30",
+          "name": "Free nightly to Dec 30: Kwanzaa nights at the WorldBeat Center",
+          "text": "Drumming, music and a candle lighting, 6 to 9 p.m. Free and family-friendly; RSVP online.",
+          "href": "#worldbeat-kwanzaa"
         },
         {
           "from": "2026-12-19",
@@ -2758,7 +3002,7 @@
               "steps": [
                 {
                   "at": "10 a.m.",
-                  "text": "{link:leu-by-day|a yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis outdoors. Last entry is 3 p.m. Rest after it."
+                  "text": "{link:leu-by-day|a yeti hunt at Leu Gardens}, {cost:leu-by-day}: find 8 hidden yetis outdoors. Last entry is 3 p.m. Rest after it. There's a 30% chance of showers until 2 p.m. (forecast read Dec 21)."
                 },
                 {
                   "at": "5:30 p.m.",
@@ -2794,7 +3038,7 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "The chance was 60% on Dec 20. If so, do {link:crayola-christmas|Crayola} instead; see If it rains below."
+                  "text": "30% chance, mainly after 4 p.m., and 50% at night, as of Dec 23. If it turns wet, do {link:crayola-christmas|Crayola} instead; see If it rains below."
                 },
                 {
                   "at": "By day",
@@ -2814,7 +3058,7 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "storms are likely Wednesday (60%) and Thursday (80%; forecast read Dec 20). Do {link:crayola-christmas|crafts at Crayola} on Wednesday, open to 8 p.m., {cost:crayola-christmas} plus tax. If you do, see {link:morse-christmas-eve|the free Morse Museum} on Thursday instead; we think it's better for age 8 than age 4.",
+                  "text": "Wednesday has a 40% chance and Thursday 90% (forecast read Dec 21). If Wednesday is wet, do {link:crayola-christmas|crafts at Crayola}, open to 8 p.m., {cost:crayola-christmas} plus tax. Then see {link:morse-christmas-eve|the free Morse Museum} on Thursday instead; we think it's better for age 8 than age 4.",
                   "until": "2026-12-22"
                 },
                 {
@@ -2859,7 +3103,14 @@
               "steps": [
                 {
                   "at": "Storms?",
-                  "text": "80% chance, as of Dec 20. Start with the \"Rain?\" plan below."
+                  "text": [
+                    {
+                      "text": "80% chance of showers and storms, as of Dec 23, with a small risk of severe storms.",
+                      "from": "2026-12-23",
+                      "until": "2026-12-24"
+                    },
+                    "If it's wet, start with the \"Rain?\" plan below."
+                  ]
                 },
                 {
                   "at": "10 a.m.",
@@ -2871,7 +3122,7 @@
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "free {link:now-snowing|snow in Celebration}, the next town south. It falls again at 7, 8 and 9 p.m., so a late Santa slot still works. Need a nap? Skip Disney Springs and come straight here."
+                  "text": "if it's dry, free {link:now-snowing|snow in Celebration}, the next town south. It falls again at 7, 8 and 9 p.m., so a late Santa slot still works. Need a nap? Skip Disney Springs and come straight here."
                 }
               ]
             },
@@ -2918,7 +3169,7 @@
               "steps": [
                 {
                   "at": "Thursday",
-                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m."
+                  "text": "{link:disney-springs|Disney Springs trees} and Santa, then {link:now-snowing|snow in Celebration} from 6 p.m. The trees and snow are outdoors; if it's wet, {link:morse-christmas-eve|the Morse Museum} is free and indoors."
                 },
                 {
                   "at": "Friday",
@@ -3118,7 +3369,7 @@
             },
             {
               "label": "Want a theme park?",
-              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven (check the drive), {cost:legoland-bricktacular} online, or {link:seaworld-christmas|SeaWorld} (check its dates), {cost:seaworld-christmas} on its lowest-price days; parking and any tax are extra. {link:epcot-festival|EPCOT} runs up to ≈ $816 for 4 before tax, per independent news sites."
+              "text": "{link:legoland-bricktacular|LEGOLAND} in Winter Haven (check the drive), {cost:legoland-bricktacular} online, or {link:seaworld-christmas|SeaWorld} (check its dates), {cost:seaworld-christmas} on its lowest-price days; parking and any tax are extra. {link:epcot-festival|EPCOT} runs ≈ $806 for 4 before tax, per independent news sites."
             },
             {
               "label": "Getting there",
@@ -3367,7 +3618,7 @@
           "ids": [
             "epcot-festival"
           ],
-          "why": "A 4:45 p.m. Christmas show and Santa through Dec 24. EPCOT day tickets: up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites.",
+          "why": "A 4:45 p.m. Christmas show and Santa through Dec 24. EPCOT day tickets: ≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites.",
           "from": "2026-12-03",
           "until": "2026-12-22"
         },
@@ -3386,7 +3637,7 @@
               "from": "2026-12-25",
               "until": "2026-12-30"
             },
-            "EPCOT day tickets: up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites."
+            "EPCOT day tickets: ≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites."
           ],
           "from": "2026-12-23",
           "until": "2026-12-30"
@@ -3551,13 +3802,56 @@
             "short": "Winter Garden light show",
             "dec24": "closed",
             "dec25": "closed"
+          },
+          {
+            "id": "seaworld-christmas",
+            "short": "SeaWorld Orlando",
+            "dec24": "likely 9 a.m. to 10 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
+            "dec25": "open",
+            "dec25_note": "likely 9 a.m. to 10 p.m., per Thrill Data, an independent site; confirm. Lowest-day price",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "universal-holidays",
+            "short": "Universal Orlando",
+            "dec24": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m.; confirm",
+            "dec25": "open",
+            "dec25_note": "likely 9 a.m. to 9 p.m., Epic Universe 10 a.m. to 10 p.m.; confirm, and check that Epic is on sale",
+            "day_price": "From ≈ $680 for 4, one park (Epic costs more), before tax; hours and price per independent sites",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "dazzling-nights",
+            "short": "Dazzling Nights (Leu Gardens)",
+            "dec24": "on, per Visit Orlando; entry usually from 5:30 p.m. The price is for 8:15 p.m. or later on the cheapest nights; earlier costs more",
+            "dec25": "open",
+            "dec25_note": "evening only, says Leu Gardens; entry usually from 5:30 p.m. The price is for 8:15 p.m. or later on the cheapest nights; earlier costs more",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "ice-gaylord",
+            "short": "ice! at Gaylord Palms",
+            "dec24": "in its run that day; we found no entry times, so check the ticket calendar",
+            "dec25": "open",
+            "dec25_note": "entry 10 a.m. to 8:45 p.m., per a hotel guide (Oct 26); confirm",
+            "read": "2026-12-21"
+          },
+          {
+            "id": "charlie-brown",
+            "short": "A Charlie Brown Christmas",
+            "dec24": "closed",
+            "dec24_note": "no show listed",
+            "dec25": "closed",
+            "dec25_note": "no show listed",
+            "read": "2026-12-21"
           }
         ],
         "unread_label": "We couldn't confirm holiday hours, so check each calendar",
         "cost_groups": true,
+        "paid_fold": 7,
         "show_check": true,
         "hours_source": "From the organizers' pages unless noted",
-        "day_lead": "Closed: Crayola, Kennedy Space Center, Leu Gardens and the Science Center."
+        "day_lead": "Closed: Crayola, Kennedy Space Center, Leu Gardens (by day) and the Science Center."
       },
       "also": {
         "observed_on": "2026-11-04",
@@ -4570,7 +4864,7 @@
           "watch": [
             "Everyone must leave by 11 p.m. It runs in rain unless the weather is extreme.",
             {
-              "text": "The pages don't say if it runs Dec 24 or 25, so check the ticket calendar.",
+              "text": "Christmas Day: the gardens close by day, but Dazzling Nights is open to ticketholders in the evening, says Leu Gardens. Visit Orlando lists Dec 24 too. Pick your entry time on the ticket calendar.",
               "until": "2026-12-25"
             }
           ],
@@ -4587,6 +4881,16 @@
             {
               "label": "Dazzling Nights: trail length (read Dec 3)",
               "url": "https://www.dazzlingorlando.com/"
+            },
+            {
+              "label": "Leu Gardens calendar, Christmas Day (read Dec 21)",
+              "url": "https://www.leugardens.org/Events/Calendar-of-Events",
+              "until": "2026-12-25"
+            },
+            {
+              "label": "Visit Orlando listing, dates (read Dec 21)",
+              "url": "https://www.visitorlando.com/event/dazzling-nights/19637/",
+              "until": "2026-12-25"
             }
           ],
           "price_observed_on": "2026-12-15",
@@ -4596,7 +4900,13 @@
           "id": "seaworld-christmas",
           "name": "SeaWorld Christmas Celebration",
           "place": "SeaWorld Orlando",
-          "dates": "Select dates, Nov 6, 2026 to Jan 4, 2027",
+          "dates": [
+            "Select dates, Nov 6, 2026 to Jan 4, 2027.",
+            {
+              "text": "Dec 24 and 25: likely 9 a.m. to 10 p.m., per Thrill Data, an independent site. SeaWorld's pages don't say, so confirm.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-06",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 6 to Jan 4",
@@ -4604,15 +4914,25 @@
           "cost_high": 280,
           "cost_from": true,
           "cost_basis": "from $69.99 each online, lowest day price listed; parking, tax and fees extra",
-          "cost_read": "price checked Dec 15",
+          "cost_read": "price checked Dec 22",
+          "price_observed_on": "2026-12-22",
           "kids": [
             "New: Miracles, a nighttime orca show, back for the first time since 2019; times on the park's show schedule",
             "Meet Santa, Rudolph and Bumble",
             "Sesame Street Christmas Parade",
             "Many shows indoors, rain or shine",
             {
+              "text": "Kwanzaa kinara lightings nightly, Dec 26 to Jan 1",
+              "until": "2027-01-01"
+            },
+            {
               "text": "Dec 31: midnight fireworks, included with admission",
               "until": "2026-12-31"
+            },
+            {
+              "text": "Three Kings Celebration from Jan 2: special shows and extended lights",
+              "from": "2027-01-02",
+              "until": "2027-01-04"
             }
           ],
           "extra": "Parking, tax and fees. Dinner with Santa (select nights; park ticket needed): $44 per adult, $19.99 per kid age 3 to 9, under 3 free; about $128 for 2 adults + 2 kids before tax (estimate).",
@@ -4620,20 +4940,16 @@
           "extra_observed_on": "2026-12-13",
           "cost_note": "Included with park admission. Your date can cost more. Ages 2 and under are free.",
           "watch": [
-            "Fireworks at park close, nightly until Jan 1. The FAQ gives the ice show as Nov 7 to Jan 5.",
-            {
-              "text": "SeaWorld's pages don't say if it opens Dec 24 or 25; check its hours calendar.",
-              "until": "2026-12-25"
-            },
+            "Fireworks at park close, nightly until Jan 1. Ice show: select dates to Jan 4 on the event page (read Dec 26); the FAQ said Jan 5 (read Dec 15).",
             {
               "text": "Dec 31: the midnight fireworks are included with admission; DJs play 8:30 p.m. to 12:30 a.m. (Sesame Street Land to 11 p.m.). Reserved seats for the 11:30 p.m. ice show and the fireworks cost extra per guest age 3 and up (non-refundable).",
               "until": "2026-12-31"
             }
           ],
-          "observed_on": "2026-12-15",
+          "observed_on": "2026-12-26",
           "sources": [
             {
-              "label": "SeaWorld event page (read Dec 15)",
+              "label": "SeaWorld event page (read Dec 26)",
               "url": "https://seaworld.com/orlando/events/christmas-celebration/"
             },
             {
@@ -4641,7 +4957,7 @@
               "url": "https://seaworld.com/orlando/events/christmas-celebration/shows/"
             },
             {
-              "label": "SeaWorld ticket offers (read Dec 15)",
+              "label": "SeaWorld ticket offers (read Dec 22)",
               "url": "https://seaworld.com/orlando/limited-time-offers/"
             },
             {
@@ -4655,6 +4971,10 @@
             {
               "label": "SeaWorld FAQ (read Dec 15)",
               "url": "https://seaworld.com/orlando/faq/"
+            },
+            {
+              "label": "Thrill Data hours (independent, read Dec 21)",
+              "url": "https://www.thrill-data.com/park-hours/seaworld-orlando"
             }
           ],
           "price_observed_on": "2026-12-15"
@@ -4909,8 +5229,8 @@
           "start_on": "2026-11-27",
           "end_on": "2026-12-30",
           "table_when": "Daily to Dec 30",
-          "outside_price": "up to ≈ $816 for 4 before tax, Dec 24 to 30, per independent news sites",
-          "cost_priced": "Two independent Disney news sites list adult one-day EPCOT tickets at $204 for each day from Dec 24 to 30, before tax (posted Nov 20 and 21). Four at that price is about $816; tickets for ages 3 to 9 cost a little less. We have no current price for earlier dates.",
+          "outside_price": "≈ $806 for 4 before tax, Dec 24 to 30, per independent news sites",
+          "cost_priced": "Two independent Disney news sites list one-day EPCOT tickets at $204 for adults for each day from Dec 24 to 30, before tax (posted Nov 20 and 21); Rope Drop Planner (updated Dec 18, read Dec 19) lists ages 3 to 9 at $5 less, $199. Two adults and two kids at those prices is about $806. We have no current price for earlier dates.",
           "cost_note": "The festival and the Candlelight show come with a park ticket. Some ticket types also need a park reservation, Disney says.",
           "kids": [
             "Candlelight Processional, a Christmas show with a celebrity narrator; the 4:45 p.m. show suits early bedtimes",
@@ -4949,6 +5269,10 @@
             {
               "label": "The WDW Expert (read Dec 16)",
               "url": "https://thewdwexpert.com/news_article/disney-world-raises-christmas-week-2026-ticket-prices-at-all-four-theme-parks/"
+            },
+            {
+              "label": "Kids 3 to 9 pay $5 less: Rope Drop Planner (read Dec 19)",
+              "url": "https://ropedropplanner.com/wdw/ticket-prices"
             }
           ]
         },
@@ -4960,8 +5284,8 @@
           "start_on": "2026-11-14",
           "end_on": "2027-01-03",
           "table_when": "Nov 14 to Jan 3",
-          "cost_label": "3-day ticket from ≈ $1,188 for 4",
-          "cost_note": "The holiday shows come with a park ticket. The parade and the Grinch show are in different parks, so seeing both takes tickets to both. We could not read a one-day price for those two parks.",
+          "cost_label": "3-day ticket ≈ $1,808 to $1,912 for 4, per an independent site",
+          "cost_note": "The holiday shows come with a park ticket.",
           "kids": [
             "Holiday Parade featuring Macy's at Universal Studios Florida; no reservation, come 25 to 30 minutes early",
             "Grinchmas show in Seuss Landing at Islands of Adventure",
@@ -4969,8 +5293,15 @@
             "New this year: holiday decor at Epic Universe (Super Nintendo World, Isle of Berk, Celestial Park)"
           ],
           "extra_label": "Costs extra",
-          "extra": "Grinch character breakfast (reserve; select days) and the Holiday Tour with Santa (about 2.5 hours), both with no price posted.",
-          "watch": "Parade start times are only in the Universal Orlando app. Universal's FAQ does not say if Epic Universe's holiday extras are included. It says nothing about ages or strollers.",
+          "extra": "Grinch character breakfast, ≈ $208 for 4 plus tax ($64.99 adults, $38.99 kids, read Dec 19; reserve, select days). Holiday Tour with Santa (about 2.5 hours): check its price live.",
+          "watch": [
+            {
+              "text": "Likely open Dec 24 and 25, per independent sites (read Dec 21): 9 a.m. to 9 p.m. at Universal Studios Florida and Islands of Adventure, 10 a.m. to 10 p.m. at Epic Universe. Confirm with Universal. A tracker showed no one-day Epic Universe price for Dec 25, so check that it's on sale.",
+              "until": "2026-12-25"
+            },
+            "The parade and the Grinch show are in different parks, so seeing both takes tickets to both.",
+            "Parade start times are only in the Universal Orlando app. Universal's FAQ does not say if Epic Universe's holiday extras are included. It says nothing about ages or strollers."
+          ],
           "observed_on": "2026-12-15",
           "sources": [
             {
@@ -4984,11 +5315,47 @@
             {
               "label": "Park tickets (read Dec 14)",
               "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
+            },
+            {
+              "label": "Thrill Data, Universal prices by date (independent, read Dec 20)",
+              "url": "https://www.thrill-data.com/epic-universe-tickets/"
+            },
+            {
+              "label": "Favorite Grampy Travels, one-day prices (independent, read Dec 20)",
+              "url": "https://favoritegrampytravels.com/universal-orlando-ticket-prices/"
+            },
+            {
+              "label": "Universal holiday tickets, breakfast price (read Dec 19)",
+              "url": "https://www.universalorlando.com/web/en/us/holidays/tickets"
+            },
+            {
+              "label": "Thrill Data hours (independent, read Dec 21)",
+              "url": "https://www.thrill-data.com/park-hours/universal-studios"
+            },
+            {
+              "label": "Rope Drop News hours (independent, read Dec 21)",
+              "url": "https://ropedropnews.com/news/universal-orlando-december-2026-hours"
+            },
+            {
+              "label": "Thrill Data, Epic Universe hours (independent, read Dec 21)",
+              "url": "https://www.thrill-data.com/park-hours/epic-universe"
             }
           ],
-          "cost_priced": "Universal's 3-day ticket starts at $297 each before tax, so from about $1,188 for 4, or about $396 a day (estimate). It covers one day each at Epic Universe, Universal Studios Florida and Islands of Adventure; prices vary by day.",
-          "price_observed_on": "2026-12-14",
-          "rank": 4
+          "cost_priced": [
+            {
+              "text": "One day for 4, Dec 21 to 31: ≈ $680 to $720 at Universal Studios Florida or Islands of Adventure, up to ≈ $920 at Epic Universe.",
+              "until": "2026-12-31"
+            },
+            "Three days, one at each park: ≈ $1,808 to $1,912, by start date to Jan 3. These are adult prices for all four, before tax, per independent sites. Universal's page says from $297 each, its lowest-date price."
+          ],
+          "price_observed_on": "2026-12-20",
+          "rank": 4,
+          "extra_stale": "Grinch character breakfast (reserve; select days) and the Holiday Tour with Santa (about 2.5 hours); check prices live.",
+          "extra_observed_on": "2026-12-19",
+          "cost_label_until": {
+            "text": "One day from ≈ $680 for 4; 3 days ≈ $1,808 to $1,912, per independent sites",
+            "until": "2026-12-31"
+          }
         },
         {
           "id": "ice-gaylord",
@@ -5006,7 +5373,13 @@
           "extra": "Day-guest parking $38 self, $55 valet, plus tax, per entry.",
           "extra_stale": "Day-guest parking; check live.",
           "cost_note": "The resort shows its price only after you pick a date and time. Tickets can't be refunded, so pick carefully and buy ahead.",
-          "watch": "Entry is not guaranteed if you are more than 5 minutes late. Under 18 needs a paying adult. Ice tubing has a 42-inch height minimum. We found no stroller rules.",
+          "watch": [
+            "Entry is not guaranteed if you are more than 5 minutes late. Under 18 needs a paying adult. Ice tubing has a 42-inch height minimum. We found no stroller rules.",
+            {
+              "text": "Dec 24 and 25 are inside the run on the ticket site. A hotel guide that looked on Oct 26 saw Christmas Day entry from 10 a.m. to 8:45 p.m.; we found no Dec 24 times. Check the ticket calendar.",
+              "until": "2026-12-25"
+            }
+          ],
           "observed_on": "2026-11-04",
           "sources": [
             {
@@ -5014,7 +5387,7 @@
               "url": "https://www.christmasatgaylordpalms.com/ice"
             },
             {
-              "label": "Tickets (read Nov 4)",
+              "label": "Tickets (dates read Dec 21)",
               "url": "https://tickets.gaylordpalms.com/eventperformances.asp?evt=162"
             },
             {
@@ -5024,6 +5397,11 @@
             {
               "label": "Haunted Attraction Network, prices seen Nov 11 (read Dec 15)",
               "url": "https://hauntedattractionnetwork.com/gaylord-palms-ice-polar-express/"
+            },
+            {
+              "label": "Hotel Tip Orlando, sample entry times (third party, read Dec 21)",
+              "url": "https://hoteltiporlando.com/gaylord-palms-christmas/",
+              "until": "2026-12-25"
             }
           ],
           "extra_observed_on": "2026-12-15",
@@ -5077,7 +5455,7 @@
               "url": "https://www.centralfloridazoo.org/asian-lantern-festival-2026-now-open-at-central-florida-zoo/"
             },
             {
-              "label": "Zoo flood closure FAQ (read Dec 15)",
+              "label": "Zoo flood closure FAQ (updated Dec 21, read Dec 22)",
               "url": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
             },
             {
@@ -5096,7 +5474,7 @@
           "extra_label": "Getting there",
           "paused": {
             "from": "2026-12-15",
-            "reason": "Zoo closed by flooding since Nov 23, no reopening date (zoo home page modified Dec 14, flood FAQ and Dec 9 release, read Dec 15). Re-read the zoo's notice, dates and ticket page before removing. If it reopens before Christmas, restore: closed Dec 24 and 25 (dates and christmas_days), Santa photo nights Dec 20-23, Dec 31 family countdowns (git history, b027b228)."
+            "reason": "Zoo home page (modified Dec 28, read Dec 29): guests back Thu Dec 31, festival 'back on Saturday, January 2'; restore the card from Jan 2 after re-reading the ticket store ($ read Dec 15) and the night list. Earlier: zoo closed by flooding since Nov 23; flood FAQ (updated Dec 21, read Dec 22): reopening hoped for around the beginning of the new year, not certain; festival nights canceled through Dec 27, 4-5 days notice of further cancellations; home page (modified Dec 17) still lists select nights to Feb 14 and a Dec 31 event. Re-read the zoo's notice, dates and ticket page before removing. If it reopens before Christmas, restore: closed Dec 24 and 25 (dates and christmas_days), Santa photo nights Dec 20-23, Dec 31 family countdowns (git history, b027b228)."
           }
         },
         {
@@ -5138,6 +5516,10 @@
               "text": "Audio-described show Dec 19, 2 p.m.",
               "from": "2026-12-06",
               "until": "2026-12-19"
+            },
+            {
+              "text": "Mommy Poppins lists shows on Dec 21, 22, 26 and 27, and none on Dec 24 or 25 (read Dec 21). Check times with the theater.",
+              "until": "2026-12-25"
             }
           ],
           "observed_on": "2026-11-04",
@@ -5145,6 +5527,11 @@
             {
               "label": "Orlando Family Stage",
               "url": "https://orlandofamilystage.com/show/a-charlie-brown-christmas/"
+            },
+            {
+              "label": "Mommy Poppins listing, last show dates (read Dec 21)",
+              "url": "https://mommypoppins.com/orlando-kids/event/events/a-charlie-brown-christmas-live-on-stage-0",
+              "until": "2026-12-25"
             }
           ]
         },
@@ -5895,10 +6282,10 @@
         },
         {
           "from": "2026-12-15",
-          "until": "2026-12-28",
-          "name": "Asian Lantern Festival: closed for now",
-          "text": "flooding has shut the Central Florida Zoo in Sanford, with no reopening date (zoo notices read Dec 15). Nights run to Feb 14 once it reopens, so check the zoo before you buy or drive.",
-          "href": "https://www.centralfloridazoo.org/zoo-closure-flooding-faq/"
+          "until": "2027-01-03",
+          "name": "Asian Lantern Festival: back Sat Jan 2",
+          "text": "the Central Florida Zoo in Sanford, shut by flooding since Nov 23, reopens Thu Dec 31; lantern nights resume Sat Jan 2 (zoo home page, Dec 28).",
+          "href": "https://www.centralfloridazoo.org/"
         },
         {
           "from": "2026-12-13",
@@ -5953,14 +6340,14 @@
           "from": "2026-12-05",
           "until": "2026-12-30",
           "name": "New Year's Eve",
-          "text": "News sites say Magic Kingdom's one-day tickets for Dec 31 are sold out, but the same 6:30 p.m. fireworks run Wed Dec 30. LEGOLAND's are at 7 p.m. Dec 31. Nine ideas from free are in our list.",
+          "text": "News sites said Dec 3 that Magic Kingdom's one-day tickets for Dec 31 had sold out, but the same 6:30 p.m. fireworks run Wed Dec 30. LEGOLAND's are at 7 p.m. Dec 31. Nine ideas from free are in our list.",
           "href": "#new-years-eve"
         },
         {
           "from": "2026-12-31",
           "until": "2026-12-31",
           "name": "New Year's Eve",
-          "text": "News sites say Magic Kingdom's one-day tickets for today are sold out, and EPCOT runs its regular fireworks show early, at 6:30 p.m. LEGOLAND's fireworks are at 7 p.m. Nine ideas from free are in our list.",
+          "text": "News sites said Dec 3 that Magic Kingdom's one-day tickets for today had sold out, and EPCOT runs its regular fireworks show early, at 6:30 p.m. LEGOLAND's fireworks are at 7 p.m. Nine ideas from free are in our list.",
           "href": "#new-years-eve"
         },
         {
@@ -6056,7 +6443,7 @@
             "url": "https://sunsetwalk.com/events/happy-noon-year-kids-party/",
             "when": "11:30 a.m. to 1 p.m.; confetti at noon",
             "cost": "Free",
-            "note": "free parking too"
+            "note": "free parking too; RSVP on Eventbrite first (the venue honors only Eventbrite RSVPs)"
           },
           {
             "name": "Jazzberry Jammin' New Year's Eve",
@@ -6075,14 +6462,6 @@
             "note": "admission online, $114 at the door; holiday activities included"
           },
           {
-            "name": "EPCOT fireworks",
-            "place": "Walt Disney World",
-            "url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/",
-            "when": "Regular show 6:30 p.m.; New Year's fireworks 11:54 p.m.",
-            "cost": "≈ $846",
-            "note": "before tax; tickets were still on sale Dec 7. Times, price per news sites"
-          },
-          {
             "name": "Family New Year's Eve",
             "place": "Boxi Park, Lake Nona",
             "url": "https://www.visitorlando.com/event/family-new-years-eve-at-boxi-park/28717/",
@@ -6099,12 +6478,20 @@
             "note": "included with day tickets; some annual passes don't count"
           },
           {
+            "name": "EPCOT fireworks",
+            "place": "Walt Disney World",
+            "url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/",
+            "when": "New Year's fireworks 11:54 p.m.; regular show 6:30 p.m.",
+            "cost": "≈ $846",
+            "note": "before tax; check that Dec 31 tickets are still on sale. Times, price per news sites"
+          },
+          {
             "name": "Old Town fireworks",
             "place": "Old Town, Kissimmee",
-            "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida",
-            "when": "Fireworks at midnight; music from 6 p.m.",
+            "url": "https://www.myoldtownusa.com/events/new-years-eve-old-town",
+            "when": "3 p.m. to midnight; fireworks at midnight",
             "cost": "Free",
-            "note": "rides extra; late for small kids"
+            "note": "Fun Spot's free drone show with Old Town just before midnight; Old Town rides extra; late for small kids"
           },
           {
             "id": "seaworld-christmas",
@@ -6135,7 +6522,12 @@
           {
             "until": "2026-12-30",
             "label": "Disney fireworks before bedtime",
-            "text": "Magic Kingdom on Wed Dec 30, 6:30 p.m. Same show as Dec 31, when one-day tickets are sold out. ≈ $846 for 4 before tax, all per news sites. Check that Dec 30 is still on sale."
+            "text": "Magic Kingdom on Wed Dec 30, 6:30 p.m. Same show as Dec 31, whose one-day tickets sold out (news, Dec 3). ≈ $846 for 4 before tax, all per news sites. Check that Dec 30 is still on sale."
+          },
+          {
+            "label": "Also at noon",
+            "text": "Caribe Royale resort's Cheers to Noon, 11 a.m. to 2 p.m.: a DJ, crafts and a noon countdown, per WFTV (Dec 28). The resort posts no price or rule for non-guests, so call first.",
+            "until": "2026-12-31"
           },
           {
             "label": "Also free",
@@ -6143,7 +6535,7 @@
           },
           {
             "label": "Off this year so far",
-            "text": "the Central Florida Zoo countdowns that some guides still list. Flooding has shut the zoo since Nov 23, with no reopening date when we checked Dec 15."
+            "text": "the Central Florida Zoo lantern countdowns that some guides still list. The zoo, shut by flooding since Nov 23, reopens Dec 31 but says the lantern festival is back Jan 2 (zoo home page, Dec 28)."
           },
           {
             "label": "At midnight only",
@@ -6151,7 +6543,7 @@
           }
         ],
         "read": "2026-12-16",
-        "sources_note": "Disney and Universal times and prices Dec 19",
+        "sources_note": "Disney and Universal times and prices Dec 19; Old Town Dec 25; Caribe Royale Dec 28",
         "sources": [
           {
             "label": "Sunset Walk",
@@ -6186,7 +6578,11 @@
             "url": "https://florida-support.legoland.com/hc/en-us/articles/23777751138973-What-is-Kids-New-Year-s-Eve-at-LEGOLAND-Florida-Resort"
           },
           {
-            "label": "Experience Kissimmee (Old Town)",
+            "label": "Old Town event page (hours, read Dec 25)",
+            "url": "https://www.myoldtownusa.com/events/new-years-eve-old-town"
+          },
+          {
+            "label": "Experience Kissimmee (Old Town fireworks, Fun Spot drone show, read Dec 25)",
             "url": "https://www.experiencekissimmee.com/article/best-new-years-eve-fireworks-shows-central-florida"
           },
           {
@@ -6228,6 +6624,14 @@
           {
             "label": "Disney fireworks page (names both parks, no times; read Dec 19)",
             "url": "https://disneyworld.disney.go.com/entertainment/fireworks/"
+          },
+          {
+            "label": "Caribe Royale holiday events (Cheers to Noon, read Dec 28)",
+            "url": "https://www.cariberoyale.com/holiday-events-orlando"
+          },
+          {
+            "label": "WFTV, Dec 28 (Caribe Royale party details)",
+            "url": "https://www.wftv.com/news/local/four-orlando-destinations-offer-family-late-night-new-years-eve-events/UTLAWE2LWRA55ANPH27BHGGVBU/"
           }
         ]
       },
@@ -6508,12 +6912,12 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Storms on Christmas Eve",
-        "box": "80% chance on Thu, 60% on Wed. If it storms Thursday, stay indoors at Crayola (≈ $124 for 4 plus tax) to 4 p.m. and skip Disney Springs",
-        "plan": "Thursday, storms (80% chance), high near 77: use the rain plan. Friday, a 40% chance of showers before 7 a.m., then mostly cloudy, high near 56, so bring coats.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=28.54&lon=-81.38"
+        "read": "2026-12-23",
+        "until": "2026-12-24",
+        "label": "Storms likely on Dec 24",
+        "box": "80% chance, with a small risk of severe storms. Plan on Crayola, indoors (≈ $124 for 4 plus tax). Christmas Day looks dry but cold, high near 52",
+        "plan": "Thursday, storms likely (80%), high near 80, gusts to 30 mph, and a small risk of severe storms as a cold front passes: use the rain plan. Showers that night (80%): skip the Celebration snow. Friday, high near 52, feels like the 30s in the morning: bring coats.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?CityName=Orlando&state=FL&site=MLB&lat=28.5047&lon=-81.3742"
       }
     },
     "san-antonio": {
@@ -6527,7 +6931,7 @@
       "party": "2 adults + 2 kids, ages 4 and 8",
       "answer_note": [
         {
-          "text": "estimate; the zoo drops to ≈ $32 on Christmas Day. Tax, fees or parking can add more.",
+          "text": "estimate; Christmas Day zoo ≈ $32 for Bexar County residents, ≈ $108 to $142 for others; fees extra.",
           "until": "2026-12-25"
         },
         {
@@ -6563,7 +6967,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4 (locals-day price)",
+          "note": "11 a.m. to 9 p.m.; ≈ $32 for 4 if you live in Bexar County, else ≈ $108 to $142",
           "from": "2026-12-15",
           "until": "2026-12-24",
           "days_link": true
@@ -6571,7 +6975,7 @@
         {
           "id": "zoo-lights",
           "label": "Open Christmas Day",
-          "note": "11 a.m. to 9 p.m., ≈ $32 for 4 (locals-day price)",
+          "note": "11 a.m. to 9 p.m.; ≈ $32 for 4 if you live in Bexar County, else ≈ $108 to $142",
           "from": "2026-12-25",
           "until": "2026-12-25",
           "days_link": true
@@ -6818,7 +7222,7 @@
           "two_days": true,
           "ids": [],
           "until": "2026-12-24",
-          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch. Without the zoo's locals-day price, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 20.",
+          "why": "you'll need a car or rides. Both days, {cost:river-boat+zoo-lights@2026-12-25} in tickets, or {meal:Dean+river-boat+zoo-lights@2026-12-25} with a Christmas Day brunch, at the zoo's price for Bexar County residents. For other visitors, tickets come to {cost:river-boat+zoo-lights@2026-12-26}. Parking and other meals are extra. Our estimate for 2 adults and kids 4 and 8; miles are our estimate too. Checked Dec 5 to 20.",
           "lines": [
             {
               "label": "Thu, Dec 24",
@@ -6837,7 +7241,7 @@
                 },
                 {
                   "at": "6 p.m.",
-                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m. The city says its garages are free from 5 p.m. on Thursdays."
+                  "text": "{link:river-boat|a River Walk boat ride} under the lights, 35 minutes, {cost:river-boat} at a reseller's price. {url:https://nbtxnews.com/christmas-eve-in-san-antonio-2026-events-fun-more/|One local guide} lists boats to 10 p.m. City garages, lots and meters are free on Dec 24 and 25, per the city's Dec 22 notice."
                 }
               ]
             },
@@ -6850,7 +7254,7 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. With a 4-year-old, rest first and arrive about 4 p.m."
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: the zoo's $8 price is for Bexar County residents; others pay regular prices. With a 4-year-old, rest first and arrive about 4 p.m."
                 },
                 {
                   "at": "About 5:40 p.m.",
@@ -6937,7 +7341,7 @@
           "fold_label": "More options: a cheaper meal, skating, Thursday extras, staying longer",
           "bullet": [
             {
-              "row": "zoo (locals-day price) and a boat ride, or go free",
+              "row": "zoo and a boat at the Bexar County resident price (others ≈ $185 to $219), or go free",
               "text": "{cost:river-boat+zoo-lights@2026-12-25} in tickets, or free",
               "until": "2026-12-24"
             }
@@ -6960,7 +7364,7 @@
                 },
                 {
                   "at": "About 2 p.m.",
-                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: it's billed as a locals day, though no residency rule is listed. Regular days are {cost:zoo-lights@2026-12-26}. With a 4-year-old, rest first and arrive about 4 p.m."
+                  "text": "{link:zoo-lights|the zoo}, about 4 miles north, {cost:zoo-lights@2026-12-25}. Open 11 a.m. to 9 p.m. Buy online first: the zoo's $8 price is for Bexar County residents; others pay regular prices. Regular days are {cost:zoo-lights@2026-12-26}. With a 4-year-old, rest first and arrive about 4 p.m."
                 },
                 {
                   "at": "About 5:40 p.m.",
@@ -7504,7 +7908,7 @@
             "read": "2026-11-09",
             "dec24": "Santa photos until 5 p.m.; evening hours not posted",
             "dec25": "open",
-            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; billed as a locals day, buy online",
+            "dec25_note": "11 a.m. to 9 p.m., lights from sundown; price for Bexar County residents, buy online",
             "dec25_pick": true
           },
           {
@@ -7569,10 +7973,10 @@
           {
             "id": "seaworld",
             "short": "SeaWorld San Antonio",
-            "dec24": "open; hours not posted",
+            "dec24": "open, says SeaWorld; likely 1 to 9 p.m., per two independent sites; confirm",
             "dec25": "open",
-            "dec25_note": "open; hours not posted",
-            "read": "2026-12-15"
+            "dec25_note": "open, says SeaWorld; likely 1 to 9 p.m., per two independent sites; confirm",
+            "read": "2026-12-21"
           },
           {
             "id": "illuminate",
@@ -7650,15 +8054,21 @@
             "text": "Ripley's Believe It or Not! on Alamo Plaza, 10 a.m. to 11 p.m. (doors close 10:30). Its site shows no prices until you pick tickets, so check there."
           },
           {
+            "label": "Free downtown parking",
+            "url": "https://www.sa.gov/Directory/News-Releases/City-Announces-Winter-Holiday-Schedule-of-City-Services-2026",
+            "link": "city's garages, lots and street meters",
+            "text": "the city's garages, lots and street meters are free on Thu, Dec 24, and Christmas Day, per its Dec 22 notice."
+          },
+          {
             "label": "Closed on Christmas Day",
-            "text": "the DoSeum children's museum (closed Dec 24 and 25), the Alamo church and the Missions."
+            "text": "the DoSeum children's museum (closed Dec 24 and 25), the Alamo church, the Missions, and the Market Square and La Villita shops."
           },
           {
             "label": "Not posted yet",
             "text": "SEA LIFE and LEGO Discovery Center at Rivercenter show no Christmas Day hours, so check their calendars."
           }
         ],
-        "sources_note": "from the places' own pages. A local guide, Incredible Texas (Dec 18), lists the same Tower hours",
+        "sources_note": "from the places' own pages; city parking notice Dec 23. A local guide, Incredible Texas (Dec 18), lists the same Tower hours",
         "sources": [
           {
             "label": "Tower of the Americas: hours and prices",
@@ -7679,6 +8089,10 @@
           {
             "label": "The DoSeum: hours and closures",
             "url": "https://www.thedoseum.org/hours-directions"
+          },
+          {
+            "label": "City of San Antonio: holiday services and free parking (Dec 22)",
+            "url": "https://www.sa.gov/Directory/News-Releases/City-Announces-Winter-Holiday-Schedule-of-City-Services-2026"
           },
           {
             "label": "Incredible Texas: open on Christmas Day in San Antonio (Dec 18)",
@@ -8620,7 +9034,7 @@
               "text": "Closed Dec 24 and 25.",
               "until": "2026-12-25"
             },
-            "Closed Tue Dec 29 and Thu Dec 31."
+            "Closed Tue Dec 29. On Thu Dec 31 it opens only for its noon Kids Countdown party (see New Year's Eve)."
           ],
           "table_when": [
             {
@@ -8681,11 +9095,11 @@
           "cost_read": "price checked Dec 15",
           "table_cost_note": [
             {
-              "text": "lights included; ≈ $32 on Christmas Day",
+              "text": "lights included; $8 on Christmas Day for Bexar County residents",
               "until": "2026-12-24"
             },
             {
-              "text": "Christmas Day only",
+              "text": "Bexar County residents only",
               "from": "2026-12-25",
               "until": "2026-12-25"
             },
@@ -8698,7 +9112,7 @@
           "kids": [
             "Zoo Lights is included with zoo admission; kids 2 and under get in free",
             {
-              "text": "Christmas Day, 11 a.m. to 9 p.m.: $8 a person. It's billed as a Community Locals Day, but the listing names no residency rule; buy online",
+              "text": "Christmas Day, 11 a.m. to 9 p.m.: $8 a person for Bexar County residents, per the zoo's offers page; buy online. Others pay regular prices",
               "stale": "Christmas Day, 11 a.m. to 9 p.m.: a Community Locals Day with a special price",
               "until": "2026-12-25"
             },
@@ -8733,6 +9147,11 @@
               "until": "2026-12-25"
             },
             {
+              "label": "Special offers: $8 days for Bexar County residents (read Dec 24)",
+              "url": "https://sazoo.org/special-offers/",
+              "until": "2026-12-25"
+            },
+            {
               "label": "Zoo FAQ, prices and strollers (read Dec 15)",
               "url": "https://sazoo.org/zoo-faqs/"
             },
@@ -8747,8 +9166,8 @@
               "from": "2026-12-25",
               "cost_low": 32,
               "cost_high": 32,
-              "cost_basis": "$8 each on Christmas Day, a Community Locals Day",
-              "cost_priced": "Christmas Day: $8 a person, sold online."
+              "cost_basis": "$8 each, Bexar County residents only; others pay regular prices",
+              "cost_priced": "Christmas Day: $8 a person for Bexar County residents, sold online; regular prices for others."
             },
             {
               "from": "2026-12-26",
@@ -8911,7 +9330,13 @@
           ],
           "extra": "Tickets: check your date on the ticket calendar. Parking: the resort lists $29 a day self-park, $45 valet; if you are not staying there, parking is charged each time you enter.",
           "extra_stale": "Tickets and day parking; check both on the official ticket calendar and FAQ.",
-          "cost_note": "Buy ahead for a date and entry time; no box office on site. Bundles add tubing and other activities; no bundle prices were shown on Nov 9.",
+          "cost_note": [
+            {
+              "text": "Buy by Dec 24: buy 2 tickets, get 2 free with code BUY2GET2, online only. Blackout dates apply; the resort lists neither them nor which visit dates count, so check yours before paying.",
+              "until": "2026-12-24"
+            },
+            "Buy ahead for a date and entry time; no box office on site. Bundles add tubing and other activities; no bundle prices were shown on Nov 9."
+          ],
           "watch": "Dress kids warm under the parkas. Day tickets can’t be refunded, and there’s no re-entry. Resort address: 23808 Resort Pkwy.",
           "observed_on": "2026-12-14",
           "sources": [
@@ -8928,11 +9353,15 @@
               "url": "https://www.jwhillcountrychristmas.com/faq/ice"
             },
             {
-              "label": "Visitor FAQ (parking)",
+              "label": "Visitor FAQ (parking; read Dec 23)",
               "url": "https://www.jwhillcountrychristmas.com/faqs"
             },
             {
-              "label": "Tickets (free entry for 3 and under read Dec 15; entry times, box office, slides, refund and double-stroller rules read Nov 9)",
+              "label": "Offers (BUY2GET2 terms, copy Dec 21)",
+              "url": "https://www.jwhillcountrychristmas.com/offers"
+            },
+            {
+              "label": "Tickets (buy-2-get-2 line and no Dec 24-25 times read Dec 23; free entry for 3 and under read Dec 15; box office, slides, refund and double-stroller rules read Nov 9)",
               "url": "https://tickets.jwhillcountry.com/eventperformances.asp?evt=29"
             },
             {
@@ -9009,7 +9438,13 @@
           "id": "seaworld",
           "name": "Christmas Celebration",
           "place": "SeaWorld San Antonio",
-          "dates": "Select dates, Nov 12, 2026 to Jan 4, 2027; from 1 p.m. on select days",
+          "dates": [
+            "Select dates, Nov 12, 2026 to Jan 4, 2027; from 1 p.m. on select days.",
+            {
+              "text": "Dec 24 and 25: open, says SeaWorld; likely 1 to 9 p.m., per two independent sites, so confirm.",
+              "until": "2026-12-25"
+            }
+          ],
           "start_on": "2026-11-12",
           "end_on": "2027-01-04",
           "table_when": "Select dates, Nov 12 to Jan 4",
@@ -9032,10 +9467,6 @@
           "extra_stale": "Tax, fees, parking; dinner with Santa.",
           "cost_note": "Included with park admission.",
           "watch": [
-            {
-              "text": "SeaWorld says it is open Christmas Eve and Christmas Day; we couldn't read the hours.",
-              "until": "2026-12-25"
-            },
             {
               "text": "Kids 5 and under: SeaWorld's home page (read Dec 6) still offers a free Preschool Card, with free visits through Dec 31, 2026; use the \"Get your Preschool Card\" link there.",
               "until": "2026-12-31"
@@ -9065,6 +9496,10 @@
               "label": "SeaWorld New Year's Eve (read Dec 16)",
               "url": "https://seaworld.com/san-antonio/events/new-years-eve/",
               "until": "2026-12-31"
+            },
+            {
+              "label": "Thrill Data hours (independent, read Dec 19)",
+              "url": "https://www.thrill-data.com/park-hours/seaworld-san-antonio"
             }
           ],
           "extra_observed_on": "2026-12-15"
@@ -9366,10 +9801,34 @@
         }
       ],
       "new_years": {
-        "answer_short": "Free Kids Countdown downtown at 8 p.m.",
+        "answer_short": "Free downtown Kids Countdown at 8 p.m., or a noon balloon drop, ≈ $20 for 2 kids",
         "until": "2026-12-31",
-        "answer": "a free Kids Countdown downtown at 8 p.m., and fireworks at 9:15 p.m., 10 p.m. and midnight",
+        "answer": "a noon balloon drop (≈ $20 for 2 kids), a free Kids Countdown downtown at 8 p.m., and fireworks at 9:15 p.m., 10 p.m. and midnight",
         "items": [
+          {
+            "name": "LEGOLAND Noon Year's Eve",
+            "place": "LEGOLAND Discovery Center, downtown",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/whats-inside/events/noon-year-s-eve-celebration/",
+            "when": "11 a.m. to 3 p.m.; ball drop at noon",
+            "cost": "From ≈ $88",
+            "note": "from $21.99 each online, more on the day; fees and tax not stated"
+          },
+          {
+            "name": "Noon balloon drop",
+            "place": "Chicken N Pickle, 5215 UTSA Blvd, northwest side",
+            "url": "https://chickennpickle.com/san-antonio-events/",
+            "when": "11:30 a.m. to 1 p.m.; balloons at noon",
+            "cost": "≈ $20 for 2 kids",
+            "note": "$10 a child, meal included; no adult price listed, so ask"
+          },
+          {
+            "name": "The DoSeum Kids Countdown",
+            "place": "The DoSeum children's museum, 2800 Broadway",
+            "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-doseum-to-ring-in-new-years-eve-without-the-late-bedtime/",
+            "when": "10 a.m. to 1 p.m.; countdown at noon",
+            "cost": "≈ $100",
+            "note": "$25 each, adults and kids from age 1 (San Antonio Report, Dec 23); time per the San Antonio Current"
+          },
           {
             "id": "holidays-at-hemisfair",
             "name": "Kids Countdown at Hemisfair",
@@ -9414,11 +9873,27 @@
         "tips": [
           {
             "label": "Our pick for under 6",
-            "text": "the Hemisfair countdown. It's free and done by 8 p.m., hours before the loud midnight fireworks."
+            "text": "the Chicken N Pickle balloon drop. It's $10 a child with a meal, and you're done by 1 p.m., in time for a nap. Call first to ask if you need to book and what adults pay."
+          },
+          {
+            "label": "Our free pick",
+            "text": "the Hemisfair countdown, with crafts and a story time. It ends at 8 p.m., hours before the loud midnight fireworks."
+          },
+          {
+            "label": "At LEGOLAND",
+            "text": "book entry between 10 and 11:30 a.m. and be inside by 11:45. The center says it's for kids 3 to 12. Its page gives no year, so check your ticket's date."
+          },
+          {
+            "label": "At The DoSeum",
+            "text": "last year's party sold out, so book soon. The San Antonio Current says strollers and coat checks \"won't be available.\" We couldn't open the museum's ticket page, so check the price first."
           },
           {
             "label": "Getting downtown",
             "text": "the organizer suggests VIA buses, rideshare or a public garage, and says to check street closures first. VIA runs a Saturday schedule on Dec 31 and a Sunday schedule on Jan 1, so check your last bus home."
+          },
+          {
+            "label": "City parking",
+            "text": "event rates at city garages on Dec 31; the usual free Thursday-evening parking is off that day. On Jan 1, city garages, lots and meters are free, per the city's Dec 22 notice."
           },
           {
             "label": "Skating instead",
@@ -9426,11 +9901,27 @@
           },
           {
             "label": "Not confirmed",
-            "text": "The DoSeum lists a Kids Countdown on Dec 31 but shows no 2026 time or tickets. Last year's cost $25 each and sold out."
+            "text": "two more noon parties, both free, per local guides: Leon Valley Public Library (sign up) and Chick-fil-A, 2203 SE Loop 410. Call first."
           }
         ],
         "read": "2026-12-16",
         "sources": [
+          {
+            "label": "LEGOLAND Discovery Center",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/whats-inside/events/noon-year-s-eve-celebration/"
+          },
+          {
+            "label": "LEGOLAND tickets",
+            "url": "https://www.legolanddiscoverycenter.com/san-antonio/tickets-passes/"
+          },
+          {
+            "label": "Chicken N Pickle",
+            "url": "https://chickennpickle.com/san-antonio-events/"
+          },
+          {
+            "label": "Hemisfair holiday guide",
+            "url": "https://hemisfair.org/2026/11/25/the-ultimate-guide-to-holiday-events-at-hemisfair/"
+          },
           {
             "label": "San Antonio Parks Foundation",
             "url": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/"
@@ -9456,14 +9947,39 @@
             "url": "https://www.ksat.com/news/local/2026/12/16/where-to-see-firework-shows-on-new-years-eve-in-san-antonio/"
           },
           {
-            "label": "The DoSeum",
+            "label": "The DoSeum hours (Dec 31: Kids Countdown)",
             "url": "https://www.thedoseum.org/hours-directions"
+          },
+          {
+            "label": "The DoSeum, last year's party page (sold out)",
+            "url": "https://www.thedoseum.org/events/event/kids-count-down-to-2026"
+          },
+          {
+            "label": "San Antonio Current, Dec 21 (DoSeum time, price, stroller rule)",
+            "url": "https://www.sacurrent.com/arts/things-to-do/san-antonios-doseum-to-ring-in-new-years-eve-without-the-late-bedtime/"
+          },
+          {
+            "label": "San Antonio Report, Dec 23 (DoSeum: who pays)",
+            "url": "https://sanantonioreport.org/parties-fireworks-where-to-celebrate-new-years-eve-san-antonio-2027/"
           },
           {
             "label": "VIA Metropolitan Transit holiday service (Dec 17; read Dec 20)",
             "url": "https://www.viainfo.net/updates/holiday-travel-reminders-christmas-and-new-years-service-updates/"
+          },
+          {
+            "label": "San Antonio Things To Do, a local guide",
+            "url": "https://www.sanantoniothingstodo.com/noon-years-eve-san-antonio/"
+          },
+          {
+            "label": "Fun 4 Alamo Kids, a local guide",
+            "url": "https://fun4alamokids.com/Whats-Happening/New-Year-Events/"
+          },
+          {
+            "label": "City of San Antonio: holiday parking (Dec 22)",
+            "url": "https://www.sa.gov/Directory/News-Releases/City-Announces-Winter-Holiday-Schedule-of-City-Services-2026"
           }
-        ]
+        ],
+        "sources_note": "the noon parties, Hemisfair's guide and the local guides Dec 21, VIA Dec 20, city parking and the San Antonio Report Dec 23"
       },
       "christmas_dinner": {
         "row": {
@@ -9614,14 +10130,13 @@
         "lead_all_in": true
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Cold Christmas",
-        "box": "mornings near freezing on Dec 24 and 25, so pack coats. Tuesday, Dec 22, has a chance of strong to severe storms, KSAT TV says",
+        "read": "2026-12-23",
+        "until": "2026-12-24",
+        "label": "Dry but freezing Christmas mornings",
+        "box": "No storm here, sunny through Christmas Day. Thu, Dec 24, and Christmas Day start at 32 and 31 degrees, highs 58 and 63, so pack coats",
         "link": "See the cold-weather plan",
-        "plan": "Both days, mornings near freezing in the city, milder afternoons. Christmas Day's high is in the 50s, so bring coats for the zoo lights after sunset.",
-        "source_name": "KSAT TV",
-        "source_url": "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/"
+        "plan": "Thursday, sunny, high near 58, then a freeze that night (about 31), so wear coats for the 6 p.m. boat ride. Christmas Day, sunny, high near 63, low near 43 that night. No NWS alerts for downtown.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=29.4252&lon=-98.4946"
       }
     },
     "washington-dc": {
@@ -9894,12 +10409,32 @@
               "until": "2026-12-23",
               "steps": [
                 {
+                  "at": "Rain?",
+                  "text": [
+                    {
+                      "text": "80% chance after 1 p.m. and 100% at night (forecast read Dec 21). See ZooLights by Tuesday instead.",
+                      "until": "2026-12-21"
+                    },
+                    {
+                      "text": "80% chance after 1 p.m. and 100% at night (forecast read Dec 21). See ZooLights tonight instead.",
+                      "from": "2026-12-22",
+                      "until": "2026-12-22"
+                    },
+                    {
+                      "text": "80% chance, mainly after 3 p.m., and 100% tonight (forecast read Dec 22).",
+                      "from": "2026-12-23",
+                      "until": "2026-12-23"
+                    },
+                    "The indoor plan is under If it rains."
+                  ]
+                },
+                {
                   "at": "1 p.m.",
                   "text": "{url:https://nationalzoo.si.edu/visit|the National Zoo's animals}, free. Everyone needs an entry pass, babies too. Last entry is 3 p.m., and the zoo closes at 4. Parking is $30 ahead or $40 that day; ask if it covers the evening too."
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "after a snack break, {link:zoolights|ZooLights} there, {cost:zoolights}. Buy ahead. There are no ZooLights on Dec 24 or 25."
+                  "text": "if it's dry, {link:zoolights|ZooLights} there, {cost:zoolights}. Check the forecast before you buy. There are no ZooLights on Dec 24 or 25."
                 }
               ]
             },
@@ -9907,16 +10442,16 @@
               "label": "If it rains",
               "text": [
                 {
-                  "text": "Wednesday's rain chance is 90% (forecast read Dec 20), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights on Monday or Tuesday night instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: it's open Wed Dec 23.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "Wednesday's rain chance is 90% (forecast read Dec 20), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "Wednesday has an 80% chance of rain, mainly after 1 p.m., and 100% at night (forecast read Dec 21), so see ZooLights tonight instead, also $10 each. For Wednesday, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: it's open Wed Dec 23.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m.",
+                  "text": "rain is likely after 3 p.m. (80%) and tonight (100%; forecast read Dec 22). Instead, make things at {link:open-studio|the National Gallery's art tables}, free, 10 a.m. to 5 p.m. Or {link:building-museum-rink|skate indoors}, {cost:building-museum-rink}: it's open today.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -10374,12 +10909,17 @@
           ],
           "why": [
             {
-              "text": "The first two are free and closed Dec 25. The rink is closed Tuesdays, Wednesdays and Dec 25. On Christmas Day, try {link:cjm-dec-25|the Capital Jewish Museum}.",
+              "text": "The first two are free and closed Dec 25. The rink is usually closed Tuesdays and Wednesdays, but opens Dec 22 and 23. It's closed Dec 25. On Christmas Day, try {link:cjm-dec-25|the Capital Jewish Museum}.",
               "until": "2026-12-25"
             },
             {
-              "text": "The first two are free; the art tables are closed Jan 1. The rink is closed Tuesdays and Wednesdays.",
+              "text": "The first two are free; the art tables are closed Jan 1. The rink is usually closed Tuesdays and Wednesdays; call about Dec 29 and 30.",
               "from": "2026-12-26",
+              "until": "2026-12-30"
+            },
+            {
+              "text": "The first two are free; the art tables are closed Jan 1. The rink is closed Tuesdays and Wednesdays.",
+              "from": "2026-12-31",
               "until": "2027-01-01"
             },
             {
@@ -12065,7 +12605,7 @@
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": false,
-          "cost_note": "The fireworks are free to watch from Waterfront Park, per two local guides. The festival's own pages showed us no price.",
+          "cost_note": "The fireworks are free to watch from Waterfront Park, says the City of Alexandria (Dec 27). The festival's own pages showed us no Day Party price.",
           "kids": [
             "Family-friendly Day Party: six stages, one ticket for all of them; kids' performers and hands-on activities (per The Zebra)",
             "Magician Mike Rose at the Little Theatre of Alexandria, shows 3 to 7:30 p.m., ticketed by showtime (per The Zebra)",
@@ -12092,8 +12632,12 @@
               "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793"
             },
             {
-              "label": "Deep Arrival, Dec 5 (read Dec 17)",
-              "url": "https://deeparrival.com/news/first-night-alexandria-8-pm-midnight-fireworks-december-31-2026/"
+              "label": "Ticket page (read Dec 29)",
+              "url": "https://tickets.thezebra.org/events/first-night-alexandria-12-31-2026"
+            },
+            {
+              "label": "City of Alexandria: free fireworks, Dec 27 (read Dec 29)",
+              "url": "https://www.alexandriava.gov/news-citywide/2026-12-28/join-the-city-of-alexandria-for-free-new-years-eve-fireworks"
             },
             {
               "label": "Mommy Poppins listing (read Dec 17)",
@@ -12111,7 +12655,7 @@
           "outside_price": "≈ $46 for 4, per Deep Arrival (Dec 5)",
           "outside_first": true,
           "outside_glance": "for the Day Party",
-          "cost_priced": "Deep Arrival, a travel news site, gives the Day Party as $11.50 each with fees, free under 2 (Dec 5). Mommy Poppins lists $10, also free at 2 and under. Evening shows are separate tickets.",
+          "cost_priced": "Deep Arrival, a travel news site, gave the Day Party as $11.50 each with fees, free under 2 (Dec 5). Mommy Poppins lists $10, also free at 2 and under. The ticket page (read Dec 29) shows only $0 to $16.50 with fees across all First Night tickets. Evening shows are separate tickets.",
           "price_observed_on": "2026-12-17"
         },
         {
@@ -12217,7 +12761,15 @@
           "name": "Great Hall Roller Rink",
           "place": "National Building Museum, 401 F Street NW (indoors)",
           "dates": [
-            "Dec 17, 2026 to Jan 10, 2027; the museum opens Thursdays to Mondays, 10 a.m. to 5 p.m.",
+            "Dec 17, 2026 to Jan 10, 2027; the museum usually opens Thursdays to Mondays, 10 a.m. to 5 p.m.",
+            {
+              "text": "Also open Tue Dec 22 and Wed Dec 23.",
+              "until": "2026-12-23"
+            },
+            {
+              "text": "Call before going Dec 29 or 30: the museum's notice mixes up the weekdays.",
+              "until": "2026-12-30"
+            },
             {
               "text": "Closed Dec 25.",
               "until": "2026-12-25"
@@ -12225,7 +12777,7 @@
           ],
           "start_on": "2026-12-17",
           "end_on": "2027-01-03",
-          "table_when": "Dec 17 to Jan 10, Thu to Mon",
+          "table_when": "Dec 17 to Jan 10, usually Thu to Mon (also Dec 22 and 23)",
           "answer_when": "Dec 17 to Jan 10",
           "cost_low": 74,
           "cost_high": 74,
@@ -12256,6 +12808,10 @@
             {
               "label": "National Building Museum: roller rink",
               "url": "https://nbm.org/great-hall-roller-rink/"
+            },
+            {
+              "label": "the museum's announcement (read Dec 21)",
+              "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/"
             },
             {
               "label": "DowntownDC listing",
@@ -12414,9 +12970,9 @@
             "name": "Noon Year's Eve Bash",
             "place": "National Building Museum, downtown (indoors)",
             "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
-            "when": "10 a.m. to 1 p.m.; toast at noon",
-            "cost": "≈ $20 to $60",
-            "note": "price and toast per About Town; $5 to $15 each"
+            "when": "10 a.m. to 1 p.m.; storytime 11, toast at noon",
+            "cost": "≈ $54 for 4",
+            "note": "2 adults $15, 2 kids $12, skating included, per Secret DC (Dec 28); skate rental $5; ages 4 and under bring their own"
           },
           {
             "name": "Noon Year's Eve at the Museum",
@@ -12445,10 +13001,10 @@
           {
             "name": "Family New Year's party",
             "place": "metrobar, 640 Rhode Island Ave NE",
-            "url": "https://washingtonparent.com/new-years-eve-events-kids-dmv/",
+            "url": "https://metrobardc.com/event/metrobars-early-express-family-new-years-party/",
             "when": "3 to 7 p.m.",
             "cost": "$20",
-            "note": "per family, per Washington Parent; reserved seats extra"
+            "note": "early-bird ticket per family, per metrobar (page copy Dec 29; may rise, check live); reserved seats $50-$100 extra"
           },
           {
             "name": "Alexandria fireworks",
@@ -12470,7 +13026,7 @@
           },
           {
             "label": "Our New Year's Eve pick for ages 4 and 8",
-            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 for 4; the 3-hour gap is the hard part."
+            "text": "the Alexandria Day Party until 5 p.m., dinner, then the 8 p.m. fireworks. About $46 for 4 (per Deep Arrival, Dec 5; check live); the 3-hour gap is the hard part."
           },
           {
             "label": "No sign-up",
@@ -12486,7 +13042,7 @@
           },
           {
             "label": "Getting to the fireworks",
-            "text": "Old Town parking fills up (The NOVA Guide). A free trolley runs from King Street Metro toward City Hall, normally to 11 p.m. (Deep Arrival), so not after midnight."
+            "text": "Old Town parking fills up (The NOVA Guide). The free King Street Trolley runs from King Street Metro to City Hall, 11 a.m. to 11 p.m. on holidays too (Visit Alexandria, read Dec 29), so not after midnight."
           },
           {
             "label": "Metro home",
@@ -12516,6 +13072,10 @@
             "url": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63793"
           },
           {
+            "label": "metrobar, page copy Dec 29",
+            "url": "https://metrobardc.com/event/metrobars-early-express-family-new-years-party/"
+          },
+          {
             "label": "Washington Parent, updated Dec 11",
             "url": "https://washingtonparent.com/new-years-eve-events-kids-dmv/"
           },
@@ -12524,8 +13084,12 @@
             "url": "https://abttown.com/articles/new-years-eve-kids-dc-2026/"
           },
           {
-            "label": "Deep Arrival, Dec 5",
-            "url": "https://deeparrival.com/news/first-night-alexandria-8-pm-midnight-fireworks-december-31-2026/"
+            "label": "Secret DC, Dec 28",
+            "url": "https://secretdc.com/nbm-noon-years-eve/"
+          },
+          {
+            "label": "Visit Alexandria: King Street Trolley (read Dec 29)",
+            "url": "https://visitalexandria.com/plan/king-street-trolley/"
           },
           {
             "label": "The NOVA Guide, Nov 13",
@@ -12816,12 +13380,27 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
+        "read": "2026-12-22",
+        "until": "2026-12-24",
         "label": "Rain Dec 23 and 24",
-        "box": "90% chance each day, so see ZooLights by Tuesday; Christmas Day looks mostly sunny",
-        "plan": "Thursday, rain (90% chance), high near 68: use the rain plan. Friday, a 40% chance of snow before 7 a.m., then mostly sunny, high near 46.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.89&lon=-77.03"
+        "box": [
+          {
+            "text": "likely Wed, mainly after 3 p.m. (80%), through Thu (100%, maybe thunder); Christmas Day looks mostly sunny and cold, high near 42",
+            "until": "2026-12-22"
+          },
+          {
+            "text": "likely Wed, Dec 23, mainly after 3 p.m. (80%), through Thu (100%, maybe thunder); Christmas Day looks mostly sunny and cold, high near 42",
+            "from": "2026-12-23",
+            "until": "2026-12-23"
+          },
+          {
+            "text": "all day today (100%, maybe thunder), maybe mixed with snow tonight; Christmas Day looks mostly sunny and cold, high near 42",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          }
+        ],
+        "plan": "Thursday, rain (100% chance), maybe a thunderstorm, high near 69: use the rain plan. If the rain stops after lunch, try the garden trains. Rain again that night, maybe mixed with snow. Christmas Day (Friday), mostly sunny and cold, high near 42.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.890370000000075&lon=-77.03195999999997"
       }
     },
     "new-york-city": {
@@ -12890,6 +13469,13 @@
         }
       ],
       "news": [
+        {
+          "from": "2026-12-29",
+          "until": "2027-01-03",
+          "name": "Free garden lights in Yonkers",
+          "text": "Untermyer Gardens lights its Walled Garden with over 150,000 lights, 4:30 to 8 p.m. nightly to Jan 3. Free, no reservation, free hot chocolate (gardens, Dec 29).",
+          "href": "#untermyer-illumination"
+        },
         {
           "href": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/",
           "name": "Family concert on Christmas Day",
@@ -12978,8 +13564,15 @@
           "href": "#lidl-holiday-markets-ny-nj"
         },
         {
+          "from": "2026-12-22",
+          "until": "2026-12-27",
+          "name": "Harry Potter forest trail",
+          "text": "in Westchester, outside the city (car needed). Still marked 20% off on Dec 21, though the page says the offer ended Dec 20: ≈ $128 for 4 with the Family Bundle; the calendar shows $32 a ticket on most nights to Dec 31 ($38 Sat Dec 26), no price shown for Dec 24-25. Parking $15 (ticket page, Dec 21).",
+          "href": "#hp-forbidden-forest"
+        },
+        {
           "from": "2026-12-15",
-          "until": "2026-12-22",
+          "until": "2026-12-21",
           "name": "Harry Potter forest trail",
           "text": "tickets for the Westchester trail are on sale, marked about 20% off: from ≈ $128 for 4, but most nights cost more. Parking $15 (ticket page, Dec 15).",
           "href": "#hp-forbidden-forest"
@@ -13343,16 +13936,16 @@
               "label": "Wet or very cold?",
               "text": [
                 {
-                  "text": "Monday's plan is indoors. On Tuesday, swap Dyker Heights for the Columbus Circle light show. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m.",
+                  "text": "Monday's plan is indoors. On Tuesday, swap Dyker Heights for the Columbus Circle light show. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m. Wednesday's rain chance is 30% after 1 p.m. and 100% that night (forecast read Dec 21).",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "today, swap Dyker Heights for {link:columbus-circle-stars|the indoor light show at Columbus Circle}. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m.",
+                  "text": "today, swap Dyker Heights for {link:columbus-circle-stars|the indoor light show at Columbus Circle}. On Wednesday, skip the wall and go to Hudson Yards for Santa, indoors, at 5 p.m. Wednesday's rain chance is 30% after 1 p.m. and 100% that night (forecast read Dec 21).",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
+                  "text": "the rain chance is 20% after 4 p.m., then rain is likely from about 1 a.m. Thursday (forecast read Dec 23). If it's wet, skip the wall and go to Hudson Yards for Santa at 5 p.m. He's inside, on Level 3 of the shops.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -13390,7 +13983,7 @@
           "label": "Dec 24 and 25",
           "in_days": true,
           "ids": [],
-          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday has no paid tickets. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
+          "why": "both days, {cost:herald-christmas-carousel} in tickets, or {meal:Sinigual+herald-christmas-carousel} with lunch on Christmas Day. Thursday looks wet, so swap in {link:mcny-gingerbread|the gingerbread show}, {cost:mcny-gingerbread}. Our estimate for 2 adults and kids 4 and 8. Other food and subway fares are extra, and the times to leave are our suggestion.",
           "until": "2026-12-24",
           "lines": [
             {
@@ -13505,7 +14098,7 @@
           ],
           "bullet": [
             {
-              "row": "a carousel",
+              "row": "a carousel, if dry",
               "text": "{cost:herald-christmas-carousel} in tickets",
               "until": "2026-12-24"
             }
@@ -13629,7 +14222,13 @@
               "steps": [
                 {
                   "at": "10 a.m. or noon",
-                  "text": "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St. Weather permitting, so check first."
+                  "text": [
+                    "the last {link:holiday-nostalgia-train|1930s subway rides}, for the fare. Catch the uptown F at 2 Av–Houston St. Weather permitting, so check first.",
+                    {
+                      "text": "The forecast is dry by day, high near 49, with rain from about 10 p.m. ({url:https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071&lg=english&FcstType=text|National Weather Service}, read Dec 26).",
+                      "until": "2026-12-27"
+                    }
+                  ]
                 },
                 {
                   "at": "Then",
@@ -13647,7 +14246,13 @@
                 },
                 {
                   "at": "5 p.m.",
-                  "text": "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes."
+                  "text": [
+                    "{link:columbus-circle-stars|the indoor light show at Columbus Circle}, about a mile south. No ticket is listed, and it repeats every 30 minutes.",
+                    {
+                      "text": "Monday's forecast is rain all day (100%), 1 to 2 inches, gusts to 49 mph, with a flood watch ({url:https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071&lg=english&FcstType=text|National Weather Service}, read Dec 26). Take the subway, not the mile walk.",
+                      "until": "2026-12-28"
+                    }
+                  ]
                 }
               ]
             },
@@ -15036,42 +15641,19 @@
           "table_name": "Harry Potter Forbidden Forest",
           "place": "Franklin D. Roosevelt State Park, Yorktown Heights, Westchester (north of the city, off Taconic State Parkway exit 16)",
           "table_place": "Yorktown Heights, NY, outside the city",
-          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m. Its calendar showed no price for Dec 24 or 25 on Dec 15, so check before planning on Christmas.",
+          "dates": "Open now to Jan 3, 2027, per the ticket page; timed entries start between 5:15 and 8:30 p.m.",
           "table_when": "Now to Jan 3, evenings",
           "answer_when": "now to Jan 3, evenings",
           "start_on": "2026-12-04",
           "end_on": "2027-01-03",
           "free": false,
-          "cost_low": 128,
-          "cost_high": 128,
-          "cost_basis": "4 Family Bundle tickets at the $31.90 sale price (at most 2 adults); most nights cost more",
-          "table_cost_note": "sale price; most nights cost more; parking $15 online",
+          "cost_low": 160,
+          "cost_high": 160,
+          "cost_basis": "4 Family Bundle tickets at the $39.90 regular price (at most 2 adults); no booking fees",
+          "table_cost_note": "regular price; parking $15 online",
           "cost_priced": [
-            "On Dec 15 the ticket page showed the Family Bundle at $31.90 a person (at least 4 tickets, at most 2 adults), adults $37.90 and children under 16 $29.90, marked about 20% off with no end date; under 3 free. It says no booking fees. A second listing (Dec 13 copy) showed higher prices: adult $45.90, child $36.90, bundle $37.90 a person.",
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 18, 21-23, 27-30), $52 on Sat Dec 19 and 26, and only $28 on Dec 17 and $32 on Dec 20 and 31.",
-              "until": "2026-12-17"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 18, 21-23, 27-30), $52 on Sat Dec 19 and 26, and $32 only on Dec 20 and 31.",
-              "from": "2026-12-18",
-              "until": "2026-12-18"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 19 and 26, and $32 only on Dec 20 and 31.",
-              "from": "2026-12-19",
-              "until": "2026-12-19"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 26, and $32 only on Dec 20 and 31.",
-              "from": "2026-12-20",
-              "until": "2026-12-20"
-            },
-            {
-              "text": "Prices change by date and the page doesn't say which ticket its calendar prices are for: $46 on most nights (Dec 21-23, 27-30), $52 on Sat Dec 26, and $32 only on Dec 31.",
-              "from": "2026-12-21",
-              "until": "2026-12-22"
-            }
+            "Regular prices on the ticket page on Dec 27: Family Bundle $39.90 a person (at least 4 tickets, at most 2 adults), adults $46.90, children under 16 $37.90. No booking fees. Its calendar prices vary by night (Sat Dec 26 cost more on Dec 21) and showed none for January, so some nights may cost more.",
+            "That day it also showed a 30% sale (Family Bundle $27.93, about $112 for 4) that it said ended Sun Dec 27. Check live in case a new sale starts."
           ],
           "cost_note": "Entry is by timed ticket booked online; the organiser's page urges booking before times sell out.",
           "kids": [
@@ -15085,7 +15667,7 @@
           "observed_on": "2026-12-04",
           "sources": [
             {
-              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 15)",
+              "label": "Fever ticket page: Harry Potter: A Forbidden Forest Experience, New York (read Dec 27)",
               "url": "https://feverup.com/m/746151"
             },
             {
@@ -15106,9 +15688,7 @@
             }
           ],
           "extra_stale": "Parking (cheaper booked online ahead), food and drinks.",
-          "cost_from": true,
-          "price_observed_on": "2026-12-15",
-          "price_until": "2026-12-22"
+          "price_observed_on": "2026-12-27"
         },
         {
           "id": "westchester-winter-wonderland",
@@ -15157,6 +15737,40 @@
             {
               "label": "Secret NYC, Dec 5 headline only, article not read (third party)",
               "url": "https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/"
+            }
+          ]
+        },
+        {
+          "id": "untermyer-illumination",
+          "name": "Grand Holiday Illumination at Untermyer Gardens, Yonkers",
+          "table_name": "Untermyer Gardens lights",
+          "place": "Untermyer Gardens, 945 North Broadway, Yonkers, Westchester",
+          "table_place": "Yonkers, NY, outside the city",
+          "dates": "Nightly to Sun Jan 3, 4:30 to 8 p.m., per the gardens (read Dec 29).",
+          "table_when": "Now to Jan 3, 4:30 to 8 p.m.",
+          "answer_when": "now to Jan 3, 4:30 to 8 p.m.",
+          "start_on": "2026-12-11",
+          "end_on": "2027-01-03",
+          "free": true,
+          "free_note": "no reservation needed",
+          "cost_note": "No ticket: admission is free and reservations are not required, per the gardens.",
+          "kids": [
+            "More than 150,000 lights in the Walled Garden, with holiday music, per the gardens",
+            "Free hot chocolate each evening, per the gardens",
+            "Opens at 4:30 p.m., before most bedtimes (our note)"
+          ],
+          "extra_label": "Getting there",
+          "extra": "Metro-North Hudson Line to Greystone, then a 15 to 20 minute walk, per MTA's Away guide (last season's listing). The gardens say parking is limited.",
+          "watch": "Only the Walled Garden is open; paths vary and there is water nearby, so hold small hands. The only restrooms are outside the Cola Center Community Building. No stroller or wheelchair notes are posted. Weather can close it: check the gardens' page the day you go.",
+          "observed_on": "2026-12-29",
+          "sources": [
+            {
+              "label": "Untermyer Gardens Conservancy: Grand Holiday Illumination 2026 (read Dec 29)",
+              "url": "https://untermyergardens.org/grand-holiday-illumination.html"
+            },
+            {
+              "label": "MTA Away: Grand Holiday Illumination, last season's listing (train and walk only)",
+              "url": "https://away.mta.info/events/grand-holiday-illumination-untermyer-gardens-yonkers"
             }
           ]
         },
@@ -16553,9 +17167,9 @@
             "name": "Children's Museum ball drops",
             "place": "Children's Museum of Manhattan, Upper West Side",
             "url": "https://cmom.org/visit/",
-            "when": "Ball drops at noon or 1 p.m. (times from a local guide; the museum posts none); open 10 a.m. to 4 p.m.",
+            "when": "Ball drops at noon and 1 p.m., about 30 minutes each (museum, Dec 25); open 10 a.m. to 4 p.m.",
             "cost": "≈ $68",
-            "note": "admission, $17 each online; $72 at the door; under 12 months free"
+            "note": "admission, $17 each online or $18 at the door; under 12 months free; included with admission, per a local guide (the museum's event page lists no price)"
           },
           {
             "name": "Balloon drop and cider toast",
@@ -16577,7 +17191,7 @@
         "tips": [
           {
             "label": "Our New Year's Eve pick for under 6",
-            "text": "the Staten Island noon party. The museum itself posts the countdown times, and it's a midday outing. Allow extra travel time from Manhattan."
+            "text": "the Staten Island noon party: ≈ $40 for 4, and over by 2:30 p.m. Allow extra travel time from Manhattan."
           },
           {
             "label": "Our New Year's Eve pick for older kids",
@@ -16607,7 +17221,11 @@
             "url": "https://cmom.org/visit/"
           },
           {
-            "label": "Mommy Poppins (ball drop times)",
+            "label": "Children's Museum of Manhattan ball drop page (read Dec 25)",
+            "url": "https://cmom.org/event/cmoms-annual-new-years-eve-ball-drop/"
+          },
+          {
+            "label": "Mommy Poppins, a local guide (included with admission)",
             "url": "https://mommypoppins.com/new-york-city-kids/event/events/cmoms-annual-new-years-eve-ball-drop"
           },
           {
@@ -16933,12 +17551,35 @@
         ]
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Rain on Christmas Eve",
-        "box": "100% chance on Thu, Dec 24; Christmas Day looks drier",
-        "plan": "Thursday, rain (100% chance), high near 68: use the rain plan. Friday, rain likely before 7 a.m., then partly sunny, high near 43.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.978"
+        "read": "2026-12-24",
+        "until": "2026-12-25",
+        "label": "Storm on Christmas Eve, then clearing",
+        "box": [
+          {
+            "text": "rain all day today (100%), gusts to 48 mph; wind advisory to 7 p.m., flood watch to 7 a.m. Friday. Christmas Day: 30% chance of rain mixing with snow after 10 a.m., then clearing",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "30% chance of rain today, mixing with snow after 10 a.m., then clearing; cold, near 40 from 9 a.m., gusts to 32 mph",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "plan": [
+          {
+            "text": "Thursday, rain (100%), maybe thunder, 1 to 2 inches, gusts to about 48 mph: use the rain plan. Flood watch to 7 a.m. Friday, so allow extra travel time. Christmas Day: 30% chance of rain mixing with snow after 10 a.m., then clearing.",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "Christmas Day, a 30% chance of rain mixing with snow after 10 a.m., then clearing. Near 40 from 9 a.m., gusts to 32 mph: dress warm.",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.7146&lon=-74.0071&lg=english&FcstType=text",
+        "link": "See the rain plan"
       }
     },
     "chicago": {
@@ -17087,7 +17728,13 @@
                 },
                 {
                   "at": "4:30 p.m.",
-                  "text": "only if it's dry (rain chance was 100% on Dec 20): {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25."
+                  "text": [
+                    "only if it's dry: {link:zoolights|ZooLights} at Lincoln Park Zoo, on Santa's last night: {cost:zoolights} bought ahead, or ≈ $80 for 4 on the day; any left at the gate are cash only. It's closed Dec 24 and 25.",
+                    {
+                      "text": "Showers and storms are likely by day (90%), then rain turns to snow showers tonight (60%) (forecast read Dec 22).",
+                      "until": "2026-12-23"
+                    }
+                  ]
                 }
               ]
             },
@@ -17095,11 +17742,11 @@
               "label": "Rain on Wednesday",
               "text": [
                 {
-                  "text": "see {link:zoolights|ZooLights} on Monday instead, ≈ $80 for 4 if you buy that day. Rain chance: Monday evening low, Tuesday 30% by day and 90% at night, Wednesday 100% (forecast read Dec 20).",
+                  "text": "see {link:zoolights|ZooLights} on Monday instead, ≈ $80 for 4 if you buy that day. Monday evening looked dry in the Dec 20 forecast; check tonight's before you buy. As of Dec 21, the rain chance is 20% Tuesday by day, then 100% Tuesday night and Wednesday.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "the chance is 100%, and 90% tonight (forecast read Dec 20). Keep Wednesday for the indoor flower show. Staying past Christmas? {link:zoolights|ZooLights} reopens Dec 26.",
+                  "text": "the chance is 100% tonight and Wednesday (forecast read Dec 21). Keep Wednesday for the indoor flower show. Staying past Christmas? {link:zoolights|ZooLights} reopens Dec 26.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 }
@@ -17113,7 +17760,7 @@
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "today's 11 a.m. session at {link:mccormick-rink|Millennium Park's rink} is free with them. You still reserve online.",
+                  "text": "if it's dry, today's 11 a.m. session at {link:mccormick-rink|Millennium Park's rink} is free with them. You still reserve online.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -17925,7 +18572,7 @@
             "read": "2026-12-20",
             "dec24": "open, per the organizer; usual hours 5 to 9 p.m. Stay in your car; buy the ticket online first",
             "dec25": "open",
-            "dec25_note": "open, per the organizer; usual hours 5 to 9 p.m. Stay in your car; buy the ticket online first"
+            "dec25_note": "open, per the organizer; usual Friday hours 5 to 10 p.m. Stay in your car; buy the ticket online first"
           }
         ],
         "day_lead": "The Field, Griffin, Art Institute, Adler and Children's Museum are closed; we couldn't confirm Shedd's hours. The zoo and Skydeck say they open 365 days a year.",
@@ -18734,7 +19381,7 @@
           "id": "light-of-christmas-drive-thru",
           "name": "Light of Christmas Drive Thru at Rate Field",
           "place": "Rate Field, the White Sox ballpark: Parking Lot A, 3326 S Wentworth Ave",
-          "dates": "Nov 22, 2026 to Jan 3, 2027, 5 to 9 p.m.; gates close at 9",
+          "dates": "Nov 22, 2026 to Jan 3, 2027, 5 to 9 p.m. (to 10 Fri to Sun)",
           "start_on": "2026-11-22",
           "end_on": "2027-01-03",
           "free": false,
@@ -18743,7 +19390,7 @@
             "One ticket covers the whole car, per the organizer; buy it online before the gate, none sold at the entrance"
           ],
           "extra_label": "Prices",
-          "extra": "Admission $29.99 to $39.99 a ticket, taxes and fees included; one ticket per car, per the organizer's home page. Extras: Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
+          "extra": "Admission $29.99 to $39.99 per car, by night, taxes and fees included (read Dec 21). Extras (read Dec 14): Holiday Trolley Tour $99.99 a person; Fast Plus 2X Pass $49.99 to $59.99 (basis not stated).",
           "extra_stale": "Admission, trolley tour and Fast Plus prices vary by night; check live.",
           "cost_low": 30,
           "cost_high": 40,
@@ -18751,14 +19398,14 @@
           "extra_observed_on": "2026-12-14",
           "table_place": "Rate Field, the White Sox ballpark",
           "table_cost_note": "per car, fees included; car needed",
-          "price_observed_on": "2026-12-14",
+          "price_observed_on": "2026-12-21",
           "cost_priced": "Tickets cost less early in the week.",
           "cost_note": "Online only; buy before you reach the gate. The organizer lists no discounts.",
-          "watch": "The organizer says it is open on Dec 24, 25 and 31 and on Jan 1. Park before you buy: tickets can't be bought at the entrance.",
-          "observed_on": "2026-12-20",
+          "watch": "The organizer says it is open on Dec 24, 25 and 31 and on Jan 1. Tickets can't be bought at the entrance, so buy before you drive there.",
+          "observed_on": "2026-12-21",
           "sources": [
             {
-              "label": "Light of Christmas: Chicago (read Dec 14)",
+              "label": "Light of Christmas: Chicago (read Dec 21)",
               "url": "https://lightofchristmas.com/locations/chicago/"
             },
             {
@@ -19778,7 +20425,7 @@
         {
           "until": "2026-12-21",
           "name": "Drive-thru lights",
-          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. through Jan 3: ≈ $30 to $40 for the whole car, fees included, online only (prices checked Dec 14); open Christmas Eve and Day (checked Dec 20).",
+          "text": "Light of Christmas at Rate Field, 5 to 9 p.m. (to 10 Fri to Sun) through Jan 3: ≈ $30 to $40 for the whole car, fees included, online only (checked Dec 21); open Christmas Eve and Day.",
           "href": "#light-of-christmas-drive-thru"
         },
         {
@@ -19868,7 +20515,22 @@
         {
           "id": "zoolights",
           "label": "Our pick for under 6",
-          "note": "{cost:zoolights} bought ahead; closed Dec 24 and 25",
+          "note": [
+            {
+              "text": "{cost:zoolights} bought ahead; closed Dec 24 and 25",
+              "until": "2026-12-21"
+            },
+            {
+              "text": "only if it's dry, {cost:zoolights} bought ahead; closed Dec 24 and 25",
+              "from": "2026-12-22",
+              "until": "2026-12-22"
+            },
+            {
+              "text": "only if it's dry tonight, ≈ $80 for 4 on the day; closed Dec 24 and 25",
+              "from": "2026-12-23",
+              "until": "2026-12-23"
+            }
+          ],
           "from": "2026-12-17",
           "until": "2026-12-23"
         },
@@ -19959,20 +20621,20 @@
             "note": "$30 each, adults too; members $15; $10 with Museums for All"
           },
           {
-            "name": "New Year's Eve at Noon party",
-            "place": "Lincoln Park Cultural Center, 2045 N. Lincoln Park West",
-            "url": "https://www.chicagoparkdistrict.com/events/new-years-eve-noon-party-lincoln-0",
-            "when": "10:30 a.m. to noon",
-            "cost": "≈ $20",
-            "note": "$5 each; adults and kids must all register; hot chocolate extra"
-          },
-          {
             "id": "ccm-winter-weeks",
             "name": "Winter Celebration Dance Party",
             "place": "Chicago Children's Museum, Navy Pier",
             "when": "Dance party 11:15 a.m.; open 10 a.m. to 2 p.m.",
             "card_cost": true,
             "note": "museum admission; lower price with Illinois ID"
+          },
+          {
+            "name": "New Year's Eve at Noon party",
+            "place": "Lincoln Park Cultural Center, 2045 N. Lincoln Park West",
+            "url": "https://www.chicagoparkdistrict.com/events/new-years-eve-noon-party-lincoln-0",
+            "when": "10:30 a.m. to noon",
+            "cost": "≈ $20",
+            "note": "$5 each; adults and kids must all register; hot chocolate extra"
           },
           {
             "id": "zoolights",
@@ -20365,23 +21027,29 @@
         "under_note": "* Usual Friday times. The Park District lists both conservatories open on Christmas Day but gives no hours for it. One page has Lincoln Park open to 5 p.m.; we use the earlier time."
       },
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
+        "read": "2026-12-22",
+        "until": "2026-12-24",
         "label": "Rain Dec 23, freezing Dec 24",
         "box": [
           {
-            "text": "see ZooLights Monday, not Wednesday (100% chance of rain): ≈ $80 for 4 if bought that day. Christmas Eve's high is near 29",
-            "until": "2026-12-21"
-          },
-          {
-            "text": "rain tonight (90%) and Wed (100%), so do outdoor plans by day today and stay indoors Wed. Christmas Eve's high is near 29",
+            "text": "rain tonight (100%) and Wed (100%), so do outdoor plans by day today (20%) and stay indoors Wed. Christmas Eve's high is near 28",
             "from": "2026-12-22",
             "until": "2026-12-22"
+          },
+          {
+            "text": "showers and storms likely today (90%), gusts to 35 mph, so stay indoors; tonight rain turns to snow showers. Christmas Eve's high is near 27",
+            "from": "2026-12-23",
+            "until": "2026-12-23"
+          },
+          {
+            "text": "a 30% chance of snow showers today, breezy, high near 27; Christmas Day looks mostly sunny, high near 38",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
           }
         ],
         "link": "See the Dec 24 and 25 cold-weather plan",
-        "plan": "Thursday, mostly cloudy and windy, high near 29: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 35.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.88&lon=-87.63"
+        "plan": "Thursday, mostly cloudy and breezy, a 30% chance of snow showers, high near 27: eat lunch at Navy Pier, not the outdoor market. Friday, mostly sunny, high near 38.",
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.86766&lon=-87.62574"
       }
     },
     "boston": {
@@ -20508,7 +21176,7 @@
           ],
           "more": [
             {
-              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to ≈ $227 to $250 for 4 in tickets.",
+              "text": "Staying to Dec 25? With our Dec 24 and 25 plan, all five days come to ≈ $224 to $275 for 4 in tickets with the museum on Thursday, or ≈ $227 to $250 for 4 with skating if it's dry.",
               "until": "2026-12-21"
             }
           ],
@@ -20558,22 +21226,22 @@
             },
             {
               "label": "Free instead of ZooLights",
-              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it."
+              "text": "{link:quincy-rink|outdoor skating in Quincy}, noon to 8 p.m. Skate rental is extra. Rain or warm weather can close it. Wednesday's high is near 50 (forecast read Dec 23), so check first."
             },
             {
               "label": "Wet or very cold?",
               "text": [
                 {
-                  "text": "Monday's village and Tuesday's puppet show are indoors. ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "Monday's village and Tuesday's puppet show are indoors. ZooLights runs rain or shine, and Wednesday looks mostly cloudy, with rain likely from about 5 a.m. Thursday (forecast read Dec 21). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "until": "2026-12-21"
                 },
                 {
-                  "text": "Tuesday's puppet show is indoors. ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "Tuesday's puppet show is indoors. ZooLights runs rain or shine, and Wednesday looks mostly cloudy, with rain likely from about 5 a.m. Thursday (forecast read Dec 21). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "from": "2026-12-22",
                   "until": "2026-12-22"
                 },
                 {
-                  "text": "ZooLights runs rain or shine. Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
+                  "text": "ZooLights runs rain or shine, and today looks dry, with rain likely Thursday (forecast read Dec 23). Or try {link:museum-of-illusions|the Museum of Illusions} downtown, ≈ $67 to $109 for 4; guides differ, so check live.",
                   "from": "2026-12-23",
                   "until": "2026-12-23"
                 }
@@ -20637,12 +21305,32 @@
           "in_days": true,
           "two_days": true,
           "ids": [],
-          "why": "no car needed. Both days, ≈ $70 to $84 for 4 in tickets (all for skating; guides differ), or ≈ $170 to $184 for 4 with a burger lunch on Christmas Day. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+          "why": [
+            {
+              "text": "no car needed. Thursday looks wet, so tickets come to ≈ $67 to $109 for 4 with a museum in place of skating (guides differ). If it stays dry, skating makes it ≈ $70 to $84 for 4. A burger lunch on Christmas Day adds ≈ $100 for 4. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+              "until": "2026-12-24"
+            },
+            {
+              "text": "no car needed. Both days, ≈ $70 to $84 for 4 in tickets (all for skating; guides differ), or ≈ $170 to $184 for 4 with a burger lunch on Christmas Day. If it rains Thursday, a museum in place of skating makes tickets ≈ $67 to $109 for 4. Our estimate for 2 adults and kids 4 and 8; subway fares and other food are extra.",
+              "from": "2026-12-25",
+              "until": "2026-12-25"
+            }
+          ],
           "until": "2026-12-24",
           "lines": [
             {
               "label": "Thu, Dec 24",
               "steps": [
+                {
+                  "at": "Rain?",
+                  "text": [
+                    {
+                      "text": "100% chance, mainly after 9 a.m., with gusts to about 47 mph, as of Dec 24, so expect to use the rain version.",
+                      "until": "2026-12-24"
+                    },
+                    "If it's wet, follow the \"Rain plan\" below. The outdoor stops here are for a dry day."
+                  ]
+                },
                 {
                   "at": "10 a.m.",
                   "text": "{url:https://bostonpublicmarket.org/events/|Kids Activity Hour} at Boston Public Market, 100 Hanover St.: crafts or stories indoors to 11 a.m., free per The Boston Calendar. Buy lunch there and eat before you skate."
@@ -20699,7 +21387,7 @@
                 },
                 {
                   "at": "Friday",
-                  "text": "skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
+                  "text": "if it's still wet at noon, skip the Garden. Lunch is indoors, and so is the Museum of Illusions if you didn't go on Thursday. If the rain has stopped by 4:30 p.m., still see the tree."
                 }
               ]
             },
@@ -20712,7 +21400,13 @@
                 },
                 {
                   "at": "Either night",
-                  "text": "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston."
+                  "text": [
+                    "{link:la-salette|the La Salette lights} in Attleboro, 5 to 9 p.m. Both towns are south of Boston.",
+                    {
+                      "text": "Thursday night has a 100% chance of rain, maybe thunder, over 1.5 inches possible (forecast read Dec 24), and the lights may close in bad weather, so Friday looks better.",
+                      "until": "2026-12-24"
+                    }
+                  ]
                 }
               ]
             },
@@ -20723,8 +21417,8 @@
           ],
           "bullet": [
             {
-              "row": "skating Dec 24 with rentals",
-              "text": "≈ $70 to $84 for 4 in tickets",
+              "row": "a museum if it rains (≈ $70 to $84 for skating if dry)",
+              "text": "≈ $67 to $109 for 4 in tickets",
               "until": "2026-12-24"
             }
           ]
@@ -20764,7 +21458,7 @@
             },
             {
               "label": "Rain plan",
-              "text": "skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
+              "text": "if it's still wet at noon, skip the Garden. Lunch and the Museum of Illusions are indoors. If the rain has stopped by 4:30 p.m., still see the tree."
             },
             {
               "label": "With a car",
@@ -20823,7 +21517,7 @@
                 },
                 {
                   "at": "From noon",
-                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, less than a mile away. Buy tickets at the carousel booth. It also runs Sunday, noon to 8."
+                  "text": "{link:greenway-ferris-wheel|the Greenway Ferris wheel}, {cost:greenway-ferris-wheel}, less than a mile away. Buy tickets at the carousel booth. It runs daily to Jan 3."
                 }
               ]
             },
@@ -20874,6 +21568,10 @@
                 {
                   "at": "Around lunch",
                   "text": "{link:quincy-market-tree|Quincy Market's Christmas tree}, free and a short walk away, with food nearby. It's prettier after dark if you can come back."
+                },
+                {
+                  "at": "After lunch",
+                  "text": "if the kids want a ride, {link:greenway-ferris-wheel|the Greenway Ferris wheel} is close by, noon to 8 p.m., {cost:greenway-ferris-wheel}, not in our total."
                 }
               ]
             },
@@ -20906,7 +21604,7 @@
               "label": "Big day, one ticket",
               "text": [
                 {
-                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Neither day was marked sold out on Dec 15, but earlier dates were, so book ahead.",
+                  "text": "{link:edaville|Edaville's trains, skating and rides} in Carver, Sat or Sun, {cost:edaville}. Neither day was sold out when we checked Dec 25, and First-Class tickets were still left. Book ahead.",
                   "until": "2026-12-26"
                 },
                 {
@@ -22113,31 +22811,38 @@
           "watch": "The skating rink is synthetic, not ice. Trains are first come, first served.",
           "sources": [
             {
-              "label": "Edaville home page",
+              "label": "Edaville home page (read Dec 25)",
               "url": "https://www.edaville.com/"
             },
             {
-              "label": "Edaville: plan your visit",
+              "label": "Edaville tickets (read Dec 25)",
+              "url": "https://tickets.edaville.com/wonderland"
+            },
+            {
+              "label": "Edaville: plan your visit (read Dec 15)",
               "url": "https://www.edaville.com/plan-your-visit"
             }
           ],
           "observed_on": "2026-12-15",
+          "price_observed_on": "2026-12-25",
           "table_place": "Carver, south of Boston"
         },
         {
           "id": "first-night",
           "name": "First Night Boston",
           "place": "Copley Square, Boston Common and the Inner Harbor",
-          "dates": "New Year's Eve, Thu Dec 31: fireworks over Boston Common at 7 p.m., harbor fireworks at midnight",
+          "dates": "New Year's Eve, Thu Dec 31, from about 4 p.m. to the midnight harbor fireworks",
           "table_when": "New Year's Eve, Dec 31",
           "start_on": "2026-12-31",
           "end_on": "2026-12-31",
           "free": true,
-          "cost_note": "Free: the organizer says no purchase is required for any First Night event.",
+          "cost_note": "No purchase is required for any First Night event, the organizer says.",
           "kids": [
-            "The 7 p.m. show is the Mugar Family Fireworks, right after the procession",
-            "Free performances; indoor shows may fill up, first come, first served",
-            "Procession at 6 p.m. from City Hall Plaza to Boston Common (the parade page shows no year)"
+            "Free ice sculptures in Copley Square on Dec 31, no time posted (may stay Jan 1 if the weather holds)",
+            "About 4 p.m.: mosaics on Boston Common light up",
+            "6 p.m.: procession from Copley Square to Boston Common; anyone can walk along behind it",
+            "7 p.m.: the Mugar Family Fireworks over the Common, right after the procession",
+            "Performances are free; indoor shows may fill up, first come, first served"
           ],
           "extra": "Getting there and food.",
           "watch": "Midnight fireworks are over the Inner Harbor, late for small kids. The full schedule is linked from the organizer's schedule page.",
@@ -22147,19 +22852,27 @@
               "url": "https://www.firstnightboston.org"
             },
             {
-              "label": "First Night fireworks",
+              "label": "First Night fireworks (read Dec 11)",
               "url": "https://www.firstnightboston.org/fireworks/"
+            },
+            {
+              "label": "First Night: plan your visit (fireworks times)",
+              "url": "https://www.firstnightboston.org/visit/"
             },
             {
               "label": "First Night schedule",
               "url": "https://www.firstnightboston.org/schedule/"
             },
             {
-              "label": "First Night parade (stored copy, date not known)",
-              "url": "https://www.firstnightboston.org/parade/"
+              "label": "First Night procession (read Dec 25)",
+              "url": "https://www.firstnightboston.org/procession/"
+            },
+            {
+              "label": "First Night ice sculptures (read Dec 25)",
+              "url": "https://www.firstnightboston.org/sculptures/"
             }
           ],
-          "observed_on": "2026-12-11",
+          "observed_on": "2026-12-25",
           "answer_when": "New Year's Eve",
           "table_place": "Copley Square, Boston Common and the harbor"
         },
@@ -22203,22 +22916,10 @@
           "name": "Frostival Ferris Wheel on the Greenway",
           "place": "Rose Kennedy Greenway, by the Greenway Carousel, downtown Boston",
           "dates": [
-            "Thu 3 to 8 p.m., Fri and Sat noon to 9 p.m., Sun noon to 8 p.m.",
-            {
-              "text": "Usually closed Mon to Wed, but the Greenway says it will post extra hours for Dec 28 to 30; check its calendar.",
-              "until": "2026-12-30"
-            }
+            "Open daily to Jan 3: Sun to Thu noon to 8 p.m., Fri and Sat noon to 9 p.m."
           ],
           "table_when": [
-            {
-              "text": "Thu to Sun; Dec 28 to 30, check hours",
-              "until": "2026-12-30"
-            },
-            {
-              "text": "Thu to Sun",
-              "from": "2026-12-31",
-              "until": "2027-01-03"
-            }
+            "Daily to Jan 3, from noon"
           ],
           "start_on": "2026-12-03",
           "end_on": "2027-01-03",
@@ -22233,14 +22934,14 @@
           ],
           "extra": "The carousel next door has its own tickets.",
           "watch": "The page warns that the ground can be slippery as you get off.",
-          "observed_on": "2026-12-18",
+          "observed_on": "2026-12-25",
           "sources": [
             {
-              "label": "The Greenway: Ferris wheel (price, hours, rules)",
+              "label": "The Greenway: Ferris wheel (price, holiday hours, rules)",
               "url": "https://www.rosekennedygreenway.org/ferris-wheel"
             },
             {
-              "label": "The Greenway calendar (season, holiday hours note)",
+              "label": "The Greenway calendar (season; read Dec 18)",
               "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-02/"
             }
           ],
@@ -22863,7 +23564,7 @@
             "id": "first-night",
             "name": "First Night early fireworks",
             "place": "Boston Common",
-            "when": "Fireworks 7 p.m., after a procession",
+            "when": "Fireworks 7 p.m., after a 6 p.m. procession; mosaics lit from about 4 p.m.",
             "cost": "Free",
             "note": "no ticket needed"
           },
@@ -22921,8 +23622,16 @@
             "url": "https://www.discoveryacton.org/events-programs/bessies-rockin-noon-years-eve-3"
           },
           {
-            "label": "First Night (read Dec 11)",
-            "url": "https://www.firstnightboston.org/fireworks/"
+            "label": "First Night: plan your visit (read Dec 25)",
+            "url": "https://www.firstnightboston.org/visit/"
+          },
+          {
+            "label": "First Night ice sculptures and mosaics (read Dec 25)",
+            "url": "https://www.firstnightboston.org/sculptures/"
+          },
+          {
+            "label": "First Night procession (read Dec 25)",
+            "url": "https://www.firstnightboston.org/procession/"
           },
           {
             "label": "Boston Children's Museum event page (read Dec 11)",
@@ -23097,12 +23806,35 @@
       "table_wide_names": true,
       "sort_outside": true,
       "forecast": {
-        "read": "2026-12-20",
-        "until": "2026-12-22",
-        "label": "Rain on Christmas Eve and Day",
-        "box": "100% chance on Thu, Dec 24, with strong gusts; 70% on Christmas Day",
-        "plan": "Thursday, rain (100% chance), gusts as high as 41 mph: use the rain plan. Friday, rain likely before 4 p.m. (70%), high near 46.",
-        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.355&lon=-71.065"
+        "read": "2026-12-24",
+        "until": "2026-12-25",
+        "label": "Rain on Christmas Eve and Christmas morning",
+        "box": [
+          {
+            "text": "rain today, mainly after 9 a.m. (100%), gusts to about 47 mph, heavier tonight (flood watch, wind advisory): swap skating for the Museum of Illusions. Christmas Day: rain mainly before noon",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "rain mainly before noon today (100%), patchy fog before 11 a.m., high near 50, so save outdoor plans for the afternoon",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "plan": [
+          {
+            "text": "Thursday, rain (100%), mainly after 9 a.m., high near 64, gusts to about 47 mph; over 1.5 inches possible that night, maybe thunder. Flood watch and wind advisory. Christmas Day: rain mainly before noon, high near 50.",
+            "from": "2026-12-24",
+            "until": "2026-12-24"
+          },
+          {
+            "text": "Christmas Day, rain mainly before noon (100%), about 0.4 to 0.8 inch, patchy fog before 11 a.m., high near 50. Mostly clear tonight, low near 30.",
+            "from": "2026-12-25",
+            "until": "2026-12-25"
+          }
+        ],
+        "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.3587&lon=-71.0567&unit=1&lg=english&FcstType=text&TextType=1",
+        "link": "See the rain plan"
       }
     },
     "las-vegas": {

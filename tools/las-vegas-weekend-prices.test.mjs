@@ -54,7 +54,10 @@ test("the table ranks both-night averages, then one-night figures, then unpriced
   // A one-night figure is never shown beside a "From" without saying it covers one night only.
   assert.match(glance, /\(Excalibur, 2 nights ≈ \$399, or ≈\u00a0\$541 with hotel fee and parking\)/);
   assert.match(glance, /One night priced: New York-New York \$254, Friday only\./);
-  assert.match(glance, /taxes, resort fees and parking not shown/);
+  assert.match(glance, /Not shown: room type, taxes, fees, parking\./);
+  // G13 audit (12-24): the basis line stays at 30 words or fewer, counted like tools/page-audit.mjs.
+  const basis = page.match(/<p class="q18-basis">Google Hotels[\s\S]*?<\/p>/)[0].replace(/<[^>]+>/g, " ");
+  assert.ok(basis.split(/\s+/).filter(Boolean).length <= 30, basis);
   assert.match(glance, /5 of the 10 list no open pool this winter/);
 });
 

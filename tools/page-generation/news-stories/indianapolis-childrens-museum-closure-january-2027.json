@@ -1,0 +1,186 @@
+{
+  "slug": "indianapolis-childrens-museum-closure-january-2027",
+  "topic": "Indianapolis",
+  "headline": "Children's Museum of Indianapolis closes Jan 11 to 15, free Jan 18",
+  "title": "Children's Museum of Indianapolis Closed Jan 11 to 15, 2027",
+  "description": "The whole museum is closed January 11 to 15, 2027 for maintenance and reopens January 16. January 18 is free, with tickets from January 8.",
+  "published_at": "2026-12-29T16:43:00-05:00",
+  "updated_at": "2026-12-29T16:43:00-05:00",
+  "ends_on": "2027-01-18",
+  "photo": {
+    "slug": "indianapolis-childrens-museum-2015",
+    "focus": "50% 32%",
+    "alt": "A dinosaur skeleton with its mouth open, lit purple and gold, in the museum's dinosaur hall.",
+    "caption": "A dinosaur skeleton at the Children's Museum of Indianapolis, August 2015 (an older photo).",
+    "numbers": [
+      "2015"
+    ]
+  },
+  "what_changed": "The whole museum closes for maintenance from Monday, January 11 to Friday, January 15, 2027. Monday, January 18 is free with advance tickets.",
+  "glance": [
+    {
+      "label": "Closed",
+      "value": "Jan 11 to 15",
+      "note": "All of it, for maintenance. Back on Saturday, January 16."
+    },
+    {
+      "label": "Free day",
+      "value": "Mon, Jan 18",
+      "note": "Martin Luther King Jr. Day. Free tickets needed in advance."
+    },
+    {
+      "label": "Get free tickets from",
+      "value": "Jan 8",
+      "note": "Members don't need them."
+    }
+  ],
+  "means_title": "What it means for your trip",
+  "means": [
+    "<strong>You lose 4 normal museum days,</strong> Tuesday to Friday. It is normally closed on Mondays in winter.",
+    "<strong>January 18 costs a family of 4 nothing to enter,</strong> and parking at the museum is free.",
+    "<strong>We can't give a dollar saving.</strong> Ticket prices change by season and day, and the <a href=\"https://www.childrensmuseum.org/visit/plan-your-visit\">visit page</a> doesn't list them. Check your date before you compare."
+  ],
+  "do": [
+    "<strong>Trip that week?</strong> Move the museum to Saturday, January 16 or Sunday, January 17. Or come on January 18, if you get free tickets first.",
+    "<strong>Want the free day?</strong> <a href=\"https://www.childrensmuseum.org/visit/calendar/event/229\">Get tickets on the museum's free-day page</a> from January 8. It doesn't say how many there are.",
+    "<strong>Coming on January 18?</strong> Special activities run 10 a.m. to 3 p.m. The museum stays open until 5 p.m.",
+    "<strong>Planning a later trip?</strong> More closures are planned in September 2027 and January 2028, with exact dates not given yet. The museum opens 7 days a week from mid-March: its page says both March 13 and March 14."
+  ],
+  "not_affected": [
+    "Visits before January 11: winter hours are Tuesday to Sunday, 10 a.m. to 5 p.m.",
+    "Members on the free day: they don't need advance tickets."
+  ],
+  "links": [
+    [
+      "things-to-do/chicago-with-kids.html",
+      "Our nearest city guide: Chicago with kids, with costs for a family of 4"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "closure",
+      "name": "Children's Museum of Indianapolis, closure page",
+      "url": "https://www.childrensmuseum.org/closure",
+      "read_on": "2026-12-29",
+      "primary": true
+    },
+    {
+      "id": "mlk",
+      "name": "Children's Museum of Indianapolis, free admission on Martin Luther King Jr. Day",
+      "url": "https://www.childrensmuseum.org/visit/calendar/event/229",
+      "read_on": "2026-12-29"
+    },
+    {
+      "id": "visit",
+      "name": "Children's Museum of Indianapolis, plan your visit",
+      "url": "https://www.childrensmuseum.org/visit/plan-your-visit",
+      "read_on": "2026-12-29"
+    }
+  ],
+  "facts": [
+    {
+      "says": "The whole museum closes",
+      "quote": "this will be a full closure of the entire facility",
+      "source": "closure"
+    },
+    {
+      "says": "Closure dates",
+      "quote": "Jan. 11-15, 2027",
+      "source": "closure"
+    },
+    {
+      "says": "Reopening",
+      "quote": "We look forward to welcoming you back on Jan. 16.",
+      "source": "closure"
+    },
+    {
+      "says": "Reason",
+      "quote": "to allow crews to complete several facility maintenance projects",
+      "source": "closure"
+    },
+    {
+      "says": "More closures on select dates in September 2027",
+      "quote": "September 2027",
+      "source": "closure"
+    },
+    {
+      "says": "More closures on select dates in January 2028",
+      "quote": "January 2028",
+      "source": "closure"
+    },
+    {
+      "says": "Seven days a week in spring, first date given",
+      "quote": "March 13",
+      "source": "closure"
+    },
+    {
+      "says": "Seven days a week in spring, the FAQ's date",
+      "quote": "daily beginning March 14",
+      "source": "closure"
+    },
+    {
+      "says": "Free day",
+      "quote": "Monday, Jan 18, 2027",
+      "source": "mlk"
+    },
+    {
+      "says": "Free day needs advance tickets",
+      "quote": "Free Admission—Advance Tickets Required",
+      "source": "mlk"
+    },
+    {
+      "says": "Members don't need them",
+      "quote": "Members do not need advance tickets.",
+      "source": "mlk"
+    },
+    {
+      "says": "When tickets open",
+      "quote": "Required free tickets will be available beginning Jan. 8.",
+      "source": "mlk"
+    },
+    {
+      "says": "Hours on January 18",
+      "quote": "Special activities 10 a.m.–3 p.m. The museum is open until 5 p.m.",
+      "source": "mlk"
+    },
+    {
+      "says": "Winter hours, Nov. 2, 2026 to March 13, 2027",
+      "quote": "Tuesday-Sunday, 10 a.m.–5 p.m.",
+      "source": "visit"
+    },
+    {
+      "says": "Winter Mondays (Dec 21 and Dec 28 were exceptions)",
+      "quote": "Closed Mondays",
+      "source": "visit"
+    },
+    {
+      "says": "Parking",
+      "quote": "Parking at the museum is FREE!",
+      "source": "visit"
+    },
+    {
+      "says": "Prices vary; none listed on the page",
+      "quote": "admission prices vary based on season and day of the week",
+      "source": "visit"
+    }
+  ],
+  "computed": [
+    {
+      "value": "4",
+      "how": "Jan 11, 2027 is a Monday (normally closed in winter), so Tue to Fri = 4 open days lost; family of 4"
+    },
+    {
+      "value": "7",
+      "how": "seven days a week"
+    },
+    {
+      "value": "17",
+      "how": "Sunday Jan 17 is open under winter hours (Tuesday to Sunday)",
+      "dates": [
+        "01-17"
+      ]
+    }
+  ],
+  "after": "these dates have passed. The museum planned to reopen on January 16; check its site for today's hours.",
+  "hub_line": "Get free tickets from Jan 8"
+}

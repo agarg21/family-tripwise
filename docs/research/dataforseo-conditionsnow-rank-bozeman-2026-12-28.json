@@ -1,0 +1,3576 @@
+{
+  "schema_version": 1,
+  "action": "Q20",
+  "action_source": "manifest",
+  "collected_at": "2026-12-28T22:05:03.052Z",
+  "market": "US",
+  "location_code": 2840,
+  "language_code": "en",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 12.279080000000004
+  },
+  "calls": [
+    {
+      "endpoint": "dataforseo_labs/google/keyword_overview/live",
+      "label": "keyword-overview",
+      "status": "success",
+      "cost_usd": 0.0126,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "bozeman pass road conditions",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "homestake pass road conditions",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "monida pass road conditions",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "montana road conditions",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "serp/google/organic/live/advanced",
+      "label": "lost trail pass road conditions",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview see.cam",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked see.cam",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview roadpassconditions.com",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked roadpassconditions.com",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/domain_rank_overview/live",
+      "label": "overview coloradowebcam.net",
+      "status": "success",
+      "cost_usd": 0.01212,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "label": "ranked coloradowebcam.net",
+      "status": "success",
+      "cost_usd": 0.015,
+      "status_code": 20000
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "bozeman pass road conditions",
+      "search_volume": 260,
+      "keyword_difficulty": 14,
+      "cpc": null,
+      "metrics_updated_at": "2026-12-14 23:23:24 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 11,
+          "search_volume": 390
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 880
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 1600
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 1300
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 880
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 30
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 30
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 20
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 110
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 6600
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 260
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 590
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 480
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 110
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 260
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 30
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 30
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 1300
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 590
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 880
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 590
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 90
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 210
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 320
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 480
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 480
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 1300
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 30
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 20
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 210
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 260
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 260
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 480
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 480
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 40
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 50
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 70
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 320
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 480
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 260
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 480
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 720
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 140
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 30
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 90
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 210
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 590
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 320
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 260
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 720
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "homestake pass road conditions",
+      "search_volume": 170,
+      "keyword_difficulty": 11,
+      "cpc": null,
+      "metrics_updated_at": "2026-12-15 14:17:59 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 11,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 390
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 260
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 590
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 590
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 720
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 20
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 30
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 110
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 590
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 140
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 1000
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 720
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 260
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 320
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 20
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 40
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 1000
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 720
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 880
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 880
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 1300
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 390
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 20
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 40
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 170
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 590
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 390
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 1000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 20
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 320
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 1000
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 720
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 390
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 50
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 170
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 320
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 90
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 30
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 110
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 390
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 90
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 170
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 590
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "monida pass road conditions",
+      "search_volume": 170,
+      "keyword_difficulty": 24,
+      "cpc": null,
+      "metrics_updated_at": "2026-12-12 02:45:54 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 11,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 260
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 320
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 390
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 590
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 260
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 390
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 480
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 320
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 210
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 40
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 880
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 1000
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 1000
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 1000
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 590
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 110
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 590
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 880
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 1900
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 590
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 260
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 210
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 1000
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 720
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 480
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 320
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 30
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 90
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 880
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 880
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 590
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 720
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 1000
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 170
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 40
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 140
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 1600
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 210
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 210
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 320
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "search_volume": 140
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "montana road conditions",
+      "search_volume": 22200,
+      "keyword_difficulty": 25,
+      "cpc": 1.39,
+      "metrics_updated_at": "2026-12-11 23:22:00 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 11,
+          "search_volume": 27100
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 2400
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 2900
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 4400
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 5400
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 27100
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 49500
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 22200
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 27100
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 90500
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 40500
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 9900
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 1300
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 2900
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 5400
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 9900
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 14800
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 49500
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 4400
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 1600
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 2900
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 18100
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 8100
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 27100
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 40500
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 40500
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 14800
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 33100
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 2400
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 2900
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 1900
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 2900
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 2900
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 22200
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 60500
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 90500
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 60500
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 1600
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 2400
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 2900
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 12100
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 5400
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 49500
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 18100
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 27100
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 40500
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 74000
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 22200
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 2900
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 4400
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 5400
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 3600
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 14800
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 18100
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 74000
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 40500
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 40500
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 4400
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 1600
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 1600
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 4400
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 3600
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 12100
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 40500
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 74000
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 33100
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 49500
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 74000
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 49500
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 18100
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 720
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 880
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 2400
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 4400
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 9900
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 27100
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 60500
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 49500
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 33100
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 33100
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "search_volume": 9900
+        }
+      ],
+      "data_state": "provider-estimate"
+    },
+    {
+      "keyword": "lost trail pass road conditions",
+      "search_volume": 50,
+      "keyword_difficulty": 19,
+      "cpc": null,
+      "metrics_updated_at": "2026-12-14 22:41:17 +00:00",
+      "monthly_searches": [
+        {
+          "year": 2026,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "search_volume": 110
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "search_volume": 140
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "search_volume": 140
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "search_volume": 50
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "search_volume": 110
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "search_volume": 140
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "search_volume": 140
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "search_volume": 210
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "search_volume": 170
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "search_volume": 210
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "search_volume": 170
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "search_volume": 170
+        },
+        {
+          "year": 2023,
+          "month": 9,
+          "search_volume": 50
+        },
+        {
+          "year": 2023,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2023,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2023,
+          "month": 5,
+          "search_volume": 70
+        },
+        {
+          "year": 2023,
+          "month": 4,
+          "search_volume": 320
+        },
+        {
+          "year": 2023,
+          "month": 3,
+          "search_volume": 480
+        },
+        {
+          "year": 2023,
+          "month": 2,
+          "search_volume": 260
+        },
+        {
+          "year": 2023,
+          "month": 1,
+          "search_volume": 260
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "search_volume": 390
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "search_volume": 390
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "search_volume": 170
+        },
+        {
+          "year": 2022,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "search_volume": 20
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "search_volume": 30
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "search_volume": 210
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "search_volume": 390
+        },
+        {
+          "year": 2022,
+          "month": 3,
+          "search_volume": 260
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "search_volume": 260
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "search_volume": 480
+        },
+        {
+          "year": 2021,
+          "month": 12,
+          "search_volume": 720
+        },
+        {
+          "year": 2021,
+          "month": 11,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "search_volume": 390
+        },
+        {
+          "year": 2021,
+          "month": 9,
+          "search_volume": 40
+        },
+        {
+          "year": 2021,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 7,
+          "search_volume": 30
+        },
+        {
+          "year": 2021,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2021,
+          "month": 5,
+          "search_volume": 50
+        },
+        {
+          "year": 2021,
+          "month": 4,
+          "search_volume": 40
+        },
+        {
+          "year": 2021,
+          "month": 3,
+          "search_volume": 50
+        },
+        {
+          "year": 2021,
+          "month": 2,
+          "search_volume": 70
+        },
+        {
+          "year": 2021,
+          "month": 1,
+          "search_volume": 70
+        },
+        {
+          "year": 2020,
+          "month": 12,
+          "search_volume": 70
+        },
+        {
+          "year": 2020,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2020,
+          "month": 10,
+          "search_volume": 90
+        },
+        {
+          "year": 2020,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2020,
+          "month": 4,
+          "search_volume": 40
+        },
+        {
+          "year": 2020,
+          "month": 3,
+          "search_volume": 50
+        },
+        {
+          "year": 2020,
+          "month": 2,
+          "search_volume": 50
+        },
+        {
+          "year": 2020,
+          "month": 1,
+          "search_volume": 70
+        },
+        {
+          "year": 2019,
+          "month": 12,
+          "search_volume": 110
+        },
+        {
+          "year": 2019,
+          "month": 11,
+          "search_volume": 170
+        },
+        {
+          "year": 2019,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2019,
+          "month": 9,
+          "search_volume": 50
+        },
+        {
+          "year": 2019,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 7,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2019,
+          "month": 4,
+          "search_volume": 30
+        },
+        {
+          "year": 2019,
+          "month": 3,
+          "search_volume": 40
+        },
+        {
+          "year": 2019,
+          "month": 2,
+          "search_volume": 70
+        },
+        {
+          "year": 2019,
+          "month": 1,
+          "search_volume": 50
+        },
+        {
+          "year": 2018,
+          "month": 12,
+          "search_volume": 110
+        },
+        {
+          "year": 2018,
+          "month": 11,
+          "search_volume": 140
+        },
+        {
+          "year": 2018,
+          "month": 10,
+          "search_volume": 90
+        }
+      ],
+      "data_state": "provider-estimate"
+    }
+  ],
+  "serps": [
+    {
+      "keyword": "bozeman pass road conditions",
+      "checked_at": "2026-12-28 22:05:06 +00:00",
+      "result_types": [
+        "organic",
+        "people_also_search",
+        "ai_overview",
+        "people_also_ask"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "app.mdt.mt.gov",
+          "site_name": "Montana.gov",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "511mt.net",
+          "site_name": "511MT",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "montana-webcams.com",
+          "site_name": "montana-webcams.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "bozemanairport.com",
+          "site_name": "Bozeman Yellowstone International Airport",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "montanawebcam.com",
+          "site_name": "montanawebcam.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "montana.edu",
+          "site_name": "Montana State University",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 10,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "homestake pass road conditions",
+      "checked_at": "2026-12-28 22:05:14 +00:00",
+      "result_types": [
+        "organic",
+        "ai_overview",
+        "perspectives"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "app.mdt.mt.gov",
+          "site_name": "Montana.gov",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "511mt.net",
+          "site_name": "511MT",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "montana-webcams.com",
+          "site_name": "montana-webcams.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": null,
+          "site_name": "Facebook · Montana Highway Patrol",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "milecheckapp.com",
+          "site_name": "MileCheck",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": null,
+          "site_name": "Facebook · Montana Road and Weather Conditions Reports Updates",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "montanawebcam.com",
+          "site_name": "montanawebcam.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 10,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "monida pass road conditions",
+      "checked_at": "2026-12-28 22:05:29 +00:00",
+      "result_types": [
+        "ai_overview",
+        "people_also_search",
+        "organic",
+        "people_also_ask"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "511mt.net",
+          "site_name": "511MT",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "app.mdt.mt.gov",
+          "site_name": "Montana.gov",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "montana-webcams.com",
+          "site_name": "montana-webcams.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "facebook.com",
+          "site_name": "Facebook",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "weatherbug.com",
+          "site_name": "WeatherBug",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "montanawebcam.com",
+          "site_name": "montanawebcam.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "montanarightnow.com",
+          "site_name": "Nonstop Local News Montana",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 10,
+          "domain": "watchidaho.net",
+          "site_name": "watchidaho.net",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "montana road conditions",
+      "checked_at": "2026-12-28 22:05:35 +00:00",
+      "result_types": [
+        "organic",
+        "people_also_search"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "511mt.net",
+          "site_name": "511MT",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": "montanarightnow.com",
+          "site_name": "Nonstop Local News Montana",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "nbcmontana.com",
+          "site_name": "NBC Montana",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": null,
+          "site_name": "Facebook · Montana Road and Weather Conditions Reports Updates",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 10,
+          "domain": "montana.edu",
+          "site_name": "Montana State University",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    },
+    {
+      "keyword": "lost trail pass road conditions",
+      "checked_at": "2026-12-28 22:05:40 +00:00",
+      "result_types": [
+        "ai_overview",
+        "organic",
+        "images"
+      ],
+      "organic": [
+        {
+          "rank": 1,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 2,
+          "domain": "511mt.net",
+          "site_name": "511MT",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 3,
+          "domain": "watchidaho.net",
+          "site_name": "watchidaho.net",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 4,
+          "domain": "losttrail.com",
+          "site_name": "Lost Trail Ski Area",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 5,
+          "domain": "mdt.mt.gov",
+          "site_name": "Montana Department of Transportation (MDT) (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 6,
+          "domain": null,
+          "site_name": "Facebook · NBC Montana",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 7,
+          "domain": "opensnow.com",
+          "site_name": "OpenSnow",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 8,
+          "domain": "weather.gov",
+          "site_name": "National Weather Service (.gov)",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 9,
+          "domain": "montanawebcam.com",
+          "site_name": "montanawebcam.com",
+          "url": null,
+          "url_redirected": true
+        },
+        {
+          "rank": 10,
+          "domain": null,
+          "site_name": "Facebook · Montana Road and Weather Conditions Reports Updates",
+          "url": null,
+          "url_redirected": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Provider estimates, not people or traffic forecasts",
+    "Null metrics are unknown, not zero",
+    "KD zero is not proof of easy ranking",
+    "Monthly history can lag launches; seasonality is not trend proof",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "serp_settings": {
+    "location": "Bozeman,Montana,United States",
+    "device": "mobile"
+  },
+  "domains": [
+    {
+      "domain": "see.cam",
+      "organic_etv": 8130.24222180729,
+      "organic_keywords": 13427,
+      "pos_1": 18,
+      "pos_2_3": 65,
+      "pos_4_10": 253,
+      "paid_etv": 0,
+      "ranked_total": 13427,
+      "top_keywords": [
+        {
+          "keyword": "beech mountain camera",
+          "search_volume": 14800,
+          "rank": 17,
+          "etv": 118.9605941772461,
+          "path": "/us/nc/beech-mountain"
+        },
+        {
+          "keyword": "live cam truckee",
+          "search_volume": 12100,
+          "rank": 14,
+          "etv": 106.66764068603516,
+          "path": "/us/ca/truckee/truckee-hwy-at-bypass"
+        },
+        {
+          "keyword": "webcam truckee",
+          "search_volume": 12100,
+          "rank": 23,
+          "etv": 71.07018280029297,
+          "path": "/us/ca/truckee/truckee-hwy-at-bypass"
+        },
+        {
+          "keyword": "stevens pass webcam",
+          "search_volume": 22200,
+          "rank": 20,
+          "etv": 66.05227661132812,
+          "path": "/us/wa/leavenworth/stevens-pass-ski-lifts"
+        },
+        {
+          "keyword": "webcam truckee ca",
+          "search_volume": 12100,
+          "rank": 32,
+          "etv": 61.5751838684082,
+          "path": "/us/ca/truckee/truckee-hwy-at-bypass"
+        },
+        {
+          "keyword": "spearfish canyon webcam",
+          "search_volume": 90,
+          "rank": 1,
+          "etv": 57.81645584106445,
+          "path": "/us/sd/black-hills/spearfish-canyon"
+        },
+        {
+          "keyword": "leavenworth live cam",
+          "search_volume": 22200,
+          "rank": 26,
+          "etv": 54.410194396972656,
+          "path": "/us/wa/leavenworth/leavenworth-west-leavenworth-washington"
+        },
+        {
+          "keyword": "hollywood beach webcam",
+          "search_volume": 8100,
+          "rank": 22,
+          "etv": 54.05574417114258,
+          "path": "/us/fl/hollywood/hollywood-beach-broadwalk"
+        },
+        {
+          "keyword": "webcam hollywood beach fl",
+          "search_volume": 8100,
+          "rank": 27,
+          "etv": 53.36026382446289,
+          "path": "/us/fl/hollywood/hollywood-beach-broadwalk"
+        },
+        {
+          "keyword": "webcam big bear lake",
+          "search_volume": 9900,
+          "rank": 26,
+          "etv": 49.8034782409668,
+          "path": "/us/ca/big-bear-lake/green-valley-lake-road-and-meadow-lane"
+        },
+        {
+          "keyword": "hollywood beach cam",
+          "search_volume": 8100,
+          "rank": 24,
+          "etv": 48.37385559082031,
+          "path": "/us/fl/hollywood/hollywood-beach-broadwalk"
+        },
+        {
+          "keyword": "live camera truckee ca",
+          "search_volume": 12100,
+          "rank": 36,
+          "etv": 48.29023361206055,
+          "path": "/us/ca/truckee/truckee-hwy-at-bypass"
+        },
+        {
+          "keyword": "truckee california webcams",
+          "search_volume": 12100,
+          "rank": 35,
+          "etv": 48.098876953125,
+          "path": "/us/ca/truckee/truckee-hwy-at-bypass"
+        },
+        {
+          "keyword": "beech mountain nc webcam",
+          "search_volume": 14800,
+          "rank": 40,
+          "etv": 46.75150680541992,
+          "path": "/us/nc/beech-mountain"
+        },
+        {
+          "keyword": "live cam of mackinac bridge",
+          "search_volume": 27100,
+          "rank": 50,
+          "etv": 46.43090057373047,
+          "path": "/us/mi/mackinac-island/mackinac-island-south-west-mackinac-bridge-authori"
+        },
+        {
+          "keyword": "truckee webcams",
+          "search_volume": 12100,
+          "rank": 38,
+          "etv": 45.22016906738281,
+          "path": "/us/ca/truckee/truckee-hwy-at-bypass"
+        },
+        {
+          "keyword": "big bear village live camera",
+          "search_volume": 18100,
+          "rank": 42,
+          "etv": 44.21808624267578,
+          "path": "/us/ca/bear-valley-springs/big-bear-bald-eagle-live-nest"
+        },
+        {
+          "keyword": "chicago live cam",
+          "search_volume": 5400,
+          "rank": 14,
+          "etv": 43.60725402832031,
+          "path": "/us/il/chicago/chicago-north"
+        },
+        {
+          "keyword": "pollock pines weather camera",
+          "search_volume": 2400,
+          "rank": 6,
+          "etv": 43.4639778137207,
+          "path": "/us/ca/pollock-pines/pollock-pines-ed50-eb-pm3035-jwo-sly-park-rd-1"
+        },
+        {
+          "keyword": "pollock pines weather cam",
+          "search_volume": 2400,
+          "rank": 6,
+          "etv": 43.15610885620117,
+          "path": "/us/ca/pollock-pines/pollock-pines-ed50-eb-pm3035-jwo-sly-park-rd-1"
+        },
+        {
+          "keyword": "see cam",
+          "search_volume": 70,
+          "rank": 1,
+          "etv": 42.800987243652344,
+          "path": "/"
+        },
+        {
+          "keyword": "truckee ca live cam",
+          "search_volume": 12100,
+          "rank": 39,
+          "etv": 41.793888092041016,
+          "path": "/us/ca/truckee"
+        },
+        {
+          "keyword": "webcam shaver lake",
+          "search_volume": 8100,
+          "rank": 24,
+          "etv": 39.42695999145508,
+          "path": "/us/ca/rock-haven/la-sierra-sierra-shaver-lake"
+        },
+        {
+          "keyword": "cooke city mt webcams",
+          "search_volume": 5400,
+          "rank": 21,
+          "etv": 38.94734573364258,
+          "path": "/us/mt/cooke-city"
+        },
+        {
+          "keyword": "webcam cloudcroft",
+          "search_volume": 4400,
+          "rank": 11,
+          "etv": 38.78823471069336,
+          "path": "/us/nm/cloudcroft/cloudcroft-highway-82-in-nm"
+        }
+      ]
+    },
+    {
+      "domain": "roadpassconditions.com",
+      "organic_etv": 426.3363019267854,
+      "organic_keywords": 1113,
+      "pos_1": 3,
+      "pos_2_3": 0,
+      "pos_4_10": 15,
+      "paid_etv": 0,
+      "ranked_total": 1113,
+      "top_keywords": [
+        {
+          "keyword": "snoqualmie pass",
+          "search_volume": 74000,
+          "rank": 79,
+          "etv": 23.062786102294922,
+          "path": "/pass/snoqualmie"
+        },
+        {
+          "keyword": "donner pass",
+          "search_volume": 33100,
+          "rank": 64,
+          "etv": 15.40507984161377,
+          "path": "/pass/donner"
+        },
+        {
+          "keyword": "wsdot: snoqualmie pass",
+          "search_volume": 22200,
+          "rank": 82,
+          "etv": 11.645456314086914,
+          "path": "/pass/snoqualmie"
+        },
+        {
+          "keyword": "blewett pass weather",
+          "search_volume": 5400,
+          "rank": 24,
+          "etv": 10.501051902770996,
+          "path": "/pass/blewett"
+        },
+        {
+          "keyword": "pass report",
+          "search_volume": 3600,
+          "rank": 11,
+          "etv": 9.963163375854492,
+          "path": "/pass/snoqualmie"
+        },
+        {
+          "keyword": "deadman pass weather",
+          "search_volume": 1600,
+          "rank": 24,
+          "etv": 9.473785400390625,
+          "path": "/pass/deadman"
+        },
+        {
+          "keyword": "snoqualmie pass wsdot",
+          "search_volume": 22200,
+          "rank": 78,
+          "etv": 8.54569149017334,
+          "path": "/pass/snoqualmie"
+        },
+        {
+          "keyword": "wsdot snoqualmie pass",
+          "search_volume": 22200,
+          "rank": 82,
+          "etv": 8.486489295959473,
+          "path": "/pass/snoqualmie"
+        },
+        {
+          "keyword": "donner summit weather",
+          "search_volume": 6600,
+          "rank": 31,
+          "etv": 7.798773765563965,
+          "path": "/pass/donner"
+        },
+        {
+          "keyword": "cajon pass weather",
+          "search_volume": 5400,
+          "rank": 30,
+          "etv": 7.387336730957031,
+          "path": "/pass/cajon"
+        },
+        {
+          "keyword": "washington pass report",
+          "search_volume": 6600,
+          "rank": 30,
+          "etv": 7.299394130706787,
+          "path": "/pass/washington"
+        },
+        {
+          "keyword": "wsdot pass report",
+          "search_volume": 4400,
+          "rank": 32,
+          "etv": 7.143434047698975,
+          "path": "/pass/washington"
+        },
+        {
+          "keyword": "weather for monarch pass",
+          "search_volume": 3600,
+          "rank": 26,
+          "etv": 7.063070297241211,
+          "path": "/pass/monarch"
+        },
+        {
+          "keyword": "weather donner pass",
+          "search_volume": 40500,
+          "rank": 50,
+          "etv": 6.805319786071777,
+          "path": "/pass/donner"
+        },
+        {
+          "keyword": "wsdot mountain passes",
+          "search_volume": 6600,
+          "rank": 33,
+          "etv": 5.8316192626953125,
+          "path": "/state/wa"
+        },
+        {
+          "keyword": "wsdot passes",
+          "search_volume": 6600,
+          "rank": 17,
+          "etv": 4.94137716293335,
+          "path": "/pass/washington"
+        },
+        {
+          "keyword": "weather blewett pass",
+          "search_volume": 5400,
+          "rank": 24,
+          "etv": 4.48744010925293,
+          "path": "/pass/blewett"
+        },
+        {
+          "keyword": "snoqualmie pass conditions",
+          "search_volume": 22200,
+          "rank": 55,
+          "etv": 4.399104595184326,
+          "path": "/pass/snoqualmie"
+        },
+        {
+          "keyword": "wolf creek pass webcam",
+          "search_volume": 3600,
+          "rank": 50,
+          "etv": 4.351439476013184,
+          "path": "/pass/wolf-creek"
+        },
+        {
+          "keyword": "cameron pass weather",
+          "search_volume": 880,
+          "rank": 15,
+          "etv": 4.286698818206787,
+          "path": "/pass/cameron"
+        },
+        {
+          "keyword": "blewett pass",
+          "search_volume": 8100,
+          "rank": 68,
+          "etv": 4.277355194091797,
+          "path": "/pass/blewett"
+        },
+        {
+          "keyword": "cabbage hill oregon weather",
+          "search_volume": 1900,
+          "rank": 22,
+          "etv": 3.821566581726074,
+          "path": "/pass/deadman"
+        },
+        {
+          "keyword": "monarch pass weather",
+          "search_volume": 3600,
+          "rank": 36,
+          "etv": 3.5119824409484863,
+          "path": "/pass/monarch"
+        },
+        {
+          "keyword": "wolf creek pass",
+          "search_volume": 12100,
+          "rank": 46,
+          "etv": 3.4896721839904785,
+          "path": "/pass/wolf-creek"
+        },
+        {
+          "keyword": "loveland pass weather",
+          "search_volume": 2400,
+          "rank": 28,
+          "etv": 3.484647750854492,
+          "path": "/pass/loveland"
+        }
+      ]
+    },
+    {
+      "domain": "coloradowebcam.net",
+      "organic_etv": 18189.222330806137,
+      "organic_keywords": 3520,
+      "pos_1": 98,
+      "pos_2_3": 277,
+      "pos_4_10": 870,
+      "paid_etv": 0,
+      "ranked_total": 3520,
+      "top_keywords": [
+        {
+          "keyword": "eisenhower tunnel webcam",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 1397.8323974609375,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "webcam monarch pass",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 1397.8323974609375,
+          "path": "/camera/monarch-pass-webcam-us50-west-cdot"
+        },
+        {
+          "keyword": "eisenhower tunnel camera",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 956.5343627929688,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "winter park snow cam",
+          "search_volume": 1600,
+          "rank": 1,
+          "etv": 641.7001953125,
+          "path": "/camera/winter-park-ski-resort-web-cams"
+        },
+        {
+          "keyword": "eisenhower tunnel cameras",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 639.6948852539062,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "eisenhower tunnel webcams",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 433.08648681640625,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "colorado web cams",
+          "search_volume": 2400,
+          "rank": 2,
+          "etv": 414.0290832519531,
+          "path": "/"
+        },
+        {
+          "keyword": "live camera",
+          "search_volume": 27100,
+          "rank": 3,
+          "etv": 373.3648986816406,
+          "path": "/"
+        },
+        {
+          "keyword": "douglas pass cameras",
+          "search_volume": 590,
+          "rank": 1,
+          "etv": 364.8860778808594,
+          "path": "/camera/douglas-pass-webcam-co-139-webcam-south-cdot"
+        },
+        {
+          "keyword": "denver co webcams",
+          "search_volume": 2400,
+          "rank": 2,
+          "etv": 333.2403564453125,
+          "path": "/webcamlocations/denver-front-range-webcams"
+        },
+        {
+          "keyword": "colorado live cameras",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 302.6123352050781,
+          "path": "/"
+        },
+        {
+          "keyword": "live cams",
+          "search_volume": 60500,
+          "rank": 10,
+          "etv": 267.00555419921875,
+          "path": "/"
+        },
+        {
+          "keyword": "webcam eisenhower tunnel",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 257.89971923828125,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "cam colorado",
+          "search_volume": 480,
+          "rank": 1,
+          "etv": 247.17373657226562,
+          "path": "/"
+        },
+        {
+          "keyword": "cdot cameras",
+          "search_volume": 22200,
+          "rank": 11,
+          "etv": 233.68435668945312,
+          "path": "/webcamtypes/i70-webcams"
+        },
+        {
+          "keyword": "colorado webcams",
+          "search_volume": 2400,
+          "rank": 2,
+          "etv": 203.8021240234375,
+          "path": "/"
+        },
+        {
+          "keyword": "denver live cam",
+          "search_volume": 2400,
+          "rank": 3,
+          "etv": 171.91151428222656,
+          "path": "/webcamlocations/denver-front-range-webcams"
+        },
+        {
+          "keyword": "monarch pass camera",
+          "search_volume": 2400,
+          "rank": 1,
+          "etv": 163.75262451171875,
+          "path": "/camera/monarch-pass-webcam-us50-west-cdot"
+        },
+        {
+          "keyword": "live cam eisenhower tunnel",
+          "search_volume": 260,
+          "rank": 1,
+          "etv": 151.4318389892578,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "i70 cameras",
+          "search_volume": 3600,
+          "rank": 4,
+          "etv": 138.09873962402344,
+          "path": "/webcamtypes/i70-webcams"
+        },
+        {
+          "keyword": "lodge casino webcam",
+          "search_volume": 1000,
+          "rank": 2,
+          "etv": 125.8277359008789,
+          "path": "/camera/blackhawk-colorado-lodge-casino-webcam-main-st-co-119"
+        },
+        {
+          "keyword": "echo mountain",
+          "search_volume": 18100,
+          "rank": 19,
+          "etv": 107.59783172607422,
+          "path": "/camera/echo-mountain-ski-webcam-colorado-ski-resort-webcams"
+        },
+        {
+          "keyword": "eisenhower tunnel live cam",
+          "search_volume": 260,
+          "rank": 1,
+          "etv": 104.27628326416016,
+          "path": "/cdotwebcamroutes/cdot-i70-west-eisenhower"
+        },
+        {
+          "keyword": "silverton webcam",
+          "search_volume": 720,
+          "rank": 2,
+          "etv": 91.64109802246094,
+          "path": "/webcamlocations/silverton-ouray-ridgeway-webcams"
+        },
+        {
+          "keyword": "monarch pass webcam live",
+          "search_volume": 210,
+          "rank": 1,
+          "etv": 90.494873046875,
+          "path": "/camera/monarch-pass-webcam-us50-west-cdot"
+        }
+      ]
+    }
+  ],
+  "total_cost_usd": 0.11396,
+  "completed_at": "2026-12-28T22:05:44.035Z"
+}

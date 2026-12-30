@@ -19,7 +19,7 @@ export const skiUrls = () => [
 ];
 const WORDS = {
   ski: { eyebrow: "Skiing with kids", h1: (p, n, fresh) => `Skiing Near ${p} With Kids: ${n}&nbsp;Hills, Kids' Ages${fresh ? " and Lift Ticket Prices" : " and Free-Ticket Rules"}`, compare: "hills", col1: "Hill", col2: "For kids", each: "each hill's", picksNote: "Our picks from the hills' published details, not from a visit. We don't report snow conditions here; check each hill's snow report before you go.", cards: "Hill by hill", trust: "prices and rules come from each hill's and pass's own pages, read on the date shown. We haven't skied these hills; snow, crowds and safety aren't covered." },
-  tubing: { eyebrow: "Snow tubing with kids", h1: (p, n, fresh) => `Snow Tubing Near ${p} With Kids: ${n}&nbsp;Parks${fresh ? ", Height Rules and Prices" : " and Height Rules"}`, compare: "parks", col1: "Park", col2: "Height rule for kids", each: "each park's", picksNote: "Our picks from the parks' published rules, not from a visit. Opening days depend on snow; check each park's page before you go.", cards: "Park by park", trust: "prices and rules come from each park's own page, read on the date shown. We haven't tubed at these parks; snow, crowds and safety aren't covered." }
+  tubing: { note: "Good to know", eyebrow: "Snow tubing with kids", h1: (p, n, fresh) => `Snow Tubing Near ${p} With Kids: ${n}&nbsp;Parks${fresh ? ", Height Rules and Prices" : " and Height Rules"}`, compare: "parks", col1: "Park", col2: "Height rule for kids", each: "each park's", picksNote: "Our picks from the parks' published rules, not from a visit. Opening days depend on snow; check each park's page before you go.", cards: "Park by park", trust: "prices and rules come from each park's own page, read on the date shown. We haven't tubed at these parks; snow, crowds and safety aren't covered." }
 };
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 const MAX_PRICE_AGE_DAYS = 30;
@@ -36,19 +36,22 @@ export const pricesFresh = (city, today = easternDate()) => ageDays(city.observe
 export function hillStatus(h, today, reads = codeReads()) {
   const s = h.status;
   if (!s) return null;
-  let out = { open: s.open, read: s.read, by: s.by, note: s.note, projected: s.projected && s.projected > today ? s.projected : null, alert: inSeason(s.alert, today) ? s.alert.text : null };
+  let out = { open: s.open, read: s.read, by: s.by, note: s.note, projected: s.projected && s.projected > today ? s.projected : null, alert: inSeason(s.alert, today) ? s.alert.text : null, ...(s.word ? { word: s.word } : {}), ...(s.closed ? { closed: true } : {}), ...(s.projected_by ? { forecaster: s.projected_by } : {}) };
   const r = s.feed ? reads[s.feed] : null;
   const count = r && [["lifts", "lifts"], ["trails", "runs"]].find(([k]) => Array.isArray(r[k]) && r[k][1] > 0);
   if (count && r.read_et.date > s.read && r.read_et.date <= today) {
     const [k, word] = count;
-    const open = ["lifts", "trails"].some((x) => Array.isArray(r[x]) && r[x][0] > 0);
-    out = { open, read: r.read_et.date, note: `${r[k][0]} of ${r[k][1]} ${word} open`, projected: open ? null : out.projected, alert: out.alert, ...(s.open && !open ? { closed: true } : {}) };
+    // The shown count decides: a hill with 0 lifts turning is not open, even if its report lists a trail (Wilmot, Dec 23: 0 of 12 lifts, 1 of 26 trails).
+    const open = r[k][0] > 0;
+    out = { open, read: r.read_et.date, note: `${r[k][0]} of ${r[k][1]} ${word} open`, projected: open ? null : out.projected, alert: out.alert, ...(out.forecaster ? { forecaster: out.forecaster } : {}), ...((s.open || s.closed) && !open ? { closed: true } : {}) };
   }
+  // Once the expected day arrives and nothing newer says it opened, say it was expected, never a bare "not open".
+  if (!out.open && !out.closed && s.projected && s.projected <= today) out.overdue = s.projected;
   const age = ageDays(out.read, today);
   return age >= 0 && age <= MAX_STATUS_AGE_DAYS ? out : null;
 }
 // A hill that had opened and now reads 0 is closed for now, never "not open yet".
-const statusWord = (s) => s.open ? "Open" : s.closed ? "Closed" : "Not open yet";
+const statusWord = (s) => s.word ?? (s.open ? "Open" : s.closed ? "Closed" : "Not open yet");
 // The holiday-week version of a price line shows through its `until` day, then the everyday one returns.
 const inSeason = (x, today) => Boolean(x && today <= x.until && (!x.from || today >= x.from));
 const hasPrice = (s) => /\$\d/.test(String(s ?? ""));
@@ -86,11 +89,13 @@ export function validateSkiCity(city) {
     if (h.status) {
       const s = h.status;
       if (typeof s.open !== "boolean" || !ISO.test(s.read ?? "") || (s.projected && (s.open || !ISO.test(s.projected)))) errors.push(`${h.id}: status`);
+      // A hand-read "closed" is a hill that had opened and is shut for now (Massanutten, Dec 25: "Temporarily closed").
+      if (s.closed !== undefined && (s.closed !== true || s.open || s.projected)) errors.push(`${h.id}: status closed`);
       if (s.alert && (!ISO.test(s.alert.until ?? "") || !s.alert.text || hasPrice(s.alert.text))) errors.push(`${h.id}: status alert`);
-      if (hasPrice(s.note)) errors.push(`${h.id}: status note holds a price`);
+      if (hasPrice(s.note) || hasPrice(s.projected_by)) errors.push(`${h.id}: status note holds a price`);
     }
     for (const d of h.dated ?? []) if (!ISO.test(d.until ?? "") || !d.text || hasPrice(d.text)) errors.push(`${h.id}: dated line`);
-    if (h.holiday && (!ISO.test(h.holiday.until ?? "") || !hasPrice(h.holiday.table_price) || !h.holiday.table_detail || !h.holiday.card_small || hasPrice(h.holiday.card_small))) errors.push(`${h.id}: holiday prices`);
+    if (h.holiday && (!ISO.test(h.holiday.until ?? "") || !(h.holiday.card_text ? h.holiday.table_price && !hasPrice(h.holiday.card_text) : hasPrice(h.holiday.table_price)) || !h.holiday.table_detail || !h.holiday.card_small || hasPrice(h.holiday.card_small))) errors.push(`${h.id}: holiday prices`);
     const f = h.card_figure ?? {};
     if (!(f.figure ? hasPrice(f.figure) && f.small && !hasPrice(f.small) : f.text && f.small && !hasPrice(f.text) && !hasPrice(f.small))) errors.push(`${h.id}: card_figure`);
   }
@@ -103,6 +108,11 @@ export function validateSkiCity(city) {
   for (const p of city.picks) for (const id of p.ids) if (!ids.has(id)) errors.push(`pick ${p.label}: unknown ${id}`);
   for (const b of city.bullets) if (b.hill && !ids.has(b.hill)) errors.push(`bullet ${b.label}: unknown ${b.hill}`);
   if (city.answer && !ids.has(city.answer.hill)) errors.push("answer hill");
+  const now = city.answer_now;
+  if (now && (!ids.has(now.hill) || !ISO.test(now.until ?? "") || !now.label || hasPrice(now.label) || !hasPrice(now.figure) || !now.basis)) errors.push("answer_now");
+  for (const p of city.picks) if (p.dated && (!ISO.test(p.dated.until ?? "") || !p.dated.text || hasPrice(p.dated.text))) errors.push(`pick ${p.label}: dated`);
+  for (const h of city.hills) if (h.book && (!/^https:\/\//.test(h.book.url ?? "") || !h.book.label || hasPrice(h.book.label))) errors.push(`${h.id}: book link`);
+  if (hasPrice(city.picks_note)) errors.push("picks_note holds a price");
   for (const key of ["subhead", "hero_alt", "hero_place", "party"]) if (hasPrice(city[key])) errors.push(`${key} holds a price`);
   if (city.answer && hasPrice(city.answer.label)) errors.push("answer label holds a price");
   for (const b of city.bullets) if (hasPrice(b.label)) errors.push(`bullet label ${b.label} holds a price`);
@@ -126,14 +136,14 @@ export function validateSkiCity(city) {
 }
 
 function cardFigure(h, fresh, observed, today) {
-  const f = inSeason(h.holiday, today) ? { figure: h.holiday.card_figure, small: h.holiday.card_small } : h.card_figure;
+  const f = inSeason(h.holiday, today) ? { figure: h.holiday.card_figure, text: h.holiday.card_text, small: h.holiday.card_small } : h.card_figure;
   if (f.figure && fresh) return `<p class="holiday-figure">${e(f.figure)}<small>${e(f.small)}, read ${short(observed)}</small></p>`;
   if (f.figure) return `<p class="holiday-figure holiday-figure-text">Check live<small>our price check from ${short(observed)} is too old to show</small></p>`;
   return `<p class="holiday-figure holiday-figure-text">${e(f.text)}<small>${e(f.small)}</small></p>`;
 }
 
-function hillCard(h, fresh, observed, today) {
-  const status = hillStatus(h, today);
+function hillCard(h, fresh, observed, today, w, reads = codeReads()) {
+  const status = hillStatus(h, today, reads);
   const dated = (h.dated ?? []).filter((d) => inSeason(d, today));
   // Pages read on different days carry their own date (source.read); otherwise one date covers the line.
   const datedSources = h.sources.some((s) => s.read);
@@ -145,11 +155,11 @@ function hillCard(h, fresh, observed, today) {
   return `          <article id="${e(h.id)}" class="holiday-card">
             <h3>${e(h.name)}</h3>
             <p class="holiday-place">${e(h.where)}</p>
-${status ? `            <p><strong>${statusWord(status)}, checked ${short(status.read)}${status.by ? ` by ${e(status.by)}` : ""}.</strong>${status.note ? ` ${e(status.note)}.` : ""}${status.projected ? ` OnTheSnow expects it around ${short(status.projected)}.` : ""}</p>
+${status ? `            <p><strong>${statusWord(status)}, checked ${short(status.read)}${status.by ? ` by ${e(status.by)}` : ""}.</strong>${status.note ? ` ${e(status.note)}.` : ""}${status.projected ? ` ${e(status.forecaster ?? "OnTheSnow")} expects it around ${short(status.projected)}.` : ""}${status.overdue ? ` ${e(status.forecaster ?? "OnTheSnow")} expected it around ${short(status.overdue)}; check its site.` : ""}</p>
 ` : ""}            ${cardFigure(h, fresh, observed, today)}
             <ul>${dated.map((d) => `<li>${e(d.text)}</li>`).join("")}${h.kids.map((k) => `<li>${e(k)}</li>`).join("")}</ul>
             ${rows}
-            <p><strong>Prices:</strong> ${e(note)}</p>
+            <p><strong>${w.note ?? "Prices"}:</strong> ${e(note)}${h.book ? ` <a href="${e(h.book.url)}">${e(h.book.label)}</a>` : ""}</p>
             <details class="ds-card-more"><summary>Getting there and sources</summary>
             <p><strong>Getting there:</strong> ${e(h.getting_there)}</p>
             <p class="holiday-source">${sources}${datedSources ? "" : ` (read ${short(observed)})`}</p>
@@ -157,7 +167,8 @@ ${status ? `            <p><strong>${statusWord(status)}, checked ${short(status
           </article>`;
 }
 
-export function skiPage(slug, data = skiData(), today = easternDate()) {
+// `reads` (resort-status.json resorts) is a parameter so tests can pin a dated set of code reads; the build uses the live file.
+export function skiPage(slug, data = skiData(), today = easternDate(), reads = codeReads()) {
   const kind = data.kind ?? "ski";
   const w = WORDS[kind];
   const city = data.cities[slug];
@@ -177,27 +188,41 @@ export function skiPage(slug, data = skiData(), today = easternDate()) {
   const link = (h) => `<a href="#${e(h.id)}">${e(h.name)}</a>`;
   const n = city.hills.length;
   const place = e(city.place);
-  const statuses = city.hills.map((h) => [h, hillStatus(h, today)]).filter(([, s]) => s);
-  const lastRead = (list) => short(list.map(([, s]) => s.read).sort()[0]);
-  const names = (list, each = () => "") => list.map(([h, s], i) => `${i ? (i === list.length - 1 ? " and " : ", ") : ""}<a href="#${e(h.id)}">${e(h.name.replace(/ (Mountain )?Resort$/, ""))}</a>${each(s)}`).join("");
+  const statuses = city.hills.map((h) => [h, hillStatus(h, today, reads)]).filter(([, s]) => s);
+  const lastRead = (list) => { const days = list.map(([, s]) => s.read).sort(); return days[0] === days.at(-1) ? short(days[0]) : `${short(days[0])}–${days[0].slice(0, 7) === days.at(-1).slice(0, 7) ? Number(days.at(-1).slice(8)) : short(days.at(-1))}`; };
+  // Hills whose hand read has aged out are named, so a missing hill is not taken for a closed one.
+  const unread = statuses.length ? city.hills.filter((h) => h.status && !hillStatus(h, today, reads)).map((h) => [h, null]) : [];
+  const names = (list, each = () => "") => list.map(([h, s], i) => `${i ? (i === list.length - 1 ? " and " : ", ") : ""}<a href="#${e(h.id)}">${e(h.short_name ?? h.name.replace(/ (Mountain )?Resort$/, ""))}</a>${each(s)}`).join("");
   const openNow = statuses.filter(([, s]) => s.open);
   const notYet = statuses.filter(([, s]) => !s.open && !s.closed).sort(([, a], [, b]) => (a.projected ?? "9").localeCompare(b.projected ?? "9"));
   const closed = statuses.filter(([, s]) => s.closed);
-  const guess = notYet.some(([, s]) => s.projected);
-  const statusBullets = `${openNow.length ? `<li><strong>Open, checked ${lastRead(openNow)}:</strong> ${names(openNow, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${closed.length ? `<li><strong>Closed, checked ${lastRead(closed)}:</strong> ${names(closed)}</li>` : ""}${notYet.length ? `<li><strong>Not open yet, checked ${lastRead(notYet)}:</strong> ${names(notYet, (s) => s.projected ? ` (about ${short(s.projected)})` : "")}${guess ? ". Dates from OnTheSnow, a ski site; they can move" : ""}</li>` : ""}`;
-  const answerLabel = city.answer && (inSeason(city.answer.holiday, today) ? city.answer.holiday.label : city.answer.label);
-  const answer = city.answer && readFresh(city.answer)
-    ? `<p class="holiday-answer-figure"><span>${e(answerLabel)}</span><strong>${e(city.answer.figure)}</strong><small>${e(city.answer.basis)}</small></p>`
+  const guessed = notYet.filter(([, s]) => s.projected || s.overdue).length;
+  const guess = guessed > 0;
+  const thirdParty = notYet.some(([, s]) => s.by);
+  // Who the expected dates come from: OnTheSnow unless a hill names another source (status.projected_by).
+  const forecasters = [...new Set(notYet.filter(([, s]) => s.projected || s.overdue).map(([, s]) => s.forecaster ? s.forecaster.replace(/^The /, "the ") : "OnTheSnow, a ski site"))].join(" and ");
+  // status_brief: name only the ones with an expected day; the table shows the rest.
+  const named = city.status_brief ? notYet.filter(([, s]) => s.projected || s.overdue) : notYet;
+  const others = notYet.length - named.length;
+  const statusBullets = `${openNow.length ? `<li><strong>${e(city.open_label ?? "Open")}, checked ${lastRead(openNow)}:</strong> ${names(openNow, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${closed.length ? `<li><strong>${e(city.closed_label ?? "Closed")}, checked ${lastRead(closed)}:</strong> ${names(closed, (s) => s.alert ? ` (${e(s.alert)})` : "")}</li>` : ""}${notYet.length ? `<li><strong>Not open yet, checked ${lastRead(notYet)}:</strong> ${names(named, (s) => { const said = city.status_brief && s.forecaster ? `, says ${e(s.forecaster.replace(/^The /, "the "))}` : ""; return s.projected ? ` (about ${short(s.projected)}${said})` : s.overdue ? ` (was expected about ${short(s.overdue)}${said})` : ""; })}${others ? `${named.length ? " and " : ""}${others} ${named.length ? "others" : w.compare} with no date` : ""}${!guess || city.status_brief ? "" : guessed === 1 && !thirdParty ? `. Date from ${e(forecasters)}; it can move` : `. ${thirdParty ? "Dates, and some statuses," : "Dates"} from ${e(forecasters)}; they can move`}</li>` : ""}${unread.length ? `<li><strong>Check first, no read this week:</strong> ${names(unread)}</li>` : ""}`;
+  // A hill that is open and priced can lead for a dated stretch (answer_now), then the everyday answer returns.
+  const lead = inSeason(city.answer_now, today) ? city.answer_now : city.answer;
+  const answerLabel = lead && (inSeason(lead.holiday, today) ? lead.holiday.label : lead.label);
+  const answer = lead && readFresh(lead)
+    ? `<p class="holiday-answer-figure"><span>${e(answerLabel)}</span><strong>${e(lead.figure)}</strong><small>${e(lead.basis)}</small></p>`
     : "";
   const bullets = city.bullets
     // `until`: last day a dated line (such as a planned opening) shows; `from`: first day its follow-up shows.
     .filter((b) => (fresh || !hasPrice(b.text)) && (!b.until || today <= b.until) && (!b.from || today >= b.from))
     .map((b) => `<li><strong>${e(b.label)}:</strong> ${b.hill ? `${link(byId(b.hill))}, ` : ""}${e(b.text)}${b.anchor ? ` (<a href="#${e(b.anchor)}">details</a>)` : ""}${b.source ? ` (<a href="${e(b.source.url)}">${e(b.source.label)}</a>, read ${short(b.source.read ?? obs)})` : ""}</li>`).join("");
   // A price_pick ("cheapest ...") means nothing without its figure, so it drops when prices go stale.
-  const picks = city.picks.filter((p) => (fresh || !p.price_pick) && (!p.until || today <= p.until)).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${readFresh(p) || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}</li>`).join("");
-  const statusCell = (h) => { const s = hillStatus(h, today); return s ? `<small><strong>${statusWord(s)}</strong>, ${short(s.read)}${s.alert ? `; ${e(s.alert)}` : ""}</small>` : ""; };
+  const picks = city.picks.filter((p) => (fresh || !p.price_pick) && (!p.until || today <= p.until)).map((p) => `<li><strong>${e(p.label)}:</strong> ${p.ids.map((id) => link(byId(id))).join(" or ")}.${readFresh(p) || !hasPrice(p.why) ? ` ${e(p.why)}` : ""}${inSeason(p.dated, today) ? ` ${e(p.dated.text)}` : ""}</li>`).join("");
+  const statusCell = (h) => { const s = hillStatus(h, today, reads); return s ? `<small><strong>${statusWord(s)}</strong>, ${short(s.read)}${s.alert ? `; ${e(s.alert)}` : ""}</small>` : ""; };
   const tablePrice = (h) => inSeason(h.holiday, today) ? h.holiday : h;
-  const rows = city.hills.map((h) => `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a>${statusCell(h)}<small>${e(h.where)}</small><small class="holiday-when-inline">${e(h.kids[0])}</small></th><td class="holiday-when">${e(h.kids[0])}</td><td class="holiday-cost">${e(hillFresh(h) ? tablePrice(h).table_price : hasPrice(h.table_price) ? "Check live" : h.table_price)}${h.table_detail && (hillFresh(h) || !hasPrice(`${h.table_price} ${h.table_detail}`)) ? `<small>${e(tablePrice(h).table_detail)}</small>` : ""}</td></tr>`).join("\n");
+  // open_first: hills read as open lead the table and the cards; the listed order holds within each group.
+  const isOpen = (h) => hillStatus(h, today, reads)?.open ? 0 : 1;
+  const hills = city.open_first ? [...city.hills].sort((a, b) => isOpen(a) - isOpen(b)) : city.hills;
+  const rows = hills.map((h) => `              <tr><th scope="row"><a href="#${e(h.id)}">${e(h.name)}</a>${statusCell(h)}<small>${e(h.where)}</small><small class="holiday-when-inline">${e(h.kids[0])}</small></th><td class="holiday-when">${e(h.kids[0])}</td><td class="holiday-cost">${e(hillFresh(h) ? tablePrice(h).table_price : hasPrice(h.table_price) ? "Check live" : h.table_price)}${h.table_detail && (hillFresh(h) || !hasPrice(`${h.table_price} ${h.table_detail}`)) ? `<small>${e(tablePrice(h).table_detail)}</small>` : ""}</td></tr>`).join("\n");
   const passes = (city.passes ?? []).map((ps) => `          <article class="holiday-card">
             <h3>${e(ps.name)}</h3>
             <p class="holiday-place">${e(ps.who)}</p>
@@ -244,7 +269,7 @@ ${lessonRows}
         <h2 id="ski-table-title">Compare the ${n} ${w.compare}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-city">
-            <caption><span>Family of 4: ${e(city.party)}. ${fresh ? `Prices from ${w.each} page, read ${short(obs)}; most change by date.${city.table_note ? ` ${e(inSeason(city.table_note_holiday, today) ? city.table_note_holiday.text : city.table_note)}` : ""}${city.hills.filter((h) => h.read_note && hillFresh(h)).map((h) => ` ${e(h.read_note)}`).join("")}` : `Our price checks are too old to show; check ${w.each} page.`}</span></caption>
+            <caption><span>Family of 4: ${e(city.party)}. ${fresh ? `Prices from ${w.each} page, read ${short(obs)}; most change by date.${city.order_note && openNow.length ? ` ${e(city.order_note)}` : ""}${city.table_note ? ` ${e(inSeason(city.table_note_holiday, today) ? city.table_note_holiday.text : city.table_note)}` : ""}${city.hills.filter((h) => h.read_note && hillFresh(h)).map((h) => ` ${e(h.read_note)}`).join("")}` : `Our price checks are too old to show; check ${w.each} page.`}</span></caption>
             <thead><tr><th scope="col">${w.col1}</th><th scope="col">${w.col2}</th><th scope="col">${fresh ? "Prices we could read" : "Prices"}</th></tr></thead>
             <tbody>
 ${rows}
@@ -255,12 +280,12 @@ ${rows}
 ${lessons}      <section class="container page-section" aria-labelledby="ski-pick-title">
         <h2 id="ski-pick-title">Which one fits your kids</h2>
         <ul class="holiday-picks">${picks}</ul>
-        <p class="holiday-note">${w.picksNote}${kind === "ski" && slug === "new-york-city" ? ` Conditions and webcams: <a href="./hunter-mountain-conditions.html">Hunter Mountain</a> and <a href="./windham-conditions.html">Windham</a>, and farther away in Vermont, <a href="./killington-conditions.html">Killington</a>, <a href="./okemo-conditions.html">Okemo</a>, <a href="./mount-snow-conditions.html">Mount Snow</a>, <a href="./stowe-conditions.html">Stowe</a>, <a href="./sugarbush-conditions.html">Sugarbush</a>, <a href="./stratton-conditions.html">Stratton</a> and, near Canada, <a href="./jay-peak-conditions.html">Jay Peak</a>; in western Pennsylvania, <a href="./seven-springs-conditions.html">Seven Springs</a>.` : city.conditions_links ? ` ${e(city.conditions_links.intro)} ${city.conditions_links.pages.map(([f, l]) => `<a href="./${e(f)}">${e(l)}</a>`).join(", ")}.` : ""}</p>
+        <p class="holiday-note">${city.picks_note ? e(city.picks_note) : w.picksNote}${kind === "ski" && slug === "new-york-city" ? ` Conditions and webcams: <a href="./hunter-mountain-conditions.html">Hunter Mountain</a> and <a href="./windham-conditions.html">Windham</a>, and farther away in Vermont, <a href="./killington-conditions.html">Killington</a>, <a href="./okemo-conditions.html">Okemo</a>, <a href="./mount-snow-conditions.html">Mount Snow</a>, <a href="./stowe-conditions.html">Stowe</a>, <a href="./sugarbush-conditions.html">Sugarbush</a>, <a href="./stratton-conditions.html">Stratton</a> and, near Canada, <a href="./jay-peak-conditions.html">Jay Peak</a>; in western Pennsylvania, <a href="./seven-springs-conditions.html">Seven Springs</a>.` : city.conditions_links ? ` ${e(city.conditions_links.intro)} ${city.conditions_links.pages.map(([f, l]) => `<a href="./${e(f)}">${e(l)}</a>`).join(", ")}.` : ""}</p>
       </section>
       <section class="container page-section" aria-labelledby="ski-cards-title">
         <h2 id="ski-cards-title">${w.cards}</h2>
         <div class="holiday-cards">
-${city.hills.map((h) => hillCard(h, hillFresh(h), h.read ?? obs, today)).join("\n")}
+${hills.map((h) => hillCard(h, hillFresh(h), h.read ?? obs, today, w, reads)).join("\n")}
         </div>
       </section>
 ${passes ? `      <section id="passes" class="container page-section" aria-labelledby="ski-pass-title">
@@ -270,7 +295,7 @@ ${passes}
         </div>
       </section>
 ` : ""}      <section class="container trust-panel" aria-label="How we check">
-        <p><strong>How we check:</strong> ${w.trust}</p>
+        <p><strong>How we check:</strong> ${city.trust ? e(city.trust) : w.trust}</p>
       </section>
     </main>`;
   const html = `<!doctype html>

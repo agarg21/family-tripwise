@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "bos-03-peak",
+   "keyword": "Residence Inn Boston Downtown/South End",
+   "location_coordinate": "42.3330,-71.0800",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "South End"
+  },
+  {
+   "label": "bos-03-later",
+   "keyword": "Residence Inn Boston Downtown/South End",
+   "location_coordinate": "42.3330,-71.0800",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "South End"
+  },
+  {
+   "label": "bos-04-peak",
+   "keyword": "Homewood Suites Boston Seaport District",
+   "location_coordinate": "42.3420,-71.0350",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Homewood"
+  },
+  {
+   "label": "bos-04-later",
+   "keyword": "Homewood Suites Boston Seaport District",
+   "location_coordinate": "42.3420,-71.0350",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Homewood"
+  },
+  {
+   "label": "bos-05-peak",
+   "keyword": "Homewood Suites Boston Cambridge-Arlington",
+   "location_coordinate": "42.3990,-71.1360",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Arlington"
+  },
+  {
+   "label": "bos-05-later",
+   "keyword": "Homewood Suites Boston Cambridge-Arlington",
+   "location_coordinate": "42.3990,-71.1360",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Arlington"
+  },
+  {
+   "label": "bos-06-peak",
+   "keyword": "Embassy Suites Boston at Logan Airport",
+   "location_coordinate": "42.3720,-71.0320",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Embassy Suites"
+  },
+  {
+   "label": "bos-06-later",
+   "keyword": "Embassy Suites Boston at Logan Airport",
+   "location_coordinate": "42.3720,-71.0320",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Embassy Suites"
+  }
+ ]
+}

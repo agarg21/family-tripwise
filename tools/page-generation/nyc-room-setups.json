@@ -30,6 +30,10 @@
       [
         "./new-york-city-with-kids.html",
         "Where to stay in NYC with kids"
+      ],
+      [
+        "../cheapest-time/new-york-city.html",
+        "Cheapest time to visit New York"
       ]
     ],
     "price_receipts": [

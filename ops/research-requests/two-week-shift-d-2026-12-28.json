@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "nyc-13-peak",
+   "keyword": "Hotel Seville NoMad New York",
+   "location_coordinate": "40.7449,-73.9864",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Seville"
+  },
+  {
+   "label": "nyc-13-later",
+   "keyword": "Hotel Seville NoMad New York",
+   "location_coordinate": "40.7449,-73.9864",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Seville"
+  },
+  {
+   "label": "nyc-14-peak",
+   "keyword": "The Bayard hotel New York 145 East 49th",
+   "location_coordinate": "40.7558,-73.9720",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Bayard"
+  },
+  {
+   "label": "nyc-14-later",
+   "keyword": "The Bayard hotel New York 145 East 49th",
+   "location_coordinate": "40.7558,-73.9720",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Bayard"
+  },
+  {
+   "label": "bos-01-peak",
+   "keyword": "Residence Inn Boston Downtown/Seaport",
+   "location_coordinate": "42.3505,-71.0480",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Downtown/Seaport"
+  },
+  {
+   "label": "bos-01-later",
+   "keyword": "Residence Inn Boston Downtown/Seaport",
+   "location_coordinate": "42.3505,-71.0480",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Downtown/Seaport"
+  },
+  {
+   "label": "bos-02-peak",
+   "keyword": "Residence Inn Boston Harbor on Tudor Wharf",
+   "location_coordinate": "42.3700,-71.0610",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Tudor Wharf"
+  },
+  {
+   "label": "bos-02-later",
+   "keyword": "Residence Inn Boston Harbor on Tudor Wharf",
+   "location_coordinate": "42.3700,-71.0610",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Tudor Wharf"
+  }
+ ]
+}

@@ -59,12 +59,28 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   `"forecast": {"snow_next24_in": 2.2, "snow_next72_in": 5.0, "precip_chance_next24_pct": 96,
   "fetched_at": "...", "source": "US National Weather Service forecast", "source_url": "https://forecast.weather.gov/MapClick.php?lat=..&lon=..",
   "basis": "forecast for the resort's map point; snow at the base and summit can differ"}`.
+  Since 12-21 (snowcam aaf84e7) it is read from forecast.weather.gov and the National Digital Forecast Database, not
+  api.weather.gov, and `basis` adds that the last hours of the 72 can be worked out from precipitation and temperature.
   The NWS forecast is public domain; snowcam refreshes it about every 3 hours and leaves the block out
   when it is over 12 hours old, so render it only when present, like the cam read (same freshness rule:
   never in static HTML as current). Show it as a forecast, apart from what the cams see: e.g.
   "Snow forecast: about 2 in next 24 h, 5 in next 3 days (National Weather Service, updated 4:18 pm ET)",
   linked to `source_url`; 0 in reads "No snow in the forecast for the next 3 days". Never call it
   measured snow or a resort report.
+- Ski-day outlook (snowcam 9539e17, 2026-12-21): the `forecast` block may also carry `"elev_ft": 2159`, `"days_basis": "..."` and
+  `"days": [{"date": "2026-12-24", "temp_high_f": 56, "temp_low_f": 54, "wind_chill_low_f": 54, "wind_max_mph": 21,
+  "gust_max_mph": 38, "precip_chance_pct": 100, "precip": ["rain"]}, ...]` (first 3 days also `"snow_in": 0.4`): up to 7 days, today first (tomorrow
+  first from 3 pm at the resort). Temperature, wind chill, wind, chance and kind of precipitation are for 9 am to 4 pm local time;
+  `snow_in` is midnight to midnight and comes for the first 3 days only. `gust_max_mph`, `precip_chance_pct`, `precip` (any of rain,
+  snow, sleet, freezing rain) and `snow_in` are left out when the forecast has none or does not say: a missing `snow_in` is unknown,
+  not zero. Same source, `source_url`, `fetched_at` and 12-hour rule as the rest of the block, so show it as a forecast, never as a
+  measurement. `elev_ft` is the height the numbers are for: say it, since the summit is usually colder and windier. A `date` before
+  today at the resort must drop by the visitor's clock. Example: "Thu, Dec 24: 54 to 56°F, rain (100%), gusts to 38 mph, at
+  2,159 ft". Do not turn a wind chill into safety advice without an official source.
+  Wired 2026-12-21 (SC6): `skiDaysHtml()` in resort-conditions-page.mjs, script only, under the answer tiles. "Rain likely" is for rain-only
+  days from a 60% chance (the percent covers any precipitation); other wet days are "possible"; "No rain" needs every day's chance.
+  Hub (2026-12-21): `hubOutlook()` counts the same days by region on /ski/ (`site/ski/hub-forecast.js`) and gives each resort one line (a mostly dry region says so once). Same
+  rules; hidden while under half the resorts have a current forecast; asks the feed only when the page's newest forecast is over 3 hours old.
 - Observed snow (snowcam 0b87ad5, 2026-12-19): each resort in the lower 48 may carry
   `"observed_snow": {"snow_24h_in": 6.3, "period_end": "2026-12-19T12:00:00+00:00", "fetched_at": "...",
   "source": "NOAA National Gridded Snowfall Analysis", "source_url": "https://www.nohrsc.noaa.gov/snowfall/", "basis": "..."}`:
@@ -75,6 +91,9 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   estimate)"; under 0.1 reads "No new snow in the 24 h to 7 am ET (NOAA estimate)". Never call it a resort report.
   The 7 am ET period is in the feed from about 14:20Z (seen 12-19); NOAA revises it through the day, so the number can change and
   `fetched_at` is the latest fetch, not the first.
+  Version time (snowcam 45c36c2, 2026-12-30, DR6): `"issued_at"` is when NOAA made the version we hold (the file's Last-Modified;
+  NOAA reruns each file about hourly for days), and `"settled": true` when that is 6 h or more after `period_end`. Use these, not
+  `fetched_at`, for "early estimate". Periods stored before 12-30 01Z carry our fetch time in `issued_at` (never earlier than NOAA's).
   Wired 2026-12-20 (SC2, SC3): the forecast tile's "Already fallen" line, drawn only by the page script and hidden once
   `period_end` is over 15 hours old by the visitor's clock. A resort's own new snow (above 0) read today is shown instead.
   `tools/resort-status.mjs` compares each resort's number with this block at read time (a period that ended in the 12
@@ -83,6 +102,11 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
 - New snow against NOAA (snowcam 1bd7968, 2026-12-20): `fresh_snow` is left out, or "none" from a surer cam, when both `observed_snow` (the
   latest period that ended before the read) and the forecast have no snow for the last 24 h. A later period can still show 0 in. beside a
   right "light": compare a read only with the period that ended last before it.
+- New snow size while the API is off (snowcam cc9d39e, 2026-12-29, DR5): the student sees new snow but cannot size it, so its
+  `fresh_snow` is "light" unless `observed_snow` (the latest period that ended before the read) has 3 in. or more, then "heavy". The
+  amount comes from NOAA, not the cam. When the API is back, the first reader sizes it from the image again.
+  From 2026-12-30 (snowcam 45c36c2, DR6): while `observed_snow.settled` is false, "heavy" needs 6 in. or more (first issues of 6+
+  settled at 3+ on 162 of 165 resort-periods, 12-18..29; of 3 to 6 in., 118 of 161 did).
 - Last daylight read (snowcam b647cd0, 2026-12-20): when a published resort has no live field (night, fog all over), it may carry
   `"last_read": {"read_at": "2026-12-19T21:22:32+00:00", "fields": {"snow_cover": {"value": "good", "conf": 0.99, "read_at": "..."},
   "snowmaking": {...}, "fresh_snow": {...}}}`: the last values its cams gave that day, each with its own time (they can differ by

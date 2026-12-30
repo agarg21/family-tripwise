@@ -1,0 +1,110 @@
+{
+ "action": "G23",
+ "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+ "hotel_searches": [
+  {
+   "label": "nyc-09-peak",
+   "keyword": "Hyatt Place Long Island City New York City",
+   "location_coordinate": "40.7474,-73.9420",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Place Long Island City"
+  },
+  {
+   "label": "nyc-09-later",
+   "keyword": "Hyatt Place Long Island City New York City",
+   "location_coordinate": "40.7474,-73.9420",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Hyatt Place Long Island City"
+  },
+  {
+   "label": "nyc-10-peak",
+   "keyword": "The Fifty Sonesta Hotel New York",
+   "location_coordinate": "40.7555,-73.9696",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Fifty"
+  },
+  {
+   "label": "nyc-10-later",
+   "keyword": "The Fifty Sonesta Hotel New York",
+   "location_coordinate": "40.7555,-73.9696",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Fifty"
+  },
+  {
+   "label": "nyc-11-peak",
+   "keyword": "Hotel Riu Plaza Manhattan Times Square",
+   "location_coordinate": "40.7590,-73.9830",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Riu Plaza Manhattan"
+  },
+  {
+   "label": "nyc-11-later",
+   "keyword": "Hotel Riu Plaza Manhattan Times Square",
+   "location_coordinate": "40.7590,-73.9830",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Riu Plaza Manhattan"
+  },
+  {
+   "label": "nyc-12-peak",
+   "keyword": "The Empire Hotel New York",
+   "location_coordinate": "40.7714,-73.9823",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Empire Hotel"
+  },
+  {
+   "label": "nyc-12-later",
+   "keyword": "The Empire Hotel New York",
+   "location_coordinate": "40.7714,-73.9823",
+   "check_in": "2027-02-26",
+   "check_out": "2027-02-28",
+   "adults": 2,
+   "children": [
+    5,
+    8
+   ],
+   "match": "Empire Hotel"
+  }
+ ]
+}

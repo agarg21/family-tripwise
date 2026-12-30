@@ -89,6 +89,22 @@ test("D63 parseSnow: labelled new snow, base and the site's own closed word; con
   assert.deepEqual(parseSnow(["24 hours | 2”", "24 hours | 1”", "Base | 35”"]), { base: [35] }, "two different 24-hour values: dropped");
   assert.deepEqual(parseSnow(['24HR | 30"']), {}, "30 in. in a day with no 48-hour figure behind it");
   assert.deepEqual(parseSnow(["script status: closed", "script seasonSnowfallTotal: 4", "Closed"]), { site_status: "closed" });
+  // S1b (R6, 12-29): labels the reader missed on Dec 28 (Wisp, Wintergreen, Terry Peak, Whitefish, Winterplace).
+  assert.deepEqual(parseSnow(["Overnight | 6”", "Last 24 hrs. | 6”", "Last 48 hrs. | 6”", "Current Base | 12”", "Season Total | 10.5”"]), { new_24: 6, new_48: 6, base: [12] });
+  assert.deepEqual(parseSnow(["Last 24 hrs. | 14”", "Current Base | 10-18”"]), { new_24: 14, base: [10, 18] });
+  assert.deepEqual(parseSnow(['New Snow (24H) | 0"', 'Last 48hr | 1"', 'Last 72hr | 1"']), { new_24: 0, new_48: 1 });
+  assert.deepEqual(parseSnow(['Settled Base | 68"', 'Snow Base: | 30"']), {}, "two different base labels with different values: dropped");
+  assert.deepEqual(parseSnow(['Snow Base: | 30"']), { base: [30] });
+  // Several named spots (Tamarack): kept per spot, one number when they agree; a spot value without an inch unit
+  // ("Mid Base Depth | 43") drops that field; a 0 base at one spot is not shown.
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '48 HRS Summit | 16"', 'Summit Base Depth | 0"', '24 HRS Mid | 9"', '48 HRS Mid | 16"', "Mid Base Depth | 43"]),
+    { new_24_at: { summit: 7, mid: 9 }, new_48: 16 });
+  assert.deepEqual(parseSnow(['Summit Base Depth | 50"', 'Mid Base Depth | 43"']), { base_at: { summit: 50, mid: 43 } });
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '24 HRS Summit | 5"']), {}, "one spot with two values: dropped");
+  assert.deepEqual(parseSnow(['Summit Base Depth | 0"', 'Mid Base Depth | 43"']), { base_at: { mid: 43 } }, "the spot left after a 0 keeps its name");
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"']), { new_24_at: { summit: 7 } }, "a lone spot keeps its name");
+  assert.deepEqual(parseSnow(['48 HRS Summit | 30"', '48 HRS Mid | 28"']), { new_48_at: { summit: 30, mid: 28 } }, "48 h spots have no 24-inch cap, like plain values");
+  assert.deepEqual(parseSnow(['24 HRS Summit | 7"', '24 Hour | 6"']), { new_24: 6 }, "a plain value wins; spots are not mixed in");
   assert.deepEqual(parseSnow(["script status: closed"]), {}, "the page's own text must say closed too");
   assert.deepEqual(parseSnow(["script status: closed", "Uphill travel is closed"]), {}, "a lift or trail line is not the site");
   assert.deepEqual(parseSnow(['Base | 12"', "Base Depth | 6"]), {}, "a unitless conflicting base still conflicts");
@@ -114,7 +130,41 @@ test("SC2: a resort number NOAA plainly contradicts for the same morning is drop
   assert.equal(crossCheckSnow({ read_at, new_24: 8 }, noaa(0)).new_24, undefined);
   assert.equal(crossCheckSnow({ read_at, new_24: 2, new_48: 2 }, noaa(0.3)).new_24, 2, "small differences stay");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(0.9)).new_24, 0);
+  assert.equal(crossCheckSnow({ read_at, new_24_at: { summit: 7, mid: 9 } }, noaa(0.2)).new_24_at, undefined, "S1b: an implausible spot drops the spots");
+  assert.deepEqual(crossCheckSnow({ read_at, new_24_at: { summit: 7, mid: 9 } }, noaa(3)).new_24_at, { summit: 7, mid: 9 });
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-18T12:00:00+00:00")).new_24, 0, "another day's snow is not compared");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, noaa(5, "2026-12-20T00:00:00+00:00")).new_24, 0, "snow after our read is not compared");
   assert.equal(crossCheckSnow({ read_at, new_24: 0 }, null).new_24, 0);
+});
+
+test("S1a R3 parseSnow: the resort's own 'not open yet this season' words, never a bare or season-end closed", async () => {
+  const { parseSnow } = await import("./resort-status.mjs");
+  const liberty = "Currently CLOSED for snow sports. Stay tuned for our Opening Day Announcement!";
+  assert.deepEqual(parseSnow([liberty, "CLOSED", "script total24hr: null"]), { season_not_open: liberty });
+  assert.deepEqual(parseSnow(["We are not yet open for the 2026-27 season."]), { season_not_open: "We are not yet open for the 2026-27 season." });
+  assert.deepEqual(parseSnow(["Not yet open for the 26/27 season"]), { season_not_open: "Not yet open for the 26/27 season" });
+  for (const l of ["Tubing Park is not yet open for the season", "Stay tuned for the opening of the terrain park!", "Read the Opening Day Announcement", "Stay tuned for the opening!", "Closed", "Closed for the season", "closed today", "Telluride Opening Day – April 4, 2027", "Crotched will be closed on 12/28 & 12/29 due to inclement weather!"])
+    assert.deepEqual(parseSnow([l]), {}, l);
+  assert.deepEqual(parseSnow([`script note: ${liberty}`]), {}, "script values never count");
+});
+
+test("S1c parseSnow: the resort's own words that the whole mountain is open or closed today, never a part, a question or a teaser", async () => {
+  const { parseSnow } = await import("./resort-status.mjs");
+  assert.deepEqual(parseSnow(["Lifts open today at 8 AM."]), { today_words: { state: "open", quote: "Lifts open today at 8 AM." } });
+  assert.deepEqual(parseSnow(["All mountain terrain is open today 🌎"]), { today_words: { state: "open", quote: "All mountain terrain is open today" } });
+  const ashland = "Due to Current & Predicted High Wind Conditions, Mt. Ashland Will be Closed to all Guests Today";
+  assert.deepEqual(parseSnow([ashland, "Closed"]), { today_words: { state: "closed", quote: ashland } });
+  for (const l of ["are open today?", "Snowdon Six will be closed today", "The gondola is open today", "Tubing is closed today", "Lift 3 closed today", "closed today",
+    "All terrain is not open today", "28″ of Fresh Snow. 100% Open. Click Here to Read More", "Copper is open for skiing & riding for the 26/27 season!", "Old 40 Bar & Grill: open 7 days a week", "Closed for the Day",
+    "Lifts Open Today", "Lifts Open Today | 0", "Lifts open today: 0 of 7", "Opening Day! Lifts open today at 9", "Beginner lifts open today at 9",
+    "Bear Mountain closed today", "Summit Express lift will be closed for operations today", "North Peak lift closed for operations today", "Mountain Room closed today", "Mountain Kids Club closed today",
+    "Parts of the mountain closed today", "Terrain on the mountain is closed today below midstation", "Several lifts on the mountain will be closed today", "Snowmaking on the mountain is closed today",
+    "Some lifts are open today", "Lifts open today at 10 for passholders only"])
+    assert.equal(parseSnow([l]).today_words, undefined, l);
+  assert.equal(parseSnow(["Lifts open today at 9", "The mountain is closed today"]).today_words, undefined, "open and closed together: none");
+  assert.equal(parseSnow(["Lifts open today at 9", "closed", "script status: closed"]).today_words, undefined, "a site status that disagrees: none");
+  assert.deepEqual(parseSnow(["The mountain is closed today due to wind"]).today_words, { state: "closed", quote: "The mountain is closed today due to wind" });
+  assert.deepEqual(parseSnow(["The resort is open today, 9am to 4pm"]).today_words, { state: "open", quote: "The resort is open today, 9am to 4pm" });
+  assert.equal(parseSnow(["Mount Snow will be closed today"]).today_words?.state, "closed");
+  assert.equal(parseSnow(["script note: Lifts open today"]).today_words, undefined, "script values never count");
 });

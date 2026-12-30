@@ -1,0 +1,4131 @@
+{
+  "schema_version": 1,
+  "site": "family-tripwise",
+  "property": "sc-domain:familytripwise.com",
+  "visibility": "public-summary",
+  "collection_mode": "search-console-api-readonly",
+  "collected_at": "2026-12-24T17:18:50.438Z",
+  "data_through": "2026-12-22",
+  "requested_period_end": "2026-12-22",
+  "completeness": "finalized-conservative",
+  "finalization_basis": "conservative-two-day-lag",
+  "gsc": {
+    "sitemap_status": "Success",
+    "sitemap_last_read": "2026-12-22T23:06:08.602Z",
+    "sitemap_errors": 0,
+    "sitemap_warnings": 0,
+    "discovered_pages": 166,
+    "discovered_videos": 0,
+    "performance": {
+      "status": "finalized",
+      "period_start": "2026-11-25",
+      "period_end": "2026-12-22",
+      "latest_known_impressions": 12275,
+      "latest_known_clicks": 49,
+      "latest_known_ctr_percent": 0.4,
+      "latest_known_average_position": 35.48,
+      "snapshot_date": "2026-12-22",
+      "page_rows": [
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-with-kids.html",
+          "clicks": 4,
+          "impressions": 466,
+          "ctr_percent": 0.86,
+          "average_position": 44.28
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/las-vegas-with-kids.html",
+          "clicks": 3,
+          "impressions": 133,
+          "ctr_percent": 2.26,
+          "average_position": 11.61
+        },
+        {
+          "url": "https://familytripwise.com/holidays/boston-christmas-with-kids.html",
+          "clicks": 3,
+          "impressions": 108,
+          "ctr_percent": 2.78,
+          "average_position": 9.6
+        },
+        {
+          "url": "https://familytripwise.com/holidays/new-york-city-christmas-with-kids.html",
+          "clicks": 3,
+          "impressions": 252,
+          "ctr_percent": 1.19,
+          "average_position": 9.15
+        },
+        {
+          "url": "https://familytripwise.com/holidays/san-diego-christmas-with-kids.html",
+          "clicks": 3,
+          "impressions": 201,
+          "ctr_percent": 1.49,
+          "average_position": 9.31
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-new-york-2027-season-pass.html",
+          "clicks": 2,
+          "impressions": 65,
+          "ctr_percent": 3.08,
+          "average_position": 35.89
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-passes.html",
+          "clicks": 2,
+          "impressions": 77,
+          "ctr_percent": 2.6,
+          "average_position": 16.77
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/chicago-with-kids.html",
+          "clicks": 2,
+          "impressions": 55,
+          "ctr_percent": 3.64,
+          "average_position": 15.45
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/new-york-city-with-kids.html",
+          "clicks": 2,
+          "impressions": 202,
+          "ctr_percent": 0.99,
+          "average_position": 13.19
+        },
+        {
+          "url": "https://familytripwise.com/holidays/chicago-christmas-with-kids.html",
+          "clicks": 2,
+          "impressions": 69,
+          "ctr_percent": 2.9,
+          "average_position": 13.2
+        },
+        {
+          "url": "https://familytripwise.com/holidays/washington-dc-christmas-with-kids.html",
+          "clicks": 2,
+          "impressions": 217,
+          "ctr_percent": 0.92,
+          "average_position": 10.24
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-teens.html",
+          "clicks": 2,
+          "impressions": 109,
+          "ctr_percent": 1.83,
+          "average_position": 22.88
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-antonio-with-kids.html",
+          "clicks": 2,
+          "impressions": 176,
+          "ctr_percent": 1.14,
+          "average_position": 30.99
+        },
+        {
+          "url": "https://familytripwise.com/deals/",
+          "clicks": 1,
+          "impressions": 81,
+          "ctr_percent": 1.23,
+          "average_position": 44.09
+        },
+        {
+          "url": "https://familytripwise.com/deals/atlantis-bahamas-fall-into-paradise.html",
+          "clicks": 1,
+          "impressions": 70,
+          "ctr_percent": 1.43,
+          "average_position": 65.57
+        },
+        {
+          "url": "https://familytripwise.com/deals/norwegian-free-2nd-guest-3rd-4th-free.html",
+          "clicks": 1,
+          "impressions": 33,
+          "ctr_percent": 3.03,
+          "average_position": 12.15
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-san-diego-2027-fun-card.html",
+          "clicks": 1,
+          "impressions": 39,
+          "ctr_percent": 2.56,
+          "average_position": 34.1
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-philadelphia-2027-season-pass.html",
+          "clicks": 1,
+          "impressions": 39,
+          "ctr_percent": 2.56,
+          "average_position": 16
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/san-antonio-with-kids.html",
+          "clicks": 1,
+          "impressions": 118,
+          "ctr_percent": 0.85,
+          "average_position": 10.54
+        },
+        {
+          "url": "https://familytripwise.com/holidays/orlando-christmas-with-kids.html",
+          "clicks": 1,
+          "impressions": 105,
+          "ctr_percent": 0.95,
+          "average_position": 8.56
+        },
+        {
+          "url": "https://familytripwise.com/ski/copper-mountain-conditions.html",
+          "clicks": 1,
+          "impressions": 94,
+          "ctr_percent": 1.06,
+          "average_position": 42.03
+        },
+        {
+          "url": "https://familytripwise.com/ski/killington-conditions.html",
+          "clicks": 1,
+          "impressions": 135,
+          "ctr_percent": 0.74,
+          "average_position": 37.47
+        },
+        {
+          "url": "https://familytripwise.com/ski/mount-snow-conditions.html",
+          "clicks": 1,
+          "impressions": 149,
+          "ctr_percent": 0.67,
+          "average_position": 22.57
+        },
+        {
+          "url": "https://familytripwise.com/ski/seven-springs-conditions.html",
+          "clicks": 1,
+          "impressions": 140,
+          "ctr_percent": 0.71,
+          "average_position": 23.04
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-chicago-with-kids.html",
+          "clicks": 1,
+          "impressions": 40,
+          "ctr_percent": 2.5,
+          "average_position": 7.35
+        },
+        {
+          "url": "https://familytripwise.com/ski/snowbird-conditions.html",
+          "clicks": 1,
+          "impressions": 85,
+          "ctr_percent": 1.18,
+          "average_position": 25.42
+        },
+        {
+          "url": "https://familytripwise.com/ski/terry-peak-conditions.html",
+          "clicks": 1,
+          "impressions": 12,
+          "ctr_percent": 8.33,
+          "average_position": 6.42
+        },
+        {
+          "url": "https://familytripwise.com/ski/vail-conditions.html",
+          "clicks": 1,
+          "impressions": 143,
+          "ctr_percent": 0.7,
+          "average_position": 40.02
+        },
+        {
+          "url": "https://familytripwise.com/terms.html",
+          "clicks": 1,
+          "impressions": 6,
+          "ctr_percent": 16.67,
+          "average_position": 19.83
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/boston-family-hotels.html",
+          "clicks": 1,
+          "impressions": 281,
+          "ctr_percent": 0.36,
+          "average_position": 34.41
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-with-kids.html",
+          "clicks": 1,
+          "impressions": 114,
+          "ctr_percent": 0.88,
+          "average_position": 19.61
+        },
+        {
+          "url": "https://familytripwise.com/",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr_percent": 0,
+          "average_position": 5.37
+        },
+        {
+          "url": "https://familytripwise.com/about.html",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/contributors/apoorva-garg.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 3.43
+        },
+        {
+          "url": "https://familytripwise.com/contributors/miles-rowan.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 9.07
+        },
+        {
+          "url": "https://familytripwise.com/deals/beaches-black-friday-unlocked-2026.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 16.4
+        },
+        {
+          "url": "https://familytripwise.com/deals/beaches-first-passport-credit.html",
+          "clicks": 0,
+          "impressions": 19,
+          "ctr_percent": 0,
+          "average_position": 7.53
+        },
+        {
+          "url": "https://familytripwise.com/deals/black-friday-family-travel-deals.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 8.67
+        },
+        {
+          "url": "https://familytripwise.com/deals/busch-gardens-passes.html",
+          "clicks": 0,
+          "impressions": 52,
+          "ctr_percent": 0,
+          "average_position": 23.62
+        },
+        {
+          "url": "https://familytripwise.com/deals/busch-gardens-tampa-2027-fun-card.html",
+          "clicks": 0,
+          "impressions": 52,
+          "ctr_percent": 0,
+          "average_position": 38.23
+        },
+        {
+          "url": "https://familytripwise.com/deals/club-med-all-inclusive-kids-under-4.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 10
+        },
+        {
+          "url": "https://familytripwise.com/deals/deer-valley-kids-ski-free-week.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 43.7
+        },
+        {
+          "url": "https://familytripwise.com/deals/great-wolf-lodge-fall-flash-sale.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/deals/great-wolf-lodge-november-web-sale.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 13.78
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-california-hotel-kids-tickets-39.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 7.2
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-florida-annual-pass.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 7
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-florida-hotel-kids-tickets-39.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 9
+        },
+        {
+          "url": "https://familytripwise.com/deals/margaritaville-at-sea-black-friday-early-access.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 9.64
+        },
+        {
+          "url": "https://familytripwise.com/deals/msc-cruises-35-off-kids-sail-free.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/deals/royal-caribbean-kids-sail-free.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 7
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-orlando-2027-fun-card.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 7.67
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-passes.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 15.73
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-san-antonio-2027-season-pass.html",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_percent": 0,
+          "average_position": 16.9
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-passes.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 7
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-san-diego-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 17.78
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-fiesta-texas-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 7.67
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-adventure-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 8.67
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-america-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 62,
+          "ctr_percent": 0,
+          "average_position": 10.44
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-passes.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 4.2
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/boston-with-kids.html",
+          "clicks": 0,
+          "impressions": 74,
+          "ctr_percent": 0,
+          "average_position": 10.23
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/san-diego-with-kids.html",
+          "clicks": 0,
+          "impressions": 43,
+          "ctr_percent": 0,
+          "average_position": 29.21
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/washington-dc-with-kids.html",
+          "clicks": 0,
+          "impressions": 86,
+          "ctr_percent": 0,
+          "average_position": 25.73
+        },
+        {
+          "url": "https://familytripwise.com/holidays/las-vegas-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 35,
+          "ctr_percent": 0,
+          "average_position": 16.11
+        },
+        {
+          "url": "https://familytripwise.com/holidays/san-antonio-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 122,
+          "ctr_percent": 0,
+          "average_position": 11.48
+        },
+        {
+          "url": "https://familytripwise.com/holidays/theme-park-christmas-events-with-kids.html",
+          "clicks": 0,
+          "impressions": 47,
+          "ctr_percent": 0,
+          "average_position": 9.13
+        },
+        {
+          "url": "https://familytripwise.com/privacy.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 18.4
+        },
+        {
+          "url": "https://familytripwise.com/ski/afton-alps-conditions.html",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_percent": 0,
+          "average_position": 9.17
+        },
+        {
+          "url": "https://familytripwise.com/ski/alta-conditions.html",
+          "clicks": 0,
+          "impressions": 48,
+          "ctr_percent": 0,
+          "average_position": 50.38
+        },
+        {
+          "url": "https://familytripwise.com/ski/arapahoe-basin-conditions.html",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr_percent": 0,
+          "average_position": 53.65
+        },
+        {
+          "url": "https://familytripwise.com/ski/bear-creek-conditions.html",
+          "clicks": 0,
+          "impressions": 52,
+          "ctr_percent": 0,
+          "average_position": 17.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/beech-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 9.25
+        },
+        {
+          "url": "https://familytripwise.com/ski/bogus-basin-conditions.html",
+          "clicks": 0,
+          "impressions": 61,
+          "ctr_percent": 0,
+          "average_position": 32.57
+        },
+        {
+          "url": "https://familytripwise.com/ski/breckenridge-conditions.html",
+          "clicks": 0,
+          "impressions": 45,
+          "ctr_percent": 0,
+          "average_position": 43.33
+        },
+        {
+          "url": "https://familytripwise.com/ski/bridger-bowl-conditions.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 24.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/bromley-conditions.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 11.08
+        },
+        {
+          "url": "https://familytripwise.com/ski/buck-hill-conditions.html",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_percent": 0,
+          "average_position": 11
+        },
+        {
+          "url": "https://familytripwise.com/ski/canaan-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 9.4
+        },
+        {
+          "url": "https://familytripwise.com/ski/crested-butte-conditions.html",
+          "clicks": 0,
+          "impressions": 74,
+          "ctr_percent": 0,
+          "average_position": 51.05
+        },
+        {
+          "url": "https://familytripwise.com/ski/crotched-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_percent": 0,
+          "average_position": 31.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/deer-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 55,
+          "ctr_percent": 0,
+          "average_position": 27.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/dodge-ridge-conditions.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 78
+        },
+        {
+          "url": "https://familytripwise.com/ski/granby-ranch-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 33.33
+        },
+        {
+          "url": "https://familytripwise.com/ski/grand-targhee-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 24
+        },
+        {
+          "url": "https://familytripwise.com/ski/greek-peak-conditions.html",
+          "clicks": 0,
+          "impressions": 24,
+          "ctr_percent": 0,
+          "average_position": 19.04
+        },
+        {
+          "url": "https://familytripwise.com/ski/heavenly-conditions.html",
+          "clicks": 0,
+          "impressions": 207,
+          "ctr_percent": 0,
+          "average_position": 42.84
+        },
+        {
+          "url": "https://familytripwise.com/ski/hidden-valley-pa-conditions.html",
+          "clicks": 0,
+          "impressions": 34,
+          "ctr_percent": 0,
+          "average_position": 22.32
+        },
+        {
+          "url": "https://familytripwise.com/ski/holiday-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 84,
+          "ctr_percent": 0,
+          "average_position": 22.68
+        },
+        {
+          "url": "https://familytripwise.com/ski/jack-frost-big-boulder-conditions.html",
+          "clicks": 0,
+          "impressions": 26,
+          "ctr_percent": 0,
+          "average_position": 34.92
+        },
+        {
+          "url": "https://familytripwise.com/ski/jackson-hole-conditions.html",
+          "clicks": 0,
+          "impressions": 108,
+          "ctr_percent": 0,
+          "average_position": 19.94
+        },
+        {
+          "url": "https://familytripwise.com/ski/jay-peak-conditions.html",
+          "clicks": 0,
+          "impressions": 155,
+          "ctr_percent": 0,
+          "average_position": 35.46
+        },
+        {
+          "url": "https://familytripwise.com/ski/keystone-conditions.html",
+          "clicks": 0,
+          "impressions": 164,
+          "ctr_percent": 0,
+          "average_position": 35.05
+        },
+        {
+          "url": "https://familytripwise.com/ski/kirkwood-conditions.html",
+          "clicks": 0,
+          "impressions": 66,
+          "ctr_percent": 0,
+          "average_position": 38.59
+        },
+        {
+          "url": "https://familytripwise.com/ski/liberty-conditions.html",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr_percent": 0,
+          "average_position": 35.71
+        },
+        {
+          "url": "https://familytripwise.com/ski/lutsen-mountains-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 25.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/massanutten-conditions.html",
+          "clicks": 0,
+          "impressions": 23,
+          "ctr_percent": 0,
+          "average_position": 20.43
+        },
+        {
+          "url": "https://familytripwise.com/ski/monarch-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 58.18
+        },
+        {
+          "url": "https://familytripwise.com/ski/mt-bachelor-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 23.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/northstar-conditions.html",
+          "clicks": 0,
+          "impressions": 102,
+          "ctr_percent": 0,
+          "average_position": 26.41
+        },
+        {
+          "url": "https://familytripwise.com/ski/park-city-conditions.html",
+          "clicks": 0,
+          "impressions": 90,
+          "ctr_percent": 0,
+          "average_position": 52.98
+        },
+        {
+          "url": "https://familytripwise.com/ski/powder-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 35.86
+        },
+        {
+          "url": "https://familytripwise.com/ski/powderhorn-conditions.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 14
+        },
+        {
+          "url": "https://familytripwise.com/ski/sierra-at-tahoe-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 9.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/sipapu-conditions.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 10.08
+        },
+        {
+          "url": "https://familytripwise.com/ski/ski-santa-fe-conditions.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 9
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-boston-with-kids.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 20.14
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_percent": 0,
+          "average_position": 8.84
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 119,
+          "ctr_percent": 0,
+          "average_position": 21.6
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-washington-dc-with-kids.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 8.8
+        },
+        {
+          "url": "https://familytripwise.com/ski/snow-trails-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 27.6
+        },
+        {
+          "url": "https://familytripwise.com/ski/snow-tubing-near-new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 27,
+          "ctr_percent": 0,
+          "average_position": 22.56
+        },
+        {
+          "url": "https://familytripwise.com/ski/snowbasin-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 39.27
+        },
+        {
+          "url": "https://familytripwise.com/ski/solitude-conditions.html",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_percent": 0,
+          "average_position": 38.75
+        },
+        {
+          "url": "https://familytripwise.com/ski/stevens-pass-conditions.html",
+          "clicks": 0,
+          "impressions": 62,
+          "ctr_percent": 0,
+          "average_position": 34.16
+        },
+        {
+          "url": "https://familytripwise.com/ski/stowe-conditions.html",
+          "clicks": 0,
+          "impressions": 66,
+          "ctr_percent": 0,
+          "average_position": 56.91
+        },
+        {
+          "url": "https://familytripwise.com/ski/stratton-conditions.html",
+          "clicks": 0,
+          "impressions": 283,
+          "ctr_percent": 0,
+          "average_position": 16.79
+        },
+        {
+          "url": "https://familytripwise.com/ski/sugarbush-conditions.html",
+          "clicks": 0,
+          "impressions": 65,
+          "ctr_percent": 0,
+          "average_position": 31.69
+        },
+        {
+          "url": "https://familytripwise.com/ski/tamarack-conditions.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 9.38
+        },
+        {
+          "url": "https://familytripwise.com/ski/taos-ski-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 73.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/telluride-conditions.html",
+          "clicks": 0,
+          "impressions": 53,
+          "ctr_percent": 0,
+          "average_position": 36.85
+        },
+        {
+          "url": "https://familytripwise.com/ski/timberline-conditions.html",
+          "clicks": 0,
+          "impressions": 83,
+          "ctr_percent": 0,
+          "average_position": 29.29
+        },
+        {
+          "url": "https://familytripwise.com/ski/white-pass-conditions.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 20.77
+        },
+        {
+          "url": "https://familytripwise.com/ski/whitefish-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 33.25
+        },
+        {
+          "url": "https://familytripwise.com/ski/wildcat-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 12.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/wilmot-conditions.html",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_percent": 0,
+          "average_position": 11.38
+        },
+        {
+          "url": "https://familytripwise.com/ski/windham-conditions.html",
+          "clicks": 0,
+          "impressions": 100,
+          "ctr_percent": 0,
+          "average_position": 20.11
+        },
+        {
+          "url": "https://familytripwise.com/ski/winter-park-conditions.html",
+          "clicks": 0,
+          "impressions": 150,
+          "ctr_percent": 0,
+          "average_position": 44.15
+        },
+        {
+          "url": "https://familytripwise.com/ski/wintergreen-conditions.html",
+          "clicks": 0,
+          "impressions": 27,
+          "ctr_percent": 0,
+          "average_position": 11.37
+        },
+        {
+          "url": "https://familytripwise.com/ski/winterplace-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 57.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/wolf-creek-conditions.html",
+          "clicks": 0,
+          "impressions": 58,
+          "ctr_percent": 0,
+          "average_position": 26.12
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/chicago-with-kids.html",
+          "clicks": 0,
+          "impressions": 94,
+          "ctr_percent": 0,
+          "average_position": 35.1
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/chicago-with-teens.html",
+          "clicks": 0,
+          "impressions": 107,
+          "ctr_percent": 0,
+          "average_position": 45.83
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_percent": 0,
+          "average_position": 43.48
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/las-vegas-with-teens.html",
+          "clicks": 0,
+          "impressions": 360,
+          "ctr_percent": 0,
+          "average_position": 43.57
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 268,
+          "ctr_percent": 0,
+          "average_position": 38.38
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/new-york-city-with-teens.html",
+          "clicks": 0,
+          "impressions": 168,
+          "ctr_percent": 0,
+          "average_position": 62.93
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/orlando-with-kids.html",
+          "clicks": 0,
+          "impressions": 417,
+          "ctr_percent": 0,
+          "average_position": 61.05
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-antonio-with-kids.html",
+          "clicks": 0,
+          "impressions": 129,
+          "ctr_percent": 0,
+          "average_position": 44.71
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-antonio-with-teens.html",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_percent": 0,
+          "average_position": 31.19
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-kids.html",
+          "clicks": 0,
+          "impressions": 263,
+          "ctr_percent": 0,
+          "average_position": 63.7
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-toddlers.html",
+          "clicks": 0,
+          "impressions": 68,
+          "ctr_percent": 0,
+          "average_position": 29.9
+        },
+        {
+          "url": "https://familytripwise.com/this-week/",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_percent": 0,
+          "average_position": 9
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/boston-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_percent": 0,
+          "average_position": 39.1
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
+          "clicks": 0,
+          "impressions": 200,
+          "ctr_percent": 0,
+          "average_position": 44.91
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 49,
+          "ctr_percent": 0,
+          "average_position": 27.29
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-family-hotels.html",
+          "clicks": 0,
+          "impressions": 198,
+          "ctr_percent": 0,
+          "average_position": 54.81
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-with-kids.html",
+          "clicks": 0,
+          "impressions": 90,
+          "ctr_percent": 0,
+          "average_position": 30.09
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 105,
+          "ctr_percent": 0,
+          "average_position": 21.01
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-family-hotels.html",
+          "clicks": 0,
+          "impressions": 306,
+          "ctr_percent": 0,
+          "average_position": 64.94
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 61,
+          "ctr_percent": 0,
+          "average_position": 10.59
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/london-family-hotels.html",
+          "clicks": 0,
+          "impressions": 34,
+          "ctr_percent": 0,
+          "average_position": 31.65
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 271,
+          "ctr_percent": 0,
+          "average_position": 49.76
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-family-hotels.html",
+          "clicks": 0,
+          "impressions": 346,
+          "ctr_percent": 0,
+          "average_position": 66.95
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/orlando-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 115,
+          "ctr_percent": 0,
+          "average_position": 24.26
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
+          "clicks": 0,
+          "impressions": 282,
+          "ctr_percent": 0,
+          "average_position": 56.62
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/puerto-vallarta-family-resorts.html",
+          "clicks": 0,
+          "impressions": 187,
+          "ctr_percent": 0,
+          "average_position": 37.32
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-antonio-family-hotels.html",
+          "clicks": 0,
+          "impressions": 61,
+          "ctr_percent": 0,
+          "average_position": 46.64
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 46,
+          "ctr_percent": 0,
+          "average_position": 19.74
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-family-hotels.html",
+          "clicks": 0,
+          "impressions": 263,
+          "ctr_percent": 0,
+          "average_position": 62.02
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/washington-dc-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr_percent": 0,
+          "average_position": 64.06
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/washington-dc-family-hotels.html",
+          "clicks": 0,
+          "impressions": 303,
+          "ctr_percent": 0,
+          "average_position": 42.19
+        }
+      ],
+      "page_rows_omitted": 4
+    },
+    "fresh_performance": {
+      "status": "preliminary",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-24",
+      "page_rows": [
+        {
+          "url": "https://familytripwise.com/holidays/boston-christmas-with-kids.html",
+          "clicks": 2,
+          "impressions": 35,
+          "ctr_percent": 5.71,
+          "average_position": 9.69
+        },
+        {
+          "url": "https://familytripwise.com/holidays/orlando-christmas-with-kids.html",
+          "clicks": 1,
+          "impressions": 9,
+          "ctr_percent": 11.11,
+          "average_position": 7.67
+        },
+        {
+          "url": "https://familytripwise.com/holidays/washington-dc-christmas-with-kids.html",
+          "clicks": 1,
+          "impressions": 25,
+          "ctr_percent": 4,
+          "average_position": 9.64
+        },
+        {
+          "url": "https://familytripwise.com/ski/terry-peak-conditions.html",
+          "clicks": 1,
+          "impressions": 9,
+          "ctr_percent": 11.11,
+          "average_position": 5.78
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-teens.html",
+          "clicks": 1,
+          "impressions": 13,
+          "ctr_percent": 7.69,
+          "average_position": 9.23
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/boston-family-hotels.html",
+          "clicks": 1,
+          "impressions": 41,
+          "ctr_percent": 2.44,
+          "average_position": 30.02
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-with-kids.html",
+          "clicks": 1,
+          "impressions": 27,
+          "ctr_percent": 3.7,
+          "average_position": 52.93
+        },
+        {
+          "url": "https://familytripwise.com/",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 6.57
+        },
+        {
+          "url": "https://familytripwise.com/about.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 4
+        },
+        {
+          "url": "https://familytripwise.com/contributors/apoorva-garg.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 2.83
+        },
+        {
+          "url": "https://familytripwise.com/contributors/miles-rowan.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 4.5
+        },
+        {
+          "url": "https://familytripwise.com/deals/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 24.44
+        },
+        {
+          "url": "https://familytripwise.com/deals/atlantis-bahamas-fall-into-paradise.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 86
+        },
+        {
+          "url": "https://familytripwise.com/deals/beaches-black-friday-unlocked-2026.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 5
+        },
+        {
+          "url": "https://familytripwise.com/deals/busch-gardens-tampa-2027-fun-card.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 46.8
+        },
+        {
+          "url": "https://familytripwise.com/deals/club-med-all-inclusive-kids-under-4.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 9
+        },
+        {
+          "url": "https://familytripwise.com/deals/great-wolf-lodge-november-web-sale.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 1
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-florida-annual-pass.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 7
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-new-york-2027-season-pass.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 30.75
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-passes.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/deals/msc-cruises-35-off-kids-sail-free.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/deals/norwegian-free-2nd-guest-3rd-4th-free.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 13.75
+        },
+        {
+          "url": "https://familytripwise.com/deals/royal-caribbean-kids-sail-free.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 7
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-orlando-2027-fun-card.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 7.67
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-passes.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 11
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-san-antonio-2027-season-pass.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 7.33
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-san-diego-2027-fun-card.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 55
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-passes.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 12
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-philadelphia-2027-season-pass.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 6.33
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-san-diego-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-fiesta-texas-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 2
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-adventure-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 7.33
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-america-2027-silver-pass.html",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_percent": 0,
+          "average_position": 7.5
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-passes.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 4
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/boston-with-kids.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 9.2
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/chicago-with-kids.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 7.5
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr_percent": 0,
+          "average_position": 9.5
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr_percent": 0,
+          "average_position": 8.93
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/san-antonio-with-kids.html",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr_percent": 0,
+          "average_position": 9.81
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/san-diego-with-kids.html",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_percent": 0,
+          "average_position": 7.25
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/washington-dc-with-kids.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 20.62
+        },
+        {
+          "url": "https://familytripwise.com/holidays/chicago-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 26,
+          "ctr_percent": 0,
+          "average_position": 8.73
+        },
+        {
+          "url": "https://familytripwise.com/holidays/las-vegas-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 18.25
+        },
+        {
+          "url": "https://familytripwise.com/holidays/new-york-city-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 52,
+          "ctr_percent": 0,
+          "average_position": 8.81
+        },
+        {
+          "url": "https://familytripwise.com/holidays/san-antonio-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 38,
+          "ctr_percent": 0,
+          "average_position": 11.32
+        },
+        {
+          "url": "https://familytripwise.com/holidays/san-diego-christmas-with-kids.html",
+          "clicks": 0,
+          "impressions": 23,
+          "ctr_percent": 0,
+          "average_position": 7.83
+        },
+        {
+          "url": "https://familytripwise.com/holidays/theme-park-christmas-events-with-kids.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 4.75
+        },
+        {
+          "url": "https://familytripwise.com/privacy.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 2
+        },
+        {
+          "url": "https://familytripwise.com/ski/afton-alps-conditions.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 9.33
+        },
+        {
+          "url": "https://familytripwise.com/ski/alta-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 49
+        },
+        {
+          "url": "https://familytripwise.com/ski/arapahoe-basin-conditions.html",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_percent": 0,
+          "average_position": 18.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/bear-creek-conditions.html",
+          "clicks": 0,
+          "impressions": 36,
+          "ctr_percent": 0,
+          "average_position": 11.44
+        },
+        {
+          "url": "https://familytripwise.com/ski/beech-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 9.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/bogus-basin-conditions.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/ski/breckenridge-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 62.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/bridger-bowl-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 10.9
+        },
+        {
+          "url": "https://familytripwise.com/ski/bromley-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 10.4
+        },
+        {
+          "url": "https://familytripwise.com/ski/buck-hill-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 11.83
+        },
+        {
+          "url": "https://familytripwise.com/ski/canaan-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 9.4
+        },
+        {
+          "url": "https://familytripwise.com/ski/copper-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 35.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/crested-butte-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 20.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/crotched-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 14.75
+        },
+        {
+          "url": "https://familytripwise.com/ski/deer-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 26.45
+        },
+        {
+          "url": "https://familytripwise.com/ski/granby-ranch-conditions.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 11
+        },
+        {
+          "url": "https://familytripwise.com/ski/greek-peak-conditions.html",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr_percent": 0,
+          "average_position": 10.94
+        },
+        {
+          "url": "https://familytripwise.com/ski/heavenly-conditions.html",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr_percent": 0,
+          "average_position": 25.35
+        },
+        {
+          "url": "https://familytripwise.com/ski/hidden-valley-pa-conditions.html",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr_percent": 0,
+          "average_position": 10.53
+        },
+        {
+          "url": "https://familytripwise.com/ski/holiday-valley-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 8.17
+        },
+        {
+          "url": "https://familytripwise.com/ski/jack-frost-big-boulder-conditions.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 16.56
+        },
+        {
+          "url": "https://familytripwise.com/ski/jackson-hole-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 20.33
+        },
+        {
+          "url": "https://familytripwise.com/ski/jay-peak-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 39
+        },
+        {
+          "url": "https://familytripwise.com/ski/keystone-conditions.html",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr_percent": 0,
+          "average_position": 63.61
+        },
+        {
+          "url": "https://familytripwise.com/ski/killington-conditions.html",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_percent": 0,
+          "average_position": 59.63
+        },
+        {
+          "url": "https://familytripwise.com/ski/kirkwood-conditions.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 33.11
+        },
+        {
+          "url": "https://familytripwise.com/ski/liberty-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 44.4
+        },
+        {
+          "url": "https://familytripwise.com/ski/lutsen-mountains-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 11.6
+        },
+        {
+          "url": "https://familytripwise.com/ski/massanutten-conditions.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 10.54
+        },
+        {
+          "url": "https://familytripwise.com/ski/monarch-conditions.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 7.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/mount-snow-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 21.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/northstar-conditions.html",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr_percent": 0,
+          "average_position": 34.11
+        },
+        {
+          "url": "https://familytripwise.com/ski/okemo-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 18.45
+        },
+        {
+          "url": "https://familytripwise.com/ski/park-city-conditions.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 33
+        },
+        {
+          "url": "https://familytripwise.com/ski/powder-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 11.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/powderhorn-conditions.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 14
+        },
+        {
+          "url": "https://familytripwise.com/ski/seven-springs-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 28.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/sierra-at-tahoe-conditions.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 9
+        },
+        {
+          "url": "https://familytripwise.com/ski/sipapu-conditions.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 9.29
+        },
+        {
+          "url": "https://familytripwise.com/ski/ski-santa-fe-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 38.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-boston-with-kids.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 11
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-chicago-with-kids.html",
+          "clicks": 0,
+          "impressions": 24,
+          "ctr_percent": 0,
+          "average_position": 10
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr_percent": 0,
+          "average_position": 9.06
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr_percent": 0,
+          "average_position": 12.89
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-washington-dc-with-kids.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 6
+        },
+        {
+          "url": "https://familytripwise.com/ski/snow-trails-conditions.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 33.11
+        },
+        {
+          "url": "https://familytripwise.com/ski/snow-tubing-near-new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 3.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/snowbasin-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 22.4
+        },
+        {
+          "url": "https://familytripwise.com/ski/snowbird-conditions.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 29.6
+        },
+        {
+          "url": "https://familytripwise.com/ski/solitude-conditions.html",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0,
+          "average_position": 56.75
+        },
+        {
+          "url": "https://familytripwise.com/ski/stevens-pass-conditions.html",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr_percent": 0,
+          "average_position": 40
+        },
+        {
+          "url": "https://familytripwise.com/ski/stowe-conditions.html",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_percent": 0,
+          "average_position": 68
+        },
+        {
+          "url": "https://familytripwise.com/ski/stratton-conditions.html",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_percent": 0,
+          "average_position": 13.42
+        },
+        {
+          "url": "https://familytripwise.com/ski/sugarbush-conditions.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 9.5
+        },
+        {
+          "url": "https://familytripwise.com/ski/tamarack-conditions.html",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr_percent": 0,
+          "average_position": 14.07
+        },
+        {
+          "url": "https://familytripwise.com/ski/telluride-conditions.html",
+          "clicks": 0,
+          "impressions": 13,
+          "ctr_percent": 0,
+          "average_position": 22.15
+        },
+        {
+          "url": "https://familytripwise.com/ski/timberline-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 41.18
+        },
+        {
+          "url": "https://familytripwise.com/ski/vail-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 59.45
+        },
+        {
+          "url": "https://familytripwise.com/ski/white-pass-conditions.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 10.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/whitefish-mountain-conditions.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 20.67
+        },
+        {
+          "url": "https://familytripwise.com/ski/wildcat-conditions.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 10.2
+        },
+        {
+          "url": "https://familytripwise.com/ski/wilmot-conditions.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 17.11
+        },
+        {
+          "url": "https://familytripwise.com/ski/windham-conditions.html",
+          "clicks": 0,
+          "impressions": 19,
+          "ctr_percent": 0,
+          "average_position": 13.37
+        },
+        {
+          "url": "https://familytripwise.com/ski/winter-park-conditions.html",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 50
+        },
+        {
+          "url": "https://familytripwise.com/ski/wintergreen-conditions.html",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr_percent": 0,
+          "average_position": 9.3
+        },
+        {
+          "url": "https://familytripwise.com/ski/winterplace-conditions.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 5
+        },
+        {
+          "url": "https://familytripwise.com/ski/wolf-creek-conditions.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 38.45
+        },
+        {
+          "url": "https://familytripwise.com/terms.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 5
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/chicago-with-kids.html",
+          "clicks": 0,
+          "impressions": 24,
+          "ctr_percent": 0,
+          "average_position": 24.08
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/chicago-with-teens.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 32
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 8
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/las-vegas-with-teens.html",
+          "clicks": 0,
+          "impressions": 39,
+          "ctr_percent": 0,
+          "average_position": 45.67
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 10
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/new-york-city-with-teens.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 78.4
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/orlando-with-kids.html",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr_percent": 0,
+          "average_position": 42.14
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-antonio-with-kids.html",
+          "clicks": 0,
+          "impressions": 34,
+          "ctr_percent": 0,
+          "average_position": 61.76
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-antonio-with-teens.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 8.8
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-kids.html",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_percent": 0,
+          "average_position": 15.67
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-toddlers.html",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_percent": 0,
+          "average_position": 40
+        },
+        {
+          "url": "https://familytripwise.com/this-week/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_percent": 0,
+          "average_position": 7.5
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/boston-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr_percent": 0,
+          "average_position": 36.24
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
+          "clicks": 0,
+          "impressions": 45,
+          "ctr_percent": 0,
+          "average_position": 50.73
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr_percent": 0,
+          "average_position": 7.15
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-family-hotels.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 34.33
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-with-kids.html",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr_percent": 0,
+          "average_position": 30
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 32,
+          "ctr_percent": 0,
+          "average_position": 19.94
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-family-hotels.html",
+          "clicks": 0,
+          "impressions": 35,
+          "ctr_percent": 0,
+          "average_position": 63.51
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-with-kids.html",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0,
+          "average_position": 13.2
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 53,
+          "ctr_percent": 0,
+          "average_position": 27.26
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-family-hotels.html",
+          "clicks": 0,
+          "impressions": 47,
+          "ctr_percent": 0,
+          "average_position": 65.89
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-with-kids.html",
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_percent": 0,
+          "average_position": 20
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/orlando-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 43,
+          "ctr_percent": 0,
+          "average_position": 28.16
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
+          "clicks": 0,
+          "impressions": 30,
+          "ctr_percent": 0,
+          "average_position": 50.97
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/puerto-vallarta-family-resorts.html",
+          "clicks": 0,
+          "impressions": 29,
+          "ctr_percent": 0,
+          "average_position": 49.52
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-antonio-family-hotels.html",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr_percent": 0,
+          "average_position": 32.18
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-antonio-with-kids.html",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0,
+          "average_position": 43.67
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-family-hotel-rooms.html",
+          "clicks": 0,
+          "impressions": 33,
+          "ctr_percent": 0,
+          "average_position": 22.94
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-family-hotels.html",
+          "clicks": 0,
+          "impressions": 44,
+          "ctr_percent": 0,
+          "average_position": 62.77
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/washington-dc-family-hotels.html",
+          "clicks": 0,
+          "impressions": 48,
+          "ctr_percent": 0,
+          "average_position": 41.13
+        }
+      ],
+      "page_rows_omitted": 2
+    },
+    "priority_inspection": {
+      "inspected": 190,
+      "indexed": 166,
+      "not_indexed": 24,
+      "not_indexed_urls": [
+        "https://familytripwise.com/deals/six-flags-great-adventure-gold-pass-silver-price.html",
+        "https://familytripwise.com/deals/six-flags-fiesta-texas-gold-pass-silver-price.html",
+        "https://familytripwise.com/deals/six-flags-great-america-gold-pass-silver-price.html",
+        "https://familytripwise.com/deals/atlantis-bahamas-cyber-sale-2026.html",
+        "https://familytripwise.com/ski/hunter-mountain-conditions.html",
+        "https://familytripwise.com/ski/bear-valley-conditions.html",
+        "https://familytripwise.com/ski/beaver-creek-conditions.html",
+        "https://familytripwise.com/ski/boreal-conditions.html",
+        "https://familytripwise.com/ski/boston-mills-brandywine-conditions.html",
+        "https://familytripwise.com/ski/brian-head-conditions.html",
+        "https://familytripwise.com/ski/caberfae-peaks-conditions.html",
+        "https://familytripwise.com/ski/crystal-mountain-conditions.html",
+        "https://familytripwise.com/ski/diamond-peak-conditions.html",
+        "https://familytripwise.com/ski/donner-ski-ranch-conditions.html",
+        "https://familytripwise.com/ski/great-divide-conditions.html",
+        "https://familytripwise.com/ski/mad-river-mountain-conditions.html",
+        "https://familytripwise.com/ski/mount-sunapee-conditions.html",
+        "https://familytripwise.com/ski/mt-ashland-conditions.html",
+        "https://familytripwise.com/ski/mt-brighton-conditions.html",
+        "https://familytripwise.com/ski/schweitzer-conditions.html",
+        "https://familytripwise.com/ski/spirit-mountain-conditions.html",
+        "https://familytripwise.com/ski/summit-at-snoqualmie-conditions.html",
+        "https://familytripwise.com/ski/wisp-conditions.html",
+        "https://familytripwise.com/ski/"
+      ],
+      "unknown": 0,
+      "unknown_urls": [],
+      "indexing_requested": false,
+      "urls": [
+        {
+          "url": "https://familytripwise.com/",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-21T15:01:25Z"
+        },
+        {
+          "url": "https://familytripwise.com/about.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:30:07Z"
+        },
+        {
+          "url": "https://familytripwise.com/contributors/miles-rowan.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:54:23Z"
+        },
+        {
+          "url": "https://familytripwise.com/contributors/apoorva-garg.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T09:48:39Z"
+        },
+        {
+          "url": "https://familytripwise.com/privacy.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:57:21Z"
+        },
+        {
+          "url": "https://familytripwise.com/terms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T20:02:16Z"
+        },
+        {
+          "url": "https://familytripwise.com/this-week/",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-08T02:48:32Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/theme-park-christmas-events-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T00:30:21Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/holiday-hotel-prices-family-of-4.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-17T03:11:19Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/san-diego-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-17T06:48:17Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/new-york-city-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-18T21:23:39Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/chicago-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T03:56:22Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/orlando-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:55:07Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/san-antonio-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-09T04:41:45Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/washington-dc-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:22:43Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:23:57Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/royal-caribbean-kids-sail-free.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-02T01:21:53Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/great-wolf-lodge-fall-flash-sale.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-06T12:15:02Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/beaches-first-passport-credit.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-10T16:40:26Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/black-friday-family-travel-deals.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T13:15:43Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-passes.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T00:24:10Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-passes.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T01:09:56Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-passes.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T01:14:54Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-passes.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T01:20:47Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/busch-gardens-passes.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T01:05:43Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/club-med-all-inclusive-kids-under-4.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-08T01:30:05Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-orlando-2027-fun-card.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-03T11:14:46Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-san-diego-2027-fun-card.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-09T09:15:14Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/seaworld-san-antonio-2027-season-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-03T05:19:19Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-fiesta-texas-2027-silver-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-06T23:33:15Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-america-2027-silver-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T08:03:35Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-adventure-2027-silver-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-08T04:13:15Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-adventure-gold-pass-silver-price.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/deals/disneyland-southern-california-resident-tickets.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-24T17:07:55Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-fiesta-texas-gold-pass-silver-price.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/deals/six-flags-great-america-gold-pass-silver-price.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-san-diego-2027-silver-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T13:01:19Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/deer-valley-kids-ski-free-week.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T02:01:24Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/beaches-black-friday-unlocked-2026.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-06T21:11:52Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/great-wolf-lodge-november-web-sale.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-08T16:19:33Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/great-wolf-lodge-early-black-friday-sale.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-10T04:47:32Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/busch-gardens-tampa-2027-fun-card.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-16T22:17:27Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/busch-gardens-williamsburg-2027-fun-card.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-21T21:58:02Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/margaritaville-at-sea-black-friday-early-access.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T05:08:38Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/norwegian-free-2nd-guest-3rd-4th-free.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-09T01:31:34Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/msc-cruises-35-off-kids-sail-free.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T12:18:10Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-california-hotel-kids-tickets-39.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-02T01:19:01Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-florida-hotel-kids-tickets-39.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-03T10:36:54Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/sesame-place-philadelphia-2027-season-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T09:44:58Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/atlantis-bahamas-fall-into-paradise.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-03T11:16:30Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/atlantis-bahamas-cyber-sale-2026.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Crawled - currently not indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-27T00:46:59Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-new-york-2027-season-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-28T04:07:48Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-california-annual-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-23T01:23:46Z"
+        },
+        {
+          "url": "https://familytripwise.com/deals/legoland-florida-annual-pass.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-22T18:39:06Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T10:18:05Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:54:53Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-06T03:48:24Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T17:53:23Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-21T20:53:46Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:56:14Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-01T09:25:59Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:28:09Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/orlando-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:55:11Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T19:06:16Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-16T22:48:24Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/boston-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:47:27Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/washington-dc-family-hotel-rooms.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T04:12:59Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-antonio-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T21:19:06Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/chicago-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T10:06:03Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/chicago-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-21T14:13:29Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/chicago-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:22:38Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-antonio-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:27:46Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-antonio-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T10:34:11Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/san-antonio-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T21:11:06Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-10-27T14:06:28Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/san-diego-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:21:56Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/san-diego-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:58:15Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/las-vegas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T03:16:58Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/las-vegas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-21T23:03:24Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/las-vegas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T01:42:36Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/new-york-city-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:37:21Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/new-york-city-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T14:42:07Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/new-york-city-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T19:51:39Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/chicago-with-teens.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T03:45:18Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/las-vegas-with-teens.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-28T12:41:27Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/new-york-city-with-teens.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:47:47Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-teens.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T01:36:58Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-diego-with-toddlers.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:55:29Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/san-antonio-with-teens.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-10-12T22:03:55Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/washington-dc-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:03:28Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/washington-dc-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:53:58Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/boston-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T03:56:45Z"
+        },
+        {
+          "url": "https://familytripwise.com/family-itinerary/boston-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:44:47Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/puerto-vallarta-family-resorts.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:56:56Z"
+        },
+        {
+          "url": "https://familytripwise.com/things-to-do/orlando-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-08T22:58:48Z"
+        },
+        {
+          "url": "https://familytripwise.com/where-to-stay/london-family-hotels.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T20:21:25Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-new-york-city-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:54:54Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-boston-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-25T15:25:18Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-chicago-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:52:11Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-washington-dc-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-26T11:20:02Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/skiing-near-las-vegas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:40:18Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/snow-tubing-near-new-york-city-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:38:49Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/okemo-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:55:27Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/mount-snow-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:48:12Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/hunter-mountain-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/windham-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:30:55Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/killington-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T10:10:17Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/jay-peak-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-22T23:09:00Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/stowe-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T19:12:30Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/sugarbush-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T22:11:13Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/stratton-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T19:24:46Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/seven-springs-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T07:42:43Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/winter-park-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T03:28:03Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/bogus-basin-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T05:50:04Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/breckenridge-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-21T22:22:53Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/park-city-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-02T23:26:36Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/vail-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T12:21:42Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/keystone-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T01:21:55Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/copper-mountain-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-24T07:56:20Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/telluride-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:11:40Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/crested-butte-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T18:39:11Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/snowbird-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T01:07:20Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/alta-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T01:22:20Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/jackson-hole-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-01T10:10:07Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/mt-bachelor-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-11-21T18:26:14Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/timberline-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:47:21Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/heavenly-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T03:52:38Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/kirkwood-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:03:25Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/northstar-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:52:18Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/stevens-pass-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T03:35:01Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/wolf-creek-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:38:32Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/deer-valley-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T20:05:28Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/holiday-valley-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T09:48:36Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/boston-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:55:41Z"
+        },
+        {
+          "url": "https://familytripwise.com/holidays/las-vegas-christmas-with-kids.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T09:37:04Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/afton-alps-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-18T05:34:02Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/arapahoe-basin-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T02:33:59Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/bear-creek-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:29:36Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/bear-valley-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/beaver-creek-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/beech-mountain-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-18T15:05:03Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/boreal-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/boston-mills-brandywine-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/brian-head-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/bridger-bowl-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:56:42Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/bromley-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T21:47:33Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/buck-hill-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-17T00:23:52Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/caberfae-peaks-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/canaan-valley-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:51:14Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/crotched-mountain-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-22T22:31:21Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/crystal-mountain-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/diamond-peak-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/dodge-ridge-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-15T20:32:54Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/donner-ski-ranch-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/granby-ranch-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:47:52Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/grand-targhee-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:39:35Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/great-divide-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/greek-peak-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:16:20Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/hidden-valley-pa-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:22:59Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/jack-frost-big-boulder-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:16:37Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/liberty-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T10:15:38Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/lutsen-mountains-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-16T23:48:32Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/mad-river-mountain-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/massanutten-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T09:56:22Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/monarch-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T07:52:56Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/mount-sunapee-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/mt-ashland-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/mt-brighton-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/powder-mountain-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T05:49:10Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/powderhorn-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:19:13Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/schweitzer-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/sierra-at-tahoe-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-17T03:22:10Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/sipapu-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-16T15:33:06Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/ski-santa-fe-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-16T22:21:41Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/snow-trails-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-17T07:27:58Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/snowbasin-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T08:20:06Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/solitude-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:55:15Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/spirit-mountain-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "URL is unknown to Google",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/summit-at-snoqualmie-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/tamarack-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-17T07:12:45Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/taos-ski-valley-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-15T23:20:27Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/terry-peak-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-18T13:56:49Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/white-pass-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T09:53:27Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/whitefish-mountain-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-16T09:56:02Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/wildcat-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-23T01:44:36Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/wilmot-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-18T16:28:51Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/wintergreen-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T10:29:42Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/winterplace-conditions.html",
+          "indexed": true,
+          "verdict": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "robots_txt_state": "ALLOWED",
+          "last_crawl_time": "2026-12-13T06:20:35Z"
+        },
+        {
+          "url": "https://familytripwise.com/ski/wisp-conditions.html",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        },
+        {
+          "url": "https://familytripwise.com/ski/",
+          "indexed": false,
+          "verdict": "NEUTRAL",
+          "coverage_state": "Discovered - currently not indexed",
+          "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+          "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "last_crawl_time": null
+        }
+      ]
+    }
+  },
+  "private_fields_omitted": [
+    "credentials",
+    "complete raw query rows",
+    "country and device rows"
+  ]
+}

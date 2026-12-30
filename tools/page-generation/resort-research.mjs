@@ -60,6 +60,13 @@ export function validateResearch(rec) {
     if (a && (!a.text || !a.quote || !official(a.url, rec) || !ISO.test(a.observed_on ?? ""))) errors.push(`${k}: needs text, quote, https url and observed_on`);
     if (a && hasPrice(a.text)) errors.push(`${k} holds a price`);
   }
+  // Posted lift hours (S1c slice 2): an https hours page, its words, its own words that the season is running (a seasonal
+  // table alone is no sign the hill opened: integrity P3 12-30), the read date and dated rows (weekday 0 = Sunday).
+  const ph = rec?.posted_hours;
+  if (ph && (!official(ph.url, rec) || !ph.quote || !ph.operating_quote || !ISO.test(ph.observed_on ?? "") || !Array.isArray(ph.days) || !ph.days.length)) errors.push("posted_hours: needs https url, quote, observed_on and days");
+  for (const d of ph?.days ?? []) if (!ISO.test(d.from ?? "") || !ISO.test(d.to ?? "") || d.from > d.to || !/^\d{1,2}(:\d\d)?(am|pm) to \d{1,2}(:\d\d)?(am|pm)$/.test(d.hours ?? "") || (d.dow && !(Array.isArray(d.dow) && d.dow.every((x) => Number.isInteger(x) && x >= 0 && x <= 6)))) errors.push(`posted_hours: bad day row ${JSON.stringify(d)}`);
+  const st = rec?.cams_stalled;
+  if (st && (!ISO.test(st.since ?? "") || !ISO.test(st.checked ?? "") || st.since > st.checked || !st.source)) errors.push("cams_stalled: needs since <= checked (ISO) and source");
   if (rec?.ticket_alert && (!rec.ticket_alert.big || !ISO.test(rec.ticket_alert.until ?? ""))) errors.push("ticket_alert: needs big and an ISO until date");
   for (const f of rec?.facts ?? []) {
     const tag = `fact ${f.field}`;
@@ -69,6 +76,9 @@ export function validateResearch(rec) {
     if (hasPrice(f.text) && !f.price_basis) errors.push(`${tag}: price needs price_basis`);
     // A dollar figure on the page must be in the quote (no arithmetic or rounding of our own).
     for (const m of String(f.text).match(/\$\d{1,3}(?:,\d{3})+(?:\.\d+)?|\$\d+(?:\.\d+)?/g) ?? []) if (!String(f.quote).replace(/\s/g, "").includes(m.replace(/\s/g, ""))) errors.push(`${tag}: ${m} not in quote`);
+    // Vail Resorts home pages list "Children (Ages 0-12)" in a second age picker after the lift-ticket one
+    // (which says "Child (Ages 5 - 12)"); it is not a lift ticket age band (Dec 26 read, 5 resorts).
+    if (f.field === "child_ticket_ages" && /children \(ages 0\s*-\s*12\)/i.test(String(f.quote))) errors.push(`${tag}: "Children (Ages 0-12)" is not the lift ticket age picker`);
   }
   return errors;
 }
@@ -242,7 +252,8 @@ export function kidsTable(items, rows = {}) {
   const byTopic = new Map();
   for (const it of items) {
     const a = agesIn(it.text), p = it.price === false ? "" : pricesIn(kidPriceText(it.text));
-    if (!a && !p && !it.short) continue;
+    // A hand row (`table_rows`, dated or not) keeps its topic even when the text has no ages or prices (Winter Park tubing sold out, 12-26).
+    if (!a && !p && !it.short && !rows[it.label]) continue;
     const row = byTopic.get(it.label) ?? { ages: [], prices: [], short: [] };
     if (a) row.ages.push(a);
     if (p) row.prices.push(kidPriceText(it.text));
@@ -276,7 +287,7 @@ const STATE_GATEWAYS = {
 };
 export function gatewayLinks(rec) {
   const st = String(rec.town ?? "").split(",").pop().trim();
-  const g = STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
+  const g = rec.gateways ?? STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
   const dest = encodeURIComponent(`${rec.name}, ${rec.town}`);
   return g.map((city) => `<a href="https://www.google.com/maps/dir/?api=1&amp;origin=${encodeURIComponent(city)}&amp;destination=${dest}">From ${e(city)}</a>`).join(" · ");
 }

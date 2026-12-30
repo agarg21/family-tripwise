@@ -5,17 +5,22 @@
       "place": "New York City",
       "short": "NYC",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-26",
       "hero_slug": "hunter-kaatskill-flyer-lift",
       "hero_alt": "Skiers at the base of the Kaatskill Flyer chairlift at Hunter Mountain on a winter day",
       "hero_place": "The Kaatskill Flyer chairlift at Hunter Mountain, New York, December 2021.",
       "answer": {
         "label": "Cheapest Saturday we could price for 4: Thunder Ridge",
         "figure": "$283",
-        "basis": "Lift tickets: $86 per adult, $76 age 8, $35 age 5; weekdays $200. Estimate, rentals extra; not open Dec 14.",
+        "basis": "Tickets: $86 per adult, $76 age 8, $35 age 5; non-holiday weekdays $200. Estimate; rentals extra; check it has opened.",
         "hill": "thunder-ridge"
       },
       "bullets": [
+        {
+          "label": "Christmas Day",
+          "text": "Big SNOW lists 10 a.m. to 8 p.m.; Camelback says daily, 9 to 9. Check Belleayre and Hunter for Dec 25 hours",
+          "until": "2026-12-25"
+        },
         {
           "label": "Little kids free",
           "text": "Mountain Creek to age 6 and Camelback to age 5, each with an adult ticket"
@@ -23,20 +28,31 @@
         {
           "label": "No car",
           "hill": "big-snow",
-          "text": "indoor slope in New Jersey, under 30 minutes on NJ Transit bus 355; hourly on weekends (price not on its page), two trips on weekdays"
+          "text": "NJ Transit bus 355, under 30 minutes: weekdays at 10 a.m. and 12:30 p.m. only, hourly on weekends and holidays"
         },
         {
           "label": "3rd–5th graders",
           "anchor": "passes",
-          "text": "the SKI NY Kids Passport gives free lift tickets with a paying adult at many NY and NJ hills"
+          "text": "the SKI NY Kids Passport gives free lift tickets with a paying adult at many NY and NJ hills",
+          "from": "2026-12-26"
         },
         {
           "label": "First time",
           "hill": "mount-peter",
-          "text": "free 50-minute beginner lesson from age 5 with a paid all-day ticket"
+          "text": "free 50-minute beginner lesson from age 5 with a paid all-day ticket",
+          "from": "2026-12-26"
         }
       ],
       "picks": [
+        {
+          "label": "This week, outdoors with a beginner",
+          "ids": [
+            "belleayre",
+            "camelback"
+          ],
+          "why": "On Dec 20 Belleayre listed two learning areas open, with thin and bare patches; Camelback had one easiest run and thin cover. Belleayre lists kids' group lessons on weekends and daily Dec 26 to Jan 1, so ask about Dec 21–24.",
+          "until": "2026-12-25"
+        },
         {
           "label": "Under 6, first time on snow",
           "ids": [
@@ -49,7 +65,11 @@
           "ids": [
             "mountain-creek"
           ],
-          "why": "6 and under ski free with an adult Access Ticket. A ticket and rental for ages 7+ is the $139.99 + tax Go Package."
+          "why": "6 and under ski free with an adult Access Ticket. Ages 7+ can take the $139.99 + tax Go Package (ticket and rental).",
+          "dated": {
+            "until": "2026-12-31",
+            "text": "Not open yet when we checked its own report on Dec 29 (updated Dec 28); it gives no opening date."
+          }
         },
         {
           "label": "No car",
@@ -57,7 +77,7 @@
             "big-snow",
             "camelback"
           ],
-          "why": "Big SNOW: NJ Transit bus 355, hourly on weekends, two trips on weekdays. Camelback: its page lists a Martz bus from Port Authority. It had no opening date as of Dec 14."
+          "why": "Big SNOW: NJ Transit bus 355, hourly on weekends; on weekdays it leaves at 10 a.m. and 12:30 p.m. only, so check the return. Camelback: its page lists a Martz bus from Port Authority."
         },
         {
           "label": "Cheapest Saturday we could price",
@@ -65,7 +85,11 @@
             "thunder-ridge"
           ],
           "why": "$283 in lift tickets for the four of you, against $348 at Mount Peter and $359.97 + fees at Mountain Creek.",
-          "price_pick": true
+          "price_pick": true,
+          "dated": {
+            "until": "2027-01-01",
+            "text": "None of the three was open when we checked their own reports Dec 29-30; none gives an opening date yet."
+          }
         },
         {
           "label": "3rd, 4th or 5th grader",
@@ -108,7 +132,7 @@
               "$65"
             ]
           ],
-          "price_note": "2026–27 rates; tax isn't mentioned. A non-holiday weekday is $200 for the four of you. Its page said it wasn't open yet on Dec 14, with no opening date. Rental prices aren't on its ticket page.",
+          "price_note": "2026–27 rates; tax isn't mentioned. A non-holiday weekday is $200 for the four of you. Rental prices aren't on its ticket page.",
           "table_price": "$283",
           "sources": [
             {
@@ -124,19 +148,46 @@
             {
               "label": "Lift tickets",
               "url": "https://thunderridgeski.com/plan-your-trip/lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Directions",
               "url": "https://thunderridgeski.com/plan-your-trip/directions/",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Hours",
+              "url": "https://thunderridgeski.com/the-mountain/hours-of-operation/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Snow report",
+              "url": "https://thunderridgeski.com/the-mountain/conditions/",
+              "read": "2026-12-30",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$283",
             "small": "Saturday lift tickets, family of 4, estimate; rentals extra"
           },
-          "table_detail": "Saturday: $86 adult, $76 ages 6–12, $35 ages 5 and under. Not open as of Dec 14."
+          "table_detail": "Saturday: $86 adult, $76 ages 6–12, $35 ages 5 and under.",
+          "status": {
+            "open": false,
+            "read": "2026-12-30",
+            "note": "Its snow report (last updated Dec 1) says it is not open yet for the 2026-27 season and gives no opening date"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Once open, its hours page lists: closed Dec 25; Dec 31, 9 a.m. to 5 p.m.; Jan 1, 9 to 9. Holiday weeks use weekend prices"
+            }
+          ],
+          "book": {
+            "label": "Thunder Ridge lift tickets",
+            "url": "https://thunderridgeski.com/plan-your-trip/lift-tickets/"
+          }
         },
         {
           "id": "mount-peter",
@@ -170,13 +221,13 @@
               "$65"
             ]
           ],
-          "price_note": "2026–27 rates. Weekend prices also apply Dec 26–Jan 1, Jan 16–18 and Feb 13–21. Rentals and helmets cost extra, with no price on its ticket page; Tiny Tot tickets are sold in person only.",
+          "price_note": "2026–27 rates. Weekend prices also apply Dec 26–Jan 1, Jan 16–18 and Feb 13–21. Rentals and helmets cost extra, with no price on its ticket page; its Dec 14 page said Tiny Tot tickets are sold in person only.",
           "table_price": "$348",
           "sources": [
             {
               "label": "Mount Peter rates and pricing",
               "url": "https://mtpeter.com/rates-pricing/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Mount Peter lessons",
@@ -187,13 +238,34 @@
               "label": "Mount Peter",
               "url": "https://mtpeter.com/",
               "read": "2026-11-10"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://mtpeter.com/snow-report/",
+              "read": "2026-12-30",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$348",
             "small": "Saturday lift tickets, family of 4, estimate; rentals extra"
           },
-          "table_detail": "Saturday: $89 adult, $85 ages 5–11."
+          "table_detail": "Saturday: $89 adult, $85 ages 5–11.",
+          "status": {
+            "open": false,
+            "read": "2026-12-30",
+            "note": "Its snow report (dated Dec 27) shows 0 of 18 trails open, tubing back from Dec 30 and no ski opening date yet"
+          },
+          "dated": [
+            {
+              "until": "2026-12-27",
+              "text": "Its Dec 14 report said snow tubing was open on weekends; book online"
+            }
+          ],
+          "book": {
+            "label": "Mount Peter rates",
+            "url": "https://mtpeter.com/rates-pricing/"
+          }
         },
         {
           "id": "mountain-creek",
@@ -233,12 +305,12 @@
             {
               "label": "Mountain Creek day tickets and parking",
               "url": "https://mountaincreek.com/skiing-riding/tickets-passes/day-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Go Package",
               "url": "https://mountaincreek.com/skiing-riding/lessons-camps/get-going/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Mountain Creek lessons and camps",
@@ -254,13 +326,34 @@
               "label": "Directions",
               "url": "https://mountaincreek.com/directions/",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Mountain Creek mountain report",
+              "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview/",
+              "read": "2026-12-29",
+              "status": true
+            },
+            {
+              "label": "Mountain Creek winter overview",
+              "url": "https://mountaincreek.com/skiing-riding/overview/",
+              "read": "2026-12-25",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$359.97",
             "small": "+ fees, Saturday lift tickets, family of 4 (5-year-old free), estimate; rentals extra"
           },
-          "table_detail": "Saturday: $119.99 each for ages 7+; the 5-year-old skis free."
+          "table_detail": "Saturday: $119.99 each for ages 7+; the 5-year-old skis free.",
+          "status": {
+            "open": false,
+            "read": "2026-12-29",
+            "note": "Its mountain report (updated Dec 28) shows all 9 lifts closed and no opening date"
+          },
+          "book": {
+            "label": "Mountain Creek day tickets",
+            "url": "https://mountaincreek.com/skiing-riding/tickets-passes/day-tickets/"
+          }
         },
         {
           "id": "big-snow",
@@ -286,13 +379,13 @@
               "$149.99 + tax"
             ]
           ],
-          "price_note": "The page names no season, and says Saturday, Sunday and holiday prices differ from these but doesn't show them. Tickets are sold in advance only. Gloves are $12 extra.",
+          "price_note": "No season named. Weekend and holiday prices (holidays Dec 24–Jan 1, Jan 17–20, Feb 14–21) aren’t shown. Sold in advance only; gloves $12. 3-visit card (one person, 2 hours a visit): sale price $129.99 + tax.",
           "table_price": "$324.96 + tax",
           "sources": [
             {
               "label": "Big SNOW SNOW Day packages",
               "url": "https://www.bigsnowamericandream.com/snow-day-packages/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Children's programs",
@@ -308,13 +401,46 @@
               "label": "NJ Transit to American Dream",
               "url": "https://www.njtransit.com/american-dream",
               "read": "2026-11-10"
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.bigsnowamericandream.com/hours-directions/",
+              "read": "2026-12-27",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$324.96",
-            "small": "+ tax, family of 4, 2 hours with rentals on a non-holiday weekday, estimate; weekends cost a different price, not on its page"
+            "small": "+ tax, family of 4, 2 hours with rentals on a non-holiday weekday, estimate; weekend and holiday prices (Dec 24–Jan 1 too) differ, not on its page"
           },
-          "table_detail": "Non-holiday weekday, 2 hours with rentals. Weekend price not on its page."
+          "table_detail": "Non-holiday weekday, 2 hours with rentals. Weekend price not on its page.",
+          "status": {
+            "open": true,
+            "read": "2026-12-27",
+            "note": "Indoor slope"
+          },
+          "dated": [
+            {
+              "until": "2026-12-23",
+              "text": "Dec 21 and 23: 1 to 8 p.m. (its Monday to Thursday hours); Dec 22: 1 to 6 p.m."
+            },
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 10 a.m. to 6 p.m. Its hours page shows no year"
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: 10 a.m. to 8 p.m."
+            },
+            {
+              "until": "2026-12-31",
+              "text": "Dec 26–30: 9 a.m. to 9 p.m.; Dec 31: 10 a.m. to 6 p.m."
+            }
+          ],
+          "book": {
+            "label": "Tickets for your date",
+            "url": "https://www.bigsnowamericandream.com/snow-day-packages/"
+          }
         },
         {
           "id": "belleayre",
@@ -323,21 +449,21 @@
           "getting_there": "Drive. Its page also lists Amtrak to Rhinecliff, then a 1¼-hour drive.",
           "kids": [
             "Takes the SKI NY Kids Passport any day, holidays included",
-            "Kidscamp group lessons for ages 4–12 on weekends and holiday periods from Dec 19 (lesson page, read Dec 14)"
+            "Kidscamp group lessons for ages 4–12 on weekends and daily Dec 26 to Jan 1, none Dec 25; ask about Dec 21–24 (lesson page, read Dec 14)"
           ],
           "price_rows": [],
-          "price_note": "2026–27 tickets are on sale, but its page shows no prices, only a link to the store. It says the earlier you buy, the better the price, and adds a card fee unless you reload a SKI3 card.",
+          "price_note": "2026–27 tickets are on sale, but its page shows no prices, only a link to the store. It says prices vary, weekend and holiday tickets must be bought online ahead, and a $5 card fee applies unless you reload a SKI3 card.",
           "table_price": "Not on its page",
           "sources": [
             {
               "label": "Belleayre lift tickets",
               "url": "https://www.belleayre.com/tickets/lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "SKI NY Kids Passport",
               "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Belleayre kids group lessons",
@@ -348,13 +474,28 @@
               "label": "Directions",
               "url": "https://www.belleayre.com/plan-your-visit/directions/",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.belleayre.com/mountain/conditions/",
+              "read": "2026-12-30",
+              "status": true
             }
           ],
           "card_figure": {
             "text": "Not on its page",
             "small": "prices show only in its online store"
           },
-          "table_detail": "It says booking earlier costs less."
+          "table_detail": "Prices show only in its store; weekends and holidays online ahead.",
+          "status": {
+            "open": true,
+            "read": "2026-12-30",
+            "note": "4 of 7 lifts and 14 of 62 trails open, from its report for Dec 30"
+          },
+          "book": {
+            "label": "Tickets for your date",
+            "url": "https://www.belleayre.com/tickets/lift-tickets/"
+          }
         },
         {
           "id": "camelback",
@@ -363,17 +504,18 @@
           "getting_there": "Drive, or a Martz Trailways bus from Port Authority that the resort's page says runs to Camelback; check Martz for times and fares.",
           "kids": [
             "5 and under ski free with an adult ticket (pick theirs up at Guest Services with a birth certificate)",
+            "Beginner lessons for ages 4–14, 90 minutes or 3 hours, beginner lift ticket included; online only",
             "Snow tubing in 2-hour sessions: 33–43 inches in a double tube with an adult, 44 inches alone",
             "Kids Camp listed for ages 4–14 who already ski blue runs (last season's listing)"
           ],
           "price_rows": [],
-          "price_note": "Its ticket page shows no day prices, only a link to book. On Dec 14 it still said to stay tuned for opening day.",
+          "price_note": "Its ticket page shows no day prices, only a link to book.",
           "table_price": "Not on its page",
           "sources": [
             {
               "label": "Camelback lift tickets",
               "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Snow tubing",
@@ -389,13 +531,44 @@
               "label": "Directions",
               "url": "https://www.camelbackresort.com/resort-information/direction-parking",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://conditions.camelbackresort.com/conditions/",
+              "read": "2026-12-29",
+              "status": true
+            },
+            {
+              "label": "Season hours",
+              "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
+              "read": "2026-12-20",
+              "status": true
             }
           ],
           "card_figure": {
             "text": "Not on its page",
             "small": "prices show only in its online store"
           },
-          "table_detail": "Prices show only when you book. No opening date as of Dec 14."
+          "table_detail": "Prices show only when you book.",
+          "status": {
+            "open": true,
+            "read": "2026-12-29",
+            "note": "3 lifts and 7 trails open, from its report at 3:59pm Dec 29"
+          },
+          "dated": [
+            {
+              "until": "2027-01-03",
+              "text": "Skiing daily, 9 a.m. to 9 p.m., its ticket page says; no separate holiday hours listed"
+            },
+            {
+              "until": "2026-12-26",
+              "text": "Snow tubing was closed on Dec 20; check before you promise it"
+            }
+          ],
+          "book": {
+            "label": "Tickets for your date",
+            "url": "https://www.camelbackresort.com/lift-tickets-and-passes"
+          }
         },
         {
           "id": "hunter",
@@ -408,8 +581,8 @@
             "Does not take the SKI NY Kids Passport"
           ],
           "price_rows": [],
-          "price_note": "We couldn't read its ticket page, so check its site for your date. Epic Pass holders save 20% on group lessons, it says.",
-          "table_price": "Not readable",
+          "price_note": "We couldn't open its ticket page. Epic Pass holders save 20% on group lessons, it says.",
+          "table_price": "Price not found",
           "sources": [
             {
               "label": "Hunter first-timer lessons",
@@ -419,7 +592,7 @@
             {
               "label": "SKI NY Kids Passport",
               "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Hunter directions",
@@ -430,13 +603,29 @@
               "label": "Hunter home page",
               "url": "https://www.huntermtn.com/",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Lift status",
+              "url": "https://www.huntermtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+              "read": "2026-12-20",
+              "status": true
             }
           ],
           "card_figure": {
-            "text": "Not readable",
+            "text": "Price not found",
             "small": "check its site for your date"
           },
-          "table_detail": "Check its site."
+          "table_detail": "Check its site for your date.",
+          "status": {
+            "open": true,
+            "read": "2026-12-20",
+            "feed": "hunter-mountain",
+            "note": "5 of 12 lifts open"
+          },
+          "book": {
+            "label": "Hunter Mountain’s site",
+            "url": "https://www.huntermtn.com/"
+          }
         }
       ],
       "passes": [
@@ -446,7 +635,7 @@
           "gives": "Free lift tickets with a paying adult, up to 2 uses at each participating hill, Dec 1, 2026 to June 30, 2027. No rentals or lessons.",
           "fee_priced": "$45 processing fee (its page says per application; its FAQ says per child), no refunds.",
           "how": "Apply at app.junipass.com with a photo and proof of grade.",
-          "limits": "Near NYC: Belleayre any day (parent's ticket from its website, or a season pass); Thunder Ridge, Plattekill not in holiday periods; Windham, Big SNOW, Mountain Creek non-holiday weekdays only (last two: arrange ahead). Hunter doesn't take it.",
+          "limits": "Near NYC: Belleayre any day, holidays included (parent needs a ticket or season pass); Thunder Ridge, Plattekill not in holiday periods; Windham, Big SNOW, Mountain Creek non-holiday weekdays only (Big SNOW: contact it ahead). Hunter doesn't take it.",
           "source": {
             "label": "SKI NY Kids Passport",
             "url": "https://www.iskiny.com/ski-ny-ski-ride-passport-program/"
@@ -465,7 +654,7 @@
           }
         }
       ],
-      "subhead": "Family-of-4 costs where posted, lesson ages, free-kid rules and how far each hill is, from each hill's own page.",
+      "subhead": "Family-of-4 costs where posted, lesson ages, free-kid rules and how far each hill is.",
       "lessons": {
         "note": "One child in a group lesson, from each hill's lesson page on the date shown. Lift ticket and rental are extra unless the row says so.",
         "rows": [
@@ -506,7 +695,7 @@
             "hill": "mount-peter",
             "youngest": "Ages 3–5, KinderLand, 1.5 hours (potty trained)",
             "price": "Not on its page",
-            "detail": "That's the KinderLand price. Free 50-minute beginner lessons from age 5 with a paid all-day ticket. Arrive 90 minutes early, 2 hours if renting.",
+            "detail": "KinderLand's price isn't posted. Free 50-minute beginner lessons from age 5 with a paid all-day ticket. Arrive 90 minutes early, 2 hours if renting.",
             "read": "2026-12-14",
             "source": {
               "label": "Mount Peter lessons",
@@ -538,7 +727,7 @@
           {
             "hill": "hunter",
             "youngest": "Ages 7–14 in child group lessons; younger kids in smaller groups",
-            "price": "Not readable",
+            "price": "Price not found",
             "detail": "Its lesson pages could not be read Dec 14; ages read Nov 10 on its first-timer page.",
             "read": "2026-11-10",
             "source": {
@@ -548,13 +737,25 @@
           }
         ]
       },
-      "table_note": "Lift tickets only, rentals extra unless noted; Saturday prices first."
+      "table_note": "Lift tickets only, rentals extra unless noted. Open hills first; Saturday prices where posted.",
+      "open_first": true,
+      "picks_note": "Our picks from the hills' published details, not from a visit. We don't check snow ourselves: any snow note is the hill's own, on its date. See its snow report before you go.",
+      "answer_now": {
+        "until": "2027-01-01",
+        "label": "Holiday week to Jan 1, lowest we priced for 4: Thunder Ridge (not open yet)",
+        "figure": "$283",
+        "basis": "Its weekend-or-holiday rate, read Dec 26: $86 adult, $76 age 8, $35 age 5. Estimate; rentals extra. Open hills post no holiday price.",
+        "hill": "thunder-ridge",
+        "from": "2026-12-28"
+      },
+      "trust": "prices, rules and opening statuses come from each hill's and pass's own pages, read on the date shown. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
+      "closed_label": "Closed for now"
     },
     "boston": {
       "place": "Boston",
       "short": "Boston",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-28",
       "hero_slug": "wachusett-mountain-center",
       "hero_alt": "Skiers on the beginner slope in front of the base lodge at Wachusett Mountain on a sunny winter day, a chairlift on the left",
       "hero_place": "The base lodge at Wachusett Mountain, Princeton, Massachusetts, February 2007.",
@@ -562,8 +763,9 @@
       "answer": {
         "label": "Cheapest daytime Saturday for 4, full‑mountain tickets: Blue Hills",
         "figure": "$216",
-        "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate, rentals extra, read Dec 14.",
-        "hill": "blue-hills"
+        "basis": "Half day: $62 per adult, $62 age 8, $30 age 5. Estimate; rentals extra; check it has opened.",
+        "hill": "blue-hills",
+        "read": "2026-12-27"
       },
       "bullets": [
         {
@@ -584,7 +786,7 @@
         {
           "label": "First lesson, ages 4 to 8",
           "hill": "wachusett",
-          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking wasn't open when we read it Dec 14"
+          "text": "90 minutes with a 4-hour lift ticket, $139 on weekends; booking still wasn't open when we read it Dec 27"
         }
       ],
       "picks": [
@@ -593,7 +795,8 @@
           "ids": [
             "wachusett"
           ],
-          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking wasn't open when we read it Dec 14."
+          "why": "Polar Kids takes ages 4 to 8: $139 each on weekends with a 4-hour lift ticket, rentals extra. Online only; booking still wasn't open when we read it Dec 27.",
+          "read": "2026-12-27"
         },
         {
           "label": "5 and under, on a weekday",
@@ -615,7 +818,8 @@
             "blue-hills"
           ],
           "why": "$216 for a 4-hour half day for the four of you, against $245 for a 3.5-hour morning at Wachusett.",
-          "price_pick": true
+          "price_pick": true,
+          "read": "2026-12-27"
         },
         {
           "label": "4th or 5th grader",
@@ -630,7 +834,8 @@
             "wachusett",
             "blue-hills"
           ],
-          "why": "Wachusett's twilight session, 7 to 9:30 p.m., is $193 for four on Saturdays, Dec 25 to Mar 13. Blue Hills runs until 9 p.m. on weeknights."
+          "why": "Wachusett's twilight session, 7 to 9:30 p.m., is $193 for four on Saturdays, Dec 25 to Mar 13. Blue Hills runs until 9 p.m. on weeknights.",
+          "read": "2026-12-27"
         }
       ],
       "hills": [
@@ -681,7 +886,7 @@
             {
               "label": "Blue Hills season passes and daily tickets",
               "url": "https://bluehillsboston.com/season-passes/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Blue Hills daily lessons",
@@ -697,12 +902,48 @@
               "label": "Know before you go",
               "url": "https://bluehillsboston.com/know-before-you-go/",
               "read": "2026-12-14"
+            },
+            {
+              "label": "Conditions",
+              "url": "https://bluehillsboston.com/conditions/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Mountain info and hours",
+              "url": "https://bluehillsboston.com/mountain-info/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/skireport",
+              "read": "2026-12-26",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$216",
             "small": "Saturday half-day lift tickets, family of 4, estimate; rentals extra"
-          }
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
+            "note": "OnTheSnow lists 0 of 4 lifts and no opening date"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Its site lists holiday hours of 8:30 a.m. to 8 p.m., with no Christmas Eve or Day hours; check before you go"
+            }
+          ],
+          "book": {
+            "url": "https://bluehillsboston.com/conditions/",
+            "label": "Check its conditions page"
+          },
+          "read": "2026-12-27",
+          "read_note": "Blue Hills' and Wachusett's were read Dec 27."
         },
         {
           "id": "nashoba",
@@ -740,7 +981,7 @@
               "$60"
             ]
           ],
-          "price_note": "Online prices need a purchase 24 hours ahead: 3 × $80 + $39 = $279. Its shop still shows other prices ($42 for 5 and under, $60 for 2 hours) and wasn't selling tickets when we read it. The ticket page names no season.",
+          "price_note": "Online prices need a purchase 24 hours ahead: 3 × $80 + $39 = $279. On Dec 14 its shop showed other prices ($42 for 5 and under, $60 for 2 hours) and wasn't selling tickets. The ticket page names no season. On Dec 28 its tickets page showed no prices, only links, so these are from Dec 14.",
           "table_price": "4 hours for 4: $279 online",
           "sources": [
             {
@@ -767,18 +1008,48 @@
               "label": "One-day snowboard lesson",
               "url": "https://skinashoba.com/product/one-day-snowboard-lesson/",
               "read": "2026-11-24"
+            },
+            {
+              "label": "Hours",
+              "url": "https://skinashoba.com/hours/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow, Boston",
+              "url": "https://www.onthesnow.com/boston/skireport",
+              "read": "2026-12-26",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$279",
             "small": "4-hour lift tickets for 4 bought online, estimate; no season or days named; rentals extra"
-          }
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-26",
+            "by": "OnTheSnow",
+            "note": "OnTheSnow lists 0 of 10 lifts and no opening date"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "No Christmas Eve, Christmas Day or holiday-week hours posted; check its hours page"
+            }
+          ],
+          "book": {
+            "url": "https://skinashoba.com/hours/",
+            "label": "Check its hours page"
+          },
+          "read": "2026-12-14",
+          "read_note": "Nashoba's are from Dec 14; its ticket page showed none on Dec 28."
         },
         {
           "id": "wachusett",
           "name": "Wachusett Mountain",
           "where": "Princeton, MA · about 43 miles in a straight line from Boston",
-          "getting_there": "Drive; general parking is free. On select ski-season days it also offers a Ski Train to Wachusett Station (Fitchburg Line) with a pickup there; its page showed no winter 2026–27 dates yet.",
+          "getting_there": "Drive; general parking is free. Train (Saturdays and Sundays from Dec 26, 2026): Fitchburg Line from North Station, arriving at Wachusett Station 9:21 a.m., where the mountain's Ski Train shuttle meets it. Back on the 4:25 or 6:25 p.m. train. MBTA train fares; the page lists no shuttle price.",
           "kids": [
             "Polar Kids lessons, ages 4–8: 90 minutes, and kids must use the bathroom on their own",
             "Tickets for 5 and under and for the lower mountain are sold at the mountain only",
@@ -791,17 +1062,23 @@
             {
               "label": "Wachusett 2026/2027 rates and sessions",
               "url": "https://www.wachusett.com/2024-2025-rates-sessions/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Wachusett daily lift tickets",
               "url": "https://www.wachusett.com/tickets-passes/lift-tickets/daily-lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Polar Kids lessons",
               "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
+            },
+            {
+              "label": "Polar Kids booking status",
+              "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/",
+              "read": "2026-12-27",
+              "status": true
             },
             {
               "label": "Parking and directions",
@@ -811,7 +1088,20 @@
             {
               "label": "Ski Train schedule",
               "url": "https://www.wachusett.com/the-mountain/your-visit/skitrain/",
-              "read": "2026-12-09"
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
+              "read": "2026-12-26",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.wachusett.com/the-mountain/your-visit/hours/",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
@@ -851,7 +1141,41 @@
               "Surface lifts only, per session, any age (at the mountain)",
               "$18"
             ]
-          ]
+          ],
+          "status": {
+            "open": true,
+            "read": "2026-12-26",
+            "by": "its own snow report",
+            "note": "Reopened Dec 26 after closing Dec 24 and 25 for rain: 3 of 8 lifts and 3 of 27 trails open",
+            "alert": {
+              "until": "2026-12-28",
+              "text": "no skiing Mon Dec 28 because of rain; it plans to reopen Tue Dec 29"
+            }
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 8 a.m. to 4 p.m."
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: 4 p.m. to 9:30 p.m."
+            },
+            {
+              "until": "2026-12-31",
+              "text": "New Year's Eve: 8 a.m. to midnight"
+            },
+            {
+              "from": "2026-12-26",
+              "until": "2027-01-03",
+              "text": "Weekends and school-break days: 8 a.m. to 9:30 p.m."
+            }
+          ],
+          "book": {
+            "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
+            "label": "Check its snow report first"
+          },
+          "read": "2026-12-27"
         },
         {
           "id": "pats-peak",
@@ -899,17 +1223,17 @@
             {
               "label": "Pats Peak lift ticket rates",
               "url": "https://www.patspeak.com/plan-your-visit/tickets-passes/lift-ticket-rates/",
-              "read": "2026-12-14"
+              "read": "2026-12-28"
             },
             {
               "label": "Pats Peak kids programs",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/kids-programs/",
-              "read": "2026-12-14"
+              "read": "2026-12-27"
             },
             {
               "label": "Pats Peak rentals",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/rental-equipment/",
-              "read": "2026-12-14"
+              "read": "2026-12-28"
             },
             {
               "label": "Pats Peak directions",
@@ -919,12 +1243,47 @@
             {
               "label": "Ski NH Passport rules",
               "url": "https://www.skinh.com/passport-rules-regulations",
-              "read": "2026-12-14"
+              "read": "2026-12-28"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
+              "read": "2026-12-29",
+              "status": true
+            },
+            {
+              "label": "Lift hours",
+              "url": "https://www.patspeak.com/the-mountain/mountain-info/lift-operating-hours/",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$329",
             "small": "Saturday all-day lift tickets, family of 4, estimate; rentals extra"
+          },
+          "status": {
+            "open": true,
+            "read": "2026-12-29",
+            "note": "Its snow report: day and night skiing all through holiday vacation week (its lift counts did not load)"
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Dec 22 to Christmas Eve: 9 a.m. to 4 p.m."
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: closed"
+            },
+            {
+              "until": "2027-01-02",
+              "text": "Dec 26 to Jan 2: from 8:30 a.m., night skiing to 9 or 10 p.m."
+            }
+          ],
+          "book": {
+            "url": "https://www.patspeak.com/the-mountain/mountain-info/lift-operating-hours/",
+            "label": "Its hours by date"
           }
         }
       ],
@@ -973,7 +1332,7 @@
             "youngest": "Age 3, Teddy Bears, 45 minutes",
             "price": "$89",
             "detail": "$131 with rentals. Ages 4–6: half day with lift ticket $139, rentals $42. Book online; weekends and vacation weeks.",
-            "read": "2026-12-14",
+            "read": "2026-12-27",
             "source": {
               "label": "Pats Peak kids programs",
               "url": "https://www.patspeak.com/plan-your-visit/lessons-rentals/kids-programs/"
@@ -983,8 +1342,8 @@
             "hill": "wachusett",
             "youngest": "Ages 4–8, Polar Kids, 90 minutes",
             "price": "$139 weekends, $129 weekdays",
-            "detail": "4-hour lift ticket included; rental extra. Online only, no walk-ins; its page said reservations were coming soon.",
-            "read": "2026-12-14",
+            "detail": "4-hour lift ticket included; rental extra. Online only, no walk-ins; its page still said reservations were coming soon.",
+            "read": "2026-12-27",
             "source": {
               "label": "Polar Kids lessons",
               "url": "https://www.wachusett.com/lessons-rentals/lessons/polar-kids/"
@@ -1013,28 +1372,46 @@
             }
           }
         ]
-      }
+      },
+      "open_first": true,
+      "answer_now": {
+        "until": "2027-01-01",
+        "label": "Holiday prices to Jan 1: Pats Peak, NH, all day for 4",
+        "figure": "$329",
+        "basis": "$105 per adult, $95 age 8, $24 age 5. Estimate, rentals extra, read Dec 28.",
+        "hill": "pats-peak"
+      },
+      "table_note_holiday": {
+        "until": "2027-01-01",
+        "text": "Rentals extra; sessions differ in length. Blue Hills, Wachusett and Pats Peak charge Saturday prices every day Dec 26 to Jan 1."
+      },
+      "closed_label": "Closed for now"
     },
     "chicago": {
       "place": "Chicago",
       "short": "Chicago",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-23",
       "hero_slug": "wilmot-mid-hill",
       "hero_alt": "Ski racers in bibs coming down a groomed slope at Wilmot Mountain beside a chairlift on a sunny winter day",
       "hero_place": "Wilmot Mountain, Wilmot, Wisconsin, on a ski race day: an older photo, not today's conditions.",
-      "subhead": "Alpine Valley, Grand Geneva, Chestnut Mountain, Villa Olivia and Wilmot: kids' lesson ages, tickets for little kids, and Saturday prices.",
+      "subhead": "Kids' lesson ages, little-kid tickets and Saturday prices at five hills in Wisconsin and Illinois.",
       "answer": {
         "label": "First ski Saturday for 4: Alpine Valley beginner area",
         "figure": "$196",
-        "basis": "Lift tickets only, ages 5 and 8. About $627 with rentals, helmets, lessons. Whole hill: $287. Estimate, read Dec 14.",
+        "basis": "Lift tickets only, ages 5 and 8. About $627 with rentals, helmets, lessons. Whole hill: $287. Estimate, read Dec 23.",
         "hill": "alpine-valley"
       },
       "bullets": [
         {
-          "label": "Not open yet",
-          "text": "none of the five was running Dec 14. Grand Geneva plans Friday, Dec 18, weather permitting; Villa Olivia is delayed; we found no date for the others",
-          "until": "2026-12-18"
+          "label": "Christmas Eve",
+          "text": "Alpine Valley usually 9 to 5:30, but it hasn't announced this day's hours, so call. Grand Geneva's Dec 23 report shows it closed, though its ticket page lists 9 to 4, so call. Wilmot lists 9 to 4, but its lift page showed 0 of 12 lifts open on Dec 23, so check it",
+          "until": "2026-12-24"
+        },
+        {
+          "label": "Christmas Day",
+          "text": "Grand Geneva noon to 9 p.m. Alpine Valley usually noon to 10 p.m., not announced, so call. Wilmot lists noon to 6 p.m.; check its lift page first. We couldn't find Chestnut's holiday hours",
+          "until": "2026-12-25"
         },
         {
           "label": "Closest to the city",
@@ -1044,28 +1421,42 @@
         {
           "label": "Lowest whole-hill Saturday we could price",
           "hill": "chestnut",
-          "text": "$267 for 4 (tax not stated), because ages 6 and under ski free; the farthest drive"
+          "text": "$267 for 4 (tax not stated), because ages 6 and under ski free; the farthest drive",
+          "from": "2026-12-26"
         },
         {
           "label": "An hour from Chicago",
           "hill": "wilmot",
-          "text": "by its own estimate; we couldn't get its Saturday price"
+          "text": "by its own estimate; we couldn't get its Saturday price",
+          "from": "2026-12-26"
         }
       ],
       "picks": [
         {
-          "label": "One beginner Saturday with gear and lessons",
+          "label": "This week with a beginner",
           "ids": [
             "alpine-valley"
           ],
-          "why": "About $627 for 4: beginner-area tickets $196, half-day rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra, tax not mentioned. Confirm the lesson price: its page shows no season."
+          "why": "Its report, in a copy from Dec 20, had five of six carpet lifts running, on soft, wet snow. Check it again that morning. Chestnut's had the bunny slope lift closed.",
+          "until": "2026-12-25"
+        },
+        {
+          "label": "One beginner day with gear and lessons",
+          "ids": [
+            "alpine-valley"
+          ],
+          "why": "About $627 for 4, weekends and holidays: beginner-area tickets $196, half-day rentals $186, three helmets $45, two kids' lessons $200. Estimate; card fee extra, tax not mentioned. Confirm the lesson price: its page shows no season. Ask for lesson times too."
         },
         {
           "label": "Ready for three classes, ages 5 and 8",
           "ids": [
             "villa-olivia"
           ],
-          "why": "$400 for both kids, gear included, over three days. Its opening was delayed when we read it Dec 14, so confirm first."
+          "why": "$400 for both kids, gear included, over three days.",
+          "dated": {
+            "until": "2026-12-31",
+            "text": "Not open yet on Dec 28; OnTheSnow expects about Dec 31, so confirm the class dates first."
+          }
         },
         {
           "label": "First lesson at age 3",
@@ -1137,22 +1528,22 @@
           ],
           "price_note": "Sold only at the resort, no reservations. Card fee extra; tax isn't mentioned. Holidays: Dec 23–Jan 4, Jan 15–18, Feb 12–15.",
           "table_price": "$287 for 4, Saturday, whole hill",
-          "table_detail": "$473 with rentals (helmets extra); beginner area tickets only: $196",
+          "table_detail": "Beginner area only: $196. Whole hill with rentals: $473 (helmets extra)",
           "sources": [
             {
               "label": "Alpine Valley lift tickets",
               "url": "https://www.alpinevalleyresort.com/lift-tickets/",
-              "read": "2026-12-14"
+              "read": "2026-12-23"
             },
             {
               "label": "Children's programs",
               "url": "https://www.alpinevalleyresort.com/childrens-programs/",
-              "read": "2026-12-14"
+              "read": "2026-12-23"
             },
             {
               "label": "Rentals",
               "url": "https://www.alpinevalleyresort.com/equipment-rentals/",
-              "read": "2026-12-14"
+              "read": "2026-12-23"
             },
             {
               "label": "FAQs",
@@ -1163,11 +1554,53 @@
               "label": "Directions",
               "url": "https://www.alpinevalleyresort.com/directions/",
               "read": "2026-10-14"
+            },
+            {
+              "label": "Snow report",
+              "url": "https://www.alpinevalleyresort.com/snow-report/",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.alpinevalleyresort.com/hours-2/",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-28",
+              "status": true
             }
           ],
           "card_figure": {
-            "figure": "$287",
-            "small": "Whole-hill Saturday lift tickets for 4 (age 5 half price), estimate; card fee and rentals extra"
+            "figure": "$196",
+            "small": "Beginner-area Saturday lift tickets for 4 (age 5 half price), estimate; card fee and rentals extra"
+          },
+          "status": {
+            "open": true,
+            "read": "2026-12-28",
+            "by": "OnTheSnow",
+            "note": "17 of 21 runs open"
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 9 a.m. to 5:30 p.m. These are its usual holiday hours; its page marks them not announced, so call"
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: noon to 10 p.m., usual hours, not announced; call first"
+            },
+            {
+              "until": "2027-01-01",
+              "text": "New Year's Eve and Day: 9 a.m. to 10 p.m., usual hours, not announced; about 30 minutes shut at 5:30 p.m. to groom"
+            }
+          ],
+          "book": {
+            "url": "https://www.alpinevalleyresort.com/snow-report/",
+            "label": "Check its snow report first"
           }
         },
         {
@@ -1212,22 +1645,46 @@
           "sources": [
             {
               "label": "Grand Geneva lift tickets",
-              "url": "https://www.grandgeneva.com/ski-snow-sports/lift-tickets"
+              "url": "https://www.grandgeneva.com/ski-snow-sports/lift-tickets",
+              "read": "2026-12-23"
             },
             {
               "label": "Grand Geneva lessons",
-              "url": "https://www.grandgeneva.com/ski-snow-sports/lessons"
+              "url": "https://www.grandgeneva.com/ski-snow-sports/lessons",
+              "read": "2026-12-23"
             },
             {
               "label": "Grand Geneva directions",
-              "url": "https://www.grandgeneva.com/about/resort-map"
+              "url": "https://www.grandgeneva.com/about/resort-map",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Ski report",
+              "url": "https://www.grandgeneva.com/ski-snow-sports",
+              "read": "2026-12-29",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$306",
             "small": "Saturday lift tickets for 4 with 5.5% tax, estimate; rentals extra"
           },
-          "table_detail": "$575 with rentals (helmets not listed)"
+          "table_detail": "$575 with rentals (helmets not listed)",
+          "status": {
+            "open": true,
+            "read": "2026-12-29",
+            "note": "3 of 6 lifts and 6 of 20 runs open, from its Dec 29 report"
+          },
+          "dated": [
+            {
+              "until": "2026-12-25",
+              "text": "Its Dec 23 report lists Thursday (Dec 24) closed, though its ticket page lists 9 a.m. to 4 p.m. that day, so call; Friday (Dec 25) noon to 9 p.m."
+            },
+            {
+              "until": "2026-12-27",
+              "text": "Its Dec 23 report lists Saturday and Sunday 9 a.m. to 9 p.m."
+            }
+          ]
         },
         {
           "id": "chestnut",
@@ -1270,22 +1727,49 @@
           "sources": [
             {
               "label": "Chestnut Mountain rates",
-              "url": "https://www.chestnutmtn.com/activity/rates/"
+              "url": "https://www.chestnutmtn.com/activity/rates/",
+              "read": "2026-12-23"
             },
             {
               "label": "Powder Pups",
-              "url": "https://www.chestnutmtn.com/activity/powder-pups/"
+              "url": "https://www.chestnutmtn.com/activity/powder-pups/",
+              "read": "2026-12-23"
             },
             {
               "label": "Chestnut Mountain lessons",
-              "url": "https://www.chestnutmtn.com/activity/ski-snowboard-lessons/"
+              "url": "https://www.chestnutmtn.com/activity/ski-snowboard-lessons/",
+              "read": "2026-12-14"
+            },
+            {
+              "label": "Slope report",
+              "url": "https://www.chestnutmtn.com/slope-report/",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-28",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$267",
             "small": "Saturday window tickets for 4 (the 5-year-old free), estimate; tax not stated; rentals extra"
           },
-          "table_detail": "The 5-year-old is free; that child's rental price isn't listed"
+          "table_detail": "The 5-year-old is free; that child's rental price isn't listed",
+          "status": {
+            "open": true,
+            "read": "2026-12-28",
+            "by": "OnTheSnow",
+            "note": "11 of 18 runs open"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "We found no holiday hours on its site; call before the long drive"
+            }
+          ]
         },
         {
           "id": "villa-olivia",
@@ -1296,7 +1780,7 @@
             "Intro to Skiing classes for ages 4–6; group ski classes for ages 6–11",
             "Snowboard classes from age 6",
             "Snow tubing for anyone at least 42 inches tall",
-            "Planned hours: Thursday to Sunday, Dec 18, 2026 to Feb 28, 2027, plus winter break weekdays. On Dec 14 its site said the opening was delayed by weather, so check first"
+            "Planned hours: Thursday to Sunday, to Feb 28, 2027, plus winter break weekdays, weather permitting"
           ],
           "price_rows": [
             [
@@ -1326,29 +1810,59 @@
           "sources": [
             {
               "label": "Villa Olivia Snow Kids",
-              "url": "https://bartlettparks.org/villa-olivia/snow-kids/"
+              "url": "https://bartlettparks.org/villa-olivia/snow-kids/",
+              "read": "2026-12-23"
             },
             {
               "label": "Rentals",
-              "url": "https://bartlettparks.org/villa-olivia/ski-snowboard/"
+              "url": "https://bartlettparks.org/villa-olivia/ski-snowboard/",
+              "read": "2026-12-23"
             },
             {
               "label": "Tubing",
-              "url": "https://bartlettparks.org/villa-olivia/snow-tubing/"
+              "url": "https://bartlettparks.org/villa-olivia/snow-tubing/",
+              "read": "2026-12-23"
             },
             {
               "label": "Hours and dates",
-              "url": "https://bartlettparks.org/villa-olivia/winter-sports/winter-sports-hours-and-dates-of-operation/"
+              "url": "https://bartlettparks.org/villa-olivia/winter-sports/winter-sports-hours-and-dates-of-operation/",
+              "read": "2026-12-21",
+              "status": true
             },
             {
               "label": "Winter sports",
-              "url": "https://bartlettparks.org/villa-olivia/winter-sports/"
+              "url": "https://bartlettparks.org/villa-olivia/winter-sports/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "OnTheSnow open status and expected date",
+              "url": "https://www.onthesnow.com/chicago/open-resorts",
+              "read": "2026-12-28",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "$200",
             "small": "per child for three ski classes with slope ticket, skis and helmet; one-day ticket price not found"
-          }
+          },
+          "status": {
+            "open": false,
+            "read": "2026-12-28",
+            "by": "OnTheSnow",
+            "note": "Its own site said on Dec 21 that the opening is delayed by weather",
+            "projected": "2026-12-31"
+          },
+          "dated": [
+            {
+              "until": "2026-12-25",
+              "text": "Not expected open by Christmas Eve; closed Christmas Day"
+            },
+            {
+              "until": "2027-01-01",
+              "text": "Once open: Dec 28–30, 9 a.m. to 10 p.m.; Dec 31, 9 a.m. to 4 p.m.; Jan 1, 1 to 9 p.m."
+            }
+          ]
         },
         {
           "id": "wilmot",
@@ -1376,7 +1890,7 @@
             {
               "label": "Wilmot lessons",
               "url": "https://www.wilmotmountain.com/plan-your-trip/ski-and-ride-lessons.aspx",
-              "read": "2026-12-14"
+              "read": "2026-12-23"
             },
             {
               "label": "Wilmot snow report (Friday night offer)",
@@ -1392,6 +1906,18 @@
               "label": "Wilmot home page",
               "url": "https://www.wilmotmountain.com/",
               "read": "2026-12-13"
+            },
+            {
+              "label": "Lift status",
+              "url": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+              "read": "2026-12-20",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1399,7 +1925,27 @@
             "small": "per person, Friday night lift ticket bought online, not holidays; check Saturday prices"
           },
           "read": "2026-12-13",
-          "table_detail": "Friday nights: $45 online, rental $12 (read Dec 13)"
+          "table_detail": "Friday nights: $45 online, rental $12 (read Dec 13)",
+          "status": {
+            "open": true,
+            "read": "2026-12-20",
+            "feed": "wilmot",
+            "note": "2 of 12 lifts open"
+          },
+          "dated": [
+            {
+              "until": "2026-12-24",
+              "text": "Christmas Eve: 9 a.m. to 4 p.m."
+            },
+            {
+              "until": "2026-12-25",
+              "text": "Christmas Day: noon to 6 p.m."
+            },
+            {
+              "until": "2027-01-01",
+              "text": "Dec 26 to Jan 1: 9 a.m. to 9 p.m. Its page says hours apply only if the resort is open"
+            }
+          ]
         }
       ],
       "lessons": {
@@ -1410,7 +1956,7 @@
             "youngest": "Ages 3–6, Snow Cubs, 90 minutes",
             "price": "$150",
             "detail": "Lift ticket and rental included. Ages 7 and up: 90-minute beginner group lesson, $90, lesson only. Book 48 hours ahead.",
-            "read": "2026-12-14",
+            "read": "2026-12-23",
             "source": {
               "label": "Grand Geneva lessons",
               "url": "https://www.grandgeneva.com/ski-snow-sports/lessons"
@@ -1421,7 +1967,7 @@
             "youngest": "Ages 4–6, Intro to Skiing, three 90-minute classes",
             "price": "$200 for all three",
             "detail": "Slope ticket, skis and helmet included. Ages 6–11: same price. Bartlett residents $190.",
-            "read": "2026-12-14",
+            "read": "2026-12-23",
             "source": {
               "label": "Snow Kids",
               "url": "https://bartlettparks.org/villa-olivia/snow-kids/"
@@ -1432,7 +1978,7 @@
             "youngest": "Ages 4–10, Powder Pups, 3-hour session",
             "price": "From $160",
             "detail": "Lift ticket included; rental extra. Varies by date; no season shown, so confirm.",
-            "read": "2026-12-14",
+            "read": "2026-12-23",
             "source": {
               "label": "Powder Pups",
               "url": "https://www.chestnutmtn.com/activity/powder-pups/"
@@ -1442,8 +1988,8 @@
             "hill": "alpine-valley",
             "youngest": "Ages 5–7, first-timers, 2 hours",
             "price": "$100",
-            "detail": "Lift ticket and rental extra. Ages 8–12: same price. Weekends and holidays. No season shown, and its ticket prices differ from the ticket page: confirm.",
-            "read": "2026-12-14",
+            "detail": "Lift ticket and rental extra. Ages 8–12: same price. Weekends and holidays. No season shown, so confirm.",
+            "read": "2026-12-23",
             "source": {
               "label": "Children's programs",
               "url": "https://www.alpinevalleyresort.com/childrens-programs/"
@@ -1454,7 +2000,7 @@
             "youngest": "Ages 3–4, child group lessons",
             "price": "Price not listed",
             "detail": "Lift ticket and rental extra. Ages 5–12 have their own group.",
-            "read": "2026-12-14",
+            "read": "2026-12-23",
             "source": {
               "label": "Wilmot lessons",
               "url": "https://www.wilmotmountain.com/plan-your-trip/ski-and-ride-lessons.aspx"
@@ -1462,6 +2008,7 @@
           }
         ]
       },
+      "picks_note": "Our picks from the hills' published details, not from a visit. We don't check snow ourselves: any snow note is the hill's own, on its date.",
       "table_note": "Saturday prices are outside holiday weekends.",
       "conditions_links": {
         "intro": "Check the hill is open before you buy. Lift counts and webcams:",
@@ -1471,13 +2018,28 @@
             "Wilmot"
           ]
         ]
-      }
+      },
+      "open_first": true,
+      "answer_now": {
+        "until": "2027-01-03",
+        "label": "Alpine Valley, open Dec 28: beginner tickets for 4 to Jan 3",
+        "figure": "$196",
+        "basis": "About $627 with rentals, helmets, lessons. Whole hill: $287. Holiday prices, estimate, read Dec 23.",
+        "hill": "alpine-valley"
+      },
+      "table_note_holiday": {
+        "until": "2027-01-03",
+        "text": "Lift tickets for a Saturday; the three priced hills charge the same every day Dec 26 to Jan 3."
+      },
+      "trust": "prices and rules come from each hill's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow, a ski site. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
+      "closed_label": "Closed for now"
     },
     "washington-dc": {
       "place": "Washington, DC",
       "short": "DC",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "closed_label": "Closed for now",
+      "observed_on": "2026-12-26",
       "hero_slug": "whitetail-base-area-2026",
       "hero_alt": "Skiers and snowboarders at the base of Whitetail Resort, with chairlifts and runs behind, on a partly cloudy day",
       "hero_place": "The base area at Whitetail Resort, Mercersburg, Pennsylvania, January 2026.",
@@ -1485,9 +2047,9 @@
       "answer": {
         "label": "Saturday lift tickets for 4: Bryce, VA",
         "figure": "$291",
-        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 13–14.",
+        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 26.",
         "hill": "bryce",
-        "read": "2026-12-13",
+        "read": "2026-12-26",
         "holiday": {
           "until": "2027-01-03",
           "label": "Lift tickets for 4 at Bryce, any day to Jan 3"
@@ -1497,7 +2059,7 @@
         {
           "label": "Past the bunny slope",
           "text": "Bryce had no beginner trail open from the top on Dec 19",
-          "until": "2026-12-26"
+          "until": "2026-12-25"
         },
         {
           "label": "Christmas Day",
@@ -1522,7 +2084,7 @@
             "bryce"
           ],
           "why": "On Dec 19 both carpet-lift beginner areas were open, but no beginner trail from the top, so a child past the bunny slope had little to ski.",
-          "until": "2026-12-26"
+          "until": "2026-12-25"
         },
         {
           "label": "First Saturday, both kids in lessons",
@@ -1530,7 +2092,7 @@
             "bryce"
           ],
           "why": "About $879 for 4: two adult tickets and rentals $344, one-on-one lessons with ticket and gear $260 (age 5) and $275 (age 8). Parents' lessons extra.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         {
           "label": "Drop the kids off for a full Saturday",
@@ -1547,7 +2109,7 @@
             "massanutten"
           ],
           "why": "Wintergreen: two hours with lift ticket, $219 on a Saturday. Massanutten: one hour one-on-one, $140, ticket and gear extra.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         {
           "label": "Free first lessons, ages 8 and up",
@@ -1555,7 +2117,7 @@
             "wisp"
           ],
           "why": "Three lessons with ticket and rentals; first-timer parents can join. Start Jan 4 to Feb 28; not Saturdays, Jan 17 or Feb 14. Refundable $29 deposit each time.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         },
         {
           "label": "Shortest drive",
@@ -1563,7 +2125,8 @@
             "liberty",
             "whitetail"
           ],
-          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 19."
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 28.",
+          "until": "2027-01-01"
         },
         {
           "label": "Cheap night on the slopes",
@@ -1573,7 +2136,7 @@
             "whitetail"
           ],
           "why": "Wisp: Wednesdays from January, not holidays, $19 adults, $14 ages 6–12 online. Wintergreen: Thursdays, $29 and $19. Whitetail: Sundays from 3 p.m., $49.",
-          "read": "2026-12-13"
+          "read": "2026-12-26"
         }
       ],
       "hills": [
@@ -1616,23 +2179,23 @@
             {
               "label": "Bryce ski rates",
               "url": "https://bryceresort.com/winter/ski-and-snowboard",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Bryce lessons",
               "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Conditions",
               "url": "https://bryceresort.com/mountain-info/conditions",
-              "read": "2026-12-19",
+              "read": "2026-12-30",
               "status": true
             },
             {
               "label": "Directions",
               "url": "https://bryceresort.com/information/directions",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Hours",
@@ -1648,8 +2211,8 @@
           "table_detail": "$571 with rentals and helmets; 5 and under free",
           "status": {
             "open": true,
-            "read": "2026-12-19",
-            "note": "Opened Dec 19: two intermediate trails and both beginner areas with carpet lifts; no beginner trail from the top"
+            "read": "2026-12-28",
+            "note": "3 of 5 lifts open, from its conditions page updated Dec 28"
           },
           "dated": [
             {
@@ -1712,33 +2275,33 @@
             {
               "label": "Massanutten hours and rates",
               "url": "https://www.massresort.com/snow-sports/hours-rates/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Massanutten home page",
               "url": "https://www.massresort.com/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Lessons",
               "url": "https://www.massresort.com/snow-sports/ski-lessons/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Directions",
               "url": "https://www.massresort.com/plan-your-visit/directions/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Hours",
               "url": "https://www.massresort.com/plan-your-visit/hours/",
-              "read": "2026-12-19",
+              "read": "2026-12-25",
               "status": true
             },
             {
               "label": "OnTheSnow open status",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -1749,12 +2312,9 @@
           "table_detail": "If your 5-year-old skis free; from $512 with rentals",
           "status": {
             "open": true,
-            "read": "2026-12-19",
-            "note": "Opened Dec 19 with limited terrain",
-            "alert": {
-              "until": "2026-12-24",
-              "text": "may close Wed–Thu"
-            }
+            "read": "2026-12-28",
+            "by": "OnTheSnow",
+            "note": "Listed open again: 8 of 23 runs"
           },
           "dated": [
             {
@@ -1807,7 +2367,7 @@
               "$5"
             ]
           ],
-          "price_note": "On Dec 13 its page listed the same adult amounts, but we last confirmed which days they cover on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
+          "price_note": "On Dec 26 its page listed the same amounts without saying which days they cover; we last confirmed that on Nov 24. Holidays: Dec 26–Jan 3, Jan 15–18, Feb 12–15. Tax isn't mentioned; the child's card may cost another $5.",
           "table_price": "$332 for 4, Saturday",
           "sources": [
             {
@@ -1818,17 +2378,17 @@
             {
               "label": "Wisp lessons",
               "url": "https://www.wispresort.com/winterlessons/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Downhill Deals",
               "url": "https://www.wispresort.com/downhill-deals/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Free learn-to-ski program",
               "url": "https://www.wispresort.com/aces-free-learn-to-ski-snowboard-program/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Mountain report",
@@ -1844,8 +2404,8 @@
             },
             {
               "label": "OnTheSnow open status and expected dates",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -1856,11 +2416,11 @@
           "read": "2026-11-24",
           "table_detail": "Outside holiday dates; 5 and under free; includes a $5 card. Rentals extra",
           "status": {
-            "open": false,
-            "read": "2026-12-19",
+            "open": true,
+            "read": "2026-12-28",
             "feed": "wisp",
-            "note": "0 of 33 runs open; it was still making snow",
-            "projected": "2027-01-02"
+            "by": "OnTheSnow",
+            "note": "3 of 33 runs open"
           },
           "dated": [
             {
@@ -1902,7 +2462,7 @@
             {
               "label": "Wintergreen kids' programs",
               "url": "https://www.wintergreenresort.com/Kids-Ski-Programs/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Four-pack",
@@ -1912,12 +2472,12 @@
             {
               "label": "Lift tickets",
               "url": "https://www.wintergreenresort.com/lift-tickets/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Special offers",
               "url": "https://www.wintergreenresort.com/activity/special-offers/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Shuttle",
@@ -1935,6 +2495,12 @@
               "url": "https://www.wintergreenresort.com/event/christmasnewyearseve/",
               "read": "2026-12-19",
               "status": true
+            },
+            {
+              "label": "OnTheSnow open status",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-28",
+              "status": true
             }
           ],
           "card_figure": {
@@ -1943,9 +2509,10 @@
           },
           "status": {
             "open": true,
-            "read": "2026-12-19",
+            "read": "2026-12-28",
+            "by": "OnTheSnow",
             "feed": "wintergreen",
-            "note": "Opened Dec 19 with 4 of 28 runs"
+            "note": "6 of 27 runs open"
           },
           "dated": [
             {
@@ -1973,12 +2540,12 @@
             {
               "label": "Liberty lessons",
               "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Getting to Liberty",
               "url": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/getting-here.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Know before you go",
@@ -1998,8 +2565,8 @@
             },
             {
               "label": "OnTheSnow open status and expected dates",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -2009,10 +2576,10 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-19",
+            "read": "2026-12-28",
             "feed": "liberty",
-            "note": "0 of 7 lifts open",
-            "projected": "2026-12-26"
+            "projected": "2027-01-01",
+            "by": "OnTheSnow"
           }
         },
         {
@@ -2042,22 +2609,28 @@
             {
               "label": "Whitetail lessons",
               "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Whitetail snow report (Sunday night offer)",
               "url": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Getting to Whitetail",
               "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/getting-here.aspx",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "OnTheSnow open status and expected dates",
-              "url": "https://www.onthesnow.com/mid-atlantic/projected-openings",
-              "read": "2026-12-19",
+              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
+              "read": "2026-12-28",
+              "status": true
+            },
+            {
+              "label": "Whitetail hours",
+              "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2065,16 +2638,13 @@
             "figure": "$49",
             "small": "per person, Sunday night lift ticket bought online; check Saturday prices"
           },
-          "read": "2026-12-13",
           "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12",
           "status": {
             "open": false,
-            "read": "2026-12-19",
+            "read": "2026-12-28",
             "by": "OnTheSnow",
-            "note": "We couldn't read its own lift count",
-            "projected": "2026-12-31"
-          },
-          "read_note": "Whitetail's is from Dec 13."
+            "note": "No opening date yet; its own hours page says an opening-day announcement is coming"
+          }
         }
       ],
       "table_note": "Saturday prices are outside holiday dates: in January, the 9th, 23rd and 30th.",
@@ -2087,7 +2657,7 @@
             "youngest": "Ages 4½–7, one-on-one, 90 minutes",
             "price": "$260",
             "detail": "Ticket, gear and helmet included. First-timers 8 and up: $275.",
-            "read": "2026-12-13",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://bryceresort.com/winter/ski-and-snowboard/ski-and-snowboard-lessons"
@@ -2098,7 +2668,7 @@
             "youngest": "Ages 5–12, Wisp Kids, full day",
             "price": "$299",
             "detail": "Ticket, gear, helmet and lunch included; tax extra. Friday to Sunday; holidays $339.",
-            "read": "2026-12-14",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.wispresort.com/winterlessons/"
@@ -2109,7 +2679,7 @@
             "youngest": "Ages 5–12, full Saturday with lunch",
             "price": "$234",
             "detail": "Ticket and gear $29 each. Ages 3–4: two hours with lift ticket, $219.",
-            "read": "2026-12-14",
+            "read": "2026-12-26",
             "source": {
               "label": "Kids' programs",
               "url": "https://www.wintergreenresort.com/Kids-Ski-Programs/"
@@ -2119,8 +2689,8 @@
             "hill": "massanutten",
             "youngest": "Ages 3–6, one-on-one only, 1 hour",
             "price": "$140",
-            "detail": "Group lessons start at age 7.",
-            "read": "2026-12-13",
+            "detail": "Group lessons for ages 7–12: 2 hours with a beginner-area lift ticket, $160 on weekends and holidays, $145 on weekdays (rentals not listed).",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.massresort.com/snow-sports/ski-lessons/"
@@ -2131,7 +2701,7 @@
             "youngest": "Groups for age 3, ages 4–6 and ages 7–12",
             "price": "Check its site",
             "detail": "We couldn't read its lesson prices.",
-            "read": "2026-12-13",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.libertymountainresort.com/plan-your-trip/ski-and-ride-lessons.aspx"
@@ -2142,7 +2712,7 @@
             "youngest": "Groups for age 3, ages 4–6 and ages 7–12",
             "price": "Check its site",
             "detail": "We couldn't read its lesson prices.",
-            "read": "2026-12-13",
+            "read": "2026-12-26",
             "source": {
               "label": "Lessons",
               "url": "https://www.skiwhitetail.com/plan-your-trip/ski-and-ride-lessons.aspx"
@@ -2174,13 +2744,22 @@
       "table_note_holiday": {
         "until": "2027-01-04",
         "text": "Bryce and Massanutten show their holiday prices while those last."
-      }
+      },
+      "answer_now": {
+        "until": "2027-01-03",
+        "label": "Bryce, open Dec 28: tickets for 4, any day to Jan 3",
+        "figure": "$291",
+        "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 26.",
+        "hill": "bryce",
+        "read": "2026-12-26"
+      },
+      "trust": "prices and rules come from each hill's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow, a ski site. We haven't skied these hills; snow, crowds and safety aren't covered."
     },
     "las-vegas": {
       "place": "Las Vegas",
       "short": "Las Vegas",
       "party": "2 adults + 2 kids, ages 5 and 8",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-26",
       "hero_slug": "lee-canyon-base-2012",
       "hero_alt": "Skiers and snowboarders at the snowy base area of Lee Canyon, with lifts and a tree-lined slope behind, during a snowfall",
       "hero_place": "The base area at Lee Canyon (then Las Vegas Ski and Snowboard Resort), Mount Charleston, Nevada, December 2012; an older photo, not today's conditions.",
@@ -2189,7 +2768,7 @@
         "label": "First ski day for 4 at Lee Canyon: from about",
         "figure": "$160",
         "hill": "lee-canyon",
-        "basis": "Includes gear, kids' lessons. Tax, lift card extra; busy days cost more. Estimate, read Dec 14."
+        "basis": "Includes gear, kids' lessons. Tax, lift card extra; busy days cost more. Estimate, read Dec 26."
       },
       "bullets": [
         {
@@ -2198,20 +2777,14 @@
           "text": "both can take the same 2-hour lesson (ages 4–12). At Brian Head, a beginner age 5 needs a one-on-one lesson"
         },
         {
-          "label": "Both open",
-          "text": "Brian Head had 73 of 73 trails open on Dec 18. Lee Canyon, last read Dec 14, had 22 of 34. Check again before you go",
-          "until": "2026-12-25"
-        },
-        {
-          "label": "Christmas Day",
-          "hill": "lee-canyon",
-          "text": "normal hours planned, 9 a.m. to 4 p.m.",
+          "label": "Christmas week",
+          "text": "Lee Canyon opens daily, holidays included, 9 a.m. to 4 p.m. Brian Head lifts run 9:30 to 4 by day (read Dec 18). Busy days cost more: price your date on each hill's ticket page",
           "until": "2026-12-25"
         },
         {
           "label": "Snow tubing",
           "hill": "brian-head",
-          "text": "ages 4 and up; open as of Dec 18, its snow report says. Check before you drive. Lee Canyon doesn't allow tubing"
+          "text": "ages 4 and up, 10 a.m. to 4 p.m., later on Fridays, Saturdays and holidays. Check before you drive. Lee Canyon doesn't allow tubing"
         },
         {
           "label": "Closed this winter",
@@ -2263,7 +2836,7 @@
           "ids": [
             "brian-head"
           ],
-          "why": "About 2.5 to 3 hours from Las Vegas. Its snow report listed tubing open on Dec 18; check before you drive. We haven't priced lodging."
+          "why": "About 2.5 to 3 hours from Las Vegas. Tubing runs into the evening on Fridays and Saturdays; check before you drive. We haven't priced lodging."
         }
       ],
       "hills": [
@@ -2310,37 +2883,37 @@
             {
               "label": "Lift tickets",
               "url": "https://www.leecanyonlv.com/winter-lift-ticket/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Power Kids pass",
               "url": "https://www.leecanyonlv.com/power-kids/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Snow Kids",
               "url": "https://www.leecanyonlv.com/snow-kids/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Freeriders and Mountaineers",
               "url": "https://www.leecanyonlv.com/freerider-mountaineers/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Private lessons",
               "url": "https://www.leecanyonlv.com/private-lessons/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Rentals",
               "url": "https://www.leecanyonlv.com/rentals/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "FAQ",
               "url": "https://www.leecanyonlv.com/skiing-snowboarding-faq/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Home page, trail count",
@@ -2350,14 +2923,41 @@
             {
               "label": "Free first lesson, ages 13+",
               "url": "https://www.leecanyonlv.com/snow-experience/",
-              "read": "2026-12-12"
+              "read": "2026-12-26"
+            },
+            {
+              "label": "Weather and conditions",
+              "url": "https://www.leecanyonlv.com/weather/",
+              "read": "2026-12-21",
+              "status": true
+            },
+            {
+              "label": "Hours",
+              "url": "https://www.leecanyonlv.com/hours/",
+              "read": "2026-12-21",
+              "status": true
             }
           ],
           "card_figure": {
             "figure": "From $9",
             "small": "adult day ticket online; kids 12 and under free with the Power Kids pass"
           },
-          "table_detail": "Gear from $10 each on the cheapest days, helmet $12"
+          "table_detail": "Gear from $10 each on the cheapest days, helmet $12",
+          "status": {
+            "open": true,
+            "read": "2026-12-21",
+            "note": "Its conditions page listed 5 of 7 lifts and 22 of 34 trails open"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Open every day, holidays included, 9 a.m. to 4 p.m. (read Dec 21); no separate Christmas Eve or New Year's Eve hours posted"
+            }
+          ],
+          "book": {
+            "url": "https://www.leecanyonlv.com/weather/",
+            "label": "Check its conditions page"
+          }
         },
         {
           "id": "brian-head",
@@ -2366,10 +2966,9 @@
           "getting_there": "Drive. Its directions page gives both 2.5 and 3 hours from Las Vegas. Parking is free, first come, first served, and a free town shuttle links the two lodges.",
           "kids": [
             "One-on-one lessons from age 3, tubing from age 4; ages 12 and under ski free",
-            "For lessons, the ticket window also has a free kids' day pass",
             "Ages 7–12: Mountain Explorers groups take beginners; the ages 5–8 group is for kids who can already stop and turn",
             "Book ages 3–6 at least 5 days ahead: late booking adds 15% to 40%, and its pages disagree on how much",
-            "Tubing: kids under 50 pounds ride alone in their own tube, with a ticketed adult in another lane. Its snow report says open as of Dec 18; posted hours are 10 a.m. to 4 p.m., conditions permitting"
+            "Tubing: kids under 50 pounds ride alone in their own tube, with a ticketed adult in another lane. Posted hours: 10 a.m. to 4 p.m. Sunday to Thursday; Fridays, Saturdays and holidays to 7 or 8 p.m. (its tubing and hours pages differ)"
           ],
           "price_rows": [
             [
@@ -2403,37 +3002,37 @@
             {
               "label": "Lift tickets",
               "url": "https://www.brianhead.com/lift-tickets/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Season passes",
               "url": "https://www.brianhead.com/season-passes/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Directions",
               "url": "https://www.brianhead.com/getting-here/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Ages 3–6 private lessons",
               "url": "https://www.brianhead.com/childprivatelessons/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Kids' lessons",
               "url": "https://www.brianhead.com/kids-lessons/",
-              "read": "2026-12-14"
+              "read": "2026-12-26"
             },
             {
               "label": "Rentals",
-              "url": "https://www.brianhead.com/rentals/",
-              "read": "2026-12-14"
+              "url": "https://www.brianhead.com/equipment-rentals/",
+              "read": "2026-12-26"
             },
             {
               "label": "Snow tubing",
               "url": "https://www.brianhead.com/snow-tubing/",
-              "read": "2026-12-13"
+              "read": "2026-12-26"
             },
             {
               "label": "Snow report",
@@ -2444,7 +3043,7 @@
             {
               "label": "Hours",
               "url": "https://www.brianhead.com/hours-of-operation/",
-              "read": "2026-12-18",
+              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -2452,8 +3051,23 @@
             "figure": "From $9",
             "small": "adult day ticket on many days; kids 12 and under free with the Power Kids pass"
           },
-          "read": "2026-12-13",
-          "table_detail": "Gear for 4 at the walk-up price, with two kids' helmets: $184 (our sum); less online"
+          "table_detail": "Gear for 4 at the walk-up price, with two kids' helmets: $184 (our sum); less online",
+          "status": {
+            "open": true,
+            "read": "2026-12-18",
+            "feed": "brian-head",
+            "note": "Its snow report listed 7 of 8 lifts and 73 of 73 trails open"
+          },
+          "dated": [
+            {
+              "until": "2027-01-01",
+              "text": "Lifts 9:30 a.m. to 4 p.m. daily; night skiing 4 to 8 p.m. on Friday and Saturday nights. No Christmas or New Year's Eve hours posted (read Dec 26)"
+            }
+          ],
+          "book": {
+            "url": "https://www.brianhead.com/hours-of-operation/",
+            "label": "Its hours page"
+          }
         }
       ],
       "description": "Skiing near Las Vegas with kids: Lee Canyon and Brian Head, where kids 12 and under ski free, with lesson ages, gear and tubing, read and dated.",
@@ -2466,7 +3080,7 @@
             "youngest": "Ages 4–12, Snow Kids, 2 hours (snowboard from 6)",
             "price": "$39–$99",
             "detail": "At 10 a.m. or 1 p.m. Private, 3 hours, from age 4 (snowboard from 6): $199–$399; its page doesn't say if that's per person or per group, and it conflicts on holiday dates, so ask first.",
-            "read": "2026-12-14",
+            "read": "2026-12-26",
             "source": {
               "label": "Snow Kids",
               "url": "https://www.leecanyonlv.com/snow-kids/"
@@ -2477,7 +3091,7 @@
             "youngest": "Ages 3–6, one-on-one, 1, 2 or 4 hours. Ages 7–12: groups that take beginners, 2, 4 or 6 hours",
             "price": "Price not listed",
             "detail": "You see it when you pick a date.",
-            "read": "2026-12-14",
+            "read": "2026-12-26",
             "source": {
               "label": "Ages 3–6 private lessons",
               "url": "https://www.brianhead.com/childprivatelessons/"
@@ -2485,7 +3099,7 @@
           }
         ]
       },
-      "table_note": "Brian Head's lift prices were read Dec 13. To see a Saturday price, pick the date on the hill's ticket page.",
+      "table_note": "To see a Saturday price, pick the date on the hill's ticket page.",
       "conditions_links": {
         "intro": "Lift counts and webcams:",
         "pages": [
@@ -2494,7 +3108,8 @@
             "Brian Head"
           ]
         ]
-      }
+      },
+      "open_first": true
     }
   }
 }

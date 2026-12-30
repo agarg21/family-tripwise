@@ -193,12 +193,12 @@ test("a listing date that is not a stated deadline reads 'Listed until' on the h
   assert.equal(sw.deadline_stated, false, "SeaWorld states no purchase deadline");
   // A v2 page's chip and link preview say "No end date posted", unless the check carries a "May end" flag.
   const open = checks.find((c) => c.id === "disneyland-southern-california-resident-tickets");
-  const live = dealCheckPage([open], { ...open, expires_on: "2026-12-31" }, open.observed_on);
+  const live = dealCheckPage([open], { ...open, expires_on: "2026-12-31" }, open.score.scored_on);
   assert.match(live, /<li>No end date posted<\/li>/);
   assert.doesNotMatch(live.slice(0, live.indexOf("<main")), /Listed until/);
-  const flagged = { ...open, expires_on: "2026-12-25", hub_deadline: "may end Dec 25", v2: { ...open.v2, saver_flag: "May end Dec 25" } };
-  assert.match(dealCheckPage([flagged], flagged, open.observed_on), /<li>May end Dec 25 \(not confirmed\)<\/li>/);
-  for (const eligibility of ["Local residents", `${"Very ".repeat(10)}local residents only`]) assert.ok(validateDealChecks([{ ...open, v2: { ...open.v2, eligibility } }], { today: open.observed_on }).some((p) => /eligibility must be/.test(p)));
+  const flagged = { ...open, expires_on: "2027-01-10", hub_deadline: "may end Jan 10", v2: { ...open.v2, saver_flag: "May end Jan 10" } };
+  assert.match(dealCheckPage([flagged], flagged, open.score.scored_on), /<li>May end Jan 10 \(not confirmed\)<\/li>/);
+  for (const eligibility of ["Local residents", `${"Very ".repeat(10)}local residents only`]) assert.ok(validateDealChecks([{ ...open, v2: { ...open.v2, eligibility } }], { today: open.score.scored_on }).some((p) => /eligibility must be/.test(p)));
 });
 
 test("an ended check whose date was never a stated deadline says we stopped listing it, not that the offer ended", () => {
@@ -794,7 +794,8 @@ test("ended_title: an ended pass page says so in its title and leads with the cu
   const c = checks.find((x) => x.id === "legoland-new-york-2027-season-pass");
   const row = (day) => passPriceRows("legoland-passes", day).find((x) => x.p.earlier === c.id);
   const answer = (html) => html.split('id="deal-answer"')[1].split("</section>")[0];
-  const html = dealCheckPage(checks, c, "2026-12-21");
+  const dec21 = asOf("2026-12-21");
+  const html = dealCheckPage(dec21, c, "2026-12-21");
   assert.match(html, /<title>LEGOLAND New York Season Pass: \$79 Deal Ended Dec 2<\/title>/);
   assert.match(html, /og:title" content="LEGOLAND New York Season Pass: \$79 Deal Ended Dec 2"/);
   assert.ok(/<meta name="description" content="([^"]*)"/.exec(html)[1].length <= 155);
@@ -805,7 +806,7 @@ test("ended_title: an ended pass page says so in its title and leads with the cu
   assert.doesNotMatch(answer(html), /park by park|until December 2/);
   assert.match(answer(html), /The ended sale:<\/strong> ≈&nbsp;\$316 for four \(\$79 each, read November 20, 2026\), ≈&nbsp;\$80 less than the price above\./);
   // 30 days after the read the price is "last seen" and nothing is compared.
-  const later = answer(dealCheckPage(checks, c, "2027-01-16"));
+  const later = answer(dealCheckPage(asOf("2027-01-16"), c, "2027-01-16"));
   assert.match(later, /last seen December 16, 2026; it may have ended/);
   assert.doesNotMatch(later, /price now/);
   // The sale's own pros and cons move into the "kept for reference" fold; the h1 says the sale ended.
@@ -817,7 +818,7 @@ test("ended_title: an ended pass page says so in its title and leads with the cu
   assert.doesNotMatch(dealCheckPage(asOf("2026-12-01"), asOf("2026-12-01").find((x) => x.id === c.id), "2026-12-01"), /price now|Deal Ended/);
   // Ended pages without the field keep the brand-page link.
   const other = checks.find((x) => x.id === "legoland-california-annual-pass");
-  assert.match(answer(dealCheckPage(checks, other, "2026-12-21")), /park by park/);
+  assert.match(answer(dealCheckPage(dec21, other, "2026-12-21")), /park by park/);
   const bad = (ended_title, base = c) => validateDealV2({ ...base, v2: { ...base.v2, ended_title } }, { today: "2026-12-21" }).some((p) => /ended_title/.test(p));
   for (const t of ["x".repeat(61), "Ended", "LEGOLAND New York Season Pass From $79", "LEGOLAND New York Season Pass: $99 Deal Ended Dec 2", "LEGOLAND New York Season Pass: $79 Deal Ended Dec 3"]) assert.ok(bad(t), t);
   assert.ok(bad("Some Park Pass: $79 Deal Ended Dec 2", checks.find((x) => x.id === "sesame-place-philadelphia-2027-season-pass")), "needs a current price record");
@@ -829,12 +830,18 @@ test("Black Friday soonest line counts unpriced sales with earlier posted deadli
   const real = JSON.parse(readFileSync(new URL("./page-generation/black-friday.json", import.meta.url), "utf8"));
   const day = "2026-12-01";
   const live = asOf(day);
-  const soonestLine = (season) => /<p class="bf-soonest"><strong>Earliest posted deadline:<\/strong>(.*?)<\/p>/.exec(blackFridayPage(live, day, season))?.[1] ?? "";
+  const soonestLine = (season) => /<p class="bf-soonest"><strong>Earliest priced deadline:<\/strong>(.*?)<\/p>/.exec(blackFridayPage(live, day, season))?.[1] ?? "";
   // Beaches (Dec 1), Westgate and Norwegian (posted Dec 1 deadlines) before LEGOLAND New York's Dec 2.
   assert.match(soonestLine(real), /LEGOLAND New York Resort<\/a>, book by December 2\. Three sales we can't price have earlier deadlines, today, December 1: <a href="#bf-unpriced-title">see below<\/a>\.$/);
   // A row with no posted deadline, or "no end date stated", is a listing horizon, not a deadline.
   const horizon = { ...real, unconfirmed: real.unconfirmed.map((u) => (u.list_until === day ? { ...u, deadline: /Westgate/.test(u.operator) ? undefined : "no end date stated" } : u)) };
   assert.match(soonestLine(horizon), /book by December 2\. One sale we can't price has an earlier deadline, today, December 1:/);
   // Next day the Dec 1 rows are gone and the line names no sooner sale.
-  assert.doesNotMatch(/<p class="bf-soonest"><strong>Earliest posted deadline:.*?<\/p>/.exec(blackFridayPage(asOf("2026-12-02"), "2026-12-02", real))?.[0] ?? "", /earlier deadline/);
+  // Muse 12-23 Q3: "posted" read as if may-end offers had no deadline. With an earlier unpriced sale named after it the label
+  // says "priced"; with none it says "firm" (the may-end offers before it post no firm date).
+  assert.doesNotMatch(blackFridayPage(live, day, real), /Earliest posted deadline/);
+  assert.match(blackFridayPage(asOf("2026-12-23"), "2026-12-23", real), /\(no firm end date posted\)\. <strong>Earliest firm deadline:<\/strong> <a href="\.\/six-flags-great-america-gold-pass-silver-price\.html">Six Flags Great America<\/a>, book by December 27\.<\/p>/);
+  const dec2 = /<p class="bf-soonest"><strong>Earliest firm deadline:.*?<\/p>/.exec(blackFridayPage(asOf("2026-12-02"), "2026-12-02", real))?.[0] ?? "";
+  assert.match(dec2, /LEGOLAND New York Resort<\/a>, book by December 2\.<\/p>$/);
+  assert.doesNotMatch(dec2, /earlier deadline/);
 });

@@ -6,6 +6,7 @@ import { upgradePriorityPages } from "./upgrade-priority-pages.mjs";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 import { cities, agePages } from "./page-generation/city-data.mjs";
 import { writeCancunResortPage } from "./page-generation/cancun-resort-page.mjs";
+import { unlinkCompetitorGuides } from "./page-generation/competitor-guides.mjs";
 import { writeOrlandoSuitePage } from "./page-generation/orlando-suite-page.mjs";
 import { writeOrlandoActivityPage } from "./page-generation/orlando-activity-page.mjs";
 import { writeWashingtonDcFamilyHotelsPage } from "./page-generation/washington-dc-family-hotels-page.mjs";
@@ -28,6 +29,13 @@ import { writeHolidayCityPages, holidayCityUrls } from "./page-generation/holida
 import { writeSkiPages, skiUrls } from "./page-generation/ski-page.mjs";
 import { writeResortPages, resortUrls } from "./page-generation/resort-conditions-page.mjs";
 import { writeHolidayHotelStudyPage, holidayHotelStudyUrl } from "./page-generation/holiday-hotel-study-page.mjs";
+import { writeDealRealityPage, dealRealityUrl } from "./page-generation/deal-reality-check-page.mjs";
+import { writeFindingsHub, findingsUrl } from "./page-generation/findings-hub-page.mjs";
+import { writePassPricesPage, passPricesUrl } from "./page-generation/pass-prices-finding-page.mjs";
+import { writeCheapestTimePages, cheapestTimeUrls } from "./page-generation/cheapest-time-page.mjs";
+import { writeNewsPages, newsUrls } from "./page-generation/news-pages.mjs";
+import { writeFreeMuseumPages, freeMuseumUrls } from "./page-generation/free-museum-days-page.mjs";
+import { writeThemeParkPages, themeParkUrls } from "./page-generation/theme-parks-page.mjs";
 import { contributorCredit, milesProfilePage, apoorvaProfilePage, apoorvaReviewer } from "./page-generation/contributors.mjs";
 import { siteHeader, siteFooter, siteEnd, addHolidayLink, allGuidePaths } from "./page-generation/site-chrome.mjs";
 
@@ -424,7 +432,7 @@ ${sourceList(city, isSanDiego ? sanDiegoSpecialistSources(city) : city.sources, 
 function writeSite(path, contents) {
   const full = join(outDir, path);
   mkdirSync(dirname(full), { recursive: true });
-  writeFileSync(full, path.endsWith(".html") ? selfHostImages(contents, path) : contents);
+  writeFileSync(full, path.endsWith(".html") ? unlinkCompetitorGuides(selfHostImages(contents, path)) : contents);
 }
 
 function aboutPage() {
@@ -624,6 +632,12 @@ writeHolidayCityPages(writeSite);
 writeSkiPages(writeSite);
 writeResortPages(writeSite);
 writeHolidayHotelStudyPage(writeSite);
+writeDealRealityPage(writeSite);
+writePassPricesPage(writeSite);
+writeCheapestTimePages(writeSite);
+writeFreeMuseumPages(writeSite); // page lane (D88): free dates drop off as they pass
+writeThemeParkPages(writeSite); // page lane (D88): rides by height, stroller prices, ticket ages
+writeFindingsHub(writeSite);
 writeLegalPages(writeSite);
 
 const oldRedirects = [
@@ -651,6 +665,7 @@ for (const [path, target, title] of oldRedirects) {
 }
 
 writeHomePage(writeSite);
+writeNewsPages(writeSite);
 
 const sitemapUrls = [
   "https://familytripwise.com/",
@@ -665,6 +680,13 @@ const sitemapUrls = [
   ...skiUrls(),
   ...resortUrls(),
   holidayHotelStudyUrl,
+  dealRealityUrl,
+  findingsUrl,
+  passPricesUrl,
+  ...cheapestTimeUrls(),
+  ...newsUrls(),
+  ...freeMuseumUrls(),
+  ...themeParkUrls(),
   "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
   "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
   "https://familytripwise.com/things-to-do/orlando-with-kids.html",
@@ -692,6 +714,7 @@ writeSite("robots.txt", `User-agent: *
 Allow: /
 
 Sitemap: https://familytripwise.com/sitemap.xml
+Sitemap: https://familytripwise.com/news-sitemap.xml
 `);
 
 upgradePriorityPages(outDir);

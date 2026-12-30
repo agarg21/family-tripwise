@@ -9,6 +9,8 @@ import { renderSanDiegoHolidayHours } from "./san-diego-winter-hours.mjs";
 import { renderSanAntonioHolidayHours } from "./san-antonio-winter-hours.mjs";
 import { renderNewYorkHolidayHours } from "./new-york-city-winter-hours.mjs";
 import { renderLasVegasHolidayHours } from "./las-vegas-winter-hours.mjs";
+import { addFreeMuseumLink } from "./free-museum-days-page.mjs";
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 
 const holidayHours = {
   "things-to-do/las-vegas-with-kids.html": renderLasVegasHolidayHours,
@@ -494,7 +496,7 @@ ${renderVisitorScan(page.scanRows || [])}
 
 ` : ""}${page.personaRoutes?.length ? `      <section class="container page-section rank-ready-section" aria-labelledby="san-diego-family-constraint-router">
         <div class="section-heading">
-          <p class="eyebrow">San Diego cluster router</p>
+          <p class="eyebrow">Where to start</p>
           <h2 id="san-diego-family-constraint-router">Start with your family constraint</h2>
         </div>
         <p class="review-label">This is the all-ages activity hub. Use it to choose the first planning route, then move to the toddler, teen, stay, hotel, or itinerary page that matches the constraint you actually need to solve.</p>
@@ -1251,8 +1253,10 @@ ${page.comparisonCostNote ? `        <p class="ds-cost-note"><strong>${esc(page.
     if (!note.test(html)) throw new Error(`Expected a review note before the holiday hours on ${path}`);
     html = html.replace(note, (match) => `${holidayHours[path]()}${match}`);
   }
+  html = addFreeMuseumLink(html, path); // page lane (D88): one line to the city's free museum days page
   // The sitewide schema tag stays last in <body> after insertSchema() (site-schema.mjs).
-  writeFileSync(full, withSiteSchema(selfHostImages(addHolidayLink(html, path), path), path));
+  // Owner D90 (G27): upgraded pages are written here, not through writeSite, so unlink competing guides here too.
+  writeFileSync(full, withSiteSchema(unlinkCompetitorGuides(selfHostImages(addHolidayLink(html, path), path)), path));
 }
 
 // afterQuick: generator-built HTML from a validated record, placed after a stay page's quick picks (R1 step 1, D44).

@@ -1,0 +1,1027 @@
+{
+  "schema_version": 1,
+  "kind": "hotel-prices",
+  "action": "G23",
+  "purpose": "Two-week shift (owner D78): same hotels, family of 4, Presidents Day weekend Feb 12-14 vs Feb 26-28, 2027",
+  "collected_at": "2026-12-28T11:26:23.290Z",
+  "provider": "DataForSEO Google Hotels",
+  "endpoint": "business_data/google/hotel_searches/live",
+  "budget": {
+    "batch_ceiling_usd": 0.5,
+    "cumulative_ceiling_usd": 20,
+    "prior_spend_usd": 12.022360000000004
+  },
+  "calls": [
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-10-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-10-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-11-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-11-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-12-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-12-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-13-peak",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    },
+    {
+      "endpoint": "business_data/google/hotel_searches/live",
+      "label": "sd-13-later",
+      "status": "success",
+      "cost_usd": 0.004,
+      "status_code": 20000
+    }
+  ],
+  "searches": [
+    {
+      "label": "sd-10-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Homewood Suites San Diego Downtown Bayside",
+      "location": {
+        "location_coordinate": "32.7100,-117.1650"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:26:26 +00:00",
+      "match": "Homewood",
+      "matched": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 436,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 268,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "22% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Airport-Liberty Station",
+          "stars": 3,
+          "is_paid": false,
+          "price": 348,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Hotel Circle/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 307,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego-Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 358,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Central",
+          "stars": 3,
+          "is_paid": false,
+          "price": 409,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton Chula Vista Eastlake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 325,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 436,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 268,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "22% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Airport-Liberty Station",
+          "stars": 3,
+          "is_paid": false,
+          "price": 348,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "20% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Hotel Circle/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 307,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego-Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 358,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Central",
+          "stars": 3,
+          "is_paid": false,
+          "price": 409,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton Chula Vista Eastlake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 325,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 7
+    },
+    {
+      "label": "sd-10-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Homewood Suites San Diego Downtown Bayside",
+      "location": {
+        "location_coordinate": "32.7100,-117.1650"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:26:30 +00:00",
+      "match": "Homewood",
+      "matched": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 277,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "32% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Airport-Liberty Station",
+          "stars": 3,
+          "is_paid": false,
+          "price": 290,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 327,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego-Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 284,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Hotel Circle/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 307,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Central",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton Chula Vista Eastlake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 505,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Homewood Suites by Hilton San Diego Downtown/Bayside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 277,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "32% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Airport-Liberty Station",
+          "stars": 3,
+          "is_paid": false,
+          "price": 290,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Mission Valley/Zoo",
+          "stars": 3,
+          "is_paid": false,
+          "price": 327,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego-Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 284,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Hotel Circle/SeaWorld Area",
+          "stars": 3,
+          "is_paid": false,
+          "price": 307,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton San Diego Central",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Homewood Suites by Hilton Chula Vista Eastlake",
+          "stars": 3,
+          "is_paid": false,
+          "price": 505,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 7
+    },
+    {
+      "label": "sd-11-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Grand Pacific Palisades Resort",
+      "location": {
+        "location_coordinate": "33.1270,-117.3150"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:26:41 +00:00",
+      "match": "Palisades",
+      "matched": [],
+      "results": [],
+      "matched_count": 0
+    },
+    {
+      "label": "sd-11-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Grand Pacific Palisades Resort",
+      "location": {
+        "location_coordinate": "33.1270,-117.3150"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:26:55 +00:00",
+      "match": "Palisades",
+      "matched": [
+        {
+          "title": "Grand Pacific Palisades Resort",
+          "stars": 4,
+          "is_paid": false,
+          "price": 330,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Grand Pacific Palisades Resort",
+          "stars": 4,
+          "is_paid": false,
+          "price": 330,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-12-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Residence Inn San Diego Carlsbad",
+      "location": {
+        "location_coordinate": "33.1360,-117.2780"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:26:58 +00:00",
+      "match": "Carlsbad",
+      "matched": [
+        {
+          "title": "Residence Inn by Marriott San Diego Carlsbad",
+          "stars": 3,
+          "is_paid": false,
+          "price": 297,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Residence Inn by Marriott San Diego North/San Marcos",
+          "stars": 3,
+          "is_paid": false,
+          "price": 224,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Oceanside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 194,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "45% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Carlsbad",
+          "stars": 3,
+          "is_paid": false,
+          "price": 297,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Rancho Bernardo/Scripps Poway",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Sorrento Mesa/Sorrento Valley",
+          "stars": 3,
+          "is_paid": false,
+          "price": 379,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 549,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-12-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Residence Inn San Diego Carlsbad",
+      "location": {
+        "location_coordinate": "33.1360,-117.2780"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:27:01 +00:00",
+      "match": "Carlsbad",
+      "matched": [
+        {
+          "title": "Residence Inn by Marriott San Diego Carlsbad",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Residence Inn by Marriott San Diego North/San Marcos",
+          "stars": 3,
+          "is_paid": false,
+          "price": 215,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Carlsbad",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Oceanside",
+          "stars": 3,
+          "is_paid": false,
+          "price": 236,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": "17% less than usual",
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Sorrento Mesa/Sorrento Valley",
+          "stars": 3,
+          "is_paid": false,
+          "price": 265,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Rancho Bernardo/Scripps Poway",
+          "stars": 3,
+          "is_paid": false,
+          "price": 287,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 441,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-13-peak",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-14",
+      "nights": 2,
+      "keyword": "Residence Inn San Diego La Jolla",
+      "location": {
+        "location_coordinate": "32.8740,-117.2270"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:27:05 +00:00",
+      "match": "La Jolla",
+      "matched": [
+        {
+          "title": "Residence Inn by Marriott San Diego La Jolla",
+          "stars": 3,
+          "is_paid": false,
+          "price": 404,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Residence Inn by Marriott San Diego North/San Marcos",
+          "stars": 3,
+          "is_paid": false,
+          "price": 224,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 549,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego La Jolla",
+          "stars": 3,
+          "is_paid": false,
+          "price": 404,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Carlsbad",
+          "stars": 3,
+          "is_paid": false,
+          "price": 297,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Rancho Bernardo/Scripps Poway",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Sorrento Mesa/Sorrento Valley",
+          "stars": 3,
+          "is_paid": false,
+          "price": 379,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Downtown",
+          "stars": 3,
+          "is_paid": false,
+          "price": 404,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Downtown/Bayfront",
+          "stars": 3,
+          "is_paid": false,
+          "price": 474,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-12 00:00:00 +00:00",
+          "check_out": "2027-02-14 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    },
+    {
+      "label": "sd-13-later",
+      "party": {
+        "adults": 2,
+        "child_ages": [
+          5,
+          8
+        ]
+      },
+      "check_in": "2027-02-26",
+      "check_out": "2027-02-28",
+      "nights": 2,
+      "keyword": "Residence Inn San Diego La Jolla",
+      "location": {
+        "location_coordinate": "32.8740,-117.2270"
+      },
+      "currency_requested": "USD",
+      "checked_at": "2026-12-28 11:27:20 +00:00",
+      "match": "La Jolla",
+      "matched": [
+        {
+          "title": "Residence Inn by Marriott San Diego La Jolla",
+          "stars": 3,
+          "is_paid": false,
+          "price": 417,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "results": [
+        {
+          "title": "Residence Inn by Marriott San Diego North/San Marcos",
+          "stars": 3,
+          "is_paid": false,
+          "price": 237,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Del Mar",
+          "stars": 3,
+          "is_paid": false,
+          "price": 502,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego La Jolla",
+          "stars": 3,
+          "is_paid": false,
+          "price": 417,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Carlsbad",
+          "stars": 3,
+          "is_paid": false,
+          "price": null,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Sorrento Mesa/Sorrento Valley",
+          "stars": 3,
+          "is_paid": false,
+          "price": 305,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Rancho Bernardo/Scripps Poway",
+          "stars": 3,
+          "is_paid": false,
+          "price": 329,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Downtown",
+          "stars": 3,
+          "is_paid": false,
+          "price": 442,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        },
+        {
+          "title": "Residence Inn by Marriott San Diego Downtown/Bayfront",
+          "stars": 3,
+          "is_paid": false,
+          "price": 407,
+          "price_without_discount": null,
+          "currency": "USD",
+          "discount_text": null,
+          "visitors": 4,
+          "check_in": "2027-02-26 00:00:00 +00:00",
+          "check_out": "2027-02-28 00:00:00 +00:00"
+        }
+      ],
+      "matched_count": 1
+    }
+  ],
+  "limitations": [
+    "Google Hotels listing prices collected by DataForSEO for the stated party and dates; not booking quotes and not checked on the hotel's own site",
+    "The provider does not state whether price is per night or for the whole stay; compare a 1-night and a multi-night search of the same hotel before using it",
+    "Taxes, resort fees and other mandatory charges may or may not be included; treat them as unknown",
+    "Null prices (provider 0, read by us as no price shown) are unknown, not free; a listing can change within minutes",
+    "discount_text and price_without_discount are Google's own comparisons, not verified savings; never publish them as a deal's savings",
+    "matched rows are a title substring match: use a figure only when exactly one unpaid row matches the named hotel",
+    "No paid automatic retries; unknown outcomes require reconciliation"
+  ],
+  "total_cost_usd": 0.032,
+  "completed_at": "2026-12-28T11:27:20.960Z"
+}

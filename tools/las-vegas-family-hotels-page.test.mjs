@@ -124,10 +124,11 @@ test("fees, car totals and winter pools come from one record, and winter wording
   for (const item of Object.values(basics)) if (item.park) assert.ok(item.parking.includes(`$${item.park}`), item.parking);
   assert.match(built, /5 list no open pool this winter/);
   assert.match(built, /Which Las Vegas hotel pools are open in winter\?/);
-  assert.match(built, /Heated main pool closed until Jan 1, 2027/);
-  const january = pages.lasVegasFamilyHotelPage("2027-01-02");
+  assert.match(built, /Heated main pool closed for repairs, expected back Jan 4, 2027/); // docs/research/las-vegas-tahiti-pool-2026-12-29.md
+  assert.match(pages.lasVegasFamilyHotelPage("2027-01-03"), /expected back Jan 4, 2027/);
+  const january = pages.lasVegasFamilyHotelPage("2027-01-04");
   assert.match(january, /Ask if the heated main pool has reopened after winter work/);
-  assert.doesNotMatch(january, /due back|closed until Jan 1|\(heated main pool due back|expects its heated/);
+  assert.doesNotMatch(january, /due back|closed until Jan|expected back Jan 4|\(heated main pool due back|expects its heated/);
   const unpriced = pages.lasVegasFamilyHotelPage("2027-01-15");
   assert.doesNotMatch(unpriced, /lowest 2-night price|Lowest weekend price|Lowest price|With car \+ fee/i);
   const spring = pages.lasVegasFamilyHotelPage("2027-03-01");

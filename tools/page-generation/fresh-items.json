@@ -51,7 +51,7 @@
       "city": "Orlando",
       "title": "Holidays at Universal Orlando: Macy's parade and Grinch show included with park tickets",
       "when": "To January 3, 2027. The Holiday Parade featuring Macy's is at Universal Studios Florida; Grinchmas is at Islands of Adventure; the Hogwarts Castle light show runs every evening from dusk to close.",
-      "cost": "Holiday shows add nothing to a park ticket. The parade is in Universal Studios Florida and Grinchmas is in Islands of Adventure, so seeing both takes a ticket to both parks. Universal's FAQ does not say whether Epic Universe's holiday extras are included. We could not read a day-ticket price.",
+      "cost": "Holiday shows add nothing to a park ticket. The parade is in Universal Studios Florida and Grinchmas is in Islands of Adventure, so seeing both takes a ticket to both parks. Universal's FAQ does not say whether Epic Universe's holiday extras are included. One day at one of these parks costs about $680 to $720 for 4 before tax through December 31, at the adult price for all four, per Favorite Grampy Travels (read December 20).",
       "booking": "The parade needs no reservation. The Grinch character breakfast (reservation required) and the 2.5-hour Holiday Tour cost extra; Universal's guide posts no prices for them.",
       "family": "Parade start times are only in the Universal Orlando Resort app. Universal says to arrive 25 to 30 minutes early, so check the time before you plan naps or dinner.",
       "official_url": "https://blog.discoveruniversal.com/events/guide-to-the-holidays-at-universal-orlando-resort/",
@@ -70,6 +70,11 @@
         {
           "label": "parade page",
           "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/universals-holiday-parade"
+        },
+        {
+          "label": "Favorite Grampy Travels, ticket prices (read Dec 20)",
+          "outside": true,
+          "url": "https://favoritegrampytravels.com/universal-orlando-ticket-prices/"
         }
       ]
     },
@@ -518,7 +523,7 @@
       "city": "Orlando",
       "title": "EPCOT Festival of the Holidays: nightly Candlelight Processional",
       "when": "To December 30, 2026. Candlelight Processional, a Christmas show with a celebrity narrator, plays nightly at 4:45, 6:30 and 8 p.m. at America Gardens Theatre.",
-      "cost": "You need an EPCOT park ticket for the day: up to about $816 for 4 before tax from Dec 24 to 30 ($204 an adult; ages 3 to 9 a little less), per two independent Disney news sites. We have no current price for earlier dates. Olaf's scavenger hunt is optional: $11.99 plus tax for a map and stickers, with a keepsake at the end.",
+      "cost": "You need an EPCOT park ticket for the day: about $806 for 2 adults and 2 kids (ages 3 to 9) before tax from Dec 24 to 30 ($204 an adult, $199 a child), per independent Disney news sites. We have no current price for earlier dates. Olaf's scavenger hunt is optional: $11.99 plus tax for a map and stickers, with a keepsake at the end.",
       "booking": "Some ticket types also need a park reservation, Disney says. Candlelight seats are first come, first served and often fill fast; a dining package holds seats (no price posted).",
       "family": "The 4:45 p.m. show suits early bedtimes. Meet Santa at CommuniCore Hall daily through December 24; Goofy dressed as Santa is at The Odyssey through December 30. Meeting times are in the My Disney Experience app.",
       "official_url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival/",
@@ -530,7 +535,7 @@
       "third_party": false,
       "post": {
         "when": "Now to Dec 30. Candlelight Processional nightly at 4:45, 6:30 and 8 p.m.",
-        "cost": "EPCOT tickets: up to ≈ $816 for 4 before tax, Dec 24-30, per independent news sites.",
+        "cost": "EPCOT tickets: ≈ $806 for 2 adults + 2 kids before tax, Dec 24-30, per independent news sites.",
         "catch": "Candlelight seats are first come, first served and often fill fast.",
         "chip": "Santa at CommuniCore Hall daily through Dec 24."
       },
@@ -556,6 +561,11 @@
           "label": "The WDW Expert, ticket prices (Nov 20)",
           "outside": true,
           "url": "https://thewdwexpert.com/news_article/disney-world-raises-christmas-week-2026-ticket-prices-at-all-four-theme-parks/"
+        },
+        {
+          "label": "Rope Drop Planner, kids 3 to 9 pay $5 less (Dec 18)",
+          "outside": true,
+          "url": "https://ropedropplanner.com/wdw/ticket-prices"
         }
       ],
       "changes": [
@@ -692,40 +702,29 @@
       "id": "dc-meadowlark-winter-walk-2026",
       "type": "event",
       "city": "Washington, DC",
-      "title": "Meadowlark Winter Walk of Lights near DC: kids 2 to 12 free Dec 14 and Jan 2",
-      "when": "To January 3, 2027 at Meadowlark Botanical Gardens, Vienna, Virginia, 5 to 10 p.m.; last entry 9:30 p.m. Kids Nights left: Monday, December 14 and Saturday, January 2 (the page gives no year; we read these as this season).",
-      "cost": "Per ticket, before tax and fees: December 4 to 31 online only, $23 on NOVA Parks' ticket page but $24 on its event page; January 1 to 3, $19 online or $24 at the door. No separate child price is listed. On Kids Nights, one free ticket for a child 2 to 12 with each paying guest. Two adults and two kids 2 to 12: $46 to $48 on December 14 or $38 on January 2, against $92 to $96 or $76 if all four paid (estimate, before tax and fees).",
-      "booking": "Buy online: no door tickets December 4 to 31. For Kids Nights, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought.",
-      "family": "The half-mile paved trail is wheelchair and stroller accessible. Hot drinks and marshmallow roasting for s'mores are on site. The pages do not say whether children under 2 need a ticket.",
+      "title": "Meadowlark Winter Walk of Lights near DC: kids 2 to 12 free on Saturday, January 2",
+      "when": "To January 3, 2027 at Meadowlark Botanical Gardens, Vienna, Virginia, 5 to 10 p.m.; last entry 9:30 p.m. Last Kids Night: Saturday, January 2 (the page gives no year; we read it as this season).",
+      "cost": "Per ticket, before tax and fees: to December 31 online only, $23 on NOVA Parks' ticket page but $24 on its event page; January 1 to 3, $19 online or $24 at the door. No separate child price is listed. On the January 2 Kids Night, one free ticket for a child 2 to 12 with each paying guest: two adults and two kids 2 to 12 pay $38, against $76 if all four paid. Other dates to December 31: $92 to $96 for four (estimates, before tax and fees).",
+      "booking": "Buy online: no door tickets December 4 to 31. For the January 2 Kids Night, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought, except ticket cost (not fees) if NOVA Parks cancels a night for severe weather; rebook online before 2 p.m. on the ticket date.",
+      "family": "Paved, stroller- and wheelchair-accessible trail, half a mile to 0.6 mile long (NOVA Parks gives both); strollers recommended. Hot drinks and make-your-own s'mores on site; no outside food. Open rain or snow. The pages do not say whether children under 2 need a ticket.",
       "official_url": "https://www.novaparks.com/facility/winter-walk-of-lights",
-      "source_label": "NOVA Parks Winter Walk of Lights pages (special nights, tickets, event page)",
-      "observed_on": "2026-12-09",
+      "source_label": "NOVA Parks Winter Walk of Lights pages (special nights, tickets, event page, rules and FAQs)",
+      "observed_on": "2026-12-26",
       "starts_on": "2026-11-11",
       "sort_on": "2026-11-11",
       "expires_on": "2027-01-02",
       "third_party": false,
       "post": {
-        "when": "Dec 14 and Jan 2, in Vienna, VA. Only Jan 2 is a weekend.",
-        "cost": "Kids free: 2 adults + 2 kids pay $46-$48 Dec 14 (usually $92-$96), $38 Jan 2 (usually $76). Est., +tax/fees.",
-        "catch": "One free kid per paying guest, added online. No refunds.",
-        "top_cost": "Kids Nights: $46-$48 for 2 adults + 2 kids 2 to 12 on Dec 14, $38 on Jan 2 (est., before tax and fees)."
+        "when": "Jan 2 is the last Kids Night. Lights to Jan 3, from 5 p.m., Vienna, VA.",
+        "cost": "2 adults + 2 kids 2-12: about $38 Sat Jan 2 vs $76 if all paid (save $38). Dec 28-31: $92-$96. Plus tax/fees.",
+        "catch": "Add one free kid per paying guest online. No refunds unless weather cancels.",
+        "top_cost": "$38 for 2 adults + 2 kids 2-12 on Jan 2 vs $76 if all paid; $92-$96 to Dec 31 (estimates, before tax/fees)."
       },
       "changes": [
         {
-          "from_on": "2026-12-15",
-          "title": "Meadowlark Winter Walk of Lights near DC: kids 2 to 12 free on Saturday, January 2",
-          "when": "To January 3, 2027 at Meadowlark Botanical Gardens, Vienna, Virginia, 5 to 10 p.m.; last entry 9:30 p.m. Last Kids Night: Saturday, January 2 (the page gives no year; we read it as this season).",
-          "cost": "Per ticket, before tax and fees: to December 31 online only, $23 on NOVA Parks' ticket page but $24 on its event page; January 1 to 3, $19 online or $24 at the door. No separate child price is listed. On the January 2 Kids Night, one free ticket for a child 2 to 12 with each paying guest: two adults and two kids 2 to 12 pay $38, against $76 if all four paid. Other dates to December 31: $92 to $96 for four (estimates, before tax and fees).",
-          "post": {
-            "when": "Jan 2 is the last Kids Night. Lights to Jan 3, from 5 p.m., in Vienna, VA.",
-            "cost": "2 adults + 2 kids 2-12: $38 on Jan 2 (usually $76); $92 to $96 to Dec 31. Est., +tax/fees.",
-            "top_cost": "$38 for 2 adults + 2 kids 2 to 12 on Jan 2; $92 to $96 to Dec 31 (est., before tax and fees)."
-          }
-        },
-        {
           "from_on": "2027-01-01",
           "cost": "Per ticket, before tax and fees: $19 online or $24 at the door to January 3. No separate child price is listed. On the January 2 Kids Night, one free ticket for a child 2 to 12 with each paying guest: two adults and two kids 2 to 12 pay $38, against $76 if all four paid (estimates, before tax and fees).",
-          "booking": "Buy online for the lower price. For the Kids Night, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought.",
+          "booking": "Buy online for the lower price. For the Kids Night, add the free child ticket online with the paying guest's ticket; it can't be combined with other discounts. No refunds on tickets already bought, except ticket cost (not fees) if NOVA Parks cancels a night for severe weather; rebook online before 2 p.m. on the ticket date.",
           "post": {
             "cost": "2 adults + 2 kids 2-12: $38 on Jan 2, $76 on other days (online, est., +tax/fees).",
             "top_cost": "$38 for 2 adults + 2 kids 2 to 12 on Jan 2, $76 on other days (online, est., before tax and fees)."
@@ -800,7 +799,7 @@
       "family": "You see about a mile of lights with music from your car, so a sleeping baby can stay buckled in. The tourism board counts over 50,000 vehicles last year; no page gives a wait time.",
       "official_url": "https://www.aurora.il.us/Recreation-and-Amenities/Events/Special-Events/Festival-of-Lights",
       "source_label": "City of Aurora Festival of Lights page",
-      "observed_on": "2026-12-15",
+      "observed_on": "2026-12-22",
       "starts_on": "2026-11-27",
       "sort_on": "2026-11-27",
       "expires_on": "2026-12-27",
@@ -1158,10 +1157,10 @@
       "family": "JetBlue's contract says one infant stroller and one infant car seat can be checked at no charge, on top of your bags. JetBlue says strollers are not covered for damage if checked. Lap infants get no checked bag allowance, and playpens count as a bag. These prices apply across the routes listed, not only from New York; other airlines differ.",
       "official_url": "https://www.jetblue.com/legal/fees",
       "source_label": "JetBlue Optional Services and Fees",
-      "observed_on": "2026-12-09",
+      "observed_on": "2026-12-23",
       "starts_on": "2026-11-18",
       "sort_on": "2026-11-19",
-      "expires_on": "2026-12-30",
+      "expires_on": "2027-01-18",
       "third_party": false,
       "post": {
         "when": "Peak bag prices all of December and Jan 1 to 18; next peak Feb 11 to 22.",
@@ -1825,6 +1824,32 @@
       }
     },
     {
+      "id": "orlando-pop-tarts-bowl-parade-of-bands-2026",
+      "type": "event",
+      "city": "Orlando",
+      "title": "College marching bands parade in Winter Park, Mon Dec 28",
+      "when": "Monday, December 28, 2026, at 3:30 p.m. in downtown Winter Park, ending with a band show in Central Park.",
+      "cost": "The city’s release lists no price and no tickets. It is a street parade.",
+      "booking": "Nothing to book in the city’s release. Bungalower reports Park Avenue closes to cars from 2:30 to 6:30 p.m.; parking isn’t listed.",
+      "family": "College marching bands march through downtown ahead of the Pop-Tarts Bowl, then play a show in Winter Park's Central Park. Winter Park borders Orlando to the north. Bungalower says Oklahoma State and Clemson bring bands, cheerleaders and mascots.",
+      "official_url": "https://cityofwinterpark.org/docs/media/press-releases/city-generated/2026/city-announces-annual-holiday-events-lineup-2026-11-10.pdf",
+      "source_label": "City of Winter Park holiday events release (Nov 10)",
+      "credit": {
+        "label": "Bungalower (Dec 22)",
+        "url": "https://bungalower.com/2026/12/22/pop-tarts-bowl-parade-of-bands-returns-to-park-avenue-december-28"
+      },
+      "observed_on": "2026-12-22",
+      "starts_on": "2026-12-28",
+      "sort_on": "2026-12-28",
+      "expires_on": "2026-12-28",
+      "third_party": false,
+      "post": {
+        "when": "Mon Dec 28, 3:30 p.m., downtown Winter Park (north of Orlando).",
+        "cost": "No price or tickets listed by the city.",
+        "catch": "Park Avenue closes to cars 2:30-6:30 p.m., per local news site Bungalower. Parking isn't listed."
+      }
+    },
+    {
       "id": "san-diego-mingei-skate-craft-2026",
       "type": "event",
       "city": "San Diego",
@@ -2068,38 +2093,124 @@
       "id": "orlando-epic-universe-annual-pass-2026",
       "type": "news",
       "city": "Orlando",
-      "title": "Epic Universe once? 3‑day Universal tickets start at $1,188 for 4; Gold passes cost about $3,680",
-      "when": "Universal says passes that include Epic Universe go on sale to the general public later in December 2026; it gives no date. Current annual pass members can upgrade first, in stages by pass type. Epic Universe visits on these passes start January 4, 2027.",
-      "cost": "One trip: Universal's 3‑day ticket (one day each at Epic Universe, Universal Studios Florida and Islands of Adventure) starts at $297 each, so from $1,188 for 4 people age 3 and up. Prices vary by day; no separate child price is posted on the pages we read. Annual passes for the same three parks: Gold $919.99 each, about $3,680 for 4, or Platinum $1,319.99, about $5,280. Florida residents: Gold $799.99, about $3,200 for 4, or Platinum $1,199.99, about $4,800. All before tax; totals are our estimates. When a $919.99 Gold pass costs less, before parking: from a fourth 3‑day trip in 12 months if every ticket costs the lowest $297, or from the third if your tickets cost more than about $306 each.",
-      "booking": "Every Epic Universe visit on a pass needs a reservation. A pass member can hold two at a time, first come, first served, and blockout dates apply. Check the pass calendar for your dates before you buy. Current members: check your own upgrade date with Universal.",
-      "family": "Pass prices are for ages 3 and up. Universal also sells Silver and Bronze passes with more blockout dates; we could not read their Epic Universe prices on its site, so ask before choosing Gold. Gold includes free self-parking; we saw no parking listed with the 3-day ticket. Volcano Bay, the water park, is closed until on or before April 1, 2027.",
+      "title": "Epic Universe annual passes on sale to all: about $2,400 for 4. One trip? Buy tickets",
+      "when": "On sale to the general public: Universal's pass page said so when we read it on December 27, 2026 (two theme-park news sites date the sale to Monday, December 21). Epic Universe visits on these passes start January 4, 2027.",
+      "cost": "One trip: buy tickets. One day at Epic Universe starts at about $560 for 4; a 3‑day ticket, one day at each Universal theme park, at about $1,188 (Christmas week: about $1,808 to $1,912, per Thrill Data). Passes for the same three parks, per BlogMickey and Fantasy Land News: Bronze $599.99 each, Gold $919.99; Florida residents $449.99 and $799.99. All before tax. At the lowest 3‑day price, Bronze costs less from a third trip in 12 months and Gold from a fourth; for Florida residents, from a second and a third.",
+      "booking": "Every Epic Universe visit on a pass needs a reservation. You can hold two at a time, first come, first served. Bronze also has blockout dates, when the pass does not get you in. For 2027, TouringPlans lists Bronze as blocked March 15 to April 3, all of July, November 22 to 27 and December 18 to 31, plus several long weekends. Check Universal's calendar for your dates before you buy.",
+      "family": "Everyone age 3 and up needs a pass, at the same price. We read Gold's price on Universal's own page on December 27 (unchanged since December 14), not Bronze's. Two more passes, Silver and Platinum, are sold too. Gold includes free self-parking; Bronze gets no parking discount. Volcano Bay, the water park, is closed until on or before April 1, 2027.",
       "official_url": "https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/epic",
       "source_label": "Universal Orlando Epic Universe pass page",
       "more_sources": [
         {
           "label": "pass FAQ",
-          "url": "https://www.universalorlando.com/web/en/us/faqs/annual-and-season-passes"
+          "url": "https://www.universalorlando.com/web/en/us/faqs/annual-and-season-passes",
+          "checked_on": "2026-12-21"
         },
         {
           "label": "pass benefits",
-          "url": "https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/uoap-types"
+          "url": "https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/uoap-types",
+          "checked_on": "2026-12-21"
         },
         {
           "label": "park tickets",
-          "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets"
+          "url": "https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "label": "BlogMickey",
+          "outside": true,
+          "url": "https://blogmickey.com/2026/12/breaking-epic-universe-annual-passes-now-on-sale-to-everyone/"
+        },
+        {
+          "label": "Fantasy Land News",
+          "outside": true,
+          "url": "https://www.fantasylandnews.com/2026/12/21/universal-orlando-annual-pass-epic-universe-on-sale-general-public/"
+        },
+        {
+          "label": "TouringPlans",
+          "outside": true,
+          "url": "https://touringplans.com/blog/universal-orlando-annual-passes-with-epic-universe-now-available/"
+        },
+        {
+          "label": "Thrill Data (read Dec 20)",
+          "outside": true,
+          "url": "https://www.thrill-data.com/epic-universe-tickets/"
         }
       ],
-      "observed_on": "2026-12-14",
-      "starts_on": "2026-12-14",
-      "sort_on": "2026-12-14",
-      "expires_on": "2026-12-22",
+      "observed_on": "2026-12-27",
+      "starts_on": "2026-12-21",
+      "sort_on": "2026-12-21",
+      "expires_on": "2027-01-03",
       "third_party": false,
       "post": {
-        "when": "Passes: public sale later in December. Epic visits on a pass start Jan 4.",
-        "cost": "3‑day ticket (1 day per park) from $297; Gold pass $919.99 (outside Florida). Each, before tax.",
-        "catch": "One trip? Buy tickets. A pass is for repeat visits.",
-        "chip": "At the lowest $297 ticket, a Gold pass costs less only from a 4th 3-day trip in 12 months."
+        "when": "On sale to all, per Universal (read Dec 27). Pass visits to Epic start Jan 4.",
+        "cost": "Passes from $599.99 each outside Florida, per news sites. 3‑day ticket from $1,188 for 4 (Dec 21). Before tax.",
+        "catch": "The cheapest pass is blocked on many school breaks.",
+        "chip": "Outside Florida, the cheapest pass beats the lowest 3-day ticket only from a 3rd trip in 12 months.",
+        "checked": "Checked on universalorlando.com on December 27."
       }
+    },
+    {
+      "id": "chicago-illinois-free-museum-days-2027",
+      "type": "event",
+      "city": "Chicago",
+      "title": "Shedd Aquarium and Field Museum: free January days for Illinois residents",
+      "when": "Shedd Aquarium: free on 17 January days, 9 a.m. to 5 p.m.: Jan 4, 6-8, 11, 13-15, 27-28; to 9 p.m. on Jan 5, 12, 18-19 and 26; to 7 p.m. on Jan 16-17 (a weekend). Field Museum: Wednesdays Jan 6, 13 and 20, 9 a.m. to 5 p.m. (last entry 4 p.m.).",
+      "cost": "Free for Illinois residents, adults and kids. Shedd's free hours include all exhibits and the seasonal stingray touch; Shedd adds a $5 fee per online order, none if you book by phone. Field Museum's free days are general admission; its page does not mention special exhibitions. Neither page mentions parking; we did not check it.",
+      "booking": "Book ahead: Shedd recommends reservations (phone 312-939-2438, 9 a.m. to 4 p.m. Chicago time); walk-up spots usually sell out. Field Museum strongly recommends booking online. Bring an Illinois driver's license or state ID; Field also takes a photo ID plus a lease, utility bill or library card.",
+      "family": "Shedd and the Field sit next to each other on the Museum Campus, so one free day can cover both on Jan 6 or 13. Shedd's only weekend free days are Sat Jan 16 and Sun Jan 17. The Griffin Museum of Science and Industry listed no 2027 free days when we checked; its free entry skips the dome theater and ticketed exhibits.",
+      "official_url": "https://www.sheddaquarium.org/plan-a-visit/get-tickets/discounts-and-free-hours/illinois-resident-free-hours",
+      "source_label": "Shedd Aquarium, Illinois resident free hours",
+      "more_sources": [
+        {
+          "label": "Field Museum free Wednesdays",
+          "url": "https://www.fieldmuseum.org/our-events/free-wednesdays"
+        },
+        {
+          "label": "Field Museum, Jan 20 free day",
+          "url": "https://www.fieldmuseum.org/our-events/free-wednesdays/illinois-free-wednesday-2027-01-20",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "label": "Griffin MSI free-day tickets",
+          "url": "https://msichicago.org/visit/tickets/illinois-free-day-ticket"
+        }
+      ],
+      "observed_on": "2026-12-27",
+      "starts_on": "2027-01-04",
+      "sort_on": "2027-01-04",
+      "expires_on": "2027-01-28",
+      "third_party": false,
+      "post": {
+        "when": "Shedd: 17 dates, Jan 4-28 (incl. Sat-Sun Jan 16-17). Field: Wed Jan 6, 13, 20.",
+        "cost": "Free for Illinois residents, kids too. Shedd: $5 per online order; free by phone.",
+        "catch": "Bring an Illinois ID and book ahead: Shedd walk-ups usually sell out.",
+        "chip": "Shedd and the Field are next door: do both free on Jan 6 or Jan 13."
+      },
+      "changes": [
+        {
+          "from_on": "2027-01-14",
+          "title": "Shedd Aquarium and Field Museum: last free January days for Illinois residents",
+          "when": "Shedd Aquarium: Jan 14-15 and 27-28, 9 a.m. to 5 p.m.; Jan 16-17 (a weekend) to 7 p.m.; Jan 18-19 and 26 to 9 p.m. Field Museum: Wednesday, Jan 20, 9 a.m. to 5 p.m. (last entry 4 p.m.).",
+          "family": "Shedd and the Field sit next to each other on the Museum Campus. Shedd's only weekend free days are Sat Jan 16 and Sun Jan 17. The Griffin Museum of Science and Industry listed no 2027 free days when we checked; its free entry skips the dome theater and ticketed exhibits.",
+          "post": {
+            "when": "Shedd: Jan 14-19 and 26-28 (incl. Sat-Sun Jan 16-17). Field: Wed Jan 20.",
+            "chip": "Shedd's weekend free days, Jan 16-17, run to 7 p.m."
+          }
+        },
+        {
+          "from_on": "2027-01-21",
+          "title": "Shedd Aquarium: last free January days for Illinois residents",
+          "when": "Shedd Aquarium: Jan 26 to 9 p.m.; Jan 27-28, 9 a.m. to 5 p.m. The Field Museum's January free Wednesdays have passed.",
+          "family": "Shedd's January free days are weekdays now; Jan 26 runs to 9 p.m. The Griffin Museum of Science and Industry listed no 2027 free days when we checked.",
+          "post": {
+            "when": "Shedd: Jan 26 (to 9 p.m.), Jan 27-28.",
+            "chip": "Jan 26 runs to 9 p.m. if school days are busy."
+          },
+          "cost": "Free for Illinois residents, adults and kids. Shedd's free hours include all exhibits and the seasonal stingray touch; Shedd adds a $5 fee per online order, none if you book by phone. Shedd's page does not mention parking; we did not check it.",
+          "booking": "Book ahead: Shedd recommends reservations (phone 312-939-2438, 9 a.m. to 4 p.m. Chicago time); walk-up spots usually sell out. Bring an Illinois driver's license or state ID."
+        }
+      ]
     },
     {
       "id": "san-diego-cabrillo-national-parks-free-days-2027",
@@ -2199,7 +2310,7 @@
       "id": "dc-ankylosaurus-skull-2026",
       "type": "event",
       "city": "Washington, DC",
-      "title": "Rare dinosaur skull in Washington, DC: free to Jan 3",
+      "title": "Rare dinosaur skull in Washington, DC: free, on view to Jan 3",
       "when": "Friday, December 18, 2026 to Sunday, January 3, 2027, 10 a.m. to 5:30 p.m. daily; closed Christmas Day. It's at the Smithsonian's National Museum of Natural History, on the National Mall.",
       "cost": "Free: no admission charge and no tickets. Food is extra, and there is no Smithsonian parking on the National Mall.",
       "booking": "Nothing to book. The skull is in the FossiLab, a working fossil lab in the first-floor fossil hall.",
@@ -2310,8 +2421,8 @@
       "id": "nyc-hudson-yards-carousel-lights-2026",
       "type": "event",
       "city": "New York City",
-      "title": "Hudson Yards, Manhattan: free carousel and light show, carousel ends Wed Dec 30",
-      "when": "Carousel: daily to December 30, 2026, noon to 7 p.m.; December 24, 11 a.m. to 4 p.m.; closed December 25. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
+      "title": "Hudson Yards, Manhattan: free carousel and Vessel light show; carousel ends Wed Dec 30",
+      "when": "Carousel: daily to December 30, 2026, noon to 7 p.m. Vessel light show: daily to January 7, 2027, every 30 minutes from 4 p.m.",
       "cost": "Free: carousel rides and the light show, per Hudson Yards. Going inside the Vessel and the Edge deck need paid tickets.",
       "booking": "No ticket is listed for the carousel or the light show. Take the 7 train to 34 St–Hudson Yards, about 8 minutes from Grand Central; the station has an elevator.",
       "family": "The first light show is at 4 p.m., early enough for small kids. No age or height rule is posted for the carousel, so ask before you line up. Both are outdoors, and no bad-weather rule is posted.",
@@ -2324,16 +2435,17 @@
         },
         {
           "label": "Hudson Yards: getting there",
-          "url": "https://www.hudsonyardsnewyork.com/stories/how-get-hudson-yards/"
+          "url": "https://www.hudsonyardsnewyork.com/stories/how-get-hudson-yards/",
+          "checked_on": "2026-12-19"
         }
       ],
-      "observed_on": "2026-12-19",
+      "observed_on": "2026-12-28",
       "starts_on": "2026-12-03",
       "sort_on": "2026-12-30",
       "expires_on": "2026-12-30",
       "third_party": false,
       "post": {
-        "when": "Carousel noon to 7 p.m. through Dec 30; 11 to 4 on Dec 24, closed Dec 25. Lights from 4 p.m. through Jan 7.",
+        "when": "Carousel noon to 7 p.m., last day Wed Dec 30. Lights every 30 min from 4 p.m. through Jan 7.",
         "cost": "Free carousel rides and free light show.",
         "catch": "Both are outdoors, so dress warm. 7 train to 34 St–Hudson Yards.",
         "chip": "The first light show is at 4 p.m., early enough for small kids."
@@ -2393,7 +2505,7 @@
           "url": "https://anacostia.si.edu/Visit"
         }
       ],
-      "observed_on": "2026-12-18",
+      "observed_on": "2026-12-23",
       "starts_on": "2026-12-26",
       "sort_on": "2026-12-26",
       "expires_on": "2027-01-01",
@@ -2442,6 +2554,8 @@
           "from_on": "2026-12-31",
           "family": "Thu Dec 31: make a harvest basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
           "post": {
+            "when": "Last day Fri Jan 1, noon to 2 p.m. (also Thu Dec 31). Anacostia Community Museum, southeast DC.",
+            "catch": "Registering is recommended; without it, spots are first come. It's about 5 miles from the National Mall.",
             "chip": "Harvest baskets Thursday, canvas painting Friday. For all ages."
           }
         },
@@ -2461,44 +2575,79 @@
       "id": "boston-library-noon-countdowns-2026",
       "type": "event",
       "city": "Boston",
-      "title": "New Year's Eve at noon, Boston: free countdown parties at four public libraries",
-      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m.",
+      "title": "New Year's Eve at noon, Boston: free countdown parties at the public library",
+      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m. (Hyde Park was on the library's list we read December 16; time per ExploreBoston, a local events site). Branches are open 9 a.m. to 5 p.m. that day, per the library.",
       "cost": "Free: no charge is listed.",
       "booking": "The listings we read don't mention sign-up, so call your branch first: Egleston Square (617) 445-4340, South Boston (617) 268-0180, North End (617) 227-8135, Hyde Park (617) 361-2524.",
-      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per ExploreBoston, a local events site: Egleston Square has crafts, then live music with Little Groove at 11:20; South Boston has party hats, balloon games and a mini dance party; Hyde Park has stories and a craft, and isn't meant for large groups.",
+      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per the library's event pages: Egleston Square has live music with Little Groove at 11:20; South Boston has party hats, noisemakers, balloon games and a mini dance party; the North End has cupcakes, dancing and noisemaker crafts, and children need an adult with them. Per ExploreBoston, a local events site: Egleston Square also has crafts; Hyde Park has stories and a craft, and isn't meant for large groups.",
       "official_url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year",
-      "source_label": "Boston Public Library events",
+      "source_label": "Boston Public Library events list (read Dec 16)",
       "more_sources": [
         {
           "label": "Boston Public Library, Egleston Square branch (read Dec 20)",
           "url": "https://www.bpl.org/locations/egleston-square/"
         },
         {
-          "label": "ExploreBoston: Egleston Square",
-          "outside": true,
-          "url": "https://exploreboston.com/events/noon-years-eve-party-featuring-little-groove-at-the-egleston-square-branch/"
+          "label": "Boston Public Library: Egleston Square event (read Dec 29)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6aea33149d27a00045556fd7"
         },
         {
-          "label": "South Boston",
-          "outside": true,
-          "url": "https://exploreboston.com/events/noon-years-eve-party-at-the-south-boston-branch/"
+          "label": "South Boston event (read Dec 29)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6adf912d9dbc2b002c911ba2"
         },
         {
-          "label": "Hyde Park (all read Dec 20)",
+          "label": "North End event (read Dec 30)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6b05d98c3cb5e2009c1c657c"
+        },
+        {
+          "label": "Library holiday hours (read Dec 30)",
+          "url": "https://www.bpl.org/holiday-closures/"
+        },
+        {
+          "label": "ExploreBoston: Hyde Park (read Dec 20)",
           "outside": true,
           "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
         }
       ],
-      "observed_on": "2026-12-16",
+      "observed_on": "2026-12-29",
       "starts_on": "2026-12-31",
       "sort_on": "2026-12-31",
       "expires_on": "2026-12-31",
       "third_party": false,
       "post": {
-        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; from 11:30 at South Boston, North End and Hyde Park.",
+        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; South Boston and the North End from 11:30.",
         "cost": "Free: no charge is listed.",
         "catch": "Ages vary: Egleston 2-7, South Boston 3-7, North End 4-10. Call first to ask about sign-up.",
-        "chip": "Crafts, stories or games, says a local events site. Countdown at noon, then home for a nap."
+        "chip": "Party hats, cupcakes, noisemakers and dancing, per the library. Countdown at noon, then home for a nap."
+      }
+    },
+    {
+      "id": "nyc-brooklyn-childrens-museum-noon-years-eve-2026",
+      "type": "event",
+      "city": "New York City",
+      "title": "Brooklyn Children's Museum Noon Year's Eve: free entry Thu Dec 31, 11:55 a.m. countdown",
+      "when": "Thursday, December 31, 2026. Party 11 a.m. to 3 p.m., countdown and sparkling cider toast at 11:55 a.m. The museum opens at 10 and closes early at 3 that day; closed January 1.",
+      "cost": "Free entry Dec 31, 10 a.m. to 3 p.m., per the museum. Other days cost $15 per person, about $60 for 2 adults and 2 kids (no under-1 rule is listed); a normal Thursday is free only from 2 to 5 p.m.",
+      "booking": "No ticket is needed for free entry, per the museum. It has an RSVP link, and free Thursday tickets can be reserved online or picked up at the door. Subway: 3 to Kingston Av, C to Kingston–Throop Avs, or A or C to Nostrand Av.",
+      "family": "The 11:55 countdown lets you leave before nap time. No age limit or under-1 rule is listed, and the visit page doesn't say which station has an elevator, so check before you bring a stroller. Group visits are limited on free Thursdays.",
+      "official_url": "https://www.brooklynkids.org/programs/noon-years-eve/",
+      "source_label": "Brooklyn Children's Museum: Noon Year's Eve",
+      "more_sources": [
+        {
+          "label": "Brooklyn Children's Museum: visit (hours, $15 admission, Dec 31 and Jan 1)",
+          "url": "https://www.brooklynkids.org/visit/"
+        }
+      ],
+      "observed_on": "2026-12-27",
+      "starts_on": "2026-12-31",
+      "sort_on": "2026-12-31",
+      "expires_on": "2026-12-31",
+      "third_party": false,
+      "post": {
+        "when": "Thu Dec 31, 10 a.m. to 3 p.m.; countdown and cider toast at 11:55 a.m.",
+        "cost": "Free that day. Other days $15 each, about $60 for 2 adults + 2 kids.",
+        "catch": "Normal Thursdays are free only 2-5 p.m. No ticket needed; RSVP online. Closed Jan 1.",
+        "chip": "Countdown at 11:55 a.m., so you can leave before nap time."
       }
     },
     {
@@ -2508,7 +2657,7 @@
       "title": "New Year's Eve at noon near Orlando: free kids' party in Kissimmee with a confetti blast",
       "when": "Thursday, December 31, 2026, 11:30 a.m. to 1 p.m., with confetti at noon. Promenade at Sunset Walk, 3251 Margaritaville Blvd, Kissimmee.",
       "cost": "Free, with free parking.",
-      "booking": "No ticket or sign-up is mentioned.",
+      "booking": "Admission is free, but RSVP or get a ticket on Eventbrite first: the venue says only Eventbrite RSVPs or tickets will be honored. No outside food or drink.",
       "family": "A DJ, sing-alongs with Mr. Harley, street performers and party favors while they last, per Orlando on the Cheap, a local guide. It calls the party right for all ages.",
       "official_url": "https://sunsetwalk.com/events/happy-noon-year-kids-party/",
       "source_label": "Promenade at Sunset Walk, Happy Noon Year Kids' Party",
@@ -2519,7 +2668,7 @@
           "url": "https://orlandoonthecheap.com/kids-happy-noon-year-party-at-sunset-walk/"
         }
       ],
-      "observed_on": "2026-12-16",
+      "observed_on": "2026-12-29",
       "starts_on": "2026-12-31",
       "sort_on": "2026-12-31",
       "expires_on": "2026-12-31",
@@ -2527,8 +2676,288 @@
       "post": {
         "when": "Thu Dec 31, 11:30 a.m. to 1 p.m. Promenade at Sunset Walk, Kissimmee.",
         "cost": "Free, with free parking.",
-        "catch": "No sign-up is mentioned. Party favors only while they last, says a local guide.",
+        "catch": "RSVP on Eventbrite first: the venue honors only Eventbrite RSVPs or tickets.",
         "chip": "Confetti at noon. A DJ and sing-alongs too, says a local guide."
+      }
+    },
+    {
+      "id": "san-antonio-chicken-n-pickle-noon-year-2026",
+      "type": "event",
+      "city": "San Antonio",
+      "title": "New Year's Eve at noon in San Antonio: kids' balloon drop with lunch, about $20 for 2 kids",
+      "when": "Thursday, December 31, 2026, 11:30 a.m. to 1 p.m., with balloons at noon. Chicken N Pickle, 5215 UTSA Blvd, on the northwest side.",
+      "cost": "$10 a child, meal included, so about $20 for 2 kids. No adult price is listed, so ask what adults pay.",
+      "booking": "The venue's calendar lists the party but not a ticket link, so call first to ask about booking.",
+      "family": "A kids' DJ and games before the noon drop. San Antonio Things To Do, a local guide, says it is for ages 12 and under. Free instead: Hemisfair's Kids Countdown downtown, 6 to 8 p.m. the same day.",
+      "official_url": "https://chickennpickle.com/san-antonio-events/",
+      "source_label": "Chicken N Pickle San Antonio events",
+      "more_sources": [
+        {
+          "label": "Hemisfair holiday guide",
+          "url": "https://hemisfair.org/2026/11/25/the-ultimate-guide-to-holiday-events-at-hemisfair/"
+        },
+        {
+          "label": "San Antonio Things To Do",
+          "outside": true,
+          "url": "https://www.sanantoniothingstodo.com/noon-years-eve-san-antonio/"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2026-12-31",
+      "sort_on": "2026-12-31",
+      "expires_on": "2026-12-31",
+      "third_party": false,
+      "post": {
+        "when": "Thu Dec 31, 11:30 a.m. to 1 p.m. Chicken N Pickle, 5215 UTSA Blvd.",
+        "cost": "$10 a child with a meal, about $20 for 2 kids.",
+        "catch": "No adult price is listed. Call first to ask what adults pay and if you need to book.",
+        "chip": "Balloons drop at noon, after a kids' DJ and games."
+      }
+    },
+    {
+      "id": "dc-building-museum-roller-rink-2026",
+      "type": "event",
+      "city": "Washington, DC",
+      "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, open Dec 22 and 23",
+      "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m., and is adding Tuesday, December 22 and Wednesday, December 23. Closed December 25. No hours are posted for December 24 or January 1. Its notice also adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+      "cost": "About $74 for 2 adults and 2 kids with skates (estimate): $15 adults, $12 youth and seniors, $5 skate rental each. Bring your own skates and it's about $54. The museum doesn't say which ages count as youth, and we saw no tax or fee details. The ticket also covers the museum's exhibitions.",
+      "booking": "One 45-minute skate session per ticket. Everyone skating signs a waiver, and skate sizes and availability may vary.",
+      "family": "It's indoors, so it works in rain or cold. Kids 6 and under need a chaperone on the rink; Mommy Poppins, a local guide, lists it for ages 3 and up. A parent or guardian must come with anyone 18 or under.",
+      "official_url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
+      "source_label": "National Building Museum, holiday announcement",
+      "more_sources": [
+        {
+          "label": "National Building Museum: roller rink (read Dec 17)",
+          "url": "https://nbm.org/great-hall-roller-rink/"
+        },
+        {
+          "label": "DowntownDC listing (read Dec 17)",
+          "outside": true,
+          "url": "https://www.downtowndc.org/events/great-hall-roller-rink/"
+        },
+        {
+          "label": "Mommy Poppins listing (read Dec 17)",
+          "outside": true,
+          "url": "https://mommypoppins.com/washington-dc-kids/event/events/great-hall-roller-rink-at-the-national-building-museum"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2026-12-17",
+      "sort_on": "2026-12-22",
+      "expires_on": "2027-01-10",
+      "third_party": false,
+      "post": {
+        "when": "Open Tue Dec 22 and Wed Dec 23, then usually Thu to Mon through Jan 10; closed Dec 25.",
+        "cost": "About $74 for 4 with skates (est.): $15 adults, $12 youth, $5 skates.",
+        "catch": "45-minute sessions. Ages 3 and up, says Mommy Poppins. A parent must come along.",
+        "chip": "It's indoors, so it works in rain or cold. The ticket covers the museum's exhibitions too."
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-23",
+          "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, open Dec 23",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m., and is also opening on Wednesday, December 23. Closed December 25. No hours are posted for December 24 or January 1. Its notice also adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+          "post": {
+            "when": "Open Wed Dec 23, then usually Thu to Mon through Jan 10; closed Dec 25."
+          }
+        },
+        {
+          "from_on": "2026-12-24",
+          "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, to Jan 10",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. Closed December 25. No hours are posted for December 24 or January 1. Its notice adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+          "post": {
+            "when": "Usually Thu to Mon through Jan 10; closed Dec 25. Call about Dec 24, 29, 30 and Jan 1."
+          }
+        },
+        {
+          "from_on": "2026-12-26",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. No hours are posted for January 1. Its notice adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+          "post": {
+            "when": "Usually Thu to Mon through Jan 10. Call first about Dec 29, 30 and Jan 1."
+          }
+        },
+        {
+          "from_on": "2026-12-31",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. No hours are posted for January 1.",
+          "post": {
+            "when": "Usually Thu to Mon through Jan 10. Call first about Jan 1."
+          }
+        },
+        {
+          "from_on": "2027-01-02",
+          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m.",
+          "post": {
+            "when": "Thu to Mon through Jan 10."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nyc-gantry-first-day-hike-2027",
+      "type": "event",
+      "city": "New York City",
+      "title": "New Year's Day in Queens, NYC: free 1-mile guided walk along the East River",
+      "when": "Friday, January 1, 2027, noon to 2 p.m. Meet at the plaza at the north end of Gantry Plaza State Park in Long Island City, near Center Blvd and N. Basin Road.",
+      "cost": "Free. New York State Parks calls its New Year's Day events free.",
+      "booking": "Sign-up will be on Eventbrite. It wasn't open yet when we read the page, a copy from December 20, so check the Hunters Point Parks Conservancy events page.",
+      "family": "A park guide leads the walk through Gantry Plaza and Hunter's Point South parks, ending with light refreshments at the Queens Landing Boathouse. No age or stroller rule is posted. Rather have trails? Two free Staten Island hikes that day: Mount Loretto, 10 a.m., 1.1 miles, no sign-up; and Clay Pit Ponds, 1 p.m., up to 2 miles, all ages, under 16 with an adult, not stroller friendly.",
+      "official_url": "https://www.hunterspointparks.org/events",
+      "source_label": "Hunters Point Parks Conservancy events",
+      "more_sources": [
+        {
+          "label": "State Parks: Gantry Plaza",
+          "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park"
+        },
+        {
+          "label": "State Parks announcement, December 14",
+          "url": "https://content.govdelivery.com/accounts/NYSPARKSPO/bulletins/43647b3"
+        },
+        {
+          "label": "Mount Loretto and other state hikes",
+          "url": "https://dec.ny.gov/things-to-do/hiking/first-day-hikes"
+        },
+        {
+          "label": "Clay Pit Ponds",
+          "url": "https://www.eventbrite.com/e/16th-annual-first-day-hike-tickets-2004322907772"
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-01-01",
+      "sort_on": "2027-01-01",
+      "expires_on": "2027-01-01",
+      "third_party": false,
+      "post": {
+        "when": "Fri Jan 1, noon to 2 p.m. Meet at the north end of Gantry Plaza State Park, Long Island City.",
+        "cost": "Free, per New York State Parks.",
+        "catch": "Sign-up wasn't open at last check: watch hunterspointparks.org/events. Ends with refreshments.",
+        "chip": "A park guide leads it, and it ends at a boathouse. No stroller rule is posted."
+      }
+    },
+    {
+      "id": "san-antonio-government-canyon-first-day-hike-2027",
+      "type": "event",
+      "city": "San Antonio",
+      "title": "New Year's Day family hike in San Antonio: about $12 for 4 at Government Canyon",
+      "when": "Friday, January 1, 2027, 10 a.m., Government Canyon State Natural Area, 12861 Galm Rd, on the city's north side.",
+      "cost": "About $12 for 2 adults and 2 kids (estimate): park entry is $6 an adult, free for ages 12 and under. The calendar lists no extra charge for the hike.",
+      "booking": "Reserve your park entry: the park says it often reaches capacity.",
+      "family": "Texas Parks lists it as the \"Family-Friendly Morning Hike\". No length or stroller note is posted. Dinosaur-loving older kids: a separate 1 p.m. hike to the dinosaur tracks is 5 miles.",
+      "official_url": "https://tpwd.texas.gov/calendar/first-day-hikes",
+      "source_label": "Texas Parks and Wildlife, First Day Hikes",
+      "more_sources": [
+        {
+          "label": "Government Canyon park page (read Dec 20)",
+          "url": "https://tpwd.texas.gov/state-parks/government-canyon"
+        }
+      ],
+      "observed_on": "2026-12-28",
+      "starts_on": "2027-01-01",
+      "sort_on": "2027-01-01",
+      "expires_on": "2027-01-01",
+      "third_party": false,
+      "post": {
+        "when": "Fri Jan 1, 10 a.m., Government Canyon State Natural Area, north San Antonio.",
+        "cost": "About $12 for 4 (est.): $6 an adult, 12 and under free (park page, Dec 20).",
+        "catch": "Reserve park entry now: the park often fills up. No hike length is posted; call before bringing a stroller.",
+        "chip": "Older kids who love dinosaurs: a 5-mile hike to the tracks leaves at 1 p.m."
+      }
+    },
+    {
+      "id": "nyc-chinatown-firecracker-ceremony-2027",
+      "type": "event",
+      "city": "New York City",
+      "title": "Lunar New Year in NYC's Chinatown: free firecracker ceremony and festival, Feb 6",
+      "when": "Saturday, February 6, 2027, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street, Manhattan.",
+      "cost": "Free. The organizer says all its events are free and open to all.",
+      "booking": "No ticket is mentioned.",
+      "family": "It stays in one park. The organizer calls it a firecracker ceremony and cultural festival, and posts no time for the firecrackers. No stroller or restroom details are posted. The parade is a separate day, Sunday, February 21.",
+      "official_url": "https://betterchinatown.com/upcoming-events/",
+      "source_label": "Better Chinatown USA, the organizer",
+      "more_sources": [
+        {
+          "label": "organizer's 2027 dates",
+          "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
+        },
+        {
+          "label": "NYC Tourism",
+          "url": "https://www.nyctourism.com/events/lunar-new-year-parade-festival/",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-02-06",
+      "sort_on": "2027-02-06",
+      "expires_on": "2027-02-06",
+      "third_party": false,
+      "post": {
+        "when": "Sat Feb 6, 11 a.m. to 3:30 p.m., Sara D. Roosevelt Park at Grand Street, Manhattan.",
+        "cost": "Free and open to all, per the organizer.",
+        "catch": "It stays in one park. Our tip: firecrackers are loud, so bring ear protection for small kids.",
+        "chip": "No time for the firecrackers is posted. The parade is another day, Sunday, February 21."
+      }
+    },
+    {
+      "id": "nyc-chinatown-lunar-new-year-parade-2027",
+      "type": "event",
+      "city": "New York City",
+      "title": "Lunar New Year Parade in NYC's Chinatown: free, Feb 21",
+      "when": "Sunday, February 21, 2027, 1 p.m., Chinatown, Manhattan.",
+      "cost": "Free. The organizer says all its events are free and open to all.",
+      "booking": "No ticket is mentioned. Recheck the date the week before: the organizer's English line and NYC Tourism say 2027, but its Chinese line gives the year as 2026.",
+      "family": "Route, per NYC Tourism: from Mott Street at Hester down Mott, east on East Broadway, then up Forsyth to Grand Street. The organizer hasn't posted a route, an end time, or stroller or restroom details.",
+      "official_url": "https://betterchinatown.com/upcoming-events/",
+      "source_label": "Better Chinatown USA, the organizer",
+      "more_sources": [
+        {
+          "label": "organizer's 2027 dates",
+          "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
+        },
+        {
+          "label": "NYC Tourism",
+          "url": "https://www.nyctourism.com/events/lunar-new-year-parade-festival/",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-21",
+      "starts_on": "2027-02-21",
+      "sort_on": "2027-02-21",
+      "expires_on": "2027-02-21",
+      "third_party": false,
+      "post": {
+        "when": "Sun Feb 21, 1 p.m. Starts at Mott and Hester Streets, per NYC Tourism.",
+        "cost": "Free and open to all, per the organizer.",
+        "catch": "Recheck the date and route the week before. No end time or stroller details are posted yet.",
+        "chip": "The route goes down Mott, along East Broadway and up Forsyth, NYC Tourism says."
+      }
+    },
+    {
+      "id": "nyc-untermyer-holiday-illumination-2026",
+      "type": "event",
+      "city": "New York City",
+      "title": "Last nights: free holiday lights at Untermyer Gardens, Yonkers, to Jan 3",
+      "when": "Nightly to Sunday, January 3, 2027, 4:30 to 8 p.m., Untermyer Gardens, 945 North Broadway, Yonkers.",
+      "cost": "Free admission; reservations are not required. Free hot chocolate each evening, per the gardens.",
+      "booking": "No ticket. Parking is limited, per the gardens; weather can close it, so check their page the day you go. By train: Metro-North Hudson Line to Greystone, then a 15 to 20 minute walk, per MTA's Away guide (last season's listing).",
+      "family": "More than 150,000 lights in the Walled Garden with holiday music; the rest of the garden stays dark. Paths vary and there is water nearby. The only restrooms are outside the Cola Center Community Building. No stroller notes are posted.",
+      "official_url": "https://untermyergardens.org/grand-holiday-illumination.html",
+      "source_label": "Untermyer Gardens Conservancy",
+      "more_sources": [
+        {
+          "label": "train and walk: MTA Away, last season's listing",
+          "url": "https://away.mta.info/events/grand-holiday-illumination-untermyer-gardens-yonkers",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-29",
+      "starts_on": "2026-12-29",
+      "sort_on": "2027-01-03",
+      "expires_on": "2027-01-03",
+      "third_party": false,
+      "post": {
+        "when": "Nightly to Sun Jan 3, 4:30 to 8 p.m., in Yonkers (Metro-North: Greystone, then a 15-20 min walk).",
+        "cost": "Free, no reservation, free hot chocolate, per the gardens.",
+        "catch": "Parking is limited, and weather can cancel a night: check the gardens' page that day.",
+        "chip": "Over 150,000 lights in the Walled Garden, the gardens say."
       }
     }
   ]
