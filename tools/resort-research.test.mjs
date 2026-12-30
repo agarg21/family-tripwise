@@ -78,7 +78,8 @@ test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days
   // The tile reads the live record (re-read Dec 26 by the weekly fact reader; the Dec 5-11 week has passed, the March week is posted).
   assert.match(tile("2027-03-20"), /^Free Mar 22–28\s+Kids 17 and under ski free Mar 22–28, per Stratton&#39;s own page\. Other days: price not listed\. Read Dec 26\.\s+Offer\u00a0page/);
   assert.match(tile("2027-03-22"), /\(on now\)/);
-  assert.match(tile("2027-03-29"), /^Price not listed/);
+  // R4 (D84): no price and no every-day free age: no Kid ticket tile at all (the ticket link stays below).
+  assert.equal(tile("2027-03-29"), "");
   // Integrity P1 12-13: the hand plan line for the passed Dec 5-11 week leaves the page after Dec 11.
   assert.doesNotMatch(visible(resortPage("stratton", undefined, "2026-12-13")), /Dec 5 to 11/);
   assert.match(visible(resortPage("stratton", undefined, "2026-12-11")), /Dec 5 to 11/);
@@ -305,4 +306,18 @@ test("S1c slice 2: posted lift hours answer a no-count tile for the named day on
     const late = visible(resortPage(slug, undefined, "2027-12-01", null, new Date("2027-12-01T17:00:00Z"), { resorts: {} }));
     assert.doesNotMatch(late, /Lift hours posted for today/, slug);
   }
+});
+
+test("R4 (D84): with no kid price, an every-day free age headlines the Kid ticket tile; dated, stay, pass and grade offers never do", async () => {
+  const { everydayFreeAge, resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  assert.equal(everydayFreeAge("Children 5 and under ski free with a ticketed adult, one child per ticketed adult."), "5 and under");
+  assert.equal(everydayFreeAge("Bromley says kids ages five and under ski free."), "5 and under");
+  assert.equal(everydayFreeAge("Kids 6 and younger always ski free, but they need a lift ticket."), "6 and under");
+  assert.equal(everydayFreeAge("Kids under 4 (and seniors over 80) ski free."), "kids under 4");
+  for (const t of ["Kids Ski Free Week: skiers and riders 17 and under ski free March 22 to 28, 2027.", "Kids ski free with ages 12 and under: one free kid's season pass with each adult season pass.",
+    "Book 2 to 5 nights: one free child ticket per adult ticket for kids 12 and under.", "Every 4th grader can ski free with the 4th Grade Passport.", "Summit's ticket picker lists a Child category for ages 0-6.",
+    "Child lift tickets are ages 5 to 12.", "Kids 6 and under ski free with a kids lesson."]) assert.equal(everydayFreeAge(t), null, t);
+  const tileOf = (slug) => visible(resortPage(slug, undefined, "2026-12-30")).match(/Kid ticket\s+([\s\S]{0,200})/)?.[1] ?? "";
+  assert.match(tileOf("wisp"), /^Free for 5 and under\s+Children 5 and under ski free with a ticketed adult/);
+  assert.equal(tileOf("afton-alps"), "", "ages only, no price: no tile");
 });

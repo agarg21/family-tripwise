@@ -892,13 +892,15 @@ function kidTileFor(r, hand, rec, today) {
   const base = kidTileBase(r, hand, rec, today);
   const fw = rec && freeWeekFor(shownFacts(rec, today), hand, today);
   if (!fw) return base;
-  const other = base.big === "Price not listed" ? "price not listed" : `kid ${base.big}`;
+  const other = !base ? "price not listed" : /^Free for /.test(base.big) ? base.big.replace(/^Free/, "free") : `kid ${base.big}`;
   return { big: `Free ${fw.range}`, sub: `${fw.who} ski free ${fw.range}${fw.on ? " (on now)" : ""}, per ${poss(r.name)} own page. Other days: ${other}. Read ${short(fw.fact.observed_on)}.`, href: fw.fact.url, link: "Offer\u00a0page" };
 }
 function kidTileBase(r, hand, rec, today) {
   const t = hand?.tickets;
   if (t && ageDays(pricesRead(r), today) <= MAX_PRICE_AGE_DAYS) return { big: t.kid, sub: `${t.kid_label ?? `Kid ${t.kid_ages}`}; adult ${t.adult}. ${t.short ?? ""}, read ${short(pricesRead(r))}.`.replace(/\. ,/, ","), href: hand.sources?.tickets?.url };
-  if (!rec) return { big: "Price not listed", sub: `Kid prices: see ${poss(r.name)} ticket page.`, href: hand?.sources?.tickets?.url ?? r.status_page };
+  // R4 (D84, ski plan 12-29): "Price not listed" is not an answer; with no price and no free age the tile goes and the
+  // ticket link stays in the lift ticket section below.
+  if (!rec) return null;
   const facts = shownFacts(rec, today);
   const tp = ticketPrices(facts);
   // A weekday-only "from" price says so (persona P2 12-06, Bear Creek: weekends cost more).
@@ -922,7 +924,26 @@ function kidTileBase(r, hand, rec, today) {
   // A free offer with its own short label leads the tile and links its own page (persona P1 12-13, Winter Park:
   // "Price not listed" buried a free-with-lesson ticket).
   if (free?.short && bits.includes(free)) return { big: free.short, sub: subOf(bits), href: free.url, link: "Offer\u00a0page" };
-  return { big: "Price not listed", sub: bits.length ? subOf(bits) : `Kid prices weren't posted as text on ${poss(r.name)} pages we read.`, href: rec.links?.tickets ?? hand?.sources?.tickets?.url };
+  // R4 (D84, ski plan 12-29): with no price, an everyday free age leads ("Free for 5 and under"); its condition (paying
+  // adult, one child per adult, ticket still needed) stays in the resort's own words below. No free age: no tile.
+  const freeAge = [free, ages].filter(Boolean).map((f) => ({ f, age: everydayFreeAge(f.text) })).find((x) => x.age);
+  if (freeAge) return { big: `Free for ${freeAge.age}`, sub: subOf([freeAge.f]), href: freeAge.f.url ?? rec.links?.tickets ?? hand?.sources?.tickets?.url };
+  return null;
+}
+
+const NUM_WORDS = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8 };
+/** "Kids 5 and under ski free with a ticketed adult" -> "5 and under". Only an every-day free ticket by age: a dated week, a
+ * stay, pass or lesson offer, a grade or residents' program, or a range of ages ("ages 0-6") is not one. */
+export function everydayFreeAge(text) {
+  const t = String(text ?? "");
+  if (!/\bfree\b/i.test(t)) return null;
+  if (/\b(week|weekends?|book|stay|lodging|nights?|package|season pass|passport|grade\w*|students?|residents?|lessons?|rentals?|january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\b|\d+\s*(?:-|–|to)\s*\d+/i.test(t)) return null;
+  const n = (x) => (/^\d+$/.test(x) ? Number(x) : NUM_WORDS[x.toLowerCase()]);
+  let m = t.match(/\b(?:ages? )?(\d+|two|three|four|five|six|seven|eight) (?:and|&) (?:under|younger)\b/i);
+  if (m && n(m[1])) return `${n(m[1])} and under`;
+  m = t.match(/\b(?:kids|children) under (\d+)\b/i);
+  if (m) return `kids under ${m[1]}`;
+  return null;
 }
 
 /** Hand-kept per-person ticket card (owner D65): adult, kid and youngest-kid tiles from the resort's posted prices. */
