@@ -68,7 +68,7 @@
           "why": "6 and under ski free with an adult Access Ticket. Ages 7+ can take the $139.99 + tax Go Package (ticket and rental).",
           "dated": {
             "until": "2026-12-31",
-            "text": "Not open yet on Dec 28; OnTheSnow expects about Dec 31."
+            "text": "Not open yet when we checked its own report on Dec 29 (updated Dec 28); it gives no opening date."
           }
         },
         {
@@ -88,7 +88,7 @@
           "price_pick": true,
           "dated": {
             "until": "2027-01-01",
-            "text": "None of the three was open on Dec 28; OnTheSnow expects Mount Peter and Mountain Creek about Dec 31."
+            "text": "None of the three was open when we checked their own reports Dec 29-30; none gives an opening date yet."
           }
         },
         {
@@ -162,9 +162,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, New York",
-              "url": "https://www.onthesnow.com/new-york/skireport",
-              "read": "2026-12-28",
+              "label": "Snow report",
+              "url": "https://thunderridgeski.com/the-mountain/conditions/",
+              "read": "2026-12-30",
               "status": true
             }
           ],
@@ -175,9 +175,8 @@
           "table_detail": "Saturday: $86 adult, $76 ages 6–12, $35 ages 5 and under.",
           "status": {
             "open": false,
-            "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "OnTheSnow lists 0 of 6 lifts and no opening date"
+            "read": "2026-12-30",
+            "note": "Its snow report (last updated Dec 1) says it is not open yet for the 2026-27 season and gives no opening date"
           },
           "dated": [
             {
@@ -243,13 +242,7 @@
             {
               "label": "Snow report",
               "url": "https://mtpeter.com/snow-report/",
-              "read": "2026-12-21",
-              "status": true
-            },
-            {
-              "label": "OnTheSnow, New York",
-              "url": "https://www.onthesnow.com/new-york/skireport",
-              "read": "2026-12-28",
+              "read": "2026-12-30",
               "status": true
             }
           ],
@@ -260,10 +253,8 @@
           "table_detail": "Saturday: $89 adult, $85 ages 5–11.",
           "status": {
             "open": false,
-            "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "0 of 7 lifts open",
-            "projected": "2026-12-31"
+            "read": "2026-12-30",
+            "note": "Its snow report (dated Dec 27) shows 0 of 18 trails open, tubing back from Dec 30 and no ski opening date yet"
           },
           "dated": [
             {
@@ -337,15 +328,9 @@
               "read": "2026-12-14"
             },
             {
-              "label": "OnTheSnow, Mid-Atlantic",
-              "url": "https://www.onthesnow.com/mid-atlantic/skireport",
-              "read": "2026-12-28",
-              "status": true
-            },
-            {
               "label": "Mountain Creek mountain report",
               "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview/",
-              "read": "2026-12-24",
+              "read": "2026-12-29",
               "status": true
             },
             {
@@ -362,10 +347,8 @@
           "table_detail": "Saturday: $119.99 each for ages 7+; the 5-year-old skis free.",
           "status": {
             "open": false,
-            "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "0 of 9 lifts open",
-            "projected": "2026-12-31"
+            "read": "2026-12-29",
+            "note": "Its mountain report (updated Dec 28) shows all 9 lifts closed and no opening date"
           },
           "book": {
             "label": "Mountain Creek day tickets",
@@ -495,13 +478,7 @@
             {
               "label": "Snow report",
               "url": "https://www.belleayre.com/mountain/conditions/",
-              "read": "2026-12-20",
-              "status": true
-            },
-            {
-              "label": "OnTheSnow, New York",
-              "url": "https://www.onthesnow.com/new-york/skireport",
-              "read": "2026-12-28",
+              "read": "2026-12-30",
               "status": true
             }
           ],
@@ -512,9 +489,8 @@
           "table_detail": "Prices show only in its store; weekends and holidays online ahead.",
           "status": {
             "open": true,
-            "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "4 of 8 lifts and 14 of 62 runs open"
+            "read": "2026-12-30",
+            "note": "4 of 7 lifts and 14 of 62 trails open, from its report for Dec 30"
           },
           "book": {
             "label": "Tickets for your date",
@@ -558,20 +534,14 @@
             },
             {
               "label": "Snow report",
-              "url": "https://conditions.camelbackresort.com/conditions/snow-report/",
-              "read": "2026-12-20",
+              "url": "https://conditions.camelbackresort.com/conditions/",
+              "read": "2026-12-29",
               "status": true
             },
             {
               "label": "Season hours",
               "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
               "read": "2026-12-20",
-              "status": true
-            },
-            {
-              "label": "OnTheSnow, Mid-Atlantic",
-              "url": "https://www.onthesnow.com/mid-atlantic/skireport",
-              "read": "2026-12-28",
               "status": true
             }
           ],
@@ -582,9 +552,8 @@
           "table_detail": "Prices show only when you book.",
           "status": {
             "open": true,
-            "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "Listed open again: 2 of 12 lifts and 8 of 46 runs"
+            "read": "2026-12-29",
+            "note": "3 lifts and 7 trails open, from its report at 3:59pm Dec 29"
           },
           "dated": [
             {
@@ -779,7 +748,7 @@
         "hill": "thunder-ridge",
         "from": "2026-12-28"
       },
-      "trust": "prices and rules come from each hill's and pass's own pages, read on the date shown; some opening statuses and dates come from OnTheSnow. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
+      "trust": "prices, rules and opening statuses come from each hill's and pass's own pages, read on the date shown. We haven't skied these hills, and we don't check snow, crowds or safety ourselves.",
       "closed_label": "Closed for now"
     },
     "boston": {
@@ -1279,19 +1248,13 @@
             {
               "label": "Snow report",
               "url": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
-              "read": "2026-12-21",
+              "read": "2026-12-29",
               "status": true
             },
             {
               "label": "Lift hours",
               "url": "https://www.patspeak.com/the-mountain/mountain-info/lift-operating-hours/",
               "read": "2026-12-21",
-              "status": true
-            },
-            {
-              "label": "OnTheSnow, Boston",
-              "url": "https://www.onthesnow.com/boston/skireport",
-              "read": "2026-12-26",
               "status": true
             }
           ],
@@ -1301,13 +1264,8 @@
           },
           "status": {
             "open": true,
-            "read": "2026-12-26",
-            "by": "OnTheSnow",
-            "note": "6 of 11 lifts and 9 of 28 runs open",
-            "alert": {
-              "until": "2026-12-28",
-              "text": "skiing paused Mon Dec 28; base facilities open"
-            }
+            "read": "2026-12-29",
+            "note": "Its snow report: day and night skiing all through holiday vacation week (its lift counts did not load)"
           },
           "dated": [
             {
@@ -1703,13 +1661,7 @@
             {
               "label": "Ski report",
               "url": "https://www.grandgeneva.com/ski-snow-sports",
-              "read": "2026-12-23",
-              "status": true
-            },
-            {
-              "label": "OnTheSnow open status",
-              "url": "https://www.onthesnow.com/chicago/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-29",
               "status": true
             }
           ],
@@ -1720,9 +1672,8 @@
           "table_detail": "$575 with rentals (helmets not listed)",
           "status": {
             "open": true,
-            "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "Listed open again: 6 of 20 runs"
+            "read": "2026-12-29",
+            "note": "3 of 6 lifts and 6 of 20 runs open, from its Dec 29 report"
           },
           "dated": [
             {
@@ -2238,7 +2189,7 @@
             {
               "label": "Conditions",
               "url": "https://bryceresort.com/mountain-info/conditions",
-              "read": "2026-12-19",
+              "read": "2026-12-30",
               "status": true
             },
             {
@@ -2251,12 +2202,6 @@
               "url": "https://bryceresort.com/mountain-info/hours",
               "read": "2026-12-19",
               "status": true
-            },
-            {
-              "label": "OnTheSnow open status",
-              "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
-              "read": "2026-12-28",
-              "status": true
             }
           ],
           "card_figure": {
@@ -2267,8 +2212,7 @@
           "status": {
             "open": true,
             "read": "2026-12-28",
-            "by": "OnTheSnow",
-            "note": "5 of 12 runs open"
+            "note": "3 of 5 lifts open, from its conditions page updated Dec 28"
           },
           "dated": [
             {
