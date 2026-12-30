@@ -1,14 +1,18 @@
 {
-  "note": "Branch only: news lane photo searches 2026-12-30 (Florida free museum day, Carlos Museum, Bishop Museum). Never merge.",
-  "limit": 16,
+  "note": "Branch only: news lane photo search 2026-12-30. Never merge.",
+  "limit": 20,
   "queries": [
-    { "id": "f0", "q": "Glazer Children's Museum Tampa" },
-    { "id": "f1", "q": "Museum of Discovery and Science Fort Lauderdale" },
-    { "id": "f2", "q": "Florida Museum of Natural History Butterfly Rainforest" },
-    { "id": "f3", "q": "Tallahassee Museum" },
-    { "id": "f4", "q": "Florida Museum of Natural History Gainesville exhibit" },
-    { "id": "c0", "q": "Michael C. Carlos Museum" },
-    { "id": "c1", "q": "Carlos Museum Emory Egyptian" },
-    { "id": "b0", "q": "Bishop Museum Honolulu Hawaiian Hall" }
+    {
+      "id": "b0",
+      "q": "Bishop Museum Honolulu"
+    },
+    {
+      "id": "b1",
+      "q": "Bishop Museum Hawaiian Hall"
+    },
+    {
+      "id": "b2",
+      "q": "Hawaiian Hall whale Bishop Museum"
+    }
   ]
 }
