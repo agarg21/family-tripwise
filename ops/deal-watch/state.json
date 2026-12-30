@@ -69,15 +69,15 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "Offer Ends Soon: Up to 40% OFF*",
-      "signal_hash": "b18350e6dcf700dc00f0c5854a878439",
-      "set_hash": "94b1058d9d0276900f3b65e8203527f5",
+      "signal_hash": "516861f3c7fc92a2a12e2de0053585d5",
+      "set_hash": "8ddc1dfb548476d6dc1f6dbfded941e2",
       "signal": [
         "Alerts and promotions",
-        "Ends in: 6 days, 6 hours, 16 minutes and 1 seconds",
+        "Ends in: 6 days, 5 hours, 26 minutes and 14 seconds",
         "Last Chance to Save Up to 40%*",
         "The Art of Free Time",
         "Toll Free Number",
-        "Ends in: 6 days, 6 hours, 15 minutes and 59 seconds",
+        "Ends in: 6 days, 5 hours, 26 minutes and 13 seconds",
         "Book by January 5 , 2027 | Travel by July 2, 2027.",
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
@@ -90,9 +90,9 @@
         "Up to $810 Savings",
         "Up to 50% OFF*"
       ],
-      "line_hashes": "72e0403c 3637e0bf 4107bb22 ec53ad30 00c8d063 c8256937 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c e1ab01d6 4107bb22 ec53ad30 00c8d063 8b334a01 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-30T17:45:50.462Z"
+      "changed_at": "2026-12-30T23:45:29.271Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
