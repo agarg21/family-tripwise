@@ -8,7 +8,7 @@ No year in slugs; refreshed in place. Trend fast lane (docs/plan/trend-fast-lane
 
 ## G27 No links to competing travel guides (owner D90, 12-29)
 open · M · owner: D90 Approved (pages that have them, this change only) · gate: none
-docs/plan/no-competitor-links-2026-12-29.md. Live: f8f73772, de7a0c43, 1e1f495d, 941f2eee, 3f13b0f2 (8 guides on LV things-to-do/itinerary/hotels/Christmas + Chicago teens; upgrade-engine, LV hours box and LV hotels page now unlink), c0eb0db1 (SD Christmas), baa36c42 (sweep of all linked domains: Washington Parent, Vegas Daily Wire, Undercover Tourist /blog/ path entry; metrobar NYE relinked official), b9de0e2e (ExploreBoston listed; BPL event pages cited). List: tools/page-generation/competitor-guides.mjs (domain or domain/path entries); vegasexperience.com is Fremont Street Experience (official). Next: relink named-only facts to official pages where one exists (busiest pages first). Tests + integrity + live check (D85.1).
+docs/plan/no-competitor-links-2026-12-29.md. Live through b9de0e2e (LV, Chicago teens, SD Christmas, all-domain sweep, ExploreBoston; list in ops/runs 12-29/12-30). List: tools/page-generation/competitor-guides.mjs (domain or domain/path entries); vegasexperience.com is Fremont Street Experience (official). Next: relink named-only facts to official pages where one exists (busiest pages first). Tests + integrity + live check (D85.1).
 
 ## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
 open · L · owner: D71 Approved · gate: none
@@ -16,7 +16,7 @@ docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one 
 
 ## G26 Cheapest-time pages (owner D87, 12-29)
 open · L (S-M per page) · owner: D87 Approved (these 5 URLs) · gate: none; page 5 needs Disney's own prices
-Spec with titles, answers and order: docs/plan/cheapest-time-pages-2027-01.md. NYC 91a99039, LV 3356bfb8, Hawaii 6009b802 live (generator cheapest-time-page.mjs: PLACES entry + copy fn per page; footer row CHEAPEST_TIME_GUIDES in site-chrome must list each page; add the URL to ops/gsc-monitor.json; P3s ops/runs 12-29 18Z, 20Z, 12-30 09Z). Next: Cancun (check each resort takes kids). Data: docs/research/dataforseo-g26-cheapest-time-2026-12-29.json (`comparisons`). Guide bar (D28), all 3 reviews; monthly price refresh.
+Spec with titles, answers and order: docs/plan/cheapest-time-pages-2027-01.md. NYC 91a99039, LV 3356bfb8, Hawaii 6009b802 live (generator cheapest-time-page.mjs: PLACES entry + copy fn; footer CHEAPEST_TIME_GUIDES lists each page; URL in ops/gsc-monitor.json; P3s ops/runs 12-29/12-30). Next: Cancun (check each resort takes kids). Data: docs/research/dataforseo-g26-cheapest-time-2026-12-29.json (`comparisons`). Guide bar (D28), all 3 reviews; monthly price refresh.
 
 ## G24 AI-assistant visibility on-page (owner D71)
 open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
