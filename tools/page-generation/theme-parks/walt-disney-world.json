@@ -208,7 +208,7 @@
  "park_table": {
   "title": "Which park has the most rides for your child?",
   "verdict": "Magic Kingdom, at every height, with EPCOT second. Hollywood Studios gains the most by 40 inches: 2 rides under 32, then 8. If your child is not there yet, consider saving it for a later trip.",
-  "caption": "Rides your child is tall enough for, by height in inches. Between columns? Use the lower one.",
+  "caption": "Rides your child is tall enough for, by height in inches. For heights in between, use the picker above.",
   "bands": [
    31,
    38,

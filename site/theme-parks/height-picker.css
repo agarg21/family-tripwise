@@ -36,6 +36,8 @@
 @media (max-width: 420px) {
   .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) 0; }
   .holiday-page .height-parks thead th:not(:first-child) { white-space: normal; padding-left: var(--s-2); }
+  .holiday-page .height-parks tr > :first-child { padding-left: var(--s-1); }
+  .holiday-page .height-parks tr > :last-child { padding-right: var(--s-1); }
 }
 @media (min-width: 640px) {
   .height-lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
