@@ -8,11 +8,13 @@
 .height-box .height-hint { text-wrap: balance; grid-column: 1 / -1; margin: 0; font-size: var(--t-sm); color: var(--c-ink-muted); }
 .height-panels { grid-column: 1 / -1; margin-top: var(--s-2); }
 .height-panel { display: none; }
-.height-picker:has(#h31:checked) #rides-h31, .height-picker:has(#h32:checked) #rides-h32, .height-picker:has(#h35:checked) #rides-h35, .height-picker:has(#h36:checked) #rides-h36,
+.height-picker:has(#h31:checked) #rides-h31, .height-picker:has(#h33:checked) #rides-h33, .height-picker:has(#h34:checked) #rides-h34, .height-picker:has(#h51:checked) #rides-h51, .height-picker:has(#h52:checked) #rides-h52, .height-picker:has(#h54:checked) #rides-h54,
+ .height-picker:has(#h32:checked) #rides-h32, .height-picker:has(#h35:checked) #rides-h35, .height-picker:has(#h36:checked) #rides-h36,
 .height-picker:has(#h38:checked) #rides-h38, .height-picker:has(#h39:checked) #rides-h39, .height-picker:has(#h40:checked) #rides-h40, .height-picker:has(#h42:checked) #rides-h42, .height-picker:has(#h44:checked) #rides-h44,
 .height-picker:has(#h46:checked) #rides-h46, .height-picker:has(#h48:checked) #rides-h48, .height-picker:has(#h50:checked) #rides-h50, .height-picker:has(#h55:checked) #rides-h55 { display: block; }
 .height-panel .holiday-answer-figure { margin-bottom: var(--s-2); }
 #holiday-answer .height-panel .height-by-park { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-1) var(--s-4); max-width: none; margin: 0 0 var(--s-3); padding: 0; font-size: var(--t-sm); }
+#holiday-answer .height-panel .height-by-park:has(> :nth-child(3):last-child) { grid-template-columns: minmax(0, 1fr); gap: 0; }
 #holiday-answer .height-by-park li { display: flex; justify-content: space-between; gap: var(--s-2); margin: 0; padding: var(--s-1) 0; border-bottom: 1px solid var(--c-line); }
 .height-box .height-head { margin: var(--s-3) 0 var(--s-1); font-weight: 800; color: var(--c-teal-900); }
 .height-box .height-park { margin: 0; font-size: var(--t-sm); font-weight: 700; color: var(--c-ink-muted); }
@@ -49,6 +51,8 @@
 @media (min-width: 900px) {
   #holiday-answer.height-box { display: block; }
   .height-box .height-picker { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .height-box .height-picker:has(> #h52) { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+  #holiday-answer .height-panel .height-by-park:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .height-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-6); align-items: start; }
   .holiday-page .height-side ul { columns: 2; column-gap: var(--s-7); }
   .height-cols > div:only-child { grid-column: 1 / -1; }

@@ -1,0 +1,491 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+ "slug": "universal-orlando",
+ "park": "Universal Orlando",
+ "resort": "Universal",
+ "place": "Orlando, Florida",
+ "read": "2026-12-30",
+ "adds": "Pick a height and see what a child can ride across all three parks at once, including Epic Universe, with a count per park, the dated ride closures for early 2027 and what stroller rental costs; Universal's own list and the ranking height charts go park by park, and none of them puts the closure dates beside the heights.",
+ "title": "Universal Orlando Height Requirements for Small Kids, by Park",
+ "h1": "Universal Orlando with small kids: what they can ride at each height",
+ "description": "Pick your child's height to see what they can ride at all three Universal Orlando parks, Epic Universe included. Plus which rides take babies.",
+ "lead": "Pick your child's height to see their rides at all three parks. Below: which park suits them best, which rides take babies, and what a stroller costs.",
+ "hero": {
+  "slug": "universal-orlando-epic-universe-entrance-2025",
+  "position": "50% 40%",
+  "alt": "The Chronos tower and entrance gate at Universal Epic Universe in Orlando, in 2025.",
+  "caption": "The entrance to Universal Epic Universe, in 2025."
+ },
+ "parks": [
+  "Universal Studios",
+  "Islands of Adventure",
+  "Epic Universe"
+ ],
+ "bands": [
+  33,
+  34,
+  36,
+  40,
+  42,
+  44,
+  48,
+  51,
+  52,
+  54
+ ],
+ "default_band": 36,
+ "show_any_below": 40,
+ "rides": [
+  {
+   "name": "E.T. Adventure",
+   "park": "Universal Studios",
+   "min": 34
+  },
+  {
+   "name": "Yoshi's Adventure",
+   "park": "Epic Universe",
+   "min": 34
+  },
+  {
+   "name": "Trolls Trollercoaster",
+   "park": "Universal Studios",
+   "min": 36
+  },
+  {
+   "name": "The Cat in the Hat",
+   "park": "Islands of Adventure",
+   "min": 36
+  },
+  {
+   "name": "Flight of the Hippogriff",
+   "park": "Islands of Adventure",
+   "min": 36
+  },
+  {
+   "name": "The High in the Sky Seuss Trolley Train Ride!",
+   "park": "Islands of Adventure",
+   "min": 36
+  },
+  {
+   "name": "Pteranodon Flyers",
+   "park": "Islands of Adventure",
+   "min": 36,
+   "note": "Made for kids 36 to 56 in; anyone taller rides only with a child that size."
+  },
+  {
+   "name": "Skull Island: Reign of Kong",
+   "park": "Islands of Adventure",
+   "min": 36
+  },
+  {
+   "name": "Despicable Me Minion Mayhem",
+   "park": "Universal Studios",
+   "min": 40,
+   "note": "Smaller children use the seats that don't move."
+  },
+  {
+   "name": "Race Through New York Starring Jimmy Fallon",
+   "park": "Universal Studios",
+   "min": 40
+  },
+  {
+   "name": "The Simpsons Ride",
+   "park": "Universal Studios",
+   "min": 40
+  },
+  {
+   "name": "TRANSFORMERS: The Ride-3D",
+   "park": "Universal Studios",
+   "min": 40
+  },
+  {
+   "name": "The Amazing Adventures of Spider-Man",
+   "park": "Islands of Adventure",
+   "min": 40
+  },
+  {
+   "name": "Curse of the Werewolf",
+   "park": "Epic Universe",
+   "min": 40
+  },
+  {
+   "name": "Harry Potter and the Battle at the Ministry",
+   "park": "Epic Universe",
+   "min": 40
+  },
+  {
+   "name": "Hiccup's Wing Gliders",
+   "park": "Epic Universe",
+   "min": 40
+  },
+  {
+   "name": "Mario Kart: Bowser's Challenge",
+   "park": "Epic Universe",
+   "min": 40
+  },
+  {
+   "name": "Mine-Cart Madness",
+   "park": "Epic Universe",
+   "min": 40
+  },
+  {
+   "name": "Harry Potter and the Escape from Gringotts",
+   "park": "Universal Studios",
+   "min": 42
+  },
+  {
+   "name": "MEN IN BLACK Alien Attack",
+   "park": "Universal Studios",
+   "min": 42
+  },
+  {
+   "name": "Jurassic Park River Adventure",
+   "park": "Islands of Adventure",
+   "min": 42,
+   "closed": {
+    "until": "2027-01-26",
+    "text": "closed; set to reopen January 27, 2027"
+   }
+  },
+  {
+   "name": "Popeye & Bluto's Bilge-Rat Barges",
+   "park": "Islands of Adventure",
+   "min": 42,
+   "closed": {
+    "until": "2027-02-15",
+    "text": "closed January 15, 2027 to February 15, 2027"
+   }
+  },
+  {
+   "name": "Dudley Do-Right's Ripsaw Falls",
+   "park": "Islands of Adventure",
+   "min": 44,
+   "closed": {
+    "until": "2027-02-21",
+    "text": "closed February 17, 2027 to February 21, 2027"
+   }
+  },
+  {
+   "name": "Revenge of the Mummy",
+   "park": "Universal Studios",
+   "min": 48
+  },
+  {
+   "name": "Hagrid's Magical Creatures Motorbike Adventure",
+   "park": "Islands of Adventure",
+   "min": 48
+  },
+  {
+   "name": "Harry Potter and the Forbidden Journey",
+   "park": "Islands of Adventure",
+   "min": 48
+  },
+  {
+   "name": "Dragon Racer's Rally",
+   "park": "Epic Universe",
+   "min": 48
+  },
+  {
+   "name": "Monsters Unchained: The Frankenstein Experiment",
+   "park": "Epic Universe",
+   "min": 48
+  },
+  {
+   "name": "Stardust Racers",
+   "park": "Epic Universe",
+   "min": 48
+  },
+  {
+   "name": "Jurassic World VelociCoaster",
+   "park": "Islands of Adventure",
+   "min": 51
+  },
+  {
+   "name": "Doctor Doom's Fearfall",
+   "park": "Islands of Adventure",
+   "min": 52
+  },
+  {
+   "name": "The Incredible Hulk Coaster",
+   "park": "Islands of Adventure",
+   "min": 54
+  }
+ ],
+ "any_height": {
+  "Universal Studios": [
+   {
+    "name": "Hogwarts Express: King's Cross Station",
+    "short": "needs a park-to-park ticket"
+   },
+   {
+    "name": "Illumination's Villain-Con Minion Blast",
+    "short": "not for babies in arms"
+   },
+   {
+    "name": "Kang & Kodos' Twirl 'n' Hurl",
+    "short": "not for babies in arms"
+   }
+  ],
+  "Islands of Adventure": [
+   {
+    "name": "Caro-Seuss-el",
+    "short": "babies in arms: chariot only"
+   },
+   {
+    "name": "Hogwarts Express: Hogsmeade Station",
+    "short": "needs a park-to-park ticket"
+   },
+   {
+    "name": "One Fish, Two Fish, Red Fish, Blue Fish",
+    "short": "not for babies in arms"
+   },
+   {
+    "name": "Storm Force Accelatron",
+    "short": "not for babies in arms"
+   }
+  ],
+  "Epic Universe": [
+   {
+    "name": "Constellation Carousel",
+    "short": "not for babies in arms"
+   },
+   {
+    "name": "Fyre Drill",
+    "short": "not for babies in arms",
+    "closed": {
+     "until": "2027-02-04",
+     "text": "closed January 25, 2027 to February 4, 2027"
+    }
+   }
+  ]
+ },
+ "any_picks": {
+  "Universal Studios": [
+   "Hogwarts Express: King's Cross Station",
+   "Illumination's Villain-Con Minion Blast",
+   "Kang & Kodos' Twirl 'n' Hurl"
+  ],
+  "Islands of Adventure": [
+   "Caro-Seuss-el",
+   "Hogwarts Express: Hogsmeade Station",
+   "One Fish, Two Fish, Red Fish, Blue Fish",
+   "Storm Force Accelatron"
+  ],
+  "Epic Universe": [
+   "Constellation Carousel",
+   "Fyre Drill"
+  ]
+ },
+ "any_sample": [
+  "Caro-Seuss-el",
+  "One Fish, Two Fish",
+  "Constellation Carousel"
+ ],
+ "closures_dated": true,
+ "closures_facts": [
+  "closures"
+ ],
+ "park_table": {
+  "title": "Which park has the most rides for your child?",
+  "verdict": "Islands of Adventure at almost every height. Epic Universe has little for the smallest: 2 rides under 34 inches and 3 up to 39, then 8 at 40. If your child is under 40 inches, consider saving it for a later trip.",
+  "caption": "Rides your child is tall enough for, by height in inches. For heights in between, use the picker above.",
+  "bands": [
+   33,
+   36,
+   40,
+   42,
+   48
+  ],
+  "note": "Our count from Universal's height list and safety guides. Ride count only: we don't count shows, play areas or Volcano Bay. The Hogwarts Express counts once in each park."
+ },
+ "heights_caption": "Minimum height at all three theme parks, in inches.",
+ "heights_facts": [
+  "heights",
+  "guide-uor",
+  "guide-epic"
+ ],
+ "also": "On every ride here with a minimum of 44 inches or less, children under 48 inches also need a supervising companion. Universal's list doesn't give that person's age, so ask at the ride.",
+ "any_title": "Rides with no minimum height",
+ "any_facts": [
+  "guide-uor",
+  "guide-epic",
+  "hogwarts"
+ ],
+ "any_note": "All of them need a supervising companion with a child under 48 inches. A baby in arms, in Universal's words, can't walk on or sit up alone.",
+ "closures_line": "Universal posts dates below its <a href=\"https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours\">park hours calendar</a>.",
+ "bullets": [
+  "<strong>Baby in arms?</strong> 6 of the 9 rides with no minimum height don't allow one. The other 3: the Caro-Seuss-el (chariot only) and both Hogwarts Express stations, where the guide lists no baby rule.",
+  "<strong>Under 48 inches:</strong> a supervising companion has to ride too.",
+  "<strong>Stroller:</strong> $40 a day to rent, tax included.",
+  "<strong>Ticket from age 3:</strong> age 2 and under gets in free.",
+  "<strong>Too short for one ride?</strong> Ask for Child Swap: one adult waits with your child, then swaps places when the others are off the ride."
+ ],
+ "stroller": {
+  "title": "Strollers: rent or bring?",
+  "verdict": "Bring yours if you can: three days of renting costs $120.",
+  "caption": "Posted rental price at the theme parks.",
+  "rows": [
+   [
+    "Rent a stroller",
+    "$40 a day, tax included; subject to availability"
+   ],
+   [
+    "Bring your own",
+    "No rental fee"
+   ]
+  ],
+  "notes": [
+   "Universal's page gives one price and doesn't say if it covers a double, so ask if you need one.",
+   "We found no stroller size limit on the Universal pages we read. Check with Universal before you travel with a wide stroller or a wagon.",
+   "Going to Volcano Bay too? Strollers aren't available there."
+  ],
+  "facts": [
+   "stroller"
+  ]
+ },
+ "tickets": {
+  "facts": [
+   "under-3"
+  ],
+  "intro": "From age 3.",
+  "ages_caption": "Who needs a theme park ticket.",
+  "ages": [
+   [
+    "Age 2 and under",
+    "Free, no ticket"
+   ],
+   [
+    "Age 3 and up",
+    "Ticket needed"
+   ]
+  ],
+  "note": "Ticket prices vary by day, so check your dates before you count on one."
+ },
+ "tips_title": "Child Swap and nursing rooms",
+ "tips": [
+  [
+   "Child Swap",
+   "Tell the attendant when you reach the ride. One person waits in a set area with any child who can't or won't ride. When the rest of the group is off, you swap places."
+  ],
+  [
+   "Nursing rooms",
+   "Universal Studios: First Aid at Family Services, right of Lost and Found. Islands of Adventure: First Aid in Guest Services, to the right at the entrance. Epic Universe: the Family Care Center by Ministry of Magic. Every restroom has a baby-changing station."
+  ]
+ ],
+ "tips_facts": [
+  "services"
+ ],
+ "dated_notes": [
+  {
+   "until": "2027-01-29",
+   "section": "tickets",
+   "fact": "offer",
+   "text": "<strong>Offer when we checked (Dec 30, 2026):</strong> a <a href=\"https://www.universalorlando.com/web/en/us/tickets-packages/offers/ticketoffer\">3-day ticket from $297 plus tax</a> each, one park a day: Epic Universe, Universal Studios and Islands of Adventure. Some dates are blocked out, and the page doesn't show a child price."
+  }
+ ],
+ "links_title": "Plan the rest of the trip",
+ "links": [
+  [
+   "walt-disney-world-with-small-kids.html",
+   "Disney World with small kids: rides by height"
+  ],
+  [
+   "../things-to-do/orlando-with-kids.html",
+   "Things to do in Orlando with kids"
+  ],
+  [
+   "../where-to-stay/orlando-family-hotels.html",
+   "Orlando family hotels"
+  ],
+  [
+   "disneyland-with-small-kids.html",
+   "Disneyland with small kids: rides by height"
+  ],
+  [
+   "dollywood-with-small-kids.html",
+   "Dollywood with small kids: rides by height"
+  ]
+ ],
+ "facts": [
+  {
+   "id": "heights",
+   "label": "Universal: ride height requirements",
+   "value": "Universal Studios Florida: E.T. Adventure 34 in; Trolls Trollercoaster 36; Despicable Me Minion Mayhem 40 (under 40 use an adjacent stationary seat); Race Through New York Starring Jimmy Fallon 40; The Simpsons Ride 40; TRANSFORMERS: The Ride-3D 40; Harry Potter and the Escape from Gringotts 42; MEN IN BLACK Alien Attack 42; Revenge of the Mummy 48; Illumination's Villain-Con Minion Blast no minimum. Islands of Adventure: The Cat in the Hat 36; Flight of the Hippogriff 36; The High in the Sky Seuss Trolley Train Ride! 36; Pteranodon Flyers 36 to 56, taller only with a child; Skull Island: Reign of Kong 36; The Amazing Adventures of Spider-Man 40; Jurassic Park River Adventure 42; Popeye & Bluto's Bilge-Rat Barges 42; Dudley Do-Right's Ripsaw Falls 44; Hagrid's Magical Creatures Motorbike Adventure 48; Harry Potter and the Forbidden Journey 48; Jurassic World VelociCoaster 51; Doctor Doom's Fearfall 52; The Incredible Hulk Coaster 54. Epic Universe: Yoshi's Adventure 34; Curse of the Werewolf 40; Harry Potter and the Battle at the Ministry 40; Hiccup's Wing Gliders 40; Mario Kart: Bowser's Challenge 40; Mine-Cart Madness 40; Dragon Racer's Rally 48; Monsters Unchained: The Frankenstein Experiment 48; Stardust Racers 48; Constellation Carousel and Fyre Drill no minimum. Every ride under 48 in: supervising companion for children up to 48 in. No companion age given.",
+   "quote": "Children between 40\"–48\"",
+   "url": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/ride-height-requirements",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "guide-uor",
+   "label": "Universal: safety guide",
+   "value": "Effective November 2026. Same minimum heights and companion ranges as the height list. No minimum height, companion under 48 in: Hogwarts Express: King's Cross Station; Illumination's Villain-Con Minion Blast (no hand-held infants); Kang & Kodos' Twirl 'n' Hurl (no hand-held infants); Caro-Seuss-el (hand-held infants in the chariot only); Hogwarts Express: Hogsmeade Station; One Fish, Two Fish, Red Fish, Blue Fish (no hand-held infants); Storm Force Accelatron (no hand-held infants). Shows and play areas are listed apart.",
+   "quote": "Under 48\" (122cm)",
+   "url": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "guide-epic",
+   "label": "Epic Universe safety guide",
+   "value": "Effective September 2026. Same minimum heights as the height list. No minimum height, companion under 48 in, no hand-held infants: Constellation Carousel; Fyre Drill. Astronomica and Viking Training Camp are play areas; The Untrainable Dragon and Le Cirque Arcanus are shows.",
+   "quote": "No hand-held infants.",
+   "url": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "infant",
+   "label": "Universal: rider safety",
+   "value": "a hand-held infant cannot walk onto the ride or sit upright without help",
+   "quote": "cannot walk onto the ride independently or maintain sitting upright",
+   "url": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/rider-safety",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "hogwarts",
+   "label": "Hogwarts Express",
+   "value": "park-to-park ticket required; under 48 in needs a supervising companion",
+   "quote": "Park-To-Park Ticket Required.",
+   "url": "https://www.universalorlando.com/web/en/gb/things-to-do/rides-attractions/hogwarts-express",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "closures",
+   "label": "Universal: park hours and closures",
+   "value": "Popeye & Bluto's Bilge-Rat Barges January 15 to February 15, 2027; Jurassic Park River Adventure reopening January 27, 2027; Dudley Do-Right's Ripsaw Falls February 17 to 21, 2027; Fyre Drill January 25 to February 4, 2027; dates can change",
+   "quote": "reopening 27 January 2027",
+   "url": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "stroller",
+   "label": "Universal: park FAQ",
+   "value": "$40 a day including tax; subject to availability; price can change; no strollers at Volcano Bay; no size limit on the page. Our sum: 3 days = $120",
+   "quote": "Stroller rentals are $40 per day, including tax.",
+   "url": "https://www.universalorlando.com/web/en/us/faqs/park-information",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "under-3",
+   "label": "Universal: tickets FAQ",
+   "value": "2 years old or younger enter free, no ticket; prices vary by day",
+   "quote": "Ticket prices vary by day",
+   "url": "https://www.universalorlando.com/web/en/us/faqs/tickets-and-packages",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "offer",
+   "label": "Universal: ticket offer",
+   "value": "3-day ticket from $99 a day, $297 total plus tax; one park a day at Epic Universe, Universal Studios Florida, Islands of Adventure; blockout dates; no child price shown",
+   "quote": "Total Price Starting From $297",
+   "url": "https://www.universalorlando.com/web/en/us/tickets-packages/offers/ticketoffer",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "services",
+   "label": "Universal: theme park services",
+   "value": "child swap: one person waits in a designated area with children who can't or won't ride, then swaps; ask the attendant on arrival. Nursing: Universal Studios First Aid at Family Services right of Lost and Found; Islands of Adventure First Aid in Guest Services right of the entrance; Epic Universe Family Care Centre next to Ministry of Magic; baby-changing stations in all restrooms",
+   "quote": "Baby-changing stations",
+   "url": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/theme-park-services",
+   "read": "2026-12-29"
+  }
+ ]
+}

@@ -8,7 +8,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 import { milesContributor } from "./contributors.mjs";
 import { easternDate } from "./sitemap.mjs";
 
-export const THEME_PARKS = ["disneyland", "walt-disney-world", "dollywood"];
+export const THEME_PARKS = ["disneyland", "walt-disney-world", "universal-orlando", "dollywood"];
 export const themeParkPath = (slug) => `theme-parks/${slug}-with-small-kids.html`;
 export const themeParkUrls = () => THEME_PARKS.map((s) => `https://familytripwise.com/${themeParkPath(s)}`);
 export const themeParkRecord = (slug) => JSON.parse(readFileSync(new URL(`./theme-parks/${slug}.json`, import.meta.url), "utf8"));
@@ -68,7 +68,7 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
   const radios = r.bands.map((b, i) => `            <input type="radio" name="height" id="h${b}"${b === r.default_band ? " checked" : ""}><label for="h${b}">${e(bandLabel(r, i))}</label>`).join("\n");
   const panels = r.bands.map((b, i) => {
     const x = ridesAt(r, b), label = bandLabel(r, i), small = b < r.show_any_below;
-    const picks = (p) => r.any_picks[p].map((name) => ({ name }));
+    const picks = (p) => r.any_height[p].map(anyRide).filter((y) => r.any_picks[p].includes(y.name));
     return `            <div class="height-panel" id="rides-h${b}">
               <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.any} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}</small></p>${r.park_table ? `
               <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>` : ""}
@@ -78,7 +78,7 @@ ${r.parks.length === 1 && small ? `              <p class="height-head">Rides th
 ${lists((p) => [...x.can].concat(r.any_height[p].map(anyRide)), b)}
 ` : `${x.can.length ? `              <p class="height-head">${r.park_table ? "Height-rule rides they can do" : "Tall enough for"}</p>
 ${lists((p) => x.can.filter((y) => y.park === p), b)}
-` : ""}${small ? `              <p class="height-head">Some of the rides with no minimum height</p>
+` : ""}${small ? `              <p class="height-head">${r.parks.every((p) => r.any_picks[p].length === r.any_height[p].length) ? "Rides" : "Some of the rides"} with no minimum height</p>
 ${lists(picks, b)}
 ` : ""}              <p class="height-all">${r.any_sample && !small ? `Plus ${r.any_sample.map(e).join(", ")} and ${x.any - r.any_sample.length} more. ` : ""}<a href="#any-title">See all ${x.any} rides with no minimum height</a>${r.parks.length === 1 ? " (some need someone 14 or older)" : ""}</p>
 `}              </div>
@@ -95,7 +95,7 @@ ${lists((p) => x.opens.filter((y) => y.park === p), x.next)}
       ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
   const heights = [...new Set(r.rides.map((x) => x.min))];
   const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note ? ` <small>(${e(x.note)})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
-  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}</li>`).join("")}</ul>`;
+  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${x.short ? ` <small>${e(x.short)}</small>` : ""}</li>`).join("")}</ul>`;
   // Two parks: a card each. One park: a short table, because its rule differs by ride.
   const anyBlock = r.parks.length > 1 ? `        <div class="holiday-cards height-any-cards">
 ${r.parks.map((p) => `          <article class="holiday-card${r.any_height[p].length > 12 ? " height-any-long" : ""}">
@@ -127,6 +127,22 @@ ${parkRows}
         <p class="holiday-note">${e(r.park_table.note)}</p>
       </section>
 `;
+  // Rides with dated closures leave the list on their own; the counts keep them, and the box says so.
+  const closing = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map(anyRide))].filter((x) => r.closures_dated && x.closed && today <= x.closed.until).sort((a, b) => a.closed.until.localeCompare(b.closed.until));
+  const closedTable = closing.length ? `      <section class="container page-section" aria-labelledby="closed-title">
+        <h2 id="closed-title">Rides with posted closing dates</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table">
+            <caption>Dates can change. All checked ${e(md(readOn(r.closures_facts)))}, ${readOn(r.closures_facts).slice(0, 4)}.</caption>
+            <thead><tr><th scope="col">Ride</th><th scope="col" class="height-left">When it's closed</th></tr></thead>
+            <tbody>
+${closing.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${e(x.park ?? r.parks.find((p) => r.any_height[p].includes(x) || r.any_height[p].some((y) => y.name === x.name)))}</small></th><td>${e(x.closed.text.replace(/^closed (?=[A-Z])/, "").replace(/^./, (c) => c.toUpperCase()))}</td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <p class="holiday-note">Source: ${sources(r.closures_facts)}.</p>
+      </section>
+` : "";
   const t = r.tickets;
   const parts = ([adults, kids, free], price = t.adult) => [`${adults} at ${usd(price)}`, kids && `${kids} at ${usd(t.child)}`, free && `${free} free`].filter(Boolean).join(", ");
   const ticketRows = (t.rows ?? []).map(([who, n, price]) => `              <tr><th scope="row">${e(who)}<small>${parts(n, price)}</small></th><td class="holiday-cost">${usd(ticketTotal(t, n, price))}</td></tr>`).join("\n");
@@ -160,11 +176,11 @@ ${panels}
         <div class="height-side">
           <ul>
 ${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
-            <li><strong>Closed rides:</strong> our counts include rides that may be shut for repairs. ${r.closures_line} All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.</li>
+            <li><strong>Closed rides:</strong> our counts include rides that may be shut for repairs. ${closing.length ? `<a href="#closed-title">${closing.length} ${closing.length === 1 ? "ride has" : "rides have"} posted dates</a>. ` : ""}${r.closures_line} All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.</li>
           </ul>
         </div>
       </section>
-${parkTable || ""}      <section class="container page-section" aria-labelledby="heights-title">
+${parkTable || ""}${closedTable}      <section class="container page-section" aria-labelledby="heights-title">
         <h2 id="heights-title">Every ride with a height rule</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
@@ -264,7 +280,7 @@ ${body}
   const img = imageLock[r.hero.slug];
   const publicDomain = /^(CC0|Public domain)/i.test(img.license);
   const photo = (loading) => `<img src="../${e(img.path)}"${r.hero.position ? ` style="object-position:${e(r.hero.position)}"` : ""} alt="${e(r.hero.alt)}" width="${img.width}" height="${img.height}" loading="${loading}"${loading === "eager" ? ' fetchpriority="high"' : ""} decoding="async">
-          <figcaption>${e(r.hero.caption)} Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license) : `<a href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
+          <figcaption>${e(r.hero.caption)} Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license === "CC0" ? "CC0 public domain dedication" : img.license) : `<a href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
   // As on the free museum day pages: beside the h1 from 1024px, a banner under the answer box below that.
   return withLinkPreview(placeSitePageHero(html, path, photo("lazy")), path).replace("<!--park-hero-photo-->", () => `<figure class="licensed-photo brand-hero-photo">
           ${photo("eager")}

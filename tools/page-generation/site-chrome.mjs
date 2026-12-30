@@ -307,6 +307,7 @@ export const FREE_MUSEUM_GUIDES = [
 export const THEME_PARK_GUIDES = [
   ["theme-parks/disneyland-with-small-kids.html", "Disneyland"],
   ["theme-parks/walt-disney-world-with-small-kids.html", "Walt Disney World"],
+  ["theme-parks/universal-orlando-with-small-kids.html", "Universal Orlando"],
   ["theme-parks/dollywood-with-small-kids.html", "Dollywood"]
 ];
 
