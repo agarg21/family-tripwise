@@ -59,7 +59,8 @@ export const DESTINATIONS = {
   orlando: { place: "Orlando", photo: "orlando-lake-eola" },
   houston: { place: "Houston", photo: "houston-hmns-tyrannosaurus-morian-hall" },
   "san-francisco": { place: "San Francisco", photo: "san-francisco-conservatory-of-flowers" },
-  "los-angeles": { place: "Los Angeles", photo: "los-angeles-nhm-tyrannosaurus-triceratops" }
+  "los-angeles": { place: "Los Angeles", photo: "los-angeles-nhm-tyrannosaurus-triceratops" },
+  disneyland: { place: "Disneyland", photo: "disneyland-sleeping-beauty-castle-2019" }
 };
 export function destinationOf(name) {
   return Object.keys(DESTINATIONS).find((key) => name === key || name.startsWith(`${key}-`)) ?? null;

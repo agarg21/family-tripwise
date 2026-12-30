@@ -34,6 +34,7 @@ import { writePassPricesPage, passPricesUrl } from "./page-generation/pass-price
 import { writeCheapestTimePages, cheapestTimeUrls } from "./page-generation/cheapest-time-page.mjs";
 import { writeNewsPages, newsUrls } from "./page-generation/news-pages.mjs";
 import { writeFreeMuseumPages, freeMuseumUrls } from "./page-generation/free-museum-days-page.mjs";
+import { writeThemeParkPages, themeParkUrls } from "./page-generation/theme-parks-page.mjs";
 import { contributorCredit, milesProfilePage, apoorvaProfilePage, apoorvaReviewer } from "./page-generation/contributors.mjs";
 import { siteHeader, siteFooter, siteEnd, addHolidayLink, allGuidePaths } from "./page-generation/site-chrome.mjs";
 
@@ -634,6 +635,7 @@ writeDealRealityPage(writeSite);
 writePassPricesPage(writeSite);
 writeCheapestTimePages(writeSite);
 writeFreeMuseumPages(writeSite); // page lane (D88): free dates drop off as they pass
+writeThemeParkPages(writeSite); // page lane (D88): rides by height, stroller prices, ticket ages
 writeFindingsHub(writeSite);
 writeLegalPages(writeSite);
 
@@ -683,6 +685,7 @@ const sitemapUrls = [
   ...cheapestTimeUrls(),
   ...newsUrls(),
   ...freeMuseumUrls(),
+  ...themeParkUrls(),
   "https://familytripwise.com/where-to-stay/cancun-family-resorts.html",
   "https://familytripwise.com/where-to-stay/orlando-family-hotels.html",
   "https://familytripwise.com/things-to-do/orlando-with-kids.html",

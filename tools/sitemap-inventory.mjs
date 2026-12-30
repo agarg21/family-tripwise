@@ -6,9 +6,10 @@ import { newsUrls } from "./page-generation/news-pages.mjs";
 import { dealSitemapUrls, readDealChecks } from "./page-generation/deals-pages.mjs";
 
 import { freeMuseumUrls } from "./page-generation/free-museum-days-page.mjs";
+import { themeParkUrls } from "./page-generation/theme-parks-page.mjs";
 
 // Page-lane pages (D88) count themselves, so that lane never edits this number.
-export const NON_DEAL_SITEMAP_URLS = 156 + freeMuseumUrls().length;
+export const NON_DEAL_SITEMAP_URLS = 156 + freeMuseumUrls().length + themeParkUrls().length;
 const sitemapPath = new URL("../site/sitemap.xml", import.meta.url);
 
 /** Newest <lastmod> in the committed sitemap (/this-week/ changes daily, so this is the build date). */

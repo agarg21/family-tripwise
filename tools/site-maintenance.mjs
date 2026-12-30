@@ -39,6 +39,7 @@ import { passPricesUrl } from "./page-generation/pass-prices-finding-page.mjs";
 import { cheapestTimeUrls } from "./page-generation/cheapest-time-page.mjs";
 import { newsUrls } from "./page-generation/news-pages.mjs";
 import { freeMuseumUrls } from "./page-generation/free-museum-days-page.mjs";
+import { themeParkUrls } from "./page-generation/theme-parks-page.mjs";
 import { roomSetupsUrls } from "./page-generation/room-setups-page.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
@@ -113,6 +114,8 @@ export async function maintenanceReport({ root = ROOT, today = easternDate() } =
   groups["hotel-study-weekend-expiry"].push(...cheapestTimeUrls());
   // Page lane (D88): free museum days; each date leaves the day after it passes, on every full build (daily deploy).
   groups["free-museum-days-daily-expiry"] = freeMuseumUrls();
+  // Page lane (D88): theme parks with small kids; dated notes leave on their own, facts carry read dates (tools/theme-parks.test.mjs).
+  groups["theme-parks-dated-records"] = themeParkUrls();
   // R3 D73: Black Friday pass prices, frozen dated past reads (black-friday-pass-prices.json); refreshed in place each November.
   groups["frozen-dated-finding"] = [passPricesUrl];
   // D88: news stories: one dated record each (tools/page-generation/news-stories/), facts quoted with read dates.

@@ -303,6 +303,11 @@ export const FREE_MUSEUM_GUIDES = [
   ["free-museum-days/los-angeles.html", "Los Angeles"]
 ];
 
+// Page lane (owner D88), template 2; tools/theme-parks.test.mjs keeps it equal to the pages that exist.
+export const THEME_PARK_GUIDES = [
+  ["theme-parks/disneyland-with-small-kids.html", "Disneyland"]
+];
+
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   // The footer lists the ski conditions pages on their own eastern and western lines, not under
   // "New York City:" (persona/design P2, repeat 11-16 to 11-18: a Utah page's footer filed it under NYC).
@@ -313,6 +318,7 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
     .sort(([, a], [, b]) => a.localeCompare(b));
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
     .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
+    .concat(row("Theme parks with small kids", THEME_PARK_GUIDES))
     .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
       const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
       return list.length ? row(name, list) : "";
