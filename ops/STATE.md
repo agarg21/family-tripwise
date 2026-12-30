@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=24
+today: 2026-12-29 transactions=25
 run: {id: 2026-12-30T03:04:06Z, started_at: 2026-12-30T03:04:06Z}
-last_public_release: 7848bf66 12-30 02Z GA visit_app live defect; before: 1531ef69 ski S1c slice 2 posted hours
+last_public_release: f8f73772 12-30 03Z G27 Deep Arrival links (D90); before: 7848bf66 GA visit_app live defect
 active: none
 
 ## Holds (what, unblock)
