@@ -70,12 +70,13 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
     const x = ridesAt(r, b), label = bandLabel(r, i), small = b < r.show_any_below;
     const picks = (p) => r.any_picks[p].map((name) => ({ name }));
     return `            <div class="height-panel" id="rides-h${b}">
-              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.any} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}</small></p>
+              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.any} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}</small></p>${r.park_table ? `
+              <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>` : ""}
               <div class="height-cols">
               <div>
 ${r.parks.length === 1 && small ? `              <p class="height-head">Rides they can do</p>
 ${lists((p) => [...x.can].concat(r.any_height[p].map(anyRide)), b)}
-` : `${x.can.length ? `              <p class="height-head">Tall enough for</p>
+` : `${x.can.length ? `              <p class="height-head">${r.park_table ? "Height-rule rides they can do" : "Tall enough for"}</p>
 ${lists((p) => x.can.filter((y) => y.park === p), b)}
 ` : ""}${small ? `              <p class="height-head">Some of the rides with no minimum height</p>
 ${lists(picks, b)}

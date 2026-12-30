@@ -59,9 +59,12 @@ test("Walt Disney World: heights as posted, and the park counts and the prose ar
   // "Magic Kingdom, at every height" and the Hollywood Studios numbers in the verdict.
   for (const b of r.bands) for (const p of r.parks.slice(1)) assert.ok(parkCount(r, r.parks[0], b).can > parkCount(r, p, b).can, `${p} at ${b}`);
   assert.deepEqual([31, 40].map((b) => parkCount(r, "Hollywood Studios", b).can), [2, 8]);
-  assert.match(r.park_table.verdict, /2 rides under 32 inches, 8 at 40/);
+  assert.match(r.park_table.verdict, /by 40 inches: 2 rides under 32, then 8/);
   for (const [p, id] of [["Magic Kingdom", "list-mk"], ["EPCOT", "list-ep"], ["Hollywood Studios", "list-hs"], ["Animal Kingdom", "list-ak"]]) for (const name of r.any_height[p]) assert.ok(r.facts.find((f) => f.id === id).value.includes(name), name);
+  // "with EPCOT second": never behind the other two parks.
+  for (const b of r.bands) for (const p of r.parks.slice(2)) assert.ok(parkCount(r, "EPCOT", b).can > parkCount(r, p, b).can, `${p} at ${b}`);
   const html = themeParkPage("walt-disney-world", BUILD);
+  assert.match(html, /id="rides-h42">[\s\S]*?<li>Magic Kingdom <strong>21<\/strong><\/li><li>EPCOT <strong>11<\/strong><\/li><li>Hollywood Studios <strong>8<\/strong><\/li><li>Animal Kingdom <strong>4<\/strong>/);
   assert.match(html, /Carousel of Progress:<\/strong>/);
   assert.match(html, /Current offer:<\/strong>/);
   assert.doesNotMatch(themeParkPage("walt-disney-world", "2027-06-01"), /Carousel of Progress:|Current offer:/);

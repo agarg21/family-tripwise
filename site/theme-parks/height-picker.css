@@ -12,6 +12,8 @@
 .height-picker:has(#h38:checked) #rides-h38, .height-picker:has(#h39:checked) #rides-h39, .height-picker:has(#h40:checked) #rides-h40, .height-picker:has(#h42:checked) #rides-h42, .height-picker:has(#h44:checked) #rides-h44,
 .height-picker:has(#h46:checked) #rides-h46, .height-picker:has(#h48:checked) #rides-h48, .height-picker:has(#h50:checked) #rides-h50, .height-picker:has(#h55:checked) #rides-h55 { display: block; }
 .height-panel .holiday-answer-figure { margin-bottom: var(--s-2); }
+.holiday-page .height-by-park { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-1) var(--s-4); max-width: none; margin: 0 0 var(--s-3); padding: 0; font-size: var(--t-sm); }
+.height-by-park li { display: flex; justify-content: space-between; gap: var(--s-2); margin: 0; padding: var(--s-1) 0; border-bottom: 1px solid var(--c-line); }
 .height-box .height-head { margin: var(--s-3) 0 var(--s-1); font-weight: 800; color: var(--c-teal-900); }
 .height-box .height-park { margin: 0; font-size: var(--t-sm); font-weight: 700; color: var(--c-ink-muted); }
 .height-lists { display: grid; gap: var(--s-3) var(--s-5); }
@@ -31,7 +33,10 @@
 .holiday-page .height-parks th:not(:first-child), .holiday-page .height-parks td { text-align: right; font-weight: 800; white-space: nowrap; padding-left: 0; }
 .holiday-table thead th.height-left { text-align: left; }
 .holiday-table td small { color: var(--c-ink-muted); font-size: var(--t-sm); }
-@media (max-width: 359px) { .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) 0; } .holiday-page .height-parks th:not(:first-child) { white-space: normal; padding-left: var(--s-2); } }
+@media (max-width: 420px) {
+  .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) 0; }
+  .holiday-page .height-parks thead th:not(:first-child) { white-space: normal; padding-left: var(--s-2); }
+}
 @media (min-width: 640px) {
   .height-lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .height-lists > div:only-child { grid-column: 1 / -1; }
@@ -46,6 +51,11 @@
   .holiday-page .height-side ul { columns: 2; column-gap: var(--s-7); }
   .height-cols > div:only-child { grid-column: 1 / -1; }
   .height-any-long { grid-column: span 2; }
+  .height-any-cards:has(> :nth-child(4)) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .height-any-cards:has(> :nth-child(4)) > .height-any-long { grid-column: span 4; }
+  .height-any-cards:has(> :nth-child(4)) > :nth-child(2) { grid-column: span 2; }
+  .height-any-cards:has(> :nth-child(4)) > :nth-child(n + 3) { grid-column: span 3; }
+  .holiday-page .height-by-park { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .height-any-long ul { columns: 2; column-gap: var(--s-6); }
   .height-side li { break-inside: avoid; }
 }

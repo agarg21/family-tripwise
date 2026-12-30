@@ -11,10 +11,10 @@
  "description": "Pick your child's height to see what they can ride at all four Disney World parks, and which park suits them. Plus stroller prices and ticket ages.",
  "lead": "Pick your child's height to see their rides at all four parks. Below: which park suits them best, and what a stroller costs.",
  "hero": {
-  "slug": "walt-disney-world-cinderella-castle-2024",
-  "position": "50% 66%",
-  "alt": "Cinderella Castle at Magic Kingdom, Walt Disney World, in 2024.",
-  "caption": "Cinderella Castle at Magic Kingdom, in 2024."
+  "slug": "walt-disney-world-cinderella-castle-2021",
+  "position": "50% 25%",
+  "alt": "Cinderella Castle at the end of Main Street, U.S.A., at Magic Kingdom, Walt Disney World, in 2021.",
+  "caption": "Cinderella Castle at Magic Kingdom, in 2021."
  },
  "parks": [
   "Magic Kingdom",
@@ -207,8 +207,8 @@
  ],
  "park_table": {
   "title": "Which park has the most rides for your child?",
-  "verdict": "Magic Kingdom, at every height. Hollywood Studios changes most: 2 rides under 32 inches, 8 at 40. If your child is close to 40 inches, that's the park worth waiting for.",
-  "caption": "Rides your child is tall enough for, by height in inches.",
+  "verdict": "Magic Kingdom, at every height, with EPCOT second. Hollywood Studios gains the most by 40 inches: 2 rides under 32, then 8. If your child is not there yet, consider saving it for a later trip.",
+  "caption": "Rides your child is tall enough for, by height in inches. Between columns? Use the lower one.",
   "bands": [
    31,
    38,
@@ -216,7 +216,7 @@
    44,
    48
   ],
-  "note": "Our count from Disney's height rules and attraction lists. Rides only: shows, play areas and character meets are extra at every park."
+  "note": "Our count from Disney's height rules and attraction lists. Ride count only: we don't count shows, play areas or character meets."
  },
  "heights_caption": "Minimum height at all four parks, in inches.",
  "heights_facts": [
@@ -226,17 +226,19 @@
  "any_title": "Rides with no minimum height",
  "any_facts": [
   "heights",
+  "park-rules",
   "list-mk",
   "list-ep",
   "list-hs",
   "list-ak"
  ],
- "any_note": "Jungle Cruise becomes Jingle Cruise for the holidays; we count it once.",
+ "any_note": "Children under 7 must board with someone 14 or older. Jungle Cruise becomes Jingle Cruise for the holidays; we count it once.",
  "closures_line": "Disney lists them on its daily calendar under \"Closed for Refurbishment\": <a href=\"https://plandisney.disney.go.com/question/go-find-rides-closed-during-time-sept-october-disney-643818/\">how to find it</a>.",
  "bullets": [
   "<strong>Under 38 inches?</strong> Start with Magic Kingdom: 16 rides have no minimum height at all. EPCOT has 7, Animal Kingdom 3 and Hollywood Studios 2.",
   "<strong>Stroller:</strong> $15 a day to rent a single, $31 a double, or $13 and $27 a day if you rent for your whole stay. Your own can be up to 31 by 52 inches; wagons aren't allowed.",
   "<strong>Ticket from age 3:</strong> age 2 and under is free. Ages 3 to 9 need a child ticket, 10 and up an adult one.",
+  "<strong>Under age 7?</strong> Disney says they must board every ride with someone 14 or older.",
   "<strong>Too short for one ride?</strong> Most rides offer Rider Switch: one adult waits with your child outside the line, then rides when the others are back."
  ],
  "stroller": {
@@ -264,7 +266,7 @@
    ]
   ],
   "notes": [
-   "Changing parks the same day? Show your receipt at the second park to get another stroller.",
+   "Changing parks the same day? Disney says to show your receipt at the second park for a replacement.",
    "Disney buses: fold your stroller and keep it out of the aisle. On parking lot trams, your child has to come out of the stroller.",
    "Staying at a Disney hotel? Disney points guests to ScooterBug, which delivers rentals there."
   ],
@@ -277,9 +279,10 @@
  "tickets": {
   "facts": [
    "ages",
-   "ages-water"
+   "ages-water",
+   "ticket-prices"
   ],
-  "intro": "From their third birthday. Disney sells child tickets for ages 3 to 9 and adult tickets from age 10.",
+  "intro": "From age 3. Disney sells child tickets for ages 3 to 9 and adult tickets from age 10.",
   "ages_caption": "Who needs a theme park ticket.",
   "ages": [
    [
@@ -295,7 +298,7 @@
     "Adult ticket"
    ]
   ],
-  "note": "Ticket prices change by date and by park, so we don't print one here: check your dates on Disney's ticket calendar."
+  "note": "Ticket prices change by date and by park, so we don't print one here."
  },
  "tips_title": "Rider Switch and baby care",
  "tips": [
@@ -316,13 +319,13 @@
   {
    "until": "2027-05-31",
    "fact": "carousel",
-   "text": "<strong>Carousel of Progress:</strong> this Magic Kingdom show is closed for an update, and Disney expects it back in <a href=\"https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-carousel-of-progress/\">late spring 2027</a>. We don't count it as a ride."
+   "text": "<strong>Carousel of Progress:</strong> this Magic Kingdom show is temporarily closed, and Disney expects it back in <a href=\"https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-carousel-of-progress/\">late spring 2027</a>. We don't count it as a ride."
   },
   {
    "until": "2027-05-21",
    "section": "tickets",
    "fact": "offer",
-   "text": "<strong>Current offer:</strong> Disney+ Perks members can buy a <a href=\"https://disneyworld.disney.go.com/special-offers/\">3-day ticket from $325 plus tax</a>, one park a day, starting January 11 to May 21, 2027. It leaves out Magic Kingdom, the park with the most rides for small kids. Disney's offer page doesn't show a child price."
+   "text": "<strong>Current offer:</strong> Disney+ Perks members can buy a <a href=\"https://disneyworld.disney.go.com/special-offers/\">3-day ticket from $325 plus tax</a>, one park a day, starting January 11 to May 21, 2027, and used within 5 days (read Dec 29). It leaves out Magic Kingdom, the park with the most rides for small kids. Disney's offer page doesn't show a child price."
   }
  ],
  "links_title": "Plan the rest of the trip",
@@ -364,7 +367,7 @@
   {
    "id": "list-mk",
    "label": "all Magic Kingdom attractions",
-   "value": "Rides labelled Any Height (16): Astro Orbiter, Buzz Lightyear's Space Ranger Spin, Dumbo the Flying Elephant, Haunted Mansion, it's a small world, Jungle Cruise, Mad Tea Party, The Magic Carpets of Aladdin, Main Street Vehicles, The Many Adventures of Winnie the Pooh, Peter Pan's Flight, Pirates of the Caribbean, Prince Charming Regal Carrousel, Tomorrowland Transit Authority PeopleMover, Under the Sea ~ Journey of The Little Mermaid, Walt Disney World Railroad. The railroad's three stations count once.",
+   "value": "Rides labelled Any Height (16): Astro Orbiter, Buzz Lightyear's Space Ranger Spin, Dumbo the Flying Elephant, Haunted Mansion, it's a small world, Jungle Cruise, Mad Tea Party, The Magic Carpets of Aladdin, Main Street Vehicles, The Many Adventures of Winnie the Pooh, Peter Pan's Flight, Pirates of the Caribbean, Prince Charming Regal Carrousel, Tomorrowland Transit Authority PeopleMover, Under the Sea ~ Journey of The Little Mermaid, Walt Disney World Railroad. The railroad's three stations count once. Jungle Cruise becomes Jingle Cruise in season.",
    "quote": "Any Height",
    "url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/",
    "read": "2026-12-29"
@@ -447,6 +450,22 @@
    "value": "The same age bands on Disney's own ticket page: ages 10+, ages 3-9, under 3 no ticket (water parks)",
    "quote": "children younger than age 3 don't need a ticket",
    "url": "https://disneyworld.disney.go.com/tickets/water-parks/",
+   "read": "2026-12-30"
+  },
+  {
+   "id": "park-rules",
+   "label": "Disney: park rules",
+   "value": "children under age 7 must be with a person age 14 or older to board an attraction; guests under 14 need someone 14 or older to enter a park; strollers over 31 in wide and 52 in long, stroller wagons and wagons prohibited",
+   "quote": "children under age 7 must be accompanied by a person age 14 or older",
+   "url": "https://disneyworld.disney.go.com/park-rules/",
+   "read": "2026-12-29"
+  },
+  {
+   "id": "ticket-prices",
+   "label": "planDisney: ticket prices",
+   "value": "Answer of Oct 19, 2026: one-day prices vary by date and park and may change. The dollar prices in it were for Dec 2026 dates that have passed, so the page does not use them",
+   "quote": "Cost of child ticket for one day December 25 or 26?",
+   "url": "https://plandisney.disney.go.com/question/cost-child-ticket-one-day-december-646871/",
    "read": "2026-12-30"
   },
   {
