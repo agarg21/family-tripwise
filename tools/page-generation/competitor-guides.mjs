@@ -55,7 +55,15 @@ export const COMPETITOR_GUIDES = {
   "familyfun.vegas": "FamilyFun Vegas",
   "vegasalways.com": "Vegas Always",
   "lasvegasparentsclub.com": "Las Vegas Parents Club",
-  "thousandhillsvacations.com": "Thousand Hills Vacations"
+  "thousandhillsvacations.com": "Thousand Hills Vacations",
+  "vegasunzipped.com": "Vegas Unzipped",
+  "vegas-guide.pro": "Vegas Guide",
+  "thebettervacation.com": "The Better Vacation",
+  "casinocompassapp.com": "Casino Compass",
+  "vegasdailydrop.com": "Vegas Daily Drop",
+  "lasvegasthenandnow.com": "Las Vegas Then and Now",
+  "getout.com": "GetOut",
+  "planetwhitley.com": "Planet Whitley"
 };
 
 export const COMPETITOR_GUIDE_DOMAINS = Object.keys(COMPETITOR_GUIDES);

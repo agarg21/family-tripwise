@@ -2,6 +2,7 @@
 // Evidence: docs/research/las-vegas-orlando-winter-break-hours-2026-12-17.md. Passed days drop on every build;
 // after Jan 3, 2027 the box goes away and the guides return to their usual wording.
 import { ahead, buildDay, closedText, renderHoursBox } from "./holiday-hours-box.mjs";
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 
 const LAST_DAY = "2027-01-03";
 const EVE = ["2026-12-24", "Dec 24"];
@@ -56,7 +57,13 @@ export function lasVegasHolidayVenues(today = buildDay()) {
   return venues.map(({ venue, hours, closed, notes }) => ({ venue, hours: typeof hours === "function" ? hours(today) : hours, note: notes(today), closed: closedText(ahead(closed, today)) }));
 }
 
+// Owner D90 (G27): the box names competing guides as sources without linking them.
 export function renderLasVegasHolidayHours(today = buildDay()) {
+  const box = renderLasVegasHolidayHoursLinked(today);
+  return box ? unlinkCompetitorGuides(box) : box;
+}
+
+function renderLasVegasHolidayHoursLinked(today) {
   const days = ahead([EVE, XMAS, NYE, NEW_YEAR], today);
   return renderHoursBox({
     title: `Las Vegas holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
