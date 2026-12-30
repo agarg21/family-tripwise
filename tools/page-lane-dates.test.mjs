@@ -1,4 +1,5 @@
-// Page lane (OWNER D88): a page that passes QA today must not turn the deploy red on a later day. Every deploy re-runs seo-qa, so a
+// Page lane (OWNER D88): a closure notice that passes QA today must not turn the deploy red on a later day (closures only; seo-qa's
+// price-sample and review-date checks are not repeated here). Every deploy re-runs seo-qa, so a
 // closure written "closed January 15, 2027 to February 15, 2027" read as over on January 16 and would have blocked every lane
 // (found 2026-12-30). The range is fixed, so this test only fails when a record or a generator changes.
 import test from "node:test";
