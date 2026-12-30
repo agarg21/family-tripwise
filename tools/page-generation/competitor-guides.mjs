@@ -50,7 +50,12 @@ export const COMPETITOR_GUIDES = {
   "horizonwesthappenings.com": "Horizon West Happenings",
   "goparkday.com": "GoParkDay",
   "onthesnow.com": "OnTheSnow",
-  "wdwinfo.com": "WDW Info"
+  "wdwinfo.com": "WDW Info",
+  "localadventurer.com": "Local Adventurer",
+  "familyfun.vegas": "FamilyFun Vegas",
+  "vegasalways.com": "Vegas Always",
+  "lasvegasparentsclub.com": "Las Vegas Parents Club",
+  "thousandhillsvacations.com": "Thousand Hills Vacations"
 };
 
 export const COMPETITOR_GUIDE_DOMAINS = Object.keys(COMPETITOR_GUIDES);
