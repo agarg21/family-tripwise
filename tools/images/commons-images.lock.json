@@ -16,6 +16,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-17"
   },
+  "american-airlines-a321neo-boston-2025": {
+    "file": "American_Airbus_A321neo_N448AN_on_final_approach_to_Boston_Feb_2025_1.jpg",
+    "path": "images/american-airlines-a321neo-boston-2025.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 40724,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:American_Airbus_A321neo_N448AN_on_final_approach_to_Boston_Feb_2025_1.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/American_Airbus_A321neo_N448AN_on_final_approach_to_Boston_Feb_2025_1.jpg/1920px-American_Airbus_A321neo_N448AN_on_final_approach_to_Boston_Feb_2025_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 6796,
+    "original_height": 3823,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "4300streetcar",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
   "atlanta-carlos-museum-entrance-2010": {
     "file": "Michael_C._Carlos_Museum,_Atlanta_(10453374255).jpg",
     "path": "images/atlanta-carlos-museum-entrance-2010.webp",
@@ -595,6 +612,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-02"
   },
+  "delta-air-lines-a321neo-boston-2025": {
+    "file": "Delta_Airbus_A321neo_N520DE_departing_Boston_June_2025.jpg",
+    "path": "images/delta-air-lines-a321neo-boston-2025.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 37414,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A321neo_N520DE_departing_Boston_June_2025.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Delta_Airbus_A321neo_N520DE_departing_Boston_June_2025.jpg/1920px-Delta_Airbus_A321neo_N520DE_departing_Boston_June_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 7444,
+    "original_height": 4188,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "4300streetcar",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
   "disneyland-sleeping-beauty-castle-2019": {
     "file": "Sleeping_beauty_castle_dlr_2019.jpg",
     "path": "images/disneyland-sleeping-beauty-castle-2019.webp",
@@ -677,6 +711,23 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "MatthewHoobin",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
+  "frontier-airlines-a320neo-bwi": {
+    "file": "Frontier_Airlines_Airbus_A320neo_N389FR_BWI_MD1.jpg",
+    "path": "images/frontier-airlines-a320neo-bwi.webp",
+    "width": 1600,
+    "height": 874,
+    "bytes": 56112,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Frontier_Airlines_Airbus_A320neo_N389FR_BWI_MD1.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Frontier_Airlines_Airbus_A320neo_N389FR_BWI_MD1.jpg/1920px-Frontier_Airlines_Airbus_A320neo_N389FR_BWI_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 8277,
+    "original_height": 4524,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Acroterion",
     "credit": "Own work",
     "observed_on": "2026-12-30"
   },
@@ -2107,6 +2158,23 @@
     "artist": "VeggieGarden",
     "credit": "Own work",
     "observed_on": "2026-11-17"
+  },
+  "southwest-airlines-737-max-san-francisco-2026": {
+    "file": "Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg",
+    "path": "images/southwest-airlines-737-max-san-francisco-2026.webp",
+    "width": 1600,
+    "height": 1066,
+    "bytes": 136360,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg/1920px-Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 5295,
+    "original_height": 3528,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "4300streetcar",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
   },
   "stevens-pass-base": {
     "file": "Stevens_Pass_base_area_from_Hogsback_lift.jpg",
