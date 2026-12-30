@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=11
-run: {id: 2026-12-30T13:04:18Z, started_at: 2026-12-30T13:04:18Z}
-last_public_release: 282bc634 12-30 12Z ski R4 kid tile; before: 184a187f G05 Dec 31 sweep
+today: 2026-12-30 transactions=12
+run: none
+last_public_release: 99f9ad57 12-30 13Z ski R5 cam tile; before: 282bc634 ski R4 kid tile
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 13Z run (Dec 30 ET): ski R5 (D84) live 99f9ad57: on all 85 resort pages the never-read cam tile ("No cam read from us yet ... accuracy check") is now "On the cams: <Resort>'s webcams" linking the resort's own cam page (no cam names: many are our reader's labels). Integrity PASS_WITH_P3 (cycle 2, after P2 on names), persona 3.92, design 4.0. Daily deal check still waits on deal-watch (SWO Flash Sale). NEXT: ski R7/R8; deal check; G26 Cancun from 12-31.
 - 12-30 12Z run (Dec 30 ET): ski R4 (D84) live 282bc634: Kid ticket tile shows an every-day free age with its condition on 18 pages, gone on 54 with no price/free age. S2 confirmed done (base depth/new snow already in built text). Integrity PASS_WITH_P3, persona 3.92, design 4.0. Rehearsal +1/+2 clean. NEXT: deal check (SWO Flash Sale still on deal-watch); ski R5/R7/R8; G26 Cancun from 12-31.
-- 12-30 11Z run (Dec 30 ET): G05 Dec 31 sweep live 184a187f: posts Government Canyon First Day hike, Anacostia Kwanzaa (last day Jan 1), Untermyer lights; Gantry skipped (organizer page still last year's). Boston library card: North End and holiday hours re-read Dec 30, check dated Dec 29, title drops "four". Integrity PASS_WITH_P3 (cycle 3), persona 4.00, design 4.14. NEXT: seo-qa 7-day warnings (Windham tubing Dec 30, Mount Snow childcare Dec 31); deal check; G26 Cancun.
