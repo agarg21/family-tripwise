@@ -663,6 +663,23 @@
     "credit": "Great Wolf Lodge indoor water park\n\nUploaded by SchuminWeb",
     "observed_on": "2026-11-02"
   },
+  "hatteras-ocracoke-ferry-roanoke": {
+    "file": "North_Carolina_Hatteras_Class_ferry_Roanoke.jpg",
+    "path": "images/hatteras-ocracoke-ferry-roanoke.webp",
+    "width": 1600,
+    "height": 1087,
+    "bytes": 123634,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:North_Carolina_Hatteras_Class_ferry_Roanoke.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/North_Carolina_Hatteras_Class_ferry_Roanoke.jpg/1920px-North_Carolina_Hatteras_Class_ferry_Roanoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 3311,
+    "original_height": 2248,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dbking",
+    "credit": "originally posted to Flickr as _MG_0968",
+    "observed_on": "2026-12-30"
+  },
   "heavenly-chairlift": {
     "file": "Heavenly_Lift.jpg",
     "path": "images/heavenly-chairlift.webp",

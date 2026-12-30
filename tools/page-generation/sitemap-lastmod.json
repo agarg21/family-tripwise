@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "f061388a868d2689c24df4f3da068c07f39981c5b463c05ed749ca498aa73d88",
+      "sha256": "b92ba8c488d5a038f2210809ac5d799beefd25a9899a17eb3ecc8a9a8b3c7b25",
       "lastmod": "2026-12-29"
     },
     "about.html": {
@@ -494,15 +494,19 @@
       "lastmod": "2026-12-29"
     },
     "news/index.html": {
-      "sha256": "c823c86d5f82e6750092e0fddfa41a581a0ad084abb02ffc5904ee30955bd2c0",
+      "sha256": "f12098db78bab0e03d8c339473fa255f56cc706ccc96267f0dcae0c4cc841771",
+      "lastmod": "2026-12-29"
+    },
+    "news/hatteras-ocracoke-ferry-toll-2027.html": {
+      "sha256": "4f18adcf631d862d8d4520de3b7eea88a5012d2004128c42b39649cc574b2616",
       "lastmod": "2026-12-29"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "883d35083560d8210c93ed0d8a7634c40f417cb110a3d77c935605700e7763fd",
+      "sha256": "9b1523701e06172fb5848687313a60faf5c469b9b2790664af3c3ec53fe9f4d9",
       "lastmod": "2026-12-29"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "8ffe34076a40c91febf788a2d46848382d8cb557a40669066d20f9b8f7efb191",
+      "sha256": "c1b93254861894ff4e81d0cb735d126e85d693a795c8489bc27d70adffdc5b3e",
       "lastmod": "2026-12-29"
     },
     "free-museum-days/chicago.html": {

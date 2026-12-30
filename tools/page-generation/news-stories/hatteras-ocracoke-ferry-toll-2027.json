@@ -1,0 +1,332 @@
+{
+  "slug": "hatteras-ocracoke-ferry-toll-2027",
+  "topic": "Outer Banks",
+  "headline": "Hatteras-Ocracoke ferry stops being free on Jan 1, 2027: $10 a car each way",
+  "title": "Hatteras-Ocracoke Ferry Toll 2027: $10 a Car, No Longer Free",
+  "description": "North Carolina charges on all 7 state ferry routes from January 1, 2027. What the Hatteras-Ocracoke ferry costs a family of 4, and how to pay.",
+  "published_at": "2026-12-29T19:30:00-05:00",
+  "updated_at": "2026-12-29T19:30:00-05:00",
+  "photo": {
+    "slug": "hatteras-ocracoke-ferry-roanoke",
+    "focus": "50% 90%",
+    "card_position": "50% -370px",
+    "alt": "People standing at the front of a white state ferry named Roanoke, with cars and trucks parked behind them on the open deck.",
+    "caption": "The state ferry Roanoke with cars on board, on the Hatteras to Ocracoke route in May 2008 (an older photo).",
+    "numbers": [
+      "2008"
+    ],
+    "basis": "Wikimedia Commons file page, read by the photo search 2026-12-29: 'Hatteras Class ferry Roanoke from Cape Hatteras to Ocracoke Island', taken 2008-05-07"
+  },
+  "what_changed": "North Carolina puts tolls on its 4 free car ferry routes from January 1, 2027. Hatteras to Ocracoke Island and back, in the Outer Banks, goes from free to $20 a car.",
+  "glance": [
+    {
+      "label": "Hatteras to Ocracoke",
+      "value": "$20",
+      "note": "Round trip for a car, $10 each way. Free through Dec 31."
+    },
+    {
+      "label": "3 other new toll routes",
+      "value": "$14",
+      "note": "Round trip for a car, $7 each way. Free through Dec 31."
+    },
+    {
+      "label": "Tolls start",
+      "value": "Fri, Jan 1",
+      "note": "All 7 state routes charge from then. The 3 that already did keep their prices."
+    }
+  ],
+  "prices": {
+    "title": "What each route costs, one way",
+    "head": [
+      "Route",
+      "2026",
+      "2027"
+    ],
+    "rows": [
+      [
+        "Hatteras to Ocracoke",
+        "Free",
+        "$10"
+      ],
+      [
+        "Currituck to Knotts Island",
+        "Free",
+        "$7"
+      ],
+      [
+        "Aurora to Bayview",
+        "Free",
+        "$7"
+      ],
+      [
+        "Cherry Branch to Minnesott Beach",
+        "Free",
+        "$7"
+      ],
+      [
+        "Southport to Fort Fisher",
+        "$7",
+        "$7"
+      ],
+      [
+        "Cedar Island to Ocracoke",
+        "$15",
+        "$15"
+      ],
+      [
+        "Swan Quarter to Ocracoke",
+        "$15",
+        "$15"
+      ]
+    ],
+    "after": "Prices are for one standard-size car, which the state calls a \"single-space vehicle\". On the routes that already charged, that price covers vehicles under 20 feet long."
+  },
+  "means": [
+    "<strong>From January 1, a day trip to Ocracoke by car costs $20 in tolls.</strong> The state's announcements give one price per vehicle and don't mention a charge for passengers.",
+    "<strong>Driving through to the mainland costs $25 one way,</strong> up from $15: $10 to reach Ocracoke, then $15 to Cedar Island or Swan Quarter.",
+    "<strong>The car ferry is still cheaper than the summer passenger ferry.</strong> The Ocracoke Express is $7.50 a person each way, so $60 round trip for 4 if both kids are 4 or older."
+  ],
+  "do": [
+    "<strong>Bring cash or a card.</strong> You pay at a toll booth at the terminal. EZ Pass won't work at first. On December 22 the state said online tickets would come \"in the coming weeks\".",
+    "<strong>Get there at least 15 minutes early, more on a busy day.</strong> A ticket doesn't hold a spot: cars load first come, first served. The Hatteras crossing takes about 70 minutes.",
+    "<strong>Towing, or driving an RV?</strong> Ask before you go. The toll announcements give no price for longer vehicles. On the routes that already charged, the state's ticket page lists double for 20 to 40 feet.",
+    "<strong>Walking on or taking bikes?</strong> Ask that too. The announcements and the <a href=\"https://www.ncdot.gov/divisions/ferry/Pages/ferry-tolls.aspx\">state's ferry toll page</a> gave no price for the 4 new toll routes on December 29.",
+    "<strong>Local or active-duty military?</strong> A $150 pass covers one vehicle on all 7 routes for a year. Permanent residents of 20 coastal counties and active-duty military can buy it."
+  ],
+  "not_affected": [
+    "Families using Southport to Fort Fisher, Cedar Island or Swan Quarter: those tolls don't change.",
+    "School vehicles and buses: the law exempts them.",
+    "People using a ferry during a declared emergency: they are exempt too."
+  ],
+  "links": [
+    [
+      "where-to-stay/washington-dc-family-hotels.html",
+      "Driving down from the north? Family hotels in Washington DC"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "start",
+      "name": "North Carolina Department of Transportation (NCDOT), tolls begin on all ferry routes (Dec 22, 2026)",
+      "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-12-22-ferry-mandated-tolls-will-begin.aspx",
+      "read_on": "2026-12-29",
+      "primary": true
+    },
+    {
+      "id": "rates",
+      "name": "NCDOT, 2027 ferry toll rates approved (Nov 5, 2026)",
+      "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-11-05-ferry-tolls-approved.aspx",
+      "read_on": "2026-12-29"
+    },
+    {
+      "id": "faq",
+      "name": "NCDOT, ferry tolling page",
+      "url": "https://www.ncdot.gov/divisions/ferry/Pages/ferry-tolls.aspx",
+      "read_on": "2026-12-29"
+    },
+    {
+      "id": "tickets",
+      "name": "NCDOT, ferry ticket prices",
+      "url": "https://www.ncdot.gov/travel-maps/ferry-tickets-services/Pages/ticket-prices.aspx",
+      "read_on": "2026-12-29"
+    },
+    {
+      "id": "offseason",
+      "name": "NCDOT, Hatteras-Ocracoke off-season schedule (Oct 16, 2026)",
+      "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-10-16-hatteras-offseason-schedule.aspx",
+      "read_on": "2026-12-29"
+    }
+  ],
+  "facts": [
+    {
+      "says": "All 7 regular routes charge from January 1",
+      "quote": "will begin tolling all seven of its regular routes on Jan. 1",
+      "source": "start"
+    },
+    {
+      "says": "Year of the start date",
+      "quote": "requires toll collection on all ferry routes beginning Jan. 1, 2027.",
+      "source": "faq"
+    },
+    {
+      "says": "The four new toll routes were free",
+      "quote": "four previously untolled routes in the N.C. Ferry System",
+      "source": "rates"
+    },
+    {
+      "says": "Most routes were free before (the ticket page had not been updated on 12-29)",
+      "quote": "Service for most of North Carolina's seven ferry routes is free",
+      "source": "tickets"
+    },
+    {
+      "says": "Hatteras-Ocracoke",
+      "quote": "Hatteras-Ocracoke: $10 one-way for a single-space vehicle",
+      "source": "start"
+    },
+    {
+      "says": "Hatteras-Ocracoke is charged each way",
+      "quote": "$10 each way for Hatteras-Ocracoke",
+      "source": "faq"
+    },
+    {
+      "says": "Currituck-Knotts Island",
+      "quote": "Currituck-Knotts Island: $7 one-way for a single-space vehicle",
+      "source": "start"
+    },
+    {
+      "says": "Aurora-Bayview",
+      "quote": "Bayview-Aurora: $7 one-way for a single-space vehicle",
+      "source": "start"
+    },
+    {
+      "says": "Cherry Branch-Minnesott Beach",
+      "quote": "Cherry Branch-Minnesott Beach: $7 one-way for a single space vehicle",
+      "source": "start"
+    },
+    {
+      "says": "Routes that already charged keep their prices",
+      "quote": "Southport-Fort Fisher ($7), Cedar Island-Ocracoke ($15) and Swan Quarter-Ocracoke ($15) remain unchanged.",
+      "source": "rates"
+    },
+    {
+      "says": "How to pay",
+      "quote": "pay by cash or credit/debit cards at toll booths located at each terminal",
+      "source": "start"
+    },
+    {
+      "says": "Online tickets",
+      "quote": "Online ticket sales will become available in the coming weeks.",
+      "source": "start"
+    },
+    {
+      "says": "E-ZPass",
+      "quote": "EZ Pass will not be an initial option when tolling begins",
+      "source": "faq"
+    },
+    {
+      "says": "A ticket doesn't hold a spot",
+      "quote": "a ticket is not a reservation",
+      "source": "start"
+    },
+    {
+      "says": "Loading order",
+      "quote": "done on a first-come, first-served basis",
+      "source": "start"
+    },
+    {
+      "says": "Arrive early",
+      "quote": "at least 15 minutes prior to ferry departure",
+      "source": "start"
+    },
+    {
+      "says": "Hatteras crossing time",
+      "quote": "takes about 70 minutes",
+      "source": "offseason"
+    },
+    {
+      "says": "Ocracoke Express passenger ferry, one way",
+      "quote": "Passenger $7.50 (free for ages under 3)",
+      "source": "tickets"
+    },
+    {
+      "says": "Passenger ferry toll stays (the release also names the seasonal Ocracoke Express)",
+      "quote": "Current tolls will remain in place",
+      "source": "start"
+    },
+    {
+      "says": "Standard price on Cedar Island and Swan Quarter routes",
+      "quote": "Vehicle and/or Combination Less Than 20 Feet $15",
+      "source": "tickets"
+    },
+    {
+      "says": "Longer vehicles on those routes",
+      "quote": "Vehicle and/or Combination 20 to 40 Feet $30",
+      "source": "tickets"
+    },
+    {
+      "says": "Longer vehicles, Southport-Fort Fisher ($7 under 20 feet)",
+      "quote": "Vehicle and/or Combination 20 to 40 Feet $14",
+      "source": "tickets"
+    },
+    {
+      "says": "Commuter pass price",
+      "quote": "The passes are $150 for one vehicle for one year from date of purchase",
+      "source": "start"
+    },
+    {
+      "says": "Who can buy the pass",
+      "quote": "permanent residents of 20 coastal counties in North Carolina and active-duty military members",
+      "source": "start"
+    },
+    {
+      "says": "School buses transporting students are exempt",
+      "quote": "The legislation specifically exempts school vehicles and buses",
+      "source": "faq"
+    },
+    {
+      "says": "Emergencies are exempt",
+      "quote": "Other exemptions include individuals using the ferry during declared emergencies.",
+      "source": "faq"
+    }
+  ],
+  "computed": [
+    {
+      "value": "4",
+      "how": "new toll routes: Hatteras-Ocracoke, Currituck-Knotts Island, Bayview-Aurora, Cherry Branch-Minnesott Beach; also the family of 4; kids aged 4 or older, because one state page says free under 3 and another says 3 and under"
+    },
+    {
+      "value": "3",
+      "how": "4 new toll routes less Hatteras = 3; 7 routes less 4 = 3 that already charged"
+    },
+    {
+      "value": "7",
+      "how": "seven regular routes"
+    },
+    {
+      "value": "20",
+      "how": "$10 x 2 ways = $20"
+    },
+    {
+      "value": "14",
+      "how": "$7 x 2 ways = $14"
+    },
+    {
+      "value": "25",
+      "how": "$10 Hatteras to Ocracoke + $15 Ocracoke to the mainland = $25; before, free + $15 = $15"
+    },
+    {
+      "value": "60",
+      "how": "$7.50 x 4 people x 2 ways = $60, more than the $20 car toll"
+    },
+    {
+      "value": "2026",
+      "how": "prices in force until December 31, 2026"
+    },
+    {
+      "value": "1",
+      "how": "January 1, 2027 is a Friday"
+    },
+    {
+      "value": "31",
+      "how": "tolls begin January 1, 2027, so the last free day is December 31, 2026",
+      "dates": [
+        "12-31"
+      ]
+    },
+    {
+      "value": "22",
+      "how": "date of the NCDOT release (12/22/2026)",
+      "dates": [
+        "12-22"
+      ]
+    },
+    {
+      "value": "29",
+      "how": "the day we read the pages",
+      "dates": [
+        "12-29"
+      ]
+    }
+  ],
+  "hub_line": "$20 round trip for a car that used to go free"
+}
