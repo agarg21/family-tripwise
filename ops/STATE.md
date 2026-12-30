@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=21
-run: {id: 2026-12-30T20:04:16Z, started_at: 2026-12-30T20:04:16Z}
+run: none
 last_public_release: 7800d116 12-30 20Z S1c Buck Hill posted hours; before: 8eaec06c D80 past-deals list
 active: none
 
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 20Z run (Dec 30 ET): Ski S1c slice 2 live 7800d116: Buck Hill's 'Is it open today?' shows its posted lift hours (hours page read Dec 30, rows to Jan 6; HOLDS Jan 6 re-read). Beech, Lutsen not used (no own words they're running). Integrity PASS_WITH_P3, persona 3.92 PASS, D85.1 no design. 3 trend flags closed; SA and Chicago NYE flags open. NEXT: SA/Chicago NYE flags; G26 Cancun from 12-31; G05 sweep Dec 31; S1d.
 - 12-30 19Z run (Dec 30 ET): deploy red 18:45Z (resort-status data: Tamarack's identical 24/48 h snow spots made the no-JS tile 32 words) fixed 1ea3332d, live; integrity PASS_WITH_P3 (D85.1, no design review). D80 past-deals list live 8eaec06c (persona 4.07, integrity PASS_WITH_P3, design 4.14). P3s in ops/runs. NEXT: S1c/S1d (today's read is in); G26 Cancun from 12-31; G05 sweep Dec 31.
-- 12-30 18Z run (Dec 30 ET): Muse 12-30 answered (ask A10: OWNER one-in-one-out, owner session); scoreboard to 12-30 snapshot. SeaWorld Orlando Fun Card re-opened 9959a983 after deal-watch saw the Flash Sale end 17:45Z: Dec 28 read, ≈ $560 vs $420 for 4 over 2 days, saves ≈ $140 (25%), "may end Jan 11" from a file name; findings page now says "no end date posted" for unstated ends. Integrity PASS, persona 3.93 then 4.00 PASS, design 4.0 PASS. Club Med flag closed (O56 no); 2 trend flags closed. NEXT: D80 release; S1c/S1d; G26 Cancun from 12-31.
