@@ -2505,7 +2505,7 @@
           "url": "https://anacostia.si.edu/Visit"
         }
       ],
-      "observed_on": "2026-12-18",
+      "observed_on": "2026-12-23",
       "starts_on": "2026-12-26",
       "sort_on": "2026-12-26",
       "expires_on": "2027-01-01",
@@ -2554,6 +2554,8 @@
           "from_on": "2026-12-31",
           "family": "Thu Dec 31: make a harvest basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
           "post": {
+            "when": "Last day Fri Jan 1, noon to 2 p.m. (also Thu Dec 31). Anacostia Community Museum, southeast DC.",
+            "catch": "Registering is recommended; without it, spots are first come. It's about 5 miles from the National Mall.",
             "chip": "Harvest baskets Thursday, canvas painting Friday. For all ages."
           }
         },
@@ -2573,13 +2575,13 @@
       "id": "boston-library-noon-countdowns-2026",
       "type": "event",
       "city": "Boston",
-      "title": "New Year's Eve at noon, Boston: free countdown parties at four public libraries",
-      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m. (Hyde Park time per ExploreBoston, a local events site).",
+      "title": "New Year's Eve at noon, Boston: free countdown parties at the public library",
+      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m. (Hyde Park was on the library's list we read December 16; time per ExploreBoston, a local events site). Branches are open 9 a.m. to 5 p.m. that day, per the library.",
       "cost": "Free: no charge is listed.",
       "booking": "The listings we read don't mention sign-up, so call your branch first: Egleston Square (617) 445-4340, South Boston (617) 268-0180, North End (617) 227-8135, Hyde Park (617) 361-2524.",
-      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per the library's event pages: Egleston Square has live music with Little Groove at 11:20; South Boston has party hats, noisemakers, balloon games and a mini dance party. Per ExploreBoston, a local events site: Egleston Square also has crafts; Hyde Park has stories and a craft, and isn't meant for large groups.",
+      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per the library's event pages: Egleston Square has live music with Little Groove at 11:20; South Boston has party hats, noisemakers, balloon games and a mini dance party; the North End has cupcakes, dancing and noisemaker crafts, and children need an adult with them. Per ExploreBoston, a local events site: Egleston Square also has crafts; Hyde Park has stories and a craft, and isn't meant for large groups.",
       "official_url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year",
-      "source_label": "Boston Public Library events",
+      "source_label": "Boston Public Library events list (read Dec 16)",
       "more_sources": [
         {
           "label": "Boston Public Library, Egleston Square branch (read Dec 20)",
@@ -2594,21 +2596,29 @@
           "url": "https://bpl.bibliocommons.com/v2/events/6adf912d9dbc2b002c911ba2"
         },
         {
+          "label": "North End event (read Dec 30)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6b05d98c3cb5e2009c1c657c"
+        },
+        {
+          "label": "Library holiday hours (read Dec 30)",
+          "url": "https://www.bpl.org/holiday-closures/"
+        },
+        {
           "label": "ExploreBoston: Hyde Park (read Dec 20)",
           "outside": true,
           "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
         }
       ],
-      "observed_on": "2026-12-16",
+      "observed_on": "2026-12-29",
       "starts_on": "2026-12-31",
       "sort_on": "2026-12-31",
       "expires_on": "2026-12-31",
       "third_party": false,
       "post": {
-        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; from 11:30 at South Boston, North End and Hyde Park.",
+        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; South Boston and the North End from 11:30.",
         "cost": "Free: no charge is listed.",
         "catch": "Ages vary: Egleston 2-7, South Boston 3-7, North End 4-10. Call first to ask about sign-up.",
-        "chip": "Crafts, stories or games, per the library and a local events site. Countdown at noon, then home for a nap."
+        "chip": "Party hats, cupcakes, noisemakers and dancing, per the library. Countdown at noon, then home for a nap."
       }
     },
     {
@@ -2840,14 +2850,14 @@
           "url": "https://tpwd.texas.gov/state-parks/government-canyon"
         }
       ],
-      "observed_on": "2026-12-21",
+      "observed_on": "2026-12-28",
       "starts_on": "2027-01-01",
       "sort_on": "2027-01-01",
       "expires_on": "2027-01-01",
       "third_party": false,
       "post": {
         "when": "Fri Jan 1, 10 a.m., Government Canyon State Natural Area, north San Antonio.",
-        "cost": "About $12 for 4 (est.): $6 an adult, free for 12 and under.",
+        "cost": "About $12 for 4 (est.): $6 an adult, 12 and under free (park page, Dec 20).",
         "catch": "Reserve park entry now: the park often fills up. No hike length is posted; call before bringing a stroller.",
         "chip": "Older kids who love dinosaurs: a 5-mile hike to the tracks leaves at 1 p.m."
       }
@@ -2946,7 +2956,7 @@
       "post": {
         "when": "Nightly to Sun Jan 3, 4:30 to 8 p.m., in Yonkers (Metro-North: Greystone, then a 15-20 min walk).",
         "cost": "Free, no reservation, free hot chocolate, per the gardens.",
-        "catch": "Parking is limited, and weather can close it: check the gardens' page that day.",
+        "catch": "Parking is limited, and weather can cancel a night: check the gardens' page that day.",
         "chip": "Over 150,000 lights in the Walled Garden, the gardens say."
       }
     }
