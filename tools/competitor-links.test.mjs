@@ -22,15 +22,15 @@ export function blockedLinks(html, domains = BLOCKED_DOMAINS) {
   const hits = [];
   for (const m of html.matchAll(/href\s*=\s*["']([^"']+)["']/gi)) {
     let host;
-    try { host = new URL(m[1]).hostname.toLowerCase(); } catch { continue; }
+    try { host = new URL(m[1], "https://familytripwise.com/").hostname.toLowerCase(); } catch { continue; }
     if (domains.some((d) => host === d || host.endsWith(`.${d}`))) hits.push(m[1]);
   }
   return hits;
 }
 
 test("blockedLinks matches the domain and its subdomains, not plain-text names or look-alikes", () => {
-  const html = '<a href="https://deeparrival.com/x">a</a> <a href="https://www.deeparrival.com/y">b</a> <a href="https://notdeeparrival.com/">c</a> per Deep Arrival (deeparrival.com)';
-  assert.deepEqual(blockedLinks(html), ["https://deeparrival.com/x", "https://www.deeparrival.com/y"]);
+  const html = '<a href="//deeparrival.com/z">z</a> <a href="/deals/">d</a> <a href="https://deeparrival.com/x">a</a> <a href="https://www.deeparrival.com/y">b</a> <a href="https://notdeeparrival.com/">c</a> per Deep Arrival (deeparrival.com)';
+  assert.deepEqual(blockedLinks(html), ["//deeparrival.com/z", "https://deeparrival.com/x", "https://www.deeparrival.com/y"]);
 });
 
 test("no public page links a blocked competitor travel guide (owner D90)", () => {
