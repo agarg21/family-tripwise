@@ -2921,6 +2921,36 @@
         "catch": "Recheck the date and route the week before. No end time or stroller details are posted yet.",
         "chip": "The route goes down Mott, along East Broadway and up Forsyth, NYC Tourism says."
       }
+    },
+    {
+      "id": "nyc-untermyer-holiday-illumination-2026",
+      "type": "event",
+      "city": "New York City",
+      "title": "Last nights: free holiday lights at Untermyer Gardens, Yonkers, to Jan 3",
+      "when": "Nightly to Sunday, January 3, 2027, 4:30 to 8 p.m., Untermyer Gardens, 945 North Broadway, Yonkers.",
+      "cost": "Free admission; reservations are not required. Free hot chocolate each evening, per the gardens.",
+      "booking": "No ticket. Parking is limited, per the gardens; weather can close it, so check their page the day you go. By train: Metro-North Hudson Line to Greystone, then a 15 to 20 minute walk, per MTA's Away guide (last season's listing).",
+      "family": "More than 150,000 lights in the Walled Garden with holiday music; the rest of the garden stays dark. Paths vary and there is water nearby. The only restrooms are outside the Cola Center Community Building. No stroller notes are posted.",
+      "official_url": "https://untermyergardens.org/grand-holiday-illumination.html",
+      "source_label": "Untermyer Gardens Conservancy",
+      "more_sources": [
+        {
+          "label": "train and walk: MTA Away, last season's listing",
+          "url": "https://away.mta.info/events/grand-holiday-illumination-untermyer-gardens-yonkers",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-29",
+      "starts_on": "2026-12-29",
+      "sort_on": "2027-01-03",
+      "expires_on": "2027-01-03",
+      "third_party": false,
+      "post": {
+        "when": "Nightly to Sun Jan 3, 4:30 to 8 p.m., in Yonkers (Metro-North: Greystone, then a 15-20 min walk).",
+        "cost": "Free, no reservation, free hot chocolate, per the gardens.",
+        "catch": "Parking is limited, and weather can close it: check the gardens' page that day.",
+        "chip": "Over 150,000 lights in the Walled Garden, the gardens say."
+      }
     }
   ]
 }

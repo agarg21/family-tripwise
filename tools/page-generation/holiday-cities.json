@@ -13466,6 +13466,13 @@
       ],
       "news": [
         {
+          "from": "2026-12-29",
+          "until": "2027-01-03",
+          "name": "Free garden lights in Yonkers",
+          "text": "Untermyer Gardens lights its Walled Garden with over 150,000 lights, 4:30 to 8 p.m. nightly to Jan 3. Free, no reservation, free hot chocolate (gardens, Dec 29).",
+          "href": "#untermyer-illumination"
+        },
+        {
           "href": "https://thejewishmuseum.org/program/122526-family-concert-shirlala/",
           "name": "Family concert on Christmas Day",
           "text": "ShirLaLa plays the Jewish Museum at 11:30 a.m., ages 2 and up: about $48 for 4 with museum entry. Everyone needs a reservation (museum, Dec 20).",
@@ -15726,6 +15733,40 @@
             {
               "label": "Secret NYC, Dec 5 headline only, article not read (third party)",
               "url": "https://secretnyc.co/valhalla-new-york-kensico-dam-drive-thru-light-show/"
+            }
+          ]
+        },
+        {
+          "id": "untermyer-illumination",
+          "name": "Grand Holiday Illumination at Untermyer Gardens, Yonkers",
+          "table_name": "Untermyer Gardens lights",
+          "place": "Untermyer Gardens, 945 North Broadway, Yonkers, Westchester",
+          "table_place": "Yonkers, NY, outside the city",
+          "dates": "Nightly to Sun Jan 3, 4:30 to 8 p.m., per the gardens (read Dec 29).",
+          "table_when": "Now to Jan 3, 4:30 to 8 p.m.",
+          "answer_when": "now to Jan 3, 4:30 to 8 p.m.",
+          "start_on": "2026-12-11",
+          "end_on": "2027-01-03",
+          "free": true,
+          "free_note": "no reservation needed",
+          "cost_note": "No ticket: admission is free and reservations are not required, per the gardens.",
+          "kids": [
+            "More than 150,000 lights in the Walled Garden, with holiday music, per the gardens",
+            "Free hot chocolate each evening, per the gardens",
+            "Opens at 4:30 p.m., before most bedtimes (our note)"
+          ],
+          "extra_label": "Getting there",
+          "extra": "Metro-North Hudson Line to Greystone, then a 15 to 20 minute walk, per MTA's Away guide (last season's listing). The gardens say parking is limited.",
+          "watch": "Only the Walled Garden is open; paths vary and there is water nearby, so hold small hands. The only restrooms are outside the Cola Center Community Building. No stroller or wheelchair notes are posted. Weather can close it: check the gardens' page the day you go.",
+          "observed_on": "2026-12-29",
+          "sources": [
+            {
+              "label": "Untermyer Gardens Conservancy: Grand Holiday Illumination 2026 (read Dec 29)",
+              "url": "https://untermyergardens.org/grand-holiday-illumination.html"
+            },
+            {
+              "label": "MTA Away: Grand Holiday Illumination, last season's listing (train and walk only)",
+              "url": "https://away.mta.info/events/grand-holiday-illumination-untermyer-gardens-yonkers"
             }
           ]
         },
