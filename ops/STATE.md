@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=8
-run: {id: 2026-12-30T10:03:53Z, started_at: 2026-12-30T10:03:53Z}
-last_public_release: b9de0e2e 12-30 10Z G27 ExploreBoston unlinked; before: 6009b802 G26 Hawaii
+today: 2026-12-30 transactions=9
+run: none
+last_public_release: 6ca64127 12-30 10Z G27 P3 Boston library card credits; before: b9de0e2e G27 ExploreBoston
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 10Z run (Dec 30 ET): G27 step 9 live b9de0e2e: exploreboston.com is a competing guide (listed as "ExploreBoston"); Boston library NYE card links BPL's Egleston and South Boston event pages (read Dec 29); Hyde Park stays named. Then 6ca64127: Hyde Park time and post chip credit their sources (review P3s). Integrity PASS_WITH_P3 / PASS; source-only (D85.1). Deal check still waits for deal-watch (SWO Flash Sale still shown 09:31Z). NEXT: deal check; G05 Dec 31 sweep after 06:00 ET; G27 relink named-only facts.
 - 12-30 09Z run (Dec 30 ET): G26 page 3 live 6009b802: /cheapest-time/hawaii.html (September, then October and May; state month and island averages from the State of Hawaii reports, island cells read Dec 30; Waikiki 7 nights for 4 from the Dec 29 receipt; flights excluded). New footer row "Cheapest time to go" on all pages; Waikiki hero + link-preview card. Integrity PASS_WITH_P3, persona 3.75 then 4.00 PASS, design 4.14. Daily deal check still waits for deal-watch (SWO Flash Sale). NEXT: deal check; G05 Dec 31 sweep after 06:00 ET; G27 exploreboston.
-- 12-30 08Z run (Dec 30 ET): G27 step 8 live baa36c42: all linked domains swept; Washington Parent, Vegas Daily Wire and the Undercover Tourist blog (new domain/path entry) are plain-text named sources; DC metrobar family NYE party now cites metrobar (early-bird $20 per family, may rise). Integrity PASS (after P2 fix). exploreboston.com unclassified (search inconclusive). Daily deal check still waits for deal-watch (SWO Flash Sale). NEXT: Fun Card refresh; G05 Dec 31 sweep after 06:00 ET; G26 Hawaii.
