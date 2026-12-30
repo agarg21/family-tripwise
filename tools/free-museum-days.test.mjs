@@ -56,15 +56,20 @@ test("Chicago: next days, savings and the resident-only label", () => {
 test("San Francisco and Los Angeles: who gets in is on every row, and the de Young's free days skip its flower-show week", () => {
   const sf = freeMuseumData("san-francisco", BUILD), la = freeMuseumData("los-angeles", BUILD);
   assert.deepEqual(sf.days.slice(0, 5).map((d) => [d.date, d.items.map((i) => `${i.v.id}:${i.who}`)]), [
-    ["2027-01-01", ["botanical:everyone"]], ["2027-01-02", ["de-young:bay"]], ["2027-01-03", ["asian-art:everyone"]],
-    ["2027-01-05", ["de-young:everyone", "conservatory:everyone"]], ["2027-01-06", ["zoo:city"]]]);
-  const dy = sf.venues.find((v) => v.id === "de-young").days.map((d) => d.date);
-  for (const d of ["2027-03-02", "2027-03-06"]) assert.ok(!dy.includes(d), d);
+    ["2027-01-01", ["botanical:everyone"]], ["2027-01-03", ["asian-art:everyone"]], ["2027-01-05", ["de-young:everyone", "conservatory:everyone"]],
+    ["2027-01-06", ["zoo:city"]], ["2027-01-12", ["botanical:everyone"]]]);
+  assert.ok(!sf.venues.find((v) => v.id === "de-young").days.some((d) => d.date === "2027-03-02"));
   assert.match(freeMuseumPage("san-francisco", BUILD), /San Francisco Zoo<\/a> <span class="holiday-nowrap">9:30am-3:30pm<\/span> · San Francisco residents/);
   assert.deepEqual(la.days.slice(0, 4).map((d) => [d.date, d.items.map((i) => i.v.id)]), [
     ["2026-12-31", ["skirball"]], ["2027-01-06", ["autry"]], ["2027-01-07", ["skirball", "huntington"]], ["2027-01-08", ["kidspace"]]]);
   assert.match(freeMuseumPage("los-angeles", BUILD), /<strong>Who:<\/strong> LA County residents\.<\/li>/);
   assert.match(freeMuseumPage("los-angeles", "2027-01-09"), /Best for ages 2 to 9/);
+  // The savings table never shows a residents-only date as everyone's.
+  assert.match(freeMuseumPage("san-francisco", BUILD), /Next free: Jan 5 \(everyone\); Saturdays \(Bay Area residents\)/);
+  assert.match(freeMuseumPage("san-francisco", BUILD), /Next free: Feb 14 \(Bay Area residents\); Mar 28 \(everyone\)/);
+  assert.match(freeMuseumPage("los-angeles", BUILD), /Next free: Weekdays, 3pm-5pm \(LA County residents\)/);
+  assert.equal(la.venues.find((v) => v.id === "lacma").cost.text, "$90");
+  assert.equal(freeMuseumData("los-angeles", "2027-03-10").venues.find((v) => v.id === "lacma").cost.text, "$50");
   assert.doesNotMatch(freeMuseumPage("los-angeles", "2027-01-01"), /Set an alarm/);
 });
 

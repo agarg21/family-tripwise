@@ -59,6 +59,8 @@ export function freeMuseumData(slug, today = easternDate()) {
     const v = { ...venue, standing: venue.standing && isLive(venue.standing, today) ? venue.standing : null };
     const days = v.free.flatMap((o) => offerDates(o).map((date) => ({ date, hours: o.hours, who: o.who, special: !!o.special, unposted: !!o.posted_until && date > o.posted_until })))
       .filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+    // Only the residents' hours are left: the saving is the residents' price, not the visitors'.
+    if (v.price?.city_basis && !days.length && v.standing) v.price = { ...v.price, ...v.price.city, city: undefined, basis: v.price.city_basis };
     return { ...v, days, cost: familyCost(v.price) };
   });
   const live = venues.filter((v) => v.days.length || v.always || v.standing);
@@ -111,14 +113,20 @@ export function freeMuseumPage(slug, today = easternDate()) {
   const nbTime = (t) => `<span class="holiday-nowrap">${e(t)}</span>`;
   const chips = [
     ...(next ? [chip(`Next free day${r.gap_note && isLive(r.gap_note, today) ? " we confirmed" : ""}${hasState && next.items.every((i) => i.who === next.items[0].who && restricted(i.who)) ? ` for ${e(r.who_labels ? whoText(r, next.items[0].who) : `${r.state} residents`)}` : ""}`, `${e(dayLabel(next.date))}`,
-      `${e(next.items.map((i) => `${i.v.short}${next.items.length > 1 && i.unposted ? " (date not posted yet)" : ""}`).join(" + "))}${next.items.length === 1 && next.items[0].hours ? `, ${e(next.items[0].hours)}` : ""}${next.items.length === 1 ? flag(next.items[0]) : ""}.${next.items.length === 1 ? ` ${e(saves(next.items[0].v))}` : ""}${mixed && next.items.every((i) => !restricted(i.who)) ? " Open to anyone." : ""}`)] : []),
+      `${e(next.items.map((i) => `${i.v.short}${next.items.length > 1 && i.unposted ? " (date not posted yet)" : ""}`).join(" + "))}${next.items.length === 1 && next.items[0].hours ? `, ${e(next.items[0].hours)}` : ""}${next.items.length === 1 ? flag(next.items[0]) : ""}.${next.items.length === 1 ? ` ${e(saves(next.items[0].v))}` : ""}${mixed && next.items.every((i) => !restricted(i.who)) ? " Open to anyone." : ""}${next.items.length === 1 && next.items[0].v.chip_note && isLive(next.items[0].v.chip_note, today) ? ` ${e(next.items[0].v.chip_note.text)}` : ""}`)] : []),
     ...(!r.visitor_chip.venue || venues.some((v) => v.id === r.visitor_chip.venue) ? [chip(e(r.visitor_chip.label), e(r.visitor_chip.strong), e(r.visitor_chip.small))] : []),
     ...(kidsVenue ? [chip(e(kids.label), e(kidsVenue.short), `${e(dayLabel(kidsDay.date))}, ${e(kidsDay.hours)}${flag(kidsDay)}. ${e(kids.small)}`)] : [])
   ];
-  const item = (i) => `<span class="holiday-plan-step">${link(i.v)} ${i.hours ? nbTime(i.hours) : "(check hours)"}${mixed && restricted(i.who) ? ` · ${e(whoText(r, i.who))}` : ""}${i.v.row_note ? ` · ${e(i.v.row_note)}` : ""}${i.special ? " · holiday hours" : ""}${i.unposted ? " · date not posted yet" : ""}</span>`;
+  const item = (i) => `<span class="holiday-plan-step">${link(i.v)} ${i.hours ? nbTime(i.hours) : "(check hours)"}${mixed && restricted(i.who) ? ` · ${e(whoText(r, i.who))}` : ""}${i.v.row_note ? ` · ${e(i.v.row_note)}` : ""}${i.v.book_tag ? ` · ${e(i.v.book_tag)}` : ""}${i.special ? " · holiday hours" : ""}${i.unposted ? " · date not posted yet" : ""}</span>`;
   const shown = days.slice(0, TABLE_DAYS);
   const dayRows = shown.map((d) => `              <tr><th scope="row" class="holiday-nowrap">${e(dayLabel(d.date))}</th><td>${d.items.map(item).join("")}</td></tr>`).join("\n");
-  const nextFree = (v) => (v.days.length ? `${md(v.days[0].date)}${v.days[0].unposted ? " (not posted yet)" : ""}` : v.standing?.short ?? "Any day");
+  // One next date per group that can use it, so a visitor never reads a residents-only date as theirs.
+  const nextFree = (v) => {
+    const whos = venueWho(v), label = (who) => (mixed && (restricted(who) || whos.length > 1) ? ` (${restricted(who) ? r.who_short?.[who] ?? whoText(r, who) : "everyone"})` : "");
+    const parts = whos.flatMap((who) => { const d = v.days.find((x) => x.who === who); return d ? [`${md(d.date)}${d.unposted ? " (not posted yet)" : ""}${label(who)}`] : []; });
+    if (v.standing) parts.push(`${v.standing.short}${label(v.standing.who)}`);
+    return parts.length ? parts.join("; ") : "Any day";
+  };
   const saveRows = [...venues].sort((a, b) => (b.cost?.n ?? -1) - (a.cost?.n ?? -1)).map((v) => `              <tr><th scope="row">${link(v)}<small>${e(v.what)}</small><small class="holiday-when-inline">Next free: ${e(nextFree(v))}</small></th><td class="holiday-when">${e(nextFree(v))}</td><td class="holiday-cost">${v.cost ? `${e(v.cost.text)}${cityLine(v) ? `<small>${e(cityLine(v))}</small>` : ""}` : "<small>Price not posted</small>"}</td></tr>`).join("\n");
   const visitorCost = (x) => (x.cost === 0 ? "Free" : `$${Math.round(2 * x.adult + 2 * (x.child ?? 0))}`);
   const visitorRows = r.visitors.rows.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${nb(e(x.note))}</small></th><td class="holiday-cost">${e(visitorCost(x))}</td></tr>`).join("\n");
@@ -135,9 +143,9 @@ export function freeMuseumPage(slug, today = easternDate()) {
             ${v.cost ? `<p class="holiday-figure">Saves ${e(v.cost.text)}<small>${cityLine(v) ? `${e(cityLine(v).replace(/^[a-z]/, (c) => c.toUpperCase()))}. ` : ""}Normal cost: ${nb(e(v.price.basis))}</small></p>` : `<p class="holiday-figure holiday-figure-text">Saves the full ticket price<small>${nb(e(v.price_note))}</small></p>`}
             <ul>
               <li><strong>Who:</strong> ${e(who)}</li>
-              <li><strong>When:</strong> ${special.map((d) => `${e(dayLabel(d.date))}: ${nbTime(d.hours)} (holiday hours). `).join("")}${nb(e(v.when_text + nextText))}</li>
-${v.kids ? `              <li><strong>With small kids:</strong> ${nb(e(v.kids))}</li>
-` : ""}              <li><strong>The catch:</strong> ${nb(e(v.catch))}</li>
+              <li><strong>When:</strong> ${special.map((d) => `${e(dayLabel(d.date))}: ${nbTime(d.hours)} (holiday hours). `).join("")}${nb(e(liveText(v.when_text, today) + nextText))}</li>
+${v.kids ? `              <li><strong>With small kids:</strong> ${nb(e(liveText(v.kids, today)))}</li>
+` : ""}              <li><strong>The catch:</strong> ${nb(e(liveText(v.catch, today)))}</li>
             </ul>
             <p><a href="${e(v.url)}">Official page: rules and tickets</a></p>
             <details class="ds-card-more"><summary>${all.length > shownDates.length ? "All dates, how to book, sources" : "How to book, and sources"}</summary>
@@ -157,7 +165,7 @@ ${all.length > shownDates.length ? `              <p><strong>${v.free.some((o) =
           <div class="brand-hero-grid">
           <div>
           <p class="eyebrow">${e(r.city)} · Free with kids</p>
-          <h1>${e(r.h1)}</h1>
+          <h1>${e(r.h1).replace(r.city, r.city.replaceAll(" ", "&nbsp;"))}</h1>
           <p>${e(liveText(r.lead, today))}</p>
           <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(md(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
           </div>
@@ -236,7 +244,7 @@ ${unconfirmed.map((x) => `          <li>${x.text}</li>`).join("\n")}
         <p>Free museum days in other cities: ${FREE_MUSEUM_CITIES.filter((c) => c !== slug).map((c) => `<a href="./${c}.html">${e(freeMuseumRecord(c).city)}</a>`).join(" · ")}</p>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> we read each museum's own page (last read ${e(longDate(lastRead))}) and list only dates it posts, unless we say otherwise. We have not visited for this page. Dates drop off once they pass.</p>
+        <p><strong>How we check:</strong> we read each museum's own page (last read ${e(longDate(lastRead))}) and list only dates it posts or that follow its posted rule (such as "first Tuesday"), unless we say otherwise. We have not visited for this page. Dates drop off once they pass.</p>
         <p>Museums change free days, sometimes at short notice: open the official page before you go. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;

@@ -8,7 +8,7 @@
  "who_labels": {
   "county": "LA County residents"
  },
- "adds": "Puts the next free dates in order for a family (the ranking lists give undated rules), says which are open to anyone and which are for LA County residents, the dollar saving for 4, when booking opens for the ones that sell out (the Huntington, December 31 at 9am), and that the La Brea Tar Pits museum is closed although lists still include it.",
+ "adds": "Puts the next free dates in order for a family (the ranking lists give undated rules), says which are open to anyone and which are for LA County residents, the dollar saving for 4, when booking opens for the ones that sell out (the Huntington, December 31 at 9am), and that the La Brea Tar Pits museum is closed.",
  "title": "Los Angeles Free Museum Days 2027: Dates for Families",
  "h1": "Free museum days in Los Angeles: the next dates with kids",
  "description": "Next free days at Los Angeles museums: dates and hours, who gets in free, when to book, and what a family of 4 saves.",
@@ -28,15 +28,15 @@
   "caption": "The Natural History Museum, free for LA County residents on weekday afternoons."
  },
  "visitor_chip": {
-  "label": "Free for anyone, every day",
+  "label": "Free for anyone, any week",
   "strong": "California Science Center",
-  "small": "Permanent galleries, 10am-5pm, no booking. Parking is $20 a day."
+  "small": "Permanent galleries, 10am-5pm, no booking. Closed New Year's Day. Parking is $20."
  },
  "small_kids": [
   {
    "venue": "kidspace",
    "label": "Best for ages 10 and under",
-   "small": "Open to anyone, but you must reserve. A family of 4 normally pays $68."
+   "small": "Open to anyone, but reserve ahead. A family of 4 normally pays $68."
   },
   {
    "venue": "skirball",
@@ -47,7 +47,7 @@
  "bullets": [
   {
    "until": "2026-12-31",
-   "text": "<strong>Set an alarm:</strong> the Huntington's free tickets for January 7 are released Thursday, December 31 at 9am, until they run out. A family of 4 normally pays $84."
+   "text": "<strong>Set an alarm:</strong> the <a href=\"https://www.huntington.org/plan-your-visit/free-day\">Huntington's free tickets</a> for January 7 are released Thursday, December 31 at 9am, until they run out. A family of 4 normally pays $84."
   },
   {
    "from": "2027-01-01",
@@ -56,13 +56,13 @@
   },
   {
    "until": "2027-01-08",
-   "text": "<strong>Kidspace needs a reservation too:</strong> tickets open about two weeks before, so January 8 may already be filling."
+   "text": "<strong>Kidspace needs a reservation too:</strong> tickets open about two weeks before, so check now for January 8."
   },
   {
    "text": "<strong>Live in LA County?</strong> The Natural History Museum is free on weekdays from 3pm to 5pm, and LACMA after 3pm Monday to Thursday. Bring ID."
   },
   {
-   "text": "<strong>Skip La Brea Tar Pits for now:</strong> its museum is closed for construction, though many free-day lists still include it."
+   "text": "<strong>Skip La Brea Tar Pits for now:</strong> its museum is closed for construction."
   }
  ],
  "venues": [
@@ -88,9 +88,9 @@
      "hours": "12pm-5pm"
     }
    ],
-   "when_text": "Every Thursday, 12pm-5pm.",
-   "book": "Reserve Noah's Ark online: entry is timed, walk-up tickets are limited, and it was full on the day we checked.",
-   "catch": "General admission doesn't include Noah's Ark, so book the Ark itself.",
+   "when_text": "Every Thursday, 12pm-5pm. Parking is free.",
+   "book": "Reserve Noah's Ark online: entry is timed and walk-up tickets are limited. Its page lists no closure for New Year's Eve; check before you go.",
+   "catch": "Noah's Ark has its own timed ticket, separate from general admission. It was full on December 29, the day we checked, so book it first.",
    "facts": [
     {
      "id": "skirball-price",
@@ -106,7 +106,12 @@
      "url": "https://www.skirball.org/visit/overview",
      "read": "2026-12-29"
     }
-   ]
+   ],
+   "book_tag": "book Noah's Ark ahead",
+   "chip_note": {
+    "until": "2026-12-31",
+    "text": "Book Noah's Ark first: timed tickets, last boarding 3pm, and December 29 was full when we checked."
+   }
   },
   {
    "id": "huntington",
@@ -132,7 +137,7 @@
      "hours": "10am-5pm"
     }
    ],
-   "when_text": "First Thursday of the month, 10am-5pm.",
+   "when_text": "First Thursday of the month, 10am-5pm. Tickets open at 9am on the last Thursday of the month before.",
    "book": "Tickets go online at 9am on the last Thursday of the month, for the following week, until sold out. Everyone needs one, babies too.",
    "catch": "5 tickets per household per year, so a family of 4 gets one free day a year.",
    "facts": [
@@ -157,7 +162,8 @@
      "url": "https://www.huntington.org/families",
      "read": "2026-12-29"
     }
-   ]
+   ],
+   "book_tag": "advance ticket"
   },
   {
    "id": "kidspace",
@@ -171,7 +177,7 @@
     "fact": "kidspace-price",
     "basis": "4 tickets at $17 (ages 1 and up). Under 1 is free."
    },
-   "kids": "Designed for children 10 and under.",
+   "kids": "Designed for children 10 and under. Parking is free, in Rose Bowl Lot I.",
    "free": [
     {
      "who": "everyone",
@@ -182,8 +188,8 @@
     }
    ],
    "when_text": "\"Free First Friday\", this time on the second Friday: January 8, 2pm-5pm. It's the only date posted.",
-   "book": "Reservations are required at kidspacemuseum.org and open about two weeks before.",
-   "catch": "Three hours only. Parking is free, in Rose Bowl Lot I.",
+   "book": "Reserve at kidspacemuseum.org. Its last free-Friday page said reservations are required and open about two weeks before.",
+   "catch": "Three hours only, and you need a reservation.",
    "facts": [
     {
      "id": "kidspace-free",
@@ -213,7 +219,8 @@
      "url": "https://kidspacemuseum.org/about/frequently-asked-questions/",
      "read": "2026-12-29"
     }
-   ]
+   ],
+   "book_tag": "reserve ahead"
   },
   {
    "id": "autry",
@@ -227,7 +234,15 @@
     "fact": "autry-price",
     "basis": "2 adults at $20 and 2 kids (3-12) at $9. Age 2 and under is free."
    },
-   "kids": "The cafe is closed for now, so bring snacks.",
+   "kids": [
+    {
+     "until": "2027-02-28",
+     "text": "The cafe was closed when we checked, so bring snacks. Parking is free."
+    },
+    {
+     "text": "Parking is free."
+    }
+   ],
    "free": [
     {
      "who": "everyone",
@@ -241,7 +256,7 @@
    ],
    "when_text": "First Wednesday of the month, 10am-4pm.",
    "book": "Register ahead: the museum says some dates may sell out.",
-   "catch": "Some lists still give the old Tuesday and Wednesday afternoon hours. Parking is free.",
+   "catch": "Some dates may sell out, so register ahead.",
    "facts": [
     {
      "id": "autry-free",
@@ -257,7 +272,8 @@
      "url": "https://theautry.org/visit",
      "read": "2026-12-29"
     }
-   ]
+   ],
+   "book_tag": "register ahead"
   },
   {
    "id": "lacma",
@@ -273,7 +289,8 @@
     "city": {
      "adult": 25,
      "child": 0
-    }
+    },
+    "city_basis": "2 adults at $25, the LA County price. County kids 17 and under are free every day."
    },
    "kids": "Strollers are welcome in most galleries. LA County kids 17 and under are free every day.",
    "who_when": {
@@ -297,7 +314,7 @@
    ],
    "when_text": "Second Tuesday of the month, 11am-6pm. The museum closes at 4pm on Thursdays and all day Friday.",
    "book": "Everyone needs a timed ticket, free ones included. Reserve online and bring county ID for resident hours.",
-   "catch": "Free entry is general admission; other exhibitions may need a ticket.",
+   "catch": "Everyone needs a timed ticket, even on free days.",
    "facts": [
     {
      "id": "lacma-price",
@@ -313,13 +330,14 @@
      "url": "https://www.lacma.org/faq",
      "read": "2026-12-29"
     }
-   ]
+   ],
+   "book_tag": "timed ticket"
   },
   {
    "id": "nhm",
    "name": "Natural History Museum of LA County",
    "short": "Natural History Museum",
-   "what": "Dinosaur hall in Exposition Park",
+   "what": "Dinosaurs, in Exposition Park",
    "url": "https://nhm.org/plan-your-visit/nhm-buy-tickets",
    "price": {
     "adult": 18,
@@ -327,7 +345,7 @@
     "fact": "nhm-price",
     "basis": "2 adults at $18 and 2 kids (3-12) at $7. Age 2 and under is free."
    },
-   "kids": "Two hours is enough for the dinosaurs. The museum closes at 5pm.",
+   "kids": "The free slot is two hours: the museum closes at 5pm.",
    "standing": {
     "who": "county",
     "short": "Weekdays, 3pm-5pm"
@@ -347,7 +365,7 @@
     {
      "id": "nhm-price",
      "value": "adults $18; children 3-12 $7; 2 and under free; closed the first Tuesday of every month except January and June-August",
-     "quote": "closed Friday, January 1 for New Year's Day.",
+     "quote": "$18.00",
      "url": "https://nhm.org/plan-your-visit",
      "read": "2026-12-29"
     },
@@ -368,7 +386,7 @@
    {
     "name": "California Science Center",
     "cost": 0,
-    "note": "Free permanent galleries, daily 10am-5pm, no booking. The space shuttle Endeavour is off display. Parking is $20.",
+    "note": "Free permanent galleries, daily 10am-5pm, no booking. Closed New Year's Day. The space shuttle Endeavour is off display. Parking is $20.",
     "facts": [
      "csc",
      "expo-parking"
@@ -377,7 +395,7 @@
    {
     "name": "Getty Center",
     "cost": 0,
-    "note": "Free, with a timed booking. Closed Mondays. Parking is $25, or $15 after 3pm. Free stroller loans and a lawn for picnics.",
+    "note": "Free, with a timed booking. Closed Mondays and New Year's Day. Parking is $25, or $15 after 3pm. Free stroller loans and a lawn for picnics.",
     "facts": [
      "getty",
      "getty-family"
@@ -386,7 +404,7 @@
    {
     "name": "The Broad",
     "cost": 0,
-    "note": "Free modern art, downtown. Book a timed ticket. Closed Mondays. Parking is $19 for 3 hours.",
+    "note": "Free modern art, downtown. Book a timed ticket. Closed Mondays. Parking is $19 for 3 hours with validation.",
     "facts": [
      "broad"
     ]
@@ -402,7 +420,7 @@
    },
    {
     "id": "getty",
-    "value": "free, timed-entry reservation; parking $25, $15 after 3pm; Tue-Fri and Sun 10am-6:30pm, Sat 10am-9pm; closed Mondays",
+    "value": "free, timed-entry reservation; parking $25, $15 after 3pm; Tue-Fri and Sun 10am-6:30pm, Sat 10am-9pm; closed Mondays and New Year's Day",
     "quote": "Admission is free, and requires a timed-entry reservation.",
     "url": "https://www.getty.edu/visit/center/",
     "read": "2026-12-29"
