@@ -31,7 +31,7 @@
 .holiday-page .height-parks th:not(:first-child), .holiday-page .height-parks td { text-align: right; font-weight: 800; white-space: nowrap; padding-left: 0; }
 .holiday-table thead th.height-left { text-align: left; }
 .holiday-table td small { color: var(--c-ink-muted); font-size: var(--t-sm); }
-@media (max-width: 359px) { .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) var(--s-1); } }
+@media (max-width: 359px) { .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) 0; } .holiday-page .height-parks th:not(:first-child) { white-space: normal; padding-left: var(--s-2); } }
 @media (min-width: 640px) {
   .height-lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .height-lists > div:only-child { grid-column: 1 / -1; }
