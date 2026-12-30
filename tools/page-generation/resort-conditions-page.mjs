@@ -17,6 +17,45 @@ export const statusData = () => {
   try { return JSON.parse(readFileSync(new URL("./resort-status.json", import.meta.url), "utf8")); } catch { return { resorts: {} }; }
 };
 
+// Ski R7 (D84): each resort page links back to the city ski guide for its nearest guide city. A resort a guide
+// lists by name (its conditions_links) says "More hills near <city>"; the rest of a state's resorts get the guide
+// as "Closer hills for a day trip". Liberty says it is one hour from the Baltimore and Washington beltways, so it
+// goes to the DC guide, not New York. No drive time is stated here.
+export const CITY_GUIDES = {
+  "new-york-city": "New York City", boston: "Boston", chicago: "Chicago", "washington-dc": "Washington, DC", "las-vegas": "Las Vegas",
+};
+const STATE_GUIDES = {
+  Vermont: ["new-york-city", "boston"], "New Hampshire": ["boston"], Maine: ["boston"], Massachusetts: ["boston"],
+  "New York": ["new-york-city"], "New Jersey": ["new-york-city"], Connecticut: ["new-york-city"], Pennsylvania: ["new-york-city"],
+  Maryland: ["washington-dc"], Virginia: ["washington-dc"], "West Virginia": ["washington-dc"], Wisconsin: ["chicago"], Illinois: ["chicago"],
+};
+const guideListed = () => {
+  try {
+    const cities = JSON.parse(readFileSync(new URL("./ski-near-cities.json", import.meta.url), "utf8")).cities;
+    return Object.fromEntries(Object.entries(cities).map(([c, v]) => [c, (v.conditions_links?.pages ?? []).map(([f]) => f.replace(/-conditions\.html$/, ""))]));
+  } catch { return {}; }
+};
+export function cityGuidesFor(slug, r) {
+  if (r.nyc_link === false) return { listed: [], near: [] };
+  const lists = guideListed();
+  const listed = Object.keys(CITY_GUIDES).filter((c) => (lists[c] ?? []).includes(slug));
+  // A guide that lists the resort decides its city (Liberty, Brian Head); otherwise the state's guide city.
+  const st = String(r.town ?? "").split(",").pop().trim();
+  const near = (listed.some((c) => !(STATE_GUIDES[st] ?? []).includes(c)) ? [] : STATE_GUIDES[st] ?? []).filter((c) => !listed.includes(c));
+  return { listed, near };
+}
+// Directions start where the resort's own page or our city guide puts its families (Ski R7): Liberty's getting-here
+// page names the Baltimore and Washington beltways; Brian Head is in the Las Vegas guide, Wilmot in Chicago's.
+export const SLUG_GATEWAYS = { liberty: ["Washington, DC", "Baltimore"], "brian-head": ["Las Vegas", "Salt Lake City"], wilmot: ["Chicago", "Milwaukee"] };
+export function cityGuideLine(slug, r) {
+  const { listed, near } = cityGuidesFor(slug, r);
+  const a = (c) => `<a href="./skiing-near-${c}-with-kids.html">skiing near ${e(CITY_GUIDES[c])} with kids</a>`;
+  const lines = [];
+  if (listed.length && !near.length) lines.push(`More hills near ${listed.map((c) => e(CITY_GUIDES[c])).join(" and ")}: ${listed.map(a).join(" or ")}.`);
+  else if (listed.length || near.length) lines.push(`Closer hills for a day trip: ${Object.keys(CITY_GUIDES).filter((c) => listed.includes(c) || near.includes(c)).map(a).join(" or ")}.`);
+  return lines.map((l) => `        <p>${l}</p>\n`).join("");
+}
+
 export const resortPath = (slug) => `ski/${slug}-conditions.html`;
 // The snowcam feed (docs/plan/resort-conditions-pages.md): the only interface to the cam pipeline.
 export const FEED_URL = "https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.json";
@@ -1025,11 +1064,10 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const travel = [r.drive && !(/\d[\d¼½¾.]*\s*hours?|[¼½¾]\s*hours?/i.test(r.drive) && (r.getting_there ?? []).some((l) => /^Car\b/i.test(l))) ? `<div><dt>Drive</dt><dd>${e(r.drive)}.${shortSrc("getting-here")}</dd></div>` : "", rec ? travelFacts(facts) : "", ...(r.getting_there ?? []).map((l) => `<div><dt>${/^Car\b/i.test(l) ? "Drive" : /^(Train|Amtrak)\b|Amtrak/i.test(l) ? "Train" : /^(Fly|Air)/i.test(l) ? "Fly" : /^Bus\b|shuttle/i.test(l) ? "Bus" : /^Parking/i.test(l) ? "Parking" : "Getting there"}</dt><dd>${e(l)}${shortSrc("getting-here")}</dd></div>`)].filter(Boolean).join("\n          ");
   const place = r.town.startsWith(`${r.name},`) ? e(r.town) : `${e(r.name)}, ${e(r.town)}`;
   const handKnown = fresh ? (r.prices ?? []).slice(0, 2).map((p) => `<li><strong>${e(p.label)}:</strong> ${e(p.value)} <small>${r.sources[p.source] ? `<a href="${e(r.sources[p.source].url)}">${e(r.sources[p.source].label)}</a>, ` : ""}read&nbsp;${priceObs}</small></li>`) : [];
-  const recLinks = { name: r.name, town: r.town, region: rec?.region, blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
+  const recLinks = { name: r.name, town: r.town, region: rec?.region, gateways: SLUG_GATEWAYS[slug], blocked: rec?.blocked, extra_known: handKnown, links: { ...(rec?.links ?? {}), ...(!rec?.links?.tickets && r.sources?.tickets ? { tickets: r.sources.tickets.url } : {}) } };
   const usedKeys = ["cams", "hours", "first-timers", "childcare", "getting-here", "mountain-info", "home", ...(r.extra_sources ?? [])].filter((k) => r.sources[k]);
   const usedSources = usedKeys.map(srcd).join(" · ");
   const readObs = (keys) => (keys.some((k) => r.sources[k]?.read && r.sources[k].read !== r.observed_on) ? `read ${obs} unless dated` : `read ${obs}`);
-  const ne = /, (Vermont|New York|New Hampshire|Massachusetts|Connecticut|Pennsylvania|New Jersey|Maine)$/.test(r.town);
   const body = `    <main id="main" class="holiday-page ski-page" data-cam-read="${e(JSON.stringify(clientConfig(slug, r, entry, read, now)))}">
       <section class="page-hero ski-hero">
         <div class="container">
@@ -1072,8 +1110,7 @@ ${deals ? `      <section class="container page-section" aria-labelledby="deals-
         </dl>` : ""}
         <p>Directions on Google Maps: ${gatewayLinks(recLinks)}.</p>
         <p>Compare other resorts: <a href="./index.html">ski conditions for every resort we cover, by region</a>.</p>
-${r.nyc_link === false || !(ne || hand) ? "" : `        <p>Closer hills for a day trip: <a href="./skiing-near-new-york-city-with-kids.html">skiing near New York City with kids</a>${/, Vermont$/.test(r.town) ? ` or <a href="./skiing-near-boston-with-kids.html">skiing near Boston with kids</a>` : ""}.</p>
-`}      </section>
+${cityGuideLine(slug, r)}      </section>
 ${(r.backup ?? []).length ? `      <section class="container page-section" aria-labelledby="backup-title">
         <h2 id="backup-title">If the snow is thin</h2>
         <ul>${r.backup.map((l) => `<li>${e(l).replace(e(`${r.name}'s policies page`), r.sources.policies ? src("policies") : e(`${r.name}'s policies page`)).replace("its tubing page", r.sources.tubing ? `its ${src("tubing")} page` : "its tubing page")}</li>`).join("")}</ul>

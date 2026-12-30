@@ -1466,3 +1466,37 @@ test("S4: the first 22 small mountains get webcam titles that promise only what 
   const { existsSync } = await import("node:fs");
   for (const slug of SMALL_MOUNTAIN_TITLES) assert.ok(existsSync(new URL(`../site/ski/${slug}-conditions.html`, import.meta.url)), slug);
 });
+
+// Ski R7 (D84): each resort page links its nearest city ski guide; Liberty's directions start from DC and Baltimore.
+test("R7: city guide line and directions follow the guide that lists the resort, then its state", async () => {
+  const { cityGuidesFor, cityGuideLine, SLUG_GATEWAYS } = await import("./page-generation/resort-conditions-page.mjs");
+  const { gatewayLinks } = await import("./page-generation/resort-research.mjs");
+  assert.deepEqual(cityGuidesFor("liberty", { town: "Fairfield, Pennsylvania" }), { listed: ["washington-dc"], near: [] });
+  assert.match(cityGuideLine("liberty", { town: "Fairfield, Pennsylvania" }), /More hills near Washington, DC: <a href="\.\/skiing-near-washington-dc-with-kids\.html">/);
+  assert.doesNotMatch(cityGuideLine("liberty", { town: "Fairfield, Pennsylvania" }), /new-york-city/);
+  assert.match(cityGuideLine("wilmot", { town: "Wilmot, Wisconsin" }), /More hills near Chicago/);
+  assert.match(cityGuideLine("brian-head", { town: "Brian Head, Utah" }), /More hills near Las Vegas/);
+  assert.match(cityGuideLine("mount-sunapee", { town: "Newbury, New Hampshire" }), /Closer hills for a day trip: <a href="\.\/skiing-near-boston-with-kids\.html">/);
+  assert.doesNotMatch(cityGuideLine("mount-sunapee", { town: "Newbury, New Hampshire" }), /new-york-city/);
+  assert.match(cityGuideLine("killington", { town: "Killington, Vermont" }), /new-york-city-with-kids\.html">skiing near New York City with kids<\/a> or <a href="\.\/skiing-near-boston/);
+  assert.equal(cityGuideLine("snowbird", { town: "Little Cottonwood Canyon, Utah", nyc_link: false }), "");
+  assert.equal(cityGuideLine("lutsen-mountains", { town: "Lutsen, Minnesota" }), "");
+  const dirs = gatewayLinks({ name: "Liberty", town: "Fairfield, Pennsylvania", gateways: SLUG_GATEWAYS.liberty });
+  assert.match(dirs, /From Washington, DC<\/a> · <a [^>]+>From Baltimore<\/a>$/);
+});
+
+test("R7: every city guide named for resort pages exists and every guide-listed resort links back", async () => {
+  const { CITY_GUIDES, cityGuideLine } = await import("./page-generation/resort-conditions-page.mjs");
+  const { existsSync } = await import("node:fs");
+  for (const c of Object.keys(CITY_GUIDES)) assert.ok(existsSync(new URL(`../site/ski/skiing-near-${c}-with-kids.html`, import.meta.url)), c);
+  const cities = JSON.parse(readFileSync(new URL("./page-generation/ski-near-cities.json", import.meta.url), "utf8")).cities;
+  for (const [c, v] of Object.entries(cities)) {
+    assert.ok(CITY_GUIDES[c], `guide ${c} missing from CITY_GUIDES`);
+    for (const [f] of v.conditions_links?.pages ?? []) {
+      const slug = f.replace(/-conditions\.html$/, "");
+      const html = readFileSync(new URL(`../site/ski/${f}`, import.meta.url), "utf8");
+      assert.match(html, new RegExp(`skiing-near-${c}-with-kids\\.html">skiing near`), `${slug} → ${c}`);
+      assert.notEqual(cityGuideLine(slug, { town: "" }), "", slug);
+    }
+  }
+});

@@ -287,7 +287,7 @@ const STATE_GATEWAYS = {
 };
 export function gatewayLinks(rec) {
   const st = String(rec.town ?? "").split(",").pop().trim();
-  const g = STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
+  const g = rec.gateways ?? STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
   const dest = encodeURIComponent(`${rec.name}, ${rec.town}`);
   return g.map((city) => `<a href="https://www.google.com/maps/dir/?api=1&amp;origin=${encodeURIComponent(city)}&amp;destination=${dest}">From ${e(city)}</a>`).join(" · ");
 }
