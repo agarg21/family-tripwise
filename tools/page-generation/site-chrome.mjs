@@ -311,6 +311,13 @@ export const THEME_PARK_GUIDES = [
   ["theme-parks/dollywood-with-small-kids.html", "Dollywood"]
 ];
 
+// G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.
+export const CHEAPEST_TIME_GUIDES = [
+  ["cheapest-time/new-york-city.html", "New York City"],
+  ["cheapest-time/las-vegas.html", "Las Vegas"],
+  ["cheapest-time/hawaii.html", "Hawaii"]
+];
+
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   // The footer lists the ski conditions pages on their own eastern and western lines, not under
   // "New York City:" (persona/design P2, repeat 11-16 to 11-18: a Utah page's footer filed it under NYC).
@@ -322,6 +329,7 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
     .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
     .concat(row("Theme parks with small kids", THEME_PARK_GUIDES))
+    .concat(row("Cheapest time to go", CHEAPEST_TIME_GUIDES))
     .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
       const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
       return list.length ? row(name, list) : "";

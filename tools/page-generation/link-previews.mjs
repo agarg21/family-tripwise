@@ -63,13 +63,14 @@ export const DESTINATIONS = {
   disneyland: { place: "Disneyland", photo: "disneyland-sleeping-beauty-castle-2019" },
   "walt-disney-world": { place: "Walt Disney World", photo: "walt-disney-world-cinderella-castle-2021" },
   "universal-orlando": { place: "Universal Orlando", photo: "universal-orlando-epic-universe-entrance-2025" },
-  dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" }
+  dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" },
+  hawaii: { place: "Hawaii", photo: "waikiki-beach-diamond-head-2024" }
 };
 export function destinationOf(name) {
   return Object.keys(DESTINATIONS).find((key) => name === key || name.startsWith(`${key}-`)) ?? null;
 }
 // Hero photos whose file name does not start with their destination (Q21 step 3): the city their link-preview card names.
-export const PHOTO_DESTINATIONS = { "bronx-zoo-giraffes-2026": "new-york-city", "grand-central-concourse-2024": "new-york-city" };
+export const PHOTO_DESTINATIONS = { "bronx-zoo-giraffes-2026": "new-york-city", "grand-central-concourse-2024": "new-york-city", "waikiki-beach-diamond-head-2024": "hawaii" };
 // Hero photos used only on a teens page: their link-preview card says "with teens", not "with kids".
 export const TEEN_PHOTOS = new Set(["grand-central-concourse-2024", "chicago-shedd-lakefront-2012", "san-antonio-natural-bridge-caverns-2013", "las-vegas-red-rock-canyon-2016", "san-diego-la-jolla-cove-2020"]);
 export function photoDestination(slug) {

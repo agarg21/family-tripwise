@@ -47,6 +47,28 @@ const LV_BREAKS = {
 // Excalibur and New York-New York are on our Las Vegas family hotel page; the other three are big Strip hotels priced on all three dates.
 const LV_HOTELS = ["Excalibur Hotel & Casino", "New York-New York Hotel & Casino", "Luxor Hotel & Casino", "Flamingo Las Vegas", "Bellagio Hotel & Casino"];
 const LV_HOTEL_DATES = ["lv-2027-02-05-2n", "lv-2027-07-16-2n", "lv-2027-07-18-3n"];
+const HI_BREAKS = {
+  "2027-04-10": "Spring break in some districts",
+  "2027-06-12": "Summer break in many districts",
+  "2027-08-21": "Summer break in some districts"
+};
+// Big Waikiki hotels Google listed for "family resorts in Waikiki" and priced on all three dates (we have no Hawaii hotel page).
+const HI_HOTELS = ["Hilton Hawaiian Village Waikiki Beach Resort", "Hyatt Regency Waikiki Beach Resort and Spa", "Sheraton Princess Kaiulani Waikiki Beach", "Waikiki Beach Marriott Resort & Spa", "\u2018Alohilani Resort Waikiki Beach", "Ala Moana Hotel"];
+const HI_HOTEL_DATES = ["oahu-2027-02-06-7n", "oahu-2027-05-08-7n", "oahu-2027-06-12-7n"];
+// Official averages, all hotels and all guests (not family prices): State of Hawaii DBEDT Hawaii Hotel Performance
+// Reports (STR data), read Dec 29-30, 2026 (docs/research/cheapest-time-hawaii-2026-12-30.md). 2025 values are as
+// restated in the 2026 reports. November 2026 not published yet (searched Dec 30); December 2026 not out.
+const HI_REPORT = (ym) => `https://files.hawaii.gov/dbedt/economic/tourism/hotel-performance/Hotel-performance-${ym}.pdf`;
+export const HI_OFFICIAL = {
+  months: MONTHS,
+  state2025: [383.00, 377.38, 376.40, 363.13, 337.11, 372.76, 384.40, 360.16, 314.72, 323.37, 344.96, 449.12],
+  state2026: [382.67, 383.31, 376.00, 369.52, 344.61, 384.09, 398.12, 371.95, 324.84, 334.74, null, null],
+  oahu2026: [287.11, 278.85, 274.19, 270.32, 264.37, 292.28, 307.45, 294.58, 265.31, 266.07, null, null],
+  maui2026: [545.68, 560.42, 560.98, 544.08, 493.86, 562.93, 578.63, 525.74, 454.89, 458.60, null, null],
+  big2026: [496.54, 482.48, 485.14, 483.45, 427.24, 474.58, 488.62, 471.02, 372.06, 398.33, null, null],
+  kauai2026: [430.78, 431.98, 432.91, 435.05, 409.40, 450.31, 468.27, 430.63, 343.02, 375.56, null, null],
+  latest: HI_REPORT("2026-10"), dec2025: HI_REPORT("2025-12")
+};
 
 export const PLACES = {
   "new-york-city": {
@@ -62,6 +84,12 @@ export const PLACES = {
     // Sunday-to-Wednesday stay against the Friday-to-Sunday just before it, same hotels (from `searches`).
     pairs: [["lv-2027-07-18-3n", "lv-2027-07-16-2n"], ["lv-2027-04-11-3n", "lv-2027-04-09-2n"]],
     links: [["../where-to-stay/las-vegas-family-hotels.html", "Family hotels in Las Vegas, with fees and pools"], ["../where-to-stay/las-vegas-family-hotel-rooms.html", "Room setups that sleep 4"], ["../family-itinerary/las-vegas-with-kids.html", "A Las Vegas itinerary with kids"]]
+  },
+  "hawaii": {
+    slug: "hawaii", name: "Hawaii", short: "Waikiki", key: "hawaii-waikiki", prefix: "oahu-", nights: 7,
+    hero: { slug: "waikiki-beach-diamond-head-2024", alt: "Waikiki Beach in Honolulu, with hotels along the sand and Diamond Head behind." },
+    breaks: HI_BREAKS, hotels: HI_HOTELS, hotelDates: HI_HOTEL_DATES, leaveOut: [], official: HI_OFFICIAL,
+    links: [["./new-york-city.html", "Cheapest time to visit New York City"], ["./las-vegas.html", "Cheapest time to go to Las Vegas"]]
   }
 };
 export const cheapestTimePath = (slug) => `cheapest-time/${slug}.html`;
@@ -191,17 +219,94 @@ function lvCopy({ d, p, base, rows, topDollar, fall }) {
   };
 }
 
+const money = (v) => (v == null ? "" : `$${Math.round(v)}`);
+function hiCopy({ d, p, base, rows, kids }) {
+  const o = p.official;
+  const i26 = o.state2026.map((v, i) => [v, i]).filter(([v]) => v != null);
+  const [lo26, loI] = i26.reduce((a, b) => (b[0] < a[0] ? b : a));
+  const [hi26, hiI] = i26.reduce((a, b) => (b[0] > a[0] ? b : a));
+  const lo25I = o.state2025.indexOf(Math.min(...o.state2025)), hi25I = o.state2025.indexOf(Math.max(...o.state2025));
+  const ranked = i26.slice().sort((a, b) => a[0] - b[0]).map(([, i]) => FULL[i]);
+  const ratios = o.maui2026.map((v, i) => (v != null && o.oahu2026[i] ? v / o.oahu2026[i] : null)).filter(Boolean);
+  const spring = rows.find((x) => /Spring/.test(x.brk) && x.median_change_vs_base_pct <= 0) ?? null;
+  const june = rows.find((x) => x.check_in.startsWith("2027-06")) ?? null;
+  const flat = rows.filter((x) => !x.isBase && Math.abs(x.median_change_vs_base_pct) <= 3).map((x) => x.span);
+  return {
+    title: "Cheapest Time to Go to Hawaii: Every Month Compared",
+    h1: "Cheapest time to go to Hawaii in 2027",
+    description: `Hawaii hotel rates by month and island, from the state's own figures, plus Waikiki priced for a family of 4 on ${rows.length} weeks of 2027. Flights not included.`,
+    lead: `${ranked[0]}, then ${ranked[1]} and ${ranked[2]}. Hawaii hotels averaged ${money(lo26)} a night in ${FULL[loI]} 2026 and ${money(hi26)} in ${FULL[hiI]}. Hotels only: flights aren't in these prices.`,
+    chips: [
+      [`Cheapest month: ${e(FULL[loI])}`, `${e(money(lo26))} a night`, `State average, all hotels and guests, ${e(FULL[loI])} 2026 (${e(FULL[lo25I])} was lowest in 2025 too, ${e(money(o.state2025[lo25I]))}). Not a family price. Too few Waikiki hotels listed a ${e(FULL[loI])} week for 4 on ${e(seenLong(d.seen))} to compare; check live.`],
+      ...(spring ? [["Spring break (some districts) for less", `${e(spring.span)} · ${e(usd(spring.median_nightly_usd))} a night`, `Waikiki, family of 4, 7 nights. The same ${spring.hotels_compared} hotels: ${e(usd(spring.same_hotels_base_usd))} a night ${e(base.span)}; ${spring.cheaper} of ${spring.hotels_compared} cost less in April.`]] : []),
+      [`Priciest: ${e(FULL[hi25I])} and ${e(FULL[hiI])}`, `${e(MONTHS[hi25I])} ${e(money(o.state2025[hi25I]))} · ${e(MONTHS[hiI])} ${e(money(hi26))}`, `State averages: ${e(FULL[hi25I])} 2025 and ${e(FULL[hiI])} 2026.${june ? ` In Waikiki, ${e(june.span)} was ${e(usd(june.median_nightly_usd))} a night vs ${e(usd(june.same_hotels_base_usd))} ${e(base.span)} at the same hotels (${june.dearer} of ${june.hotels_compared} pricier).` : ""}`]
+    ],
+    lis: [
+      `<strong>Flights are not in this page.</strong> Some "cheapest time" advice means airfare; ours is hotels only.`,
+      `<strong>Island matters more than month:</strong> Maui County averaged ${(Math.min(...ratios)).toFixed(1)} to ${(Math.max(...ratios)).toFixed(1)} times Oahu's rate in every month of 2026 we read.`,
+      ...(flat.length ? [`<strong>Waikiki in ${e(flat.join(" and "))}</strong> cost about the same as ${e(base.span)} for a family of 4, hotel by hotel.`] : [])
+    ],
+    unit: "week", tableTitle: "Waikiki for a family of 4: every week we priced", tableHead: "7 nights, 2027",
+    caption: `Typical price per night of Waikiki hotels, Saturday to Saturday. Each week is compared with ${e(base.span)} at the hotels priced on both, so its change can differ from the ${e(base.span)} row.`,
+    hotelsTitle: "Same Waikiki hotel, different month", colHead: (label) => (labelRow(d, label) ?? base).span,
+    hotelCaption: `Listed price per night for 7 nights from that Saturday, family of 4, one room, before taxes and fees; seen ${e(seenLong(d.seen))}. Hotels Google listed for "family resorts in Waikiki" and priced on all three dates; we have not reviewed them.`,
+    doLis: [
+      `<strong>Flexible?</strong> Go in ${ranked[0]}, ${ranked[1]} or ${ranked[2]}; in Waikiki, early February and mid-April cost about the same as May.`,
+      `<strong>Tied to summer break?</strong> Late August came in below mid-June in Waikiki (${kids ? e(pct(kids.median_change_vs_base_pct)) : "less"} vs ${e(pct(june?.median_change_vs_base_pct ?? 0))}).`,
+      `<strong>Watching the budget?</strong> Oahu is the cheapest island by far in the state's figures; Maui costs the most.`
+    ],
+    howCheck: "the monthly table is the State of Hawaii's own hotel figures. For Waikiki we searched Google Hotels for \"family resorts in Waikiki\" on each week and compared each hotel with itself. We have not booked these rooms.",
+    methodLis: [
+      `State averages are for all hotels and all guests (any room, any party), from the state's monthly reports; they are not family prices and not what one hotel charges.`,
+      `Kauai's September 2026 figure followed Hurricane Lowell (Honolulu Star-Advertiser, Oct 20, 2026): not a normal bargain.`,
+      `One sample week a month in Waikiki: a week is not the whole month. Weeks with fewer than ${MIN_HOTELS} hotels priced are left out (July, September and October had 5 to 9).`,
+      `Hotels whose price differed more than 4x between weeks are left out: ${e(d.excluded.join(", "))}.`
+    ]
+  };
+}
+const FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function officialSection(o) {
+  const cell = (v) => v == null ? `<td class="holiday-cost"><small>not out yet</small></td>` : `<td class="holiday-cost">${e(money(v))}</td>`;
+  const lo = Math.min(...o.state2026.filter((v) => v != null));
+  const state = o.months.map((m, i) => `              <tr${o.state2026[i] === lo ? ' class="cheapest-base"' : ""}><th scope="row">${e(m)}</th>${cell(o.state2025[i])}${cell(o.state2026[i])}</tr>`);
+  const islands = o.months.map((m, i) => (o.oahu2026[i] == null ? "" : `              <tr><th scope="row">${e(m)}</th>${[o.oahu2026, o.maui2026, o.big2026, o.kauai2026].map((a) => cell(a[i])).join("")}</tr>`)).filter(Boolean);
+  return `      <section class="container page-section" aria-labelledby="cheapest-official-title">
+        <h2 id="cheapest-official-title">Every month compared: Hawaii hotel averages</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table holiday-study-table cheapest-official">
+            <caption>Statewide average room rate per night, all hotels and all guests (not family prices). November 2026 wasn't published as of Dec 30.</caption>
+            <thead><tr><th scope="col">Month</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead>
+            <tbody>
+${state.join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <h3>By island, 2026</h3>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table holiday-study-table cheapest-official">
+            <caption>Average room rate per night, all hotels and all guests (Maui means Maui County; Big Island is the Island of Hawaii).</caption>
+            <thead><tr><th scope="col">Month</th><th scope="col">Oahu</th><th scope="col">Maui</th><th scope="col">Big Island</th><th scope="col">Kauai</th></tr></thead>
+            <tbody>
+${islands.join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <p class="price-basis">Source: <a href="${o.latest}">State of Hawaii, Hawaii Hotel Performance Report, October 2026</a> and earlier monthly reports (<a href="${o.dec2025}">December 2025</a>); read Dec 29-30, 2026.</p>
+      </section>
+`;
+}
 
 export function cheapestTimePage(slug = "new-york-city", today = easternDate()) {
   const d = cheapestTimeData(slug, today);
   const { p, base, rows, low, dearest, topDollar, kids, pres } = d;
   const path = cheapestTimePath(slug), url = `https://familytripwise.com/${path}`;
   const lowSpans = low.map((x) => x.span);
-  const basis = `Seen ${seenLong(d.seen)} on Google Hotels for 2 adults and 2 kids (5 and 8), one room, per night, before taxes and fees. Listed prices, not quotes.`;
+  const basis = `${p.official ? "Waikiki prices: seen" : "Seen"} ${seenLong(d.seen)} on Google Hotels for 2 adults and 2 kids (5 and 8), one room, per night, before taxes and fees. Listed prices, not quotes.`;
   const fallRows = rows.filter((x) => /^(Sep|Oct|Nov)/.test(x.span)).map((x) => 1 + x.median_change_vs_base_pct / 100);
   const fall = fallRows.length ? `${Math.min(...fallRows).toFixed(1)} to ${Math.max(...fallRows).toFixed(1)} times as much` : "more";
   const lowRange = `${usd(Math.min(...low.map((x) => x.median_nightly_usd)))} to ${usd(Math.max(...low.map((x) => x.median_nightly_usd)))}`;
-  const t = (slug === "las-vegas" ? lvCopy : nycCopy)({ d, p, base, rows, low, dearest, topDollar, kids, pres, lowSpans, lowRange, fall, basis });
+  const t = (slug === "las-vegas" ? lvCopy : slug === "hawaii" ? hiCopy : nycCopy)({ d, p, base, rows, low, dearest, topDollar, kids, pres, lowSpans, lowRange, fall, basis });
   const { title, description, lead } = t;
   const tr = (x) => `              <tr${x.isBase ? ' class="cheapest-base"' : ""}><th scope="row">${e(x.span)}${stayDays(x) || x.brk ? `<small>${e([stayDays(x), x.brk].filter(Boolean).join("; "))}</small>` : ""}</th><td class="holiday-cost">${e(usd(x.median_nightly_usd))}</td><td class="holiday-cost">${x.isBase ? "Baseline" : e(pct(x.median_change_vs_base_pct))}<small>${x.isBase ? `others compared with this; ${x.hotels_compared} hotels` : `${x.dearer} dearer, ${x.cheaper} cheaper of ${x.hotels_compared}`}</small></td></tr>`;
   const hotelHead = d.hotelDates.map((x) => `<th scope="col">${e(t.colHead(x))}</th>`).join("");
@@ -233,7 +338,7 @@ ${t.lis.map((l) => `          <li>${l}</li>`).join("\n")}
           <li><strong>Basis:</strong> ${e(basis)}</li>
         </ul>
       </section>
-      <section class="container page-section" aria-labelledby="cheapest-table-title">
+${p.official ? officialSection(p.official) : ""}      <section class="container page-section" aria-labelledby="cheapest-table-title">
         <h2 id="cheapest-table-title">${t.tableTitle}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-study-table cheapest-table">
