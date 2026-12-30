@@ -16,13 +16,6 @@ Reuse official reads for 7 days (once-per-week rule). Disneyland, Dollywood, Wal
 ## Walt Disney World and Universal Orlando
 Built 2026-12-30; facts, quotes and read dates are in `tools/page-generation/theme-parks/walt-disney-world.json` and `universal-orlando.json`. The parks' `closed` dates on Universal's rides drop on their own (last one Feb 21, 2027).
 
-## Cedar Point (next page): partly read 2026-12-30
-| Fact | Source | Observed |
-|---|---|---|
-| Season | sixflags.com/cedarpoint/events/opening-day | Opens "Saturday, May 1, 2027" |
-| Ride count | sixflags.com/cedarpoint/attractions (and ?page=2) | 66 rides; no heights on the list page |
-| Heights | one page per ride, e.g. sixflags.com/cedarpoint/attractions/peanuts-road-rally | Peanuts Road Rally: min 36 in, "Max Height Accompanied" 36 in; "hand-held infants are not permitted". Pages also at cedarpoint.com/rides-experiences/<ride> |
-| Stroller | sixflags.com/cedarpoint/rentals | Single and double, both "On Sale Soon", no price; pickup at Main Gate, Hotel Breakers, CP Corner Store |
-| Stroller rules | cedarpoint.com/frequently-asked-questions (copy of unknown date) | Reserve 24 hours ahead or first come at the park; one-day; can't leave the park except for Hotel Breakers and Lighthouse Point guests |
-
-Missing: heights ride by ride (WebSearch each ride name with allowed_domains sixflags.com, cedarpoint.com, then fetch; about 30 kids' and family rides), the age that needs a ticket, 2027 ticket and stroller prices. sixflags.com/cedarpoint/accessibility (read Dec 30) links a "Guest Accessibility Guide" by QR short link that WebFetch can't open; no height list seen. If heights can't be read for the whole ride list, build only the kids' areas plus the named family rides and say so, or swap in a park with an official height list and ask the owner through ideas.md (the first five parks are named in the plan).
+## Cedar Point
+Built 2026-12-30; facts, quotes and read dates are in `tools/page-generation/theme-parks/cedar-point.json`. How to read its ride pages: "Min Height" is the height to ride alone; "Max Height Accompanied" is where the companion rule ends (older cedarpoint.com pages say it in words). Still unknown: 2027 stroller price, ticket season, companion age, whether smaller kids can ride Sky Ride and Calypso with someone.
+Open P3s: long one-column ride lists on phones at 48 to 53 inches; the baby line shows twice in the Under 35 panel; winter closing sits below the ride list on phones; no park area per ride; Universal's 48-50 desktop panel leaves a tall blank area.
