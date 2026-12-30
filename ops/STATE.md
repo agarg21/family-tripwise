@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-29 transactions=22
-run: {id: 2026-12-30T01:05Z, started_at: 2026-12-30T01:05Z}
+run: none
 last_public_release: 6c4bf99d 12-30 00Z news lane Hatteras ferry story; before: 5d8968b9 G16 trend Untermyer lights
 active: none
 
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 01Z run (Dec 29 ET): 2 trend flags closed, no page change (SD MTS free NYE rides already on the SD Christmas page; NYC weather clip dropped). S1c/S1d too big for the window. NEXT: S1c, S1d, S2 rest; G26 Hawaii and Dec 30 deal check from 06:00 ET; G05 sweep.
 - 12-30 00Z run (Dec 29 ET): trend flag t-fbfc8e8ef1 live 5d8968b9: free Untermyer Gardens Grand Holiday Illumination (Yonkers, 4:30-8pm nightly to Jan 3, free, no reservation; official read Dec 29; train line from MTA Away, last season's listing) as NYC Christmas top news line + event card and a /this-week/ item with post block. Integrity PASS_WITH_P3; persona c1 4.06 (P2 no transit) -> c2 4.4; design 4.0 PASS. NEXT: S1c, S1d, S2 rest; G26 Hawaii from 12-30; G05 sweep after 06:00 ET.
-- 12-29 23Z run (Dec 29 ET): ski S2 forecast part live 75628ad3 (85 pages: NWS tile, NOAA line and day table in page text while feed <=12 h old). Integrity c2 PASS_WITH_P3, persona 3.9, design 4.0. S2 base-depth part still open (details ops/runs 12-29 23Z).
