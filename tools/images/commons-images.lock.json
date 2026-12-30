@@ -578,6 +578,23 @@
     "credit": "Own work",
     "observed_on": "2026-12-18"
   },
+  "dollywood-express-wildwood-grove": {
+    "file": "Dollywood_Express_192_Wildwood_Grove.jpg",
+    "path": "images/dollywood-express-wildwood-grove.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 190928,
+    "webp_quality": 50,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Dollywood_Express_192_Wildwood_Grove.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dollywood_Express_192_Wildwood_Grove.jpg/1920px-Dollywood_Express_192_Wildwood_Grove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 6000,
+    "original_height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Trirrfan9101",
+    "credit": "Own work",
+    "observed_on": "2026-12-30"
+  },
   "dyker-heights-lights-2015": {
     "file": "Dyker_Heights_Christmas_Lights_December_2015_(5).jpg",
     "path": "images/dyker-heights-lights-2015.webp",
