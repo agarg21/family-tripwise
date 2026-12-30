@@ -15,4 +15,4 @@ re-reads (dated, or the page goes stale):
 D85 re-review: all five of template 1 have been live a week on Jan 5; expand only after they pass the same review again. Theme parks: a week after the fifth is live.
 open P3: desktop answer box partly empty at lower right; day column touches the name at 320 px (shared stylesheet, operator; noted in the log).
 pace: first five of each template, then a week live, then 5 a day (docs/plan/scale-tracks-2026-12-29.md)
-last_run: 12-29 22:44-23:35 ET. Disneyland (full official ride list, 54 rides) and Dollywood released and checked live at 390 px. Walt Disney World facts read.
+last_run: 12-29 22:44-23:25 ET. Disneyland (full official ride list, 54 rides) and Dollywood released and checked live at 390 px. Walt Disney World facts read.
