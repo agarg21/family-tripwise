@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=2
-run: {id: 2026-12-30T06:04:10Z, started_at: 2026-12-30T06:04:10Z}
-last_public_release: 941f2eee 12-30 05Z G27 step 5 (2 pages); before: 1e1f495d G27 step 4 (5 pages)
+today: 2026-12-30 transactions=3
+run: none
+last_public_release: b9539581 12-30 06Z ski DR6 (settled/issued_at early-estimate rule); before: 941f2eee G27 step 5
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 06Z run (Dec 30 ET): ski DR6 live b9539581 (NOAA early-estimate line uses the feed's settled/issued_at; integrity PASS_WITH_P3, P3s fixed). Boston holds closed (Children's Museum stays Not confirmed; Disney On Ice $ gone). Deal check waits for deal-watch to show the SWO Flash Sale gone. NEXT: Fun Card refresh, G05 Dec 31 sweep, G26 Hawaii.
 - 12-30 05Z run (Dec 30 ET): G27 step 4 live 1e1f495d: 18 OnTheSnow links on the 4 city ski pages and the WDW Info link on the Disneyland resident deal page now plain-text named sources (deal pages now pass through unlinkCompetitorGuides). Step 5 live 941f2eee: Local Adventurer, FamilyFun Vegas, Vegas Always, Las Vegas Parents Club, Thousand Hills Vacations unlinked (LV + theme-park Christmas). Integrity PASS_WITH_P3 both. NEXT: G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep; G27 LV non-generated pages.
-- 12-30 03Z run (Dec 29 ET): G27 steps 1-2 live f8f73772 (D90): 3 Deep Arrival links replaced by City of Alexandria, Visit Alexandria and the ticket page (DC + SA Christmas pages); $11.50 Day Party stays a named unlinked claim; tools/competitor-links.test.mjs blocks deeparrival.com site-wide. Integrity PASS_WITH_P3. NEXT: G27 step 3 (SA Christmas page has 9 such links in holiday-cities.json: Incredible Texas, Best of Texas Guides, FunEx (Go Rio ages/prices), San Antonio Things To Do x4 (Light Park price, NYE), Fun 4 Alamo Kids; 3 sources already expired), G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep.

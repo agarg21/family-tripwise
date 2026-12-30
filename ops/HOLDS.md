@@ -21,7 +21,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-14 | NYC teens (ed262801, read Dec 15-16): Broadway average ($142.66, week ending Dec 13) and the 2026 MoMA/Moving Image holiday hours age out; re-read both plus Yankees tour dates.
 - 2026-12-29 | SD: Safari Park hours not re-read (no dated page). Birch: Dec 17 copy $31.95/$26.95 vs pages $34.95/$29.95 (Dec 4): re-read, then fix all 5 SD pages. Balboa parking to end 2026. P3s: Fleet/NHM Jan 1 closure unverified; things-to-do footer omits the zoo read.
 - 2026-12-31 | DC itin. facts re-read Dec 17: from Dec 31 look for 2027 Monument closure days (nps.gov/wamo); NASM guidelines, NPS hours and NMNH visitor tips still Dec 4, NASM release Nov 20; NASM pass-release times unstated.
-- 2026-12-30 | Boston itin. facts Dec 5; MBTA fares unknown. Children's Museum Dec 31/Jan 1 hours (boston-childrens-museum-holiday-hours-2026-12-26.md): last try Dec 30 (visit page), else 'Not confirmed'. Boston Christmas penguin-week card still "no price" (G16).
+- 2026-12-30 | Boston itin. facts Dec 5; MBTA fares unknown. Children's Museum Dec 31/Jan 1: stays 'Not confirmed' (visit page read Dec 26; weekly rule, next read Jan 2 is after the dates). Boston Christmas penguin-week card still "no price" (G16).
 - 2027-01-14 | JetBlue bag card re-read Dec 23 (820cbcd8, unchanged), shows to Jan 18 (last peak day); re-read from Jan 14 only to carry a Feb 11-22 peak card. Stroller/lap-infant sources Nov 5 (90 days Feb 3).
 - 2027-01-02 | 'Coming for the holidays?' (site-chrome.mjs, 44 pages) and this-week 'Christmas guides' never end: end or reword; keep 3 inbound links per holidays/ page (hotel study has exactly 3).
 - 2027-01-04 | G18/Q19 hotels: Jan 15 rehearsal red (21 tests). By Jan 15: move all to a new normal weekend + Presidents' Day, incl. SD room hotels seen Nov 29 (Grand Pacific $341 Dec 17 vs page $291) and the LEGOLAND rooms note. Jan 8: PV example-stay, SD/NYC/Orlando/London listings. P3: LV source note 'and New Year weekends' -> 'weekend'.
@@ -49,7 +49,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 - 2027-01-02 | Chicago teens: Second City 'Not Today, Santa' has no end date: re-read. Boat tour (8889312e): 2027 Architecture Center dates, Wendella winter times and dock from March 1.
 - 2026-12-30 | DC itinerary Dec 31 Metro: may add 'free from 8 p.m.' (Metro, Dec 20).
 - 2027-01-03 | Disneyland resident ticket (offer + ticket prices re-read Dec 27, 91455bf5; parking/hotel offer Dec 18, blog Dec 17): sole open deal, so re-read weekly (Muse 12-28 Q4); next read decides listing past Jan 15 (else Black Friday page needs A5). P3s: ops/runs 12-28 16Z.
-- 2026-12-30 | Boston Dec 26-30: Disney On Ice $ leaves the page after Dec 29 (check it did). Greenway wheel hours read Dec 26 (29ca2d63).
+- 2026-12-30 | Boston Dec 26-30: Disney On Ice $ gone (live check Dec 30). Greenway wheel hours read Dec 26 (29ca2d63).
 - 2026-12-31 | The DoSeum (San Antonio): $23 on peak days from Jan 2, 2027 ($18 otherwise; admission FAQ, read Dec 19). Kids guide, itinerary and stay pages say ≈ $72: show $72 to $92 from Jan 2.
 - 2026-12-31 | Chicago + DC ski (da4fec47, chicago-dc-ski-status-2026-12-28.md): hand statuses OnTheSnow Dec 28 (vanish Jan 5; leads to Jan 3): re-read open-resorts lists Dec 31 (Villa Olivia due Dec 31, Liberty Jan 1, Whitetail no date).
 - 2027-01-03 | NYC tubing page (6d2039e0, nyc-tubing-status-reread-2026-12-28.md): statuses leave Jan 4-5; re-read parks from Jan 3; prices hide Jan 20.
