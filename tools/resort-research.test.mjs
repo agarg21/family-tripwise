@@ -133,25 +133,26 @@ test("a research-only resort's own 'not open yet' words give a dated chip for 7 
 
 test("SC8 stalled cams: Grand Targhee says its cam pictures stopped changing, dated, and drops 14 days after the check", async () => {
   const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
-  const now = new Date("2026-12-24T18:00:00Z");
-  const feed = { resorts: { "grand-targhee": { publish: true, status: "No read", read_at: "2026-12-24T17:30:00Z", cams_used: 0, cams_total: 3, cams: [], fields: {} } } };
-  const page = visible(resortPage("grand-targhee", undefined, "2026-12-24", feed, now));
-  assert.match(page, /Grand Targhee's public cam pictures haven't changed since Dec 9 \(our check, Dec 24\)/);
+  const now = new Date("2026-12-30T18:00:00Z");
+  const feed = { resorts: { "grand-targhee": { publish: true, status: "No read", read_at: "2026-12-30T17:30:00Z", cams_used: 0, cams_total: 3, cams: [], fields: {} } } };
+  const page = visible(resortPage("grand-targhee", undefined, "2026-12-30", feed, now));
+  assert.match(page, /Grand Targhee's public cam pictures haven't changed since Dec 9 \(our check, Dec 30\)/);
+  assert.match(visible(resortPage("grand-targhee", undefined, "2027-01-13", feed, new Date("2027-01-13T18:00:00Z"))), /our check, Dec 30/, "day 14 still shows");
   assert.doesNotMatch(page, /Once our reads start|No cam read from us yet/);
-  const later = visible(resortPage("grand-targhee", undefined, "2027-01-08", null, now));
+  const later = visible(resortPage("grand-targhee", undefined, "2027-01-14", null, now));
   assert.doesNotMatch(later, /haven't changed since/, "the check is not renewed by a date passing");
   const noRead = feed.resorts["grand-targhee"];
-  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2027-01-08", feed, new Date("2027-01-08T18:00:00Z"))), /haven't changed since/, "past day 14 with a No read feed");
+  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2027-01-14", feed, new Date("2027-01-14T18:00:00Z"))), /haven't changed since/, "past day 14 with a No read feed");
   // A real read at deploy time: the no-JS page shows the JavaScript placeholder, never "we can't read them".
   const real = { resorts: { "grand-targhee": { ...noRead, status: "Looks good", cams_used: 2, fields: { snow_cover: { value: "good", conf: 0.9 } } } } };
-  const live = visible(resortPage("grand-targhee", undefined, "2026-12-24", real, now));
+  const live = visible(resortPage("grand-targhee", undefined, "2026-12-30", real, now));
   assert.doesNotMatch(live, /haven't changed since/);
   assert.match(live, /Our latest cam read shows here with JavaScript on/);
   // A last clear look: neither the card nor the table says the pictures are stuck.
-  const last = { resorts: { "grand-targhee": { ...noRead, last_read: { fields: { snow_cover: { value: "good", conf: 0.9, read_at: "2026-12-24T16:00:00Z" } } } } } };
-  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2026-12-24", last, now)), /haven't changed since/);
+  const last = { resorts: { "grand-targhee": { ...noRead, last_read: { fields: { snow_cover: { value: "good", conf: 0.9, read_at: "2026-12-30T16:00:00Z" } } } } } };
+  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2026-12-30", last, now)), /haven't changed since/);
   // Other resorts never get the line.
-  assert.doesNotMatch(visible(resortPage("okemo", undefined, "2026-12-24", feed, now)), /haven't changed since/);
+  assert.doesNotMatch(visible(resortPage("okemo", undefined, "2026-12-30", feed, now)), /haven't changed since/);
 });
 
 test("Kids' tickets never shows only an adult age band (Mount Snow, Wilmot, Dec 27)", () => {
