@@ -141,6 +141,79 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-74feae40da",
+      "city": "Orlando",
+      "title": "New Year, New You? Free Sunday Yoga Is Coming to Lake Eola",
+      "links": [
+        {
+          "outlet": "Bungalower",
+          "url": "https://bungalower.com/2026/12/30/new-year-new-you-free-sunday-yoga-is-coming-to-lake-eola/",
+          "published": "2026-12-30T15:42Z"
+        }
+      ],
+      "first_seen": "2026-12-30T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:festival"
+        ],
+        "novelty": [
+          "new",
+          "launches",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:sunday",
+          "place:lake eola park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "new",
+        "launches"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e84cc1abd3",
+      "city": "San Antonio",
+      "title": "Brad Williams talks about his comedy evolution before New Year's Eve performance in San Antonio",
+      "links": [
+        {
+          "outlet": "San Antonio Current",
+          "url": "https://www.sacurrent.com/arts/things-to-do/brad-williams-talks-about-his-comedy-evolution-before-new-years-eve-performance-in-san-antonio/",
+          "published": "2026-12-30T15:39Z"
+        }
+      ],
+      "first_seen": "2026-12-30T16:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:majestic theatre"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "first"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
