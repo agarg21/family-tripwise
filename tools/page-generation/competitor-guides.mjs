@@ -63,7 +63,9 @@ export const COMPETITOR_GUIDES = {
   "vegasdailydrop.com": "Vegas Daily Drop",
   "lasvegasthenandnow.com": "Las Vegas Then and Now",
   "getout.com": "GetOut",
-  "planetwhitley.com": "Planet Whitley"
+  "planetwhitley.com": "Planet Whitley",
+  "sandiegoville.com": "San Diego Ville",
+  "chulavistaliving.com": "Chula Vista Living"
 };
 
 export const COMPETITOR_GUIDE_DOMAINS = Object.keys(COMPETITOR_GUIDES);
