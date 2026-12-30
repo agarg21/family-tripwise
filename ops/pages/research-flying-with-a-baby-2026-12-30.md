@@ -15,7 +15,8 @@ All official pages below were read 2026-12-30; reuse them until 2027-01-06 (once
 | Stroller, car seat | "strollers and car seats can be checked for free"; stroller can go to the gate "but it must be checked from there" | faq.flyfrontier.com/help/will-i-be-charged-a-fee-for-bringing-a-stroller; family-pets page |
 | Car seat onboard | FAA-approved and a seat bought for the child; label "approved for motor vehicle and aircraft use"; CARES harness allowed; not in exit rows, the rows next to them, or the first row; window suggested; boosters not for takeoff or landing | faq.flyfrontier.com/help/what-child-restraint-systems-are-accepted-on-board; can-i-bring-a-car-seat-onboard |
 | Sitting together | child 13 or younger next to an adult at no extra cost, if seats are available at booking and all are on one reservation | family-pets page |
-| Not found | family boarding order; stroller size; proof of age | |
+| Boarding | under-2 families preboard, before Group 1 (read later on Dec 30) | faq.flyfrontier.com/help/frontier-boarding-process |
+| Not found | stroller size; proof of age; how to add a lap baby | |
 
 ## Delta
 | Topic | Rule | Source |
@@ -36,7 +37,8 @@ All official pages below were read 2026-12-30; reuse them until 2027-01-06 (once
 | Boarding document | baby needs a boarding verification document, online or app after check-in, or printed at the airport | helpcenter/s/article/Does-my-infant-need-a-boarding-pass |
 | Stroller, car seat | "each ticketed Customer may check one stroller and one car seat/child restraint system free of charge"; curb, counter or gate; gate-checked items go to baggage claim unless you ask for the jet bridge | helpcenter/s/article/stroller-and-child-items-policy |
 | Booking | online; points bookings and changes by phone | How-do-I-book-a-reservation-with-a-Lap-Child |
-| Empty when read | family-seating-policy, What-is-Family-Boarding, What-child-restraint-systems-CRSs-are-accepted-onboard, lap-child-documentation (the /helpcenter/article/ copies hold no text; the /helpcenter/s/article/ version worked for strollers, so search for those) | |
+| Read later on Dec 30 | family-seating-policy (12 and under, not guaranteed), What-is-Family-Boarding (no ages or early turn), customer-enhancements/assigned-seating (groups 1-8) | |
+| Empty when read | What-child-restraint-systems-CRSs-are-accepted-onboard, lap-child-documentation (the /helpcenter/article/ copies hold no text; the /helpcenter/s/article/ version worked for strollers, so search for those) | |
 
 ## American
 | Topic | Rule | Source |
@@ -57,3 +59,9 @@ The family page (united.com .../traveling-with-children.html) needs JavaScript a
 - Same pattern as theme parks: one JSON per airline in `tools/page-generation/flying-with-a-baby/`, generator `flying-with-a-baby-page.mjs`, test `tools/flying-with-a-baby.test.mjs`, register in generate-pages, sitemap, site-chrome footer row, link-previews.
 - First phone screen: four answers (lap baby cost, stroller, car seat, boarding), then "Ask before you go" for what the airline doesn't state.
 - Say "the airline's page says", never "you will be allowed". Photo: a credited Commons photo of that airline's cabin or plane.
+
+## Second round of reads (Dec 30, late morning; reuse until Jan 6)
+- Frontier: will-my-family-be-seated-together, nursing and baby items, bag size limits, travel-info/bag-options. Delta: check-in-security/boarding-priority, baggage/carry-on-baggage, baggage/special-items/children-infant-items, pro.delta.com infant policy (not used). American: boarding-process, specialty-and-sports, carry-on-baggage, conditions-of-carriage (all October copies).
+- American now has three stroller rules, not two: the conditions of carriage let a folding stroller under 20 lb go in the overhead bin and send every other stroller to the counter.
+- US: FAA child_safety_seat_tips, 14 CFR 121.311 (law.cornell.edu), usa.gov/travel-documents-children (tools/page-generation/flying-with-a-baby/_us-rules.json).
+- United: traveling-with-children, courtesy-bags, carry-on-bags (two addresses), contract-of-carriage (two addresses) all returned only a "turn on JavaScript" notice.
