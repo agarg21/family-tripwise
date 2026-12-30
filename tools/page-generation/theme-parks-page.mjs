@@ -65,8 +65,11 @@ export function themeParkPage(slug, today = easternDate()) {
     const byRule = (xs) => [[NO_RULE, xs.filter((x) => !needsOlder(x, band) && !(band < x.driver))], [OLDER, xs.filter((x) => needsOlder(x, band))],
       ...[...new Set(xs.map((x) => (band < x.driver ? x.driver : 0)))].filter(Boolean).map((h) => [`With a driver ${h} in or taller`, xs.filter((x) => x.driver === h)])];
     const cols = (r.parks.length > 1 ? r.parks.map((p) => [p, byPark(p)]) : byRule(byPark(r.parks[0]))).filter(([, xs]) => xs.length);
-    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
-    return `              <div class="height-lists">
+    // One long list beside a very short one leaves a tall blank column: stack them, short one first, the long one in two columns.
+    const stack = r.parks.length === 1 && cols.length === 2 && Math.max(...cols.map(([, xs]) => xs.length)) > 12 && Math.min(...cols.map(([, xs]) => xs.length)) <= 3;
+    if (stack) cols.sort((a, b) => a[1].length - b[1].length);
+    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
+    return `              <div class="height-lists${stack ? " height-stack" : ""}">
 ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p><ul>${xs.map((x) => `<li>${e(x.name)}${small(x)}</li>`).join("")}</ul></div>`).join("\n")}
               </div>`;
   };
@@ -79,7 +82,8 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
     const x = ridesAt(r, b), label = bandLabel(r, i), small = b < r.show_any_below, asks = r.rides.filter((y) => y.ask && y.min > b);
     const picks = (p) => r.any_height[p].map(anyRide).filter((y) => r.any_picks[p].includes(y.name));
     return `            <div class="height-panel" id="rides-h${b}">
-              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.open} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}${x.outgrown ? ` Not counted: ${x.outgrown} small kids' rides with a top limit of ${b} inches or less.` : ""}</small></p>${r.park_table ? `
+              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.open} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}${x.outgrown ? ` Not counted: ${x.outgrown} small kids' rides with a top limit of ${b} inches or less.${r.outgrown_note ? ` ${e(r.outgrown_note)}` : ""}` : ""}</small></p>${r.panel_notes?.[b] ? `
+              <p class="height-all">${r.panel_notes[b]}</p>` : ""}${r.park_table ? `
               <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>${closingAt(b) ? `<p class="height-all"><a href="#closed-title">${closingAt(b)} of these ${closingAt(b) === 1 ? "has" : "have"} closing dates</a></p>` : ""}` : ""}
               <div class="height-cols">
               <div>
@@ -104,8 +108,8 @@ ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y,
     : [["", xs.filter((x) => !x.with14 && !x.with14_age)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
       ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
   const heights = [...new Set(r.rides.map((x) => x.min))];
-  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note || x.max ? ` <small>(${e([x.note, x.max && `up to ${x.max} in`].filter(Boolean).join("; "))})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
-  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${[x.short, x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("")}</li>`).join("")}</ul>`;
+  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note || x.max ? ` <small>(${e([x.note, x.max && `up to ${x.max} in`].filter(Boolean).join("; "))})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
+  const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${[x.card ?? x.short, x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("")}</li>`).join("")}</ul>`;
   // Two parks: a card each. One park: a short table, because its rule differs by ride.
   const anyBlock = r.parks.length > 1 ? `        <div class="holiday-cards height-any-cards">
 ${r.parks.map((p) => `          <article class="holiday-card${r.any_height[p].length > 12 ? " height-any-long" : ""}">
@@ -194,7 +198,7 @@ ${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
         </div>
       </section>
 ${parkTable || ""}${closedTable}      <section class="container page-section" aria-labelledby="heights-title">
-        <h2 id="heights-title">Every ride with a height rule</h2>
+        <h2 id="heights-title">${e(r.heights_title ?? "Every ride with a height rule")}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
             <caption>${e(r.heights_caption)}</caption>
@@ -210,7 +214,7 @@ ${(r.heights_notes ?? []).map((x) => `        <p>${x}</p>\n`).join("")}${notes.f
       <section class="container page-section" aria-labelledby="any-title">
         <h2 id="any-title">${e(r.any_title)}</h2>
 ${anyBlock}
-        <p class="holiday-note">${r.any_note ? `${e(r.any_note)} ` : ""}Sources: ${sources(r.any_facts)} (read ${e(mdy(readOn(r.any_facts)))}).</p>
+${(r.any_notes ?? []).map((x) => `        <p>${x}</p>\n`).join("")}        <p class="holiday-note">${r.any_note ? `${e(r.any_note)} ` : ""}Sources: ${sources(r.any_facts)} (read ${e(mdy(readOn(r.any_facts)))}).</p>
 ${notes.filter((x) => !["heights", "tickets"].includes(x.section)).map((x) => `        <p>${x.text}</p>`).join("\n")}
       </section>
       <section class="container page-section" aria-labelledby="stroller-title">
@@ -268,7 +272,7 @@ ${r.tips.map(([h, text]) => `          <article class="holiday-card">
         <p>${r.links.map(([href, text]) => `<a href="${e(href)}">${e(text)}</a>`).join(" · ")}</p>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> heights, prices and ages come from ${e(r.resort)}'s own pages (last read ${e(md(lastRead))}, ${lastRead.slice(0, 4)}). We have not visited for this page. ${e(r.resort)} can change a rule at any time, so check its page before you go.</p>
+        <p><strong>How we check:</strong> heights, prices and ages come from ${e(r.resort)}'s own pages (last read ${e(md(lastRead))}, ${lastRead.slice(0, 4)}).${r.check_note ? ` ${e(r.check_note)}` : ""} We have not visited for this page. ${e(r.resort)} can change a rule at any time, so check its page before you go.</p>
         <p>Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;
@@ -293,7 +297,7 @@ ${body}
   const img = imageLock[r.hero.slug];
   const publicDomain = /^(CC0|Public domain)/i.test(img.license);
   const photo = (loading) => `<img src="../${e(img.path)}"${r.hero.position ? ` style="object-position:${e(r.hero.position)}"` : ""} alt="${e(r.hero.alt)}" width="${img.width}" height="${img.height}" loading="${loading}"${loading === "eager" ? ' fetchpriority="high"' : ""} decoding="async">
-          <figcaption>${e(r.hero.caption)} Photo: ${e(r.hero.artist ?? img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license === "CC0" ? "CC0 public domain dedication" : img.license) : `<a href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
+          <figcaption>${e(r.hero.caption)} Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license === "CC0" ? "CC0 public domain dedication" : img.license) : `<a class="holiday-nowrap" href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
   // As on the free museum day pages: beside the h1 from 1024px, a banner under the answer box below that.
   return withLinkPreview(placeSitePageHero(html, path, photo("lazy")), path).replace("<!--park-hero-photo-->", () => `<figure class="licensed-photo brand-hero-photo">
           ${photo("eager")}

@@ -117,6 +117,11 @@ test("Cedar Point: 66 rides, heights as posted, top limits, companions and babie
   const html = themeParkPage("cedar-point", BUILD);
   assert.match(html, /<strong>51 of 66 rides<\/strong><small>14 with no minimum height, plus 37 [^<]*Not counted: 15 small kids' rides/);
   assert.doesNotMatch(html, /14 or older/);
+  // The words about saved copies match the record: how many ride pages, and the oldest and newest.
+  const copies = r.facts.filter((f) => f.id.startsWith("h-")).map((f) => f.value.match(/Page copy of (\S+)/)?.[1]).filter(Boolean).sort();
+  assert.deepEqual([copies[0], copies.at(-1)], ["2026-10-08", "2026-12-30"]);
+  for (const t of [r.also, r.check_note]) assert.match(t, new RegExp(`^(Each number is from that ride's own page\\. )?${copies.length} of the 66 .*October 8 to December 30, 2026`));
+  assert.equal(any.filter((x) => x.with14).length, 14);
   assert.match(html.match(/id="rides-h36">[\s\S]*?id="rides-h39"/)[0], /With a companion<\/p><ul><li>Atomic Scrambler<\/li><li>Lake Erie Eagles<\/li><li>Woodstock Express<\/li>/);
   assert.match(html, /opens again/);
   assert.doesNotMatch(themeParkPage("cedar-point", "2027-05-01"), /opens again/);
