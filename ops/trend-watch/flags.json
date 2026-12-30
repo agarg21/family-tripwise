@@ -1,6 +1,81 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-e4232da840",
+      "city": "New York City",
+      "title": "Chilly weather in NYC continues but clear skies for the New Year",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/chilly-weather-in-nyc-continues-but-clear-skies-for-the-new-year/",
+          "published": "2026-12-30T18:41Z"
+        }
+      ],
+      "first_seen": "2026-12-30T19:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "holiday",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-eaec15e2d2",
+      "city": "San Antonio",
+      "title": "From parties to fireworks, here's where to celebrate New Year's Eve in San Antonio",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/parties-fireworks-where-to-celebrate-new-years-eve-san-antonio-2027/",
+          "published": "2026-12-30T18:52Z"
+        }
+      ],
+      "first_seen": "2026-12-30T19:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:family",
+          "topic:fireworks,new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "fireworks",
+        "new year's eve",
+        "new",
+        "first",
+        "2026"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l5344d6e80483": "2026-12-30T19:00Z",
-    "t0534f26e432c": "2026-12-30T19:00Z",
-    "l079c5e528ce7": "2026-12-30T19:00Z",
-    "t473a286dc42f": "2026-12-30T19:00Z",
-    "l3b0c8be5f416": "2026-12-30T19:00Z",
-    "t5e792849fd58": "2026-12-30T19:00Z",
-    "lbd97cf2ab272": "2026-12-30T19:00Z",
-    "t9151835c6eff": "2026-12-30T19:00Z",
-    "l0a0e9996ec62": "2026-12-30T19:00Z",
-    "tfe94a1e1218d": "2026-12-30T19:00Z",
-    "lc93c397e4791": "2026-12-30T19:00Z",
-    "te88c50089d4e": "2026-12-30T19:00Z",
-    "l74307d1ed39c": "2026-12-30T19:00Z",
-    "t597ceb121425": "2026-12-30T19:00Z",
-    "l70ecd223e4ac": "2026-12-30T19:00Z",
-    "tc7f0b06aa454": "2026-12-30T19:00Z",
     "lfe48fa514eea": "2026-12-30T20:00Z",
     "t86604bc6d4a1": "2026-12-30T20:00Z",
     "l201ec2c77e78": "2026-12-30T20:00Z",
@@ -434,9 +418,15 @@
     "lcbb50cb0f256": "2027-01-04T18:00Z",
     "t6398d7dfd089": "2027-01-04T18:00Z",
     "la8392b69fa91": "2027-01-04T18:00Z",
-    "t024d259637ee": "2027-01-04T18:00Z"
+    "t024d259637ee": "2027-01-04T18:00Z",
+    "l779c028af8d1": "2027-01-04T19:00Z",
+    "te20e7a614e21": "2027-01-04T19:00Z",
+    "la28763284a76": "2027-01-04T19:00Z",
+    "t69dcb693c06a": "2027-01-04T19:00Z"
   },
   "recent": [
+    {"k":"a28763284a76","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/parties-fireworks-where-to-celebrate-new-years-eve-san-antonio-2027/","h":"From parties to fireworks, here's where to celebrate New Year's Eve in San Antonio","p":"2026-12-30T18:52Z","fs":"2026-12-30T19:04Z","t":"2026-12-30T18:52Z","s":9,"g":{"fit":["city:San Antonio","family:family","topic:fireworks,new year's eve"],"novelty":["new","first","2026","published<24h"],"actionable":["date:new year's eve"]},"f":"t-eaec15e2d2","pr":"normal"},
+    {"k":"779c028af8d1","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/chilly-weather-in-nyc-continues-but-clear-skies-for-the-new-year/","h":"Chilly weather in NYC continues but clear skies for the New Year","p":"2026-12-30T18:41Z","fs":"2026-12-30T19:04Z","t":"2026-12-30T18:41Z","s":7,"g":{"fit":["city:New York City","topic:new year's eve,holiday"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-e4232da840","pr":"normal"},
     {"k":"8073f1df0df3","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/30/fireworks-are-legal-in-bexar-county-but-your-hoa-may-still-fine-you/","h":"Fireworks are legal in Bexar County, but your HOA may still fine you","p":"2026-12-30T17:38Z","fs":"2026-12-30T18:04Z","t":"2026-12-30T17:38Z","s":8,"g":{"fit":["city:San Antonio","topic:fireworks,new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","price:free"]},"f":"t-8cb13d2f6d","pr":"normal"},
     {"k":"09016d848e80","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/nypd-ramping-up-security-for-new-years-eve-in-times-square/","h":"NYPD ramping up security for New Year's Eve in Times Square","p":"2026-12-30T17:33Z","fs":"2026-12-30T18:04Z","t":"2026-12-30T17:33Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"]},
     {"k":"3c2200c91cb2","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/lindsay-clancy-back-in-court-ahead-of-retrial-in-march/","h":"Lindsay Clancy back in court ahead of retrial in March","p":"2026-12-30T17:30Z","fs":"2026-12-30T18:04Z","t":"2026-12-30T17:30Z","s":3,"g":{"fit":["city:New York City (local outlet)","family:children"],"novelty":["published<24h"],"actionable":[]}},
@@ -465,7 +455,6 @@
     {"k":"269b67a0cd08","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/30/this-will-be-the-last-morning-youll-need-the-jacket-for-a-while/","h":"This will be the last morning you'll need the jacket for a while","p":"2026-12-30T11:07Z","fs":"2026-12-30T12:04Z","t":"2026-12-30T11:07Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:fireworks"],"novelty":["published<24h"],"actionable":["date:saturday"]}},
     {"k":"cba9072804a6","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/30/woman-in-cuba-describes-daily-life-to-ksat-after-us-strikes-in-havana/","h":"Woman in Cuba describes daily life to KSAT after U.S. strikes in Havana","p":"2026-12-30T04:03Z","fs":"2026-12-30T12:04Z","t":"2026-12-30T04:03Z","s":4,"g":{"fit":["city:San Antonio","family:families"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"aca40aad9093","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/30/as-bcso-reports-firework-theft-local-stands-stay-alert/","h":"As BCSO reports firework theft, local stands stay alert","p":"2026-12-30T01:32Z","fs":"2026-12-30T12:04Z","t":"2026-12-30T01:32Z","s":4,"g":{"fit":["city:San Antonio (local outlet)","topic:fireworks"],"novelty":["published<24h"],"actionable":["price:$2"]}},
-    {"k":"8eb6208e3e63","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-news/gaslamp-businesses-prepare-for-a-rainy-new-years-eve-keeping-customers-safe-and-dry-during-celebrations","h":"Gaslamp businesses prepare for a rainy New Year's Eve, keeping customers safe and dry during celebrations","p":"2026-12-30T00:46Z","fs":"2026-12-30T01:04Z","t":"2026-12-30T00:46Z","s":7,"g":{"fit":["city:San Diego","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"b":["crowds"],"f":"t-b5548f3582","pr":"normal"},
-    {"k":"34706fca43ce","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/new-years-eve-preparations-underway-across-new-york-new-jersey/","h":"New Year's Eve preparations underway across New York, New Jersey","p":"2026-12-30T00:40Z","fs":"2026-12-30T01:04Z","t":"2026-12-30T00:40Z","s":7,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-7b17d16576","pr":"normal"}
+    {"k":"8eb6208e3e63","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-news/gaslamp-businesses-prepare-for-a-rainy-new-years-eve-keeping-customers-safe-and-dry-during-celebrations","h":"Gaslamp businesses prepare for a rainy New Year's Eve, keeping customers safe and dry during celebrations","p":"2026-12-30T00:46Z","fs":"2026-12-30T01:04Z","t":"2026-12-30T00:46Z","s":7,"g":{"fit":["city:San Diego","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"b":["crowds"],"f":"t-b5548f3582","pr":"normal"}
   ]
 }
