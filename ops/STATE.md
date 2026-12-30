@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=13
-run: none
+run: {id: 2026-12-30T15:04:03Z, started_at: 2026-12-30T15:04:03Z}
 last_public_release: d8f4ad97 12-30 14Z ski R7 city guide links; before: 99f9ad57 ski R5 cam tile
 active: none
 
