@@ -41,22 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l19d36ffcfea1": "2026-12-30T16:00Z",
-    "t9f5f498873ea": "2026-12-30T16:00Z",
-    "l5bfc4439215a": "2026-12-30T16:00Z",
-    "t4eef33f692f2": "2026-12-30T16:00Z",
-    "l1c351429cd20": "2026-12-30T16:00Z",
-    "t08d56cc829f8": "2026-12-30T16:00Z",
-    "l1174bc098f30": "2026-12-30T16:00Z",
-    "tbd689e690014": "2026-12-30T16:00Z",
-    "l13490ca382a8": "2026-12-30T16:00Z",
-    "tfc2221d099e5": "2026-12-30T16:00Z",
-    "l049b45fa9cbe": "2026-12-30T16:00Z",
-    "tb21dfb49daba": "2026-12-30T16:00Z",
-    "l688c07915096": "2026-12-30T16:00Z",
-    "te00c3ef798cf": "2026-12-30T16:00Z",
-    "l202ae94409cf": "2026-12-30T16:00Z",
-    "t187b1438624b": "2026-12-30T16:00Z",
     "l5344d6e80483": "2026-12-30T19:00Z",
     "t0534f26e432c": "2026-12-30T19:00Z",
     "l079c5e528ce7": "2026-12-30T19:00Z",
@@ -424,9 +408,21 @@
     "ld7cb78569144": "2027-01-04T15:00Z",
     "t5e70f136b4cf": "2027-01-04T15:00Z",
     "l041efe24a0ff": "2027-01-04T15:00Z",
-    "t9000ffcc2912": "2027-01-04T15:00Z"
+    "t9000ffcc2912": "2027-01-04T15:00Z",
+    "le096f4f0c9bd": "2027-01-04T16:00Z",
+    "t2c5ee5167147": "2027-01-04T16:00Z",
+    "l7e3b3187870e": "2027-01-04T16:00Z",
+    "t17e0e2a59116": "2027-01-04T16:00Z",
+    "l40789844a4cf": "2027-01-04T16:00Z",
+    "tf2f31b8947fa": "2027-01-04T16:00Z",
+    "l412e8b6996ee": "2027-01-04T16:00Z",
+    "tfecdec323743": "2027-01-04T16:00Z"
   },
   "recent": [
+    {"k":"e096f4f0c9bd","c":"Orlando","o":"orlandoweekly.com","n":"Orlando Weekly","u":"https://www.orlandoweekly.com/food-drink/orlandos-top-tastes-a-dozen-of-the-most-memorable-plates-our-critic-cleaned-in-2026/","h":"Orlando's top tastes: A dozen of the most memorable plates our critic cleaned in 2026","p":"2026-12-30T15:49Z","fs":"2026-12-30T16:04Z","t":"2026-12-30T15:49Z","s":6,"g":{"fit":["city:Orlando","topic:parade"],"novelty":["first","2026","published<24h"],"actionable":[]}},
+    {"k":"40789844a4cf","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/holiday-lights-burned-out-turn-those-tangled-strands-little-extra-cash-copper-cords-landfill-collection-fundraising-disposal/273-de1e5399-5387-48a1-bb21-50d89f933a26","h":"Holiday lights burned out? Turn those tangled strands into a little extra cash","p":"2026-12-30T15:45Z","fs":"2026-12-30T16:04Z","t":"2026-12-30T15:45Z","s":4,"g":{"fit":["city:San Antonio","topic:holiday lights,lights"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"7e3b3187870e","c":"Orlando","o":"bungalower.com","n":"Bungalower","u":"https://bungalower.com/2026/12/30/new-year-new-you-free-sunday-yoga-is-coming-to-lake-eola/","h":"New Year, New You? Free Sunday Yoga Is Coming to Lake Eola","p":"2026-12-30T15:42Z","fs":"2026-12-30T16:04Z","t":"2026-12-30T15:42Z","s":9,"g":{"fit":["city:Orlando","topic:festival"],"novelty":["new","launches","published<24h"],"actionable":["date:sunday","place:lake eola park","price:free"]},"e":["lake eola park","it's just yoga festival"],"f":"t-74feae40da","pr":"normal"},
+    {"k":"412e8b6996ee","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/arts/things-to-do/brad-williams-talks-about-his-comedy-evolution-before-new-years-eve-performance-in-san-antonio/","h":"Brad Williams talks about his comedy evolution before New Year's Eve performance in San Antonio","p":"2026-12-30T15:39Z","fs":"2026-12-30T16:04Z","t":"2026-12-30T15:39Z","s":8,"g":{"fit":["city:San Antonio","topic:new year's eve"],"novelty":["new","first","published<24h"],"actionable":["date:new year's eve","place:majestic theatre"]},"e":["majestic theatre"],"f":"t-e84cc1abd3","pr":"normal"},
     {"k":"041efe24a0ff","c":"San Antonio","o":"sacurrent.com","n":"San Antonio Current","u":"https://www.sacurrent.com/food-drink/flavor/san-antonio-craft-beer-mainstay-the-growler-exchange-to-shut-its-doors/","h":"San Antonio craft-beer mainstay The Growler Exchange to shut its doors","p":"2026-12-30T15:28Z","fs":"2026-12-30T15:33Z","t":"2026-12-30T15:28Z","s":7,"g":{"fit":["city:San Antonio","topic:new year's eve"],"novelty":["new","first","published<24h"],"actionable":["date:new year's eve"]},"f":"t-3b3d5ff52c","pr":"normal"},
     {"k":"11eeb2ce7fa6","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/nyc-short-term-rental-advertising-fines-new-years-eve/","h":"NYC renters risk fines up to $1,000 just for posting short-term holiday sublet ads","p":"2026-12-30T15:24Z","fs":"2026-12-30T15:33Z","t":"2026-12-30T15:24Z","s":7,"g":{"fit":["city:New York City","topic:holiday"],"novelty":["new","published<24h"],"actionable":["price:$1"]},"b":["instagram"],"f":"t-e708b1da22","pr":"normal"},
     {"k":"d7cb78569144","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/thornton-park-host-new-years-eve-block-party-orlando-orange-ball-drop/EF634DMJXVACVJYYUM3TJF23EQ/","h":"Thornton Park to host New Year's Eve block party and Orlando Orange Ball Drop","p":"2026-12-30T15:16Z","fs":"2026-12-30T15:33Z","t":"2026-12-30T15:16Z","s":8,"g":{"fit":["city:Orlando","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:thornton park"]},"e":["thornton park"],"f":"t-6cd220e690","pr":"normal"},
@@ -454,10 +450,6 @@
     {"k":"cda755a4814c","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/first-alert-weather-light-snow-overnight-in-new-york-122926/","h":"First Alert Weather: Light snow overnight in New York - 12/29/26","p":"2026-12-29T23:01Z","fs":"2026-12-30T00:04Z","t":"2026-12-29T23:01Z","s":7,"g":{"fit":["city:New York City","topic:snow"],"novelty":["first","new","published<24h"],"actionable":["date:12/29"]},"f":"t-a285974b91","pr":"normal"},
     {"k":"687cb3a4755b","c":"Washington DC","o":"wtop.com","n":"WTOP (DC)","u":"https://wtop.com/dc/2026/12/web-article-how-6-small-businesses-at-dcs-union-station-embrace-kwanzaa-principles-year-round/","h":"How 6 small businesses at DC's Union Station embrace Kwanzaa principles year-round","p":"2026-12-29T22:53Z","fs":"2026-12-29T23:04Z","t":"2026-12-29T22:53Z","s":4,"g":{"fit":["city:Washington DC","topic:kwanzaa"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"07692220c8e5","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/free-gatsby-era-garden-30-minutes-nyc-still-january-3/","h":"This free Gatsby-era garden just 30 minutes from NYC is still glowing with thousands of holiday lights — but only until…","p":"2026-12-29T22:21Z","fs":"2026-12-29T23:04Z","t":"2026-12-29T22:21Z","s":6,"g":{"fit":["city:New York City","topic:holiday lights,holiday,light display"],"novelty":["published<24h"],"actionable":["date:january 3","price:free"]},"b":["instagram"],"f":"t-fbfc8e8ef1","pr":"normal"},
-    {"k":"e506f72947c5","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/what-bexar-countys-nonprofits-have-taught-me/","h":"What Bexar County's nonprofits have taught me","p":"2026-12-29T21:00Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T21:00Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","2026","published<24h"],"actionable":["date:december 29"]},"f":"t-1596fa0a0b","pr":"normal"},
-    {"k":"f360e4461c12","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/san-diego-turns-recycled-christmas-trees-into-free-mulch-for-residents","h":"San Diego turns recycled Christmas trees into free mulch for residents","p":"2026-12-29T20:37Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T20:37Z","s":5,"g":{"fit":["city:San Diego","topic:christmas"],"novelty":["published<24h"],"actionable":["price:free"]}},
-    {"k":"bfaa3ff42c39","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/lexington-candy-shop-1925-luncheonette-nyc/","h":"NYC's oldest family-owned luncheonette hasn't changed its interior since 1948 — with hand-mixed Coca-Cola, vintage boot…","p":"2026-12-29T20:04Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T20:04Z","s":5,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":["date:today"]}},
-    {"k":"28614969193e","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/crime/2026/12/29/2-men-sought-in-brawl-after-bears-vs-packers-game-on-christmas-day","h":"2 men sought in brawl after Bears vs. Packers game on Christmas Day","p":"2026-12-29T19:13Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T19:13Z","s":3,"g":{"fit":["city:Chicago (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"2d250578ddfb","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/mohonk-mountain-house-cliffside-ice-skating-rink/","h":"Just 90 minutes from NYC, this 1869 Victorian castle has an open-air cliffside skating rink — with a 39-foot stone fire…","p":"2026-12-29T18:06Z","fs":"2026-12-29T18:46Z","t":"2026-12-29T18:06Z","s":7,"g":{"fit":["city:New York City","topic:skating rink,snow"],"novelty":["first","published<24h"],"actionable":["price:$3"]},"f":"t-7a42bd428f","pr":"normal"}
+    {"k":"e506f72947c5","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/what-bexar-countys-nonprofits-have-taught-me/","h":"What Bexar County's nonprofits have taught me","p":"2026-12-29T21:00Z","fs":"2026-12-29T21:04Z","t":"2026-12-29T21:00Z","s":7,"g":{"fit":["city:San Antonio","family:family"],"novelty":["first","2026","published<24h"],"actionable":["date:december 29"]},"f":"t-1596fa0a0b","pr":"normal"}
   ]
 }
