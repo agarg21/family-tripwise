@@ -10,6 +10,7 @@ import { CHRISTMAS_UNTIL, holidayGuides, siteHeader, siteFooter } from "./site-c
 import { easternDate } from "./sitemap.mjs";
 import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 
 const imageLock = JSON.parse(readFileSync(new URL("../images/commons-images.lock.json", import.meta.url), "utf8"));
 // Free licences only: no NonCommercial or NoDerivatives photos (OWNER D17).
@@ -1478,7 +1479,12 @@ function totalSection(check) {
   return `<p><strong>Not observed. Check live.</strong> We did not see a total for a family of 4 on named dates on the official site, so we show none. Use the terms above and the checklist below when you price your own dates.</p>`;
 }
 
+// Owner D90: a deal page names a competing guide as a source in plain text, never as a link.
 export function dealCheckPage(checks, check, today = easternDate()) {
+  return unlinkCompetitorGuides(dealCheckPageLinked(checks, check, today));
+}
+
+function dealCheckPageLinked(checks, check, today) {
   const problems = validateDealChecks(checks, { today });
   if (problems.length) throw new Error(`deal-checks.json is not publishable:\n${problems.join("\n")}`);
   const ended = isEnded(check, today);

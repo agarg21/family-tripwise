@@ -48,7 +48,9 @@ export const COMPETITOR_GUIDES = {
   "nycwithneko.com": "New York with Neko",
   "nycguestguide.com": "NYC Guest Guide",
   "horizonwesthappenings.com": "Horizon West Happenings",
-  "goparkday.com": "GoParkDay"
+  "goparkday.com": "GoParkDay",
+  "onthesnow.com": "OnTheSnow",
+  "wdwinfo.com": "WDW Info"
 };
 
 export const COMPETITOR_GUIDE_DOMAINS = Object.keys(COMPETITOR_GUIDES);
