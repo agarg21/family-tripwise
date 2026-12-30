@@ -195,7 +195,10 @@ ${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(
   // R11 (owner session 12-29): NOAA's first issue of a period is often revised hours later (Hunter 16.1 in. -> 4.3 in.;
   // snowcam SC9: 103 of 2,345 resort-days moved by 3 in. or more). Until the feed's fetched_at is 6 hours past period_end
   // (or unknown), the line leads with "fresh snow" and gives the number only as an early estimate, often revised.
-  const early = !((Date.parse(o.fetched_at ?? "") - Date.parse(o.period_end)) / 60000 >= OBSERVED_FINAL_MIN);
+  // DR6 (snowcam 45c36c2, 12-30): the feed now says which NOAA issue it carries: `settled` (true once the file's
+  // `issued_at` is 6 h or more past period_end) wins; else `issued_at`; fetched_at only for feeds without either.
+  const early = typeof o.settled === "boolean" ? !o.settled
+    : !((Date.parse(o.issued_at ?? o.fetched_at ?? "") - Date.parse(o.period_end)) / 60000 >= OBSERVED_FINAL_MIN);
   if (early) return x < 1
     ? `<strong>Already fallen:</strong> ${x < 0.1 ? "no new snow" : "under 1 in."} ${to} (early ${noaa}, often revised).`
     : `<strong>Already fallen:</strong> <strong>fresh snow</strong> ${to} (early ${noaa}: about ${Math.round(x)} in., often revised).`;

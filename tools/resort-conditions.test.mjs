@@ -1217,6 +1217,12 @@ test("SC3: NOAA's last-24-hours line shows only where the resort gave no number 
     assert.doesNotMatch(early, /About 20 in\. fell|Already fallen/, "no first-issue number in the headline");
     assert.match(early, /New snow Light/, "an early number never hides the cam's word");
   }
+  // DR6 (snowcam 45c36c2): `settled`, else `issued_at`, decides; a late refetch of an unrevised first issue stays early.
+  const settledLine = (o) => visible(observedLine(obs(o), r, at)).replace(/\s+/g, " ");
+  assert.match(settledLine({ settled: false, issued_at: "2026-12-19T14:00:00Z", fetched_at: "2026-12-19T18:05:00Z" }), /early NOAA\sestimate ?: about 20 in\./, "settled false wins over a late fetched_at");
+  assert.match(settledLine({ settled: true, issued_at: "2026-12-19T18:01:00Z", fetched_at: "2026-12-19T18:05:00Z" }), /Already fallen: about 20 in\./, "settled true: the number");
+  assert.match(settledLine({ issued_at: "2026-12-19T14:00:00Z", fetched_at: "2026-12-19T18:05:00Z" }), /early NOAA/, "no settled: issued_at, not fetched_at");
+  assert.match(settledLine({ issued_at: "2026-12-19T18:00:00Z", fetched_at: "2026-12-19T18:05:00Z" }), /Already fallen: about 20 in\./, "issued 6 h after period_end: settled");
   assert.match(visible(observedLine(obs({ fetched_at: "2026-12-19T14:20:00Z" }), r, at)).replace(/\s+/g, " "), /Already fallen: fresh snow in the 24 hours to 7:00am ET Dec\s19 \(early NOAA\sestimate ?: about 20 in\., often revised\)\./);
   assert.match(visible(observedLine(obs({ snow_24h_in: 0.4, fetched_at: undefined }), r, at)), /under 1 in\.\s+in the 24 hours[\s\S]*early\s+NOAA\sestimate ?, often revised/);
   assert.match(visible(observedLine(obs({ snow_24h_in: 0, fetched_at: undefined }), r, at)), /no new snow in the 24 hours[\s\S]*early\s+NOAA\sestimate ?, often revised/);
