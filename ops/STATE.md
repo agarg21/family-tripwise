@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=16
-run: none
+run: {id: 2026-12-30T17:04:27Z, started_at: 2026-12-30T17:04:27Z}
 last_public_release: ac97d6bf 12-30 16Z LEGOLAND NY ended-pass page (picks 12-21 row 1); before: 70c6342e G27 ski city status
 active: none
 
