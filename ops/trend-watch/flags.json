@@ -74,6 +74,111 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-8339c0c3a1",
+      "city": "New York City",
+      "title": "NYC parents still love Noah and Leah. But the Knicks and Mamdani have fans, too.",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/nyc-parents-still-love-noah-and-leah-but-the-knicks-and-mamdani-have-fans-too",
+          "published": "2026-12-30T19:46Z"
+        }
+      ],
+      "first_seen": "2026-12-30T20:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:parents"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:wednesday"
+        ]
+      },
+      "matched_terms": [
+        "parents",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f9c454c622",
+      "city": "Chicago",
+      "title": "The Chicago live NYE celebration is almost here—what to know if you're heading downtown for the festivities",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/chicagos-nye-celebration-2027-navy-pier-know-before-you-go/",
+          "published": "2026-12-30T19:53Z"
+        }
+      ],
+      "first_seen": "2026-12-30T20:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:new year's eve,fireworks,drone show"
+        ],
+        "novelty": [
+          "new",
+          "this year",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "fireworks",
+        "drone show",
+        "new",
+        "this year"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-fa7e9243ff",
+      "city": "Orlando",
+      "title": "Walt Disney World to cut spousal health benefits starting 2027",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (theme parks)",
+          "url": "https://www.clickorlando.com/theme-parks/2026/12/30/walt-disney-world-to-cut-spousal-health-benefits-starting-2027/",
+          "published": "2026-12-30T19:48Z"
+        }
+      ],
+      "first_seen": "2026-12-30T20:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:disney"
+        ],
+        "novelty": [
+          "this year",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:jan. 1",
+          "place:walt disney world"
+        ]
+      },
+      "matched_terms": [
+        "disney",
+        "this year"
+      ],
+      "score": 8,
+      "priority": "normal",
+      "disney_specific": true
     }
   ],
   "source_alerts": [
