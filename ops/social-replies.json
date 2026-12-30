@@ -1,0 +1,13 @@
+{
+  "note": "Owner-approved replies under our own posts, sent by tools/social-reply.mjs in social-post.yml. One entry per approved reply; a receipt in ops/social-receipts/replies/ means never again. Remove entries once their receipt is final.",
+  "replies": [
+    {
+      "id": "2026-12-22-orlando-sunset-walk-noon-year-2026-threads-rsvp",
+      "approval": "D91",
+      "platform": "threads",
+      "receipt": "ops/social-receipts/2026-12-22/2026-12-22-orlando-sunset-walk-noon-year-2026--threads.json",
+      "message": "Update Dec 25: Sunset Walk now admits only free Eventbrite RSVPs or tickets for the Dec 31 Noon Year party, so RSVP before you go.",
+      "not_after": "2026-12-31T10:00:00-05:00"
+    }
+  ]
+}
