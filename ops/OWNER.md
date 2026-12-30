@@ -41,8 +41,8 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D86 (12-29): Approved: ski morning read (S7).
 - D87 (12-29): Approved: 5 cheapest-time pages (docs/plan/cheapest-time-pages-2027-01.md; G26).
 - D88 (12-29): Approved: /news/ section and three new page types (free museum days, theme parks with small kids, flying with a baby), made by two extra scheduled runs (news lane, page lane); pace, reviews, gates: docs/plan/scale-tracks-2026-12-29.md. No resort pages (D84), no paid links.
-- D89 (12-29): Approved: a news story may re-read its official page the same day (one extra read; AGENTS Sources); operator prompt updated for the two lanes.
 - D90 (12-29): Approved: no links to competing travel guides; official sources first; clean up the 23 pages that have them (docs/plan/no-competitor-links-2026-12-29.md; G27).
+- D91 (12-30): Approved: A8 replies (Facebook done; Threads: QUEUE NOW 0); A7 (ended deal pages judged without shareability; release LEGOLAND NY, 3.60 with it, 4.00 without). O56: No, Club Med lapses.
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
@@ -50,4 +50,3 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 
 ## Open
 - O52 Open (owner): #9 go/no-go, #18 questions.
-- O56: release unpriced deal fixes at persona<4 (Club Med, to Jan 5)? Rec: yes.
