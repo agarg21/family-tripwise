@@ -6,6 +6,7 @@ import { upgradePriorityPages } from "./upgrade-priority-pages.mjs";
 import { createFamilyHotelPages } from "./page-generation/family-hotel-pages.mjs";
 import { cities, agePages } from "./page-generation/city-data.mjs";
 import { writeCancunResortPage } from "./page-generation/cancun-resort-page.mjs";
+import { unlinkCompetitorGuides } from "./page-generation/competitor-guides.mjs";
 import { writeOrlandoSuitePage } from "./page-generation/orlando-suite-page.mjs";
 import { writeOrlandoActivityPage } from "./page-generation/orlando-activity-page.mjs";
 import { writeWashingtonDcFamilyHotelsPage } from "./page-generation/washington-dc-family-hotels-page.mjs";
@@ -430,7 +431,7 @@ ${sourceList(city, isSanDiego ? sanDiegoSpecialistSources(city) : city.sources, 
 function writeSite(path, contents) {
   const full = join(outDir, path);
   mkdirSync(dirname(full), { recursive: true });
-  writeFileSync(full, path.endsWith(".html") ? selfHostImages(contents, path) : contents);
+  writeFileSync(full, path.endsWith(".html") ? unlinkCompetitorGuides(selfHostImages(contents, path)) : contents);
 }
 
 function aboutPage() {

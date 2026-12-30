@@ -1,3 +1,4 @@
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 import { readFileSync } from "node:fs";
 import { activityPath, checkedOn, sourceCheckedOn, activities, moreOutings, parkDays, sources, seaLifeTicket, admissionTariffs } from "./orlando-activity-data.mjs";
 const shortDate = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"}).replace(" ","\u00a0");
@@ -62,7 +63,7 @@ export function orlandoAdmissionSection() {
 <script id="admission-budget-basis" type="application/json">${basis}</script><script type="module" src="../shared/orlando-admission-form.mjs"></script></section>`;
 }
 export function orlandoActivityPage() {
-  return addHolidayLink(orlandoActivityPageBody(), activityPath);
+  return unlinkCompetitorGuides(addHolidayLink(orlandoActivityPageBody(), activityPath));
 }
 
 function orlandoActivityPageBody() {

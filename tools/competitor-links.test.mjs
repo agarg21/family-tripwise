@@ -6,7 +6,8 @@ import { join } from "node:path";
 // Owner D90 (2026-12-29): never link a competing travel guide; link the official page instead.
 // docs/plan/no-competitor-links-2026-12-29.md. Add a domain here once no page links it any more
 // (QUEUE G27 clean-up), so the rule then holds for every writer. Naming a source in plain text is fine.
-export const BLOCKED_DOMAINS = ["deeparrival.com"];
+import { COMPETITOR_GUIDE_DOMAINS, unlinkCompetitorGuides } from "./page-generation/competitor-guides.mjs";
+export const BLOCKED_DOMAINS = [...COMPETITOR_GUIDE_DOMAINS];
 
 function htmlFiles(dir) {
   const out = [];
@@ -39,4 +40,9 @@ test("no public page links a blocked competitor travel guide (owner D90)", () =>
     for (const url of blockedLinks(readFileSync(file, "utf8"))) bad.push(`${file}: ${url}`);
   }
   assert.deepEqual(bad, [], "link the official page instead (docs/plan/no-competitor-links-2026-12-29.md)");
+});
+
+test("unlinkCompetitorGuides keeps the source name in plain text and leaves other links alone", () => {
+  const html = '<a href="https://www.thrill-data.com/x" rel="nofollow">Thrill Data hours</a> · <a href="https://attractionsmagazine.com/y">EPCOT fireworks</a> · <a href="https://disneyworld.disney.go.com/">Disney</a> · <a href="https://mommypoppins.com/z">Mommy Poppins&#39; list</a>';
+  assert.equal(unlinkCompetitorGuides(html), '<span class="source-named">Thrill Data hours</span> · <span class="source-named">EPCOT fireworks (Attractions Magazine)</span> · <a href="https://disneyworld.disney.go.com/">Disney</a> · <span class="source-named">Mommy Poppins&#39; list</span>');
 });
