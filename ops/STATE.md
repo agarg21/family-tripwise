@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=3
-run: {id: 2026-12-30T07:03:54Z, started_at: 2026-12-30T07:03:54Z}
-last_public_release: b9539581 12-30 06Z ski DR6 (settled/issued_at early-estimate rule); before: 941f2eee G27 step 5
+today: 2026-12-30 transactions=5
+run: none
+last_public_release: c0eb0db1 12-30 07Z G27 step 7 (SD Christmas unlinks); before: 3f13b0f2 G27 step 6 (LV + Chicago teens)
 active: none
 
 ## Holds (what, unblock)
@@ -36,5 +36,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-30 07Z run (Dec 30 ET): G27 step 6 live 3f13b0f2: Vegas Unzipped, Vegas Guide, The Better Vacation, Casino Compass, Vegas Daily Drop, Las Vegas Then and Now, GetOut, Planet Whitley now plain-text named sources on LV things-to-do, itinerary, family hotels, Christmas and Chicago teens (upgraded pages and the LV hours box now go through the unlink). Step 7 live c0eb0db1: SanDiegoVille, Chula Vista Living on SD Christmas. Integrity PASS_WITH_P3 / PASS. NEXT: Fun Card refresh once deal-watch updates; G05 Dec 31 sweep after 06:00 ET; G26 Hawaii.
 - 12-30 06Z run (Dec 30 ET): ski DR6 live b9539581 (NOAA early-estimate line uses the feed's settled/issued_at; integrity PASS_WITH_P3, P3s fixed). Boston holds closed (Children's Museum stays Not confirmed; Disney On Ice $ gone). Deal check waits for deal-watch to show the SWO Flash Sale gone. NEXT: Fun Card refresh, G05 Dec 31 sweep, G26 Hawaii.
-- 12-30 05Z run (Dec 30 ET): G27 step 4 live 1e1f495d: 18 OnTheSnow links on the 4 city ski pages and the WDW Info link on the Disneyland resident deal page now plain-text named sources (deal pages now pass through unlinkCompetitorGuides). Step 5 live 941f2eee: Local Adventurer, FamilyFun Vegas, Vegas Always, Las Vegas Parents Club, Thousand Hills Vacations unlinked (LV + theme-park Christmas). Integrity PASS_WITH_P3 both. NEXT: G26 Hawaii + Dec 30 deal check from 06:00 ET; G05 sweep; G27 LV non-generated pages.
