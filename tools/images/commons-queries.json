@@ -1,22 +1,38 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
-  "limit": 24,
+  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-29: theme parks with small kids (page lane, D88).",
+  "limit": 14,
   "queries": [
     {
       "id": "d0",
-      "q": "Sleeping Beauty Castle Disneyland 2019"
+      "q": "Dollywood carousel"
     },
     {
       "id": "d1",
-      "q": "Sleeping Beauty Castle Anaheim"
+      "q": "Dollywood Express train"
     },
     {
       "id": "d2",
-      "q": "Pixar Pier Incredicoaster"
+      "q": "Dollywood theme park"
     },
     {
       "id": "d3",
-      "q": "Disneyland California Main Street castle"
+      "q": "Dollywood Wildwood Grove"
+    },
+    {
+      "id": "d4",
+      "q": "Cinderella Castle Magic Kingdom 2023"
+    },
+    {
+      "id": "d5",
+      "q": "Universal Orlando Hogwarts Castle"
+    },
+    {
+      "id": "d6",
+      "q": "Cedar Point carousel"
+    },
+    {
+      "id": "d7",
+      "q": "Cedar Point aerial"
     }
   ]
 }
