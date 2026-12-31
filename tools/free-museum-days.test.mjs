@@ -83,8 +83,11 @@ test("Denver: dates in order, no residency rule, one child price, and the zoo's 
   assert.equal(venues.find((v) => v.id === "nature-science").cost.text, "$98");
   assert.match(html, /\$44 for Colorado residents/);
   // Chatfield Farms is free for the winter only, so its row ends with the offer.
-  assert.match(html, /Chatfield Farms<small>/);
-  assert.doesNotMatch(freeMuseumPage("denver", "2027-03-01"), /Chatfield Farms<small>/);
+  assert.match(html, /Chatfield Farms<\/a><small>/);
+  assert.doesNotMatch(freeMuseumPage("denver", "2027-03-01"), /Chatfield Farms<\/a><small>/);
+  // The small-kids pick never points at an evening-only night, and each zoo date carries its own ticket release day.
+  assert.match(freeMuseumPage("denver", "2027-02-08"), /Best with small kids<\/span><strong>Nature &amp; Science<\/strong><small>Mon, Apr 5/);
+  assert.match(html, /Denver Zoo<\/a> <span class="holiday-nowrap">at your ticket time<\/span> · online tickets from Feb 11/);
 });
 
 test("passed dates drop off, unposted weekly dates are marked, and a page still builds when every offer has ended", () => {

@@ -58,7 +58,7 @@ export function freeMuseumData(slug, today = easternDate()) {
   const venues = r.venues.map((venue) => {
     // `standing`: a free hour that repeats most days (weekday afternoons); it stays out of the dated table so it can't flood it.
     const v = { ...venue, standing: venue.standing && isLive(venue.standing, today) ? venue.standing : null };
-    const days = v.free.flatMap((o) => offerDates(o).map((date) => ({ date, hours: o.hours, who: o.who, special: !!o.special, unposted: !!o.posted_until && date > o.posted_until })))
+    const days = v.free.flatMap((o) => offerDates(o).map((date) => ({ date, hours: o.hours, who: o.who, special: !!o.special, unposted: !!o.posted_until && date > o.posted_until, tag: o.tag })))
       .filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date));
     // Only the residents' hours are left: the saving is the residents' price, not the visitors'.
     if (v.price?.city_basis && !days.length && v.standing) v.price = { ...v.price, ...v.price.city, city: undefined, basis: v.price.city_basis };
@@ -110,16 +110,17 @@ export function freeMuseumPage(slug, today = easternDate()) {
   const saves = (v) => (v.cost ? `Saves ${v.cost.text}${v.price.floor ? "" : " for a family of 4"}${cityLine(v) ? ` (${cityLine(v)})` : ""}.` : "");
   const flag = (d) => `${d.special ? ", holiday hours" : ""}${d.unposted ? ", date not posted yet" : ""}`;
   const nb = (html) => html.replace(/\b\d[\d:]*(?:am|pm)?-\d[\d:]*(?:am|pm)?\b/g, (m) => `<span class="holiday-nowrap">${m}</span>`);
-  const kidsDay = kidsVenue?.days[0] ?? null;
+  // `skip`: dates that don't suit small kids, such as evening-only free nights.
+  const kidsDay = kidsVenue?.days.find((d) => !kids.skip?.includes(d.date)) ?? null;
   const nbTime = (t) => `<span class="holiday-nowrap">${e(t)}</span>`;
   const chips = [
     ...(next ? [chip(`Next free day${r.gap_note && isLive(r.gap_note, today) ? " we confirmed" : ""}${hasState && next.items.every((i) => i.who === next.items[0].who && restricted(i.who)) ? ` for ${e(r.who_labels ? whoText(r, next.items[0].who) : `${r.state} residents`)}` : ""}`, `${e(dayLabel(next.date))}`,
       `${e(next.items.map((i) => `${i.v.short}${next.items.length > 1 && i.unposted ? " (date not posted yet)" : ""}`).join(" + "))}${next.items.length === 1 && next.items[0].hours ? `, ${e(next.items[0].hours)}` : ""}${next.items.length === 1 ? flag(next.items[0]) : ""}.${next.items.length === 1 ? ` ${e(saves(next.items[0].v))}` : ""}${mixed && next.items.every((i) => !restricted(i.who)) ? " Open to anyone." : ""}${next.items.length === 1 && next.items[0].v.chip_note && isLive(next.items[0].v.chip_note, today) ? ` ${e(next.items[0].v.chip_note.text)}` : ""}`)] : []),
     ...(!r.visitor_chip.venue || venues.some((v) => v.id === r.visitor_chip.venue) ? [chip(e(r.visitor_chip.label), e(r.visitor_chip.strong), e(r.visitor_chip.small))] : []),
-    ...(kidsVenue ? [chip(e(kids.label), e(kidsVenue.short), `${e(dayLabel(kidsDay.date))}, ${e(kidsDay.hours)}${flag(kidsDay)}. ${e(kids.small)}`)] : [])
+    ...(kidsDay ? [chip(e(kids.label), e(kidsVenue.short), `${e(dayLabel(kidsDay.date))}, ${e(kidsDay.hours)}${flag(kidsDay)}. ${e(kids.small)}`)] : [])
   ];
-  const item = (i) => `<span class="holiday-plan-step">${link(i.v)} ${i.hours ? nbTime(i.hours) : "(check hours)"}${mixed && restricted(i.who) ? ` · ${e(whoText(r, i.who))}` : ""}${i.v.row_note ? ` · ${e(i.v.row_note)}` : ""}${i.v.book_tag ? ` · ${e(i.v.book_tag)}` : ""}${i.special ? " · holiday hours" : ""}${i.unposted ? " · date not posted yet" : ""}</span>`;
-  const shown = days.slice(0, TABLE_DAYS);
+  const item = (i) => `<span class="holiday-plan-step">${link(i.v)} ${i.hours ? nbTime(i.hours) : "(check hours)"}${mixed && restricted(i.who) ? ` · ${e(whoText(r, i.who))}` : ""}${i.v.row_note ? ` · ${e(i.v.row_note)}` : ""}${i.tag ?? i.v.book_tag ? ` · ${e(i.tag ?? i.v.book_tag)}` : ""}${i.special ? " · holiday hours" : ""}${i.unposted ? " · date not posted yet" : ""}</span>`;
+  const shown = days.slice(0, r.table_days ?? TABLE_DAYS);
   const dayRows = shown.map((d) => `              <tr><th scope="row" class="holiday-nowrap">${e(dayLabel(d.date))}</th><td>${d.items.map(item).join("")}</td></tr>`).join("\n");
   // One next date per group that can use it, so a visitor never reads a residents-only date as theirs.
   const nextFree = (v) => {
@@ -130,14 +131,14 @@ export function freeMuseumPage(slug, today = easternDate()) {
   };
   const saveRows = [...venues].sort((a, b) => (b.cost?.n ?? -1) - (a.cost?.n ?? -1)).map((v) => `              <tr><th scope="row">${link(v)}<small>${e(v.what)}</small><small class="holiday-when-inline">Next free: ${e(nextFree(v))}</small></th><td class="holiday-when">${e(nextFree(v))}</td><td class="holiday-cost">${v.cost ? `${e(v.cost.text)}${cityLine(v) ? `<small>${e(cityLine(v))}</small>` : ""}` : "<small>Price not posted</small>"}</td></tr>`).join("\n");
   const visitorCost = (x) => (x.cost === 0 ? "Free" : `$${Math.round(2 * x.adult + 2 * (x.child ?? 0))}`);
-  const visitorRows = r.visitors.rows.filter((x) => isLive(x, today)).map((x) => `              <tr><th scope="row">${e(x.name)}<small>${nb(e(x.note))}</small></th><td class="holiday-cost">${e(visitorCost(x))}</td></tr>`).join("\n");
-  const sources = (facts) => { const seen = new Map(); for (const f of facts) if (!seen.has(f.url)) seen.set(f.url, f); return [...seen].map(([u, f]) => `<a href="${e(u)}">${e(new URL(u).hostname.replace(/^www\./, ""))}</a> (read ${e(md(f.read))}${f.copy_undated ? ", saved copy without a date" : ""})`).join(", "); };
+  const visitorRows = r.visitors.rows.filter((x) => isLive(x, today)).map((x) => `              <tr><th scope="row">${x.url ? `<a href="${e(x.url)}">${e(x.name)}</a>` : e(x.name)}<small>${nb(e(x.note))}</small></th><td class="holiday-cost">${e(visitorCost(x))}</td></tr>`).join("\n");
+  const sources = (facts) => { const seen = new Map(); for (const f of facts) if (!seen.has(f.url)) seen.set(f.url, f); return [...seen].map(([u, f]) => `<a href="${e(u)}">${e(new URL(u).hostname.replace(/^www\./, ""))}</a> (read ${e(md(f.read))}${f.copy_undated ? ", saved copy, no date" : ""})`).join(", "); };
   const listed = (v) => v.days.filter((d) => v.free.some((o) => o.dates && offerDates(o).includes(d.date))).map((d) => d.date);
   const card = (v) => {
     const all = listed(v), special = v.days.filter((d) => d.special);
     const shownDates = all.length > 8 ? all.slice(0, 8) : all;
     const nextText = all.length > 1 && !special.length ? ` Next: ${compactDates(shownDates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")}${all.length > shownDates.length ? " and more below" : ""}.` : "";
-    const who = venueWho(v).map((w) => (restricted(w) ? `${whoText(r, w)}${v.who_when?.[w] ? ` ${v.who_when[w]}` : ""}.` : v.who_when?.everyone ? `Everyone ${v.who_when.everyone}.` : "Everyone. Its page sets no residency rule.")).join(" ");
+    const who = v.who_text ?? venueWho(v).map((w) => (restricted(w) ? `${whoText(r, w)}${v.who_when?.[w] ? ` ${v.who_when[w]}` : ""}.` : v.who_when?.everyone ? `Everyone ${v.who_when.everyone}.` : "Everyone. Its page sets no residency rule.")).join(" ");
     return `          <article class="holiday-card" id="${e(v.id)}">
             <h3>${e(v.name)}</h3>
             <p class="holiday-place">${e(v.what)}</p>
@@ -186,7 +187,7 @@ ${shown.length ? `      <section class="container page-section" aria-labelledby=
         <h2 id="free-dates-title">The next free days${hasState && !mixed ? ` (${e(r.state)} residents)` : ""}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table holiday-table-days">
-            <caption>${shown.length === 1 ? "The next free date" : `The next ${shown.length} free dates`}${shown.some((d) => d.items.some((i) => i.unposted || i.v.row_note || !i.hours)) ? "; check the ones we marked" : ""}.${mixed ? " Open to everyone unless marked." : ""} Later dates are in each museum's card.</caption>
+            <caption>${shown.length === 1 ? "The next free date" : `The next ${shown.length} free dates`}${shown.some((d) => d.items.some((i) => i.unposted || i.v.row_note || !i.hours)) ? `; ${e(r.caption_note ?? "check the ones we marked")}` : ""}.${mixed ? " Open to everyone unless marked." : ""}${days.length > shown.length ? " Later dates are in each museum's card." : ""}</caption>
             <thead><tr><th scope="col">Day</th><th scope="col">Free that day</th></tr></thead>
             <tbody>
 ${dayRows}
@@ -226,13 +227,13 @@ ${visitorRows}
         </ul>` : ""}
         <p class="holiday-note">Sources: ${sources([...r.visitors.facts, ...(r.boa ? [r.boa.fact] : [])])}.</p>
       </section>
-      <section class="container page-section" aria-labelledby="free-cards-title">
+${venues.length ? `      <section class="container page-section" aria-labelledby="free-cards-title">
         <h2 id="free-cards-title">Museum by museum</h2>
         <div class="holiday-cards">
 ${venues.map(card).join("\n")}
         </div>
       </section>
-${unconfirmed.length ? `      <section class="container page-section" aria-labelledby="free-unconfirmed-title">
+` : ""}${unconfirmed.length ? `      <section class="container page-section" aria-labelledby="free-unconfirmed-title">
         <h2 id="free-unconfirmed-title">${e(r.unconfirmed_title ?? "Reported, but check first")}</h2>
 ${r.unconfirmed_intro ? `        <p>${e(r.unconfirmed_intro)}</p>
 ` : ""}        <ul class="holiday-picks">
