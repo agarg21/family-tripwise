@@ -1598,7 +1598,21 @@
         "when": "Nightly to Jan 3 (closed Dec 25) in Henderson, Las Vegas area, mostly 5-10 p.m.; Santa daily to Dec 23.",
         "cost": "$3 a person, under 2 free: $12 for a family of 4. Santa photos from $35.",
         "catch": "Santa line closes 9 p.m.; park only in Ethel M or Smith's lots (others tow)."
-      }
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-24",
+          "title": "Ethel M Holiday Cactus Garden Lights: $12 for a family of 4, to Jan 3",
+          "cost": "$3 a person, cash or card (proceeds go to Help of Southern Nevada and Three Square Food Bank); children under 2 and adults 65 and up free, so 2 adults + 2 kids aged 2 and up pay $12.",
+          "booking": "No reservations needed for the garden.",
+          "family": "Santa's visits ended Dec 23. Park in an Ethel M lot or the Smith's lot across the street; Ethel M says cars in nearby business-park lots are towed. No pets (cactus); we saw no stroller notes.",
+          "post": {
+            "when": "Nightly to Jan 3 in Henderson, Las Vegas area, mostly 5-10 p.m.; 8 p.m. close Dec 31 and Jan 1.",
+            "cost": "$3 a person, under 2 free: $12 for a family of 4.",
+            "catch": "Park only in Ethel M or Smith's lots (others tow)."
+          }
+        }
+      ]
     },
     {
       "id": "lv-magical-forest-2026",
