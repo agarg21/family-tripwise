@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { bostonItineraryPath, bostonItineraryCheckedOn, bostonVenues, bostonTransit, bostonItineraryPage, bostonItineraryMaintenance } from "./page-generation/boston-itinerary-page.mjs";
+import { bostonItineraryPath, bostonItineraryCheckedOn, bostonVenues, bostonTransit, bostonTrailSources, bostonItineraryPage, bostonItineraryMaintenance } from "./page-generation/boston-itinerary-page.mjs";
 import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
@@ -62,9 +62,9 @@ test("maintenance clock is dated and never renews facts", () => {
   assert.equal(bostonItineraryMaintenance("2026-10-26").evidence_state, "not-yet-observed-at-report-date");
   const after = bostonItineraryMaintenance("2026-12-20");
   assert.equal(after.automatic_fact_renewal, false);
-  assert.ok(after.official.filter((row) => row.checked_on <= "2026-12-20").every((row) => row.freshness.state === (row.checked_on === "2026-12-05" ? "review-due" : "within-review-interval")));
+  assert.ok(after.official.filter((row) => row.checked_on <= "2026-12-20").every((row) => row.freshness.state === (["2026-12-05", "2026-11-14"].includes(row.checked_on) ? "review-due" : "within-review-interval")));
   assert.ok(bostonItineraryMaintenance("2026-12-26").official.filter((row) => row.checked_on === "2026-12-25").every((row) => row.freshness.state === "within-review-interval"));
-  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25" };
+  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25", ...Object.fromEntries(bostonTrailSources.map(([url, , on]) => [url, on])) };
   assert.ok(after.official.every((row) => row.checked_on === (later[row.url] ?? "2026-12-05")));
   assert.ok(bostonItineraryMaintenance("2026-12-14").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
   assert.ok(bostonItineraryMaintenance("2026-12-05").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
@@ -75,4 +75,15 @@ test("Swan Boats facts keep their source labels; Aquarium price line carries no 
   assert.match(card, /the operator says it reopens Saturday, April 17, 2027/i);
   assert.match(card, /no year stated/);
   assert.doesNotMatch(html, /did not load for us/);
+});
+
+test("Freedom Trail swap cites the official Trail and NPS pages and claims no price, time or stroller verdict", () => {
+  assert.match(html, /site 15 of 16 on the 2\.5-mile, red-lined Freedom Trail/);
+  assert.match(html, /Junior Ranger badge/);
+  for (const [url] of bostonTrailSources) assert.ok(html.includes(url.replace(/&/g, "&amp;")), url);
+  assert.match(html, /Freedom Trail facts:<\/strong>[^<]*<a[^>]*>Freedom Trail Foundation visit page<\/a> and <a[^>]*>its 2025 brochure<\/a>, read December 31, 2026; the <a[^>]*>National Park Service Junior Ranger page<\/a> as of November 14, 2026/);
+  const card = html.match(/<article class="quick-pick"><span>Add the Freedom Trail on Day 3<\/span><p>([^<]*)<\/p>/)[1];
+  assert.match(card, /finish its checklist/);
+  assert.doesNotMatch(card, /\$|\bfree\b|minute|hour|stroller/i);
+  assert.match(html, /no walking time or stroller advice, and no handbook price/);
 });

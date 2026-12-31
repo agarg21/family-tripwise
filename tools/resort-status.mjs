@@ -6,7 +6,7 @@
 // guess one. Output: tools/page-generation/resort-status.json, one entry per resort, dated.
 //
 // Run during lift hours (the workflow runs at 18:31 UTC: 1:31 pm ET, 11:31 am MT, 10:31 am PT; plus the S7 morning
-// pilot, 8:00-9:45am ET, five Eastern resorts into resort-status-morning.json), since
+// pilot, 9:10-9:45am ET, five Eastern resorts into resort-status-morning.json), since
 // Vail Resorts pages show 0 lifts open overnight.
 import fs from "node:fs";
 import path from "node:path";
@@ -21,16 +21,18 @@ export const OUT = path.join(ROOT, "tools/page-generation/resort-status.json");
 // Snow-report lines (new snow, base depth, open/closed, surface), kept short and dated so the next parsers are written
 // from each resort's real wording (owner D63: open/closed, new snow and base depth on the pages). Not shown on pages.
 export const LINES_OUT = path.join(ROOT, "tools/page-generation/resort-status-lines.json");
-// S7 morning read (owner D86, 2026-12-29): a second read for Eastern and Midwest resorts, about 8:00-9:45am ET.
+// S7 morning read (owner D86, 2026-12-29): a second read for Eastern and Midwest resorts, about 8:00-9:45am ET (plan); this reader uses 9:10-9:45, after first lift.
 // Pilot first ("start with 5 resorts for a day, compare with the resort pages by eye"): these five only, written to
 // their own file that no page reads yet, so the afternoon read (OUT) stays the only answer pages show.
 export const MORNING_OUT = path.join(ROOT, "tools/page-generation/resort-status-morning.json");
 export const MORNING_PILOT = ["hunter-mountain", "mount-snow", "killington", "holiday-valley", "seven-springs"];
 const MORNING_KEEP = 14; // reads kept per resort, for the by-eye comparison with the afternoon read
-// Which read an ET clock time belongs to: afternoon 12:30-15:29 (D57), morning 08:00-09:45 (D86), else none.
+// Which read an ET clock time belongs to: afternoon 12:30-15:29 (D57), morning 09:10-09:45 (D86), else none.
+// Morning starts 09:10, after first lift at all five pilot resorts (latest 9am; Dec 31 08:04 read had Hunter and Seven
+// Springs at 0 lifts before opening: docs/research/ski-morning-read-compare-2026-12-31.md).
 export function readWindow(time) {
   if (time >= "12:30" && time <= "15:29") return "afternoon";
-  if (time >= "08:00" && time <= "09:45") return "morning";
+  if (time >= "09:10" && time <= "09:45") return "morning";
   return null;
 }
 // Denied reads only, so a page one read was refused is parked for the other read too.
@@ -38,16 +40,28 @@ export const deniedOnly = (reads) => Object.fromEntries(Object.entries(reads ?? 
 // This read's previous entries, with the other read's denials laid over them (a denial wins over an older ok read; a
 // denied URL is never read again, so no later ok read at that URL exists).
 export const parkedFor = (own, other) => ({ ...(own ?? {}), ...deniedOnly(other) });
+// S7 step 3: each pilot resort's first lift by date, from its own hours page (resort-first-lift.json, read 2026-12-31).
+// Returns { time, kind } or null when no quoted rule covers that date (unknown: the read goes ahead and records none).
+export const FIRST_LIFT = path.join(ROOT, "tools/page-generation/resort-first-lift.json");
+const DAY_NAMES = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+export function firstLiftOn(entry, date) {
+  if (!entry?.rules || !/^\d{4}-\d{2}-\d{2}$/.test(date ?? "")) return null;
+  const day = DAY_NAMES[new Date(`${date}T12:00:00Z`).getUTCDay()];
+  const rule = entry.rules.find((r) => (r.dates ? r.dates.includes(date) : true) && (r.from ? date >= r.from : true) && (r.to ? date <= r.to : true) && (r.days ? r.days.includes(day) : true) && (r.dates || r.from || r.to || r.days));
+  return rule && /^\d{2}:\d{2}$/.test(rule.time) ? { time: rule.time, kind: entry.kind === "resort" ? "resort" : "lift" } : null;
+}
+// The plan's "skip a resort whose lifts open later than the read": true only when a known first lift is after the read time.
+export const beforeFirstLift = (first, time) => Boolean(first && time && time < first.time);
 // Merge a morning read into the pilot file: newest read per resort plus a short dated history (lifts, trails, time).
 // A morning 0 is kept as read; it may mean "not updated yet" (D86), so nothing here turns it into "no lifts open".
 export function mergeMorning(prev, fresh) {
   const resorts = { ...(prev?.resorts ?? {}) };
   for (const [slug, v] of Object.entries(fresh)) {
-    const row = { date: v.read_et?.date, time: v.read_et?.time, kind: v.kind ?? "ok", ...(v.lifts ? { lifts: v.lifts } : {}), ...(v.trails ? { trails: v.trails } : {}), ...(v.today_words ? { today_words: v.today_words.state } : {}) };
+    const row = { date: v.read_et?.date, time: v.read_et?.time, kind: v.kind ?? "ok", ...(v.lifts ? { lifts: v.lifts } : {}), ...(v.trails ? { trails: v.trails } : {}), ...(v.today_words ? { today_words: v.today_words.state } : {}), ...(v.first_lift ? { first_lift: v.first_lift } : {}) };
     const history = [row, ...(resorts[slug]?.history ?? []).filter((h) => h.date !== row.date)].slice(0, MORNING_KEEP);
     resorts[slug] = { latest: v, history };
   }
-  return { note: "S7 morning pilot (D86): read about 8:00-9:45am ET by tools/resort-status.mjs for five Eastern resorts. Not shown on pages; compare with resort-status.json (afternoon read). A morning 0 can mean the page is not updated yet.", resorts };
+  return { note: "S7 morning pilot (D86): read about 9:10-9:45am ET by tools/resort-status.mjs for five Eastern resorts. Not shown on pages; compare with resort-status.json (afternoon read). A morning 0 can mean the page is not updated yet.", resorts };
 }
 const SNOW_LINE = /\b(new snow|snowfall|fresh snow|overnight|24[ -]?h(ou)?rs?|48[ -]?h(ou)?rs?|72[ -]?h(ou)?rs?|7[ -]?day|base depth|base|mid[- ]mountain|summit|season (total|to date)|surface|conditions|open(ing)? (for|day|today)|closed|operating status|status)\b/i;
 export function snowLines(text) {
@@ -354,11 +368,16 @@ async function main() {
   if (readKind === "morning") {
     // S7 pilot: at most one morning read per resort per ET day; pages and the afternoon file are not touched.
     const prevM = fs.existsSync(MORNING_OUT) ? JSON.parse(fs.readFileSync(MORNING_OUT, "utf8")) : { resorts: {} };
-    const dueM = Object.fromEntries(MORNING_PILOT.filter((slug) => resorts[slug]?.status_page && prevM.resorts?.[slug]?.latest?.read_et?.date !== today).map((slug) => [slug, resorts[slug]]));
+    const firsts = fs.existsSync(FIRST_LIFT) ? JSON.parse(fs.readFileSync(FIRST_LIFT, "utf8")).resorts ?? {} : {};
+    const firstOf = Object.fromEntries(MORNING_PILOT.map((slug) => [slug, firstLiftOn(firsts[slug], today)]));
+    const early = MORNING_PILOT.filter((slug) => beforeFirstLift(firstOf[slug], time));
+    if (early.length) console.log(`morning pilot: skipped before first lift: ${early.map((s) => `${s} (${firstOf[s].time})`).join(", ")}`);
+    const dueM = Object.fromEntries(MORNING_PILOT.filter((slug) => !early.includes(slug) && resorts[slug]?.status_page && prevM.resorts?.[slug]?.latest?.read_et?.date !== today).map((slug) => [slug, resorts[slug]]));
     // A denial from either read stays parked for both (never retry an unchanged denial; integrity P2 12-31).
     const prevA = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")).resorts ?? {} : {};
     const parked = parkedFor(Object.fromEntries(Object.entries(prevM.resorts ?? {}).map(([k, v]) => [k, v.latest])), prevA);
     const freshM = await readAll({ resorts: dueM, prev: parked, log: console.log });
+    for (const [slug, v] of Object.entries(freshM)) if (firstOf[slug] && v) v.first_lift = firstOf[slug];
     fs.writeFileSync(MORNING_OUT, JSON.stringify(mergeMorning(prevM, freshM), null, 2) + "\n");
     console.log(`morning pilot: read ${Object.keys(freshM).length} status pages`);
     return;

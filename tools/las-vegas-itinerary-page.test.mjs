@@ -151,8 +151,9 @@ test("leads with a family-of-4 ticket plan and dated facts", () => {
   assert.match(box, /museum Dec 9; Shark Reef Dec 16 on Vegas\.com, a ticket seller, taxes and fees included/);
   assert.doesNotMatch(box, /USD/);
   const facts = html.match(/<section id="las-vegas-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
-  assert.equal((facts.match(/<li>/g) || []).length, 15);
-  assert.equal((facts.match(/\(checked December 31, 2026\)/g) || []).length, 2);
+  assert.equal((facts.match(/<li>/g) || []).length, 16);
+  assert.match(facts, /Johnny Rockets at Flamingo Las Vegas[^<]*Open 24 Hours[\s\S]*?\(checked December 31, 2026\)/);
+  assert.equal((facts.match(/\(checked December 31, 2026\)/g) || []).length, 3);
   assert.equal((facts.match(/\(checked December 16, 2026\)/g) || []).length, 7);
   assert.equal((facts.match(/\(checked December 11, 2026\)/g) || []).length, 1);
   assert.equal((facts.match(/\(checked December 9, 2026\)/g) || []).length, 3);

@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=17
+today: 2026-12-31 transactions=26
 run: none
-last_public_release: 4108bdc9 12-31 19Z DR7 ski cam "Last look" after sunset; before: 494589b6 LV itinerary casino rule
+last_public_release: 7b2c52f4 12-31 23Z Boston itinerary Freedom Trail swap card; before: 41a25a44 SA itinerary Day 1 lunch
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-31 19Z run (Dec 31 ET): DR7 live 4108bdc9 (release verified; live cam-read.js + fixture night render 390/1280 OK): after-dark ski cam tile says "Last look at the cams" for reads after local sunset (snowcam after_sunset flag), never "daylight". Integrity PASS_WITH_P3, 3 P3s fixed; D85.1 text fix. 3 trend flags dropped. NEXT: S1d/S1c/S7 on the 18:30Z read; G26 Disney World (Jan 1); LV named Strip meals.
-- 12-31 18Z run (Dec 31 ET): LV itinerary step 1 + gap fix live 494589b6 (release verified; live 390 px clean): Day 1 Nevada under-21 casino rule (NRS 463.350), Day 2 museum snacks-only rule, 2 dated fact rows. Integrity PASS_WITH_P3, persona 4.08, design 4.0. resort-status.yml dispatched 18:30Z (Dec 31 afternoon read). NEXT: S1d/S1c/S7 on that read; G26 Disney World (Jan 1); LV named Strip meals.
+- 12-31 23Z run (Dec 31 ET): SA itinerary step 3 already met (all 6 SA pages link it). Boston itinerary step 1 gap note (Freedom Trail, named meals) and 2a live 7b2c52f4 (Freedom Trail + Junior Ranger card; integrity FAIL->PASS_WITH_P3 per-source dates, persona 4.0, design 4.14). Rose Parade flags dropped (Pasadena). NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels after Jan 1 morning read, Boston 2b.
+- 12-31 22Z run (Dec 31 ET): SA itinerary Day 1 lunch live 02891e50 (Rainforest Cafe, official page read Dec 31; integrity PASS_WITH_P3, persona 4.0, design 3.9 PASS_WITH_P3 per D85.1, imagery old); Sunday-hours P3 live 41a25a44 (integrity PASS). Trend flags (Rose Parade x2) not our cities. NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels, SA step 3.

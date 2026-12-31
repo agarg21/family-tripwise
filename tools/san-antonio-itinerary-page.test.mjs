@@ -30,7 +30,7 @@ test("keeps one canonical, indexable San Antonio family-itinerary page", () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/familytripwise\.com\/family-itinerary\/san-antonio-with-kids\.html">/);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+noindex/i);
   assert.equal((sitemap.match(/https:\/\/familytripwise\.com\/family-itinerary\/san-antonio-with-kids\.html/g) || []).length, 1);
-  assert.match(html, /Prices checked:<\/strong> November 1, 2026 \(zoo December 15\)\. <strong>Hours and venue facts:<\/strong> October 27 to December 17, 2026/);
+  assert.match(html, /Prices checked:<\/strong> November 1, 2026 \(zoo December 15\)\. <strong>Hours and venue facts:<\/strong> October 27 to December 31, 2026/);
   assert.doesNotMatch(html, /July 27, 2026/);
 });
 
@@ -96,7 +96,7 @@ test("aligns schema, visible FAQ, sources, image, and all four cluster routes", 
     "creativecommons.org/licenses/by-sa/4.0/"
   ]) assert.match(html, new RegExp(required));
 
-  assert.equal((html.match(/<ul class="source-list">[\s\S]*?<\/ul>/)?.[0].match(/<li>/g) || []).length, 27);
+  assert.equal((html.match(/<ul class="source-list">[\s\S]*?<\/ul>/)?.[0].match(/<li>/g) || []).length, 28);
   assert.match(html, /thealamo\.org\/visit\/tours-and-experiences\/alamo-collections-center/);
   assert.match(html, /class="comparison-scroll itinerary-pivot-comparison" tabindex="0" role="region" aria-label="San Antonio itinerary constraint comparison\. Scroll horizontally for all columns\."/);
   assert.equal((html.match(/<td role="rowheader">/g) || []).length, 5);
@@ -148,7 +148,8 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(box, /\$20 more on its peak days from Jan 2/);
   assert.doesNotMatch(html, /≈ \$32\b/);
   const facts = html.match(/<section id="san-antonio-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
-  assert.equal((facts.match(/<li>/g) || []).length, 13);
+  assert.equal((facts.match(/<li>/g) || []).length, 14);
+  assert.match(facts, /Day 1 lunch:<\/strong> Rainforest Cafe, 110 East Crockett[\s\S]*?Sunday 8:30 a\.m\. to 9 p\.m\.[\s\S]*?for ages 10 &amp; under[\s\S]*?\(checked December 31, 2026\)/);
   // Dec 8 reads (Witte hours, GO RIO overview) and Nov 15 reads replace the July 27 'other sources' line.
   assert.match(facts, /Witte Museum:<\/strong>[\s\S]*?Tuesday to 6 p\.m\.[\s\S]*?checked December 8, 2026/);
   assert.match(facts, /GO RIO river cruise:<\/strong> The narrated cruise takes about 35 minutes[\s\S]*?checked December 8, 2026/);

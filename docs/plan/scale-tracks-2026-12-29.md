@@ -47,6 +47,8 @@ Owner D92 (2026-12-31, "Yes - approve"), page lane, next work before Jan 5:
 - **Car seats on planes**, one guide under /flying-with-a-baby/ (not a template). Main search "faa approved car seat for plane", about 9,900 a month, difficulty 17 (ops/pages/ideas.md). Answer first: what the label must say, in the FAA's exact words. Then what happens without the label, which seats it can go in, and each airline's rule side by side from the records we already keep. Facts only from the FAA, the federal rule and the airlines' own pages. No product recommendations, no list of "approved" models, and no safety verdict of our own. Where an airline's page couldn't be read, say so. Integrity, parent and design reviews before release.
 - **Alaska Airlines** baby page as the fifth airline, same template. United stays held; add it later only if its official pages can be read.
 
+Owner D93 (2026-12-31, "Yes ok to add", in the page lane's chat): theme park pages for parks beyond the first five, starting with Universal Kids Resort (Frisco, Texas), and Denver free museum days. Each still waits for its template's re-review (D85.4: museum days Jan 5, parks Jan 6). Other new museum cities still need their own yes.
+
 Cheapest-time pages stay with the operator (D87, G26). New cities above are approved for that one page type only.
 Demand: `docs/research/scale-demand-2026-12-29.md`. Before each page: a free search check that no page of ours owns the job, and one line naming what ours adds. If nothing can be named, skip the page.
 Restrict facts to official pages. Never promise that an airline or park will accept something; quote the rule and its read date. Expired dates drop out of pages on their own.

@@ -1,0 +1,138 @@
+{
+  "note": "S7 (owner D86): first-lift times for the five morning-pilot resorts, quoted from each resort's own hours page (read 2026-12-31; docs/research/ski-morning-read-compare-2026-12-31.md). Rules are tried in order; the first that matches a date wins. Day-of-week rules end 2027-04-15 (the D57 daily-read end); no matching rule, or time 'unknown', means the time is unknown that day. kind 'resort' means the page gives resort hours, not lift hours. Used only by the morning read (tools/resort-status.mjs); no page shows it.",
+  "resorts": {
+    "hunter-mountain": {
+      "kind": "lift",
+      "url": "https://www.huntermtn.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "read": "2026-12-31",
+      "quote": "Weekends & 1/18 & 2/15: 8:30am; weekdays 9am - 4pm",
+      "rules": [
+        {
+          "dates": [
+            "2027-01-18",
+            "2027-02-15"
+          ],
+          "time": "08:30"
+        },
+        {
+          "days": [
+            "sat",
+            "sun"
+          ],
+          "time": "08:30",
+          "to": "2027-04-15"
+        },
+        {
+          "days": [
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "time": "09:00",
+          "to": "2027-04-15"
+        }
+      ]
+    },
+    "mount-snow": {
+      "kind": "lift",
+      "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "read": "2026-12-31",
+      "quote": "Weekends & Holidays: 8:00 AM - 4:00 PM; Weekdays: 9:00 AM - 4:00 PM",
+      "note": "The page does not say which days are holidays; Dec 31 (Thu) ran holiday hours (5 lifts at 08:04), so the holiday weeks (Dec 25-Jan 3, Feb 13-21) and Jan 18 stay unknown.",
+      "rules": [
+        {
+          "from": "2026-12-25",
+          "to": "2027-01-03",
+          "time": "unknown"
+        },
+        {
+          "dates": [
+            "2027-01-18"
+          ],
+          "time": "unknown"
+        },
+        {
+          "from": "2027-02-13",
+          "to": "2027-02-21",
+          "time": "unknown"
+        },
+        {
+          "days": [
+            "sat",
+            "sun"
+          ],
+          "time": "08:00",
+          "to": "2027-04-15"
+        },
+        {
+          "days": [
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "time": "09:00",
+          "to": "2027-04-15"
+        }
+      ]
+    },
+    "killington": {
+      "kind": "lift",
+      "url": "https://killington.com/hours",
+      "read": "2026-12-31",
+      "quote": "Saturday, Sunday & Peak Days*: 8:00 a.m.-4:00 p.m.; peak December 25, 2026-January 3, 2027",
+      "note": "Weekday (non-peak) time not recorded: unknown.",
+      "rules": [
+        {
+          "from": "2026-12-25",
+          "to": "2027-01-03",
+          "time": "08:00"
+        },
+        {
+          "days": [
+            "sat",
+            "sun"
+          ],
+          "time": "08:00",
+          "to": "2027-04-15"
+        }
+      ]
+    },
+    "holiday-valley": {
+      "kind": "resort",
+      "url": "https://www.holidayvalley.com/hours/",
+      "read": "2026-12-31",
+      "quote": "December 26 - January 1: 8:30AM - 10PM",
+      "rules": [
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "time": "08:30"
+        }
+      ]
+    },
+    "seven-springs": {
+      "kind": "resort",
+      "url": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "read": "2026-12-31",
+      "quote": "Dec. 27 - Jan. 2: mostly 9am - 9pm, with 8am - 9pm on Dec. 27 and Jan. 2",
+      "rules": [
+        {
+          "dates": [
+            "2026-12-27",
+            "2027-01-02"
+          ],
+          "time": "08:00"
+        },
+        {
+          "from": "2026-12-27",
+          "to": "2027-01-02",
+          "time": "09:00"
+        }
+      ]
+    }
+  }
+}
