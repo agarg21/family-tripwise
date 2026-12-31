@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=24
-run: {id: 2026-12-31T23:04:03Z, started_at: 2026-12-31T23:04:03Z}
-last_public_release: 41a25a44 12-31 22Z SA itinerary Day 1 named lunch (+ Sunday hours P3); before: a0a601c5 LV Day 1 dinner
+today: 2026-12-31 transactions=26
+run: none
+last_public_release: 7b2c52f4 12-31 23Z Boston itinerary Freedom Trail swap card; before: 41a25a44 SA itinerary Day 1 lunch
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 23Z run (Dec 31 ET): SA itinerary step 3 already met (all 6 SA pages link it). Boston itinerary step 1 gap note (Freedom Trail, named meals) and 2a live 7b2c52f4 (Freedom Trail + Junior Ranger card; integrity FAIL->PASS_WITH_P3 per-source dates, persona 4.0, design 4.14). Rose Parade flags dropped (Pasadena). NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels after Jan 1 morning read, Boston 2b.
 - 12-31 22Z run (Dec 31 ET): SA itinerary Day 1 lunch live 02891e50 (Rainforest Cafe, official page read Dec 31; integrity PASS_WITH_P3, persona 4.0, design 3.9 PASS_WITH_P3 per D85.1, imagery old); Sunday-hours P3 live 41a25a44 (integrity PASS). Trend flags (Rose Parade x2) not our cities. NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels, SA step 3.
-- 12-31 21Z run (Dec 31 ET): S7 first_lift c41cd96d (tools only; integrity FAIL->PASS_WITH_P3, Mount Snow holiday weekdays now unknown). SA itinerary step 1 gap note (named meal per day). NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels, SA itinerary step 2.
