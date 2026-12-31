@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=0 (a45eba6f DC free-Metro verify pending)
-run: {id: 2026-12-31T05:04:15Z, started_at: 2026-12-31T05:04:15Z}
-last_public_release: ea61efaa 12-31 02Z LV holiday box cites CCSD winter break (G27); before: 86fe9db8 LV Fremont NYE 21+
+today: 2026-12-31 transactions=1
+run: none
+last_public_release: 46ad9e41 12-31 05Z Dec 31 daily refresh (DC NYE free-Metro line, a45eba6f verified); before: ea61efaa LV CCSD box
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 05Z run (Dec 31 ET): daily refresh 46ad9e41 live: DC itinerary NYE free-Metro line verified (a45eba6f), /this-week/ and holiday pages drop Dec 30 items. Integrity PASS_WITH_P3 (P3s ops/runs 12-31 05Z). One transaction; next too long for the window. NEXT: S7 morning read after 8am ET; G05 sweep; deal check; G26 Cancun; S1d.
 - 12-31 04Z run (Dec 30 ET): S7 (D86) morning-read pilot pushed 34ea1cb4e (tools only): Hunter, Mount Snow, Killington, Holiday Valley, Seven Springs read 8:00-9:45 ET into resort-status-morning.json (no page reads it; no deploy); crons 12:31-14:06Z; denials park both reads. Integrity PASS_WITH_P3 after 3 cycles. NEXT: start/verify morning read Dec 31 (HOLDS); verify a45eba6f; G05 sweep; deal check; G26 Cancun; S1d.
-- 12-31 03Z run (Dec 30 ET): G27 research only, no release: Universal's own pass pages (uoap-types, blockout-dates, read Dec 30) still show no Bronze price or 2027 blocked dates, so the Orlando pass box keeps naming its sources unlinked; Griffin MSI and Adventuredome $ likewise. S1d waits for Dec 31 read; G26 Cancun and Dec 31 deal check start Dec 31 ET. NEXT: verify a45eba6f Dec 31; G05 sweep; deal check; G26 Cancun; S1d.
