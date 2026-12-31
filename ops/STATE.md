@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=4
-run: {id: 2026-12-31T08:04:02Z, started_at: 2026-12-31T08:04:02Z}
-last_public_release: b8bd01ab 12-31 07Z Deer Valley lesson row drops Dec 25 tier; before: 4a3f42a6 Orlando Frontyard, d8d9dd18 Ethel M
+today: 2026-12-31 transactions=6
+run: none
+last_public_release: a1265d8b 12-31 08Z SeaWorld San Diego Fun Card re-opened ($104.99, may end Jan 1); before: b8bd01ab Deer Valley lesson tier
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 08Z run (Dec 31 ET): G09w 3 flags closed (RC instant savings, RC cruise-deals, Club Med countdown artifact; no page change). D77 deal check: SeaWorld San Diego Fun Card re-opened a1265d8b ($104.99, may end Jan 1; 2 visits save ≈ $60/13%); persona 4.0, design 4.14, integrity PASS after 2 test fixes. NEXT: G05 sweep after 06:00 ET; S7 morning read after 8am ET; G26 Cancun; S1d; LV teens Dec 31 drops on Jan 1.
 - 12-31 07Z run (Dec 31 ET): Deer Valley conditions page lessons row now "Ages 5–6: $470 to Jan 2 (holiday dates); $405 regular, $450 high dates" (passed Dec 25 tier dropped) b8bd01ab live. Integrity PASS_WITH_P3 (D85.1, no design change). NEXT: S7 morning read after 8am ET; G05 sweep; Dec 31 deal check; G26 Cancun; S1d; snow-tubing NYC "closed through Dec 30" re-read.
-- 12-31 06Z run (Dec 31 ET): two stale-text fixes live: /this-week/ Ethel M card drops Santa (ended Dec 23) d8d9dd18; Orlando Christmas Frontyard drops Sunday movies (ended Dec 27) 4a3f42a6. Integrity PASS_WITH_P3 both (D85.1). NEXT: S7 morning read after 8am ET; G05 sweep; Dec 31 deal check; G26 Cancun; S1d.
