@@ -141,9 +141,11 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(box, /3 days ≈ \$180/);
   assert.match(box, /closed Tuesdays/i);
   assert.match(box, /Reserve the free Alamo church ticket/);
-  // Zoo FAQ (Dec 15): 2 x $30-40 + 2 x $24-31 = $108-$142, so 52 + 72 + zoo = $232-$266; $8 is only a select locals-day price.
-  assert.match(box, /≈\u00a0\$232 to \$266/);
-  assert.match(box, /plan-figure">≈ \$52 to \$266</);
+  // Zoo FAQ (Dec 15): 2 x $30-40 + 2 x $24-31 = $108-$142; DoSeum FAQ (Dec 31): $23 peak days from Jan 2, 4 x 23 = 92.
+  // So 52 + 72 + zoo low = $232; 52 + 92 + zoo high = $286 (headline high); $8 is only a select locals-day price.
+  assert.match(box, /≈\u00a0\$232 to \$286/);
+  assert.match(box, /plan-figure">≈ \$52 to \$286</);
+  assert.match(box, /\$20 more on its peak days from Jan 2/);
   assert.doesNotMatch(html, /≈ \$32\b/);
   const facts = html.match(/<section id="san-antonio-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
   assert.equal((facts.match(/<li>/g) || []).length, 13);
@@ -151,6 +153,8 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(facts, /Witte Museum:<\/strong>[\s\S]*?Tuesday to 6 p\.m\.[\s\S]*?checked December 8, 2026/);
   assert.match(facts, /GO RIO river cruise:<\/strong> The narrated cruise takes about 35 minutes[\s\S]*?checked December 8, 2026/);
   assert.match(facts, /href="https:\/\/www\.thedoseum\.org\/admission"/);
+  assert.match(facts, /\$23 on select peak days[\s\S]*?admission FAQ, read Dec 31, 2026/);
+  assert.match(box, /some Saturdays are \$23 peak days/);
   assert.match(facts, /href="https:\/\/www\.thealamo\.org\/visit\/calendar\/alamo-free-timed-entry"/);
   assert.match(facts, /read November 1, 2026/i);
   assert.match(facts, /seaworld\.com\/san-antonio\/tickets/);
