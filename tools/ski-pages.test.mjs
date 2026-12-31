@@ -316,13 +316,14 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   // Belleayre 4 of 8 lifts, Mount Peter and Mountain Creek about Dec 31, Thunder Ridge no date. Build day Dec 28, or the daily code read day if later (12-29: Hunter read Dec 29).
   // 12-30 (G27, D90): Thunder Ridge, Mount Peter, Mountain Creek, Belleayre and Camelback statuses now come from each hill's own
   // report (read Dec 29-30), not OnTheSnow, so the build day is Dec 30; OnTheSnow's "about Dec 31" dates are gone.
-  const nyDay = "2026-12-30";
+  // 12-31 re-read (nyc-ski-status-2026-12-31.md): Mount Peter's report for Dec 30 (read Dec 31), Mountain Creek's copy Dec 30: build day Dec 31.
+  const nyDay = "2026-12-31";
   const day = flat(nyDay);
   assert.match(day, /Open, checked Dec 27–(?:2[89]|3[01]): Big SNOW American Dream\s?, Belleayre\s?, Camelback and Hunter Mountain/);
-  assert.match(day, /Not open yet, checked Dec 29–30: Thunder Ridge ?, Mount Peter and Mountain Creek/);
+  assert.match(day, /Not open yet, checked Dec 30–31: Thunder Ridge ?, Mount Peter and Mountain Creek/);
   assert.doesNotMatch(day, /OnTheSnow|about Dec 31/);
   assert.match(day, /Open, checked Dec 27\. Indoor slope\. [\s\S]{0,400}Dec 26–30: 9 a\.m\. to 9 p\.m\.; Dec 31: 10 a\.m\. to 6 p\.m\./);
-  assert.match(day, /Under 6, outdoors:[^.]*Mountain Creek[\s\S]{0,400}Not open yet when we checked its own report on Dec 29 \(updated Dec 28\); it gives no opening date\./, "the pick says the same as the card");
+  assert.match(day, /Under 6, outdoors:[^.]*Mountain Creek[\s\S]{0,400}Not open yet when we checked its own report on Dec 30 \(updated Dec 28\); it gives no opening date\./, "the pick says the same as the card");
   assert.doesNotMatch(day, /not open Dec 14|opening date as of Dec|stay tuned|Dec 23 report|temporarily closed|not open Dec 25/, "older lines are gone");
   // Open hills lead the table, and the figure matches the open hill's own card.
   assert.ok(day.indexOf("East Rutherford, NJ") < day.indexOf("Patterson, NY"));
@@ -337,8 +338,8 @@ test("G16 row 12 (12-21): NYC says which hills are open in Christmas week, and d
   assert.doesNotMatch(reads, /Not open yet when we checked|This week, outdoors|tubing was closed|Open now and priced/);
   assert.match(flat("2027-01-04"), /Check first, no read this week: Big SNOW American Dream/);
   assert.doesNotMatch(day, /Christmas Day: |Christmas Eve: /);
-  // Hand reads of Dec 30 show through Jan 6, so they are gone from Jan 7.
-  assert.doesNotMatch(flat("2027-01-07"), /checked Dec|was expected|Christmas Eve/);
+  // Hand reads of Dec 31 show through Jan 7, so they are gone from Jan 8.
+  assert.doesNotMatch(flat("2027-01-08"), /checked Dec|was expected|Christmas Eve/);
   assert.equal(hillStatus(hill("camelback"), "2027-01-06", {}), null, "a hand read shows for a week (Camelback read Dec 29)");
   assert.ok(hillStatus(hill("camelback"), "2027-01-05", {}).open);
   // Hunter follows the daily lift count.
