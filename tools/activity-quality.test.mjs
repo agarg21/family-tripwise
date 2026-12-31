@@ -53,7 +53,15 @@ test("activity queue is reproducible with explicit partial coverage and no autom
   assert.ok(report.unmapped_pages.includes("https://familytripwise.com/things-to-do/san-antonio-with-kids.html"));
   assert.equal(JSON.stringify(records), before);
   await validateActivityPaths(records);
-  assert.deepEqual(report, JSON.parse(await readFile(new URL("../ops/page-quality/2026-11-15-san-diego-activities.json", import.meta.url), "utf8")));
+  // Balboa Park paid parking ends 2027-01-01 (City of San Diego, read 2026-12-31): the museums row's parking prompts
+  // were reworded then, so those two retained values are compared to today's text, everything else to the frozen file.
+  const frozenSd = JSON.parse(await readFile(new URL("../ops/page-quality/2026-11-15-san-diego-activities.json", import.meta.url), "utf8"));
+  const reworded = new Map([
+    ["Choose a museum, then check its hours, tickets, and paid parking", "Choose a museum, then check its hours and tickets"],
+    ["First 3 hours free at the Lower Inspiration Point lot; other lots paid. Museum hours vary.", "Balboa Park lots are free from Jan 1, 2027 (City of San Diego, read Dec 31); the zoo's own lot is $16 a car. Museum hours vary."]
+  ]);
+  for (const task of frozenSd.tasks) if (reworded.has(task.retained_value)) task.retained_value = reworded.get(task.retained_value);
+  assert.deepEqual(report, frozenSd);
 });
 
 test("future and invalid dates, unknown keys and incomplete page coverage cannot imply fresh evidence", async () => {
