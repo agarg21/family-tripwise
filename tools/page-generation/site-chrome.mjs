@@ -321,6 +321,9 @@ export const BABY_AIRLINE_GUIDES = [
   ["flying-with-a-baby/alaska.html", "Alaska"]
 ];
 
+// One guide beside the airline pages (owner D92).
+export const CAR_SEAT_GUIDE = ["flying-with-a-baby/car-seats-on-planes.html", "Car seats on planes"];
+
 // G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.
 export const CHEAPEST_TIME_GUIDES = [
   ["cheapest-time/new-york-city.html", "New York City"],
@@ -340,7 +343,7 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
     .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
     .concat(row("Theme parks with small kids", THEME_PARK_GUIDES))
-    .concat(row("Flying with a baby", BABY_AIRLINE_GUIDES))
+    .concat(row("Flying with a baby", [...BABY_AIRLINE_GUIDES, CAR_SEAT_GUIDE]))
     .concat(row("Cheapest time to go", CHEAPEST_TIME_GUIDES))
     .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
       const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);

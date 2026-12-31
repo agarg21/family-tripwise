@@ -1,21 +1,4 @@
 {
-  "airplane-economy-seats-737": {
-    "file": "Economy_Plus_seats_inside_a_United_Boeing_737-900.jpg",
-    "path": "images/airplane-economy-seats-737.webp",
-    "width": 1600,
-    "height": 1200,
-    "bytes": 126778,
-    "webp_quality": 80,
-    "source_page": "https://commons.wikimedia.org/wiki/File:Economy_Plus_seats_inside_a_United_Boeing_737-900.jpg",
-    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Economy_Plus_seats_inside_a_United_Boeing_737-900.jpg/1920px-Economy_Plus_seats_inside_a_United_Boeing_737-900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "original_width": 4128,
-    "original_height": 3096,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Kevin Paniagua",
-    "credit": "Own work",
-    "observed_on": "2026-12-31"
-  },
   "alaska-airlines-737-max-boston-2025": {
     "file": "Alaska_Airlines_Boeing_737-9_MAX_N928AK_departing_Boston_June_2025_2.jpg",
     "path": "images/alaska-airlines-737-max-boston-2025.webp",

@@ -13,6 +13,8 @@
 .airline-ask .holiday-figure-text { color: var(--c-ink); }
 .holiday-card .holiday-figure-text { text-wrap: balance; }
 .holiday-card ul li + li { margin-top: var(--s-1); }
+/* Car seat guide: the label's own words, set like the red print on the seat. */
+.car-seat-label p { margin: var(--s-1) 0 var(--s-2); padding: var(--s-3) var(--s-4); border: 2px solid var(--c-coral-700); border-radius: var(--r-sm); font-family: var(--font-head); font-size: var(--t-lg); font-weight: 800; line-height: 1.35; color: var(--c-coral-700); text-wrap: balance; }
 .airline-steps { margin: 0; padding-left: var(--s-5); }
 .airline-steps li + li { margin-top: var(--s-2); }
 /* A cost in words wraps on a phone instead of pushing the table past the screen. */

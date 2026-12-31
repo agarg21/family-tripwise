@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { findExpiredOperationalNotices } from "./content-freshness.mjs";
 import { FREE_MUSEUM_CITIES, freeMuseumPage } from "./page-generation/free-museum-days-page.mjs";
 import { THEME_PARKS, themeParkPage } from "./page-generation/theme-parks-page.mjs";
-import { BABY_AIRLINES, babyAirlinePage } from "./page-generation/flying-with-a-baby-page.mjs";
+import { BABY_AIRLINES, babyAirlinePage, carSeatPage } from "./page-generation/flying-with-a-baby-page.mjs";
 
 const days = [];
 for (let t = Date.UTC(2026, 11, 30); t <= Date.UTC(2027, 11, 31); t += 864e5) days.push(new Date(t).toISOString().slice(0, 10));
@@ -15,7 +15,8 @@ for (let t = Date.UTC(2026, 11, 30); t <= Date.UTC(2027, 11, 31); t += 864e5) da
 for (const [name, slugs, page] of [
   ["free museum days", FREE_MUSEUM_CITIES, freeMuseumPage],
   ["theme parks", THEME_PARKS, themeParkPage],
-  ["flying with a baby", BABY_AIRLINES, babyAirlinePage]
+  ["flying with a baby", BABY_AIRLINES, babyAirlinePage],
+  ["car seats on planes", ["guide"], carSeatPage]
 ]) {
   test(`${name}: built on any day of 2027, no page shows a closure QA reads as over`, () => {
     for (const slug of slugs) {

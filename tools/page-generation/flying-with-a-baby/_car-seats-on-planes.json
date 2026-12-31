@@ -1,0 +1,411 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words. 'copy' is the date of the saved copy the reader served; copy_undated means a saved copy with no date. AC = FAA Advisory Circular 120-87C, September 24, 2015, found on faa.gov on the read date (the PDF doesn't say whether a newer version exists); it is guidance to airlines, not the rule itself (14 CFR 121.311, in _us-rules.json).",
+ "adds": "The exact label words first, then what to do when the label is worn off, what the airline has to do when the seat doesn't fit, and five airlines' car seat rules side by side. The top results are FAA pages that leave out the airlines, and product round-ups.",
+ "title": "FAA-Approved Car Seat for a Plane: The Label to Look For",
+ "h1": "Car seats on planes: check yours for this label",
+ "description": "The exact words an FAA-approved car seat carries, what to do if the label is gone, which plane seat it can go in, and five airlines' rules.",
+ "lead": "Turn your car seat over and look for the sentence below. If it's there, the seat is approved for planes. Buy your child a ticket to be sure you can use it.",
+ "hero": {
+  "slug": "car-seat-child-commons",
+  "position": "50% 42%",
+  "alt": "A child car seat with a plaid cover and a five-point harness.",
+  "caption": "A child car seat. A photo only: we haven't checked this one and don't recommend products."
+ },
+ "label_words": "us-label",
+ "label_small": "Printed in red on the car seat. A few seats approved abroad carry a different mark.",
+ "glance": [
+  [
+   "Ticket",
+   "Buy one to be sure",
+   "The FAA calls it the only way to guarantee you can use the car seat."
+  ],
+  [
+   "Fit",
+   "16 inches wide or less",
+   "That should fit most plane seats."
+  ],
+  [
+   "Where it goes",
+   "A window seat, usually",
+   "Never an exit row."
+  ],
+  [
+   "Booster seat",
+   "Not for takeoff or landing",
+   "Backless seats and baby carriers aren't allowed then either.",
+   "watch"
+  ]
+ ],
+ "bullets": [
+  [
+   "Label worn off?",
+   "Bring the owner's manual or a letter from the maker showing it's approved."
+  ],
+  [
+   "Doesn't fit the seat?",
+   "If your child has a ticket, the airline has to try another seat in the same class."
+  ],
+  [
+   "Empty seat next to you?",
+   "Airlines may let a lap baby's car seat use it, but they don't have to."
+  ]
+ ],
+ "cards": [
+  {
+   "id": "label",
+   "title": "What the label must say",
+   "answer": "Approved for cars and for aircraft",
+   "points": [
+    "US car seats need two statements, often on one label: that it meets federal motor vehicle safety standards, and the aircraft sentence above, in red.",
+    "A seat approved by a foreign government or made to the UN standard needs that approval's own label.",
+    "No label, and no papers from the maker? It can't be used for taxi, takeoff or landing, so plan to check it."
+   ],
+   "facts": [
+    "us-label",
+    "ac-label",
+    "foreign",
+    "ac-worn",
+    "ac-ban"
+   ]
+  },
+  {
+   "id": "worn",
+   "title": "If the label is worn or missing",
+   "answer": "Bring paper from the maker",
+   "points": [
+    "The FAA's guide for airlines says a letter or document from the maker will do, if it links your model to its aircraft approval.",
+    "The owner's manual can do the same job.",
+    "Pack it in your carry-on, not in the checked bag."
+   ],
+   "words": "ac-worn",
+   "facts": [
+    "ac-worn"
+   ]
+  },
+  {
+   "id": "where",
+   "title": "Which plane seat it can go in",
+   "answer": "Window first, so nobody is blocked",
+   "points": [
+    "The FAA prefers a window seat. Other seats may work if nobody has to climb over the car seat to get out.",
+    "Not an exit row, and not an aisle seat.",
+    "The airline can choose the spot, so ask before you pay to pick seats."
+   ],
+   "words": "exit",
+   "facts": [
+    "ac-window",
+    "ac-aisle",
+    "exit",
+    "policy",
+    "us-rule"
+   ]
+  },
+  {
+   "id": "fit",
+   "title": "Will it fit?",
+   "answer": "Measure it: 16 inches or less",
+   "points": [
+    "The FAA says a car seat no wider than 16 inches should fit most plane seats.",
+    "With a ticket for your child, the airline has to find another seat in the same class if yours doesn't fit.",
+    "Strap it in the way the maker's instructions say, and face it the way they say.",
+    "Connecting? You can ask the airline for help carrying it between flights."
+   ],
+   "words": "fit",
+   "facts": [
+    "width",
+    "fit",
+    "connect",
+    "install"
+   ]
+  },
+  {
+   "id": "ticket",
+   "title": "Ticket or empty seat?",
+   "answer": "A ticket is the sure way",
+   "points": [
+    "An airline can't stop a child with a ticket from using an approved car seat.",
+    "Hoping for an empty seat? The FAA encourages airlines to allow it, but doesn't require it.",
+    "The FAA strongly discourages flying with a child on your lap."
+   ],
+   "facts": [
+    "ticket",
+    "ac-ticket",
+    "us-rule",
+    "ac-empty",
+    "lap"
+   ]
+  },
+  {
+   "id": "other",
+   "title": "Boosters, harnesses and carriers",
+   "answer": "Mostly not for takeoff or landing",
+   "points": [
+    "Booster seats, backless seats and baby carriers aren't allowed while the plane is moving on the ground, taking off or landing.",
+    "The exception is the CARES harness, for kids 22 to 44 pounds and up to 40 inches tall. It works only on planes, never in a car.",
+    "A real CARES says \"Approved for Aircraft Use Only\". The FAA warns of fakes sold online."
+   ],
+   "facts": [
+    "ban",
+    "ac-ban",
+    "cares",
+    "cares-label",
+    "fakes"
+   ]
+  }
+ ],
+ "airlines_caption": "What each airline's own pages say. \"Not on its pages\" means we didn't find a rule, not that it's allowed.",
+ "airlines": [
+  {
+   "slug": "american",
+   "seat": "Buy the child a seat",
+   "where": "Window preferred. Not in or next to an exit row, or in some premium cabins",
+   "booster": "Not on its pages",
+   "check": "1 per ticketed customer",
+   "facts": [
+    "crs",
+    "crs-where",
+    "stroller"
+   ]
+  },
+  {
+   "slug": "delta",
+   "seat": "A bought seat, or an open one in your row",
+   "where": "Window preferred. Not with an airbag seat belt, or in a Delta One flatbed",
+   "booster": "Its pages disagree: not allowed, or not for taxi, takeoff or landing",
+   "check": "Yes",
+   "facts": [
+    "crs",
+    "items",
+    "stroller"
+   ]
+  },
+  {
+   "slug": "southwest",
+   "seat": "Its page wouldn't load for us",
+   "where": "Its page wouldn't load for us",
+   "booster": "Its page wouldn't load for us",
+   "check": "1 per ticketed customer",
+   "facts": [
+    "stroller"
+   ]
+  },
+  {
+   "slug": "frontier",
+   "seat": "Buy the child a seat",
+   "where": "Window suggested. Not the first row, an exit row or the rows next to it",
+   "booster": "Not for takeoff or landing",
+   "check": "Yes",
+   "facts": [
+    "crs-onboard",
+    "crs",
+    "crs-allowed",
+    "stroller"
+   ]
+  },
+  {
+   "slug": "alaska",
+   "seat": "A bought seat, or an empty one beside you",
+   "where": "Window is best. Not an aisle seat, an exit row, or seat A in rows 1 to 4 on an Embraer E175",
+   "booster": "Not on its pages",
+   "check": "Yes",
+   "facts": [
+    "crs-empty",
+    "window",
+    "crs-where",
+    "checked"
+   ]
+  }
+ ],
+ "airlines_note": "The US rules below apply to all of them, Southwest included. United isn't here because its pages wouldn't load for us, so ask United about the seat and the row before you book.",
+ "steps": [
+  [
+   "Before you book",
+   "read the label and measure the car seat at its widest point."
+  ],
+  [
+   "Booking",
+   "buy your child a ticket, then ask the airline which row and seat the car seat can go in."
+  ],
+  [
+   "Packing",
+   "bring the owner's manual in your carry-on, especially if the label is faded."
+  ],
+  [
+   "On board",
+   "strap it in and face it the way the maker's instructions say."
+  ]
+ ],
+ "facts": [
+  {
+   "id": "ac-label",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "A US-approved car seat needs two statements, usually on one label: it conforms to all applicable federal motor vehicle safety standards, and it is certified for use in motor vehicles and aircraft, in red lettering. UN-standard or foreign-government approval needs its own label (paragraph 9)",
+   "quote": "Certified for Use in Motor Vehicles and Aircraft",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "ac-worn",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "If the label of an approved car seat is worn or unreadable, a manufacturer letter or document tying the seat to its aircraft approval, or the owner's manual, is acceptable (paragraph 12b)",
+   "quote": "the CRS must be furnished with a letter or document from the manufacturer",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "ac-ban",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "Booster-type, vest-type, harness-type and lap-held devices are not allowed during ground movement, takeoff and landing unless FAA-approved (paragraphs 10c, 15d)",
+   "quote": "No aircraft operator may permit a child to occupy a booster-type, vest-type, harness-type",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "ac-window",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "A window seat is preferred; other locations may be acceptable if the car seat doesn't block anyone's way to the aisle (paragraph 19)",
+   "quote": "A window seat is the preferred location; however, other locations may be acceptable.",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "ac-aisle",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "Car seats should not be placed in an aisle seat (paragraph 19a)",
+   "quote": "CRSs should not be placed in an aisle seat.",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "ac-ticket",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "An airline may not prohibit a child from using an approved car seat when a ticket or seat was bought for the child (paragraph 10f)",
+   "quote": "No aircraft operator may prohibit a child from using an approved CRS",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "ac-empty",
+   "label": "FAA guide for airlines, AC 120-87C",
+   "value": "Airlines are encouraged, not required, to let a child without a ticket use an empty seat for a car seat (paragraph 10d)",
+   "quote": "Certificate holders are encouraged to allow the use of empty seats",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "fit",
+   "label": "FAA, about child restraint systems",
+   "value": "If an approved car seat with a purchased ticket doesn't fit the seat, the airline must accommodate it in another seat in the same class of service. Page updated 2026-11-06",
+   "quote": "responsible for accommodating the CRS in another seat in the same class",
+   "url": "https://www.faa.gov/travelers/fly_children/about-child-restraint-systems",
+   "read": "2026-12-31",
+   "copy": "2026-12-30"
+  },
+  {
+   "id": "policy",
+   "label": "FAA, about child restraint systems",
+   "value": "Airlines may have policies on which seat locations are safe on a given aircraft",
+   "quote": "The airline may have policies that dictate the specific safe seat locations",
+   "url": "https://www.faa.gov/travelers/fly_children/about-child-restraint-systems",
+   "read": "2026-12-31",
+   "copy": "2026-12-30"
+  },
+  {
+   "id": "install",
+   "label": "FAA, about child restraint systems",
+   "value": "Install according to the manufacturer's instructions, in the appropriate forward- or aft-facing direction",
+   "quote": "placing the CRS in the appropriate forward- or aft-facing direction",
+   "url": "https://www.faa.gov/travelers/fly_children/about-child-restraint-systems",
+   "read": "2026-12-31",
+   "copy": "2026-12-30"
+  },
+  {
+   "id": "ban",
+   "label": "FAA, about child restraint systems",
+   "value": "Baby carriers, booster seats and backless child restraints are prohibited during ground movement, takeoff and landing",
+   "quote": "prohibits passengers from using baby carriers, booster seats, or backless CRS",
+   "url": "https://www.faa.gov/travelers/fly_children/about-child-restraint-systems",
+   "read": "2026-12-31",
+   "copy": "2026-12-30"
+  },
+  {
+   "id": "foreign",
+   "label": "FAA, flying with children",
+   "value": "A foreign-government-approved seat must carry the required label or marking",
+   "quote": "approved by a foreign government and bears the required label or marking",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "ticket",
+   "label": "FAA, flying with children",
+   "value": "Buying a ticket for the child is the only way to guarantee use of a car seat",
+   "quote": "the only way to guarantee that you will be able to use a CRS",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "width",
+   "label": "FAA, flying with children",
+   "value": "A car seat no wider than 16 inches should fit most airplane seats",
+   "quote": "should fit in most airplane seats if it is no wider than 16 inches",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "exit",
+   "label": "FAA, flying with children",
+   "value": "Never in an exit row",
+   "quote": "Do not place a CRS in an exit row.",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "connect",
+   "label": "FAA, flying with children",
+   "value": "Ask the airline for help with a connecting flight",
+   "quote": "your airline to help you if you need help making a connecting flight",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "lap",
+   "label": "FAA, flying with children",
+   "value": "The FAA strongly discourages lap travel for children under 2",
+   "quote": "the FAA strongly discourages this practice",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "fakes",
+   "label": "FAA, flying with children",
+   "value": "Counterfeit CARES harnesses are sold online",
+   "quote": "Beware of CARES counterfeits sold online.",
+   "url": "https://www.faa.gov/travelers/flychildren",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "cares",
+   "label": "FAA, CARES harness",
+   "value": "CARES is for children up to 40 inches tall and 22 to 44 pounds, approved only for aircraft, not motor vehicles, in all phases of flight. Page updated 2026-11-06",
+   "quote": "approved only for use on aircraft, but not for use in motor vehicles",
+   "url": "https://www.faa.gov/travelers/fly_children/faa-approved-cares-device",
+   "read": "2026-12-31"
+  },
+  {
+   "id": "cares-label",
+   "label": "FAA, CARES harness",
+   "value": "A CARES label ends with the words Approved for Aircraft Use Only",
+   "quote": "Approved for Aircraft Use Only",
+   "url": "https://www.faa.gov/travelers/fly_children/faa-approved-cares-device",
+   "read": "2026-12-31"
+  }
+ ]
+}
