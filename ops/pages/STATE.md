@@ -1,6 +1,6 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
-today: 2026-12-30 pages=7
+run: 12-31 07:58 ET started (owner said yes live to Alaska and Denver)
+today: 2026-12-31 pages=0
 template: 1 free museum days and 2 theme parks: first five live. Template 3 flying with a baby: American, Delta, Southwest, Frontier live 12-30 (2065903a); United HELD
 next: nothing new to build until Jan 5 unless ops/OWNER.md has a row for Alaska or an idea in ideas.md. United is held: no official page has readable text (8+ addresses tried; don't retry before Jan 6). Open owner questions: Alaska as the 5th airline; which cities come next for free museum days (ideas.md)
 then: on Jan 5 re-review template 1; before that only defects and the dated re-reads below. If none is due, stop with one line
