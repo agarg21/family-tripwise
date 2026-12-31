@@ -1146,8 +1146,8 @@ test("dated table rows, ticket lines and prices leave on their day (persona P2 1
   const page = (slug, day) => visible(resortPage(slug, data, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} }));
   assert.match(page("killington", "2027-01-02"), /Dec 28 to Jan 2: kid \$23, adult \$27; opening day not confirmed/);
   assert.doesNotMatch(page("killington", "2027-01-03"), /kid \$23, adult \$27/);
-  assert.match(page("deer-valley", "2027-01-02"), /\$470 Dec 26 to Jan 2/);
-  assert.doesNotMatch(page("deer-valley", "2027-01-03"), /\$470 Dec 26 to Jan 2/);
+  assert.match(page("deer-valley", "2027-01-02"), /\$470 to Jan 2 \(holiday dates\)/);
+  assert.doesNotMatch(page("deer-valley", "2027-01-03"), /\$470 to Jan 2 \(holiday dates\)/);
   assert.match(page("jay-peak", "2026-12-24"), /\$369 plus tax, if you buy by Dec 24/);
   assert.doesNotMatch(page("jay-peak", "2026-12-25"), /\$369/);
   assert.doesNotMatch(page("deer-valley", "2027-01-26"), /\$\d/, "a table row never outlives the 30-day price limit"); // prices_read Dec 26 (was Dec 19 -> Jan 19)
