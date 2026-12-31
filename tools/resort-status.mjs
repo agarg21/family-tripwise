@@ -6,7 +6,7 @@
 // guess one. Output: tools/page-generation/resort-status.json, one entry per resort, dated.
 //
 // Run during lift hours (the workflow runs at 18:31 UTC: 1:31 pm ET, 11:31 am MT, 10:31 am PT; plus the S7 morning
-// pilot, 8:00-9:45am ET, five Eastern resorts into resort-status-morning.json), since
+// pilot, 9:10-9:45am ET, five Eastern resorts into resort-status-morning.json), since
 // Vail Resorts pages show 0 lifts open overnight.
 import fs from "node:fs";
 import path from "node:path";
@@ -21,16 +21,18 @@ export const OUT = path.join(ROOT, "tools/page-generation/resort-status.json");
 // Snow-report lines (new snow, base depth, open/closed, surface), kept short and dated so the next parsers are written
 // from each resort's real wording (owner D63: open/closed, new snow and base depth on the pages). Not shown on pages.
 export const LINES_OUT = path.join(ROOT, "tools/page-generation/resort-status-lines.json");
-// S7 morning read (owner D86, 2026-12-29): a second read for Eastern and Midwest resorts, about 8:00-9:45am ET.
+// S7 morning read (owner D86, 2026-12-29): a second read for Eastern and Midwest resorts, about 8:00-9:45am ET (plan); this reader uses 9:10-9:45, after first lift.
 // Pilot first ("start with 5 resorts for a day, compare with the resort pages by eye"): these five only, written to
 // their own file that no page reads yet, so the afternoon read (OUT) stays the only answer pages show.
 export const MORNING_OUT = path.join(ROOT, "tools/page-generation/resort-status-morning.json");
 export const MORNING_PILOT = ["hunter-mountain", "mount-snow", "killington", "holiday-valley", "seven-springs"];
 const MORNING_KEEP = 14; // reads kept per resort, for the by-eye comparison with the afternoon read
-// Which read an ET clock time belongs to: afternoon 12:30-15:29 (D57), morning 08:00-09:45 (D86), else none.
+// Which read an ET clock time belongs to: afternoon 12:30-15:29 (D57), morning 09:10-09:45 (D86), else none.
+// Morning starts 09:10, after first lift at all five pilot resorts (latest 9am; Dec 31 08:04 read had Hunter and Seven
+// Springs at 0 lifts before opening: docs/research/ski-morning-read-compare-2026-12-31.md).
 export function readWindow(time) {
   if (time >= "12:30" && time <= "15:29") return "afternoon";
-  if (time >= "08:00" && time <= "09:45") return "morning";
+  if (time >= "09:10" && time <= "09:45") return "morning";
   return null;
 }
 // Denied reads only, so a page one read was refused is parked for the other read too.
@@ -47,7 +49,7 @@ export function mergeMorning(prev, fresh) {
     const history = [row, ...(resorts[slug]?.history ?? []).filter((h) => h.date !== row.date)].slice(0, MORNING_KEEP);
     resorts[slug] = { latest: v, history };
   }
-  return { note: "S7 morning pilot (D86): read about 8:00-9:45am ET by tools/resort-status.mjs for five Eastern resorts. Not shown on pages; compare with resort-status.json (afternoon read). A morning 0 can mean the page is not updated yet.", resorts };
+  return { note: "S7 morning pilot (D86): read about 9:10-9:45am ET by tools/resort-status.mjs for five Eastern resorts. Not shown on pages; compare with resort-status.json (afternoon read). A morning 0 can mean the page is not updated yet.", resorts };
 }
 const SNOW_LINE = /\b(new snow|snowfall|fresh snow|overnight|24[ -]?h(ou)?rs?|48[ -]?h(ou)?rs?|72[ -]?h(ou)?rs?|7[ -]?day|base depth|base|mid[- ]mountain|summit|season (total|to date)|surface|conditions|open(ing)? (for|day|today)|closed|operating status|status)\b/i;
 export function snowLines(text) {

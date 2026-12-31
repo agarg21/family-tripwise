@@ -176,10 +176,12 @@ test("S1c parseSnow: the resort's own words that the whole mountain is open or c
   assert.equal(parseSnow(["script note: Lifts open today"]).today_words, undefined, "script values never count");
 });
 
-test("S7 read windows: morning 8:00-9:45 ET, afternoon 12:30-15:29 ET, else nothing", async () => {
+test("S7 read windows: morning 9:10-9:45 ET, afternoon 12:30-15:29 ET, else nothing", async () => {
   const { readWindow } = await import("./resort-status.mjs");
   assert.equal(readWindow("07:59"), null);
-  assert.equal(readWindow("08:00"), "morning");
+  assert.equal(readWindow("08:04"), null); // before first lift at the pilot resorts (Dec 31 read)
+  assert.equal(readWindow("09:09"), null);
+  assert.equal(readWindow("09:10"), "morning");
   assert.equal(readWindow("09:31"), "morning");
   assert.equal(readWindow("09:46"), null);
   assert.equal(readWindow("12:29"), null);
