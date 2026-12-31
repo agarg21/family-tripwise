@@ -25770,7 +25770,7 @@
           },
           {
             "label": "Not for kids",
-            "text": "Fremont Street's party is 21 and over."
+            "text": "Fremont Street's party is 21 and over, its own page says."
           }
         ],
         "read": "2026-12-17",
@@ -25790,6 +25790,10 @@
           {
             "label": "Glittering Lights calendar (read Dec 15)",
             "url": "https://glitteringlightslasvegas.com/events/"
+          },
+          {
+            "label": "Fremont Street Experience: Countdown Under the Canopy, \"strictly a 21+ event\" (read Dec 30)",
+            "url": "https://fremontstreetexperience.com/countdown-under-the-canopy/"
           }
         ],
         "answer_short": "≈ $100 noon party at DISCOVERY Children's Museum"
