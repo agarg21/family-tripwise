@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=1
-run: {id: 2026-12-31T06:04:24Z, started_at: 2026-12-31T06:04:24Z}
-last_public_release: 46ad9e41 12-31 05Z Dec 31 daily refresh (DC NYE free-Metro line, a45eba6f verified); before: ea61efaa LV CCSD box
+today: 2026-12-31 transactions=3
+run: none
+last_public_release: 4a3f42a6 12-31 06Z Orlando Frontyard movies line drop; d8d9dd18 /this-week/ Ethel M Santa lines; before: 46ad9e41 Dec 31 refresh
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 06Z run (Dec 31 ET): two stale-text fixes live: /this-week/ Ethel M card drops Santa (ended Dec 23) d8d9dd18; Orlando Christmas Frontyard drops Sunday movies (ended Dec 27) 4a3f42a6. Integrity PASS_WITH_P3 both (D85.1). NEXT: S7 morning read after 8am ET; G05 sweep; Dec 31 deal check; G26 Cancun; S1d.
 - 12-31 05Z run (Dec 31 ET): daily refresh 46ad9e41 live: DC itinerary NYE free-Metro line verified (a45eba6f), /this-week/ and holiday pages drop Dec 30 items. Integrity PASS_WITH_P3 (P3s ops/runs 12-31 05Z). One transaction; next too long for the window. NEXT: S7 morning read after 8am ET; G05 sweep; deal check; G26 Cancun; S1d.
-- 12-31 04Z run (Dec 30 ET): S7 (D86) morning-read pilot pushed 34ea1cb4e (tools only): Hunter, Mount Snow, Killington, Holiday Valley, Seven Springs read 8:00-9:45 ET into resort-status-morning.json (no page reads it; no deploy); crons 12:31-14:06Z; denials park both reads. Integrity PASS_WITH_P3 after 3 cycles. NEXT: start/verify morning read Dec 31 (HOLDS); verify a45eba6f; G05 sweep; deal check; G26 Cancun; S1d.
