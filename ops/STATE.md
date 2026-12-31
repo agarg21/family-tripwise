@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=10
-run: {id: 2026-12-31T13:04:02Z, started_at: 2026-12-31T13:04:02Z}
-last_public_release: 68776e2e 12-31 12Z SD Balboa Park parking free from Jan 1 (2 pages); before: 19cb491d Jan 1 post cards (G05)
+today: 2026-12-31 transactions=11
+run: none
+last_public_release: 19a9832c 12-31 13Z NYC ski Mount Peter/Mountain Creek own-report re-read; before: 68776e2e SD Balboa Park parking
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 13Z run (Dec 31 ET): S7 morning read dispatched 13:05Z (morning file committed 810b6a5f). NYC ski guide live 19a9832c: Mount Peter own report for Dec 30 (0 of 17 trails, no ski date, tubing listed Dec 30-Jan 3; read Dec 31), Mountain Creek read Dec 30. Ski R9 sent to snowcam as DR7 (38 of 51 last_read after sunset). Integrity PASS_WITH_P3 (P3 tubing tense fixed). NEXT: S1d/S1c/S7 compare after the 18:30Z read; G26 Disney World (Jan 1); Chicago/DC ski lists; LV teens Dec 31 drops Jan 1.
 - 12-31 12Z run (Dec 31 ET): trend flag Balboa Park parking live 68776e2e: city page (read Dec 31) ends paid parking Jan 1, 2027; SD itinerary facts row (free from Jan 1, kiosks stop 6 pm Dec 31, tram 9-6 winter/spring, zoo lot $16) and SD things-to-do museums row. Integrity PASS_WITH_P3 (D85.1 text fix). NEXT: S7 morning read 8-9:45 ET; daily deal check; G26 Disney World (Jan 1); S1d; LV teens Dec 31 drops Jan 1.
-- 12-31 11Z run (Dec 31 ET): G05 Jan 1 queue live 19cb491d (cards + reel 200): SWO Fun Card, Meadowlark Kids Night, Chinatown Lunar New Year; Epic pass and NBM rink skipped after persona FAILs (3.47, 3.87), JetBlue unreviewed. Integrity PASS_WITH_P3, persona 4.09, design 4.0. Mount Snow hold already self-switching (rehearsal +1/+4 clean). NEXT: S7 morning read 8-9:45 ET; daily deal check; G26 Disney World; S1d; LV teens Dec 31 drops Jan 1.
