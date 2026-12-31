@@ -244,7 +244,8 @@ function gradeValues(fields) {
     return { key, label, value, tone: value ? TONES[key]?.[value] ?? "plain" : "unknown" };
   });
 }
-// The day's last clear look, from the feed's `last_read` block (snowcam SC4, contract "Last daylight read"): sent only
+// The day's last clear look, from the feed's `last_read` block (snowcam SC4, contract "Last daylight read"; DR7: a look
+// read after local sunset is headed "Last look", never "daylight"): sent only
 // while a published resort has no live field (night, fog). Past, never current: every value keeps its own time and
 // drops 20 hours after it by the visitor's clock. Drawn only by the page script.
 const LAST_LOOK_HIDE_MIN = 1200;
@@ -259,7 +260,8 @@ export function lastLook(block, now = new Date()) {
   // newest value does). Such a look is kept but never called "daylight". The shown newest value decides; the block's flag
   // counts only when it is that same read.
   const flag = fields[newest.key]?.after_sunset;
-  const after_sunset = flag === true || (flag === undefined && block.after_sunset === true && Date.parse(block.read_at ?? "") === Date.parse(newest.read_at));
+  // Only an absent or `false` flag may read as daylight; any other value gets the neutral heading (integrity P3 12-31).
+  const after_sunset = flag === undefined ? block.after_sunset === true && Date.parse(block.read_at ?? "") === Date.parse(newest.read_at) : flag !== false;
   return { grades, read_at: newest.read_at, after_sunset };
 }
 export function camRead(feedResort, now = new Date()) {

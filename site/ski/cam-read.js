@@ -59,7 +59,8 @@
   // newest value does). Such a look is kept but never called "daylight". The shown newest value decides; the block's flag
   // counts only when it is that same read.
   const flag = fields[newest.key]?.after_sunset;
-  const after_sunset = flag === true || (flag === undefined && block.after_sunset === true && Date.parse(block.read_at ?? "") === Date.parse(newest.read_at));
+  // Only an absent or `false` flag may read as daylight; any other value gets the neutral heading (integrity P3 12-31).
+  const after_sunset = flag === undefined ? block.after_sunset === true && Date.parse(block.read_at ?? "") === Date.parse(newest.read_at) : flag !== false;
   return { grades, read_at: newest.read_at, after_sunset };
 }
   function stalledCams(r, today) {
