@@ -193,10 +193,10 @@ ${c.points.map((p) => `              <li>${e(p)}</li>`).join("\n")}
 ${c.words ? `            <p class="airline-words"><span>The FAA's words:</span> &ldquo;${e(fact(c.words).quote).replace(/\bCRS\b/, "CRS [car seat]")}&rdquo;</p>
 ` : ""}            <p class="holiday-source">Source: ${links(c.facts.map((id) => fact(id)))}</p>
           </article>`;
-  const COLS = [["seat", "To use it on board"], ["where", "Where it can go"], ["booster", "Booster seat"], ["check", "Checked free"]];
-  const rows = r.airlines.map((x) => { const a = babyAirlineRecord(x.slug); return `              <tr><th scope="row"><a href="./${x.slug}.html#car-seat">${e(a.short)}</a></th>${COLS.map(([key, head]) => `<td data-label="${e(head)}">${e(x[key])}</td>`).join("")}</tr>`; }).join("\n");
-  const airlineSources = r.airlines.map((x) => { const a = babyAirlineRecord(x.slug); return `<strong>${e(a.short)}:</strong> ${links(x.facts.map((id) => fact(id, a.facts)))}`; }).join(" ");
-  const body = `    <main id="main" class="holiday-page brand-hero-beside">
+  const COLS = [["seat", "To use it on board"], ["where", "Where it can go"], ["booster", "Booster seat"], ["check", "Free to check"]];
+  const rows = r.airlines.map((x) => { const a = babyAirlineRecord(x.slug); return `              <tr><th scope="row"><a href="./${x.slug}.html#car-seat">${e(a.short)}</a></th>${x.unread ? `<td data-label="On board" colspan="3"><span>${e(x.unread)} <a href="${e(fact(x.link, a.facts).url)}">${e(fact(x.link, a.facts).label)}</a>.</span></td>` : ""}${COLS.filter(([key]) => x[key]).map(([key, head]) => `<td data-label="${e(head)}">${e(x[key])}</td>`).join("")}</tr>`; }).join("\n");
+  const airlineSources = r.airlines.map((x) => { const a = babyAirlineRecord(x.slug); return `              <li><strong>${e(a.short)}:</strong> ${links(x.facts.map((id) => fact(id, a.facts)))}</li>`; }).join("\n");
+  const body = `    <main id="main" class="holiday-page brand-hero-beside car-seat-guide">
       <section class="page-hero">
         <div class="container">
           <div class="brand-hero-grid">
@@ -234,10 +234,14 @@ ${rows}
           </table>
         </div>
         <p class="holiday-note">${e(r.airlines_note)}</p>
-        <details><summary>Sources for this table</summary><p class="holiday-note">${airlineSources}</p></details>
+        <details class="car-seat-sources"><summary>Sources for this table</summary>
+          <ul>
+${airlineSources}
+          </ul>
+        </details>
       </section>
       <section class="container page-section" aria-labelledby="rules-title">
-        <h2 id="rules-title">The US rules, one by one</h2>
+        <h2 id="rules-title">US rules and FAA advice</h2>
         <div class="holiday-cards">
 ${r.cards.map(card).join("\n")}
         </div>
@@ -249,7 +253,7 @@ ${r.steps.map(([when, text]) => `          <li><strong>${e(when)}:</strong> ${e(
         </ol>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> the US rules come from the FAA's own pages, its 2015 guide for airlines (AC 120-87C) and the federal rules (14 CFR 121.311). Airline rules come from each airline's pages, read ${nb("Dec 30")} to ${nb(mdy(lastRead))}, some as saved copies.</p>
+        <p><strong>How we check:</strong> the US rules come from the FAA's own pages, its guide for airlines (AC 120-87C, from 2015, advice rather than law) and the federal rules (14 CFR 121.311). Airline rules come from each airline's pages, read ${nb("Dec 30")} to ${nb(mdy(lastRead))}, some as saved copies.</p>
         <p>We don't test car seats, recommend products or judge whether a seat is safe for your child. We have not flown for this page.</p>
         <p>The crew makes the final call, and rules change, so open the linked page before you fly. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>

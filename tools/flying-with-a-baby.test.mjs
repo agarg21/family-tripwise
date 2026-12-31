@@ -113,9 +113,11 @@ test("car seat guide: every fact is sourced, every number is in the record, and 
   for (const x of r.airlines) {
     const a = babyAirlineRecord(x.slug), facts = x.facts.map((id) => { const f = a.facts.find((y) => y.id === id); assert.ok(f && !f.linked_only, `${x.slug} ${id}`); return f; });
     const known = value(facts); known.add("175");
-    for (const n of numbers([x.seat, x.where, x.booster, x.check].join(" "))) assert.ok(known.has(n), `${x.slug}: ${n}`);
+    for (const n of numbers([x.seat, x.where, x.booster, x.check, x.unread].join(" "))) assert.ok(known.has(n), `${x.slug}: ${n}`);
   }
   assert.ok(text.includes("This restraint is certified for use in motor vehicles and aircraft."));
+  // Conditions a parent acts on, never dropped (integrity review 2026-12-31).
+  for (const must of [/read all of it\. Some labels say the seat is not certified/, /pictures of the seat and says it meets federal safety standard FMVSS No\. 213/, /only if it has its own harness, a solid back and the aircraft label/, /if the conditions are met: the right label, a parent or guardian along/, /buy CARES from its maker/]) assert.match(text, must);
   assert.match(text, /We don't test car seats, recommend products/);
   assert.doesNotMatch(text, /guaranteed to|will be allowed|will accept|undefined|NaN|\bnull\b/i);
   assert.ok(existsSync(new URL(`../site/${CAR_SEAT_PATH}`, import.meta.url)));
