@@ -35,6 +35,73 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-a749c3fe66",
+      "city": "Chicago",
+      "title": "In 1891, Walt Disney's dad bought a Chicago lot and his mom drew up the house plans; 132 years later, the home where Walt was born first opened to the public",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/1891-walt-disney-chicago-home/",
+          "published": "2026-12-31T09:31Z"
+        }
+      ],
+      "first_seen": "2026-12-31T10:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:disney"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "disney",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-486ed541b2",
+      "city": "Orlando",
+      "title": "Ready to light up the New Year? What you need to know about fireworks safety",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/31/ready-to-light-up-the-new-year-what-you-need-to-know-about-fireworks-safety/",
+          "published": "2026-12-31T10:00Z"
+        }
+      ],
+      "first_seen": "2026-12-31T10:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:fireworks"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:packed"
+        ],
+        "actionable": []
+      },
+      "matched_terms": [
+        "fireworks",
+        "new",
+        "packed"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
