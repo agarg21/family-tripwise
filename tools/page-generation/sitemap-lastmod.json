@@ -505,6 +505,10 @@
       "sha256": "a77cc55e4096875c1c2b94ea83fe39a4abb5a31a33048b89b1eaefef718df0ca",
       "lastmod": "2026-12-30"
     },
+    "cheapest-time/cancun.html": {
+      "sha256": "43238c572e6e42ce1228d083c491d4a4434d0699bbe19cb16c453db3f5ffe84b",
+      "lastmod": "2026-12-31"
+    },
     "news/index.html": {
       "sha256": "3e3a6fd954aa1d248353389587b98f7336e4886d0c3b6f1082e3346387709275",
       "lastmod": "2026-12-30"
@@ -590,8 +594,8 @@
       "lastmod": "2026-12-30"
     },
     "where-to-stay/cancun-family-resorts.html": {
-      "sha256": "fcbeaee940cc4ce4f697c5ae4943b20465d5814a6ee7d9e74c562344c3444514",
-      "lastmod": "2026-12-25"
+      "sha256": "62fff17f4630f6c0ebbd6ac933e196c1e30aeddcb3b3aa6021c2cd96e2b0c97f",
+      "lastmod": "2026-12-31"
     },
     "where-to-stay/orlando-family-hotels.html": {
       "sha256": "ea42fcfbc10fac5f2679cabde6e3574f62cf5f084748389b235b46f85af87155",

@@ -55,6 +55,19 @@ const HI_BREAKS = {
 // Big Waikiki hotels Google listed for "family resorts in Waikiki" and priced on all three dates (we have no Hawaii hotel page).
 const HI_HOTELS = ["Hilton Hawaiian Village Waikiki Beach Resort", "Hyatt Regency Waikiki Beach Resort and Spa", "Sheraton Princess Kaiulani Waikiki Beach", "Waikiki Beach Marriott Resort & Spa", "\u2018Alohilani Resort Waikiki Beach", "Ala Moana Hotel"];
 const HI_HOTEL_DATES = ["oahu-2027-02-06-7n", "oahu-2027-05-08-7n", "oahu-2027-06-12-7n"];
+const CUN_BREAKS = {
+  "2027-03-13": "Spring break in some districts",
+  "2027-04-10": "Spring break in some districts",
+  "2027-06-12": "Summer break in many districts",
+  "2027-07-17": "Summer break",
+  "2027-08-21": "Summer break in some districts"
+};
+// Resorts whose own pages say they take kids (docs/research/cheapest-time-cancun-kids-check-2026-12-31.md), priced on all three dates.
+const CUN_HOTELS = ["Iberostar Selection Canc\u00fan", "Crown Paradise Club Canc\u00fan", "All Ritmo Cancun Resort & Waterpark", "Wyndham Grand Canc\u00fan All Inclusive Resort & Villas"];
+const CUN_HOTEL_DATES = ["cun-2027-05-08-5n", "cun-2027-07-17-5n", "cun-2027-10-09-5n"];
+// Adults-only on their own pages (riu.com, read Dec 30-31, 2026): out of every Cancun comparison.
+export const CUN_ADULTS_ONLY = ["Hotel Riu Cancun", "Hotel Riu Palace Las Americas"];
+const HURRICANE = { url: "https://www.nhc.noaa.gov/climo/", text: "June 1 to November 30" };
 // Official averages, all hotels and all guests (not family prices): State of Hawaii DBEDT Hawaii Hotel Performance
 // Reports (STR data), read Dec 29-30, 2026 (docs/research/cheapest-time-hawaii-2026-12-30.md). 2025 values are as
 // restated in the 2026 reports. November 2026 not published yet (searched Dec 30); December 2026 not out.
@@ -90,6 +103,12 @@ export const PLACES = {
     hero: { slug: "waikiki-beach-diamond-head-2024", alt: "Waikiki Beach in Honolulu, with hotels along the sand and Diamond Head behind." },
     breaks: HI_BREAKS, hotels: HI_HOTELS, hotelDates: HI_HOTEL_DATES, leaveOut: [], official: HI_OFFICIAL,
     links: [["./new-york-city.html", "Cheapest time to visit New York City"], ["./las-vegas.html", "Cheapest time to go to Las Vegas"]]
+  },
+  "cancun": {
+    slug: "cancun", name: "Cancun", short: "Cancun", key: "cancun", prefix: "cun-", nights: 5,
+    hero: { slug: "cancun-aerial", alt: "Cancun's hotel zone from the air: the beach strip between the Caribbean and the lagoon." },
+    breaks: CUN_BREAKS, hotels: CUN_HOTELS, hotelDates: CUN_HOTEL_DATES, leaveOut: [], drop: CUN_ADULTS_ONLY,
+    links: [["../where-to-stay/cancun-family-resorts.html", "Cancun family resorts we compared"], ["./hawaii.html", "Cheapest time to go to Hawaii"], ["./las-vegas.html", "Cheapest time to go to Las Vegas"]]
   }
 };
 export const cheapestTimePath = (slug) => `cheapest-time/${slug}.html`;
@@ -97,15 +116,30 @@ export const cheapestTimeCsv = (slug) => `downloads/cheapest-time-${slug}.csv`;
 export const cheapestTimeUrls = () => Object.keys(PLACES).map((s) => `https://familytripwise.com/${cheapestTimePath(s)}`);
 
 /** Rows still on the page today: ≥ MIN_HOTELS hotels, not left out, check-in more than 7 days away. */
+const med = (xs) => { const a = [...xs].sort((x, y) => x - y), m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; };
+/** The receipt's comparison, recomputed without `p.drop` (adults-only resorts): each hotel against itself at the base date. */
+function recompute(r, p) {
+  const c = r.comparisons[p.key], skip = new Set([...(c.excluded_for_price_spread_over_4x ?? []), ...p.drop]);
+  const prices = (label) => new Map(r.searches.find((x) => x.label === label).results.filter((h) => h.price && !skip.has(h.title)).map((h) => [h.title, h.price]));
+  const B = prices(c.base);
+  const dates = c.dates.map((d) => {
+    const P = prices(d.label), names = [...P.keys()].filter((n) => B.has(n));
+    const ch = names.map((n) => (P.get(n) / B.get(n) - 1) * 100);
+    return { ...d, hotels_compared: names.length, median_change_vs_base_pct: Math.round(med(ch)), median_nightly_usd: Math.round(med(names.map((n) => P.get(n)))),
+      same_hotels_base_usd: Math.round(med(names.map((n) => B.get(n)))), dearer: ch.filter((v) => v > 0).length, cheaper: ch.filter((v) => v < 0).length };
+  });
+  return { ...c, dates, excluded_for_price_spread_over_4x: c.excluded_for_price_spread_over_4x ?? [] };
+}
 export function cheapestTimeData(slug = "new-york-city", today = easternDate(), r = receipt()) {
   const p = PLACES[slug];
-  const c = r.comparisons[p.key];
+  const c = p.drop ? recompute(r, p) : r.comparisons[p.key];
   const base = c.dates.find((d) => d.label === c.base);
   if (today >= addDays(base.check_in, -LEAVE_DAYS)) throw new Error(`cheapest-time ${slug}: the comparison weekend ${base.check_in} is within ${LEAVE_DAYS} days; refresh the receipt first`);
   const rows = c.dates
     .filter((d) => !p.leaveOut.includes(d.check_in) && d.hotels_compared >= MIN_HOTELS && d.headline_ok)
     .filter((d) => today < addDays(d.check_in, -LEAVE_DAYS))
     .map((d) => ({ ...d, span: span(d.check_in, d.check_out), brk: p.breaks[d.check_in] ?? "", isBase: d.label === c.base }));
+  const thin = c.dates.filter((d) => d.hotels_compared < MIN_HOTELS && today < addDays(d.check_in, -LEAVE_DAYS)).map((d) => ({ ...d, span: span(d.check_in, d.check_out) }));
   const others = rows.filter((d) => !d.isBase);
   const dearest = others.reduce((a, b) => (b.median_change_vs_base_pct > a.median_change_vs_base_pct ? b : a));
   const topDollar = others.reduce((a, b) => (b.median_nightly_usd > a.median_nightly_usd ? b : a));
@@ -128,7 +162,7 @@ export function cheapestTimeData(slug = "new-york-city", today = easternDate(), 
       change: Math.round(median(ch)), night: median(names.map((n) => priceOf(a, n))), weekendNight: median(names.map((n) => priceOf(b, n))) };
   }).filter(Boolean);
   const seen = r.collected_at.slice(0, 10);
-  return { p, base: { ...base, span: span(base.check_in, base.check_out) }, rows, low, dearest, topDollar, kids, pres, hotelRows, hotelDates, pairs, seen, limitations: r.limitations, excluded: [...skip] };
+  return { p, thin, base: { ...base, span: span(base.check_in, base.check_out) }, rows, low, dearest, topDollar, kids, pres, hotelRows, hotelDates, pairs, seen, limitations: r.limitations, excluded: [...skip] };
 }
 
 const seenLong = (iso) => { const [m, d] = md(iso); return `${m} ${d}, ${iso.slice(0, 4)}`; };
@@ -264,6 +298,48 @@ function hiCopy({ d, p, base, rows, kids }) {
     ]
   };
 }
+function cunCopy({ d, p, base, rows }) {
+  const june = rows.find((x) => x.check_in.startsWith("2027-06")) ?? null;
+  const oct = rows.find((x) => x.check_in.startsWith("2027-10")) ?? null;
+  const jul = rows.find((x) => x.check_in.startsWith("2027-07")) ?? null;
+  const winter = rows.filter((x) => x.check_in < base.check_in).map((x) => x.median_change_vs_base_pct);
+  const hiRows = jul ? rows.filter((x) => x.median_nightly_usd > jul.median_nightly_usd) : [];
+  const hiNight = hiRows.length ? `${hiRows.map((x) => x.span).join(", ")} (${usd(Math.min(...hiRows.map((x) => x.median_nightly_usd)))}-${usd(Math.max(...hiRows.map((x) => x.median_nightly_usd)))})` : "";
+  const few = d.thin.map((x) => `${x.span} had ${x.hotels_compared}`).join(", ");
+  const of = (x) => `${x.dearer} of ${x.hotels_compared}`;
+  return {
+    title: "Cheapest Time to Go to Cancun: Resort Prices by Month",
+    h1: "Cheapest time to go to Cancun in 2027",
+    description: `The same Cancun all-inclusive resorts priced for a family of 4 on ${rows.length} stays of 2027: early May, mid-June and October cost least; July did not.`,
+    lead: `Early May, mid-June or October.${jul ? ` July is not low season: ${of(jul)} resorts listed higher in mid-July than in early May, typically by ${jul.median_change_vs_base_pct}%.` : ""} Resort prices only: flights aren't included.`,
+    chips: [
+      ["Cheapest with most resorts priced: early May, mid-June", `${e(base.span)} · ${e(usd(base.median_nightly_usd))} a night`, `Family of 4, one room, before taxes. ${june ? `${e(june.span)}: about the same at the same ${june.hotels_compared} resorts.` : ""}`],
+      ...(oct ? [["October: among the cheapest", `${e(oct.span)} · ${e(usd(oct.median_nightly_usd))} a night`, `The typical resort was ${Math.abs(oct.median_change_vs_base_pct)}% ${oct.median_change_vs_base_pct < 0 ? "cheaper" : "dearer"} than its own ${e(base.span)} price; ${oct.cheaper} of these ${oct.hotels_compared} resorts cost less. Hurricane season.`]] : []),
+      ...(jul ? [["Biggest jump: mid-July", `${e(jul.span)} · ${e(usd(jul.median_nightly_usd))} a night`, `${e(pct(jul.median_change_vs_base_pct))} vs ${e(base.span)}: ${of(jul)} resorts cost more.${hiNight ? ` ${e(hiNight)} had higher nightly prices at a different mix of resorts.` : ""}`]] : [])
+    ],
+    lis: [
+      `<strong>Not "June to October":</strong> that common advice didn't hold for July. US and Mexican school holidays are the likely reason (our reading, not measured).`,
+      `<strong>Hurricane season</strong> runs ${HURRICANE.text}, busiest mid-August to mid-October (<a href="${HURRICANE.url}">National Hurricane Center</a>). October's lower prices come with that risk: check the cancellation terms.`,
+      `<strong>All-inclusive for all four?</strong> Google doesn't show whether a listed price covers meals for 2 adults and 2 kids. Confirm on the resort's own site before you book.`,
+      ...(winter.length ? [`<strong>Late January to mid-April cost more:</strong> typically ${Math.min(...winter)}% to ${Math.max(...winter)}% above early May, resort by resort.`] : [])
+    ],
+    unit: "stay", tableTitle: "Every stay we priced", tableHead: "5 nights, 2027",
+    caption: `Typical price per night of Cancun all-inclusive resorts, Saturday to Thursday. Each stay is compared with ${e(base.span)} at the resorts priced on both, so its change can differ from the dollar figures.`,
+    hotelsTitle: "Same resort, different month", colHead: (label) => (labelRow(d, label) ?? base).span,
+    hotelCaption: `Listed price per night for 5 nights from that Saturday, family of 4, one room, before taxes and fees; seen ${e(seenLong(d.seen))}. Resorts whose own pages say they welcome kids; we have not stayed there.`,
+    doLis: [
+      `<strong>Flexible?</strong> Go in early May or mid-June; October cost less still, in hurricane season.`,
+      `<strong>Tied to summer break?</strong> Mid-June cost about the same as early May${jul ? `; mid-July typically ${jul.median_change_vs_base_pct}% more` : ""}.`,
+      `<strong>Watching the budget?</strong> Mid-July and late January to mid-April cost the most, resort by resort. Check what "all-inclusive" covers for kids at each resort.`
+    ],
+    howCheck: "we searched Google Hotels for \"all inclusive family resorts Cancun\" on each stay and compared each resort with itself. We have not booked these rooms.",
+    methodLis: [
+      `One sample stay a month: a stay is not the whole month. Stays with fewer than ${MIN_HOTELS} resorts priced are left out${few ? ` (${e(few)})` : ""}.`,
+      `Adults-only resorts are left out: ${e(p.drop.join(", "))} (adults only on riu.com, read Dec 30-31, 2026). We read the age rules of the resorts named in the table above; the others weren't each read.`,
+      `Prices are per room per night as Google lists them; whether a price is all-inclusive for 2 adults and 2 kids isn't shown.`
+    ]
+  };
+}
 const FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 function officialSection(o) {
@@ -306,7 +382,7 @@ export function cheapestTimePage(slug = "new-york-city", today = easternDate()) 
   const fallRows = rows.filter((x) => /^(Sep|Oct|Nov)/.test(x.span)).map((x) => 1 + x.median_change_vs_base_pct / 100);
   const fall = fallRows.length ? `${Math.min(...fallRows).toFixed(1)} to ${Math.max(...fallRows).toFixed(1)} times as much` : "more";
   const lowRange = `${usd(Math.min(...low.map((x) => x.median_nightly_usd)))} to ${usd(Math.max(...low.map((x) => x.median_nightly_usd)))}`;
-  const t = (slug === "las-vegas" ? lvCopy : slug === "hawaii" ? hiCopy : nycCopy)({ d, p, base, rows, low, dearest, topDollar, kids, pres, lowSpans, lowRange, fall, basis });
+  const t = (slug === "las-vegas" ? lvCopy : slug === "hawaii" ? hiCopy : slug === "cancun" ? cunCopy : nycCopy)({ d, p, base, rows, low, dearest, topDollar, kids, pres, lowSpans, lowRange, fall, basis });
   const { title, description, lead } = t;
   const tr = (x) => `              <tr${x.isBase ? ' class="cheapest-base"' : ""}><th scope="row">${e(x.span)}${stayDays(x) || x.brk ? `<small>${e([stayDays(x), x.brk].filter(Boolean).join("; "))}</small>` : ""}</th><td class="holiday-cost">${e(usd(x.median_nightly_usd))}</td><td class="holiday-cost">${x.isBase ? "Baseline" : e(pct(x.median_change_vs_base_pct))}<small>${x.isBase ? `others compared with this; ${x.hotels_compared} hotels` : `${x.dearer} dearer, ${x.cheaper} cheaper of ${x.hotels_compared}`}</small></td></tr>`;
   const hotelHead = d.hotelDates.map((x) => `<th scope="col">${e(t.colHead(x))}</th>`).join("");

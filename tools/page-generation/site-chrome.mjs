@@ -324,7 +324,8 @@ export const BABY_AIRLINE_GUIDES = [
 export const CHEAPEST_TIME_GUIDES = [
   ["cheapest-time/new-york-city.html", "New York City"],
   ["cheapest-time/las-vegas.html", "Las Vegas"],
-  ["cheapest-time/hawaii.html", "Hawaii"]
+  ["cheapest-time/hawaii.html", "Hawaii"],
+  ["cheapest-time/cancun.html", "Cancun"]
 ];
 
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {

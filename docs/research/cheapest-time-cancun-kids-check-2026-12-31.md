@@ -20,7 +20,7 @@ Not read yet (no adults-only label known; read before naming any of them on the 
 
 ## Recomputed comparison, the two adults-only RIU resorts removed (base May 8-13)
 
-Same method as the receipt (each hotel against itself; median change; median nightly at the date vs the same hotels at the base). Reproduced the receipt exactly before removing them.
+Same method as the receipt (each hotel against itself; median change; median nightly at the date vs the same hotels at the base). Reproduced the receipt's counts and changes before removing them (medians of an even count can differ by $1 from the receipt's rounding: the generator rounds half up, e.g. June $481, July base $369).
 
 | Dates | Hotels | Typical night vs base | Change | Dearer / cheaper | vs receipt |
 |---|---|---|---|---|---|
@@ -29,8 +29,8 @@ Same method as the receipt (each hotel against itself; median change; median nig
 | Mar 13-18 | 13 | $655 vs $451 | +13% | 9 / 4 | was 15, +15% |
 | Apr 10-15 | 12 | $521 vs $426 | +23% | 11 / 1 | unchanged |
 | May 8-13 (base) | 16 | $426 | 0 | - | was 18, $485 |
-| Jun 12-17 | 14 | $480 vs $485 | same | 5 / 2 | was 16 |
-| Jul 17-22 | 10 | $542 vs $368 | +31% | 9 / 1 | unchanged |
+| Jun 12-17 | 14 | $481 vs $485 | same | 5 / 2 | was 16 |
+| Jul 17-22 | 10 | $542 vs $369 | +31% | 9 / 1 | unchanged |
 | Aug 21-26 | 7 (few) | $210 vs $336 | -13% | 3 / 4 | unchanged |
 | Sep 11-16 | 7 (few) | $336 vs $336 | same | 3 / 2 | was 8 |
 | Oct 9-14 | 10 | $361 vs $426 | -9% | 3 / 6 | unchanged |
