@@ -87,6 +87,14 @@ export const bostonVenues = [
   }
 ];
 
+// Freedom Trail swap (SERP gap 1, docs/research/boston-itinerary-serp-gap-2026-12-31.md): official pages read 2026-12-31.
+export const bostonTrailSources = [
+  ["https://www.thefreedomtrail.org/visit", "Freedom Trail Foundation visit page"],
+  ["https://www.thefreedomtrail.org/sites/default/files/content/PDFs/Freedom%20Trail%20Brochure%202025.pdf", "its 2025 brochure"],
+  ["https://www.nps.gov/bost/learn/kidsyouth/junior-ranger.htm", "National Park Service Junior Ranger page"]
+];
+export const bostonTrailCheckedOn = "2026-12-31";
+
 export const bostonTransit = {
   source: "https://mycharlie.mbta.com/reduced/free",
   facts: [
@@ -130,6 +138,7 @@ const swaps = [
   ["Babies and toddlers", "Under 3 free at the Museum of Science; under 12 months free at the Children's Museum. The Aquarium advises against strollers and the ship does not allow them on board."],
   ["Only two days", "Keep Day 1 and Day 2. Drop the ship, which needs photo ID for adults, no stroller and a Wednesday–Sunday date."],
   ["Spring and summer trips", "The Swan Boats in the Public Garden (10–15 minute rides) are closed now and reopen April 17, 2027, the operator says. Its listed fares show no year, so confirm them before adding one."],
+  ["Freedom Trail", "The ship is site 15 of 16 on the 2.5-mile, red-lined Freedom Trail. For a Junior Ranger badge, get a handbook at the Faneuil Hall or Navy Yard visitor center, then show a ranger."],
   ["Teens", "Keep the same plan. Swap the long rest for a later Museum of Science show and let them pick the Day 2 stop."]
 ];
 
@@ -206,6 +215,7 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
       </section>
       <section class="container trust-panel" aria-label="Review status">
         <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17; Aquarium prices: December 25.</p>
+        <p><strong>Freedom Trail facts checked:</strong> ${dateLabel(bostonTrailCheckedOn)}, on the ${bostonTrailSources.map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(", ")}. Those pages give no walking time or stroller advice, and no handbook price.</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
       </section>
       <section class="container page-section" id="boston-transit">
@@ -245,7 +255,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function bostonItineraryMaintenance(today) {
-  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn]];
+  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn], ...bostonTrailSources.map(([url]) => [url, bostonTrailCheckedOn])];
   return {
     page_url: `https://familytripwise.com/${bostonItineraryPath}`,
     model_path: "tools/page-generation/boston-itinerary-page.mjs",
