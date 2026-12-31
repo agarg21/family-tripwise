@@ -1,0 +1,319 @@
+{
+  "slug": "balboa-park-free-parking-january-1-2027",
+  "topic": "San Diego",
+  "headline": "Balboa Park parking is free again from Jan 1, 2027. The zoo lot is still $16",
+  "title": "Balboa Park Parking Is Free From Jan 1, 2027, Except the Zoo",
+  "description": "San Diego ends paid parking in Balboa Park on January 1, 2027, after a year of up to $16 a day. What is still charged, and where to park for the zoo.",
+  "published_at": "2026-12-31T07:48:00-05:00",
+  "updated_at": "2026-12-31T07:48:00-05:00",
+  "photo": {
+    "slug": "san-diego-balboa-park-carousel-2016",
+    "focus": "50% 60%",
+    "alt": "A carved giraffe with a blue saddle on the Balboa Park Carousel, with painted horses and rows of small lights behind it.",
+    "caption": "The Balboa Park Carousel, near the zoo and the South Carousel lot, in October 2016.",
+    "numbers": [
+      "2016"
+    ],
+    "basis": "Wikimedia Commons file page, read by the photo search 2026-12-31: 'Balboa Park Carousel showing animals and canopy, Balboa Park, San Diego, CA', taken 2016-10-09"
+  },
+  "what_changed": "San Diego stops charging for parking in Balboa Park on Friday, January 1, 2027. City lots and the roads inside the park go free. The San Diego Zoo's own lot and the meters on Sixth Avenue do not.",
+  "glance": [
+    {
+      "label": "City lots in the park",
+      "value": "Free",
+      "note": "From Jan 1. Visitors paid up to $16 a day in 2026."
+    },
+    {
+      "label": "San Diego Zoo's lot",
+      "value": "$16 a day",
+      "note": "Still charged. Price on the zoo's page on Dec 31."
+    },
+    {
+      "label": "Free park tram",
+      "value": "From 9 a.m.",
+      "note": "To 6 p.m. November to May, 8 p.m. June to October. In 2026: 8 to 8."
+    }
+  ],
+  "prices": {
+    "title": "What visitors pay to park",
+    "head": [
+      "Where you park",
+      "2026",
+      "From Jan 1"
+    ],
+    "rows": [
+      [
+        "Top-price lots, such as Alcazar, Organ Pavilion and South Carousel",
+        "$16 a day",
+        "Free"
+      ],
+      [
+        "Other city lots, such as Palisades and Pepper Grove",
+        "$10 a day",
+        "Free"
+      ],
+      [
+        "Lower Inspiration Point",
+        "$10, first 3 hours free",
+        "Free"
+      ],
+      [
+        "Meters on roads inside the park",
+        "$2.50 an hour",
+        "Free"
+      ],
+      [
+        "Meters on Sixth Avenue",
+        "$2.50 an hour",
+        "Still charged"
+      ],
+      [
+        "San Diego Zoo's own lot",
+        "$16 a day",
+        "Still charged"
+      ]
+    ],
+    "after": "The 2026 prices are for people who don't live in the City of San Diego. In the $16 lots, up to 4 hours cost $10. They were already free on New Year's Day, so the first day you save is January 2."
+  },
+  "means": [
+    "<strong>A visiting family saves up to $16 a day.</strong> The price was per car, not per person.",
+    "<strong>Going to the zoo? You may not need its $16 lot.</strong> The park says its South Carousel lot, off Zoo Place, is close to the zoo. It goes free too. Keep the zoo's lot as a backup in case it's full.",
+    "<strong>The free tram runs shorter hours in 2027.</strong> Riding it back to your car? Finish by 6 p.m. from November through May."
+  ],
+  "do": [
+    {
+      "text": "<strong>Going today, December 31?</strong> Pay as usual until 6 p.m., when the kiosks stop taking payments.",
+      "until": "2026-12-31"
+    },
+    {
+      "text": "<strong>Still see a pay kiosk or sign?</strong> You don't have to pay from January 1. The city takes the 50 kiosks out January 4 to 8.",
+      "until": "2027-01-08"
+    },
+    "<strong>Try the Inspiration Point lots first on a busy day.</strong> The free tram leaves from there and loops past the museums.",
+    "<strong>Read the sign before you park on Park Boulevard.</strong> It has meters too, and the city's news post doesn't say if they stay.",
+    {
+      "text": "<strong>Have a yearly parking permit that runs past December 31?</strong> You may get part of the money back. <a href=\"https://www.sandiego.gov/parking/balboapark\">Ask the city</a> by March 1, 2027.",
+      "until": "2027-03-01"
+    }
+  ],
+  "not_affected": [
+    "Anyone who parks in the San Diego Zoo's lot. Visitors still pay $16 there, disabled placard or not. Zoo members who register their car park free. City of San Diego residents who register ahead pay $8.",
+    "Drivers with a disabled placard in the city lots. They already parked free."
+  ],
+  "links": [
+    [
+      "family-itinerary/san-diego-with-kids.html",
+      "Plan a zoo day: our San Diego itinerary with kids"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "city",
+      "name": "City of San Diego, free parking returns to Balboa Park (Dec 28, 2026)",
+      "url": "https://www.insidesandiego.org/free-parking-returns-balboa-park-starting-jan-1-2027",
+      "read_on": "2026-12-31",
+      "primary": true
+    },
+    {
+      "id": "parking",
+      "name": "City of San Diego, Balboa Park parking page",
+      "url": "https://www.sandiego.gov/parking/balboapark",
+      "read_on": "2026-12-31"
+    },
+    {
+      "id": "park",
+      "name": "Balboa Park, parking lots and 2026 rates",
+      "url": "https://balboapark.org/plan-your-visit/parking/",
+      "read_on": "2026-12-31"
+    },
+    {
+      "id": "zoo",
+      "name": "San Diego Zoo, parking",
+      "url": "https://zoo.sandiegozoo.org/parking",
+      "read_on": "2026-12-31"
+    }
+  ],
+  "facts": [
+    {
+      "says": "Free from Friday, January 1",
+      "quote": "Starting Friday, Jan. 1, free parking will return to Balboa Park.",
+      "source": "city"
+    },
+    {
+      "says": "Year of the change",
+      "quote": "ending its paid parking program at Balboa Park, effective January 1, 2027",
+      "source": "parking"
+    },
+    {
+      "says": "Paid program ends 6 p.m. December 31",
+      "quote": "will end its paid parking program at 6 p.m. on Thursday, Dec. 31",
+      "source": "city"
+    },
+    {
+      "says": "It covers lots and roads in the park, but not the zoo lot",
+      "quote": "all parking lots and roads throughout the park, with the exception of the",
+      "source": "city"
+    },
+    {
+      "says": "The exception is the zoo lot",
+      "quote": "with the exception of the San Diego Zoo lot",
+      "source": "city"
+    },
+    {
+      "says": "Sixth Avenue meters stay",
+      "quote": "Meters along Sixth Avenue will remain in operation",
+      "source": "city"
+    },
+    {
+      "says": "No payment needed even if signs remain",
+      "quote": "payment will no longer be required beginning Jan. 1",
+      "source": "city"
+    },
+    {
+      "says": "Kiosk removal",
+      "quote": "payment kiosks installed within the park will be removed January 4 through 8, 2027",
+      "source": "parking"
+    },
+    {
+      "says": "Number of kiosks",
+      "quote": "50 payment kiosks are scheduled to be removed between Jan. 4 and Jan. 8",
+      "source": "city"
+    },
+    {
+      "says": "Tram, November through May",
+      "quote": "From November through May, the tram will operate from 9 a.m. to 6 p.m.",
+      "source": "city"
+    },
+    {
+      "says": "Tram, June through October",
+      "quote": "From June through October, service will run from 9 a.m. to 8 p.m.",
+      "source": "city"
+    },
+    {
+      "says": "Tram hours in 2026",
+      "quote": "Year-round tram hours: 8:00 a.m. – 8:00 p.m.",
+      "source": "parking"
+    },
+    {
+      "says": "Refund deadline",
+      "quote": "The deadline to submit a request for a refund is March 1, 2027.",
+      "source": "parking"
+    },
+    {
+      "says": "Refunds are for annual permits that run past December 31",
+      "quote": "annual parking permits with expiration dates beyond December 31, 2026",
+      "source": "parking"
+    },
+    {
+      "says": "2026 rate, top-price lots (Level 1: Alcazar, Casa de Balboa, Organ Pavilion, South Carousel, Space Theater)",
+      "quote": "Nonresident rate: $10 for up to four hours; $16 full day",
+      "source": "park"
+    },
+    {
+      "says": "2026 rate, Level 2 lots (Bea Evenson, Federal, Marston Point, Palisades, Pepper Grove, Upper Inspiration Point)",
+      "quote": "Nonresident rate: $10 per day",
+      "source": "park"
+    },
+    {
+      "says": "2026 rate, Lower Inspiration Point",
+      "quote": "Nonresident rate: First three hours free; $10 full day",
+      "source": "park"
+    },
+    {
+      "says": "Meters inside the park and on Sixth Avenue and Park Boulevard",
+      "quote": "Meter rates are $2.50 per hour, up to $10 a day",
+      "source": "park"
+    },
+    {
+      "says": "Meters on Park Boulevard and Sixth Avenue are outside the park",
+      "quote": "Meters outside the park on Sixth Ave and Park Blvd",
+      "source": "park"
+    },
+    {
+      "says": "South Carousel lot, by Zoo Place",
+      "quote": "This parking lot is close to Spanish Village Art Center, Balboa Park Carousel, and",
+      "source": "park"
+    },
+    {
+      "says": "South Carousel lot is close to the zoo",
+      "quote": "Balboa Park Carousel, and San Diego Zoo",
+      "source": "park"
+    },
+    {
+      "says": "Tram route",
+      "quote": "leave from the Inspiration Point parking lot at Park Blvd and Presidents Way",
+      "source": "park"
+    },
+    {
+      "says": "Tram loops around the museums (Cultural District)",
+      "quote": "the free Balboa Park Tram loops around the Cultural District",
+      "source": "park"
+    },
+    {
+      "says": "Disabled placard: already free in the park's lots",
+      "quote": "Parking is free, with no time limit, in all Balboa Park parking lots",
+      "source": "park"
+    },
+    {
+      "says": "Zoo lot price (page read on December 31; it gives no new price)",
+      "quote": "Parking is $16 per vehicle, per day.",
+      "source": "zoo"
+    },
+    {
+      "says": "Zoo members",
+      "quote": "members receive complimentary parking by registering their vehicle",
+      "source": "zoo"
+    },
+    {
+      "says": "City residents at the zoo lot, with advance registration",
+      "quote": "Parking for residents of the City of San Diego is available for $8 per",
+      "source": "zoo"
+    },
+    {
+      "says": "No enforcement in the lots on New Year’s Day",
+      "quote": "with the exception of the following holidays: New Year’s Day",
+      "source": "park"
+    },
+    {
+      "says": "Zoo lot: placard holders pay (non-members)",
+      "quote": "Yes, all vehicles parked at the Zoo are required to pay for parking.",
+      "source": "zoo"
+    }
+  ],
+  "computed": [
+    {
+      "value": "2",
+      "how": "the lots were not enforced on New Year's Day, January 1, so the first day that used to cost money is January 2",
+      "dates": [
+        "01-02"
+      ]
+    },
+    {
+      "value": "16",
+      "how": "$16 a day at the Level 1 lots, now $0: a saving of up to $16 a car a day"
+    },
+    {
+      "value": "4",
+      "how": "'up to four hours' in the park's rate list; also the family of 4 in our section title and January 4 in the city's kiosk dates"
+    },
+    {
+      "value": "3",
+      "how": "'First three hours free' at Lower Inspiration Point"
+    },
+    {
+      "value": "8",
+      "how": "kiosks removed January 4 through 8, 2027",
+      "dates": [
+        "01-08"
+      ]
+    },
+    {
+      "value": "31",
+      "how": "the day the paid program ends, and the day we read the zoo's page",
+      "dates": [
+        "12-31"
+      ]
+    }
+  ],
+  "hub_line": "Visitors paid up to $16 a day; the zoo's own lot still charges"
+}

@@ -1,0 +1,347 @@
+{
+  "slug": "washington-state-parks-free-days-2027",
+  "topic": "Washington state",
+  "headline": "Washington state parks: free parking on 12 days in 2027, starting Jan 1",
+  "title": "Washington State Parks Free Days 2027: All 12 Dates",
+  "description": "You don't need the $10 Discover Pass at Washington state parks on 12 days in 2027. The dates, which ones fall on a weekend, and what still costs money.",
+  "published_at": "2026-12-31T07:48:00-05:00",
+  "updated_at": "2026-12-31T07:48:00-05:00",
+  "ends_on": "2027-11-11",
+  "after": "these 12 dates have passed. Check the state's page for the next free days.",
+  "photo": {
+    "slug": "lake-sammamish-state-park-lawn-2006",
+    "focus": "50% 70%",
+    "card_position": "50% -290px",
+    "alt": "Picnic tables in the shade on a lawn beside Lake Sammamish, with tall poplar trees and a wooded hill across the water.",
+    "caption": "Lake Sammamish State Park in August 2006 (an older photo).",
+    "numbers": [
+      "2006"
+    ],
+    "basis": "Wikimedia Commons file page, read by the photo search 2026-12-31: 'Lake Sammamish State Park, Washington, USA located at the southeast end of the lake', taken 2006-08-13"
+  },
+  "what_changed": "Washington has set 12 days in 2027 when you can park at state parks without the Discover Pass, normally $10 a day. The first is New Year's Day.",
+  "glance": [
+    {
+      "label": "Free days in 2027",
+      "value": "12",
+      "note": "5 fall on a weekend, the first on June 12."
+    },
+    {
+      "label": "Saves",
+      "value": "$10 a car",
+      "note": "The price of a one-day Discover Pass. A yearly pass is $45."
+    },
+    {
+      "label": "Next free day",
+      "value": "@next_date",
+      "note": "For day parking only. Camping, rentals and other fees still apply."
+    }
+  ],
+  "dates": {
+    "title": "The 12 free days",
+    "head": [
+      "In 2027",
+      "Day",
+      "Occasion"
+    ],
+    "rows": [
+      {
+        "date": "2027-01-01",
+        "occasion": "New Year's Day"
+      },
+      {
+        "date": "2027-01-18",
+        "occasion": "Martin Luther King Jr. Day"
+      },
+      {
+        "date": "2027-03-09",
+        "occasion": "Billy Frank Jr.'s birthday"
+      },
+      {
+        "date": "2027-03-19",
+        "occasion": "State Parks' birthday"
+      },
+      {
+        "date": "2027-04-22",
+        "occasion": "Earth Day"
+      },
+      {
+        "date": "2027-06-12",
+        "occasion": "Free Fishing Weekend"
+      },
+      {
+        "date": "2027-06-13",
+        "occasion": "Free Fishing Weekend"
+      },
+      {
+        "date": "2027-06-19",
+        "occasion": "Juneteenth"
+      },
+      {
+        "date": "2027-08-09",
+        "occasion": "Smokey Bear's birthday"
+      },
+      {
+        "date": "2027-09-25",
+        "occasion": "National Public Lands Day"
+      },
+      {
+        "date": "2027-10-10",
+        "occasion": "World Mental Health Day"
+      },
+      {
+        "date": "2027-11-11",
+        "occasion": "Veterans Day"
+      }
+    ],
+    "after": "The free days also cover land run by the state's wildlife and natural resources departments. It normally needs the same pass."
+  },
+  "means": [
+    "<strong>You save $10, once per car.</strong> The Discover Pass is a parking pass, so 2 kids don't change the price.",
+    "<strong>Going often? The $45 yearly pass costs less from your 5th paid visit</strong> (5 days at $10 is $50). Two vehicles can share it, one at a time.",
+    "<strong>Snow play lots (Sno-Parks) aren't covered.</strong> They need their own permit from November 1 to March 31, even on free days. Five of the 12 dates fall in those months."
+  ],
+  "do": [
+    {
+      "text": "<strong>Going on January 1? Check <a href=\"https://parks.wa.gov/about/news-announcements/alerts\">park alerts</a> first.</strong> On December 31 the state said high winds, flooding, erosion and very high tides were affecting some parks.",
+      "until": "2027-01-01"
+    },
+    {
+      "text": "<strong>Want a guided walk on January 1?</strong> Over 30 state parks plan family-friendly <a href=\"https://parks.wa.gov/find-activity/activity-search/first-day-hikes\">First Day Hikes</a>. Many need you to sign up first.",
+      "until": "2027-01-01"
+    },
+    "<strong>Pick a park near you</strong> with the state's <a href=\"https://parks.wa.gov/find-parks\">park finder</a>.",
+    "<strong>Can't make a free day? Ask your library.</strong> Card holders at many Washington libraries can <a href=\"https://discoverpass.wa.gov/about-pass/free-ways-visit/check-out-washington\">borrow a Discover Pass</a> for a week at no cost.",
+    "<strong>Arrive on foot or by bike.</strong> You don't need the pass on any day, because it only covers parking."
+  ],
+  "not_affected": [
+    "Campers. If you paid to stay overnight in a state park, you can already park there without the pass.",
+    "Washington residents with a permanent disabled parking placard. They already park free in state parks.",
+    "Families going to a national park. The Discover Pass is for state-managed land."
+  ],
+  "links": [
+    [
+      "news/national-park-free-days-2027.html",
+      "National parks have their own free days for US residents in 2027"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "name": "Washington State Parks, Discover Pass free days of 2027 (Nov 17, 2026)",
+      "url": "https://parks.wa.gov/news/2026/mark-your-calendars-discover-pass-free-days-2027",
+      "read_on": "2026-12-31",
+      "primary": true
+    },
+    {
+      "id": "list",
+      "name": "Discover Pass, free parking days",
+      "url": "https://discoverpass.wa.gov/about-pass/free-ways-visit/free-parking-days",
+      "read_on": "2026-12-31"
+    },
+    {
+      "id": "pass",
+      "name": "Washington State Parks, Discover Pass prices and rules",
+      "url": "https://parks.wa.gov/passes-permits/get-park-pass/discover-pass",
+      "read_on": "2026-12-31"
+    },
+    {
+      "id": "nopass",
+      "name": "Discover Pass, when you don't need a pass",
+      "url": "https://discoverpass.wa.gov/about-pass/when-you-dont-need-pass",
+      "read_on": "2026-12-31"
+    },
+    {
+      "id": "library",
+      "name": "Discover Pass, Check Out Washington library passes",
+      "url": "https://discoverpass.wa.gov/about-pass/free-ways-visit/check-out-washington",
+      "read_on": "2026-12-31"
+    }
+  ],
+  "facts": [
+    {
+      "says": "12 days without the pass",
+      "quote": "designate 12 days when the Discover Pass is not required",
+      "source": "release"
+    },
+    {
+      "says": "Free days in 2027",
+      "quote": "Please visit us on the following days in 2027",
+      "source": "list"
+    },
+    {
+      "says": "Date",
+      "quote": "Friday, Jan. 1 – New Year’s Day",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Monday, Jan. 18 – Martin Luther King Jr. Day",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Tuesday, March 9 – Billy Frank Jr.’s birthday",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Friday, March 19 – State Parks’ 114th birthday",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Thursday, April 22 – Earth Day",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Saturday and Sunday, June 12-13 – Free Fishing Weekend",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Saturday, June 19 – Juneteenth",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Monday, Aug. 9 – Smokey Bear’s birthday",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Saturday, Sept. 25 – National Public Lands Day",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Sunday, Oct. 10 – World Mental Health Day",
+      "source": "release"
+    },
+    {
+      "says": "Date",
+      "quote": "Thursday, Nov. 11 – Veterans Day",
+      "source": "release"
+    },
+    {
+      "says": "Other state lands",
+      "quote": "Free days are valid on all state-managed lands.",
+      "source": "list"
+    },
+    {
+      "says": "Which other lands",
+      "quote": "managed by the Washington State Department of Natural Resources and the Washington Department of",
+      "source": "release"
+    },
+    {
+      "says": "Prices",
+      "quote": "Annual pass is $45. The one-day pass is $10.",
+      "source": "pass"
+    },
+    {
+      "says": "Same pass on wildlife and natural resources land",
+      "quote": "recreation lands managed by Department of Fish and Wildlife (WDFW) and Department of Natural",
+      "source": "pass"
+    },
+    {
+      "says": "Two vehicles",
+      "quote": "One pass can be used by two vehicles, but is only valid for one",
+      "source": "pass"
+    },
+    {
+      "says": "Day parking only",
+      "quote": "free days apply only to day use parking, all other fees still apply",
+      "source": "pass"
+    },
+    {
+      "says": "Not for overnight stays",
+      "quote": "Free days do not apply to overnight stays or rented facilities.",
+      "source": "list"
+    },
+    {
+      "says": "Sno-Park permits on free days",
+      "quote": "required on free days at all Sno-Parks from Nov. 1 through March 31",
+      "source": "pass"
+    },
+    {
+      "says": "Alert banner on December 31",
+      "quote": "affecting some parks including high winds, flooding, erosion and extreme high tides",
+      "source": "release"
+    },
+    {
+      "says": "First Day Hikes",
+      "quote": "over 30 state parks in different regions hosting family-friendly walks, rides and rolls",
+      "source": "release"
+    },
+    {
+      "says": "Sign-up",
+      "quote": "Advance registration is often required for First Day Hikes.",
+      "source": "release"
+    },
+    {
+      "says": "It is a parking pass",
+      "quote": "the Discover Pass is a parking pass",
+      "source": "nopass"
+    },
+    {
+      "says": "No pass on foot or by bike",
+      "quote": "walking on foot, pedaling a bicycle, riding a horse",
+      "source": "nopass"
+    },
+    {
+      "says": "Campers",
+      "quote": "Your camping fees include day-use parking in the park where you’re staying",
+      "source": "nopass"
+    },
+    {
+      "says": "Permanent disabled placard (Washington residents)",
+      "quote": "permanent disabled parking placard do not need a Discover Pass in state parks",
+      "source": "nopass"
+    },
+    {
+      "says": "Library loans",
+      "quote": "Library card holders can check out free Discover Passes for a week at a",
+      "source": "library"
+    },
+    {
+      "says": "How many libraries",
+      "quote": "provides Discover Passes to 176 libraries in 15 library systems around the state",
+      "source": "library"
+    }
+  ],
+  "computed": [
+    {
+      "value": "5",
+      "how": "weekend dates: June 12, June 13, June 19, September 25, October 10 = 5; dates between November 1 and March 31: January 1, January 18, March 9, March 19, November 11 = 5; 5 day passes x $10 = $50, more than $45 (4 x $10 = $40, less)"
+    },
+    {
+      "value": "50",
+      "how": "5 x $10 = $50"
+    },
+    {
+      "value": "2",
+      "how": "the 2 kids in a family of 4; two vehicles can share one yearly pass"
+    },
+    {
+      "value": "4",
+      "how": "a family of 4: 2 adults and 2 kids"
+    },
+    {
+      "value": "13",
+      "how": "June 12-13, Free Fishing Weekend",
+      "dates": [
+        "06-12",
+        "06-13"
+      ]
+    },
+    {
+      "value": "31",
+      "how": "the day we read the state's alert, and the last day of the Sno-Park season (March 31)",
+      "dates": [
+        "12-31"
+      ]
+    }
+  ],
+  "hub_line": "Saves the $10 day pass; 5 of the dates are on a weekend"
+}
