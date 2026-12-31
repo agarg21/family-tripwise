@@ -1454,8 +1454,8 @@
           ],
           "why": "$400 for both kids, gear included, over three days.",
           "dated": {
-            "until": "2026-12-31",
-            "text": "Not open yet on Dec 28; OnTheSnow expects about Dec 31, so confirm the class dates first."
+            "until": "2027-01-08",
+            "text": "Not open yet on Dec 31; OnTheSnow expects about Jan 8, so confirm the class dates first."
           }
         },
         {
@@ -1570,7 +1570,7 @@
             {
               "label": "OnTheSnow open status",
               "url": "https://www.onthesnow.com/chicago/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-31",
               "status": true
             }
           ],
@@ -1580,9 +1580,9 @@
           },
           "status": {
             "open": true,
-            "read": "2026-12-28",
+            "read": "2026-12-31",
             "by": "OnTheSnow",
-            "note": "17 of 21 runs open"
+            "note": "16 of 22 runs open"
           },
           "dated": [
             {
@@ -1661,7 +1661,7 @@
             {
               "label": "Ski report",
               "url": "https://www.grandgeneva.com/ski-snow-sports",
-              "read": "2026-12-29",
+              "read": "2026-12-30",
               "status": true
             }
           ],
@@ -1672,8 +1672,8 @@
           "table_detail": "$575 with rentals (helmets not listed)",
           "status": {
             "open": true,
-            "read": "2026-12-29",
-            "note": "3 of 6 lifts and 6 of 20 runs open, from its Dec 29 report"
+            "read": "2026-12-30",
+            "note": "3 of 6 lifts and 6 of 20 runs open, from its Dec 30 report"
           },
           "dated": [
             {
@@ -1749,7 +1749,7 @@
             {
               "label": "OnTheSnow open status",
               "url": "https://www.onthesnow.com/chicago/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-31",
               "status": true
             }
           ],
@@ -1760,9 +1760,9 @@
           "table_detail": "The 5-year-old is free; that child's rental price isn't listed",
           "status": {
             "open": true,
-            "read": "2026-12-28",
+            "read": "2026-12-31",
             "by": "OnTheSnow",
-            "note": "11 of 18 runs open"
+            "note": "10 of 18 runs open"
           },
           "dated": [
             {
@@ -1826,7 +1826,7 @@
             {
               "label": "Hours and dates",
               "url": "https://bartlettparks.org/villa-olivia/winter-sports/winter-sports-hours-and-dates-of-operation/",
-              "read": "2026-12-21",
+              "read": "2026-12-30",
               "status": true
             },
             {
@@ -1838,7 +1838,7 @@
             {
               "label": "OnTheSnow open status and expected date",
               "url": "https://www.onthesnow.com/chicago/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-31",
               "status": true
             }
           ],
@@ -1848,10 +1848,10 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-28",
+            "read": "2026-12-31",
             "by": "OnTheSnow",
-            "note": "Its own site said on Dec 21 that the opening is delayed by weather",
-            "projected": "2026-12-31"
+            "note": "Its own hours page, read Dec 30, lists a season from Dec 18, weather permitting, but doesn't say whether it's open now; call before you go",
+            "projected": "2027-01-08"
           },
           "dated": [
             {
@@ -2022,7 +2022,7 @@
       "open_first": true,
       "answer_now": {
         "until": "2027-01-03",
-        "label": "Alpine Valley, open Dec 28: beginner tickets for 4 to Jan 3",
+        "label": "Alpine Valley, open Dec 31: beginner tickets for 4 to Jan 3",
         "figure": "$196",
         "basis": "About $627 with rentals, helmets, lessons. Whole hill: $287. Holiday prices, estimate, read Dec 23.",
         "hill": "alpine-valley"
@@ -2125,7 +2125,7 @@
             "liberty",
             "whitetail"
           ],
-          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 28.",
+          "why": "From the Beltway, by their own estimates: Liberty one hour, Whitetail 90 minutes. Neither was open on Dec 31.",
           "until": "2027-01-01"
         },
         {
@@ -2189,7 +2189,7 @@
             {
               "label": "Conditions",
               "url": "https://bryceresort.com/mountain-info/conditions",
-              "read": "2026-12-30",
+              "read": "2026-12-31",
               "status": true
             },
             {
@@ -2211,8 +2211,8 @@
           "table_detail": "$571 with rentals and helmets; 5 and under free",
           "status": {
             "open": true,
-            "read": "2026-12-28",
-            "note": "3 of 5 lifts open, from its conditions page updated Dec 28"
+            "read": "2026-12-30",
+            "note": "3 of 5 lifts open, from its conditions page updated Dec 30"
           },
           "dated": [
             {
@@ -2301,7 +2301,7 @@
             {
               "label": "OnTheSnow open status",
               "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-31",
               "status": true
             }
           ],
@@ -2312,9 +2312,9 @@
           "table_detail": "If your 5-year-old skis free; from $512 with rentals",
           "status": {
             "open": true,
-            "read": "2026-12-28",
+            "read": "2026-12-31",
             "by": "OnTheSnow",
-            "note": "Listed open again: 8 of 23 runs"
+            "note": "9 of 23 runs open"
           },
           "dated": [
             {
@@ -2558,6 +2558,12 @@
               "read": "2026-12-13"
             },
             {
+              "label": "Liberty hours",
+              "url": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+              "read": "2026-12-31",
+              "status": true
+            },
+            {
               "label": "Lift status",
               "url": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
               "read": "2026-12-19",
@@ -2566,7 +2572,7 @@
             {
               "label": "OnTheSnow open status and expected dates",
               "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-31",
               "status": true
             }
           ],
@@ -2576,10 +2582,11 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-28",
+            "read": "2026-12-31",
             "feed": "liberty",
-            "projected": "2027-01-01",
-            "by": "OnTheSnow"
+            "projected": "2027-01-09",
+            "by": "OnTheSnow",
+            "note": "Its own hours page, read Dec 31, says it is closed for snow sports and an opening-day announcement is coming"
           }
         },
         {
@@ -2624,13 +2631,13 @@
             {
               "label": "OnTheSnow open status and expected dates",
               "url": "https://www.onthesnow.com/mid-atlantic/open-resorts",
-              "read": "2026-12-28",
+              "read": "2026-12-31",
               "status": true
             },
             {
               "label": "Whitetail hours",
               "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-              "read": "2026-12-26",
+              "read": "2026-12-31",
               "status": true
             }
           ],
@@ -2641,9 +2648,10 @@
           "table_detail": "Sunday nights from 3 p.m.: $49 online, rental $12",
           "status": {
             "open": false,
-            "read": "2026-12-28",
+            "read": "2026-12-31",
             "by": "OnTheSnow",
-            "note": "No opening date yet; its own hours page says an opening-day announcement is coming"
+            "note": "Its own hours page, read Dec 31, says an opening-day announcement is coming",
+            "projected": "2027-01-09"
           }
         }
       ],
@@ -2747,7 +2755,7 @@
       },
       "answer_now": {
         "until": "2027-01-03",
-        "label": "Bryce, open Dec 28: tickets for 4, any day to Jan 3",
+        "label": "Bryce, open Dec 30: tickets for 4, any day to Jan 3",
         "figure": "$291",
         "basis": "Online; the 5-year-old skis free. $571 with rentals; $879 with kids' lessons too. Estimate, read Dec 26.",
         "hill": "bryce",
