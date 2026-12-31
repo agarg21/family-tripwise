@@ -30,16 +30,16 @@
       "lastmod": "2026-12-31"
     },
     "deals/index.html": {
-      "sha256": "153e1fdd51140f5ae48aeb907ffb9984390290ade09376c779b57e01f397df9f",
-      "lastmod": "2026-12-30"
+      "sha256": "55498f4c2b8963d77400a1d4dc113370fe29321c07cc830d1fa206dd8ac788a8",
+      "lastmod": "2026-12-31"
     },
     "deals/black-friday-family-travel-deals.html": {
-      "sha256": "135adc2aacecfd21fef5b86112c55d8d6551dd6987edc6bdb6faa326a457670d",
-      "lastmod": "2026-12-30"
+      "sha256": "b81ab98ce42daba10d7feb6caffddbec0731dafe931c4ec86df6e6f272ff0ab9",
+      "lastmod": "2026-12-31"
     },
     "deals/seaworld-passes.html": {
-      "sha256": "8b61c9e834fd459705fcd2a9a7123fb0ff407af15c64084e2fc5d611ff13ceee",
-      "lastmod": "2026-12-30"
+      "sha256": "4d55e699f217c128718a6985d398aa155d7c51708ae0aff44c5a258b83abf874",
+      "lastmod": "2026-12-31"
     },
     "deals/six-flags-passes.html": {
       "sha256": "b3fe269f0ec92d697a45222af1ebf47b38251e53f5510f5b60ff6d96f47e2f9b",
@@ -58,19 +58,23 @@
       "lastmod": "2026-12-26"
     },
     "deals/club-med-all-inclusive-kids-under-4.html": {
-      "sha256": "b4ef2862b6c87c19b87e24dc882af8d1faf01168eaf1993cba0bb35d8e0e7541",
-      "lastmod": "2026-12-30"
+      "sha256": "e20ff9df1cc680d933a11bfd066f203e0aa2cbe1579bf348bd934a5a449700a0",
+      "lastmod": "2026-12-31"
     },
     "deals/seaworld-orlando-2027-fun-card.html": {
-      "sha256": "153b5bce91395e8ce99faa5fd77418b24b1709c21bbf07e2a1812b829cde3f52",
-      "lastmod": "2026-12-30"
+      "sha256": "7a415db4f913f0e71488fbf1d6d8c9a5182833ed1cf87451967978f7400e6684",
+      "lastmod": "2026-12-31"
+    },
+    "deals/seaworld-san-diego-2027-fun-card.html": {
+      "sha256": "61d6c9d49cb3947e2a6a17e26ed9eb93cb559e841515d3d2d0f5b8047ce96307",
+      "lastmod": "2026-12-31"
     },
     "deals/disneyland-southern-california-resident-tickets.html": {
-      "sha256": "2c69531f509f031a8e05c14584e74597dfc3ba936bd685a105834146eb47da4f",
-      "lastmod": "2026-12-30"
+      "sha256": "83267abdab01b0fcc7b737792e61fe24ba6a7d3752498208bec49d7aba80e2ed",
+      "lastmod": "2026-12-31"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
-      "sha256": "886a8080c2cf5c4db8e9933a1e52b171967e7690c8659765e621e0677f01a14b",
+      "sha256": "7ddd6ab00a21cd5c16a2bf29e27148ebb476b955ce815395543fe3c82feb400e",
       "lastmod": "2026-12-31"
     },
     "holidays/san-diego-christmas-with-kids.html": {
@@ -478,8 +482,8 @@
       "lastmod": "2026-12-28"
     },
     "deals/holiday-family-travel-deals-checked.html": {
-      "sha256": "388cdd00c5de0141ba16348aa3f047ab660878df237861c2e8618489103805ec",
-      "lastmod": "2026-12-30"
+      "sha256": "d2afdf373935970892ffbb01247e3b3d0774ca245ce42d421cea5d868ad90a44",
+      "lastmod": "2026-12-31"
     },
     "findings/index.html": {
       "sha256": "a6c8a36f7cd4da816bde1c5db34280a6e478ae55b3e4a17569c934a4b700ead3",

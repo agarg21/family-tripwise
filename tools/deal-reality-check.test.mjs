@@ -44,8 +44,8 @@ test("page shows the computed figures and every row; CSV has one line per offer"
   assert.match(dealRealityCsv(checks, today).split("\n")[0], /"Priced for a family of 4 from the pages we read"/);
 });
 
-test("status follows each check's end date: Club Med, SeaWorld Orlando (re-read Dec 28) and Disneyland open on Dec 28, all ended after Jan 15", () => {
-  assert.deepEqual(s.open.map((r) => r.check.id), ["club-med-all-inclusive-kids-under-4", "seaworld-orlando-2027-fun-card", "disneyland-southern-california-resident-tickets"]);
+test("status follows each check's end date: Club Med, SeaWorld Orlando (re-read Dec 28), SeaWorld San Diego (re-read Dec 31) and Disneyland open on Dec 28, all ended after Jan 15", () => {
+  assert.deepEqual(s.open.map((r) => r.check.id), ["club-med-all-inclusive-kids-under-4", "seaworld-orlando-2027-fun-card", "seaworld-san-diego-2027-fun-card", "disneyland-southern-california-resident-tickets"]);
   assert.equal(dealRealitySummary(dealRealityRows(checks, "2027-01-16")).open.length, 0);
   assert.match(dealRealityPage(checks, "2027-01-16"), /All of these offers have ended/);
 });
