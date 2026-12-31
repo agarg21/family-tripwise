@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "e6eaf4311642cc8a9462f92902e2f4ac39765a957212e6b26007a23d367a9f39",
+      "sha256": "59e7459f67c9561b3bd86b886b9d1046088ec96b296d35084692944e511e3ee4",
       "lastmod": "2026-12-31"
     },
     "about.html": {
@@ -510,7 +510,11 @@
       "lastmod": "2026-12-31"
     },
     "news/index.html": {
-      "sha256": "84ef875eca4c3aa3f80f3f3a921bb55366b36ff13c7a84eaba0e5539db5b6d0a",
+      "sha256": "9bef9683afb1a4e037892916b43d96e6c2ad8e621830ae1aa22ffb8d19d98d87",
+      "lastmod": "2026-12-31"
+    },
+    "news/childrens-science-center-fair-oaks-closing-december-2026.html": {
+      "sha256": "e212fc85d2f86e4fa77ca6b32379266dae7faeb64e24bd8d754a11ff87fa5d6e",
       "lastmod": "2026-12-31"
     },
     "news/balboa-park-free-parking-january-1-2027.html": {
@@ -534,15 +538,15 @@
       "lastmod": "2026-12-30"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "813f6033b4b74b0783a73cd10eeceff4bbd3282f93c8c49c28a6af786038c56a",
+      "sha256": "10adf0ec5a1a2499e1d1948fc579a4f544e828d1b3f398e5e0d38ef2b3578e36",
       "lastmod": "2026-12-31"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "49fb7f6155961c62a745a48a0c2e7895d2198964ca5a37007152977520cba490",
+      "sha256": "c7ec040cb6553dfe11a32d1de8ce45570f501144929fd08b71772ac0fcdaf49a",
       "lastmod": "2026-12-31"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "984fbcc47d113c8a4bc80aa63bfe9ac7b2b0fb5a65a66263989800fc99585939",
+      "sha256": "32565b58d871431b9c718fc5a1f07c1dcd253be7cf0144efc26780c0656a1419",
       "lastmod": "2026-12-31"
     },
     "free-museum-days/chicago.html": {
