@@ -4,7 +4,7 @@ Each run: read only `node tools/holds-due.mjs`. Done: delete the line; moved: ch
 
 - 2026-12-26 | FORECAST: 6 ended blocks (hidden) leave holiday-cities.json in its next release.
 - 2026-12-27 | Ski unread + ski P3s (moved 12-26 23Z): list in ops/runs/2026-12.md (12-26 23Z); one per run.
-- 2026-12-31 | S7 morning pilot (34ea1cb4e): first run between 9:10 and 9:45 ET (window moved after first lift, docs/research/ski-morning-read-compare-2026-12-31.md), if resort-status-morning.json has no read for today, `gh workflow run resort-status.yml`; next: a `first_lift` field for the 5, then D86 labels.
+- 2026-12-31 | S7 morning pilot (34ea1cb4e): first run between 9:10 and 9:45 ET (window moved after first lift, docs/research/ski-morning-read-compare-2026-12-31.md), if resort-status-morning.json has no read for today, `gh workflow run resort-status.yml`; `first_lift` live c41cd96d (resort-first-lift.json; rules end Apr 15; re-read hours pages from Jan 7); next: D86 labels.
 - 2026-12-31 | LV teens (586d1446): after Dec 31 drop "Until Dec 31, 2026" Neon $75 and "Before January 1" $198; Bellagio holiday display ends Jan 2; X-Scream closure re-read.
 - 2027-01-02 | G19 West: Telluride still "target Dec 11" on Dec 26 (no opening confirmed); Stevens Nordic TBD; Alyeska unread: re-read with the Jan 2 artifact.
 - 2027-01-02 | RC terms: re-read Dec 26 (e2cd81c1: Dash For Deals book Dec 22-28 per cabin, carded to Dec 28; BOGO60 + free 3rd/4th to Jan 4 unchanged; Caribbean Kicker basis unstated). Re-read for the post-Jan 4 offers.
