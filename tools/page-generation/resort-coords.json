@@ -1,0 +1,345 @@
+{
+ "note": "Resort map points (lat, lon) from the snowcam feed (agarg21/snowcam, generated 2026-12-30T16:22:37+00:00); used only to find each resort's nearest neighbours (R8). Straight-line, not drive distance.",
+ "resorts": {
+  "okemo": [
+   43.4015,
+   -72.7171
+  ],
+  "mount-snow": [
+   42.9601,
+   -72.9204
+  ],
+  "hunter-mountain": [
+   42.2017,
+   -74.2251
+  ],
+  "windham": [
+   42.2943,
+   -74.2563
+  ],
+  "killington": [
+   43.6045,
+   -72.8201
+  ],
+  "jay-peak": [
+   44.9379,
+   -72.5045
+  ],
+  "stowe": [
+   44.5303,
+   -72.7814
+  ],
+  "sugarbush": [
+   44.1359,
+   -72.8944
+  ],
+  "stratton": [
+   43.1134,
+   -72.9081
+  ],
+  "seven-springs": [
+   40.0228,
+   -79.2973
+  ],
+  "winter-park": [
+   39.8868,
+   -105.7625
+  ],
+  "bogus-basin": [
+   43.764,
+   -116.1027
+  ],
+  "breckenridge": [
+   39.4817,
+   -106.0384
+  ],
+  "park-city": [
+   40.6514,
+   -111.508
+  ],
+  "vail": [
+   39.6061,
+   -106.355
+  ],
+  "keystone": [
+   39.6045,
+   -105.944
+  ],
+  "copper-mountain": [
+   39.5022,
+   -106.1511
+  ],
+  "telluride": [
+   37.9375,
+   -107.8123
+  ],
+  "crested-butte": [
+   38.8991,
+   -106.9658
+  ],
+  "snowbird": [
+   40.583,
+   -111.6556
+  ],
+  "alta": [
+   40.5884,
+   -111.6386
+  ],
+  "jackson-hole": [
+   43.5875,
+   -110.8279
+  ],
+  "mt-bachelor": [
+   43.9792,
+   -121.6886
+  ],
+  "timberline": [
+   45.3311,
+   -121.711
+  ],
+  "heavenly": [
+   38.9353,
+   -119.94
+  ],
+  "kirkwood": [
+   38.685,
+   -120.065
+  ],
+  "northstar": [
+   39.2746,
+   -120.121
+  ],
+  "stevens-pass": [
+   47.7448,
+   -121.089
+  ],
+  "wolf-creek": [
+   37.4722,
+   -106.793
+  ],
+  "deer-valley": [
+   40.6374,
+   -111.4783
+  ],
+  "holiday-valley": [
+   42.2628,
+   -78.6694
+  ],
+  "afton-alps": [
+   44.857,
+   -92.79
+  ],
+  "arapahoe-basin": [
+   39.6425,
+   -105.8719
+  ],
+  "bear-creek": [
+   40.48,
+   -75.62
+  ],
+  "bear-valley": [
+   38.49,
+   -120
+  ],
+  "beaver-creek": [
+   39.6042,
+   -106.5165
+  ],
+  "beech-mountain": [
+   36.19,
+   -81.88
+  ],
+  "boreal": [
+   39.336,
+   -120.35
+  ],
+  "boston-mills-brandywine": [
+   41.26,
+   -81.56
+  ],
+  "brian-head": [
+   37.7,
+   -112.85
+  ],
+  "bridger-bowl": [
+   45.82,
+   -110.9
+  ],
+  "bromley": [
+   43.21,
+   -72.94
+  ],
+  "buck-hill": [
+   44.72,
+   -93.29
+  ],
+  "caberfae-peaks": [
+   44.25,
+   -85.72
+  ],
+  "canaan-valley": [
+   39.03,
+   -79.47
+  ],
+  "crotched-mountain": [
+   42.99,
+   -71.87
+  ],
+  "crystal-mountain": [
+   46.9282,
+   -121.5045
+  ],
+  "diamond-peak": [
+   39.25,
+   -119.92
+  ],
+  "dodge-ridge": [
+   38.19,
+   -119.96
+  ],
+  "donner-ski-ranch": [
+   39.32,
+   -120.33
+  ],
+  "granby-ranch": [
+   40.04,
+   -105.91
+  ],
+  "grand-targhee": [
+   43.7889,
+   -110.9578
+  ],
+  "great-divide": [
+   46.75,
+   -112.31
+  ],
+  "greek-peak": [
+   42.5,
+   -76.15
+  ],
+  "hidden-valley-pa": [
+   40.05,
+   -79.25
+  ],
+  "jack-frost-big-boulder": [
+   41.07,
+   -75.63
+  ],
+  "liberty": [
+   39.76,
+   -77.37
+  ],
+  "lutsen-mountains": [
+   47.66,
+   -90.72
+  ],
+  "mad-river-mountain": [
+   40.32,
+   -83.68
+  ],
+  "massanutten": [
+   38.41,
+   -78.74
+  ],
+  "monarch": [
+   38.51,
+   -106.33
+  ],
+  "mount-sunapee": [
+   43.33,
+   -72.08
+  ],
+  "mt-ashland": [
+   42.08,
+   -122.71
+  ],
+  "mt-brighton": [
+   42.54,
+   -83.81
+  ],
+  "powder-mountain": [
+   41.38,
+   -111.78
+  ],
+  "powderhorn": [
+   39.0631,
+   -108.1556
+  ],
+  "schweitzer": [
+   48.3678,
+   -116.6229
+  ],
+  "sierra-at-tahoe": [
+   38.799,
+   -120.08
+  ],
+  "sipapu": [
+   36.15,
+   -105.55
+  ],
+  "ski-santa-fe": [
+   35.8,
+   -105.8
+  ],
+  "snow-trails": [
+   40.66,
+   -82.48
+  ],
+  "snowbasin": [
+   41.21,
+   -111.86
+  ],
+  "solitude": [
+   40.6199,
+   -111.5919
+  ],
+  "spirit-mountain": [
+   46.72,
+   -92.22
+  ],
+  "summit-at-snoqualmie": [
+   47.42,
+   -121.41
+  ],
+  "tamarack": [
+   44.67,
+   -116.12
+  ],
+  "taos-ski-valley": [
+   36.596,
+   -105.4545
+  ],
+  "terry-peak": [
+   44.33,
+   -103.83
+  ],
+  "white-pass": [
+   46.64,
+   -121.39
+  ],
+  "whitefish-mountain": [
+   48.4846,
+   -114.3539
+  ],
+  "wildcat": [
+   44.26,
+   -71.24
+  ],
+  "wilmot": [
+   42.51,
+   -88.18
+  ],
+  "wintergreen": [
+   37.92,
+   -78.94
+  ],
+  "winterplace": [
+   37.6,
+   -81.11
+  ],
+  "wisp": [
+   39.56,
+   -79.36
+  ]
+ }
+}

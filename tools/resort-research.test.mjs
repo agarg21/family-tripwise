@@ -78,7 +78,8 @@ test("persona P2 12-03 (Stratton): a kids-ski-free week on now or within 14 days
   // The tile reads the live record (re-read Dec 26 by the weekly fact reader; the Dec 5-11 week has passed, the March week is posted).
   assert.match(tile("2027-03-20"), /^Free Mar 22–28\s+Kids 17 and under ski free Mar 22–28, per Stratton&#39;s own page\. Other days: price not listed\. Read Dec 26\.\s+Offer\u00a0page/);
   assert.match(tile("2027-03-22"), /\(on now\)/);
-  assert.match(tile("2027-03-29"), /^Price not listed/);
+  // R4 (D84): no price and no every-day free age: no Kid ticket tile at all (the ticket link stays below).
+  assert.equal(tile("2027-03-29"), "");
   // Integrity P1 12-13: the hand plan line for the passed Dec 5-11 week leaves the page after Dec 11.
   assert.doesNotMatch(visible(resortPage("stratton", undefined, "2026-12-13")), /Dec 5 to 11/);
   assert.match(visible(resortPage("stratton", undefined, "2026-12-11")), /Dec 5 to 11/);
@@ -132,25 +133,26 @@ test("a research-only resort's own 'not open yet' words give a dated chip for 7 
 
 test("SC8 stalled cams: Grand Targhee says its cam pictures stopped changing, dated, and drops 14 days after the check", async () => {
   const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
-  const now = new Date("2026-12-24T18:00:00Z");
-  const feed = { resorts: { "grand-targhee": { publish: true, status: "No read", read_at: "2026-12-24T17:30:00Z", cams_used: 0, cams_total: 3, cams: [], fields: {} } } };
-  const page = visible(resortPage("grand-targhee", undefined, "2026-12-24", feed, now));
-  assert.match(page, /Grand Targhee's public cam pictures haven't changed since Dec 9 \(our check, Dec 24\)/);
+  const now = new Date("2026-12-30T18:00:00Z");
+  const feed = { resorts: { "grand-targhee": { publish: true, status: "No read", read_at: "2026-12-30T17:30:00Z", cams_used: 0, cams_total: 3, cams: [], fields: {} } } };
+  const page = visible(resortPage("grand-targhee", undefined, "2026-12-30", feed, now));
+  assert.match(page, /Grand Targhee's public cam pictures haven't changed since Dec 9 \(our check, Dec 30\)/);
+  assert.match(visible(resortPage("grand-targhee", undefined, "2027-01-13", feed, new Date("2027-01-13T18:00:00Z"))), /our check, Dec 30/, "day 14 still shows");
   assert.doesNotMatch(page, /Once our reads start|No cam read from us yet/);
-  const later = visible(resortPage("grand-targhee", undefined, "2027-01-08", null, now));
+  const later = visible(resortPage("grand-targhee", undefined, "2027-01-14", null, now));
   assert.doesNotMatch(later, /haven't changed since/, "the check is not renewed by a date passing");
   const noRead = feed.resorts["grand-targhee"];
-  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2027-01-08", feed, new Date("2027-01-08T18:00:00Z"))), /haven't changed since/, "past day 14 with a No read feed");
+  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2027-01-14", feed, new Date("2027-01-14T18:00:00Z"))), /haven't changed since/, "past day 14 with a No read feed");
   // A real read at deploy time: the no-JS page shows the JavaScript placeholder, never "we can't read them".
   const real = { resorts: { "grand-targhee": { ...noRead, status: "Looks good", cams_used: 2, fields: { snow_cover: { value: "good", conf: 0.9 } } } } };
-  const live = visible(resortPage("grand-targhee", undefined, "2026-12-24", real, now));
+  const live = visible(resortPage("grand-targhee", undefined, "2026-12-30", real, now));
   assert.doesNotMatch(live, /haven't changed since/);
   assert.match(live, /Our latest cam read shows here with JavaScript on/);
   // A last clear look: neither the card nor the table says the pictures are stuck.
-  const last = { resorts: { "grand-targhee": { ...noRead, last_read: { fields: { snow_cover: { value: "good", conf: 0.9, read_at: "2026-12-24T16:00:00Z" } } } } } };
-  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2026-12-24", last, now)), /haven't changed since/);
+  const last = { resorts: { "grand-targhee": { ...noRead, last_read: { fields: { snow_cover: { value: "good", conf: 0.9, read_at: "2026-12-30T16:00:00Z" } } } } } };
+  assert.doesNotMatch(visible(resortPage("grand-targhee", undefined, "2026-12-30", last, now)), /haven't changed since/);
   // Other resorts never get the line.
-  assert.doesNotMatch(visible(resortPage("okemo", undefined, "2026-12-24", feed, now)), /haven't changed since/);
+  assert.doesNotMatch(visible(resortPage("okemo", undefined, "2026-12-30", feed, now)), /haven't changed since/);
 });
 
 test("Kids' tickets never shows only an adult age band (Mount Snow, Wilmot, Dec 27)", () => {
@@ -277,4 +279,46 @@ test("S1c: with no count, the resort's own 'open today' or 'closed today' words 
   assert.doesNotMatch(old, /Open (today|yesterday)/, "a read older than yesterday never shows");
   const night = { ...read, read_at: "2026-12-29T01:00:00.000Z", read_et: { date: "2026-12-28", time: "20:00" } };
   assert.doesNotMatch(visible(resortPage("okemo", data, "2026-12-28", null, new Date("2026-12-29T02:00:00Z"), { resorts: { okemo: night } })), /Open (today|yesterday)/, "a read outside lift hours never shows");
+});
+
+test("S1c slice 2: posted lift hours answer a no-count tile for the named day only, for 7 days after the read", async () => {
+  const { postedHoursToday } = await import("./page-generation/resort-conditions-page.mjs");
+  const ph = { url: "https://example.com/hours", quote: "Tue–Sat: 8:30a-9p | Sun: 8:30a-5p", operating_quote: "SKI SEASON IS OPEN", observed_on: "2026-12-29",
+    days: [{ from: "2026-12-29", to: "2027-01-02", dow: [2, 3, 4, 5, 6], hours: "8:30am to 9pm" }, { from: "2027-01-03", to: "2027-01-03", dow: [0], hours: "8:30am to 5pm" }] };
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2026-12-29").hours, "8:30am to 9pm");
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2027-01-03").hours, "8:30am to 5pm");
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2027-01-04"), null, "no row for the day");
+  assert.equal(postedHoursToday({ posted_hours: ph }, "2026-12-28"), null, "before the read");
+  assert.equal(postedHoursToday({ posted_hours: { ...ph, days: [{ from: "2026-12-29", to: "2027-01-30", hours: "9am to 4pm" }] } }, "2027-01-06"), null, "older than 7 days");
+  assert.equal(postedHoursToday({ posted_hours: { ...ph, days: [{ from: "2026-12-29", to: "2027-01-02", dow: [6], hours: "9am to 4pm" }] } }, "2026-12-30"), null, "weekday must match");
+  assert.deepEqual(validateResearch({ ...rec([]), posted_hours: ph }), []);
+  assert.ok(validateResearch({ ...rec([]), posted_hours: { ...ph, quote: "" } }).some((x) => /posted_hours/.test(x)));
+  assert.ok(validateResearch({ ...rec([]), posted_hours: { ...ph, operating_quote: "" } }).some((x) => /posted_hours/.test(x)), "needs the resort's own words that it is running");
+  assert.ok(validateResearch({ ...rec([]), posted_hours: { ...ph, days: [{ from: "2026-12-29", to: "2026-12-30", hours: "open daily" }] } }).some((x) => /bad day row/.test(x)));
+  // Every research file with posted hours: on its read day with no count, the tile leads with that day's schedule,
+  // labelled as a schedule; with no row for the day it still says "Check the resort".
+  for (const slug of researchSlugs().filter((s) => researchFor(s).posted_hours && researchOnlySlugs().includes(s))) {
+    const h = researchFor(slug).posted_hours;
+    const day = h.days.map((d) => d.from).find((d) => d >= h.observed_on) ?? h.observed_on;
+    const want = postedHoursToday({ posted_hours: h }, day);
+    const tile = visible(resortPage(slug, undefined, day, null, new Date(`${day}T17:00:00Z`), { resorts: {} })).match(/Is it open today\?\s+([\s\S]{0,300})/)?.[1] ?? "";
+    assert.ok(want, `${slug}: no posted row for ${day}`);
+    assert.match(tile, new RegExp(`^Lift hours posted for today: ${want.hours}\\s+From [\\s\\S]*a schedule, not a live check\\.`), slug);
+    const late = visible(resortPage(slug, undefined, "2027-12-01", null, new Date("2027-12-01T17:00:00Z"), { resorts: {} }));
+    assert.doesNotMatch(late, /Lift hours posted for today/, slug);
+  }
+});
+
+test("R4 (D84): with no kid price, an every-day free age headlines the Kid ticket tile; dated, stay, pass and grade offers never do", async () => {
+  const { everydayFreeAge, resortPage } = await import("./page-generation/resort-conditions-page.mjs");
+  assert.equal(everydayFreeAge("Children 5 and under ski free with a ticketed adult, one child per ticketed adult."), "5 and under");
+  assert.equal(everydayFreeAge("Bromley says kids ages five and under ski free."), "5 and under");
+  assert.equal(everydayFreeAge("Kids 6 and younger always ski free, but they need a lift ticket."), "6 and under");
+  assert.equal(everydayFreeAge("Kids under 4 (and seniors over 80) ski free."), "kids under 4");
+  for (const t of ["Kids Ski Free Week: skiers and riders 17 and under ski free March 22 to 28, 2027.", "Kids ski free with ages 12 and under: one free kid's season pass with each adult season pass.",
+    "Book 2 to 5 nights: one free child ticket per adult ticket for kids 12 and under.", "Every 4th grader can ski free with the 4th Grade Passport.", "Summit's ticket picker lists a Child category for ages 0-6.",
+    "Child lift tickets are ages 5 to 12.", "Kids 6 and under ski free with a kids lesson."]) assert.equal(everydayFreeAge(t), null, t);
+  const tileOf = (slug) => visible(resortPage(slug, undefined, "2026-12-30")).match(/Kid ticket\s+([\s\S]{0,200})/)?.[1] ?? "";
+  assert.match(tileOf("wisp"), /^Free for 5 and under\s+Children 5 and under ski free with a ticketed adult/);
+  assert.equal(tileOf("afton-alps"), "", "ages only, no price: no tile");
 });

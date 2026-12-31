@@ -98,7 +98,7 @@
   "publish": true,
   "cams_stalled": {
     "since": "2026-12-09",
-    "checked": "2026-12-24",
-    "source": "snowcam operator, ops/data-requests.md SC8: summit, Colter, Dreamcatcher and snow-stick stills and the YouTube still have served one image each since Dec 9 about 18:45Z (origin Last-Modified checked 2026-12-24 05:30Z); live views play from a signed video player"
+    "checked": "2026-12-30",
+    "source": "snowcam operator, ops/data-requests.md SC8: summit, Colter, Dreamcatcher and snow-stick stills and the YouTube still have served one image each since Dec 9 about 18:45Z (origin Last-Modified checked 2026-12-24 05:30Z); live views play from a signed video player; weekly re-check 2026-12-30 20:18Z: YouTube still unchanged since Dec 9, summit and Colter since first fetch Dec 11, 84 fetches each since Dec 27 (SC8 answer)"
   }
 }

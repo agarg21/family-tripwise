@@ -1,4 +1,7 @@
 import { withInterviewBox } from "./interview-box.mjs";
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
+// D90 (G27): a page shell may return a string (the site) or a record (some tests); only HTML strings are unlinked.
+const unlinkIfHtml = (page) => (typeof page === "string" ? unlinkCompetitorGuides(page) : page);
 import { readFileSync } from "node:fs";
 import { contributorCredit } from "./contributors.mjs";
 import { sanDiegoCurrentFeeNote, sanDiegoCurrentRoomNote } from "./san-diego-hotel-evidence.mjs";
@@ -3139,7 +3142,7 @@ ${newYorkCityHotelSources.map(([label, href]) => `          <li><a href="${esc(h
     }),
     sanDiegoFamilyHotelPage,
     sanDiegoHotelComparisonCsv,
-    lasVegasFamilyHotelPage: (today) => withBox("where-to-stay/las-vegas-family-hotels.html", lasVegasFamilyHotelPage(today), today),
+    lasVegasFamilyHotelPage: (today) => unlinkIfHtml(withBox("where-to-stay/las-vegas-family-hotels.html", lasVegasFamilyHotelPage(today), today)), // D90 (G27)
     lasVegasFact: lvFact,
     lasVegasBasics,
     sanAntonioBasics,

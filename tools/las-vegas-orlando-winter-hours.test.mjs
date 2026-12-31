@@ -35,11 +35,12 @@ test("closed days match the dated record", () => {
 
 test("New Year's Eve never sends families to Fremont Street or a regular museum visit", () => {
   for (const day of ["2026-12-17", "2026-12-26", "2026-12-31"]) {
-    assert.match(renderLasVegasHolidayHours(day), /Skip Fremont Street: its party is 21 and over, two local guides say/);
+    assert.match(renderLasVegasHolidayHours(day), /Skip Fremont Street: its party is 21 and over, its own page says/);
     assert.match(vegas(day, "DISCOVERY").note, /Dec 31: ticketed party/);
     assert.match(lasVegasHolidayWording(day).dayTwo, /Dec 31/);
   }
-  assert.doesNotMatch(renderLasVegasHolidayHours("2027-01-01"), /21 and over|21-and-over|Dec 3\d|Dec 2\d/);
+  // Source read dates ("(read Dec 30)") are not event dates; strip them before checking for passed days.
+  assert.doesNotMatch(renderLasVegasHolidayHours("2027-01-01").replace(/\(read [^)]*\)/g, ""), /21 and over|21-and-over|Dec 3\d|Dec 2\d/);
 });
 
 test("Kennedy Space Center and Crayola hours follow their dated lists", () => {

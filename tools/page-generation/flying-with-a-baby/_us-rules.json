@@ -1,0 +1,47 @@
+{
+ "facts": [
+  {
+   "id": "us-safest",
+   "us": true,
+   "label": "FAA car seat tips",
+   "value": "The FAA says the safest place on a plane for a child under 2 is an approved car seat or device; the label must say it is certified for aircraft; car seats generally go in a window seat",
+   "quote": "The safest place on an airplane for children under 2 years",
+   "url": "https://www.faa.gov/travelers/fly_children/child_safety_seat_tips",
+   "read": "2026-12-30",
+   "copy": "2026-12-30",
+   "by": "the FAA"
+  },
+  {
+   "id": "us-label",
+   "us": true,
+   "label": "FAA car seat tips",
+   "value": "Approved car seats carry this label",
+   "quote": "This restraint is certified for use in motor vehicles and aircraft.",
+   "url": "https://www.faa.gov/travelers/fly_children/child_safety_seat_tips",
+   "read": "2026-12-30",
+   "copy": "2026-12-30",
+   "by": "the FAA"
+  },
+  {
+   "id": "us-rule",
+   "us": true,
+   "label": "federal rule 14 CFR 121.311",
+   "value": "A US airline may not prohibit a child from using an approved car seat a parent brings if the child has a ticket for a seat, or a seat is otherwise made available, and the conditions are met; the airline may choose the most appropriate seat location",
+   "quote": "no certificate holder may prohibit a child, if requested by the child's parent",
+   "url": "https://www.law.cornell.edu/cfr/text/14/121.311",
+   "read": "2026-12-30",
+   "copy": "2026-12-20",
+   "by": "the federal rules (14 CFR 121.311)"
+  },
+  {
+   "id": "us-docs",
+   "us": true,
+   "label": "USA.gov, travel documents for children",
+   "value": "Every child, including a baby, needs their own travel documents for a trip abroad",
+   "quote": "All children, including infants, must have their own travel documents.",
+   "url": "https://www.usa.gov/travel-documents-children",
+   "read": "2026-12-30",
+   "by": "USA.gov"
+  }
+ ]
+}

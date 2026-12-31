@@ -294,6 +294,40 @@ export function skiRegion(p, label) {
   return /\((Vermont|NY|Pennsylvania|New Hampshire|Maine)\)/.test(label) || !/-conditions\.html$/.test(p) ? "east" : "west";
 }
 
+// Page lane (owner D88): one footer row; tools/free-museum-days.test.mjs keeps it equal to the pages that exist.
+export const FREE_MUSEUM_GUIDES = [
+  ["free-museum-days/chicago.html", "Chicago"],
+  ["free-museum-days/new-york-city.html", "New York City"],
+  ["free-museum-days/houston.html", "Houston"],
+  ["free-museum-days/san-francisco.html", "San Francisco"],
+  ["free-museum-days/los-angeles.html", "Los Angeles"]
+];
+
+// Page lane (owner D88), template 2; tools/theme-parks.test.mjs keeps it equal to the pages that exist.
+export const THEME_PARK_GUIDES = [
+  ["theme-parks/disneyland-with-small-kids.html", "Disneyland"],
+  ["theme-parks/walt-disney-world-with-small-kids.html", "Walt Disney World"],
+  ["theme-parks/universal-orlando-with-small-kids.html", "Universal Orlando"],
+  ["theme-parks/dollywood-with-small-kids.html", "Dollywood"],
+  ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"]
+];
+
+// Page lane (owner D88), template 3; tools/flying-with-a-baby.test.mjs keeps it equal to the pages that exist.
+export const BABY_AIRLINE_GUIDES = [
+  ["flying-with-a-baby/american.html", "American"],
+  ["flying-with-a-baby/delta.html", "Delta"],
+  ["flying-with-a-baby/southwest.html", "Southwest"],
+  ["flying-with-a-baby/frontier.html", "Frontier"]
+];
+
+// G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.
+export const CHEAPEST_TIME_GUIDES = [
+  ["cheapest-time/new-york-city.html", "New York City"],
+  ["cheapest-time/las-vegas.html", "Las Vegas"],
+  ["cheapest-time/hawaii.html", "Hawaii"],
+  ["cheapest-time/cancun.html", "Cancun"]
+];
+
 export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   // The footer lists the ski conditions pages on their own eastern and western lines, not under
   // "New York City:" (persona/design P2, repeat 11-16 to 11-18: a Utah page's footer filed it under NYC).
@@ -303,12 +337,16 @@ export function siteFooter(prefix, current = "", { note = defaultNote } = {}) {
   const small = SMALL_MOUNTAINS.map((slug) => all.find(([p]) => p === `ski/${slug}-conditions.html`)).filter(Boolean)
     .sort(([, a], [, b]) => a.localeCompare(b));
   const directory = destinations.map((d) => row(d.name, d.guides.filter((g) => !isCam(g) && !(d.skiHub && /-conditions\.html$/.test(g[0])))))
+    .concat(row("Free museum days", FREE_MUSEUM_GUIDES))
+    .concat(row("Theme parks with small kids", THEME_PARK_GUIDES))
+    .concat(row("Flying with a baby", BABY_AIRLINE_GUIDES))
+    .concat(row("Cheapest time to go", CHEAPEST_TIME_GUIDES))
     .concat([["Eastern ski conditions", true], ["Midwest and western ski conditions", false]].map(([name, east]) => {
       const list = small.filter(([, label]) => SMALL_EAST.test(label) === east).map(([p, label]) => [p, label.replace(/ conditions \(/, " (")]);
       return list.length ? row(name, list) : "";
     }))
     .join("");
-  return `<footer class="site-footer"><p>${escHtml(note)}</p><nav class="guide-directory" aria-label="All family guides"><h2>All family guides</h2><ul>${directory}</ul></nav><p class="footer-links">${link(prefix, "findings/", "What we found", current)}<span aria-hidden="true"> · </span>${link(prefix, "about.html", "How our family travel guides are built", current)}<span aria-hidden="true"> · </span>${link(prefix, "privacy.html", "Privacy", current)}<span aria-hidden="true"> · </span>${link(prefix, "terms.html", "Terms", current)}</p></footer>`;
+  return `<footer class="site-footer"><p>${escHtml(note)}</p><nav class="guide-directory" aria-label="All family guides"><h2>All family guides</h2><ul>${directory}</ul></nav><p class="footer-links">${link(prefix, "news/", "Family travel news", current)}<span aria-hidden="true"> · </span>${link(prefix, "findings/", "What we found", current)}<span aria-hidden="true"> · </span>${link(prefix, "about.html", "How our family travel guides are built", current)}<span aria-hidden="true"> · </span>${link(prefix, "privacy.html", "Privacy", current)}<span aria-hidden="true"> · </span>${link(prefix, "terms.html", "Terms", current)}</p></footer>`;
 }
 
 // Related guides plus footer, for templates that end their page with the footer.

@@ -1,6 +1,109 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-0736a15ac2",
+      "city": "San Diego",
+      "title": "Free parking returns to Balboa Park on January 1 after a year of controversy",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/balboa-park-parking-fees-ending-2027/",
+          "published": "2026-12-31T07:02Z"
+        }
+      ],
+      "first_seen": "2026-12-31T07:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 1",
+          "place:balboa park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "zoo",
+        "returns"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a749c3fe66",
+      "city": "Chicago",
+      "title": "In 1891, Walt Disney's dad bought a Chicago lot and his mom drew up the house plans; 132 years later, the home where Walt was born first opened to the public",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/1891-walt-disney-chicago-home/",
+          "published": "2026-12-31T09:31Z"
+        }
+      ],
+      "first_seen": "2026-12-31T10:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:disney"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "disney",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-486ed541b2",
+      "city": "Orlando",
+      "title": "Ready to light up the New Year? What you need to know about fireworks safety",
+      "links": [
+        {
+          "outlet": "News 6 ClickOrlando (local news)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/31/ready-to-light-up-the-new-year-what-you-need-to-know-about-fireworks-safety/",
+          "published": "2026-12-31T10:00Z"
+        }
+      ],
+      "first_seen": "2026-12-31T10:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:fireworks"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "buzz:packed"
+        ],
+        "actionable": []
+      },
+      "matched_terms": [
+        "fireworks",
+        "new",
+        "packed"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

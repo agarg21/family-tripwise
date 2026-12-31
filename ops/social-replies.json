@@ -1,0 +1,4 @@
+{
+  "note": "Owner-approved replies under our own posts, sent by tools/social-reply.mjs in social-post.yml. One entry per approved reply; a receipt in ops/social-receipts/replies/ means never again. Remove entries once their receipt is final.",
+  "replies": []
+}

@@ -2,39 +2,38 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-29 transactions=18
-run: none
-last_public_release: 3356bfb8 12-29 20Z G26 /cheapest-time/las-vegas.html (new page); before: 91a99039 G26 NYC
+today: 2026-12-31 transactions=9
+run: {id: 2026-12-31T12:04:34Z, started_at: 2026-12-31T12:04:34Z}
+last_public_release: 19cb491d 12-31 11Z Jan 1 post cards (G05); before: b11373dc SA DoSeum peak price
 active: none
 
 ## Holds (what, unblock)
+- Mount Snow childcare Dec 26-31 line switches itself Jan 1 (until/after in resort-conditions.json); rehearsal Jan 1 and Jan 4 clean (12-31 11Z). Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
 - GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s: ops/runs (12-26 16Z).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
-- Each run, at claim (step 3): if https://familytripwise.com/release.json sha is newer than last_public_release and `git diff <last> <sha> -- site/` is non-empty (owner-session releases skip STATE), record it in the claim commit. An ops-only deploy (no site/ diff) is not a public release.
-- Each run: read the Open list in ops/data-requests.md for lines the pages side must act on (SC1 to SC6 done; SC7 answered; SC8 answered 12-24, 1b62f478).
+- At claim: if live release.json sha is newer than last_public_release with a site/ diff, record it in the claim commit (ops-only deploys don't count).
+- Each run: read the Open list in ops/data-requests.md for pages-side lines.
 - Each run, before any ops commit: `node --test tools/ops-state.test.mjs` (QUEUE ≤12 KB; trim finished history, don't append).
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14`.
-- Muse 12-11..12-29 answered (reviews/responses/). Open asks: A8 Sunset Walk replies (yes by Dec 30); A7 LEGOLAND NY (yes by Jan 4); O56 Club Med (offer ends Jan 5; yes useful by Jan 4); A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot each time, never carry it here: `node -e 'for(const u of require("./ops/gsc-snapshots/<date>.json").gsc.priority_inspection.urls)if(!u.indexed)console.log(u.url)'`. Size rule: holds-due prints headroom; a file under 10% left is trimmed to about 85% in that run's ops commit (OWNER is the owner session's). While OWNER has under 10% left, owner asks go in that day's response "Asks".
+- Muse 12-11..12-29 answered (reviews/responses/). Open asks (A7, A8 done D91; O56 no): A10 OWNER one-in-one-out (owner session); A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot (gsc.priority_inspection.urls, indexed false), never carry it here. Size rule: holds-due prints headroom; under 10% left → trim to ~85% in that run's ops commit (OWNER is the owner session's; while it is full, owner asks go in that day's response "Asks").
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
-- G05 sweep done Dec 29 (d29857a2): Dec 30 posts = Sunset Walk only (re-read Dec 29, persona 4.13); Boston libraries held (persona 3.87: check Dec 16, North End/Hyde Park unread, Hyde Park ages; Fields Corner registration-required lead, docs/research/this-week-items-2026-12-29.md). Next sweep Dec 30 after 06:00 ET (Dec 31 posts; re-read BPL listing first); Gantry still held for sign-up. Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
+- G05 sweep done Dec 31 (19cb491d): Jan 1 posts = SWO Fun Card, Meadowlark Kids Night (Jan 2), Chinatown Lunar New Year (Feb 6); skipped Epic pass (pass $ only from news), NBM rink (age only third-party; Jan 1 line stale), JetBlue (unreviewed). Next sweep Jan 1 after 06:00 ET (Jan 2 posts). Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. All 30 hand price lists re-read Dec 26-27 (list: ops/runs 12-28 01Z); they hide Jan 26. Killington 'remains closed' is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
-- GSC: newest snapshot 12-29 (collected 18:06Z, data to Dec 27: 47 clicks / 13,487 impr., pos 34.77; 169/193 priority indexed, 0 unknown; sitemap read Dec 28: 160, now 164); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
+- GSC: newest snapshot 12-30 (collected 17:42Z, data to Dec 28: 48 clicks / 14,003 impr., pos 34.85; 190/217 priority indexed, 0 unknown; sitemap read Dec 28: 160); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
-- D80 past-deals list HELD: q/D80-past-deals (60e4a362): integrity PASS_WITH_P3, design 4.14 PASS, persona 3.93 (A 4/3/4/4/3, B 5/4/4/4/4, C 4/4/5/4/3): only the unchanged top fails (one open deal, SoCal residents only). Release when /deals/ has an open real deal for families outside SoCal: merge main, regenerate, re-run persona only.
-- PICKS 12-21 row 1 HELD: q/PICKS-1221-1 (827d7126, LEGOLAND NY ended page) waits for owner A7 (reviews/responses/2026-12-18): persona 4.00 without shareability, 3.60 with; integrity and design pass. If yes: merge main, regenerate, test, release, set the row's Status. Do not re-review or rebuild; picks are done until then. No answer by Jan 4: don't merge; row Status 'skip: no answer to A7' (Muse 12-22 Q6).
 
 ## Scoreboard (Mondays: newest ops/gsc-snapshots/*.md + live checks)
 | Metric | Baseline 2026-10-27 | Target 2026-11-13 |
 |---|---|---|
-| 28-day clicks / impr. | 8 / 3,202 | ≥15; 47 / 13,487 to Dec 27 (12-29 snapshot) |
-| Sitemap URLs indexed | 31/36; 12-29: 169/193 priority | all or a reason |
+| 28-day clicks / impr. | 8 / 3,202 | ≥15; 48 / 14,003 to Dec 28 (12-30 snapshot) |
+| Sitemap URLs indexed | 31/36; 12-30: 190/217 priority | all or a reason |
 | Past-due dates/samples | 7; 0 since Oct 27 | 0 |
 | URLs <3 inbound links | 0 since Oct 27 | 0 |
-| Pages avg pos ≤20, ≥20 impr. | 5; 66 of 161 in 12-27 snapshot (36 with ≥20 impr.) | ≥7 |
+| Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 12-29 20Z run (Dec 29 ET): Muse 12-29 answered (6 answers, no site change; STATE asks gain A9, QUEUE trimmed to 10,450). G26 page 2 live 3356bfb8: /cheapest-time/las-vegas.html (13 dates; Sun-Wed beat the weekend before at 21 of 21 hotels in July, typically 45% less; links from LV hotels, rooms, itinerary); ski Christmas-week tests fixed for the Dec 29 read (suite was red on main). Reviews: integrity PASS_WITH_P3 (cycle 2), persona 4.08, design 4.0. NEXT: G26 Hawaii (read missing island cells and Nov 2026 first), S2.
-- 12-29 19Z run (Dec 29 ET): D77 daily deal check reached a no-release decision (Great Wolf "Goodbye 2026" up to 50%, no prices outside the booking form; docs/research/deal-checks-2026-12-29-d77-great-wolf.md). 2 normal trend flags closed (Orlando NYE roundup covered; Mohonk out of scope). G26 Las Vegas not started (too big for the time left). NEXT: G26 Las Vegas, then S2.
+- 12-31 11Z run (Dec 31 ET): G05 Jan 1 queue live 19cb491d (cards + reel 200): SWO Fun Card, Meadowlark Kids Night, Chinatown Lunar New Year; Epic pass and NBM rink skipped after persona FAILs (3.47, 3.87), JetBlue unreviewed. Integrity PASS_WITH_P3, persona 4.09, design 4.0. Mount Snow hold already self-switching (rehearsal +1/+4 clean). NEXT: S7 morning read 8-9:45 ET; daily deal check; G26 Disney World; S1d; LV teens Dec 31 drops Jan 1.
+- 12-31 10Z run (Dec 31 ET): HOLDS DoSeum fix live b11373dc: SA kids guide, itinerary and stay sources show the $23 peak-day price from Jan 2 (family of 4 ≈ $72, $92 peak; itinerary ≈ $52 to $286). Integrity PASS_WITH_P3 (D85.1 text fix). NEXT: Mount Snow childcare dated span (QA error Jan 1 ET); G05 sweep after 06:00 ET; S7 morning read 8-9:45 ET; S1d; LV teens Dec 31 drops Jan 1.

@@ -111,6 +111,7 @@ export function cancunPriceAnswer(today = cancunToday()) {
 ${listed.slice(0, 4).map(row).join("\n")}
 </ul>
 <p class="price-basis">Google Hotels estimates for this family, one search per night, seen ${esc(seenLong)}. Resort stay only, no flights. Room type, room count, taxes and fees not shown. Not quotes.</p>
+<p class="price-basis"><strong>Dates flexible?</strong> Early May, mid-June and October cost least at the Cancun all-inclusives we priced on Google Hotels for 2027: <a href="../cheapest-time/cancun.html">see the cheapest time to go to Cancun</a>.</p>
 <details class="price-more"><summary>More on these prices</summary>
 ${fits.length && fits.length < listed.length ? `<p><strong>Traveling with a 3-year-old?</strong> ${fits.length === 1 ? `${hotel(fits[0])} is the only resort` : `${fits.slice(0, -1).map(hotel).join(", ")} and ${hotel(fits.at(-1))} are the only resorts`} priced here whose published kids club includes age 3${listed.some(l => clubMin(l.record) === null) ? "; ages at resorts marked not confirmed could differ" : ""}.</p>` : ""}
 ${listed.length > 4 ? `<ul class="pick-list price-rows">\n${listed.slice(4).map(row).join("\n")}\n</ul>\n` : ""}<p>A longer stay can cost more or less a night.${none.length ? ` ${none.map(hotel).join(", ")} showed no price for this weekend.` : ""}</p>
@@ -121,7 +122,7 @@ ${listed.length > 4 ? `<ul class="pick-list price-rows">\n${listed.slice(4).map(
   const none = cancunEvidence.records.filter(r => !shownPrice(r));
   const twoAdult = cancunEvidence.records.filter(r => shownPrice(r)?.kind === "derived-two-adult-starting");
   const unpriced = `No current family price for ${none.map(r => esc(r.hotel)).join(", ")}: check live rates.${twoAdult.map(r => ` ${esc(r.hotel)}'s ${esc(whole(r.price.usdFrom))} a night is for two adults only.`).join("")}`;
-  if (!cards.length) return `<div id="cancun-price-answer" class="answer-box price-answer" role="region" aria-label="Short answer"><p class="price-answer-label">Family price, Cancun area all-inclusive</p><p class="price-figure">No current price yet: check live rates</p><p class="price-basis">${unpriced}</p></div>`;
+  if (!cards.length) return `<div id="cancun-price-answer" class="answer-box price-answer" role="region" aria-label="Short answer"><p class="price-answer-label">Family price, Cancun area all-inclusive</p><p class="price-figure">No current price yet: check live rates</p><p class="price-basis">${unpriced}</p><p class="price-basis"><strong>Dates flexible?</strong> Early May, mid-June and October cost least at the Cancun all-inclusives we priced on Google Hotels for 2027: <a href="../cheapest-time/cancun.html">see the cheapest time to go to Cancun</a>.</p></div>`;
   const first = cards[0], seen = [...new Set(cards.map(c => c.price.observedOn))];
   const sameStay = cards.every(c => c.price.stayStart === first.price.stayStart && c.card.stayEnd === first.card.stayEnd);
   const stay = c => `${shortDay(c.price.stayStart)}-${Number(c.card.stayEnd.slice(8, 10))}, ${c.price.stayStart.slice(0, 4)}`;
@@ -140,7 +141,8 @@ ${cards.map(row).join("\n")}
 </ul>
 <p class="price-basis">${unpriced}</p>
 <p class="price-basis">Prices from each resort's own booking site, taxes shown as included; each price is for a different room and family.</p>
-<p class="price-basis"><strong>Main catch:</strong> "sleeps up to" is not a booking promise. Ask for one written quote with every child's age.</p></div>`;
+<p class="price-basis"><strong>Main catch:</strong> "sleeps up to" is not a booking promise. Ask for one written quote with every child's age.</p>
+<p class="price-basis"><strong>Dates flexible?</strong> Early May, mid-June and October cost least at the Cancun all-inclusives we priced on Google Hotels for 2027: <a href="../cheapest-time/cancun.html">see the cheapest time to go to Cancun</a>.</p></div>`;
 }
 export function cancunGrandparentsCsv() {
   const e = cancunGrandparentsBudget, o = e.observation;

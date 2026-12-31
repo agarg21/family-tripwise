@@ -1,22 +1,14 @@
 {
-  "note": "news lane: museum photo search (branch only)",
+  "note": "Commons searches for news photos (branch q/news-images only, never merged). 12-31: Balboa Park, Washington state parks.",
   "limit": 24,
   "queries": [
-    {
-      "id": "m0",
-      "q": "Children's Museum of Indianapolis building exterior"
-    },
-    {
-      "id": "m1",
-      "q": "Children's Museum of Indianapolis dinosaur"
-    },
-    {
-      "id": "m2",
-      "q": "Children's Museum of Indianapolis carousel"
-    },
-    {
-      "id": "m3",
-      "q": "Dinosphere Indianapolis"
-    }
+    { "id": "b1", "q": "Balboa Park San Diego tram" },
+    { "id": "b2", "q": "Balboa Park San Diego El Prado California Tower" },
+    { "id": "b3", "q": "Balboa Park San Diego parking lot" },
+    { "id": "b4", "q": "Balboa Park Carousel San Diego" },
+    { "id": "w1", "q": "Deception Pass State Park Washington beach" },
+    { "id": "w2", "q": "Palouse Falls State Park" },
+    { "id": "w3", "q": "Lake Sammamish State Park" },
+    { "id": "w4", "q": "Beacon Rock State Park Washington" }
   ]
 }

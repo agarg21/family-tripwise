@@ -1598,7 +1598,21 @@
         "when": "Nightly to Jan 3 (closed Dec 25) in Henderson, Las Vegas area, mostly 5-10 p.m.; Santa daily to Dec 23.",
         "cost": "$3 a person, under 2 free: $12 for a family of 4. Santa photos from $35.",
         "catch": "Santa line closes 9 p.m.; park only in Ethel M or Smith's lots (others tow)."
-      }
+      },
+      "changes": [
+        {
+          "from_on": "2026-12-24",
+          "title": "Ethel M Holiday Cactus Garden Lights: $12 for a family of 4, to Jan 3",
+          "cost": "$3 a person, cash or card (proceeds go to Help of Southern Nevada and Three Square Food Bank); children under 2 and adults 65 and up free, so 2 adults + 2 kids aged 2 and up pay $12.",
+          "booking": "No reservations needed for the garden.",
+          "family": "Santa's visits ended Dec 23. Park in an Ethel M lot or the Smith's lot across the street; Ethel M says cars in nearby business-park lots are towed. No pets (cactus); we saw no stroller notes.",
+          "post": {
+            "when": "Nightly to Jan 3 in Henderson, Las Vegas area, mostly 5-10 p.m.; 8 p.m. close Dec 31 and Jan 1.",
+            "cost": "$3 a person, under 2 free: $12 for a family of 4.",
+            "catch": "Park only in Ethel M or Smith's lots (others tow)."
+          }
+        }
+      ]
     },
     {
       "id": "lv-magical-forest-2026",
@@ -2505,7 +2519,7 @@
           "url": "https://anacostia.si.edu/Visit"
         }
       ],
-      "observed_on": "2026-12-18",
+      "observed_on": "2026-12-23",
       "starts_on": "2026-12-26",
       "sort_on": "2026-12-26",
       "expires_on": "2027-01-01",
@@ -2554,6 +2568,8 @@
           "from_on": "2026-12-31",
           "family": "Thu Dec 31: make a harvest basket. Fri: paint a canvas. Workshops are for all ages. The museum is about 5 miles from the National Mall.",
           "post": {
+            "when": "Last day Fri Jan 1, noon to 2 p.m. (also Thu Dec 31). Anacostia Community Museum, southeast DC.",
+            "catch": "Registering is recommended; without it, spots are first come. It's about 5 miles from the National Mall.",
             "chip": "Harvest baskets Thursday, canvas painting Friday. For all ages."
           }
         },
@@ -2573,44 +2589,50 @@
       "id": "boston-library-noon-countdowns-2026",
       "type": "event",
       "city": "Boston",
-      "title": "New Year's Eve at noon, Boston: free countdown parties at four public libraries",
-      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m.",
+      "title": "New Year's Eve at noon, Boston: free countdown parties at the public library",
+      "when": "Thursday, December 31, 2026. Egleston Square 10:45 a.m. to noon; South Boston and the North End 11:30 a.m. to 12:15 p.m.; Hyde Park 11:30 a.m. to 12:30 p.m. (Hyde Park was on the library's list we read December 16; time per ExploreBoston, a local events site). Branches are open 9 a.m. to 5 p.m. that day, per the library.",
       "cost": "Free: no charge is listed.",
       "booking": "The listings we read don't mention sign-up, so call your branch first: Egleston Square (617) 445-4340, South Boston (617) 268-0180, North End (617) 227-8135, Hyde Park (617) 361-2524.",
-      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per ExploreBoston, a local events site: Egleston Square has crafts, then live music with Little Groove at 11:20; South Boston has party hats, balloon games and a mini dance party; Hyde Park has stories and a craft, and isn't meant for large groups.",
+      "family": "Ages, per the library: Egleston Square about 2 to 7, South Boston 3 to 7, North End about 4 to 10 (a grown-up stays); none is listed for Hyde Park. Per the library's event pages: Egleston Square has live music with Little Groove at 11:20; South Boston has party hats, noisemakers, balloon games and a mini dance party; the North End has cupcakes, dancing and noisemaker crafts, and children need an adult with them. Per ExploreBoston, a local events site: Egleston Square also has crafts; Hyde Park has stories and a craft, and isn't meant for large groups.",
       "official_url": "https://bpl.bibliocommons.com/v2/events?local_start=&q=new+year",
-      "source_label": "Boston Public Library events",
+      "source_label": "Boston Public Library events list (read Dec 16)",
       "more_sources": [
         {
           "label": "Boston Public Library, Egleston Square branch (read Dec 20)",
           "url": "https://www.bpl.org/locations/egleston-square/"
         },
         {
-          "label": "ExploreBoston: Egleston Square",
-          "outside": true,
-          "url": "https://exploreboston.com/events/noon-years-eve-party-featuring-little-groove-at-the-egleston-square-branch/"
+          "label": "Boston Public Library: Egleston Square event (read Dec 29)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6aea33149d27a00045556fd7"
         },
         {
-          "label": "South Boston",
-          "outside": true,
-          "url": "https://exploreboston.com/events/noon-years-eve-party-at-the-south-boston-branch/"
+          "label": "South Boston event (read Dec 29)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6adf912d9dbc2b002c911ba2"
         },
         {
-          "label": "Hyde Park (all read Dec 20)",
+          "label": "North End event (read Dec 30)",
+          "url": "https://bpl.bibliocommons.com/v2/events/6b05d98c3cb5e2009c1c657c"
+        },
+        {
+          "label": "Library holiday hours (read Dec 30)",
+          "url": "https://www.bpl.org/holiday-closures/"
+        },
+        {
+          "label": "ExploreBoston: Hyde Park (read Dec 20)",
           "outside": true,
           "url": "https://exploreboston.com/events/new-years-eve-noon-celebration-at-the-hyde-park-branch/"
         }
       ],
-      "observed_on": "2026-12-16",
+      "observed_on": "2026-12-29",
       "starts_on": "2026-12-31",
       "sort_on": "2026-12-31",
       "expires_on": "2026-12-31",
       "third_party": false,
       "post": {
-        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; from 11:30 at South Boston, North End and Hyde Park.",
+        "when": "Thu Dec 31. Egleston Square from 10:45 a.m.; South Boston and the North End from 11:30.",
         "cost": "Free: no charge is listed.",
         "catch": "Ages vary: Egleston 2-7, South Boston 3-7, North End 4-10. Call first to ask about sign-up.",
-        "chip": "Crafts, stories or games, says a local events site. Countdown at noon, then home for a nap."
+        "chip": "Party hats, cupcakes, noisemakers and dancing, per the library. Countdown at noon, then home for a nap."
       }
     },
     {
@@ -2842,14 +2864,14 @@
           "url": "https://tpwd.texas.gov/state-parks/government-canyon"
         }
       ],
-      "observed_on": "2026-12-21",
+      "observed_on": "2026-12-28",
       "starts_on": "2027-01-01",
       "sort_on": "2027-01-01",
       "expires_on": "2027-01-01",
       "third_party": false,
       "post": {
         "when": "Fri Jan 1, 10 a.m., Government Canyon State Natural Area, north San Antonio.",
-        "cost": "About $12 for 4 (est.): $6 an adult, free for 12 and under.",
+        "cost": "About $12 for 4 (est.): $6 an adult, 12 and under free (park page, Dec 20).",
         "catch": "Reserve park entry now: the park often fills up. No hike length is posted; call before bringing a stroller.",
         "chip": "Older kids who love dinosaurs: a 5-mile hike to the tracks leaves at 1 p.m."
       }
@@ -2920,6 +2942,36 @@
         "cost": "Free and open to all, per the organizer.",
         "catch": "Recheck the date and route the week before. No end time or stroller details are posted yet.",
         "chip": "The route goes down Mott, along East Broadway and up Forsyth, NYC Tourism says."
+      }
+    },
+    {
+      "id": "nyc-untermyer-holiday-illumination-2026",
+      "type": "event",
+      "city": "New York City",
+      "title": "Last nights: free holiday lights at Untermyer Gardens, Yonkers, to Jan 3",
+      "when": "Nightly to Sunday, January 3, 2027, 4:30 to 8 p.m., Untermyer Gardens, 945 North Broadway, Yonkers.",
+      "cost": "Free admission; reservations are not required. Free hot chocolate each evening, per the gardens.",
+      "booking": "No ticket. Parking is limited, per the gardens; weather can close it, so check their page the day you go. By train: Metro-North Hudson Line to Greystone, then a 15 to 20 minute walk, per MTA's Away guide (last season's listing).",
+      "family": "More than 150,000 lights in the Walled Garden with holiday music; the rest of the garden stays dark. Paths vary and there is water nearby. The only restrooms are outside the Cola Center Community Building. No stroller notes are posted.",
+      "official_url": "https://untermyergardens.org/grand-holiday-illumination.html",
+      "source_label": "Untermyer Gardens Conservancy",
+      "more_sources": [
+        {
+          "label": "train and walk: MTA Away, last season's listing",
+          "url": "https://away.mta.info/events/grand-holiday-illumination-untermyer-gardens-yonkers",
+          "outside": true
+        }
+      ],
+      "observed_on": "2026-12-29",
+      "starts_on": "2026-12-29",
+      "sort_on": "2027-01-03",
+      "expires_on": "2027-01-03",
+      "third_party": false,
+      "post": {
+        "when": "Nightly to Sun Jan 3, 4:30 to 8 p.m., in Yonkers (Metro-North: Greystone, then a 15-20 min walk).",
+        "cost": "Free, no reservation, free hot chocolate, per the gardens.",
+        "catch": "Parking is limited, and weather can cancel a night: check the gardens' page that day.",
+        "chip": "Over 150,000 lights in the Walled Garden, the gardens say."
       }
     }
   ]

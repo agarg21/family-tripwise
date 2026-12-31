@@ -48,6 +48,8 @@ Do these with S1-S3; "all" means the shared template, so every resort page gets 
 
 | R10 (P1, 2026-12-29) | Fresh snow is buried. After the Dec 28 storm the NOAA estimate gave Hunter about 16 in., Windham 12, Killington 11, Stowe 11, Mount Snow 9 (24 hours to 7am ET Dec 29). Hunter's headline tile says "About 1 in. in 24 hours" (the forecast), the 16 in. is in the small text, and the cam box says "New snow: Light". | When 3 in. or more has fallen, headline it: "About 16 in. fell in the last 24 hours (NOAA estimate)", with the forecast second. Hide the cam's "Light" or "None" for new snow when it disagrees with NOAA by that much, and log it for the snowcam operator (ops/data-requests.md). | all |
 
+| R11 (P1, 2026-12-29 16:30 ET; correction of R10) | R10's example was wrong: Hunter's 16.1 in. was NOAA's first issue of the day. NOAA later revised the same 24 hours to 4.3 in. (Windham 11.9 to 3.5, Mount Snow 9.2 to 3.5; Killington rose from 10.9 to 14.6). Our page headlined the first number for hours. The snowcam operator found that 103 of 2,345 resort-days moved by 3 in. or more after the first read (SC9). | Until the feed's `observed_snow.fetched_at` is at least 6 hours after `period_end`, headline "Fresh snow overnight" with no number, and put the number below as "early NOAA estimate: about X in., often revised". After that, headline the number as now. When the resort's own report gives new snow for the day, lead with that instead. Never use a first-issue number in a post or story. | all |
+
 Timely while it lasts (through New Year's weekend): the storm is a reason to look at our NYC-area ski pages now. If a This week item or post fits, use the usual verification and review rules: snow figures labelled NOAA estimate with their time, and lifts open from today's read, not yesterday's.
 
 Not checked in this review: whether each cam link opens the right cam, and ticket prices against the resorts' pages (last read Dec 26).
@@ -61,6 +63,9 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 - S1c: open today in the resort's own words, for pages with no count, only from a line that is clearly about the mountain today. First 22, then the rest.
 - S1d: count parsers for the resorts among the first 22 that still have none, a few resorts per run.
 - 2026-12-29 09:40 ET check: S0 holds; S1a, S1b, S1c slice 1 and R2 are live and correct. 46 of 85 pages still say "Check the resort". No ski release since 05:40 ET because runs waited for the 18:30Z read. S6 waits for S2.
+- 2026-12-29 16:30 ET check: S4, S5 and R10 live. Still 46 of 85 pages with "Check the resort": Okemo went back to it because today's report had no opening line, so S1c needs an hours fallback, not only the day's words. S2 not started; S6 waits for it.
+- 2026-12-30 10:10 ET check (live, 390 px, JavaScript on): R11 and S2 live; the forecast text is in the HTML of all 85 pages; no page errors or overflow. 44 of 85 pages still say "Check the resort" (46 on Dec 29), including Okemo, Stratton, Bromley, Buck Hill, Massanutten, Bear Creek, Beech Mountain, Lutsen and Tamarack from or near the first 22. S1c/S1d is what is left.
+- S6, 2026-12-30: Google had already indexed 5 of the 17 ski URLs missing on Dec 29 (Hunter, Mad River Mountain, Brian Head, Caberfae Peaks, Spirit Mountain). Indexing requested for 11: Wisp, Mount Sunapee, /ski/, Boston Mills Brandywine, Mt. Brighton, Beaver Creek, Great Divide, Mt. Ashland, Crystal Mountain, Summit at Snoqualmie, Boreal. Then Google's daily limit. Left: Bear Valley, Donner Ski Ranch.
 - S2, S4, S5, R10 and the other R rows don't need new reads. When S1c or S1d is waiting for the day's 18:30Z read, take the next of these instead: S4 (22 titles), S5 (site-wide links), S2, then R4, R5, R7, R8.
 
 | # | Change | Scope | Approval | Status |
@@ -72,7 +77,7 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 | S4 | Titles on the first 22 only: test "<Resort> Webcams, Snow Report & Lifts Open Today" against the current title on the other pages. "Snow report" only on pages that show the resort's own dated numbers (resort-conditions-pages.md). Replaces D68 for these pages only. | first 22 | D84 (owner yes, 12-28 20:56 ET) | open |
 | S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
 | S7 | Morning read, so "open today?" is not yesterday's answer when parents decide. Eastern and Midwest resorts only, about 8:30am ET, in addition to the ~1:30pm read. See "Morning read" below. | tools/resort-status.mjs, resort-status.yml | D86 | open, next ski item after S4 |
-| S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | waits |
+| S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | 11 requested 12-30; 2 left |
 
 S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply; missing photos don't block (D85 rule 1). Photos are their own item, P1 below. Missing or wrong cam data goes to ops/data-requests.md (D62).
 

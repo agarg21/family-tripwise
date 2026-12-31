@@ -1,9 +1,10 @@
 // Google Analytics 4 for familytripwise.com (owner D69, 2026-12-24; docs/plan/analytics-2026-12.md).
 // Loads only on the production host and never under automation (navigator.webdriver), so local builds and
 // our Playwright checks do not count. Privacy page: site/privacy.html#analytics. Sends page views and
-// enhanced-measurement events (scrolls, outbound links, file downloads) plus one custom event,
+// enhanced-measurement events (scrolls, outbound links, file downloads) plus two custom events: visit_app
+// (once per page, carrying page_type and in_app) and
 // section_time: seconds a page section was in the middle half of the screen. Events carry page_type and
-// in_app (set in config: which app's own browser opened the page, by name only).
+// in_app (which app's own browser opened the page, by name only), sent on one visit_app event after config.
 // It reads nothing typed into the planning forms.
 (function () {
   "use strict";
@@ -56,6 +57,10 @@
   gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
   gtag("js", new Date());
   gtag("config", ID, { page_type: pt, in_app: app });
+  // Live defect (owner session 12-29, docs/plan/analytics-2026-12.md 2c): page_type and in_app given to config never
+  // reach the automatic page_view request (no ep. parameters), so Direct sessions all read "not set". One event right
+  // after config carries them; it adds no second page_view (send_page_view: false + a manual one would count twice).
+  gtag("event", "visit_app", { page_type: pt, in_app: app });
   var s = document.createElement("script");
   s.async = true;
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;

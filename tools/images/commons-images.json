@@ -572,12 +572,84 @@
       "file": "Grand_Canyon_-_South_Rim_-_Mather_Point_(50720710687).jpg"
     },
     {
-      "slug": "indianapolis-childrens-museum-dinosphere-2006",
-      "file": "Dinosphere_at_The_Children's_Museum_of_Indianapolis_03.jpg"
-    },
-    {
       "slug": "indianapolis-childrens-museum-2015",
       "file": "Indianapolis_Childrens_Museum_8-5-2015-7.jpg"
+    },
+    {
+      "slug": "new-york-city-amnh-blue-whale-2012",
+      "file": "Marine_Life_Hall,_American_Museum_of_Natural_History_(7356570628).jpg"
+    },
+    {
+      "slug": "houston-hmns-tyrannosaurus-morian-hall",
+      "file": "Tyrannosaurus_exhibit_at_the_Houston_Museum_of_Natural_Science_Morian_Hall_of_Paleontology.JPG"
+    },
+    {
+      "slug": "san-francisco-conservatory-of-flowers",
+      "file": "Conservatory_of_Flowers_in_Golden_Gate_Park,_San_Francisco.jpg",
+      "crop": [
+        4,
+        3
+      ]
+    },
+    {
+      "slug": "los-angeles-nhm-tyrannosaurus-triceratops",
+      "file": "Tyrannosaurus_and_Triceratops_at_Natural_History_Museum_of_Los_Angeles_County.jpg",
+      "crop": [
+        4,
+        3
+      ]
+    },
+    {
+      "slug": "hatteras-ocracoke-ferry-roanoke",
+      "file": "North_Carolina_Hatteras_Class_ferry_Roanoke.jpg"
+    },
+    {
+      "slug": "dollywood-express-wildwood-grove",
+      "file": "Dollywood_Express_192_Wildwood_Grove.jpg"
+    },
+    {
+      "slug": "walt-disney-world-cinderella-castle-2021",
+      "file": "Cinderella_Castle_January_2021.jpg"
+    },
+    {
+      "slug": "universal-orlando-epic-universe-entrance-2025",
+      "file": "Chronos_Tower_Front_Epic_Universe.jpg"
+    },
+    {
+      "slug": "waikiki-beach-diamond-head-2024",
+      "file": "Waikiki_Beach_(2024)-L1004709.jpg"
+    },
+    {
+      "slug": "cedar-point-midway-carousel",
+      "file": "Midway_Carousel_at_Cedar_Point.jpg"
+    },
+    {
+      "slug": "florida-museum-shark-jaws-2024",
+      "file": "Wall_of_shark_jaws_in_Florida_Museum_of_Natural_History_in_Gainesville,_Florida,_US,_on_13_March_2024.jpg"
+    },
+    {
+      "slug": "atlanta-carlos-museum-entrance-2010",
+      "file": "Michael_C._Carlos_Museum,_Atlanta_(10453374255).jpg"
+    },
+    {
+      "slug": "honolulu-bishop-museum-hawaiian-hall-2015",
+      "file": "Bishop_Museum_-_Hawaiian_Hall_(22471241648).jpg"
+    },
+    {
+      "slug": "frontier-airlines-a320neo-bwi",
+      "file": "Frontier_Airlines_Airbus_A320neo_N389FR_BWI_MD1.jpg"
+    },
+    {
+      "slug": "southwest-airlines-737-max-san-francisco-2026",
+      "file": "Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg"
+    },
+    {
+      "slug": "delta-air-lines-a321neo-boston-2025",
+      "file": "Delta_Airbus_A321neo_N520DE_departing_Boston_June_2025.jpg"
+    },
+    {
+      "slug": "american-airlines-a321neo-boston-2025",
+      "file": "American_Airbus_A321neo_N448AN_on_final_approach_to_Boston_Feb_2025_1.jpg"
     }
   ]
 }

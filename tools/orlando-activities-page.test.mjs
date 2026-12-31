@@ -4,6 +4,7 @@ import {readFileSync} from "node:fs";
 import {orlandoActivityPage,writeOrlandoActivityPage,familyAdmission} from "./page-generation/orlando-activity-page.mjs";
 import {outingRows} from "./page-generation/orlando-activity-page.mjs";
 import {moreOutings,parkDays,activityPath,activities,sources,checkedOn,sourceCheckedOn,orlandoActivityMaintenance,seaLifeTicket,admissionTariffs} from "./page-generation/orlando-activity-data.mjs";
+import { COMPETITOR_GUIDES } from "./page-generation/competitor-guides.mjs";
 import { expectedSitemapCount } from "./sitemap-inventory.mjs";
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 test("generated Orlando hub is exact, one new canonical and reachable",()=>{
@@ -51,7 +52,7 @@ test("tax and fee unknowns stay on every priced venue",()=>{
 test("theme park floors are dated, sourced and name the third party for Disney",()=>{
   const html=orlandoActivityPage();
   assert.deepEqual([4*69,Math.round(4*69.99),3*129+114,3*229+224,4*297,Math.round(4*139.99),Math.round(4*124.99),4*478,Math.round(4*599.99)],[276,280,501,911,1188,560,500,1912,2400]);
-  for(const p of parkDays){assert.ok(html.includes(p.url));assert.match(p.read,/^2026-12-/);}
+  for(const p of parkDays){const host=new URL(p.url).hostname.replace(/^www\./,"");if(COMPETITOR_GUIDES[host])assert.match(html,new RegExp(`source-named">[^<]*\\(${COMPETITOR_GUIDES[host]}\\)|source-named">[^<]*${COMPETITOR_GUIDES[host]}`),host);else assert.ok(html.includes(p.url),p.url);assert.match(p.read,/^2026-12-/);}
   assert.match(html,/Reported by GoParkDay on Nov 17, not read from Disney/);assert.match(html,/one day: 4 × \$124\.99/);assert.match(html,/Epic Universe starts at ≈ \$560 for 4 \(4 × \$139\.99\)/);assert.match(html,/≈ \$1,912 for 4 over Christmas 2026, per Thrill Data/);assert.doesNotMatch(html,/not yet on public sale/);assert.match(html,/\$501 at Disney \(GoParkDay, Nov 17\)/);assert.match(html,/Your date may cost more/);
 });
 test("leave-and-return answers never become guarantees",()=>{
@@ -61,7 +62,7 @@ test("leave-and-return answers never become guarantees",()=>{
 });
 test("closures, reservations and safety notes stay visible",()=>{
   const html=orlandoActivityPage().replaceAll(" "," ");
-  for(const s of ["historic house is temporarily closed","From November 18 through January 3 the gardens close at 4 pm","Closed most Wednesdays, Dec 24 and Dec 25","You must reserve your day online first. No lifeguards","no entry without a reservation","We research online and have not visited"])assert.ok(html.includes(s),s);
+  for(const s of ["historic house is temporarily closed","Closed Thanksgiving and Christmas Day","Closed most Wednesdays, Dec 24 and Dec 25","You must reserve your day online first. No lifeguards","no entry without a reservation","We research online and have not visited"])assert.ok(html.includes(s),s);
   assert.doesNotMatch(text(html),/USD|tripadvisor|Family Tripwise review/);
 });
 test("SEA LIFE total is labelled as the adult-style price for everyone",()=>{
@@ -71,9 +72,9 @@ test("SEA LIFE total is labelled as the adult-style price for everyone",()=>{
 test("maintenance keeps each page's own read date and fails closed",()=>{
   const r=orlandoActivityMaintenance('2026-12-16');assert.equal(r.automatic_fact_renewal,false);assert.equal(r.official.length,17);assert.deepEqual(r.unknowns.map(u=>u.id),["sea-life","lake-eola"]);
   for(const s of r.official)assert.equal(s.checked_on,sourceCheckedOn[s.id]??checkedOn,s.id);
-  assert.equal(checkedOn,'2026-12-15');assert.equal(sourceCheckedOn.kids,'2026-12-04');assert.equal(sourceCheckedOn.leu,'2026-12-11');
+  assert.equal(checkedOn,'2026-12-15');assert.equal(sourceCheckedOn.kids,'2026-12-04');assert.equal(sourceCheckedOn.leu,'2026-12-30');
   assert.equal(admissionTariffs.find(t=>t.id==="leu").checkedOn,'2026-12-11');assert.equal(admissionTariffs.find(t=>t.id==="leu").olderFrom,'2026-12-25');assert.equal(admissionTariffs.find(t=>t.id==="crayola").olderFrom,'2026-12-29');
-  assert.ok(orlandoActivityMaintenance('2026-12-30').official.every(s=>s.freshness.state==='review-due'));
+  assert.ok(orlandoActivityMaintenance('2027-01-20').official.every(s=>s.freshness.state==='review-due'));
   assert.ok(orlandoActivityMaintenance('2026-10-01').official.every(s=>s.freshness.state==='future-date-review'));
   assert.deepEqual(r.reviews,[]);assert.equal(r.retired_reviews.retired_on,'2026-11-09');assert.throws(()=>orlandoActivityMaintenance('bad'));
 });

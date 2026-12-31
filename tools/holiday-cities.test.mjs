@@ -1525,7 +1525,9 @@ test("New Year's Eve tables (read Dec 16): Boston and Chicago noon countdowns an
   assert.equal(4 * 36, 144);
   assert.equal(4 * 30, 120);
   assert.equal(4 * 5, 20);
-  assert.match(c, /reported free from 10 p\.m\. Dec 31 to 4 a\.m\. Jan 1 \(Fox 32[^<]*no 2026 notice from CTA/);
+  assert.match(c, /CTA trains and buses are free from 10 p\.m\. Dec 31 to 4 a\.m\. Jan 1, per CTA(&#39;|')s Dec 28 notice[^<]*Red Line to Grand\/State/);
+  assert.match(c, /transitchicago\.com\/ring-in-the-new-year/);
+  assert.doesNotMatch(c, /no 2026 notice from CTA/);
   assert.match(c, /≈&nbsp;\$48 to \$68/); // noon party $20 + ZooLights $28 to $48
   for (const page of [bos, chi]) {
     const order = (html) => html.indexOf('id="new-years-eve"') < html.indexOf('id="holiday-table-title"');

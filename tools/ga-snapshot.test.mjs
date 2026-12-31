@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
-import { GA_START, PAGE_TYPES, PROPERTY, IN_APP, foldInApp, foldPages, foldSections, normalizePath, publishedPaths, renderMarkdown, rowsOf, shortSessionsByChannel, snapshotWindow, validateMarkdown } from "./ga-snapshot.mjs";
+import { GA_START, PAGE_TYPES, PROPERTY, IN_APP, IN_APP_FROM, directInAppRequest, foldInApp, foldPages, foldSections, normalizePath, publishedPaths, renderMarkdown, rowsOf, shortSessionsByChannel, snapshotWindow, validateMarkdown } from "./ga-snapshot.mjs";
 
 test("reads the familytripwise.com property from the tag's first live day", () => {
   assert.equal(PROPERTY, "properties/571523088");
@@ -82,6 +82,13 @@ test("rendered snapshot passes the public boundary; ids and unpublished paths fa
   const withApps = renderMarkdown({ ...snap, direct_in_app: folded });
   assert.ok(validateMarkdown(withApps, allowed));
   assert.match(withApps, /\| facebook \| 2 \|/);
+  // Live defect 12-29: the split counts only visit_app events (the carrier of in_app) and says from when it is valid.
+  assert.match(withApps, /from the visit_app event; valid from 2026-12-30 only/);
+  const req = directInAppRequest([{ startDate: "2026-12-01", endDate: "2026-12-30" }]);
+  assert.deepEqual(req.dimensionFilter.andGroup.expressions.map((x) => [x.filter.fieldName, x.filter.stringFilter.value]), [["sessionDefaultChannelGroup", "Direct"], ["eventName", "visit_app"]]);
+  assert.equal(IN_APP_FROM, "2026-12-30");
+  assert.deepEqual(req.dateRanges, [{ startDate: "2026-12-30", endDate: "2026-12-30" }]);
+  assert.equal(directInAppRequest([{ startDate: "2027-01-02", endDate: "2027-01-29" }]).dateRanges[0].startDate, "2027-01-02");
   assert.doesNotMatch(withApps, /Mozilla/);
   assert.throws(() => validateMarkdown(text.replace("| / |", "| /not-a-page.html |"), allowed), /unpublished/);
   assert.throws(() => validateMarkdown(`${text}\nclient_id 123`, allowed), /id or credential/);

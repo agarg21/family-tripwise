@@ -60,6 +60,11 @@ export function validateResearch(rec) {
     if (a && (!a.text || !a.quote || !official(a.url, rec) || !ISO.test(a.observed_on ?? ""))) errors.push(`${k}: needs text, quote, https url and observed_on`);
     if (a && hasPrice(a.text)) errors.push(`${k} holds a price`);
   }
+  // Posted lift hours (S1c slice 2): an https hours page, its words, its own words that the season is running (a seasonal
+  // table alone is no sign the hill opened: integrity P3 12-30), the read date and dated rows (weekday 0 = Sunday).
+  const ph = rec?.posted_hours;
+  if (ph && (!official(ph.url, rec) || !ph.quote || !ph.operating_quote || !ISO.test(ph.observed_on ?? "") || !Array.isArray(ph.days) || !ph.days.length)) errors.push("posted_hours: needs https url, quote, observed_on and days");
+  for (const d of ph?.days ?? []) if (!ISO.test(d.from ?? "") || !ISO.test(d.to ?? "") || d.from > d.to || !/^\d{1,2}(:\d\d)?(am|pm) to \d{1,2}(:\d\d)?(am|pm)$/.test(d.hours ?? "") || (d.dow && !(Array.isArray(d.dow) && d.dow.every((x) => Number.isInteger(x) && x >= 0 && x <= 6)))) errors.push(`posted_hours: bad day row ${JSON.stringify(d)}`);
   const st = rec?.cams_stalled;
   if (st && (!ISO.test(st.since ?? "") || !ISO.test(st.checked ?? "") || st.since > st.checked || !st.source)) errors.push("cams_stalled: needs since <= checked (ISO) and source");
   if (rec?.ticket_alert && (!rec.ticket_alert.big || !ISO.test(rec.ticket_alert.until ?? ""))) errors.push("ticket_alert: needs big and an ISO until date");
@@ -282,7 +287,7 @@ const STATE_GATEWAYS = {
 };
 export function gatewayLinks(rec) {
   const st = String(rec.town ?? "").split(",").pop().trim();
-  const g = STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
+  const g = rec.gateways ?? STATE_GATEWAYS[st] ?? GATEWAYS[rec.region] ?? ["New York City"];
   const dest = encodeURIComponent(`${rec.name}, ${rec.town}`);
   return g.map((city) => `<a href="https://www.google.com/maps/dir/?api=1&amp;origin=${encodeURIComponent(city)}&amp;destination=${dest}">From ${e(city)}</a>`).join(" · ");
 }

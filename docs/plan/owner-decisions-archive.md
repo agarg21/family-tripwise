@@ -84,3 +84,4 @@ Moved out of `ops/OWNER.md` on 2026-12-27 at the owner's request ("lets archive,
 - D65 (11-30): Approved: ski pages show lift prices per adult and per kid, not family sums.
 - D66 (12-02): Approved: authority plan, docs/plan/authority-2026-12.md.
 - D80 (12-28): Approved: "Past deals we checked" list at the bottom of /deals/ (docs/plan/wave-season-deals-2027.md).
+- D89 (12-29): Approved: a news story may re-read its official page the same day (one extra read; AGENTS Sources); operator prompt updated for the two lanes. (still in force; in AGENTS.md)

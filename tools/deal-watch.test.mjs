@@ -53,6 +53,14 @@ test("signal keeps offer lines from the page, not scripts or boilerplate", () =>
   assert.equal(extractSignal(page("Fall Flash Sale", ["Save up to 40% on suites"])).hash, extractSignal(page("Fall Flash Sale", ["Save up to 40% on suites"])).hash);
   assert.notEqual(s.hash, extractSignal(page("Fall Flash Sale", ["Save up to 45% on suites"])).hash);
   assert.equal(extractSignal(page("A &amp; B", ["Kids eat free &ndash; ages 5&#8211;11"])).signal[0], "Kids eat free – ages 5–11");
+  // Countdown timers tick on every fetch: not offer signal; a fixed end date still is.
+  const a = extractSignal(page("Up to 40% OFF", ["Ends in: 6 days, 6 hours, 16 minutes and 1 seconds", "Offer ends January 5, 2027", "Kids 4-11 at 50% off"]));
+  const b = extractSignal(page("Up to 40% OFF", ["Ends in: 6 days, 5 hours, 26 minutes and 14 seconds", "Offer ends January 5, 2027", "Kids 4-11 at 50% off"]));
+  assert.deepEqual(a.signal, ["Offer ends January 5, 2027", "Kids 4-11 at 50% off"]);
+  assert.equal(a.hash, b.hash);
+  assert.equal(extractSignal(page("Sale", ["Sale ends in 3 days"])).signal.length, 0);
+  assert.deepEqual(extractSignal(page("Sale", ["Kids stay free 7 nights", "Save 30% on 5+ days"])).signal, ["Kids stay free 7 nights", "Save 30% on 5+ days"]);
+  assert.deepEqual(extractSignal(page("Sale", ["4 hrs 20 mins flight from NYC from $499", "Only 2 hours 30 minutes left in the flash sale"])).signal, ["4 hrs 20 mins flight from NYC from $499"]);
 });
 
 test("diff reports exact added lines and counts removals beyond the stored excerpt", () => {

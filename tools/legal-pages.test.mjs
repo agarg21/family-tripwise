@@ -138,6 +138,13 @@ test("privacy claim: analytics loads one named host, only on familytripwise.com 
       const cfgCall = ctx.dataLayer.map((a) => Array.from(a)).find((a) => a[0] === "config");
       assert.deepEqual(Object.keys(cfgCall[2]).sort(), ["in_app", "page_type"]);
       assert.equal(cfgCall[2].in_app, app);
+      // The automatic page_view drops config parameters (live defect 12-29): one visit_app event right after config
+      // carries them, and nothing asks for a second page_view.
+      const calls = ctx.dataLayer.map((a) => Array.from(a));
+      const ci = calls.findIndex((a) => a[0] === "config");
+      assert.deepEqual(JSON.parse(JSON.stringify(calls[ci + 1])), ["event", "visit_app", { page_type: ctx.FT_PT, in_app: app }], String(ua));
+      assert.equal(calls.filter((a) => a[0] === "event" && a[1] === "visit_app").length, 1);
+      assert.ok(!calls.some((a) => a[0] === "event" && a[1] === "page_view") && !("send_page_view" in cfgCall[2]));
     }
     assert.match(privacy, /id="analytics-in-app"[^>]*>It also notes whether a page opened inside an app's own browser/);
     for (const [p, kind] of [["/", "home"], ["/ski/okemo-conditions.html", "resort"], ["/ski/index.html", "ski"], ["/where-to-stay/chicago-family-hotel-rooms.html", "rooms"], ["/holidays/orlando-christmas-with-kids.html", "christmas"], ["/deals/", "deal"], ["/this-week/", "this-week"], ["/things-to-do/chicago-with-kids.html", "guide"], ["/about.html", "other"]]) {

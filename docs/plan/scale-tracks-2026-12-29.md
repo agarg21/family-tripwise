@@ -66,5 +66,18 @@ Finding the next templates is part of the lane: propose them in `ops/pages/ideas
 - Pushes from several lanes land close together. A release counts as live when the sha in release.json contains yours (`git merge-base --is-ancestor <yours> <live>`) and the page shows it.
 - DataForSEO: no spending from these lanes; use the demand table. Ask through ops/pages/ideas.md.
 
+## Who takes what (consistency check, owner session, 2026-12-29)
+
+| Overlap | Rule |
+|---|---|
+| Trend and deal flags (operator and news lane read the same files) | Deal, price for a family of 4, or a dated event in one of our cities: the operator. A change to a rule, fee, opening or closure: the news lane. Unsure: the operator. The news lane never closes a flag; it links the operator's page if one exists. |
+| Ski and snow | Operator only, including storm stories. |
+| Free days already on a things-to-do page (Chicago, Las Vegas, Orlando mention them) | The city page keeps one line and links to the free-museum-days page once it is live. |
+| Disney World: "with small kids" (page lane) and "cheapest time" (operator) | Different jobs: rides and strollers against dates and prices. Each links to the other; no price-by-date table on the first. |
+| The same official page wanted by two lanes in a week | Before fetching, grep docs/research/, ops/news/, ops/pages/ and the lanes' JSON records for the URL. If it was read in the last 7 days, use that dated read. Exception (owner D89): a news story confirms its key fact on the official page that same day, one extra read per story, at most once per page per day. |
+| D85 rule 4 (five pages, then a week) | Applies to the page lane. News is exempt because the owner set its pace himself (3 a day from Dec 29, D88); every story gets all its reviews until Jan 12 instead. |
+| The pace | A ceiling, not a target (strategy/seo-doctrine.md: publishing frequency is not authority). |
+| Fix order in each lane's run | Open lines in ops/lane-defects.md for its pages, then unfinished work, then new work. |
+
 ## Links from this (Rhea drafts, owner sends)
 Each Monday the news lane lists up to 5 stories about a named place, with the place's public press or news page, in `ops/news/for-rhea.md`: a short "we wrote about you, here's the page" note. No request for a link in exchange for anything, no payment, one note per place.

@@ -5,7 +5,8 @@
 // that the page prints as text. A page that loads its counts with JavaScript gives no count; we never
 // guess one. Output: tools/page-generation/resort-status.json, one entry per resort, dated.
 //
-// Run during lift hours (the workflow runs at 18:31 UTC: 1:31 pm ET, 11:31 am MT, 10:31 am PT), since
+// Run during lift hours (the workflow runs at 18:31 UTC: 1:31 pm ET, 11:31 am MT, 10:31 am PT; plus the S7 morning
+// pilot, 8:00-9:45am ET, five Eastern resorts into resort-status-morning.json), since
 // Vail Resorts pages show 0 lifts open overnight.
 import fs from "node:fs";
 import path from "node:path";
@@ -20,6 +21,34 @@ export const OUT = path.join(ROOT, "tools/page-generation/resort-status.json");
 // Snow-report lines (new snow, base depth, open/closed, surface), kept short and dated so the next parsers are written
 // from each resort's real wording (owner D63: open/closed, new snow and base depth on the pages). Not shown on pages.
 export const LINES_OUT = path.join(ROOT, "tools/page-generation/resort-status-lines.json");
+// S7 morning read (owner D86, 2026-12-29): a second read for Eastern and Midwest resorts, about 8:00-9:45am ET.
+// Pilot first ("start with 5 resorts for a day, compare with the resort pages by eye"): these five only, written to
+// their own file that no page reads yet, so the afternoon read (OUT) stays the only answer pages show.
+export const MORNING_OUT = path.join(ROOT, "tools/page-generation/resort-status-morning.json");
+export const MORNING_PILOT = ["hunter-mountain", "mount-snow", "killington", "holiday-valley", "seven-springs"];
+const MORNING_KEEP = 14; // reads kept per resort, for the by-eye comparison with the afternoon read
+// Which read an ET clock time belongs to: afternoon 12:30-15:29 (D57), morning 08:00-09:45 (D86), else none.
+export function readWindow(time) {
+  if (time >= "12:30" && time <= "15:29") return "afternoon";
+  if (time >= "08:00" && time <= "09:45") return "morning";
+  return null;
+}
+// Denied reads only, so a page one read was refused is parked for the other read too.
+export const deniedOnly = (reads) => Object.fromEntries(Object.entries(reads ?? {}).filter(([, v]) => v?.kind === "denied"));
+// This read's previous entries, with the other read's denials laid over them (a denial wins over an older ok read; a
+// denied URL is never read again, so no later ok read at that URL exists).
+export const parkedFor = (own, other) => ({ ...(own ?? {}), ...deniedOnly(other) });
+// Merge a morning read into the pilot file: newest read per resort plus a short dated history (lifts, trails, time).
+// A morning 0 is kept as read; it may mean "not updated yet" (D86), so nothing here turns it into "no lifts open".
+export function mergeMorning(prev, fresh) {
+  const resorts = { ...(prev?.resorts ?? {}) };
+  for (const [slug, v] of Object.entries(fresh)) {
+    const row = { date: v.read_et?.date, time: v.read_et?.time, kind: v.kind ?? "ok", ...(v.lifts ? { lifts: v.lifts } : {}), ...(v.trails ? { trails: v.trails } : {}), ...(v.today_words ? { today_words: v.today_words.state } : {}) };
+    const history = [row, ...(resorts[slug]?.history ?? []).filter((h) => h.date !== row.date)].slice(0, MORNING_KEEP);
+    resorts[slug] = { latest: v, history };
+  }
+  return { note: "S7 morning pilot (D86): read about 8:00-9:45am ET by tools/resort-status.mjs for five Eastern resorts. Not shown on pages; compare with resort-status.json (afternoon read). A morning 0 can mean the page is not updated yet.", resorts };
+}
 const SNOW_LINE = /\b(new snow|snowfall|fresh snow|overnight|24[ -]?h(ou)?rs?|48[ -]?h(ou)?rs?|72[ -]?h(ou)?rs?|7[ -]?day|base depth|base|mid[- ]mountain|summit|season (total|to date)|surface|conditions|open(ing)? (for|day|today)|closed|operating status|status)\b/i;
 export function snowLines(text) {
   const out = [];
@@ -316,17 +345,31 @@ async function main() {
   // inside the pages' 9:30am-3:30pm resort-time window. A late cron start reads nothing rather than a
   // closed-for-the-night 0 (11-26 ran at 01:51 UTC).
   const { time } = etStamp(new Date());
-  if (!process.env.STATUS_DRY_RUN && (time < "12:30" || time > "15:29")) { console.log(`outside lift hours (${time} ET); nothing read.`); return; }
+  const readKind = process.env.STATUS_DRY_RUN ? "afternoon" : readWindow(time);
+  if (!readKind) { console.log(`outside the read windows (${time} ET); nothing read.`); return; }
   const { resorts: hand } = JSON.parse(fs.readFileSync(DATA, "utf8"));
   // D64: the sprint resorts' snow report pages (links.report in their research files) are read the same way.
   const resorts = { ...hand };
   for (const slug of researchOnlySlugs()) { const page = statusPageFor(researchFor(slug)); if (page && !resorts[slug]) resorts[slug] = { status_page: page }; }
+  if (readKind === "morning") {
+    // S7 pilot: at most one morning read per resort per ET day; pages and the afternoon file are not touched.
+    const prevM = fs.existsSync(MORNING_OUT) ? JSON.parse(fs.readFileSync(MORNING_OUT, "utf8")) : { resorts: {} };
+    const dueM = Object.fromEntries(MORNING_PILOT.filter((slug) => resorts[slug]?.status_page && prevM.resorts?.[slug]?.latest?.read_et?.date !== today).map((slug) => [slug, resorts[slug]]));
+    // A denial from either read stays parked for both (never retry an unchanged denial; integrity P2 12-31).
+    const prevA = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")).resorts ?? {} : {};
+    const parked = parkedFor(Object.fromEntries(Object.entries(prevM.resorts ?? {}).map(([k, v]) => [k, v.latest])), prevA);
+    const freshM = await readAll({ resorts: dueM, prev: parked, log: console.log });
+    fs.writeFileSync(MORNING_OUT, JSON.stringify(mergeMorning(prevM, freshM), null, 2) + "\n");
+    console.log(`morning pilot: read ${Object.keys(freshM).length} status pages`);
+    return;
+  }
   const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : { resorts: {} };
   // At most one read per resort per ET day (D57); a second run the same day keeps the first read.
   // A dry run reads one resort (STATUS_ONLY, default vail) so testing never re-reads every page (review 11-26).
   const only = process.env.STATUS_DRY_RUN ? (process.env.STATUS_ONLY || "vail") : null;
   const due = Object.fromEntries(Object.entries(resorts).filter(([slug]) => (!only || slug === only) && prev.resorts?.[slug]?.read_et?.date !== today));
-  const fresh = await readAll({ resorts: due, prev: prev.resorts || {}, log: console.log });
+  const morningLatest = fs.existsSync(MORNING_OUT) ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(MORNING_OUT, "utf8")).resorts ?? {}).map(([k, v]) => [k, v.latest])) : {};
+  const fresh = await readAll({ resorts: due, prev: parkedFor(prev.resorts || {}, morningLatest), log: console.log });
   const observed = await observedBySlug();
   for (const [slug, v] of Object.entries(fresh)) if (v.read_at) crossCheckSnow(v, observed(slug));
   console.log(`NOAA check: ${Object.entries(fresh).filter(([slug, v]) => { const gap = (Date.parse(v.read_at) - Date.parse(observed(slug)?.period_end ?? "")) / 36e5; return gap >= 0 && gap <= 12; }).length} reads had a period to compare; dropped ${Object.entries(fresh).filter(([, v]) => v.snow_dropped).map(([k]) => k).join(", ") || "none"}`);

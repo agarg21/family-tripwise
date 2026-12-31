@@ -31,7 +31,7 @@ const sources = [
   ["Gatorland hours", "https://www.gatorland.com/plan-your-visit/hours-and-prices/", "Dec 15"],
   ["Crayola New Year's Eve party", "https://www.crayolaexperience.com/orlando/plan-your-visit/events/detail/2026/12/31/orlando/jazzberry-jammin-new-years-eve", "Dec 16"],
   ["ICON Park holiday hours (SEA LIFE)", "https://iconparkorlando.com/holiday-hours/", "Dec 15"],
-  ["Leu Gardens hours", "https://www.leugardens.org/Visit/Admission-Hours", "Dec 11"],
+  ["Leu Gardens hours", "https://www.leugardens.org/Visit/Admission-Hours", "Dec 30"],
   ["Winter Park boat tour", "https://www.scenicboattours.com/boat-tours", "Dec 16"],
   ["Wekiwa Springs hours", "https://www.floridastateparks.org/parks-and-trails/wekiwa-springs-state-park/hours-fees", "Dec 15"],
   ["Lake Eola swan boats", "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Rent-a-Swan-Boat-at-Lake-Eola", "Dec 15"]

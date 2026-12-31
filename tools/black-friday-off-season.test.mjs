@@ -107,7 +107,7 @@ test("Mount Snow childcare: the passed holiday dates leave the line, the line st
 });
 
 test("An offer that went on sale after Black Friday shows only when nothing else is open, with its sale date", () => {
-  const day = later("2026-12-28", today);
+  const day = later("2026-12-28", addDays(today, 1));
   const { hub_deadline, ...base } = checks.find((c) => isRealDeal(c, c.observed_on) && !c.v2.price_sample);
   const open = (id) => ({ ...base, id, operator: `Operator ${id}`, expires_on: addDays(day, 5), v2: { ...base.v2, saver_flag: undefined, eligibility: undefined, og_image: `images/og/deals/${id}.png` } });
   const s = { ...season, unconfirmed: [], later_offers: { "late-offer": { on_sale: "2026-12-01" } } };

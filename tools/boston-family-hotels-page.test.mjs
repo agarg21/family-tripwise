@@ -24,7 +24,8 @@ test("rate-plan task stays dated proxy evidence; its samples are no longer rende
  assert.deepEqual(task.source_observed_on,bostonWithdrawnPrices.map(record=>record.checked_on));
  const html=bostonFamilyHotelPage("2026-10-31");
  assert.doesNotMatch(html,/372\.10|444\.84|528\.68|781\.00|1,860\.50|2,224\.20|2,643\.40|November 8-13, five nights|Older observation 2026-10-0/);
- assert.doesNotMatch(html,/cheapest|live quote|all-in|fits.*budget/i);
+ // The site footer's "Cheapest time to go" guide links (G26) are navigation, not a price claim on this page.
+ assert.doesNotMatch(html.replace(/<footer[\s\S]*<\/footer>/,""),/cheapest|live quote|all-in|fits.*budget/i);
 });
 import {validateRoomPack} from "./family-room-task.mjs";
 import {readableComparisonCsv,labelOlderStaySamples,roomComparisonCsv} from "./family-room-comparison.mjs";

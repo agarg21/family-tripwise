@@ -1,7 +1,8 @@
 // G26 (OWNER D87): cheapest-time pages are computed from the dated receipt and drop weekends 7 days before they start.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { cheapestTimeData, cheapestTimePage, cheapestTimeCsvText, MIN_HOTELS } from "./page-generation/cheapest-time-page.mjs";
+import { cheapestTimeData, cheapestTimePage, cheapestTimeCsvText, MIN_HOTELS, PLACES } from "./page-generation/cheapest-time-page.mjs";
+import { CHEAPEST_TIME_GUIDES } from "./page-generation/site-chrome.mjs";
 
 test("New York page: 14 weekends from the receipt, thin and left-out rows never shown", () => {
   const d = cheapestTimeData("new-york-city", "2026-12-29");
@@ -50,4 +51,46 @@ test("Las Vegas page: Sunday-to-Wednesday pairs, 13 dates, 4x-spread hotels left
   assert.equal(cheapestTimeData("las-vegas", "2027-01-28").pairs.length, 2);
   assert.match(cheapestTimePage("las-vegas", "2027-01-15"), /One weekend, not all of February\./);
   assert.match(cheapestTimePage("las-vegas", "2026-12-29"), /Resort fees and taxes are extra<\/strong>/);
+});
+
+test("Hawaii page: state month table leads, Waikiki weeks from the receipt, flights excluded on the first screen", () => {
+  const d = cheapestTimeData("hawaii", "2026-12-30");
+  assert.equal(d.rows.length, 7);
+  assert.equal(d.base.check_in, "2027-05-08");
+  assert.deepEqual(d.excluded, ["The Kahala Hotel & Resort"]);
+  const html = cheapestTimePage("hawaii", "2026-12-30");
+  assert.match(html, /<title>Cheapest Time to Go to Hawaii: Every Month Compared<\/title>/);
+  assert.match(html, /September, then October and May\. Hawaii hotels averaged \$325 a night in September 2026 and \$398 in July\. Hotels only: flights aren&#39;t in these prices\./);
+  assert.match(html, /Maui County averaged 1\.7 to 2\.0 times Oahu/);
+  assert.match(html, /<th scope="row">Nov<\/th><td class="holiday-cost">\$345<\/td><td class="holiday-cost"><small>not out yet<\/small><\/td><\/tr>/);
+  assert.match(html, /<th scope="row">Sep<\/th><td class="holiday-cost">\$265<\/td><td class="holiday-cost">\$455<\/td><td class="holiday-cost">\$372<\/td><td class="holiday-cost">\$343<\/td>/);
+  assert.match(html, /Apr 10-17<small>Sat-Sat; Spring break in some districts<\/small>|Apr 10-17<small>Spring break in some districts<\/small>/);
+  assert.ok(!/Manhattan|Hotel Week|Resort fees and taxes are extra<\/strong>/.test(html));
+  assert.equal(cheapestTimeCsvText("hawaii", "2026-12-30").trim().split("\n").length, 8);
+  // Jan 23 leaves Jan 16; the page stops building a week before the May 8 baseline.
+  assert.equal(cheapestTimeData("hawaii", "2027-01-16").rows.length, 6);
+  assert.throws(() => cheapestTimeData("hawaii", "2027-05-01"), /refresh the receipt/);
+});
+
+test("footer lists every cheapest-time page", () => {
+  assert.deepEqual(CHEAPEST_TIME_GUIDES.map(([p]) => p), Object.keys(PLACES).map((s) => `cheapest-time/${s}.html`));
+});
+
+test("Cancun page: adults-only resorts out and recomputed, thin stays left out, July finding on the first screen", () => {
+  const d = cheapestTimeData("cancun", "2026-12-31");
+  assert.deepEqual(d.rows.map((x) => [x.span, x.hotels_compared, x.median_change_vs_base_pct]),
+    [["Jan 23-28", 15, 20], ["Feb 6-11", 13, 18], ["Mar 13-18", 13, 13], ["Apr 10-15", 12, 23], ["May 8-13", 16, 0], ["Jun 12-17", 14, 0], ["Jul 17-22", 10, 31], ["Oct 9-14", 10, -9]]);
+  assert.equal(d.base.median_nightly_usd, 426);
+  assert.deepEqual(d.thin.map((x) => x.hotels_compared), [7, 7]);
+  const html = cheapestTimePage("cancun", "2026-12-31");
+  assert.match(html, /<title>Cheapest Time to Go to Cancun: Resort Prices by Month<\/title>/);
+  assert.match(html, /Early May, mid-June or October\. July is not low season: 9 of 10 resorts listed higher in mid-July than in early May, typically by 31%\. Resort prices only: flights aren&#39;t included\./);
+  assert.match(html, /Hurricane season<\/strong> runs June 1 to November 30/);
+  assert.match(html, /Late January to mid-April cost more:<\/strong> typically 13% to 23% above early May/);
+  assert.match(html, /The typical resort was 9% cheaper than its own May 8-13 price; 6 of these 10 resorts cost less\./);
+  assert.ok(!/Riu Palace Las Americas<\/th>|Hotel Riu Cancun<\/th>|Manhattan|Hotel Week/.test(html));
+  assert.match(html, /Adults-only resorts are left out: Hotel Riu Cancun, Hotel Riu Palace Las Americas/);
+  assert.equal(cheapestTimeCsvText("cancun", "2026-12-31").trim().split("\n").length, 9);
+  assert.equal(cheapestTimeData("cancun", "2027-01-16").rows.length, 7);
+  assert.throws(() => cheapestTimeData("cancun", "2027-05-01"), /refresh the receipt/);
 });

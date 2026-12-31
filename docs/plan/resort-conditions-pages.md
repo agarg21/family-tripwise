@@ -91,6 +91,9 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
   estimate)"; under 0.1 reads "No new snow in the 24 h to 7 am ET (NOAA estimate)". Never call it a resort report.
   The 7 am ET period is in the feed from about 14:20Z (seen 12-19); NOAA revises it through the day, so the number can change and
   `fetched_at` is the latest fetch, not the first.
+  Version time (snowcam 45c36c2, 2026-12-30, DR6): `"issued_at"` is when NOAA made the version we hold (the file's Last-Modified;
+  NOAA reruns each file about hourly for days), and `"settled": true` when that is 6 h or more after `period_end`. Use these, not
+  `fetched_at`, for "early estimate". Periods stored before 12-30 01Z carry our fetch time in `issued_at` (never earlier than NOAA's).
   Wired 2026-12-20 (SC2, SC3): the forecast tile's "Already fallen" line, drawn only by the page script and hidden once
   `period_end` is over 15 hours old by the visitor's clock. A resort's own new snow (above 0) read today is shown instead.
   `tools/resort-status.mjs` compares each resort's number with this block at read time (a period that ended in the 12
@@ -102,6 +105,8 @@ Feed: `https://raw.githubusercontent.com/agarg21/snowcam-feed/main/conditions.js
 - New snow size while the API is off (snowcam cc9d39e, 2026-12-29, DR5): the student sees new snow but cannot size it, so its
   `fresh_snow` is "light" unless `observed_snow` (the latest period that ended before the read) has 3 in. or more, then "heavy". The
   amount comes from NOAA, not the cam. When the API is back, the first reader sizes it from the image again.
+  From 2026-12-30 (snowcam 45c36c2, DR6): while `observed_snow.settled` is false, "heavy" needs 6 in. or more (first issues of 6+
+  settled at 3+ on 162 of 165 resort-periods, 12-18..29; of 3 to 6 in., 118 of 161 did).
 - Last daylight read (snowcam b647cd0, 2026-12-20): when a published resort has no live field (night, fog all over), it may carry
   `"last_read": {"read_at": "2026-12-19T21:22:32+00:00", "fields": {"snow_cover": {"value": "good", "conf": 0.99, "read_at": "..."},
   "snowmaking": {...}, "fresh_snow": {...}}}`: the last values its cams gave that day, each with its own time (they can differ by

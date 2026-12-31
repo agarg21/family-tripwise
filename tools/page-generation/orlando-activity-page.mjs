@@ -1,5 +1,6 @@
+import { unlinkCompetitorGuides } from "./competitor-guides.mjs";
 import { readFileSync } from "node:fs";
-import { activityPath, checkedOn, sourceCheckedOn, activities, moreOutings, parkDays, sources, seaLifeTicket, admissionTariffs } from "./orlando-activity-data.mjs";
+import { activityPath, checkedOn, sourceCheckedOn, activities, moreOutings, leuCheck, buildDate, parkDays, sources, seaLifeTicket, admissionTariffs } from "./orlando-activity-data.mjs";
 const shortDate = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"}).replace(" ","\u00a0");
 import { orlandoHolidayGlance, renderOrlandoHolidayHours } from "./orlando-winter-hours.mjs";
 import { contributorCredit } from "./contributors.mjs";
@@ -29,7 +30,7 @@ const rows = [
   {id:"lake-eola",name:"Lake Eola Park",cost:"No entry price listed",note:"Swan boats $15 per 30 minutes, up to 5 people",why:"Swans and a playground downtown. All ages",where:"1 hr, outdoors, downtown",check:"Swan boats are closed Mondays"},
   {id:"wekiwa",name:"Wekiwa Springs State Park",cost:"$6 a car",note:"Up to 8 people",why:"Clear natural spring, about 4 feet deep on average. Best for kids who can swim",where:"Half day, outdoors, Apopka",check:"You must reserve your day online first. No lifeguards; the water is 72 degrees"},
   {id:"mennello",name:"Mennello Museum",cost:fam("mennello"),note:`${sum("mennello")}; under 6 free`,why:"A short, calm art stop. Ages 6 and up",where:"1 hr, indoors plus a garden, Loch Haven",check:"Closed Mondays. Call before a holiday visit"},
-  {id:"leu",name:"Harry P. Leu Gardens",cost:fam("leu"),note:`${sum("leu")}; under 4 free`,why:"Room to run on garden paths. All ages",where:"1-2 hrs, outdoors, north of downtown",check:"Closes at 4 pm through Jan 3. Free on Jan 4"},
+  {id:"leu",name:"Harry P. Leu Gardens",cost:fam("leu"),note:`${sum("leu")}; under 4 free`,why:"Room to run on garden paths. All ages",where:"1-2 hrs, outdoors, north of downtown",check:leuCheck(buildDate)},
   {id:"boat-tour",name:"Winter Park Scenic Boat Tour",cost:`≈${NB}$60`,note:"2 × $20 + 2 × $10, tax in; under 2 free",why:"Guided boat ride on the lakes. Ages 3 and up",where:"1 hr, outdoors, Winter Park",check:"No reservations. Hourly 10 am-4 pm, closed Christmas Day"},
   {id:"science-center",name:"Orlando Science Center",cost:`${fam("science-center")} online`,note:`${sum("science-center")}. Parking is $7`,why:"Hands-on science, with a play area for 7 and under",where:"2-3 hrs, indoors, Loch Haven",check:"Closed most Wednesdays, Dec 24 and Dec 25"},
   {id:"crayola",name:"Crayola Experience",cost:`${fam("crayola")} plus tax`,note:`${sum("crayola")}; 2 and under free. $3 off each online`,why:"Crafts and color rooms. Best for ages 3-10",where:"3-4 hrs (its estimate), indoors, Florida Mall",check:"Get a hand stamp to leave for lunch or a nap and come back"},
@@ -62,7 +63,7 @@ export function orlandoAdmissionSection() {
 <script id="admission-budget-basis" type="application/json">${basis}</script><script type="module" src="../shared/orlando-admission-form.mjs"></script></section>`;
 }
 export function orlandoActivityPage() {
-  return addHolidayLink(orlandoActivityPageBody(), activityPath);
+  return unlinkCompetitorGuides(addHolidayLink(orlandoActivityPageBody(), activityPath));
 }
 
 function orlandoActivityPageBody() {
@@ -149,7 +150,7 @@ ${contributorCredit()}<p>Twelve outings beyond the big theme parks, cheapest fir
 <p class="glance-basis">These three prices: read Dec 11-16, 2026, on the venues' own pages.</p>
 <p><strong>Free or close to it:</strong> Lake Eola Park lists no entry price and Fun Spot is free to walk into. Kids who swim? Wekiwa Springs is $6 a car, by reservation.</p>
 <p><strong>Three easy days, ≈ $202 in tickets:</strong> Leu Gardens, the boat tour, then the Science Center. Parking, food and hotel extra.</p>
-<p><strong>A theme park day instead:</strong> 4 tickets start at about $276 at LEGOLAND (read Dec 7) and $501 at Disney (GoParkDay, Nov 17). <a href="#park-day">Compare park prices</a>.</p>
+<p><strong>A theme park day instead:</strong> 4 tickets start at about $276 at LEGOLAND (read Dec 7) and $501 at Disney (GoParkDay, Nov 17). <a href="#park-day">Compare park prices</a>. Disney World with little ones? <a href="../theme-parks/walt-disney-world-with-small-kids.html">See which rides fit their height</a>.</p>
 ${orlandoHolidayGlance()}</section>
 <section class="container media-section hero-photo-section"><figure class="licensed-photo hero-photo"><img src="../images/orlando-lake-eola.webp" width="1440" height="1080" loading="eager" fetchpriority="high" decoding="async" alt="Lake Eola fountain and downtown Orlando buildings."><figcaption>Lake Eola, downtown Orlando. Photo by David Akers via <a href="https://commons.wikimedia.org/wiki/File:Lake_eola_in_Orlando_Florida_with_fountain.jpg">Wikimedia Commons</a>, public domain; cropped.</figcaption></figure></section>
 ${renderOrlandoHolidayHours()}<section class="container trust-panel" aria-label="Review status"><p><strong>Outing prices checked:</strong> December 11-16, 2026</p><p>Outing prices are the venues' own. Ages, "why go" and visit times are our estimates unless marked. We research online and have not visited.</p></section>
