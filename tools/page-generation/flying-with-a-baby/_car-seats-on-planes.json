@@ -4,7 +4,7 @@
  "title": "FAA-Approved Car Seat for a Plane: The Label to Look For",
  "h1": "Car seats on planes: check yours for this label",
  "description": "The exact words an FAA-approved car seat carries, what to do if the label is worn, which plane seat it can go in, and five airlines' rules.",
- "lead": "Look for the sentence below on your car seat, and read all of it. Some labels say the seat is not certified for aircraft.",
+ "lead": "If your car seat has the sentence below, it's certified for planes too. Read all of it: some labels say the seat is not certified for aircraft.",
  "hero": {
   "slug": "car-seat-child-commons",
   "position": "50% 4%",
@@ -17,12 +17,12 @@
   [
    "Ticket",
    "Buy one to be sure",
-   "The FAA calls it the only way to guarantee you can use the car seat."
+   "The FAA calls it the only way to guarantee you can use an approved car seat."
   ],
   [
    "Fit",
-   "16 inches wide fits most",
-   "Wider isn't an automatic no. Ask the airline how wide your seat is."
+   "16 inches wide should fit most",
+   "Wider? Ask the airline how wide the plane seat is before you book."
   ],
   [
    "Where it goes",
@@ -31,15 +31,15 @@
   ],
   [
    "Booster seat",
-   "Usually not in use for takeoff or landing",
-   "Only one with its own harness, a solid back and the aircraft label.",
+   "Most can't be used for takeoff or landing",
+   "The exception has its own harness, a solid back and the aircraft label.",
    "watch"
   ]
  ],
  "bullets": [
   [
    "Label worn off?",
-   "Bring a letter from the maker, or a manual that pictures the seat and says it meets FMVSS 213."
+   "Bring a letter from the maker. Some manuals work too; see below."
   ],
   [
    "Doesn't fit?",
@@ -106,9 +106,9 @@
   {
    "id": "fit",
    "title": "Will it fit?",
-   "answer": "16 inches or less fits most seats",
+   "answer": "16 inches or less should fit most",
    "points": [
-    "That's the FAA's number for most plane seats. If yours is wider, ask the airline how wide your seat is.",
+    "That's the FAA's number for most plane seats. If yours is wider, ask the airline how wide the plane seat is before you book.",
     "If your child has a ticket and an approved car seat doesn't fit, the airline has to give it another seat in the same class.",
     "Check the manual says it can be strapped into a plane seat. If it can't, you may be asked to check it.",
     "Connecting? You can ask the airline for help between flights."
@@ -146,8 +146,8 @@
    "title": "Boosters, carriers and the CARES harness",
    "answer": "Most can't be used for takeoff or landing",
    "points": [
-    "Backless boosters and baby carriers aren't allowed while the plane is moving on the ground, taking off or landing.",
-    "A seat sold as a booster can be used only if it has its own harness, a solid back and the aircraft label.",
+    "Boosters without their own harness, backless seats and baby carriers aren't allowed while the plane is moving on the ground, taking off or landing. Vests and other harnesses aren't either, unless the FAA approved them.",
+    "A seat sold as a booster can be used only if it has its own harness, a solid back and the aircraft label. Use the harness, not booster mode.",
     "The CARES harness is approved for planes, never cars. It's for kids 22 to 44 pounds and up to 40 inches tall who can sit up alone in their own seat.",
     "Fakes are sold online. The FAA says to buy CARES from its maker, AmSafe, to be sure it's real."
    ],
@@ -435,7 +435,7 @@
   {
    "id": "ac-booster",
    "label": "FAA guide for airlines, AC 120-87C",
-   "value": "A seat sold as a booster can be used if it has internal restraints, a solid back and the proper label; one without internal restraints is not certified for aircraft (paragraph 17)",
+   "value": "A seat sold as a booster can be used if it has internal restraints, a solid back and the proper label; one without internal restraints is not certified for aircraft, and its label says so (paragraph 17)",
    "quote": "a CRS without internal restraints is not certified for use in aircraft",
    "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_120-87c.pdf",
    "read": "2026-12-31"

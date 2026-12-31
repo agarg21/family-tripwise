@@ -117,7 +117,7 @@ test("car seat guide: every fact is sourced, every number is in the record, and 
   }
   assert.ok(text.includes("This restraint is certified for use in motor vehicles and aircraft."));
   // Conditions a parent acts on, never dropped (integrity review 2026-12-31).
-  for (const must of [/read all of it\. Some labels say the seat is not certified/, /pictures of the seat and says it meets federal safety standard FMVSS No\. 213/, /only if it has its own harness, a solid back and the aircraft label/, /if the conditions are met: the right label, a parent or guardian along/, /buy CARES from its maker/]) assert.match(text, must);
+  for (const must of [/Read all of it: some labels say the seat is not certified/, /Use the harness, not booster mode/, /pictures of the seat and says it meets federal safety standard FMVSS No\. 213/, /only if it has its own harness, a solid back and the aircraft label/, /if the conditions are met: the right label, a parent or guardian along/, /buy CARES from its maker/]) assert.match(text, must);
   assert.match(text, /We don't test car seats, recommend products/);
   assert.doesNotMatch(text, /guaranteed to|will be allowed|will accept|undefined|NaN|\bnull\b/i);
   assert.ok(existsSync(new URL(`../site/${CAR_SEAT_PATH}`, import.meta.url)));

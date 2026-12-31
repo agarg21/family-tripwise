@@ -21,7 +21,8 @@
 .car-seat-sources li { font-size: var(--t-sm); overflow-wrap: anywhere; }
 /* A tall photo of a whole car seat: a square crop from the top, never a wide strip. */
 .car-seat-guide .licensed-photo img { aspect-ratio: 1; width: 100%; max-width: 340px; height: auto; max-height: none; object-fit: cover; }
-@media (min-width: 1024px) { .car-seat-guide .brand-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); } }
+@media (min-width: 1024px) { .car-seat-guide .brand-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 260px); } }
+@media (max-width: 600px) { .car-seat-guide .licensed-photo img { max-width: none; } }
 @media (min-width: 900px) { .car-seat-label p { font-size: var(--t-xl); } }
 .airline-steps { margin: 0; padding-left: var(--s-5); }
 .airline-steps li + li { margin-top: var(--s-2); }
