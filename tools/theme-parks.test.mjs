@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { THEME_PARKS, bandLabel, conditionAt, needsOlder, openDays, parkCount, ridesAt, themeParkPage, themeParkPath, themeParkRecord, ticketTotal } from "./page-generation/theme-parks-page.mjs";
+import { THEME_PARKS, bandLabel, conditionAt, needsOlder, openDays, openRecord, parkCount, ridesAt, themeParkPage, themeParkPath, themeParkRecord, ticketTotal } from "./page-generation/theme-parks-page.mjs";
 import { THEME_PARK_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const BUILD = "2026-12-29";
@@ -159,6 +159,31 @@ test("Universal Kids Resort: heights as posted, open days follow the posted clos
   assert.doesNotMatch(day("2027-04-22"), /park-days/);
   for (const d of ["2027-01-31", "2027-04-21"]) assert.doesNotMatch(day(d), /\b1 days|\b0 days/);
   assert.deepEqual(r.tickets.rows.map(([, n]) => ticketTotal(r.tickets, n)), [199.96, 149.97]);
+});
+
+test("LEGOLAND Florida: heights as posted, and a ride on the closed list leaves the count on its dates and comes back after", () => {
+  const r = themeParkRecord("legoland-florida"), list = r.facts.find((f) => f.id === "heights").value, park = r.parks[0];
+  const esc = (v) => v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  for (const x of r.rides) {
+    const line = x.name === "AQUAZONE Wave Racers" ? /AQUAZONE Wave Racers 52 alone, 40 to 52 with someone 14\+/ : new RegExp(`${esc(x.name)} ${x.min}\\b`);
+    assert.match(list, line, x.name);
+    const said = list.match(new RegExp(`${esc(x.name)} \\d+ ?([^;.]*)`))[1];
+    if (!x.with14) assert.doesNotMatch(said, /14\+|13\+/, `${x.name}: companion`); else assert.match(said, new RegExp(`\\b${x.with14}\\b`), `${x.name}: companion height`);
+  }
+  assert.equal(r.rides.length + r.any_height[park].length, 23);
+  const at = (day) => r.bands.map((b) => ridesAt(openRecord(r, day), b).count), shut = (day) => openRecord(r, day).shut.map((x) => x.name);
+  assert.deepEqual(at("2026-12-31"), [3, 5, 8, 13, 17, 19, 19, 20, 20]);
+  assert.deepEqual(shut("2026-12-31"), ["DUPLO Tractor", "Battle of Bricksburg", "Pirate River Quest"]);
+  assert.deepEqual(shut("2027-01-04").slice(3), ["Royal Joust", "AQUAZONE Wave Racers"]);
+  assert.deepEqual(shut("2027-01-16").slice(3), ["AQUAZONE Wave Racers"]);
+  assert.deepEqual(shut("2027-01-19").slice(3), ["Safari Trek", "AQUAZONE Wave Racers"]);
+  assert.deepEqual(shut("2027-02-01"), shut("2026-12-31"));
+  const day = (d) => themeParkPage(r.slug, d);
+  assert.match(day("2026-12-31"), /id="rides-h36">[\s\S]*?13 of 20 open rides[\s\S]*?Royal Joust <small>ages 4 to 12 only<\/small> <small>closed January 4 – January 15, 2027<\/small>[\s\S]*?Closed now, so not counted:<\/strong> DUPLO Tractor, Battle of Bricksburg, Pirate River Quest\./);
+  assert.match(day("2027-01-05"), /id="rides-h36">[\s\S]*?12 of 18 open rides/);
+  assert.doesNotMatch(day("2027-02-01"), /January 4 –|Cheaper online/);
+  assert.match(day("2027-01-03"), /Cheaper online/);
+  assert.deepEqual(r.tickets.rows.map(([, n]) => ticketTotal(r.tickets, n)), [516, 387]);
 });
 
 test("every ride with its own fact in the record agrees with it", () => {

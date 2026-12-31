@@ -1,0 +1,519 @@
+{
+  "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site. `copy` is the date of the stored copy the reader served.",
+  "slug": "legoland-florida",
+  "park": "LEGOLAND Florida",
+  "resort": "LEGOLAND",
+  "place": "Winter Haven, Florida, near Orlando",
+  "read": "2026-12-31",
+  "adds": "LEGOLAND's list of closed rides, with dates, taken out of the count for each height. The height guides we read list neither the January closures, nor Safari Trek's 34-inch minimum, nor the two DUPLO rides that turn away babies in arms.",
+  "title": "LEGOLAND Florida Height Requirements and Closed Rides",
+  "h1": "LEGOLAND Florida: rides by height, and what's closed now",
+  "description": "Pick your child's height to see the LEGOLAND Florida rides they can do, which rides are closed and when, plus stroller prices and ticket age.",
+  "lead": "A theme park for ages 2 to 12, near Orlando. Pick your child's height to see the rides that are open to them now.",
+  "hero": {
+    "slug": "legoland-florida-entrance",
+    "position": "50% 45%",
+    "alt": "The LEGOLAND Florida entrance sign with a waving LEGO character and a LEGO brick birthday cake.",
+    "caption": "The entrance to LEGOLAND Florida."
+  },
+  "parks": [
+    "LEGOLAND Florida"
+  ],
+  "bands": [
+    29,
+    30,
+    34,
+    36,
+    40,
+    42,
+    44,
+    48,
+    52
+  ],
+  "default_band": 36,
+  "show_any_below": 99,
+  "count_open": true,
+  "closures_dated": true,
+  "closures_facts": [
+    "closures"
+  ],
+  "older": "With a companion",
+  "by_age": {
+    "head": "By age, not height",
+    "text": "Jr. Driving School is for ages 3 to 5, and Driving School for ages 6 to 13."
+  },
+  "rides": [
+    {
+      "name": "Kid Power Towers",
+      "park": "LEGOLAND Florida",
+      "min": 30,
+      "with14": 42
+    },
+    {
+      "name": "Lost Kingdom Adventure",
+      "park": "LEGOLAND Florida",
+      "min": 30,
+      "with14": 42
+    },
+    {
+      "name": "Coast Guard Academy",
+      "park": "LEGOLAND Florida",
+      "min": 34,
+      "with14": 48
+    },
+    {
+      "name": "Rescue Academy",
+      "park": "LEGOLAND Florida",
+      "min": 34,
+      "with14": 48
+    },
+    {
+      "name": "Safari Trek",
+      "park": "LEGOLAND Florida",
+      "min": 34,
+      "with14": 44,
+      "short": "under age 6: companion at any height",
+      "note": "under age 6, a companion at any height",
+      "closed": {
+        "from": "2027-01-19",
+        "until": "2027-01-24",
+        "text": "closed January 19 – January 24, 2027"
+      }
+    },
+    {
+      "name": "Beetle Bounce",
+      "park": "LEGOLAND Florida",
+      "min": 36
+    },
+    {
+      "name": "Galacticoaster",
+      "park": "LEGOLAND Florida",
+      "min": 36,
+      "with14": 48,
+      "note": "roller coaster"
+    },
+    {
+      "name": "Merlin's Challenge",
+      "park": "LEGOLAND Florida",
+      "min": 36,
+      "with14": 48,
+      "note": "child must sit upright alone"
+    },
+    {
+      "name": "Royal Joust",
+      "park": "LEGOLAND Florida",
+      "min": 36,
+      "short": "ages 4 to 12 only",
+      "note": "ages 4 to 12 only",
+      "closed": {
+        "from": "2027-01-04",
+        "until": "2027-01-15",
+        "text": "closed January 4 – January 15, 2027"
+      }
+    },
+    {
+      "name": "Technicycle",
+      "park": "LEGOLAND Florida",
+      "min": 36,
+      "with14": 48
+    },
+    {
+      "name": "The Dragon",
+      "park": "LEGOLAND Florida",
+      "min": 40,
+      "with14": 48,
+      "note": "roller coaster"
+    },
+    {
+      "name": "Unikitty's Disco Drop",
+      "park": "LEGOLAND Florida",
+      "min": 40,
+      "with14": 48,
+      "note": "drop ride"
+    },
+    {
+      "name": "AQUAZONE Wave Racers",
+      "park": "LEGOLAND Florida",
+      "min": 40,
+      "with14": 52,
+      "closed": {
+        "from": "2027-01-04",
+        "until": "2027-01-31",
+        "text": "closed January 4 – January 31, 2027"
+      }
+    },
+    {
+      "name": "Masters of Flight",
+      "park": "LEGOLAND Florida",
+      "min": 40,
+      "with14": 52,
+      "note": "companion must be 52 in or taller"
+    },
+    {
+      "name": "Coastersaurus",
+      "park": "LEGOLAND Florida",
+      "min": 42,
+      "note": "roller coaster"
+    },
+    {
+      "name": "The Great LEGO Race",
+      "park": "LEGOLAND Florida",
+      "min": 42,
+      "with14": 48,
+      "note": "roller coaster"
+    },
+    {
+      "name": "Mia's Riding Adventure",
+      "park": "LEGOLAND Florida",
+      "min": 48,
+      "note": "disc coaster; child must sit upright alone"
+    }
+  ],
+  "any_height": {
+    "LEGOLAND Florida": [
+      {
+        "name": "The Grand Carousel",
+        "with14": 48,
+        "rule": "Under 48 in: someone 14 or older"
+      },
+      {
+        "name": "NINJAGO The Ride",
+        "with14": 48,
+        "rule": "Under 48 in: someone 14 or older"
+      },
+      {
+        "name": "DUPLO Train",
+        "with14": 34,
+        "short": "no babies in arms",
+        "rule": "Under 34 in: someone 48 in or taller. No babies in arms"
+      },
+      {
+        "name": "DUPLO Tractor",
+        "short": "no babies in arms",
+        "rule": "No babies in arms",
+        "closed": {
+          "until": "2027-12-31",
+          "text": "closed, no reopening date posted"
+        }
+      },
+      {
+        "name": "Battle of Bricksburg",
+        "with14": 48,
+        "rule": "An adult: under 48 in on one page, under age 6 on another",
+        "closed": {
+          "until": "2027-12-31",
+          "text": "closed, no reopening date posted"
+        }
+      },
+      {
+        "name": "Pirate River Quest",
+        "rule": "No companion rule listed",
+        "closed": {
+          "until": "2027-12-31",
+          "text": "closed, no reopening date posted"
+        }
+      }
+    ]
+  },
+  "older_note": "some need a companion",
+  "heights_caption": "Minimum height at LEGOLAND Florida, in inches.",
+  "heights_facts": [
+    "heights",
+    "heights-park"
+  ],
+  "also": "A companion is someone 14 or older. On Galacticoaster, 13 is enough if they are at least 48 inches tall. A child of 52 inches can ride the Wave Racers alone.",
+  "any_title": "Rides with no minimum height",
+  "any_caption": "No minimum height, but most have a rule for small kids.",
+  "any_head": "The rule",
+  "any_facts": [
+    "heights",
+    "infants",
+    "closures"
+  ],
+  "any_note": "LEGOLAND's two rule pages disagree on Battle of Bricksburg, so expect the stricter one.",
+  "closures_line": "LEGOLAND says more can close without notice.",
+  "bullets": [
+    "<strong>Not open every day:</strong> LEGOLAND closes the park on some Wednesdays. Check its <a href=\"https://www.legoland.com/florida/plan-your-visit/planning-tools/opening-hours/\">calendar</a> before you book.",
+    "<strong>Babies in arms</strong> can't ride the DUPLO Train or DUPLO Tractor. The carousel and NINJAGO The Ride list no such rule, so ask there.",
+    "<strong>Ticket from age 2:</strong> $129 each at the gate, so $516 for a family of 4 with both kids 2 or older. Parking starts at $35 plus tax.",
+    "<strong>Stroller:</strong> bring yours, or rent a double for $35 plus tax."
+  ],
+  "stroller": {
+    "title": "Strollers: rent or bring?",
+    "verdict": "Bring yours if you can. A double rents for $35 a day plus tax.",
+    "caption": "LEGOLAND's posted rental price.",
+    "rows": [
+      [
+        "Rent a double stroller",
+        "$35 plus tax, no deposit"
+      ],
+      [
+        "Rent a single stroller",
+        "No price posted; ask at the park"
+      ],
+      [
+        "Bring your own",
+        "No rental fee"
+      ]
+    ],
+    "notes": [
+      "Rentals are to the left after the turnstiles. They can run out, so book online.",
+      "Collect a booked stroller by 1 pm. The renter must be 18 or older."
+    ],
+    "facts": [
+      "stroller",
+      "own-stroller",
+      "single"
+    ]
+  },
+  "tickets": {
+    "facts": [
+      "under-2",
+      "gate",
+      "online",
+      "parking"
+    ],
+    "adult": 129,
+    "intro": "From age 2. LEGOLAND posts no lower child price.",
+    "ages_caption": "Who needs a ticket.",
+    "ages": [
+      [
+        "Under 2",
+        "Free"
+      ],
+      [
+        "Age 2 and up",
+        "Ticket needed"
+      ]
+    ],
+    "caption": "One day at the gate price of $129 each. Our sums; LEGOLAND's page doesn't mention tax.",
+    "total_head": "At the gate",
+    "rows": [
+      [
+        "Family of 4, both kids 2 or older",
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        "Family of 4, one child under 2",
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    ],
+    "note": "LEGOLAND also sells tickets online for less, so look there first. The ticket includes the SEA LIFE aquarium next door. Parking starts at $35 plus tax and varies by date."
+  },
+  "dated_notes": [
+    {
+      "section": "tickets",
+      "until": "2027-01-03",
+      "fact": "online",
+      "text": "<strong>Cheaper online:</strong> <a href=\"https://www.legoland.com/florida/tickets-passes/tickets/\">tickets start from $69 each</a> through January 3, 2027, for visits through January 10. Check the price for your date."
+    }
+  ],
+  "tips_title": "For babies and toddlers",
+  "tips": [
+    [
+      "Play areas in DUPLO Valley",
+      "The Tot Spot is for kids under 2. The Schoolhouse is indoor soft play with air conditioning. Splash & Play needs swim diapers."
+    ],
+    [
+      "Baby Care Center",
+      "Inside the DUPLO Valley Schoolhouse, with a nursing and changing area."
+    ],
+    [
+      "Taking turns on big rides",
+      "Wait in line together and ask the ride operator for a Child Swap. One parent rides, then you switch without a second wait."
+    ],
+    [
+      "Next door",
+      "Peppa Pig Theme Park shares the parking lot, and age 2 and up need a ticket for it. Its splash pad and LEGOLAND's water park were both closed when we checked."
+    ]
+  ],
+  "tips_facts": [
+    "heights",
+    "single",
+    "baby-care",
+    "swap",
+    "peppa",
+    "closures"
+  ],
+  "check_line": "heights, closed rides, prices and ages come from LEGOLAND Florida's own pages, read Dec 31, 2026. Some pages reached us as saved copies: heights from Dec 29, park hours from Dec 13, strollers and parking from Dec 30. The heights matched LEGOLAND's second rules page.",
+  "links_title": "More family guides",
+  "links": [
+    [
+      "../things-to-do/orlando-with-kids.html",
+      "Things to do in Orlando with kids"
+    ],
+    [
+      "walt-disney-world-with-small-kids.html",
+      "Disney World with small kids: rides by height"
+    ],
+    [
+      "universal-orlando-with-small-kids.html",
+      "Universal Orlando with small kids: rides by height"
+    ],
+    [
+      "../deals/legoland-florida-annual-pass.html",
+      "LEGOLAND Florida annual pass: is it worth it?"
+    ]
+  ],
+  "facts": [
+    {
+      "id": "heights",
+      "label": "LEGOLAND Florida help: height and size rules",
+      "value": "Minimum heights in inches. Kid Power Towers 30 (someone 14+ under 42); Lost Kingdom Adventure 30 (14+ under 42); Coast Guard Academy 34 (14+ in the same boat from 34 to 48); Rescue Academy 34 (14+ in the same vehicle from 34 to 48); Safari Trek 34 (someone 14+ if under 44 or under age 6; 44 and at least 6 may ride alone); Beetle Bounce 36; Galacticoaster 36 (under 48 with someone 13+ who is 48 or taller; guests taller than 77 may be refused); Merlin's Challenge 36 (14+ under 48); Royal Joust 36 (ages 4 to 12, 170 lb limit); Technicycle 36 (14+ from 36 to 48); The Dragon 40 (14+ under 48); Unikitty's Disco Drop 40 (from 40 to 48 with someone 14+ who is 48 or taller); AQUAZONE Wave Racers 52 alone, 40 to 52 with someone 14+ in the same vehicle; THE LEGO MOVIE Masters of Flight 40 (from 40 to 52 with someone 14+ who is 52 or taller); Coastersaurus 42; The Great LEGO Race 42 (14+ from 42 to 48); Mia's Riding Adventure 48. No minimum height: The Grand Carousel (under 48 with someone 14+ who is 48 or taller); LEGO NINJAGO The Ride (under 48 with someone 14+ who is 48 or taller); DUPLO Train (under 34 with someone 48 or taller); DUPLO Tractor; Battle of Bricksburg (under 48 with an adult); Pirate River Quest; Driving School (ages 6 to 13); Jr. Driving School (ages 3 to 5). DUPLO Tot Spot is for children under 2. DUPLO Splash & Play, DUPLO Valley Schoolhouse, Benny's Play Ship, Pharaoh's Revenge, MINILAND USA: no limit. The page gave a stored copy from 2026-12-29",
+      "quote": "Lost Kingdom Adventure: minimum 30 inches; under 42 with a rider 14 or older",
+      "quote_is": "page reader's wording",
+      "copy": "2026-12-29",
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/115000531452-What-are-the-height-and-size-restrictions-for-the-rides-at-LEGOLAND-Florida-Resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "heights-park",
+      "label": "LEGOLAND Florida: attraction height restrictions",
+      "value": "Same minimum heights as the help page: Kid Power Towers 30, Lost Kingdom Adventure 30, Coast Guard Academy 34, Rescue Academy 34, Safari Trek 34, Beetle Bounce 36, Galacticoaster 36, Merlin's Challenge 36, Royal Joust 36, Technicycle 36, The Dragon 40, Unikitty's Disco Drop 40, Masters of Flight 40, Wave Racers 52 (40 with someone 14+), Coastersaurus 42, The Great LEGO Race 42, Mia's Riding Adventure 48. Differs on Battle of Bricksburg: under 6 years with an adult. Merlin's Challenge and Mia's Riding Adventure: guests who can't sit upright independently can't ride. Pirate River Quest under no restrictions. Rules can change without notice",
+      "quote": "Minimum rider height is 34 inches.",
+      "url": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "infants",
+      "label": "LEGOLAND Florida: attraction height restrictions",
+      "value": "no handheld infants on the DUPLO Tractor and the DUPLO Train; no infant rule listed for The Grand Carousel or NINJAGO The Ride",
+      "quote": "Handheld infants are not permitted",
+      "url": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "joust",
+      "label": "LEGOLAND Florida: attraction height restrictions",
+      "value": "Royal Joust: ages 4 to 12 only",
+      "quote": "All riders must be between ages 4 - 12",
+      "url": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "bricksburg",
+      "label": "LEGOLAND Florida: attraction height restrictions",
+      "value": "Battle of Bricksburg: under 6 with an adult; the help page says under 48 inches with an adult",
+      "quote": "Under 6 years must ride with an adult",
+      "url": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "driving",
+      "label": "LEGOLAND Florida: attraction height restrictions",
+      "value": "Driving School ages 6 to 13; Jr. Driving School ages 3 to 5; must be able to drive their car",
+      "quote": "Driving School: ages 6-13; Jr. Driving School: ages 3-5",
+      "quote_is": "page reader's wording",
+      "url": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "closures",
+      "label": "LEGOLAND Florida: temporary closures",
+      "value": "Pirate River Quest, no dates; Battle of Bricksburg from November 2, 2026, no end date; DUPLO Tractor from November 2, 2026, no end date; AQUAZONE Wave Racers January 4 to January 31, 2027; Royal Joust January 4 to January 15, 2027; Safari Trek January 19 to January 24, 2027. Water park closed for the season. Peppa Pig Theme Park: Muddy Puddles Splash Pad closed from December 14, 2026, no end date. More attractions may close without notice",
+      "quote": "AQUAZONE® Wave Racers (1/4/27 - 1/31/27)",
+      "url": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/temporary-closures/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "wednesdays",
+      "label": "LEGOLAND Florida help: park hours",
+      "value": "typically open 7 days a week, 10 to 5; the theme park is closed on select Wednesdays, no dates given; hours change by season. The page gave a stored copy from 2026-12-13",
+      "quote": "closed on select Wednesdays throughout the year",
+      "copy": "2026-12-13",
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/360000115251-What-are-the-LEGOLAND-Florida-Resort-Theme-Park-hours-of-operation",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "stroller",
+      "label": "LEGOLAND Florida help: stroller rental",
+      "value": "double stroller, fits 2 children, $35 before tax; no deposit; book online or first come, first served; renter 18 or older; collect a pre-booked one by 1 pm; return by closing; to the left after the turnstiles. No single stroller price listed. The page gave a stored copy from 2026-12-30",
+      "quote": "No additional deposit is required.",
+      "copy": "2026-12-30",
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/115000570711-What-are-the-costs-and-policies-for-Stroller-Wheelchair-and-ECV-Rentals-at-LEGOLAND-Florida-Resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "own-stroller",
+      "label": "LEGOLAND Florida: before you visit",
+      "value": "guests may bring their own stroller; rentals just inside the front gate",
+      "quote": "bring their own stroller",
+      "url": "https://legoland.com/florida/plan-your-visit/before-you-visit",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "single",
+      "label": "LEGOLAND Florida: what to do when you're two",
+      "value": "single and double stroller rentals at the park entrance (article of May 4, 2026); DUPLO Splash & Play: toddlers need swim diapers; DUPLO Tot Spot shaded, for under 2; DUPLO Valley Schoolhouse indoor, air-conditioned soft play",
+      "quote": "single and double stroller rentals at the park entrance",
+      "quote_is": "page reader's wording",
+      "url": "https://www.legoland.com/florida/blog/what-to-do-when-youre-two/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "under-2",
+      "label": "LEGOLAND Florida: tickets",
+      "value": "under 2 free; age 2 and up need a ticket",
+      "quote": "Children under two years old receive free admission to LEGOLAND Florida.",
+      "url": "https://www.legoland.com/florida/tickets-passes/tickets/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "gate",
+      "label": "LEGOLAND Florida: tickets",
+      "value": "front gate price $129 per person; no lower child price; includes SEA LIFE Florida; page doesn't mention tax. Our sums: 4 x 129 = 516, 3 x 129 = 387",
+      "quote": "Front Gate $129 Per Person",
+      "url": "https://www.legoland.com/florida/tickets-passes/tickets/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "online",
+      "label": "LEGOLAND Florida: tickets",
+      "value": "online from $69 per person; offer ends January 3, 2027; for visits now through January 10, 2027, with a free second day January 11 to February 28, 2027",
+      "quote": "Starting From $69 Per Person",
+      "url": "https://www.legoland.com/florida/tickets-passes/tickets/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "parking",
+      "label": "LEGOLAND Florida help: parking",
+      "value": "cars from $35 plus tax; price varies by date. The page gave a stored copy from 2026-12-30",
+      "quote": "Starting from $35 + tax",
+      "copy": "2026-12-30",
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/115000580112-How-much-is-1-Day-parking-at-LEGOLAND-Florida-Resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "swap",
+      "label": "LEGOLAND Florida help: child swap",
+      "value": "everyone waits in line together, then ask the ride operator; one parent rides, then they switch without waiting again; no list of rides",
+      "quote": "All members of your party must wait in line together.",
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/31021346242461-Does-LEGOLAND-Florida-offer-a-Parent-or-Child-Swap-option-for-rides",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "baby-care",
+      "label": "LEGOLAND Florida help: baby changing",
+      "value": "Baby Care Center inside the DUPLO Valley Schoolhouse, nursing and changing area; changing facilities throughout the park",
+      "quote": "located inside the DUPLO® Valley Schoolhouse",
+      "url": "https://florida-support.legoland.com/hc/en-us/articles/115000522271-Do-you-have-baby-changing-facilities",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "peppa",
+      "label": "Peppa Pig Theme Park Florida: questions",
+      "value": "age 2 and up need a ticket or annual pass; steps from LEGOLAND Florida, same parking lot",
+      "quote": "Guests aged 2 and up must have a ticket or annual pass",
+      "url": "https://www.peppapigthemepark.com/florida/faqs/",
+      "read": "2026-12-31"
+    }
+  ]
+}

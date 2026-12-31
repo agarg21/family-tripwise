@@ -35,13 +35,15 @@
 .holiday-page .holiday-table-wrap + .holiday-table-wrap { margin-top: var(--s-5); }
 .holiday-page .height-parks th:not(:first-child), .holiday-page .height-parks td { text-align: right; font-weight: 800; white-space: nowrap; padding-left: 0; }
 .holiday-table thead th.height-left { text-align: left; }
-.park-days td small { display: block; }
+.park-days td small, .holiday-table .height-closed { display: block; }
 /* A seasonal park's open days sit above the picker: the date decides the trip before the height does. */
 .park-days-top { margin-bottom: var(--s-4); padding: var(--s-3) var(--s-4); border-radius: var(--r-sm); background: var(--c-sun-100); }
 .height-box .park-days-top p { margin: 0; }
 .holiday-page .park-days-top ul { list-style: none; margin: var(--s-1) 0; padding: 0; max-width: none; }
 .park-days-top li { max-width: none; }
 .holiday-table td small { color: var(--c-ink-muted); font-size: var(--t-sm); }
+/* Nine heights: three even rows on phones, one row on desktop. */
+.height-box .height-picker:has(> label:nth-of-type(9):last-of-type) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 420px) {
   .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) 0; }
   .holiday-page .height-parks thead th:not(:first-child) { white-space: normal; padding-left: var(--s-2); }
@@ -66,6 +68,7 @@
   #holiday-answer.height-box { display: block; }
   .height-box .height-picker { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .height-box .height-picker:has(> #h52) { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+  .height-box .height-picker:has(> label:nth-of-type(9):last-of-type) { grid-template-columns: repeat(9, minmax(0, 1fr)); }
   #holiday-answer .height-panel .height-by-park:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--s-4); }
   .height-cols > div:only-child .height-lists:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .height-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-6); align-items: start; }

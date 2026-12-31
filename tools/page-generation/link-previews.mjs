@@ -66,6 +66,7 @@ export const DESTINATIONS = {
   dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" },
   "cedar-point": { place: "Cedar Point", photo: "cedar-point-midway-carousel" },
   "universal-kids-resort": { place: "Frisco, Texas", card: "Universal Kids Resort", photo: "frisco-texas-water-tower-2026", crop: "50% 14%" },
+  "legoland-florida": { place: "LEGOLAND Florida", photo: "legoland-florida-entrance" },
   "american-airlines": { place: "an American Airlines plane", card: "American with a baby", photo: "american-airlines-a321neo-boston-2025" },
   "delta-air-lines": { place: "a Delta plane", card: "Delta with a baby", photo: "delta-air-lines-a321neo-boston-2025" },
   "southwest-airlines": { place: "a Southwest plane", card: "Southwest with a baby", photo: "southwest-airlines-737-max-san-francisco-2026" },
