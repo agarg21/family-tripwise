@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=4
-run: none
+run: {id: 2026-12-31T08:04:02Z, started_at: 2026-12-31T08:04:02Z}
 last_public_release: b8bd01ab 12-31 07Z Deer Valley lesson row drops Dec 25 tier; before: 4a3f42a6 Orlando Frontyard, d8d9dd18 Ethel M
 active: none
 
