@@ -67,6 +67,109 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-3bc6e20b6d",
+      "city": "New York City",
+      "title": "Where to see New Year's Eve fireworks shows in NYC",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/new-years-eve-fireworks-nyc-locations-viewing-areas/",
+          "published": "2026-12-31T13:26Z"
+        }
+      ],
+      "first_seen": "2026-12-31T14:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve,fireworks"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "fireworks",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-d9657f9dbc",
+      "city": "Orlando",
+      "title": "Cold temperatures expected as Central Florida celebrates New Year's Eve",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/cold-temperatures-expected-central-florida-celebrates-new-years-eve/A3QRH22C5FGBZAAWH6OKNJHBUI/",
+          "published": "2026-12-31T13:45Z"
+        }
+      ],
+      "first_seen": "2026-12-31T14:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-73ebb85582",
+      "city": "Washington DC",
+      "title": "Ravens vs Bengals Prediction: Prediction Market Odds & Pick (Dec 31, 2026)",
+      "links": [
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800616/ravens-vs-bengals-prediction-market-odds-december-31-2026/",
+          "published": "2026-12-31T13:52Z"
+        }
+      ],
+      "first_seen": "2026-12-31T14:04Z",
+      "signals": {
+        "fit": [
+          "city:Washington DC (local outlet)",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec 31",
+          "place:prediction market"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
