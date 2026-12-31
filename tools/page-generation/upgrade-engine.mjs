@@ -250,7 +250,21 @@ ${Object.entries(plans).map(([label, plan]) => `          <article class="plan-c
         </div>`;
 }
 
-function renderDayPlans(plans, collapse = false, openAll = false, openCount = 2, fitLabel = "Use this for") {
+// Map links for a day plan (D83 step 2, "Map export"): Google Maps search or walking directions built from place names only.
+// maps[index] = [[link text, origin place, destination place or null], ...]; no addresses, times or routes are stated as facts.
+function mapsUrl(origin, destination) {
+  return destination
+    ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(destination)}&travelmode=walking`
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(origin)}`;
+}
+
+function renderPlanMap(links) {
+  if (!links?.length) return "";
+  return `<section class="plan-map"><h4>Map</h4><p>${links.map(([text, origin, destination]) => `<a class="text-link" href="${esc(mapsUrl(origin, destination))}">${esc(text)}</a>`).join(" · ")}. Opens Google Maps (walking directions or the place); check the route for your day.</p></section>
+            `;
+}
+
+function renderDayPlans(plans, collapse = false, openAll = false, openCount = 2, fitLabel = "Use this for", maps = []) {
   if (collapse) {
     return `        <div class="detail-card-grid">
 ${plans.map(([title, fit, blocks, stopRule], index) => `          <article class="detail-card itinerary-plan">
@@ -258,7 +272,7 @@ ${plans.map(([title, fit, blocks, stopRule], index) => `          <article class
             <summary><h3>${esc(title)}</h3></summary>
             <section><h4>${esc(fitLabel)}</h4>${String(fit).includes("\n") ? `<p class="plan-day-cost">${esc(fit.split("\n")[0])}</p><p>${esc(fit.split("\n").slice(1).join(" "))}</p>` : `<p>${esc(fit)}</p>`}</section>
             ${blocks.map(([label, body]) => `<section><h4>${esc(label)}</h4><p>${esc(body)}</p></section>`).join("\n            ")}
-            <section class="plan-stop"><h4>When to stop</h4><p>${esc(stopRule)}</p></section>
+            ${renderPlanMap(maps[index])}<section class="plan-stop"><h4>When to stop</h4><p>${esc(stopRule)}</p></section>
             </details>
           </article>`).join("\n")}
         </div>`;
@@ -974,7 +988,7 @@ ${page.existingDraftNote ? `          <p class="existing-draft-note"><strong>Alr
           <h2>${esc(page.dayPlansTitle || "Use one, two, or three days without stacking the Strip")}</h2>
         </div>
 ${page.hideItineraryNote ? "" : `        <p class="review-label">${esc(page.itineraryNote || "Choose the route shape first, then check the exact attractions, hotel entrance, transport, weather, and tickets for your dates.")}</p>
-`}${renderDayPlans(page.dayPlans, page.answerBox?.collapseDayPlans, page.answerBox?.openAllDayPlans, page.answerBox?.openDayPlans ?? 2, page.dayFitLabel)}
+`}${renderDayPlans(page.dayPlans, page.answerBox?.collapseDayPlans, page.answerBox?.openAllDayPlans, page.answerBox?.openDayPlans ?? 2, page.dayFitLabel, page.dayMaps)}
 ${page.conditionalNext ? `        <p class="itinerary-next-step"><strong>Need an anchor?</strong> If the main activity is still open, <a class="text-link" href="${esc(page.links.allAges)}">compare family activities</a>. <strong>Still choosing lodging?</strong> If the base is still open, <a class="text-link" href="${esc(page.links.stay)}">compare stay areas</a>. If either choice is settled, keep it and continue with the day plan.</p>\n` : ""}      </section>
 
       <section class="band intro-band rank-ready-section">

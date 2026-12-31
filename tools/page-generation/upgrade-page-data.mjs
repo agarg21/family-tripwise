@@ -2366,6 +2366,11 @@ export const itineraryPages = {
     dayPlansTitle: "Your day-by-day plans",
     itineraryNote: "Our suggested order. Open a plan, then check tickets, hours and your route for your dates.",
     pivotComparisonClass: "itinerary-pivot-comparison",
+    dayMaps: [
+      [["Children's Museum to Central Park", "Children's Museum of Manhattan, New York, NY", "Central Park, New York, NY"], ["Natural history museum to Central Park", "American Museum of Natural History, New York, NY", "Central Park, New York, NY"]],
+      [["Day 1: museum to Central Park", "Children's Museum of Manhattan, New York, NY", "Central Park, New York, NY"], ["Day 2: ferry terminal, then The Battery", "Whitehall Terminal, Staten Island Ferry, New York, NY", "The Battery, New York, NY"], ["Day 2: Brooklyn Bridge Park", "Brooklyn Bridge Park, Brooklyn, NY", null]],
+      [["Day 1: museum to Central Park", "Children's Museum of Manhattan, New York, NY", "Central Park, New York, NY"], ["Day 2: ferry terminal, then The Battery", "Whitehall Terminal, Staten Island Ferry, New York, NY", "The Battery, New York, NY"], ["Day 3: Bronx Zoo", "Bronx Zoo, Bronx, NY", null], ["or the Intrepid", "Intrepid Museum, New York, NY", null], ["or the Statue of Liberty", "Statue of Liberty National Monument, New York, NY", null]]
+    ],
     dayPlans: [
       ["One-day first look", "Short visits and first-time families who want one easy New York City day (not a Monday if you want the Children's Museum)", [
         ["First", "The Children's Museum of Manhattan on West 83rd Street, from 10 a.m. Older kids: the American Museum of Natural History instead (strollers welcome; suggested stroller entrance: 81st Street/Rose Center). Pick two or three halls before you go in."],

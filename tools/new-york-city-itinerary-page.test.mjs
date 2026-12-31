@@ -153,3 +153,17 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(facts, /sif-traveler-info/);
   assert.match(facts, /bronxzoo\.com/);
 });
+
+test("each day plan has a map section with Google Maps links built from place names only (D83 day map)", () => {
+  const html = readFileSync(join(root, "site", target), "utf8");
+  const maps = [...html.matchAll(/<section class="plan-map"><h4>Map<\/h4><p>([\s\S]*?)<\/p><\/section>/g)].map((match) => match[1]);
+  assert.equal(maps.length, 3);
+  for (const map of maps) {
+    const hrefs = [...map.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
+    assert.ok(hrefs.length >= 2);
+    for (const href of hrefs) assert.match(href, /^https:\/\/www\.google\.com\/maps\/(dir\/\?api=1&amp;origin=[^"]+&amp;travelmode=walking|search\/\?api=1&amp;query=)/);
+    assert.match(map, /Opens Google Maps/);
+  }
+  assert.match(maps[1], /Day 2: ferry terminal, then The Battery/);
+  assert.match(maps[2], /Day 3: Bronx Zoo/);
+});
