@@ -2322,7 +2322,7 @@ export const itineraryPages = {
         older: "The Children's Museum is aimed at about 6 and under (our estimate). If your older child would be bored, swap in the American Museum of Natural History, whose visit page shows no price, so check live. With two kids 13 and up, the Intrepid is ≈ $152 and the Statue of Liberty ferry ≈ $104.",
         hotels: ["Compare hotel prices", "../where-to-stay/new-york-city-family-hotels.html"],
         catch: `${newYorkHoliday.museum}${newYorkHoliday.zoo} The Bronx Zoo price is its winter rate, through Mar 25, 2027.`,
-        basis: "Estimate from official prices read Nov 2, 2026 (Intrepid Nov 1), listed below. Hotel, food, parking, fees and subway ($3 a ride each, read Oct 10) extra."
+        basis: "Estimate from official prices read Nov 2, 2026 (Intrepid Nov 1), listed below. Hotel, food, parking and fees extra; subway $3 a ride, kids under 44 inches free with a paying adult (MTA, read Dec 31)."
       },
       collapseDayPlans: true,
       clusterEyebrow: "Next steps",
@@ -2333,6 +2333,7 @@ export const itineraryPages = {
         { label: "Children's Museum of Manhattan prices", text: "Adults and children 1 to 18: $17 online, $18 in person; under 12 months free.", source: "https://cmom.org/visit/", sourceLabel: "Children's Museum visit page" },
         { label: "Children's Museum hours and strollers", text: "Tuesday to Sunday, 10 a.m. to 5 p.m. 212 West 83rd Street. Walk-up tickets are available, but reserving holds your spot. Strollers are not allowed in exhibit areas; stroller and coat check is free.", checked: "December 17, 2026", source: "https://cmom.org/plan-your-visit/", sourceLabel: "Children's Museum plan your visit" },
         { label: "Children's Museum Mondays", text: "October to June, closed Mondays except federal holidays. July to September, open Monday to Sunday.", checked: "December 17, 2026", source: "https://cmom.org/visit/visitor-guidelines/", sourceLabel: "Children's Museum visitor guidelines" },
+        { label: "Subway and bus fares", text: "$3 a ride for most riders. Up to three children under 44 inches tall ride free with a fare-paying adult. Tapping the same card or phone caps fares at $35 in 7 days.", checked: "December 31, 2026", source: "https://www.mta.info/fares-tolls/subway-bus", sourceLabel: "MTA subway and bus fares" },
         { label: "Staten Island Ferry", text: "The ride is free and takes about 25 minutes, between Whitehall Terminal in Lower Manhattan and St. George Terminal. The page does not say whether you may stay on board for the return, so plan to get off and reboard.", checked: "November 3, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml", sourceLabel: "Staten Island Ferry traveler information" },
         { label: "Staten Island Ferry timetable", text: "Runs every day, year-round. From its timetable: weekends and listed holidays (including Christmas and New Year's Day) about every 30 minutes; weekday rush hours about every 15 minutes. Schedules can change without notice.", checked: "December 8, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/siferryschedule.shtml", sourceLabel: "Staten Island Ferry schedule" },
         { label: "Bronx Zoo", text: "Winter season through March 25, 2027: adult 13 and up $28.95; child 3 to 12 $20.95; 2 and under free. Car parking $22.", source: "https://bronxzoo.com/plan-your-visit/hours-and-rates", sourceLabel: "Bronx Zoo hours and rates" },
@@ -2400,7 +2401,7 @@ export const itineraryPages = {
       ["What should families skip on a short New York City trip?", "Skip crossing the city for several stops, more than one big stop in a half day, and a late ticket every evening. Keep one part of town, one main stop, a meal or break, and a clear point to stop."],
       ["How should families change the itinerary for bad weather?", "Move the main stop to one indoor choice, keep the meal and hotel break close to it, and drop the ferry, park, bridge or skyline stop when conditions do not fit. Recheck venue, weather and MTA information before leaving."]
     ],
-    sourcesIntro: "Ticket prices read November 2, 2026 (Intrepid November 1); ferry facts read November 3, 2026; museum and Bronx Zoo hours read December 17, 2026; subway fare read October 10, 2026; MTA accessible-station and elevator pages read November 11, 2026; Central Park, The Battery, Brooklyn Bridge Park, the ferry timetable and AMNH accessibility checked December 8, 2026. The Broadway League list and the AMNH sensory page are links only; this page states no facts from them. Recheck schedules, service and elevator status, tickets, weather, access and exact routes for your dates.",
+    sourcesIntro: "Ticket prices read November 2, 2026 (Intrepid November 1); ferry facts read November 3, 2026; museum and Bronx Zoo hours read December 17, 2026; subway and bus fares read December 31, 2026; MTA accessible-station and elevator pages read November 11, 2026; Central Park, The Battery, Brooklyn Bridge Park, the ferry timetable and AMNH accessibility checked December 8, 2026. The Broadway League list, the AMNH sensory page and the OMNY fares page are links only; this page states no facts from them. Recheck schedules, service and elevator status, tickets, weather, access and exact routes for your dates.",
     sources: [
       ["Children's Museum of Manhattan visit and prices", "https://cmom.org/visit/"],
       ["Children's Museum of Manhattan plan your visit", "https://cmom.org/plan-your-visit/"],
@@ -2409,6 +2410,7 @@ export const itineraryPages = {
       ["Intrepid Museum visitor information", "https://intrepidmuseum.org/plan-your-visit/visitor-information"],
       ["Statue of Liberty fees (National Park Service)", "https://www.nps.gov/stli/planyourvisit/fees.htm"],
       ["Staten Island Ferry traveler information", "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"],
+      ["MTA subway and bus fares", "https://www.mta.info/fares-tolls/subway-bus"],
       ["OMNY fares", "https://omny.info/fares"],
       ["MTA trip and service information", "https://www.mta.info/"],
       ["MTA accessible stations", "https://www.mta.info/accessibility/stations"],
