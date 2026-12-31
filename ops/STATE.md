@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=3
-run: {id: 2026-12-31T07:04:16Z, started_at: 2026-12-31T07:04:16Z}
-last_public_release: 4a3f42a6 12-31 06Z Orlando Frontyard movies line drop; d8d9dd18 /this-week/ Ethel M Santa lines; before: 46ad9e41 Dec 31 refresh
+today: 2026-12-31 transactions=4
+run: none
+last_public_release: b8bd01ab 12-31 07Z Deer Valley lesson row drops Dec 25 tier; before: 4a3f42a6 Orlando Frontyard, d8d9dd18 Ethel M
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 07Z run (Dec 31 ET): Deer Valley conditions page lessons row now "Ages 5–6: $470 to Jan 2 (holiday dates); $405 regular, $450 high dates" (passed Dec 25 tier dropped) b8bd01ab live. Integrity PASS_WITH_P3 (D85.1, no design change). NEXT: S7 morning read after 8am ET; G05 sweep; Dec 31 deal check; G26 Cancun; S1d; snow-tubing NYC "closed through Dec 30" re-read.
 - 12-31 06Z run (Dec 31 ET): two stale-text fixes live: /this-week/ Ethel M card drops Santa (ended Dec 23) d8d9dd18; Orlando Christmas Frontyard drops Sunday movies (ended Dec 27) 4a3f42a6. Integrity PASS_WITH_P3 both (D85.1). NEXT: S7 morning read after 8am ET; G05 sweep; Dec 31 deal check; G26 Cancun; S1d.
-- 12-31 05Z run (Dec 31 ET): daily refresh 46ad9e41 live: DC itinerary NYE free-Metro line verified (a45eba6f), /this-week/ and holiday pages drop Dec 30 items. Integrity PASS_WITH_P3 (P3s ops/runs 12-31 05Z). One transaction; next too long for the window. NEXT: S7 morning read after 8am ET; G05 sweep; deal check; G26 Cancun; S1d.
