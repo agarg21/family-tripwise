@@ -41,14 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l4d5df0056f48": "2026-12-31T19:00Z",
-    "t8be91e21c122": "2026-12-31T19:00Z",
-    "lcfba94b7705c": "2026-12-31T19:00Z",
-    "tb71976941250": "2026-12-31T19:00Z",
-    "l888ba78266fa": "2026-12-31T19:00Z",
-    "tda54d7d91947": "2026-12-31T19:00Z",
-    "l4257f294bf0b": "2026-12-31T19:00Z",
-    "tc7a1129f122f": "2026-12-31T19:00Z",
     "l877356caf8c6": "2026-12-31T21:00Z",
     "tbf2e90791943": "2026-12-31T21:00Z",
     "lc584e2fa86e3": "2026-12-31T21:00Z",
@@ -500,9 +492,15 @@
     "l54fab729457f": "2027-01-05T18:00Z",
     "t9ed8bdb40263": "2027-01-05T18:00Z",
     "l889dc075a5a7": "2027-01-05T18:00Z",
-    "tbe2631aab8e5": "2027-01-05T18:00Z"
+    "tbe2631aab8e5": "2027-01-05T18:00Z",
+    "ladedcf205a44": "2027-01-05T20:00Z",
+    "te4006ca0fab3": "2027-01-05T20:00Z",
+    "l17864f79afb5": "2027-01-05T20:00Z",
+    "t98813de9bb2f": "2027-01-05T20:00Z"
   },
   "recent": [
+    {"k":"adedcf205a44","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/photography/2026/12/31/chicago-new-years-eve-noon-balloon-drop-dance-party","h":"Chicago families kickoff New Year's Eve with noon balloon drop and dance party","p":"2026-12-31T19:29Z","fs":"2026-12-31T20:04Z","t":"2026-12-31T19:29Z","s":9,"g":{"fit":["city:Chicago","family:families","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-cb88159cb6","pr":"normal"},
+    {"k":"17864f79afb5","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/live-updates-powerful-new-years-storm-dumps-rain-on-san-diego","h":"LIVE UPDATES: Powerful New Year's storm dumps rain on San Diego","p":"2026-12-31T18:26Z","fs":"2026-12-31T20:04Z","t":"2026-12-31T18:26Z","s":6,"g":{"fit":["city:San Diego","topic:snow"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"54fab729457f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/cold-but-clear-new-years-eve-in-nyc-with-possibility-of-light-snow-over-weekend/","h":"Cold but clear New Year's Eve in NYC with possibility of light snow over weekend","p":"2026-12-31T17:53Z","fs":"2026-12-31T18:04Z","t":"2026-12-31T17:53Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve,snow"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-7816e0a857","pr":"normal"},
     {"k":"889dc075a5a7","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/times-square-spectators-excited-for-new-years-eve-ball-drop-in-nyc/","h":"Times Square spectators excited for New Year's Eve ball drop in NYC","p":"2026-12-31T17:36Z","fs":"2026-12-31T18:04Z","t":"2026-12-31T17:36Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-7816e0a857","pr":"normal"},
     {"k":"c8915c3b6c24","c":"New York City","o":"secretnyc.co","n":"Secret NYC","u":"https://secretnyc.co/narrowsburg-ny-river-town-weekend-getaway/","h":"This tiny 'just right' upstate NY river town has zero traffic lights & zero chain stores — with indie bookshops, art ga…","p":"2026-12-31T17:20Z","fs":"2026-12-31T17:30Z","t":"2026-12-31T17:20Z","s":7,"g":{"fit":["city:New York City","topic:lights"],"novelty":["new","published<24h"],"actionable":["date:saturday"]},"f":"t-c8b921afca","pr":"normal"},
@@ -525,8 +523,6 @@
     {"k":"57c03558c2da","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/cold-temperatures-expected-central-florida-celebrates-new-years-eve/A3QRH22C5FGBZAAWH6OKNJHBUI/","h":"Cold temperatures expected as Central Florida celebrates New Year's Eve","p":"2026-12-31T13:45Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:45Z","s":7,"g":{"fit":["city:Orlando","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-d9657f9dbc","pr":"normal"},
     {"k":"d045ded6bfc4","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/new-years-eve-fireworks-nyc-locations-viewing-areas/","h":"Where to see New Year's Eve fireworks shows in NYC","p":"2026-12-31T13:26Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:26Z","s":7,"g":{"fit":["city:New York City","topic:new year's eve,fireworks"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-3bc6e20b6d","pr":"normal"},
     {"k":"13a54bf2deb3","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/christmas-san-antonio-zoo-lights-up-13-holiday-realms-towering-tree-congo-falls-family-tunnels-silverback-peak-santa-tickets-seasonal-treats/273-6e463173-3b4b-4f91-8818-f67380dbefb7","h":"Go wild for Christmas: San Antonio Zoo lights up with 13 holiday realms and a towering tree","p":"2026-12-31T13:08Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:08Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas,zoo,lights"],"novelty":["published<24h"],"actionable":["date:jan. 3","place:san antonio zoo"]},"e":["san antonio zoo","zoo lights"]},
-    {"k":"01ba071f35ca","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/family-reunites-with-firefighters-who-rescued-them-from-brooklyn-building-collapse/","h":"Family reunites with firefighters who rescued them from Brooklyn building collapse","p":"2026-12-31T12:46Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T12:46Z","s":4,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":[]}},
-    {"k":"c081e91e3e70","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/live-new-years-eve-times-square-ball-drop-2027/","h":"How to watch New Year's Eve 2027 live from Times Square","p":"2026-12-31T12:29Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T12:29Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-7816e0a857","pr":"normal"},
-    {"k":"98ae514e73a4","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/weather/2026/12/31/dense-fog-this-morning-with-a-chance-for-fireworks-fog-tonight-as-we-ring-in-2027/","h":"DENSE FOG this morning with a chance for \"fireworks haze\" tonight as we ring in 2027","p":"2026-12-31T12:09Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T12:09Z","s":5,"g":{"fit":["city:San Antonio","topic:fireworks"],"novelty":["published<24h"],"actionable":["date:tonight"]}}
+    {"k":"01ba071f35ca","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/family-reunites-with-firefighters-who-rescued-them-from-brooklyn-building-collapse/","h":"Family reunites with firefighters who rescued them from Brooklyn building collapse","p":"2026-12-31T12:46Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T12:46Z","s":4,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":[]}}
   ]
 }
