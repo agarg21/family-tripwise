@@ -1,6 +1,77 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-f36c314896",
+      "city": "San Diego",
+      "title": "Rose Parade will be held Saturday after historic postponement due to storm",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/california-news/rose-parade-rescheduled-january-2/",
+          "published": "2026-12-31T21:30Z"
+        }
+      ],
+      "first_seen": "2026-12-31T22:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego (local outlet)",
+          "topic:parade"
+        ],
+        "novelty": [
+          "announced",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:rose parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "announced",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-b4cf18f0c2",
+      "city": "San Antonio",
+      "title": "Rose Parade rescheduled. Here's how to watch it",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2026/12/31/rose-parade-rescheduled-heres-how-to-watch-it/",
+          "published": "2026-12-31T21:29Z"
+        }
+      ],
+      "first_seen": "2026-12-31T22:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio (local outlet)",
+          "topic:parade"
+        ],
+        "novelty": [
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:friday",
+          "place:rose parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

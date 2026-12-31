@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "l877356caf8c6": "2026-12-31T21:00Z",
-    "tbf2e90791943": "2026-12-31T21:00Z",
-    "lc584e2fa86e3": "2026-12-31T21:00Z",
-    "tabf0d1dfb53b": "2026-12-31T21:00Z",
-    "lbb90e68b4b13": "2026-12-31T22:00Z",
-    "t258f611f0463": "2026-12-31T22:00Z",
-    "l9fccd4cb185b": "2026-12-31T22:00Z",
-    "t3ba86b51b095": "2026-12-31T22:00Z",
-    "lb8e0a04af992": "2026-12-31T22:00Z",
-    "ta5892518b23f": "2026-12-31T22:00Z",
-    "l737a87b6386f": "2026-12-31T22:00Z",
-    "t80380e9b1b05": "2026-12-31T22:00Z",
     "lb3d8f20ac0d1": "2026-12-31T23:00Z",
     "t78eb2cbb09b4": "2026-12-31T23:00Z",
     "l337caa845a3e": "2026-12-31T23:00Z",
@@ -496,9 +484,27 @@
     "ladedcf205a44": "2027-01-05T20:00Z",
     "te4006ca0fab3": "2027-01-05T20:00Z",
     "l17864f79afb5": "2027-01-05T20:00Z",
-    "t98813de9bb2f": "2027-01-05T20:00Z"
+    "t98813de9bb2f": "2027-01-05T20:00Z",
+    "lf431f700d516": "2027-01-05T22:00Z",
+    "tf4944175361e": "2027-01-05T22:00Z",
+    "lb9b52535a33f": "2027-01-05T22:00Z",
+    "te214c80cbd9d": "2027-01-05T22:00Z",
+    "l65978f1bace0": "2027-01-05T22:00Z",
+    "tf2d13b7ab62a": "2027-01-05T22:00Z",
+    "lf6c6dc1fe6e5": "2027-01-05T22:00Z",
+    "tb77758d497aa": "2027-01-05T22:00Z",
+    "l8aa3129c2f4d": "2027-01-05T22:00Z",
+    "t52d3f424d4eb": "2027-01-05T22:00Z",
+    "l46ca77652f8e": "2027-01-05T22:00Z",
+    "t0ab1317cb370": "2027-01-05T22:00Z"
   },
   "recent": [
+    {"k":"f6c6dc1fe6e5","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/31/meet-floridas-new-first-lady-erika-donalds/","h":"Meet Florida's new First Lady Erika Donalds","p":"2026-12-31T21:33Z","fs":"2026-12-31T22:04Z","t":"2026-12-31T21:33Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:families"],"novelty":["new","first","published<24h"],"actionable":[]}},
+    {"k":"b9b52535a33f","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/california-news/rose-parade-rescheduled-january-2/","h":"Rose Parade will be held Saturday after historic postponement due to storm","p":"2026-12-31T21:30Z","fs":"2026-12-31T22:04Z","t":"2026-12-31T21:30Z","s":7,"g":{"fit":["city:San Diego (local outlet)","topic:parade"],"novelty":["announced","new","published<24h"],"actionable":["date:saturday","place:rose parade"]},"e":["rose parade"],"f":"t-f36c314896","pr":"normal"},
+    {"k":"46ca77652f8e","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/31/rose-parade-rescheduled-heres-how-to-watch-it/","h":"Rose Parade rescheduled. Here's how to watch it","p":"2026-12-31T21:29Z","fs":"2026-12-31T22:04Z","t":"2026-12-31T21:29Z","s":7,"g":{"fit":["city:San Antonio (local outlet)","topic:parade"],"novelty":["2026","published<24h"],"actionable":["date:friday","place:rose parade"]},"e":["rose parade"],"f":"t-b4cf18f0c2","pr":"normal"},
+    {"k":"65978f1bace0","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/weather/san-diego-heavy-rain-warning-tips/","h":"San Diego County braces for heavy New Year's rain: 7 ways to prepare","p":"2026-12-31T21:15Z","fs":"2026-12-31T22:04Z","t":"2026-12-31T21:15Z","s":6,"g":{"fit":["city:San Diego","topic:holiday"],"novelty":["new","published<24h"],"actionable":[]}},
+    {"k":"f431f700d516","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/","h":"Postponed Rose Parade will take place this Saturday, Tournament of Roses says","p":"2026-12-31T21:07Z","fs":"2026-12-31T22:04Z","t":"2026-12-31T21:07Z","s":5,"g":{"fit":["city:New York City (local outlet)","topic:parade"],"novelty":["published<24h"],"actionable":["date:saturday","place:postponed rose parade"]},"e":["postponed rose parade"]},
+    {"k":"8aa3129c2f4d","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2026/12/31/marion-county-plans-first-6th-12th-grade-school-parents-raise-concerns/","h":"Marion County plans first 6th-12th grade school, parents raise concerns","p":"2026-12-31T21:04Z","fs":"2026-12-31T22:04Z","t":"2026-12-31T21:04Z","s":5,"g":{"fit":["city:Orlando (local outlet)","family:parents"],"novelty":["first","published<24h"],"actionable":[]}},
     {"k":"adedcf205a44","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/photography/2026/12/31/chicago-new-years-eve-noon-balloon-drop-dance-party","h":"Chicago families kickoff New Year's Eve with noon balloon drop and dance party","p":"2026-12-31T19:29Z","fs":"2026-12-31T20:04Z","t":"2026-12-31T19:29Z","s":9,"g":{"fit":["city:Chicago","family:families","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-cb88159cb6","pr":"normal"},
     {"k":"17864f79afb5","c":"San Diego","o":"10news.com","n":"10News San Diego (local news)","u":"https://www.10news.com/news/local-news/live-updates-powerful-new-years-storm-dumps-rain-on-san-diego","h":"LIVE UPDATES: Powerful New Year's storm dumps rain on San Diego","p":"2026-12-31T18:26Z","fs":"2026-12-31T20:04Z","t":"2026-12-31T18:26Z","s":6,"g":{"fit":["city:San Diego","topic:snow"],"novelty":["new","published<24h"],"actionable":[]}},
     {"k":"54fab729457f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/cold-but-clear-new-years-eve-in-nyc-with-possibility-of-light-snow-over-weekend/","h":"Cold but clear New Year's Eve in NYC with possibility of light snow over weekend","p":"2026-12-31T17:53Z","fs":"2026-12-31T18:04Z","t":"2026-12-31T17:53Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve,snow"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"],"f":"t-7816e0a857","pr":"normal"},
@@ -518,11 +524,6 @@
     {"k":"2c0683246f80","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/st-cloud-man-pleads-guilty-child-sex-trafficking-while-working-antarctica/3UF6LU5H2BEW7COMUGYGT264YQ/","h":"St. Cloud man pleads guilty to child sex trafficking while working in Antarctica","p":"2026-12-31T14:33Z","fs":"2026-12-31T15:04Z","t":"2026-12-31T14:33Z","s":3,"g":{"fit":["city:Orlando (local outlet)","family:child"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"b1803e938b1f","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/daily-bread-distribution-center-hosting-new-years-eve-food-distribution/UE67VBWRQNBC5PHHDIF5RMBSQQ/","h":"Daily Bread Distribution Center hosting New Year's Eve food distribution","p":"2026-12-31T14:30Z","fs":"2026-12-31T15:04Z","t":"2026-12-31T14:30Z","s":7,"g":{"fit":["city:Orlando (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:daily bread distribution center"]},"e":["daily bread distribution center"],"f":"t-03dd4977a6","pr":"normal"},
     {"k":"f9364097247f","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/weather-influencer-gives-her-new-years-eve-forecast-1/","h":"Weather influencer gives her New Year's Eve forecast","p":"2026-12-31T14:07Z","fs":"2026-12-31T15:04Z","t":"2026-12-31T14:07Z","s":7,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-f610e18313","pr":"normal"},
-    {"k":"f0d3fcc26c2b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/orange-beach-ball-shark-florida-new-year-ball-drops/74823104","h":"An orange, a beach ball, a shark, oh my | These are some of Florida's New Year's Eve ball drops","p":"2026-12-31T14:01Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T14:01Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}},
-    {"k":"be2d300a0a87","c":"Washington DC","o":"washingtoncitypaper.com","n":"Washington City Paper","u":"https://washingtoncitypaper.com/article/800616/ravens-vs-bengals-prediction-market-odds-december-31-2026/","h":"Ravens vs Bengals Prediction: Prediction Market Odds & Pick (Dec 31, 2026)","p":"2026-12-31T13:52Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:52Z","s":7,"g":{"fit":["city:Washington DC (local outlet)","topic:new year's eve"],"novelty":["new","2026","published<24h"],"actionable":["date:dec 31","place:prediction market"]},"e":["prediction market","paycor stadium"],"f":"t-73ebb85582","pr":"normal"},
-    {"k":"57c03558c2da","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/cold-temperatures-expected-central-florida-celebrates-new-years-eve/A3QRH22C5FGBZAAWH6OKNJHBUI/","h":"Cold temperatures expected as Central Florida celebrates New Year's Eve","p":"2026-12-31T13:45Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:45Z","s":7,"g":{"fit":["city:Orlando","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-d9657f9dbc","pr":"normal"},
-    {"k":"d045ded6bfc4","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/new-years-eve-fireworks-nyc-locations-viewing-areas/","h":"Where to see New Year's Eve fireworks shows in NYC","p":"2026-12-31T13:26Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:26Z","s":7,"g":{"fit":["city:New York City","topic:new year's eve,fireworks"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]},"f":"t-3bc6e20b6d","pr":"normal"},
-    {"k":"13a54bf2deb3","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/christmas-san-antonio-zoo-lights-up-13-holiday-realms-towering-tree-congo-falls-family-tunnels-silverback-peak-santa-tickets-seasonal-treats/273-6e463173-3b4b-4f91-8818-f67380dbefb7","h":"Go wild for Christmas: San Antonio Zoo lights up with 13 holiday realms and a towering tree","p":"2026-12-31T13:08Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T13:08Z","s":6,"g":{"fit":["city:San Antonio","topic:christmas,zoo,lights"],"novelty":["published<24h"],"actionable":["date:jan. 3","place:san antonio zoo"]},"e":["san antonio zoo","zoo lights"]},
-    {"k":"01ba071f35ca","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/family-reunites-with-firefighters-who-rescued-them-from-brooklyn-building-collapse/","h":"Family reunites with firefighters who rescued them from Brooklyn building collapse","p":"2026-12-31T12:46Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T12:46Z","s":4,"g":{"fit":["city:New York City","family:family"],"novelty":["published<24h"],"actionable":[]}}
+    {"k":"f0d3fcc26c2b","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/orange-beach-ball-shark-florida-new-year-ball-drops/74823104","h":"An orange, a beach ball, a shark, oh my | These are some of Florida's New Year's Eve ball drops","p":"2026-12-31T14:01Z","fs":"2026-12-31T14:04Z","t":"2026-12-31T14:01Z","s":6,"g":{"fit":["city:Orlando (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}}
   ]
 }
