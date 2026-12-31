@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=7
-run: none
+run: {id: 2026-12-31T10:04:21Z, started_at: 2026-12-31T10:04:21Z}
 last_public_release: 53f148a0 12-31 09Z /cheapest-time/cancun.html (G26 page 4); before: a1265d8b SWSD Fun Card
 active: none
 
