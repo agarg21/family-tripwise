@@ -2328,11 +2328,15 @@ export const itineraryPages = {
       clusterEyebrow: "Next steps",
       collapseFacts: true,
       factsTitle: "Official prices and hours we used",
-      factsNote: "As published on each venue's own pages. Prices read November 2, 2026 (Intrepid November 1); ferry facts read November 3, 2026; museum and Bronx Zoo hours read December 17, 2026; park hours, the ferry timetable and the natural history museum's stroller rules read December 8, 2026. Confirm hours and prices for your exact date.",
+      factsNote: "As published on each venue's own pages. Prices read November 2, 2026 (Intrepid November 1); ferry facts read November 3, 2026; museum and Bronx Zoo hours read December 17, 2026; park hours, the ferry timetable and the natural history museum's stroller rules read December 8, 2026; fares, food rules and dining read December 31, 2026. Confirm hours and prices for your exact date.",
       facts: [
         { label: "Children's Museum of Manhattan prices", text: "Adults and children 1 to 18: $17 online, $18 in person; under 12 months free.", source: "https://cmom.org/visit/", sourceLabel: "Children's Museum visit page" },
         { label: "Children's Museum hours and strollers", text: "Tuesday to Sunday, 10 a.m. to 5 p.m. 212 West 83rd Street. Walk-up tickets are available, but reserving holds your spot. Strollers are not allowed in exhibit areas; stroller and coat check is free.", checked: "December 17, 2026", source: "https://cmom.org/plan-your-visit/", sourceLabel: "Children's Museum plan your visit" },
-        { label: "Children's Museum Mondays", text: "October to June, closed Mondays except federal holidays. July to September, open Monday to Sunday.", checked: "December 17, 2026", source: "https://cmom.org/visit/visitor-guidelines/", sourceLabel: "Children's Museum visitor guidelines" },
+        { label: "Children's Museum Mondays", text: "October to June, closed Mondays except federal holidays. July to September, open Monday to Sunday.", checked: "December 31, 2026", source: "https://cmom.org/visit/visitor-guidelines/", sourceLabel: "Children's Museum visitor guidelines" },
+        { label: "Children's Museum food rules", text: "No café or dining area. Outside food and snacks are not allowed; water and baby formula are. Leave and come back with a return sticker from Security or Guest Services.", checked: "December 31, 2026", source: "https://cmom.org/visit/visitor-guidelines/", sourceLabel: "Children's Museum visitor guidelines" },
+        { label: "Natural history museum food", text: "Food Court, Lower Level, daily 10:45 a.m. to 4:45 p.m., with gluten-free and nut-free choices. No eating in the galleries. No prices listed.", checked: "December 31, 2026", source: "https://www.amnh.org/plan-your-visit/dining", sourceLabel: "AMNH dining" },
+        { label: "Bronx Zoo food", text: "Dancing Crane Café near Zoo Center: open year-round, daily from 10 a.m. to closing. Some other cafés and stands open weather permitting. No prices listed.", checked: "December 31, 2026", source: "https://bronxzoo.com/plan-your-visit/dining", sourceLabel: "Bronx Zoo dining" },
+        { label: "Intrepid food", text: "Intrepid Marketplace on the ship's mess deck (museum guests) and Aviator Grill in the Welcome Center (open to all), both open 10 a.m. daily. No prices on the page.", checked: "December 31, 2026", source: "https://intrepidmuseum.org/plan-your-visit/visitor-information/amenities/dining", sourceLabel: "Intrepid dining" },
         { label: "Subway and bus fares", text: "$3 a ride for most riders. Up to three children under 44 inches tall ride free with a fare-paying adult. Tapping the same card or phone caps fares at $35 in 7 days.", checked: "December 31, 2026", source: "https://www.mta.info/fares-tolls/subway-bus", sourceLabel: "MTA subway and bus fares" },
         { label: "Staten Island Ferry", text: "The ride is free and takes about 25 minutes, between Whitehall Terminal in Lower Manhattan and St. George Terminal. The page does not say whether you may stay on board for the return, so plan to get off and reboard.", checked: "November 3, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml", sourceLabel: "Staten Island Ferry traveler information" },
         { label: "Staten Island Ferry timetable", text: "Runs every day, year-round. From its timetable: weekends and listed holidays (including Christmas and New Year's Day) about every 30 minutes; weekday rush hours about every 15 minutes. Schedules can change without notice.", checked: "December 8, 2026", source: "https://www.nyc.gov/html/dot/html/ferrybus/siferryschedule.shtml", sourceLabel: "Staten Island Ferry schedule" },
@@ -2365,18 +2369,21 @@ export const itineraryPages = {
     dayPlans: [
       ["One-day first look", "Short visits and first-time families who want one easy New York City day (not a Monday if you want the Children's Museum)", [
         ["First", "The Children's Museum of Manhattan on West 83rd Street, from 10 a.m. Older kids: the American Museum of Natural History instead (strollers welcome; suggested stroller entrance: 81st Street/Rose Center). Pick two or three halls before you go in."],
-        ["Then", "Lunch, then Central Park or a hotel break. Keep this even if the morning runs long."],
+        ["Lunch", "The Children's Museum has no café and no outside food (water and formula are fine): get a return sticker and eat nearby. Chose the natural history museum? Its Lower Level Food Court opens 10:45 a.m. to 4:45 p.m."],
+        ["Then", "Central Park or a hotel break. Keep this even if the morning runs long."],
         ["Last", "A playground, a neighborhood dinner or an early trip back. Add a Midtown ticket only if you drop something else."]
       ], "Stop after one big stop and an easy finish. Downtown, Brooklyn and a second ticket are the first things to leave out."],
       ["Two-day first trip", "Weekend families who want a park and museum day, then one harbor view", [
         ["Day 1: Uptown", "Follow the one-day plan. Keep dinner and the evening close to your hotel."],
         ["Day 2: Downtown", "Ride the free Staten Island Ferry from Whitehall Terminal, about 25 minutes each way, then walk over to The Battery. Or go to Brooklyn Bridge Park instead. Pick one."],
+        ["Day 2 food", "The Battery lists one food stop: Wafels & Dinges at Peter Minuit Plaza (waffles, hot chocolate; more a snack than lunch). Brooklyn Bridge Park lists cafés such as Fornino; check hours."],
         ["Keep one break", "Protect one free afternoon or hotel return. If Day 1 runs late, drop the Day 2 extras before you cut food or rest."]
       ], "Don't add the Statue of Liberty, a bridge walk, Brooklyn and a Broadway show to Day 2."],
       ["Three-day balanced trip", "Families who want two set days plus one big pick", [
         ["Day 1: Uptown", "Follow the one-day plan, with a clear way back to the hotel."],
         ["Day 2: Downtown", "The ferry and The Battery, with a meal or indoor stop ready if the weather turns."],
-        ["Day 3: one big pick", "The Bronx Zoo works for both ages but is mostly outdoors, so pick a dry day. The Intrepid (planes, a carrier, the Space Shuttle) and the Statue of Liberty ferry (≈ $86 for your four) suit kids about 6 and up, by our estimate. Any of these fills the day."]
+        ["Day 3: one big pick", "The Bronx Zoo works for both ages but is mostly outdoors, so pick a dry day. The Intrepid (planes, a carrier, the Space Shuttle) and the Statue of Liberty ferry (≈ $86 for your four) suit kids about 6 and up, by our estimate. Any of these fills the day."],
+        ["Day 3 food", "Bronx Zoo: Dancing Crane Café near Zoo Center is open year-round; some other cafés and stands open weather permitting. Intrepid: the Marketplace on the ship's mess deck, from 10 a.m. Statue of Liberty: no food details read; check before you go."]
       ], "Keep one stop optional each day, and plan only one late evening."]
     ],
     pivotTitle: "Change the plan for age, weather, budget or your hotel",
@@ -2401,10 +2408,16 @@ export const itineraryPages = {
       ["What should families skip on a short New York City trip?", "Skip crossing the city for several stops, more than one big stop in a half day, and a late ticket every evening. Keep one part of town, one main stop, a meal or break, and a clear point to stop."],
       ["How should families change the itinerary for bad weather?", "Move the main stop to one indoor choice, keep the meal and hotel break close to it, and drop the ferry, park, bridge or skyline stop when conditions do not fit. Recheck venue, weather and MTA information before leaving."]
     ],
-    sourcesIntro: "Ticket prices read November 2, 2026 (Intrepid November 1); ferry facts read November 3, 2026; museum and Bronx Zoo hours read December 17, 2026; subway and bus fares read December 31, 2026; MTA accessible-station and elevator pages read November 11, 2026; Central Park, The Battery, Brooklyn Bridge Park, the ferry timetable and AMNH accessibility checked December 8, 2026. The Broadway League list, the AMNH sensory page and the OMNY fares page are links only; this page states no facts from them. Recheck schedules, service and elevator status, tickets, weather, access and exact routes for your dates.",
+    sourcesIntro: "Ticket prices read November 2, 2026 (Intrepid November 1); ferry facts read November 3, 2026; museum and Bronx Zoo hours read December 17, 2026; subway and bus fares and the dining pages read December 31, 2026; MTA accessible-station and elevator pages read November 11, 2026; Central Park, The Battery, Brooklyn Bridge Park, the ferry timetable and AMNH accessibility checked December 8, 2026. The Broadway League list, the AMNH sensory page and the OMNY fares page are links only; this page states no facts from them. Recheck schedules, service and elevator status, tickets, weather, access and exact routes for your dates.",
     sources: [
       ["Children's Museum of Manhattan visit and prices", "https://cmom.org/visit/"],
       ["Children's Museum of Manhattan plan your visit", "https://cmom.org/plan-your-visit/"],
+      ["Children's Museum of Manhattan visitor guidelines (food)", "https://cmom.org/visit/visitor-guidelines/"],
+      ["AMNH dining", "https://www.amnh.org/plan-your-visit/dining"],
+      ["Bronx Zoo dining", "https://bronxzoo.com/plan-your-visit/dining"],
+      ["Intrepid Museum dining", "https://intrepidmuseum.org/plan-your-visit/visitor-information/amenities/dining"],
+      ["The Battery dining", "https://www.thebattery.org/destinations/dining/"],
+      ["Brooklyn Bridge Park restaurants and cafés", "https://brooklynbridgepark.org/places-to-see/restaurants-cafes/"],
       ["Bronx Zoo hours and rates", "https://bronxzoo.com/plan-your-visit/hours-and-rates"],
       ["Intrepid Museum tickets", "https://intrepidmuseum.org/plan-your-visit/visitor-information/tickets"],
       ["Intrepid Museum visitor information", "https://intrepidmuseum.org/plan-your-visit/visitor-information"],

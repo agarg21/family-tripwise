@@ -137,7 +137,12 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.match(box, /Intrepid for kids 6\+ \(≈\s\$172 total\)/);
   assert.match(box, /through Mar 25, 2027/);
   const facts = html.match(/<section id="new-york-city-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
-  assert.equal((facts.match(/<li>/g) || []).length, 16);
+  assert.equal((facts.match(/<li>/g) || []).length, 20);
+  assert.match(facts, /Children's Museum food rules:<\/strong>[\s\S]*?No café[\s\S]*?checked December 31, 2026/);
+  assert.match(facts, /Bronx Zoo food:<\/strong>[\s\S]*?Dancing Crane[\s\S]*?checked December 31, 2026/);
+  const plans = html.match(/One-day first look[\s\S]*?Three-day balanced trip[\s\S]*?Day 3 food/)?.[0] || "";
+  assert.match(plans, /Lower Level Food Court/);
+  assert.match(plans, /Wafels &amp; Dinges/);
   assert.match(facts, /Subway and bus fares:<\/strong>[\s\S]*?under 44 inches[\s\S]*?checked December 31, 2026/);
   assert.doesNotMatch(facts, /&lt;a/);
   assert.match(facts, /Bronx Zoo winter hours:<\/strong>[\s\S]*?ends at noon[\s\S]*?checked December 17, 2026/);
