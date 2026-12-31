@@ -36,6 +36,11 @@
 .holiday-page .height-parks th:not(:first-child), .holiday-page .height-parks td { text-align: right; font-weight: 800; white-space: nowrap; padding-left: 0; }
 .holiday-table thead th.height-left { text-align: left; }
 .park-days td small { display: block; }
+/* A seasonal park's open days sit above the picker: the date decides the trip before the height does. */
+.park-days-top { margin-bottom: var(--s-4); padding: var(--s-3) var(--s-4); border-radius: var(--r-sm); background: var(--c-sun-100); }
+.height-box .park-days-top p { margin: 0; }
+.holiday-page .park-days-top ul { list-style: none; margin: var(--s-1) 0; padding: 0; max-width: none; }
+.park-days-top li { max-width: none; }
 .holiday-table td small { color: var(--c-ink-muted); font-size: var(--t-sm); }
 @media (max-width: 420px) {
   .holiday-page .height-parks th, .holiday-page .height-parks td { padding: var(--s-2) 0; }

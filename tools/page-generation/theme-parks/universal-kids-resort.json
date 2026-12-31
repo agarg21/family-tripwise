@@ -5,22 +5,11 @@
   "resort": "Universal",
   "place": "Frisco, Texas, near Dallas",
   "read": "2026-12-31",
-  "adds": "The posted closed days for January to April 2027 as a list of open days, next to a height picker built from Universal's own safety guide. A ranking family guide lists rides that aren't in that guide, and no result we saw puts closed days, heights and the age-2 ticket rule on one page.",
+  "adds": "The closing dates posted through April 21, 2027 turned into a list of open days, above a height picker built from Universal's own safety guide. A ranking family guide lists rides that aren't in that guide, and no result we saw puts closed days, heights and the age-2 ticket rule on one page.",
   "title": "Universal Kids Resort Height Requirements and Closed Days",
   "h1": "Universal Kids Resort: rides by height, and which days it's closed",
   "description": "Universal Kids Resort in Frisco, Texas: pick your child's height to see their rides, the days the park is closed, and the age a ticket starts.",
-  "lead": "Universal's park for ages 3 to 8, near Dallas. Pick your child's height to see their rides. It doesn't open every day, so check the date before you book.",
-  "lead_dated": [
-    {
-      "until": "2027-01-31",
-      "text": "Universal's park for ages 3 to 8, near Dallas. Check the date first: it opens on only 20 days in January and February 2027. Then pick your child's height."
-    },
-    {
-      "from": "2027-02-01",
-      "until": "2027-02-26",
-      "text": "Universal's park for ages 3 to 8, near Dallas. Check the date first: it opens on only 9 days in February 2027. Then pick your child's height."
-    }
-  ],
+  "lead": "Universal's park for ages 3 to 8, near Dallas. It isn't open every day, so check your date first, then your child's height.",
   "hero": {
     "slug": "frisco-texas-water-tower-2026",
     "position": "50% 14%",
@@ -40,7 +29,7 @@
     48
   ],
   "default_band": 36,
-  "show_any_below": 48,
+  "show_any_below": 49,
   "one_rule": true,
   "rides": [
     {
@@ -139,7 +128,7 @@
     "facts": [
       "closures"
     ],
-    "through": "2027-04-30",
+    "through": "2027-04-21",
     "ranges": [
       [
         "2027-01-06",
@@ -182,14 +171,19 @@
         "2027-04-21"
       ]
     ],
-    "caption": "Universal's posted closing dates, turned into open days. Dates can change.",
-    "note": "Universal says it may add more closed days. Check its calendar for your date and that day's hours before you buy tickets or flights."
+    "caption": "Open means not on Universal's list of closing dates. Dates can change.",
+    "pattern": {
+      "until": "2027-02-28",
+      "text": "From January 9 to the end of February, the posted open days are weekends, plus two longer stretches: January 15-18 and February 12-16."
+    },
+    "over": "The closing dates we read ended on April 21, 2027. The park is seasonal, so check Universal's calendar for your date before you buy tickets or flights.",
+    "note": "The list stopped at April 21 when we read it, and Universal says it may add more closed days. We couldn't read the park's hours. Check its calendar for your date before you buy tickets or flights."
   },
   "heights_caption": "Minimum height at Universal Kids Resort, in inches.",
   "heights_facts": [
     "heights"
   ],
-  "also": "Under 48 inches, a child also needs someone 14 or older with them on every ride (under 54 inches on Mr. DNA's Double Helix Spin).",
+  "also": "Under 48 inches, a child also needs someone 14 or older with them on every ride. On Mr. DNA's Double Helix Spin that rule runs to 54 inches.",
   "any_title": "Rides with no minimum height",
   "any_facts": [
     "heights",
@@ -198,18 +192,10 @@
   "any_note": "Your child still has to sit up without help, as on every ride here.",
   "closures_line": "Universal says a ride can close without notice.",
   "bullets": [
-    {
-      "until": "2027-01-31",
-      "text": "<strong>Closed a lot this winter:</strong> Universal lists 39 closed days in January and February. <a href=\"#park-closed-title\">See the open days</a>."
-    },
-    {
-      "from": "2027-02-01",
-      "until": "2027-02-26",
-      "text": "<strong>Closed a lot this month:</strong> Universal lists 19 closed days in February. <a href=\"#park-closed-title\">See the open days</a>."
-    },
-    "<strong>Under 36 inches:</strong> 4 of the 13 rides, or 2 if your child is under 30 inches. The <a href=\"#tips-title\">playgrounds and water play</a> have no minimum height.",
-    "<strong>Ticket from age 2:</strong> only children younger than 2 get in free. At Universal Orlando, age 2 is still free.",
-    "<strong>On every ride:</strong> your child must sit up without help and, under 48 inches, have someone 14 or older along.",
+    "<strong>Under 36 inches:</strong> 4 of the 13 rides, or 2 if your child is under 30 inches. There are also <a href=\"#tips-title\">playgrounds and water play</a>.",
+    "<strong>Ticket from age 2:</strong> from $49.99 each, so from $199.96 for a family of 4 with both kids 2 or older. Parking is $20 plus tax.",
+    "<strong>Under 48 inches:</strong> your child needs someone 14 or older along on every ride and in every play area.",
+    "<strong>Babies:</strong> every ride needs a child who can sit up without help.",
     "<strong>Stroller:</strong> bring yours, or rent a double for $15 a day."
   ],
   "stroller": {
@@ -242,7 +228,7 @@
       "parking"
     ],
     "adult": 49.99,
-    "intro": "From age 2. That is a year earlier than at Universal Orlando.",
+    "intro": "From age 2. A 2-year-old pays.",
     "ages_caption": "Who needs a ticket.",
     "ages": [
       [
@@ -254,7 +240,7 @@
         "Ticket needed"
       ]
     ],
-    "caption": "One day, before tax, at the lowest price in Visit Frisco's guide. Our sums.",
+    "caption": "One day, at the lowest price in Visit Frisco's guide. Our sums.",
     "total_head": "From",
     "rows": [
       [
@@ -274,25 +260,17 @@
         ]
       ]
     ],
-    "note": "One-day tickets start at $49.99 plus tax, and the price depends on the date. Regular parking is $20 plus tax, and the park doesn't take cash."
+    "note": "One-day tickets start at $49.99 in the guide, which gives no child price and doesn't say if tax is included. Regular parking is $20 plus tax, and the park doesn't take cash."
   },
-  "dated_notes": [
-    {
-      "until": "2027-01-06",
-      "section": "tickets",
-      "fact": "explorer",
-      "text": "<strong>Explorer Ticket when we checked (Dec 31, 2026):</strong> $69.99, on sale until January 6, for Sunday to Thursday visits through March 11, 2027, in <a href=\"https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort\">Visit Frisco's guide</a>. The park is closed on most of those days in January and February, so compare your dates with the open days above first."
-    }
-  ],
   "tips_title": "Playgrounds, water play and baby rooms",
   "tips": [
     [
       "Playgrounds",
-      "No minimum height. Universal's guide gives an age range for each. Trolls Critter Crawl: ages 2-5. Shrek's Swamp Rompin' Stomp: ages 2-12. Poppy's Playland, Paddock Play and Jurassic World Lookout Tower: ages 5-12."
+      "No minimum height, but a child under 48 inches needs someone 14 or older there. Universal's guide gives an age range for each. Trolls Critter Crawl: ages 2-5. Shrek's Swamp Rompin' Stomp: ages 2-12. Poppy's Playland, Paddock Play and Jurassic World Lookout Tower: ages 5-12."
     ],
     [
       "Water play",
-      "Pineapple Paradise, Minions Water Play and Shrek's Swamp Splash & Smash. No minimum height. Bring your own towels. We found nothing on whether they run in winter, so ask before you pack swimsuits."
+      "Pineapple Paradise, Minions Water Play and Shrek's Swamp Splash & Smash. No minimum height, but a child under 48 inches needs someone 14 or older there. Bring your own towels. We found nothing on whether they run in winter, so ask before you pack swimsuits."
     ],
     [
       "Nursing and quiet rooms",
@@ -309,20 +287,16 @@
     "towels",
     "food"
   ],
-  "check_line": "closed days come from Universal's vacation booking page. Heights come from Universal's safety guide dated July 1, 2026. Universal's own ticket and calendar pages wouldn't load for us, so ticket ages, ticket prices and stroller prices come from Visit Frisco, the city's tourism office. All read Dec 31, 2026.",
-  "links_title": "Plan the rest of the trip",
+  "check_line": "closed days come from Universal's vacation booking page. Heights and play areas come from Universal's safety guide, dated July 1, 2026. Universal's own ticket and calendar pages wouldn't load for us, so ticket, stroller, towel and food rules come from the park guide by Visit Frisco, the city's tourism office, first dated July 1, 2026. Parking comes from Universal's blog. All read Dec 31, 2026.",
+  "links_title": "More family guides",
   "links": [
     [
       "universal-orlando-with-small-kids.html",
       "Universal Orlando with small kids: rides by height"
     ],
     [
-      "../things-to-do/san-antonio-with-kids.html",
-      "Things to do in San Antonio with kids"
-    ],
-    [
-      "../free-museum-days/houston.html",
-      "Free museum days in Houston"
+      "walt-disney-world-with-small-kids.html",
+      "Disney World with small kids: rides by height"
     ],
     [
       "../flying-with-a-baby/american.html",
@@ -353,7 +327,7 @@
     {
       "id": "closures",
       "label": "Universal: hotel and park closing dates",
-      "value": "seasonal park. Closed in 2027: January 6-8, 11-14, 19-31; February 1-11, 17-19, 22-26; March 2-3; April 6-7, 13-14, 20-21. Subject to change; more closures may be added. Our count: 20 closed days in January and 19 in February = 39 of 59 days, so 20 open (11 in January, 9 in February)",
+      "value": "seasonal park. Closed in 2027: January 6-8, 11-14, 19-31; February 1-11, 17-19, 22-26; March 2-3; April 6-7, 13-14, 20-21. Subject to change; more closures may be added. Our count: 20 closed days in January and 19 in February = 39 of 59 days, so 20 not listed (11 in January, 9 in February). The list ended at April 21 when read",
       "quote": "These closure dates are subject to change",
       "url": "https://res.vacations.universalkidsresort.com/hotelinformation/hotelinformation.aspx?VendorCode=UNF&DestinationCode=UV3&remotesourcecode=WindsurferHotel&HotelId=UNI012&Location=Hotels",
       "read": "2026-12-31"
@@ -372,23 +346,6 @@
       "value": "1-Day General Admission from $49.99; no separate child price on the page. Our sums: 4 tickets, 3 tickets",
       "quote": "1-Day General Admission: from $49.99",
       "quote_is": "page reader's wording of the price line",
-      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
-      "read": "2026-12-31"
-    },
-    {
-      "id": "orlando-under-3",
-      "label": "Universal Orlando: tickets FAQ",
-      "value": "2 years old or younger enter free at Universal Orlando",
-      "quote": "Ticket prices vary by day",
-      "url": "https://www.universalorlando.com/web/en/us/faqs/tickets-and-packages",
-      "read": "2026-12-29",
-      "elsewhere": true
-    },
-    {
-      "id": "explorer",
-      "label": "Visit Frisco: park guide",
-      "value": "Explorer Ticket $69.99, on sale October 15 to January 6, Sunday to Thursday admission ending March 11, 2027",
-      "quote": "Sunday - Thursday admission ending March 11, 2027",
       "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
       "read": "2026-12-31"
     },

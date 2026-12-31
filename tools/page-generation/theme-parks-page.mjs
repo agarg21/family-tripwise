@@ -51,7 +51,7 @@ export const ticketTotal = (t, [adults, kids], price = t.adult) => Math.round((a
 
 const nextDay = (iso, n = 1) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
 const LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-/** The days a seasonal park is open, month by month from `today`, as runs of days; a month leaves once its last closed day has passed. */
+/** The days not on a seasonal park's posted closing list, month by month from `today` to the last posted date, as runs of days. */
 export function openDays(c, today) {
   const shut = (d) => c.ranges.some(([a, b]) => d >= a && d <= b), out = [];
   const start = [`${c.ranges[0][0].slice(0, 7)}-01`, today].sort()[1];
@@ -61,7 +61,7 @@ export function openDays(c, today) {
     const runs = out.at(-1)[shut(d) ? "closed" : "open"], last = runs.at(-1), n = Number(d.slice(8));
     if (last && last[1] === n - 1) last[1] = n; else runs.push([n, n]);
   }
-  return out.filter((m) => m.closed.length);
+  return out;
 }
 const dayRuns = (runs) => runs.map(([a, b]) => `<span class="holiday-nowrap">${a === b ? a : `${a}-${b}`}</span>`).join(", ");
 const dayCount = (runs) => runs.reduce((n, [a, b]) => n + b - a + 1, 0);
@@ -72,8 +72,7 @@ export function themeParkPage(slug, today = easternDate()) {
   const sources = (ids) => [...new Map(ids.map((id) => [fact(id).url, fact(id)])).values()].map((f) => `<a href="${e(f.url)}">${e(f.label)}</a>`).join(", ");
   // The oldest read behind a line, so a partial re-read never makes the rest look fresher than it is.
   const readOn = (ids) => ids.map((id) => fact(id).read).sort()[0];
-  // A fact about another park (`elsewhere`) is dated on that park's own page.
-  const lastRead = readOn(r.facts.filter((f) => !f.elsewhere).map((f) => f.id));
+  const lastRead = readOn(r.facts.map((f) => f.id));
   const OLDER = r.older ?? "With someone 14 or older";
   const live = (x) => (!x.from || today >= x.from) && (!x.until || today <= x.until);
   const anyRide = (x) => (typeof x === "string" ? { name: x } : x);
@@ -100,7 +99,7 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
     const x = ridesAt(r, b), label = bandLabel(r, i), small = b < r.show_any_below, asks = r.rides.filter((y) => y.ask && y.min > b);
     const picks = (p) => r.any_height[p].map(anyRide).filter((y) => r.any_picks[p].includes(y.name));
     return `            <div class="height-panel" id="rides-h${b}">
-              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.open} with no minimum height, plus ${x.can.length} your child is tall enough for.` : "None of them has a minimum height."}${x.outgrown ? ` Not counted: ${x.outgrown} small kids' rides with a top limit of ${b} inches or less.${r.outgrown_note ? ` ${e(r.outgrown_note)}` : ""}` : ""}</small></p>${r.panel_notes?.[b] ? `
+              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} rides</strong><small>${x.can.length ? `${x.open} with no minimum height, plus ${x.can.length} your child is tall enough for.` : `${x.count === 2 ? "Neither" : "None of them"} has a minimum height.`}${x.outgrown ? ` Not counted: ${x.outgrown} small kids' rides with a top limit of ${b} inches or less.${r.outgrown_note ? ` ${e(r.outgrown_note)}` : ""}` : ""}</small></p>${r.panel_notes?.[b] ? `
               <p class="height-all">${r.panel_notes[b]}</p>` : ""}${r.park_table ? `
               <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>${closingAt(b) ? `<p class="height-all"><a href="#closed-title">${closingAt(b)} of these ${closingAt(b) === 1 ? "has" : "have"} closing dates</a></p>` : ""}` : ""}
               <div class="height-cols">
@@ -180,19 +179,31 @@ ${closing.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${e(x
       </section>
 ` : "";
   const months = r.park_closed ? openDays(r.park_closed, today) : [];
-  const openTable = months.length ? `      <section class="container page-section" aria-labelledby="park-closed-title">
-        <h2 id="park-closed-title">${e(r.park_closed.title)}</h2>
-        <div class="holiday-table-wrap">
+  const c = r.park_closed, days = (runs) => `${dayCount(runs)} day${dayCount(runs) === 1 ? "" : "s"}`;
+  const cell = (runs, none) => (runs.length ? [dayRuns(runs), `<small>${days(runs)}</small>`] : [none, ""]);
+  // Closed days read "19-31" beside the month, never "closed January 19 to January 31": seo-qa reads a passed closure as stale.
+  const openTable = c ? `      <section class="container page-section" aria-labelledby="park-closed-title">
+        <h2 id="park-closed-title">${e(c.title)}</h2>
+${months.length ? `        ${c.pattern && today <= c.pattern.until ? `<p>${e(c.pattern.text)}</p>
+        ` : ""}<div class="holiday-table-wrap">
           <table class="holiday-table park-days">
-            <caption>${e(r.park_closed.caption)}</caption>
-            <thead><tr><th scope="col">2027</th><th scope="col" class="height-left">Open</th><th scope="col" class="height-left">Closed</th></tr></thead>
+            <caption>${e(c.caption)}</caption>
+            <thead><tr><th scope="col">${c.through.slice(0, 4)}</th><th scope="col" class="height-left">Open, as posted</th><th scope="col" class="height-left">Closed</th></tr></thead>
             <tbody>
-${months.map((m) => `              <tr><th scope="row">${m.month}${m.key === today.slice(0, 7) ? "<small>from today</small>" : ""}</th><td><strong>${dayRuns(m.open) || "None"}</strong><small>${dayCount(m.open)} days</small></td><td>${dayRuns(m.closed)}<small>${dayCount(m.closed)} days</small></td></tr>`).join("\n")}
+${months.map((m) => { const [o, on] = cell(m.open, "None"), [x, xn] = cell(m.closed, "None left"); return `              <tr><th scope="row">${m.month}${m.key === today.slice(0, 7) ? "<small>from today</small>" : m.key === c.through.slice(0, 7) ? `<small>to the ${Number(c.through.slice(8))}st</small>` : ""}</th><td><strong>${o}</strong>${on}</td><td>${x}${xn}</td></tr>`; }).join("\n")}
             </tbody>
           </table>
         </div>
-        <p class="holiday-note">${e(r.park_closed.note)} Source: ${sources(r.park_closed.facts)} (read ${e(mdy(readOn(r.park_closed.facts)))}).</p>
+        <p class="holiday-note">${e(c.note)} ` : `        <p>${e(c.over)}</p>
+        <p class="holiday-note">`}Source: ${sources(c.facts)} (read ${e(mdy(readOn(c.facts)))}).</p>
       </section>
+` : "";
+  // The same open days at the top of the answer box, for this month and the next.
+  const openTop = months.length ? `        <div class="park-days-top">
+          <p class="holiday-answer-figure"><span>Open days, as posted</span></p>
+          <ul>${months.slice(0, 2).map((m) => `<li><strong>${m.month}:</strong> ${dayRuns(m.open) || "none left"}</li>`).join("")}</ul>
+          <p class="height-all"><a href="#park-closed-title">See ${months.length > 2 ? "more months" : "closed days"}</a></p>
+        </div>
 ` : "";
   const t = r.tickets;
   const parts = ([adults, kids, free], price = t.adult) => [`${adults} at ${usd(price)}`, kids && `${kids} at ${usd(t.child)}`, free && `${free} free`].filter(Boolean).join(", ");
@@ -208,15 +219,15 @@ ${months.map((m) => `              <tr><th scope="row">${m.month}${m.key === tod
           <div>
           <p class="eyebrow">${e(r.place)} · Theme park</p>
           <h1>${e(r.h1)}</h1>
-          <p>${e((r.lead_dated ?? []).find(live)?.text ?? r.lead)}</p>
+          <p>${e(r.lead)}</p>
           <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(mdy(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
           </div>
           <!--park-hero-photo-->
           </div>
         </div>
       </section>
-      <section id="holiday-answer" class="container answer-box height-box" aria-label="What your child can ride">
-        <fieldset class="height-picker">
+      <section id="holiday-answer" class="container answer-box height-box" aria-label="${openTop ? "Open days, and what your child can ride" : "What your child can ride"}">
+${openTop}        <fieldset class="height-picker">
           <legend>How tall is your child, in inches?</legend>
 ${radios}
           <p class="height-hint">Between sizes? Round down. Two kids? Check both.</p>
