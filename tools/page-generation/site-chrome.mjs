@@ -300,7 +300,8 @@ export const FREE_MUSEUM_GUIDES = [
   ["free-museum-days/new-york-city.html", "New York City"],
   ["free-museum-days/houston.html", "Houston"],
   ["free-museum-days/san-francisco.html", "San Francisco"],
-  ["free-museum-days/los-angeles.html", "Los Angeles"]
+  ["free-museum-days/los-angeles.html", "Los Angeles"],
+  ["free-museum-days/denver.html", "Denver"]
 ];
 
 // Page lane (owner D88), template 2; tools/theme-parks.test.mjs keeps it equal to the pages that exist.

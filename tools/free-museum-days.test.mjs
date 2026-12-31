@@ -34,7 +34,7 @@ test("every dollar amount on a page is in the record's facts or a family-of-4 su
     const r = freeMuseumRecord(c);
     const known = new Set(facts(r).flatMap((f) => [...`${f.value} ${f.quote}`.matchAll(/\$?(\d+(?:\.\d+)?)/g)].map((m) => String(Number(m[1])))));
     for (const v of r.venues) if (v.price) {
-      for (const n of [v.price.adult, v.price.child]) if (n) assert.ok(known.has(String(Number(n))), `${c} ${v.id}: $${n} is not in a fact`);
+      for (const n of [v.price.adult, v.price.child, ...(v.price.kids ?? [])]) if (n) assert.ok(known.has(String(Number(n))), `${c} ${v.id}: $${n} is not in a fact`);
       known.add(String(Math.round(familyCost(v.price).n)));
       if (v.price.city) known.add(String(Math.round(familyCost(v.price).cityN)));
     }
@@ -71,6 +71,20 @@ test("San Francisco and Los Angeles: who gets in is on every row, and the de You
   assert.equal(la.venues.find((v) => v.id === "lacma").cost.text, "$90");
   assert.equal(freeMuseumData("los-angeles", "2027-03-10").venues.find((v) => v.id === "lacma").cost.text, "$50");
   assert.doesNotMatch(freeMuseumPage("los-angeles", "2027-01-01"), /Set an alarm/);
+});
+
+test("Denver: dates in order, no residency rule, one child price, and the zoo's impossible date is left out", () => {
+  const { days, venues } = freeMuseumData("denver", BUILD), html = freeMuseumPage("denver", BUILD);
+  assert.deepEqual(days.slice(0, 5).map((d) => [d.date, d.items.map((i) => i.v.id)]), [
+    ["2027-01-06", ["buffalo-bill"]], ["2027-01-08", ["zoo"]], ["2027-01-10", ["nature-science"]], ["2027-01-12", ["art-museum"]], ["2027-01-18", ["zoo", "botanic-gardens"]]]);
+  assert.ok(!days.some((d) => d.date === "2027-11-21")); // printed as a Saturday; it is a Sunday
+  for (const v of venues) assert.deepEqual([...new Set(v.free.map((o) => o.who))], ["everyone"], v.id);
+  assert.equal(venues.find((v) => v.id === "buffalo-bill").cost.text, "$14"); // 5-year-old free, 8-year-old $2
+  assert.equal(venues.find((v) => v.id === "nature-science").cost.text, "$98");
+  assert.match(html, /\$44 for Colorado residents/);
+  // Chatfield Farms is free for the winter only, so its row ends with the offer.
+  assert.match(html, /Chatfield Farms<small>/);
+  assert.doesNotMatch(freeMuseumPage("denver", "2027-03-01"), /Chatfield Farms<small>/);
 });
 
 test("passed dates drop off, unposted weekly dates are marked, and a page still builds when every offer has ended", () => {

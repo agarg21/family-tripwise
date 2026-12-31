@@ -9,7 +9,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 import { milesContributor } from "./contributors.mjs";
 import { easternDate } from "./sitemap.mjs";
 
-export const FREE_MUSEUM_CITIES = ["chicago", "new-york-city", "houston", "san-francisco", "los-angeles"];
+export const FREE_MUSEUM_CITIES = ["chicago", "new-york-city", "houston", "san-francisco", "los-angeles", "denver"];
 export const freeMuseumPath = (slug) => `free-museum-days/${slug}.html`;
 export const freeMuseumUrls = () => FREE_MUSEUM_CITIES.map((s) => `https://familytripwise.com/${freeMuseumPath(s)}`);
 export const freeMuseumRecord = (slug) => JSON.parse(readFileSync(new URL(`./free-museum-days/${slug}.json`, import.meta.url), "utf8"));
@@ -41,7 +41,8 @@ export function offerDates(offer) {
 
 export function familyCost(price) {
   if (!price) return null;
-  const sum = (p) => 2 * p.adult + 2 * (p.child ?? 0);
+  // `kids`: the prices of the 5- and the 8-year-old when they differ.
+  const sum = (p) => 2 * p.adult + (p.kids ? p.kids[0] + p.kids[1] : 2 * (p.child ?? 0));
   const plus = price.floor || price.from ? "+" : "";
   const n = sum(price);
   // `floor`: the museum posts no child price, so the figure is the 2 adults only. `city`: residents of the city itself pay less.
@@ -129,8 +130,8 @@ export function freeMuseumPage(slug, today = easternDate()) {
   };
   const saveRows = [...venues].sort((a, b) => (b.cost?.n ?? -1) - (a.cost?.n ?? -1)).map((v) => `              <tr><th scope="row">${link(v)}<small>${e(v.what)}</small><small class="holiday-when-inline">Next free: ${e(nextFree(v))}</small></th><td class="holiday-when">${e(nextFree(v))}</td><td class="holiday-cost">${v.cost ? `${e(v.cost.text)}${cityLine(v) ? `<small>${e(cityLine(v))}</small>` : ""}` : "<small>Price not posted</small>"}</td></tr>`).join("\n");
   const visitorCost = (x) => (x.cost === 0 ? "Free" : `$${Math.round(2 * x.adult + 2 * (x.child ?? 0))}`);
-  const visitorRows = r.visitors.rows.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${nb(e(x.note))}</small></th><td class="holiday-cost">${e(visitorCost(x))}</td></tr>`).join("\n");
-  const sources = (facts) => { const seen = new Map(); for (const f of facts) if (!seen.has(f.url)) seen.set(f.url, f.read); return [...seen].map(([u, read]) => `<a href="${e(u)}">${e(new URL(u).hostname.replace(/^www\./, ""))}</a> (read ${e(md(read))})`).join(", "); };
+  const visitorRows = r.visitors.rows.filter((x) => isLive(x, today)).map((x) => `              <tr><th scope="row">${e(x.name)}<small>${nb(e(x.note))}</small></th><td class="holiday-cost">${e(visitorCost(x))}</td></tr>`).join("\n");
+  const sources = (facts) => { const seen = new Map(); for (const f of facts) if (!seen.has(f.url)) seen.set(f.url, f); return [...seen].map(([u, f]) => `<a href="${e(u)}">${e(new URL(u).hostname.replace(/^www\./, ""))}</a> (read ${e(md(f.read))}${f.copy_undated ? ", saved copy without a date" : ""})`).join(", "); };
   const listed = (v) => v.days.filter((d) => v.free.some((o) => o.dates && offerDates(o).includes(d.date))).map((d) => d.date);
   const card = (v) => {
     const all = listed(v), special = v.days.filter((d) => d.special);

@@ -60,6 +60,7 @@ export const DESTINATIONS = {
   houston: { place: "Houston", photo: "houston-hmns-tyrannosaurus-morian-hall" },
   "san-francisco": { place: "San Francisco", photo: "san-francisco-conservatory-of-flowers" },
   "los-angeles": { place: "Los Angeles", photo: "los-angeles-nhm-tyrannosaurus-triceratops" },
+  denver: { place: "Denver", photo: "denver-nature-science-dimetrodon" },
   disneyland: { place: "Disneyland", photo: "disneyland-sleeping-beauty-castle-2019" },
   "walt-disney-world": { place: "Walt Disney World", photo: "walt-disney-world-cinderella-castle-2021" },
   "universal-orlando": { place: "Universal Orlando", photo: "universal-orlando-epic-universe-entrance-2025" },

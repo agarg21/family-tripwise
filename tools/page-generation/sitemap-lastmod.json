@@ -546,24 +546,28 @@
       "lastmod": "2026-12-31"
     },
     "free-museum-days/chicago.html": {
-      "sha256": "a9acc100e4a446cf244e3ccb2fbdc61a61188532387ecf4d3f534fbbf37064d1",
+      "sha256": "39d691d7c1bb6ee745a60d3af71f413cb3f41f490196e490ef9b4818b5601e51",
       "lastmod": "2026-12-31"
     },
     "free-museum-days/new-york-city.html": {
-      "sha256": "c6be9e3abde3ca65e1ff5925b2a6679fcb811154a36003b79fbade059c9113f9",
-      "lastmod": "2026-12-29"
+      "sha256": "90af09e64345ded63977bca50812b794018b9bd46dbd9b3ab9cedbca50c5bf84",
+      "lastmod": "2026-12-31"
     },
     "free-museum-days/houston.html": {
-      "sha256": "acc4d146d53f4dc3c2210a369e6c3d8317d3b4d4f407611f4a093fe5c103e0f0",
+      "sha256": "8552d1c25b8cfdc7ba4f786788cf1710cc02ac5aa76f7e01dbd17271db692968",
       "lastmod": "2026-12-31"
     },
     "free-museum-days/san-francisco.html": {
-      "sha256": "f68dcca82cc28ef9ed4a52bd71b1a8b8d36437a6d68117d061f447e2f681f500",
-      "lastmod": "2026-12-30"
+      "sha256": "a8f2193cc0225e6abe52a96d50d0ed438043d7d11028f29b72e663875cefbba7",
+      "lastmod": "2026-12-31"
     },
     "free-museum-days/los-angeles.html": {
-      "sha256": "dc4df2d311915411952654f20bf51ce60335743ed72093939640af0b7afea924",
-      "lastmod": "2026-12-29"
+      "sha256": "2372155c61282c8231f0f5d83f7c2ceea076712b633f6f64157a20b5c6d036a1",
+      "lastmod": "2026-12-31"
+    },
+    "free-museum-days/denver.html": {
+      "sha256": "583922c8558d02296d7941a994e5bd16620517b65c63f8839f08cff88d145784",
+      "lastmod": "2026-12-31"
     },
     "theme-parks/disneyland-with-small-kids.html": {
       "sha256": "18743ce9ab4d5f693df45a4bb028ca446b4a4db8c8818a3a5b9da99a924cac6d",

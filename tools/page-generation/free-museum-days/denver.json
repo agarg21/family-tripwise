@@ -1,0 +1,839 @@
+{
+ "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site. 'read' is the date of the copy the reader served; copy_undated marks a saved copy with no date.",
+ "slug": "denver",
+ "city": "Denver",
+ "state": "Colorado",
+ "city_label": "Colorado",
+ "read": "2026-12-31",
+ "adds": "Puts eight places' 2027 free days in one date order with what a family of 4 saves and how to book each, and shows that the museums' own pages set no residency rule; the 2027 list that ranks is grouped by museum, gives no savings and says most free days are for Colorado residents.",
+ "title": "Denver Free Museum Days 2027: Next Dates for Families",
+ "h1": "Free museum days in Denver: the next dates with kids",
+ "description": "Next free days at Denver's museums, zoo and gardens in 2027: dates, hours, what a family of 4 saves, and which need a ticket first.",
+ "lead": [
+  {
+   "until": "2027-12-14",
+   "text": "Denver's big museums, zoo and gardens each pick a few free days a year, and they aren't just for locals. Here are the next ones, and what you save."
+  },
+  {
+   "text": "Denver's 2027 free days have passed. Here is what's free on any day."
+  }
+ ],
+ "hero": {
+  "slug": "denver-nature-science-dimetrodon",
+  "position": "50% 55%",
+  "alt": "Skeletons of Dimetrodon, with its tall back spines, and Eryops at the Denver Museum of Nature & Science.",
+  "caption": "Dimetrodon and Eryops at the Denver Museum of Nature & Science."
+ },
+ "visitor_chip": {
+  "venue": "art-museum",
+  "label": "Kids free any open day",
+  "strong": "Denver Art Museum",
+  "small": "18 and under, wherever you live. It's closed on Wednesdays."
+ },
+ "small_kids": {
+  "venue": "nature-science",
+  "label": "Best with small kids",
+  "small": "The Discovery Zone is hands-on play for second grade and younger. No ticket needed; saves a family of 4 $98."
+ },
+ "bullets": [
+  {
+   "text": "<strong>Who gets in:</strong> anyone. Some local lists say Colorado residents only, but none of these museums' free-day pages sets that rule.",
+   "until": "2027-12-14"
+  },
+  {
+   "until": "2027-01-07",
+   "text": "<strong>Zoo tickets are online only.</strong> January 8 tickets came out December 29; January 18 tickets come out January 8."
+  },
+  {
+   "from": "2027-01-08",
+   "until": "2027-01-18",
+   "text": "<strong>Zoo tickets are online only.</strong> January 18 tickets came out January 8."
+  },
+  {
+   "from": "2027-01-19",
+   "until": "2027-02-21",
+   "text": "<strong>Zoo tickets are online only.</strong> February 21 tickets come out February 11."
+  },
+  {
+   "from": "2027-02-22",
+   "until": "2027-04-18",
+   "text": "<strong>Zoo tickets are online only.</strong> April 18 tickets come out April 8."
+  },
+  {
+   "until": "2027-11-26",
+   "text": "<strong>Book the Botanic Gardens too:</strong> it says its free days sell out."
+  },
+  {
+   "until": "2027-12-13",
+   "text": "<strong>No ticket needed:</strong> Nature &amp; Science. Walk in any time that day."
+  }
+ ],
+ "venues": [
+  {
+   "id": "nature-science",
+   "name": "Denver Museum of Nature & Science",
+   "short": "Nature & Science",
+   "what": "Dinosaurs, wildlife halls and hands-on play",
+   "url": "https://www.dmns.org/programs-and-events/freedays/",
+   "price": {
+    "adult": 27.95,
+    "child": 20.95,
+    "fact": "dmns-price",
+    "basis": "2 adults at $27.95 and 2 kids (3-18) at $20.95. Ages 0 to 2 don't need a ticket."
+   },
+   "kids": "The Discovery Zone has water play, a building area and a pretend kitchen, for second grade and younger. It shuts for 20 minutes of cleaning at 10:40am, 12:40pm and 2:40pm.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-10",
+      "2027-02-07"
+     ],
+     "hours": "9am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-03-05"
+     ],
+     "hours": "4pm-9pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-04-05",
+      "2027-04-25"
+     ],
+     "hours": "9am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-06-18"
+     ],
+     "hours": "9am-9pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-08-23",
+      "2027-09-19",
+      "2027-10-10"
+     ],
+     "hours": "9am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-11-06"
+     ],
+     "hours": "5pm-10pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-11-15",
+      "2027-12-13"
+     ],
+     "hours": "9am-5pm"
+    }
+   ],
+   "when_text": "Twelve dates in 2027, mostly Sundays and Mondays, 9am-5pm. March 5 and November 6 are evenings only.",
+   "book": "No booking. Walk up on a free day or night; only the extras need a ticket.",
+   "catch": [
+    {
+     "until": "2027-01-31",
+     "text": "The planetarium, the giant-screen theater and temporary exhibitions cost extra. Through January two bird halls are closed, and some halls close at 3pm."
+    },
+    {
+     "text": "The planetarium, the giant-screen theater and temporary exhibitions cost extra."
+    }
+   ],
+   "facts": [
+    {
+     "id": "dmns-free",
+     "value": "2027 free days and nights: Jan 10, Feb 7, Apr 5, Apr 25, Aug 23, Sep 19, Oct 10, Nov 15, Dec 13 9am-5pm; Mar 5 4-9pm; Jun 18 9am-9pm; Nov 6 5-10pm; no residency rule on the page",
+     "quote": "Sunday, Jan. 10, 9 a.m.-5 p.m.",
+     "url": "https://www.dmns.org/programs-and-events/freedays/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dmns-ticket",
+     "value": "no tickets needed for general admission; separate ticket for Sturm Infinity Theater, Gates Planetarium, temporary exhibitions",
+     "quote": "No tickets are needed for general Museum admission on these days.",
+     "url": "https://www.dmns.org/programs-and-events/freedays/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dmns-halls",
+     "value": "adjusted hours through January 2027: Northern & Rare Birds and Birds of the Americas Halls closed all day from Nov 9; Explore Colorado and South America Halls close 3pm daily from Nov 10; West Atrium closes 3pm daily from Nov 18",
+     "quote": "close at 3 p.m. daily starting Nov. 10",
+     "url": "https://www.dmns.org/programs-and-events/freedays/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dmns-price",
+     "value": "adult $27.95; youth 3-18 $20.95; senior $23.95",
+     "quote": "Youth (3-18): $20.95",
+     "url": "https://www.dmns.org/visit/pricing-and-discounts/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dmns-under3",
+     "value": "ages 0 to 2 need no ticket",
+     "quote": "Children ages 0 to 2",
+     "url": "https://www.dmns.org/purchase/tickets/general-admission/general-admission/",
+     "read": "2026-12-31",
+     "quote_is": "paraphrase by the page reader; re-read for the exact line"
+    },
+    {
+     "id": "dmns-zone",
+     "value": "Discovery Zone: water play, building station, pretend kitchen; second grade and younger; closed 10:40-11am, 12:40-1pm, 2:40-3pm for cleaning; closes 4pm Wednesdays",
+     "quote": "2nd grade and younger",
+     "url": "https://www.dmns.org/exhibitions/permanent-exhibitions/discovery-zone/",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "zoo",
+   "name": "Denver Zoo",
+   "short": "Denver Zoo",
+   "what": "Community Free Days, online tickets only",
+   "url": "https://denverzoo.org/free-days/",
+   "book_tag": "book online first",
+   "price": {
+    "adult": 27,
+    "child": 19,
+    "fact": "zoo-price",
+    "basis": "2 adults at $27 and 2 kids (3-15) at $19. Age 2 and under is free."
+   },
+   "kids": "Everyone needs a timed ticket, babies too. One person can book up to five. Parking is free.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-08",
+      "2027-01-18",
+      "2027-02-21",
+      "2027-04-18",
+      "2027-11-10",
+      "2027-11-13"
+     ],
+     "hours": "at your ticket time"
+    }
+   ],
+   "when_text": "Six dates we could confirm in 2027. The zoo also lists \"Saturday, Nov 21\", but that day is a Sunday, so we left it out.",
+   "book": "Tickets come out on the zoo's site ten days before each date: January 8 for January 18, February 11 for February 21, April 8 for April 18. The page gives no time of day.",
+   "catch": "No tickets at the gate. The free-day page says first come, first served; two other zoo pages still mention an online lottery, so check before release day.",
+   "facts": [
+    {
+     "id": "zoo-free",
+     "value": "2027: Fri Jan 8 (tickets released Dec 29), Mon Jan 18 (Jan 8), Sun Feb 21 (Feb 11), Sun Apr 18 (Apr 8), Wed Nov 10 (Oct 31), Sat Nov 13 (Nov 3), 'Saturday, Nov 21' (Nov 11; Nov 21, 2027 is a Sunday, left out)",
+     "quote": "Monday, Jan 18, 2027 (tickets released Jan 8)",
+     "url": "https://denverzoo.org/free-days/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "zoo-rules",
+     "value": "online only, first come first served, up to five tickets, timed ticket for all ages, for anyone in the community; no residency rule on the page",
+     "quote": "No tickets will be available at the Zoo entrance.",
+     "url": "https://denverzoo.org/free-days/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "zoo-price",
+     "value": "adult 16-64 $27; senior $24; youth 3-15 $19; 2 and under free with a ticket; daily 9am-4pm; page still says free days run through an online lottery",
+     "quote": "Youth (ages 3–15): $19",
+     "url": "https://denverzoo.org/hours-admission/",
+     "read": "2026-12-31",
+     "quote_is": "as laid out by the page reader"
+    },
+    {
+     "id": "zoo-faq",
+     "value": "free parking; free day tickets described as an online lottery",
+     "quote": "online lottery",
+     "url": "https://denverzoo.org/faq/",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "botanic-gardens",
+   "name": "Denver Botanic Gardens, York Street",
+   "short": "Botanic Gardens",
+   "what": "City gardens with a children's garden in season",
+   "url": "https://www.botanicgardens.org/events/free-days",
+   "book_tag": "book online first",
+   "price": {
+    "adult": 16.25,
+    "child": 12,
+    "fact": "dbg-price",
+    "basis": "2 adults at $16.25 and 2 kids (3-15) at $12. Age 2 and under is free."
+   },
+   "kids": [
+    {
+     "until": "2027-02-28",
+     "text": "The Mordecai Children's Garden is closed for winter; its season runs March 1 to September 30."
+    },
+    {
+     "until": "2027-09-30",
+     "text": "The Mordecai Children's Garden suits ages 1 to 8. Its season runs March 1 to September 30, and it's included."
+    },
+    {
+     "text": "The Mordecai Children's Garden is closed until spring; its season runs March 1 to September 30."
+    }
+   ],
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-18",
+      "2027-02-20",
+      "2027-03-08",
+      "2027-04-22",
+      "2027-06-19",
+      "2027-07-19",
+      "2027-08-31",
+      "2027-11-26"
+     ]
+    }
+   ],
+   "when_text": "Eight dates in 2027, during regular garden hours. Those change by season, so check the day's hours when you book.",
+   "book": "Register online. Tickets are released on the 1st of the month, three months at a time. The same dates are free at Chatfield Farms, with its own registration.",
+   "catch": "The garden says free days sell out, and then there are no tickets at the gate.",
+   "facts": [
+    {
+     "id": "dbg-free",
+     "value": "2027 free days for York Street and Chatfield Farms: Jan 18, Feb 20, Mar 8, Apr 22, Jun 19, Jul 19, Aug 31, Nov 26; regular hours only; released on the 1st, three months at a time; no residency rule on the page",
+     "quote": "This event will sell out; please get your tickets in advance.",
+     "url": "https://www.botanicgardens.org/events/free-days",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dbg-price",
+     "value": "York Street adult $16.25; child 3-15 $12; 2 and under free; timed entry, reserve ahead",
+     "quote": "Adults: $16.25",
+     "url": "https://www.botanicgardens.org/tickets-log",
+     "read": "2026-12-30",
+     "quote_is": "as laid out by the page reader"
+    },
+    {
+     "id": "dbg-kids",
+     "value": "Mordecai Children's Garden closed for the season, March 1 to Sept 30; ages 12 months to eight years; included with admission",
+     "quote": "Closed for the season; reopens March 1 – Sept. 30.",
+     "url": "https://www.botanicgardens.org/york-street/mordecai-childrens-garden",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "art-museum",
+   "name": "Denver Art Museum",
+   "short": "Denver Art Museum",
+   "what": "Free day most months, usually a Tuesday",
+   "url": "https://www.denverartmuseum.org/en/free-days-dam",
+   "price": {
+    "adult": 27,
+    "child": 0,
+    "city": {
+     "adult": 22,
+     "child": 0
+    },
+    "fact": "dam-price",
+    "basis": "2 adults at $27, or $22 for Colorado residents; $3 more each on Fridays, weekends and holidays. Kids 18 and under are free every day."
+   },
+   "kids": "Strollers are free to borrow. On the third Thursday of the month, October to May, Create & Play runs 10am-noon for ages 0-5.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "hours": "10am-8pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-04-25"
+     ],
+     "hours": "10am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-05-11",
+      "2027-06-08"
+     ],
+     "hours": "10am-8pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-07-30"
+     ]
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-08-10"
+     ],
+     "hours": "10am-8pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-09-11"
+     ],
+     "hours": "10am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-10-12"
+     ],
+     "hours": "10am-8pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-11-06"
+     ],
+     "hours": "10am-10pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-12-14"
+     ],
+     "hours": "10am-8pm"
+    }
+   ],
+   "when_text": "Twelve dates in 2027. The Tuesdays run late, 10am-8pm.",
+   "book": "Reserving online is encouraged, and there are some walk-in tickets. Kids need a free ticket too.",
+   "catch": "Special exhibitions need a paid ticket. Kids never pay for the main galleries, so a free day saves only the adult tickets.",
+   "facts": [
+    {
+     "id": "dam-free",
+     "value": "2027: Tue Jan 12, Feb 9, Mar 9, May 11, Jun 8, Aug 10, Oct 12, Dec 14; Sun Apr 25; Fri Jul 30; Sat Sep 11; Sat Nov 6 10am-10pm; special exhibitions not included; no residency rule on the page",
+     "quote": "Visitors are encouraged to reserve tickets in advance online",
+     "url": "https://www.denverartmuseum.org/en/free-days-dam",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dam-jan",
+     "value": "January 12, 2027, 10am-8pm; all visitors; DIVA $15 that day",
+     "quote": "SCFD Free Day January 2027",
+     "url": "https://www.denverartmuseum.org/en/calendar/scfd-free-day-january",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dam-price",
+     "value": "Colorado adult $22 or $25, others $27 or $30 (higher price Fri-Sun and holidays, our reading); 18 and under free; Tue 10am-8pm, Sun, Mon, Thu, Fri, Sat 10am-5pm, closed Wednesday",
+     "quote": "Youth 18 & under: Free",
+     "url": "https://www.denverartmuseum.org/en/plan-your-visit",
+     "read": "2026-12-30"
+    },
+    {
+     "id": "dam-kids",
+     "value": "youth 18 and under free every day, no residency rule",
+     "quote": "free to all visitors age 18 and under every day",
+     "url": "https://www.denverartmuseum.org/en/free-kids",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dam-faq",
+     "value": "children need a free ticket; strollers free to borrow; limited walk-in tickets on free days",
+     "quote": "Admission is always free for members and youth 18 and under",
+     "url": "https://www.denverartmuseum.org/en/faq",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "dam-play",
+     "value": "Create & Play, ages 0-5, 10am-12pm third Thursday, October to May",
+     "quote": "Create & Play",
+     "url": "https://www.denverartmuseum.org/en/family-programs",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "clyfford-still",
+   "name": "Clyfford Still Museum",
+   "short": "Clyfford Still",
+   "what": "Big, bold paintings, with a hands-on studio",
+   "url": "https://clyffordstillmuseum.org/plan-your-visit/free-days/",
+   "price": {
+    "adult": 18,
+    "child": 0,
+    "city": {
+     "adult": 15,
+     "child": 0
+    },
+    "fact": "still-price",
+    "basis": "2 adults at $18, or $15 for Colorado residents. Kids 17 and under are free every day."
+   },
+   "kids": "The Open Studio lets kids of any age try out art materials. Maker Mornings are for ages 15 months to 8 years.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-04-25",
+      "2027-06-13",
+      "2027-07-25"
+     ],
+     "hours": "10am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-11-06"
+     ]
+    }
+   ],
+   "when_text": "Four dates in 2027. On Pay-What-You-Wish days, usually the first Friday of the month, an adult ticket is $1.",
+   "book": "Reserve online about a week ahead.",
+   "catch": [
+    {
+     "until": "2027-02-26",
+     "text": "The museum is closed February 15-26 while it changes exhibitions."
+    },
+    {
+     "text": "Kids never pay, so a free day saves only the adult tickets."
+    }
+   ],
+   "facts": [
+    {
+     "id": "still-free",
+     "value": "2027: Sun Apr 25, Sun Jun 13, Sun Jul 25, Sat Nov 6; Tue-Sun 10am-5pm; closed Feb 15-26; online registration opens about a week before; no residency rule on the page",
+     "quote": "Sunday, April 25, 2027: Día del Niño",
+     "url": "https://clyffordstillmuseum.org/plan-your-visit/free-days/",
+     "read": "2026-12-30"
+    },
+    {
+     "id": "still-price",
+     "value": "adult $15 Colorado, $18 others; 17 and under free",
+     "quote": "17 and under: Free",
+     "url": "https://clyffordstillmuseum.org/plan-your-visit/hours-and-tickets/",
+     "read": "2026-12-31",
+     "quote_is": "as laid out by the page reader"
+    },
+    {
+     "id": "still-pwyw",
+     "value": "pay what you wish: Jan 8, then the first Friday of each month in 2027; adult tickets $1 online; 17 and under free",
+     "quote": "January 8",
+     "url": "https://clyffordstillmuseum.org/plan-your-visit/pay-what-you-wish-days/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "still-kids",
+     "value": "Maker Mornings ages 15 months to 8 years; The Making Space, now Open Studio, all ages",
+     "quote": "Infant Art Crawl",
+     "url": "https://clyffordstillmuseum.org/educators-families/families/",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "railroad",
+   "name": "Colorado Railroad Museum",
+   "short": "Railroad Museum",
+   "what": "Train museum in Golden",
+   "url": "https://coloradorailroadmuseum.org/event/scfd-free-admission-day-3/",
+   "book_tag": "book online first",
+   "price": {
+    "adult": 12,
+    "child": 5,
+    "fact": "rail-price",
+    "basis": "2 adults at $12 and 2 kids (2-17) at $5. Under 2 is free."
+   },
+   "kids": "Train rides run 10am-3pm that day and cost extra: $5 an adult, $2 a child.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-03-11"
+     ],
+     "hours": "9am-5pm"
+    }
+   ],
+   "when_text": "Thursday, March 11, 9am-5pm. The museum says it picks a few Thursdays a year; this is the only 2027 date we found.",
+   "book": "Reserve online ahead of time. The museum requires it because past free days had long lines.",
+   "catch": "Free entry covers the grounds and exhibits, not the train ride.",
+   "facts": [
+    {
+     "id": "rail-free",
+     "value": "Thursday March 11, 2027, 9am-5pm; free general admission for all visitors; advance online reservation required; train rides 10am-3pm, $5 adults, $2 children 2-17",
+     "quote": "free general admission to all visitors",
+     "url": "https://coloradorailroadmuseum.org/event/scfd-free-admission-day-3/",
+     "read": "2026-12-31",
+     "quote_is": "paraphrase by the page reader; re-read for the exact line"
+    },
+    {
+     "id": "rail-days",
+     "value": "select Thursdays; only March 11, 2027 listed; reservation required after long lines and parking overflow",
+     "quote": "select Thursdays throughout the year",
+     "url": "https://coloradorailroadmuseum.org/free-admission-days/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "rail-price",
+     "value": "adult $12; child 2-17 $5; under 2 no ticket; closed Mondays; Golden",
+     "quote": "Child (ages 2-17): $5",
+     "url": "https://coloradorailroadmuseum.org/plan-your-visit/",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "buffalo-bill",
+   "name": "Buffalo Bill Museum and Grave",
+   "short": "Buffalo Bill Museum",
+   "what": "Wild West museum on Lookout Mountain, Golden",
+   "url": "https://buffalobill.org/events-public-programs/",
+   "price": {
+    "adult": 6,
+    "kids": [
+     0,
+     2
+    ],
+    "fact": "bb-price",
+    "basis": "2 adults at $6 and the 8-year-old at $2, the prices from January 1, 2027. Age 5 and under is free."
+   },
+   "kids": "The gravesite and the mountain park around it are free any day.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-01-06",
+      "2027-02-03",
+      "2027-03-03",
+      "2027-04-07"
+     ],
+     "hours": "10am-5pm"
+    }
+   ],
+   "when_text": "First Wednesday of the month, January to April, 10am-5pm.",
+   "book": "No booking for a family; groups of 10 or more should reserve.",
+   "catch": "It's a small saving, so go for the mountain as much as the museum.",
+   "facts": [
+    {
+     "id": "bb-free",
+     "value": "first Wednesday, November through April; January 6, February 3, March 3, April 7, 2027; groups of 10 or more reserve; no residency rule on the page",
+     "quote": "Free dates in 2027 are January 6, February 3, March 3, and April 7.",
+     "url": "https://buffalobill.org/events-public-programs/",
+     "read": "2026-12-31"
+    },
+    {
+     "id": "bb-price",
+     "value": "from January 1, 2027: adult 18-64 $6; child 6-17 $2; ages 5 and under free; winter Tue-Sun 10am-5pm; gravesite and Lookout Mountain Park amenities free",
+     "quote": "Children (6–17): $2",
+     "url": "https://buffalobill.org/visit-us/hours-and-admission/",
+     "read": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "wings",
+   "name": "Wings Over the Rockies Air & Space Museum",
+   "short": "Wings Over the Rockies",
+   "what": "Air and space museum in Lowry",
+   "url": "https://wingsmuseum.org/events/scfd-free-day/",
+   "price": null,
+   "price_note": "The museum's pages we read don't show the regular ticket price.",
+   "free": [
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-02-18"
+     ],
+     "hours": "10am-5pm"
+    },
+    {
+     "who": "everyone",
+     "dates": [
+      "2027-04-29"
+     ]
+    }
+   ],
+   "when_text": "February 18, 10am-5pm, then April 29.",
+   "book": "Its page has a link to get the free ticket.",
+   "catch": "Both dates are Thursdays, so school may be in the way.",
+   "facts": [
+    {
+     "id": "wings-free",
+     "value": "Thursday February 18, 2027, 10am-5pm, Air & Space Museum, 7711 East Academy Blvd; next April 29; free ticket link; no residency rule on the page",
+     "quote": "Join us next time on April 29!",
+     "url": "https://wingsmuseum.org/events/scfd-free-day/",
+     "read": "2026-12-31"
+    }
+   ]
+  }
+ ],
+ "visitors": {
+  "title": "Free or cheap on any day",
+  "intro": "No free day that fits? Some of these never charge, and at the art museums only the adults pay:",
+  "rows": [
+   {
+    "name": "Chatfield Farms",
+    "cost": 0,
+    "until": "2027-02-28",
+    "note": "Free daytime entry through February 28; reserve a ticket. Saturday to Wednesday 9am-3pm, Thursday 9am-noon.",
+    "facts": [
+     "chatfield"
+    ]
+   },
+   {
+    "name": "Hammond's Candies factory tour",
+    "cost": 0,
+    "note": "Watch candy being made. Tours run every 30 minutes, Monday to Saturday, 9:15am-2:15pm. Book a day ahead.",
+    "facts": [
+     "hammonds"
+    ]
+   },
+   {
+    "name": "Dinosaur Ridge trail",
+    "cost": 0,
+    "note": "Walk or bike the fossil trail in Morrison. Parking and the kids' dig areas are free too. About 2 miles round trip, half of it uphill.",
+    "facts": [
+     "dino"
+    ]
+   },
+   {
+    "name": "Colorado State Capitol",
+    "cost": 0,
+    "note": "Free guided tours, Monday to Friday, on the hour 10am-3pm.",
+    "facts": [
+     "capitol"
+    ]
+   },
+   {
+    "name": "Clyfford Still Museum",
+    "adult": 18,
+    "child": 0,
+    "note": "17 and under free; 2 adults at $18, or $1 each on Pay-What-You-Wish Fridays. Closed Mondays.",
+    "facts": [
+     "still-price",
+     "still-pwyw"
+    ]
+   },
+   {
+    "name": "Denver Art Museum",
+    "adult": 27,
+    "child": 0,
+    "note": "18 and under free; 2 adults at $27 from out of state, or $30 on Fridays, weekends and holidays. Closed Wednesdays.",
+    "facts": [
+     "dam-price"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "id": "chatfield",
+    "value": "daytime admission free Nov. 2, 2026 - Feb. 28, 2027, ticket reservation asked; Sat-Wed 9am-3pm, Thu 9am-noon, closed Friday",
+    "quote": "Chatfield Farms daytime admission is free Nov. 2, 2026 - Feb. 28, 2027",
+    "url": "https://www.botanicgardens.org/chatfield-farms",
+    "read": "2026-12-31"
+   },
+   {
+    "id": "hammonds",
+    "value": "free factory tours, Mon-Sat 9:15am-2:15pm, every 30 minutes, book 24 hours ahead; 5735 Washington Street",
+    "quote": "30 MIN WHEELCHAIR ACCESSIBLE",
+    "url": "https://hammondscandies.com/pages/factory-tours-new",
+    "read": "2026-12-31"
+   },
+   {
+    "id": "dino",
+    "value": "walking the trail free, daily; free parking; children's outdoor dig areas free; about 2 miles round trip, half uphill",
+    "quote": "about 2 miles round trip",
+    "url": "https://dinoridge.org/visit-dinosaur-ridge/faqs/",
+    "read": "2026-12-31",
+    "copy_undated": true,
+    "quote_is": "paraphrase by the page reader; re-read for the exact line"
+   },
+   {
+    "id": "capitol",
+    "value": "free guided tours Mon-Fri on the hour 10am-3pm; closed weekends and most federal holidays",
+    "quote": "Free guided tours",
+    "url": "https://content.leg.colorado.gov/content/tour-information",
+    "read": "2026-12-27"
+   }
+  ]
+ },
+ "unconfirmed_title": "No free day, no dates yet, or locals only",
+ "unconfirmed_intro": "Kids' favorites that didn't make the list above. Costs are for 2 adults and 2 kids (5 and 8).",
+ "unconfirmed": [
+  {
+   "text": "<strong>Children's Museum of Denver: $79.</strong> No free museum day. Its outdoor Joy Park is free on five Friday evenings, May 21 to September 17. <a href=\"https://www.mychildsmuseum.org/visit\">Hours and tickets</a>",
+   "until": "2027-09-17",
+   "fact": {
+    "id": "cmd",
+    "value": "ages 2-59 $19.75; age 1 $17.75; under 1 free; Joy Park only, free 4:30-8pm May 21, June 18, July 16, August 20, September 17, 2027; family of 4 $79",
+    "quote": "Ages 2 to 59: $19.75",
+    "url": "https://www.mychildsmuseum.org/visit",
+    "read": "2026-12-31",
+    "copy_undated": true,
+    "quote_is": "as laid out by the page reader"
+   }
+  },
+  {
+   "text": "<strong>Butterfly Pavilion (Westminster): about $68.</strong> Its ticket page lists no free day. Under 2 is free. <a href=\"https://butterflies.org/hours-and-admission/\">Hours and tickets</a>",
+   "fact": {
+    "id": "butterfly",
+    "value": "adult 13-64 $19.45; child 2-12 $14.45; under 2 free; no free days listed; family of 4 $67.80, about $68",
+    "quote": "Children (2-12): $14.45",
+    "url": "https://butterflies.org/hours-and-admission/",
+    "read": "2026-12-31"
+   }
+  },
+  {
+   "text": "<strong>Four Mile Historic Park:</strong> free one Friday a month in 2026. Its 2027 dates weren't posted when we read it. <a href=\"https://www.fourmilepark.org/plan-your-visit/hours-admission/\">Check for new dates</a>",
+   "until": "2027-02-28",
+   "fact": {
+    "id": "fourmile",
+    "value": "2026 SCFD free days, mostly the fourth Friday, 10am-4pm; no 2027 dates",
+    "quote": "2026 SCFD free days",
+    "url": "https://www.fourmilepark.org/plan-your-visit/hours-admission/",
+    "read": "2026-12-31"
+   }
+  },
+  {
+   "text": "<strong>Denver Firefighters Museum:</strong> ran free Saturdays in 2026; no 2027 dates yet. A normal day costs $36. <a href=\"https://denverfirefightersmuseum.org/free-days-at-the-museum\">Check for new dates</a>",
+   "until": "2027-02-28",
+   "fact": {
+    "id": "fire",
+    "value": "2026 free days only on the page; adult $10, child 3-12 $8; family of 4 $36 (prices from /plan-your-visit, read the same day)",
+    "quote": "Free admission for all guests",
+    "url": "https://denverfirefightersmuseum.org/free-days-at-the-museum",
+    "read": "2026-12-31"
+   }
+  },
+  {
+   "text": "<strong>Molly Brown House:</strong> free 4pm-7pm on the first Thursday of the month, but only for residents of seven Denver-area counties. <a href=\"https://mollybrown.org/plan-your-visit/\">Which counties</a>",
+   "fact": {
+    "id": "molly",
+    "value": "first Thursday 4-7pm free for residents of Adams, Arapahoe, Boulder, Broomfield, Denver, Douglas and Jefferson counties",
+    "quote": "first-come, first-served",
+    "url": "https://mollybrown.org/plan-your-visit/",
+    "read": "2026-12-30"
+   }
+  }
+ ],
+ "links_title": "More Colorado days out with kids",
+ "links": [
+  [
+   "../ski/winter-park-conditions.html",
+   "Winter Park snow and lifts today"
+  ],
+  [
+   "../ski/keystone-conditions.html",
+   "Keystone snow and lifts today"
+  ],
+  [
+   "../ski/breckenridge-conditions.html",
+   "Breckenridge snow and lifts today"
+  ]
+ ]
+}
