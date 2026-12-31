@@ -309,7 +309,8 @@ export const THEME_PARK_GUIDES = [
   ["theme-parks/walt-disney-world-with-small-kids.html", "Walt Disney World"],
   ["theme-parks/universal-orlando-with-small-kids.html", "Universal Orlando"],
   ["theme-parks/dollywood-with-small-kids.html", "Dollywood"],
-  ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"]
+  ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"],
+  ["theme-parks/universal-kids-resort-with-small-kids.html", "Universal Kids Resort"]
 ];
 
 // Page lane (owner D88), template 3; tools/flying-with-a-baby.test.mjs keeps it equal to the pages that exist.

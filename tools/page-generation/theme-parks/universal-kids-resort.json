@@ -1,0 +1,453 @@
+{
+  "quote_basis": "Quotes are as the page reader returned them, under 15 words; no page text is copied to the site.",
+  "slug": "universal-kids-resort",
+  "park": "Universal Kids Resort",
+  "resort": "Universal",
+  "place": "Frisco, Texas, near Dallas",
+  "read": "2026-12-31",
+  "adds": "The posted closed days for January to April 2027 as a list of open days, next to a height picker built from Universal's own safety guide. A ranking family guide lists rides that aren't in that guide, and no result we saw puts closed days, heights and the age-2 ticket rule on one page.",
+  "title": "Universal Kids Resort Height Requirements and Closed Days",
+  "h1": "Universal Kids Resort: rides by height, and which days it's closed",
+  "description": "Universal Kids Resort in Frisco, Texas: pick your child's height to see their rides, the days the park is closed this winter, and the age when a ticket starts.",
+  "lead": "Universal's park for ages 3 to 8, near Dallas. Pick your child's height to see their rides. It doesn't open every day, so check the date before you book.",
+  "lead_dated": [
+    {
+      "until": "2027-01-31",
+      "text": "Universal's park for ages 3 to 8, near Dallas. Check the date first: it opens on only 20 days in January and February 2027. Then pick your child's height."
+    },
+    {
+      "from": "2027-02-01",
+      "until": "2027-02-26",
+      "text": "Universal's park for ages 3 to 8, near Dallas. Check the date first: it opens on only 9 days in February 2027. Then pick your child's height."
+    }
+  ],
+  "hero": {
+    "slug": "frisco-texas-water-tower-2026",
+    "position": "50% 14%",
+    "alt": "The old white water tower with the word Frisco on it, in Frisco, Texas, in October 2026.",
+    "caption": "The water tower in Frisco, the park's home city, in October 2026. We found no free photo of the park itself."
+  },
+  "parks": [
+    "Universal Kids Resort"
+  ],
+  "bands": [
+    29,
+    30,
+    36,
+    39,
+    40,
+    42,
+    48
+  ],
+  "default_band": 36,
+  "show_any_below": 48,
+  "rides": [
+    {
+      "name": "Barnacle Bus",
+      "park": "Universal Kids Resort",
+      "min": 30,
+      "with14": 48
+    },
+    {
+      "name": "Shrek & Fiona's Happily Ogre After",
+      "park": "Universal Kids Resort",
+      "min": 30,
+      "with14": 48
+    },
+    {
+      "name": "Bello Bay Golf Cart Derby",
+      "park": "Universal Kids Resort",
+      "min": 36,
+      "with14": 48
+    },
+    {
+      "name": "Bobbing Barrels",
+      "park": "Universal Kids Resort",
+      "min": 36,
+      "with14": 48,
+      "note": "riders get wet; no babies in arms"
+    },
+    {
+      "name": "Hair in the Clouds",
+      "park": "Universal Kids Resort",
+      "min": 36,
+      "with14": 48
+    },
+    {
+      "name": "Mrs. Puff's Boating School",
+      "park": "Universal Kids Resort",
+      "min": 36,
+      "with14": 48,
+      "max": 76
+    },
+    {
+      "name": "Pteranodrop",
+      "park": "Universal Kids Resort",
+      "min": 36,
+      "with14": 48
+    },
+    {
+      "name": "Rhonda's TrollsFest Express",
+      "park": "Universal Kids Resort",
+      "min": 36,
+      "with14": 48,
+      "note": "roller coaster"
+    },
+    {
+      "name": "Jurassic World: Cretaceous Coaster",
+      "park": "Universal Kids Resort",
+      "min": 39,
+      "with14": 48,
+      "note": "roller coaster"
+    },
+    {
+      "name": "Bello Bay Cruise",
+      "park": "Universal Kids Resort",
+      "min": 40,
+      "with14": 48,
+      "note": "riders get wet"
+    },
+    {
+      "name": "Swings Over Del Mar",
+      "park": "Universal Kids Resort",
+      "min": 42,
+      "with14": 48
+    }
+  ],
+  "any_height": {
+    "Universal Kids Resort": [
+      {
+        "name": "Jellyfish Fields Jamboree",
+        "with14": 48
+      },
+      {
+        "name": "Mr. DNA's Double Helix Spin",
+        "with14": 54
+      }
+    ]
+  },
+  "any_picks": {
+    "Universal Kids Resort": [
+      "Jellyfish Fields Jamboree",
+      "Mr. DNA's Double Helix Spin"
+    ]
+  },
+  "older_note": "both need someone 14 or older with a small child",
+  "park_closed": {
+    "title": "Which days is the park open?",
+    "facts": [
+      "closures"
+    ],
+    "through": "2027-04-30",
+    "ranges": [
+      [
+        "2027-01-06",
+        "2027-01-08"
+      ],
+      [
+        "2027-01-11",
+        "2027-01-14"
+      ],
+      [
+        "2027-01-19",
+        "2027-01-31"
+      ],
+      [
+        "2027-02-01",
+        "2027-02-11"
+      ],
+      [
+        "2027-02-17",
+        "2027-02-19"
+      ],
+      [
+        "2027-02-22",
+        "2027-02-26"
+      ],
+      [
+        "2027-03-02",
+        "2027-03-03"
+      ],
+      [
+        "2027-04-06",
+        "2027-04-07"
+      ],
+      [
+        "2027-04-13",
+        "2027-04-14"
+      ],
+      [
+        "2027-04-20",
+        "2027-04-21"
+      ]
+    ],
+    "caption": "Universal's posted closing dates, turned into open days. Dates can change.",
+    "note": "Universal says it may add more closed days. Check its calendar for your date and that day's hours before you buy tickets or flights."
+  },
+  "heights_caption": "Minimum height at Universal Kids Resort, in inches.",
+  "heights_facts": [
+    "heights"
+  ],
+  "also": "Under 48 inches, a child also needs someone 14 or older with them on every ride (under 54 inches on Mr. DNA's Double Helix Spin).",
+  "any_title": "Rides with no minimum height",
+  "any_facts": [
+    "heights",
+    "companion"
+  ],
+  "any_note": "Your child still has to sit up without help, as on every ride here.",
+  "closures_line": "Universal says a ride can close without notice.",
+  "bullets": [
+    {
+      "until": "2027-01-31",
+      "text": "<strong>Closed a lot this winter:</strong> Universal lists 39 closed days in January and February. <a href=\"#park-closed-title\">See the open days</a>."
+    },
+    {
+      "from": "2027-02-01",
+      "until": "2027-02-26",
+      "text": "<strong>Closed a lot this month:</strong> Universal lists 19 closed days in February. <a href=\"#park-closed-title\">See the open days</a>."
+    },
+    "<strong>Under 36 inches:</strong> 4 of the 13 rides, or 2 if your child is under 30 inches. The <a href=\"#tips-title\">playgrounds and water play</a> have no minimum height.",
+    "<strong>Ticket from age 2:</strong> only children younger than 2 get in free. At Universal Orlando, age 2 is still free.",
+    "<strong>On every ride:</strong> your child must sit up without help and, under 48 inches, have someone 14 or older along.",
+    "<strong>Stroller:</strong> bring yours, or rent a double for $15 a day."
+  ],
+  "stroller": {
+    "title": "Strollers: rent or bring?",
+    "verdict": "Bring yours if you can. If not, a double rents for $15 a day and you can book it ahead.",
+    "caption": "Rental price in Visit Frisco's park guide.",
+    "rows": [
+      [
+        "Rent a double stroller",
+        "$15 a day"
+      ],
+      [
+        "Bring your own",
+        "No rental fee"
+      ]
+    ],
+    "notes": [
+      "The guide gives no price for a single stroller, so ask if you want one.",
+      "There is stroller parking around the park, Visit Frisco says. We found no size limit on the pages we read."
+    ],
+    "facts": [
+      "stroller",
+      "stroller-parking"
+    ]
+  },
+  "tickets": {
+    "facts": [
+      "under-2",
+      "one-day",
+      "parking"
+    ],
+    "adult": 49.99,
+    "intro": "From age 2. That is a year earlier than at Universal Orlando.",
+    "ages_caption": "Who needs a ticket.",
+    "ages": [
+      [
+        "Younger than 2",
+        "Free"
+      ],
+      [
+        "Age 2 and up",
+        "Ticket needed"
+      ]
+    ],
+    "caption": "One day, before tax, at the lowest price in Visit Frisco's guide. Our sums.",
+    "total_head": "From",
+    "rows": [
+      [
+        "Family of 4, both kids 2 or older",
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        "Family of 4, one child younger than 2",
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    ],
+    "note": "One-day tickets start at $49.99 plus tax, and the price depends on the date. Regular parking is $20 plus tax, and the park doesn't take cash."
+  },
+  "dated_notes": [
+    {
+      "until": "2027-01-06",
+      "section": "tickets",
+      "fact": "explorer",
+      "text": "<strong>Explorer Ticket when we checked (Dec 31, 2026):</strong> $69.99, on sale until January 6, for Sunday to Thursday visits through March 11, 2027, in <a href=\"https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort\">Visit Frisco's guide</a>. The park is closed on most of those days in January and February, so compare your dates with the open days above first."
+    }
+  ],
+  "tips_title": "Playgrounds, water play and baby rooms",
+  "tips": [
+    [
+      "Playgrounds",
+      "No minimum height. Universal's guide gives an age range for each. Trolls Critter Crawl: ages 2-5. Shrek's Swamp Rompin' Stomp: ages 2-12. Poppy's Playland, Paddock Play and Jurassic World Lookout Tower: ages 5-12."
+    ],
+    [
+      "Water play",
+      "Pineapple Paradise, Minions Water Play and Shrek's Swamp Splash & Smash. No minimum height. Bring your own towels. We found nothing on whether they run in winter, so ask before you pack swimsuits."
+    ],
+    [
+      "Nursing and quiet rooms",
+      "In both Family Services spots: Isle of Curiosity and Puss in Boots Del Mar."
+    ],
+    [
+      "Food and water",
+      "Most outside food isn't allowed. You can bring up to 2 liters of bottled water per person, and refill empty bottles inside."
+    ]
+  ],
+  "tips_facts": [
+    "play",
+    "family-services",
+    "towels",
+    "food"
+  ],
+  "check_line": "heights come from Universal's safety guide, in effect since July 1, 2026, and closed days from Universal's vacation booking page. Universal's own ticket and calendar pages wouldn't load for us, so ticket ages, ticket prices and stroller prices come from Visit Frisco, the city's tourism office. All read Dec 31, 2026.",
+  "links_title": "Plan the rest of the trip",
+  "links": [
+    [
+      "universal-orlando-with-small-kids.html",
+      "Universal Orlando with small kids: rides by height"
+    ],
+    [
+      "../things-to-do/san-antonio-with-kids.html",
+      "Things to do in San Antonio with kids"
+    ],
+    [
+      "../free-museum-days/houston.html",
+      "Free museum days in Houston"
+    ],
+    [
+      "../flying-with-a-baby/american.html",
+      "Flying American with a baby"
+    ],
+    [
+      "../flying-with-a-baby/southwest.html",
+      "Flying Southwest with a baby"
+    ]
+  ],
+  "facts": [
+    {
+      "id": "heights",
+      "label": "Universal Kids Resort: safety guide",
+      "value": "Effective July 1, 2026. Barnacle Bus 30; Shrek & Fiona's Happily Ogre After 30; Bello Bay Golf Cart Derby 36; Bobbing Barrels 36; Hair in the Clouds 36; Mrs. Puff's Boating School 36; Pteranodrop 36; Rhonda's TrollsFest Express 36; Jurassic World: Cretaceous Coaster 39; Bello Bay Cruise 40; Swings Over Del Mar 42. Mrs. Puff's Boating School also has a top limit of 76. No minimum height: Jellyfish Fields Jamboree (companion under 48 in); Mr. DNA's Double Helix Spin (companion under 54 in). Every other ride needs a supervising companion under 48 in. Children under 48 in must sit upright unassisted on all rides. Bobbing Barrels: no hand-held infants, no lap sitting. Bobbing Barrels and Bello Bay Cruise: riders get wet. Rhonda's TrollsFest Express and Cretaceous Coaster are high-speed coasters. Parks and attractions may close for weather or other reasons without notice. Read in three copies of the same guide; all agree",
+      "quote": "must be able to sit upright unassisted on all rides",
+      "url": "https://www.universalkidsresort.com/contentdata/ukrfr/en/us/files/Documents/universal-kids-resort-riders-safety-guide.pdf",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "companion",
+      "label": "Universal Kids Resort: safety guide",
+      "value": "supervising companion is 14 or older and meets the ride's other rules",
+      "quote": "someone who is 14 years of age or older",
+      "url": "https://www.universalkidsresort.com/contentdata/ukrfr/en/us/files/Documents/universal-kids-resort-riders-safety-guide.pdf",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "closures",
+      "label": "Universal: hotel and park closing dates",
+      "value": "seasonal park. Closed in 2027: January 6-8, 11-14, 19-31; February 1-11, 17-19, 22-26; March 2-3; April 6-7, 13-14, 20-21. Subject to change; more closures may be added. Our count: 20 closed days in January and 19 in February = 39 of 59 days, so 20 open (11 in January, 9 in February)",
+      "quote": "These closure dates are subject to change",
+      "url": "https://res.vacations.universalkidsresort.com/hotelinformation/hotelinformation.aspx?VendorCode=UNF&DestinationCode=UV3&remotesourcecode=WindsurferHotel&HotelId=UNI012&Location=Hotels",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "under-2",
+      "label": "Visit Frisco: park guide",
+      "value": "younger than 2 free; park designed for ages 3-8",
+      "quote": "Children younger than 2 enter for free",
+      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "one-day",
+      "label": "Visit Frisco: park guide",
+      "value": "1-Day General Admission from $49.99; no separate child price on the page. Our sums: 4 tickets, 3 tickets",
+      "quote": "1-Day General Admission: from $49.99",
+      "quote_is": "page reader's wording of the price line",
+      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "orlando-under-3",
+      "label": "Universal Orlando: tickets FAQ",
+      "value": "2 years old or younger enter free at Universal Orlando",
+      "quote": "Ticket prices vary by day",
+      "url": "https://www.universalorlando.com/web/en/us/faqs/tickets-and-packages",
+      "read": "2026-12-29",
+      "elsewhere": true
+    },
+    {
+      "id": "explorer",
+      "label": "Visit Frisco: park guide",
+      "value": "Explorer Ticket $69.99, on sale October 15 to January 6, Sunday to Thursday admission ending March 11, 2027",
+      "quote": "Sunday - Thursday admission ending March 11, 2027",
+      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "stroller",
+      "label": "Visit Frisco: park guide",
+      "value": "bring your own or rent a double stroller for $15 a day; double strollers can be booked in advance; no single price given",
+      "quote": "rent a double stroller for $15/day",
+      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "stroller-parking",
+      "label": "Visit Frisco: family visit",
+      "value": "stroller parking throughout the park",
+      "quote": "stroller parking throughout",
+      "url": "https://www.visitfrisco.com/blog/why-universal-kids-resort-perfect-playground-families-elementary-aged-kids",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "parking",
+      "label": "Universal: know before you go",
+      "value": "regular parking $20 plus tax for cars; cashless park, parking included",
+      "quote": "totally cash-less",
+      "url": "https://blog.discoveruniversal.com/guides-and-tips/know-before-you-go-universal-kids-resort/",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "play",
+      "label": "Universal Kids Resort: safety guide",
+      "value": "play equipment ages: Trolls Critter Crawl 2-5; Shrek's Swamp Rompin' Stomp 2-12; Poppy's Playland 5-12; Paddock Play 5-12; Jurassic World Lookout Tower 5-12. Water play: Pineapple Paradise, Minions Water Play, Shrek's Swamp Splash & Smash. No minimum height; supervising companion under 48 in",
+      "quote": "Play equipment intended for children ages 2-5.",
+      "url": "https://www.universalkidsresort.com/contentdata/ukrfr/en/us/files/Documents/universal-kids-resort-riders-safety-guide.pdf",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "family-services",
+      "label": "Universal Kids Resort: safety guide",
+      "value": "nursing and quiet rooms at Family Services in Isle of Curiosity and in Puss in Boots Del Mar",
+      "quote": "nursing and quiet rooms",
+      "quote_is": "page reader's wording",
+      "url": "https://www.universalkidsresort.com/contentdata/ukrfr/en/us/files/Documents/universal-kids-resort-riders-safety-guide.pdf",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "towels",
+      "label": "Visit Frisco: park guide",
+      "value": "bring your own towels for splash zones; the park doesn't provide them",
+      "quote": "Bring your own towels",
+      "quote_is": "page reader's wording",
+      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
+      "read": "2026-12-31"
+    },
+    {
+      "id": "food",
+      "label": "Visit Frisco: park guide",
+      "value": "bottled water up to 2 liters per guest; most outside food not allowed; empty reusable bottles can be refilled",
+      "quote": "bring empty reusable water bottles and refill them inside the park",
+      "url": "https://www.visitfrisco.com/blog/know-you-go-universal-kids-resort",
+      "read": "2026-12-31"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 import { milesContributor } from "./contributors.mjs";
 import { easternDate } from "./sitemap.mjs";
 
-export const THEME_PARKS = ["disneyland", "walt-disney-world", "universal-orlando", "dollywood", "cedar-point"];
+export const THEME_PARKS = ["disneyland", "walt-disney-world", "universal-orlando", "dollywood", "cedar-point", "universal-kids-resort"];
 export const themeParkPath = (slug) => `theme-parks/${slug}-with-small-kids.html`;
 export const themeParkUrls = () => THEME_PARKS.map((s) => `https://familytripwise.com/${themeParkPath(s)}`);
 export const themeParkRecord = (slug) => JSON.parse(readFileSync(new URL(`./theme-parks/${slug}.json`, import.meta.url), "utf8"));
@@ -49,13 +49,31 @@ export const needsOlder = (x, band) => Boolean(x.with14_age) || band < (x.with14
 const NO_RULE = "No companion rule listed";
 export const ticketTotal = (t, [adults, kids], price = t.adult) => Math.round((adults * price + kids * (t.child ?? 0)) * 100) / 100;
 
+const nextDay = (iso, n = 1) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
+const LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+/** The days a seasonal park is open, month by month from `today`, as runs of days; a month leaves once its last closed day has passed. */
+export function openDays(c, today) {
+  const shut = (d) => c.ranges.some(([a, b]) => d >= a && d <= b), out = [];
+  const start = [`${c.ranges[0][0].slice(0, 7)}-01`, today].sort()[1];
+  for (let d = start; d <= c.through; d = nextDay(d)) {
+    const key = d.slice(0, 7);
+    if (out.at(-1)?.key !== key) out.push({ key, month: LONG[Number(d.slice(5, 7)) - 1], open: [], closed: [] });
+    const runs = out.at(-1)[shut(d) ? "closed" : "open"], last = runs.at(-1), n = Number(d.slice(8));
+    if (last && last[1] === n - 1) last[1] = n; else runs.push([n, n]);
+  }
+  return out.filter((m) => m.closed.length);
+}
+const dayRuns = (runs) => runs.map(([a, b]) => `<span class="holiday-nowrap">${a === b ? a : `${a}-${b}`}</span>`).join(", ");
+const dayCount = (runs) => runs.reduce((n, [a, b]) => n + b - a + 1, 0);
+
 export function themeParkPage(slug, today = easternDate()) {
   const r = themeParkRecord(slug), path = themeParkPath(slug), url = `https://familytripwise.com/${path}`;
   const fact = (id) => { const f = r.facts.find((x) => x.id === id); if (!f) throw new Error(`${slug}: no fact ${id}`); return f; };
   const sources = (ids) => [...new Map(ids.map((id) => [fact(id).url, fact(id)])).values()].map((f) => `<a href="${e(f.url)}">${e(f.label)}</a>`).join(", ");
   // The oldest read behind a line, so a partial re-read never makes the rest look fresher than it is.
   const readOn = (ids) => ids.map((id) => fact(id).read).sort()[0];
-  const lastRead = readOn(r.facts.map((f) => f.id));
+  // A fact about another park (`elsewhere`) is dated on that park's own page.
+  const lastRead = readOn(r.facts.filter((f) => !f.elsewhere).map((f) => f.id));
   const OLDER = r.older ?? "With someone 14 or older";
   const live = (x) => (!x.from || today >= x.from) && (!x.until || today <= x.until);
   const anyRide = (x) => (typeof x === "string" ? { name: x } : x);
@@ -160,6 +178,21 @@ ${closing.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${e(x
         <p class="holiday-note">Source: ${sources(r.closures_facts)}.</p>
       </section>
 ` : "";
+  const months = r.park_closed ? openDays(r.park_closed, today) : [];
+  const openTable = months.length ? `      <section class="container page-section" aria-labelledby="park-closed-title">
+        <h2 id="park-closed-title">${e(r.park_closed.title)}</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table park-days">
+            <caption>${e(r.park_closed.caption)}</caption>
+            <thead><tr><th scope="col">2027</th><th scope="col" class="height-left">Open</th><th scope="col" class="height-left">Closed</th></tr></thead>
+            <tbody>
+${months.map((m) => `              <tr><th scope="row">${m.month}${m.key === today.slice(0, 7) ? "<small>from today</small>" : ""}</th><td><strong>${dayRuns(m.open) || "None"}</strong><small>${dayCount(m.open)} days</small></td><td>${dayRuns(m.closed)}<small>${dayCount(m.closed)} days</small></td></tr>`).join("\n")}
+            </tbody>
+          </table>
+        </div>
+        <p class="holiday-note">${e(r.park_closed.note)} Source: ${sources(r.park_closed.facts)} (read ${e(mdy(readOn(r.park_closed.facts)))}).</p>
+      </section>
+` : "";
   const t = r.tickets;
   const parts = ([adults, kids, free], price = t.adult) => [`${adults} at ${usd(price)}`, kids && `${kids} at ${usd(t.child)}`, free && `${free} free`].filter(Boolean).join(", ");
   const ticketRows = (t.rows ?? []).map(([who, n, price]) => `              <tr><th scope="row">${e(who)}<small>${parts(n, price)}</small></th><td class="holiday-cost">${usd(ticketTotal(t, n, price))}</td></tr>`).join("\n");
@@ -174,7 +207,7 @@ ${closing.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${e(x
           <div>
           <p class="eyebrow">${e(r.place)} · Theme park</p>
           <h1>${e(r.h1)}</h1>
-          <p>${e(r.lead)}</p>
+          <p>${e((r.lead_dated ?? []).find(live)?.text ?? r.lead)}</p>
           <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(mdy(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
           </div>
           <!--park-hero-photo-->
@@ -197,7 +230,7 @@ ${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
           </ul>
         </div>
       </section>
-${parkTable || ""}${closedTable}      <section class="container page-section" aria-labelledby="heights-title">
+${openTable}${parkTable || ""}${closedTable}      <section class="container page-section" aria-labelledby="heights-title">
         <h2 id="heights-title">${e(r.heights_title ?? "Every ride with a height rule")}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
@@ -272,7 +305,7 @@ ${r.tips.map(([h, text]) => `          <article class="holiday-card">
         <p>${r.links.map(([href, text]) => `<a href="${e(href)}">${e(text)}</a>`).join(" · ")}</p>
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> heights, prices and ages come from ${e(r.resort)}'s own pages (last read ${e(md(lastRead))}, ${lastRead.slice(0, 4)}).${r.check_note ? ` ${e(r.check_note)}` : ""} We have not visited for this page. ${e(r.resort)} can change a rule at any time, so check its page before you go.</p>
+        <p><strong>How we check:</strong> ${r.check_line ? e(r.check_line) : `heights, prices and ages come from ${e(r.resort)}'s own pages (last read ${e(md(lastRead))}, ${lastRead.slice(0, 4)}).`}${r.check_note ? ` ${e(r.check_note)}` : ""} We have not visited for this page. ${e(r.resort)} can change a rule at any time, so check its page before you go.</p>
         <p>Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;

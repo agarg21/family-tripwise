@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { THEME_PARKS, bandLabel, conditionAt, needsOlder, parkCount, ridesAt, themeParkPage, themeParkPath, themeParkRecord, ticketTotal } from "./page-generation/theme-parks-page.mjs";
+import { THEME_PARKS, bandLabel, conditionAt, needsOlder, openDays, parkCount, ridesAt, themeParkPage, themeParkPath, themeParkRecord, ticketTotal } from "./page-generation/theme-parks-page.mjs";
 import { THEME_PARK_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const BUILD = "2026-12-29";
@@ -125,6 +125,31 @@ test("Cedar Point: 66 rides, heights as posted, top limits, companions and babie
   assert.match(html.match(/id="rides-h36">[\s\S]*?id="rides-h39"/)[0], /With a companion<\/p><ul><li>Atomic Scrambler<\/li><li>Lake Erie Eagles<\/li><li>Woodstock Express<\/li>/);
   assert.match(html, /opens again/);
   assert.doesNotMatch(themeParkPage("cedar-point", "2027-05-01"), /opens again/);
+});
+
+test("Universal Kids Resort: heights as posted, open days follow the posted closures, and the sums in the words add up", () => {
+  const r = themeParkRecord("universal-kids-resort"), list = r.facts.find((f) => f.id === "heights").value, c = r.park_closed;
+  for (const x of r.rides) assert.ok(list.includes(`${x.name} ${x.min}`), x.name);
+  assert.deepEqual(r.bands.map((b) => ridesAt(r, b).count), [2, 4, 10, 11, 12, 13, 13]);
+  assert.deepEqual(r.rides.map((x) => x.with14), r.rides.map(() => 48));
+  // Every posted range is in the closures fact, and the page's open days are the rest of the month.
+  const posted = r.facts.find((f) => f.id === "closures").value.match(/Closed in 2027: ([^.]*)\./)[1].split("; ").flatMap((m) => { const [name, ...days] = m.split(/ |, /); return days.map((d) => `${name} ${d}`); });
+  const names = { "01": "January", "02": "February", "03": "March", "04": "April" };
+  assert.deepEqual(c.ranges.map(([a, b]) => `${names[a.slice(5, 7)]} ${Number(a.slice(8))}-${Number(b.slice(8))}`), posted);
+  const m = openDays(c, BUILD);
+  assert.deepEqual(m.map((x) => [x.month, x.open]), [["January", [[1, 5], [9, 10], [15, 18]]], ["February", [[12, 16], [20, 21], [27, 28]]], ["March", [[1, 1], [4, 31]]], ["April", [[1, 5], [8, 12], [15, 19], [22, 30]]]]);
+  const count = (runs) => runs.reduce((n, [a, b]) => n + b - a + 1, 0);
+  assert.deepEqual([count(m[0].open) + count(m[1].open), count(m[1].open), count(m[0].closed) + count(m[1].closed), count(m[1].closed)], [20, 9, 39, 19]);
+  const day = (d) => themeParkPage(r.slug, d);
+  assert.match(day(BUILD), /opens on only 20 days in January and February 2027/);
+  assert.match(day("2027-02-01"), /opens on only 9 days in February 2027/);
+  assert.match(day("2027-02-10"), /February<small>from today<\/small><\/th><td><strong><span class="holiday-nowrap">12-16/);
+  assert.doesNotMatch(day("2027-02-10"), />January</);
+  assert.doesNotMatch(day("2027-02-27"), /opens on only|Closed a lot|>February</);
+  assert.doesNotMatch(day("2027-04-22"), /park-closed-title/);
+  assert.match(day("2027-01-06"), /Explorer Ticket/);
+  assert.doesNotMatch(day("2027-01-07"), /Explorer Ticket/);
+  assert.deepEqual(r.tickets.rows.map(([, n]) => ticketTotal(r.tickets, n)), [199.96, 149.97]);
 });
 
 test("every ride with its own fact in the record agrees with it", () => {
