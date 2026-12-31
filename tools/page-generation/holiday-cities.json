@@ -4199,7 +4199,10 @@
           "kids": [
             "Santa's Story Nook: sing-alongs and stories with Santa, Mrs. Claus and elves",
             "Crafts, coloring and letters to Santa at the Little Elves' Workshop",
-            "Free Sunday movies, no tickets, at 6:30 and 7:45 p.m. through Dec 27 (Dec 27: Greatest Showman sing-along)"
+            {
+              "text": "Free Sunday movies, no tickets, at 6:30 and 7:45 p.m. through Dec 27 (Dec 27: Greatest Showman sing-along)",
+              "until": "2026-12-27"
+            }
           ],
           "extra": "Food and drinks. We didn't see a parking price.",
           "extra_stale": "Food and drinks. We didn't see a parking price.",
