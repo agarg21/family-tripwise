@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=24
-run: none
+run: {id: 2026-12-31T23:04:03Z, started_at: 2026-12-31T23:04:03Z}
 last_public_release: 41a25a44 12-31 22Z SA itinerary Day 1 named lunch (+ Sunday hours P3); before: a0a601c5 LV Day 1 dinner
 active: none
 
