@@ -26,6 +26,11 @@
   .airline-watch { margin-top: 0; }
   #holiday-answer.airline-box .holiday-dates dl { border-bottom: 0; }
 }
+#how-we-check p + p { margin-top: var(--s-3); }
+/* Two cards a row on a tablet: the same for an odd last card. */
+@media (min-width: 720px) and (max-width: 1099px) {
+  .holiday-cards > .airline-ask:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
 /* Three cards a row: a last card alone in its row takes the whole row instead of leaving it empty. */
 @media (min-width: 1100px) {
   .holiday-cards > .airline-ask:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }

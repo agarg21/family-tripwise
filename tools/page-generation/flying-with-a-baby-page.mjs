@@ -34,7 +34,7 @@ export function babyAirlinePage(slug) {
   const sources = (ids) => {
     const last = newest(ids), seen = new Map();
     for (const f of ids.map(fact)) { const note = f.copy_undated ? "saved copy, no date" : f.copy && f.copy !== f.read ? `saved copy, ${mdy(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
-    return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${e(note).replace(/ (\d+)$/, "&nbsp;$1")})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
+    return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${e(note).replace(/([A-Z][a-z]{2}) (\d+)/, "$1&nbsp;$2")})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
   };
   // Every fact of the airline's own that the page states; a page we could only link to (linked_only) is not one we read.
   const own = r.facts.filter((f) => !f.us && !f.linked_only);

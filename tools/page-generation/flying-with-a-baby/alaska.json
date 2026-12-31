@@ -68,12 +68,17 @@
   ],
   [
    "On your lap, long flight abroad",
-   "Alaska's page doesn't say which routes count as long-haul. Booking with points? The baby pays the adult points price and gets a seat.",
+   "Alaska's page doesn't say which routes count as long-haul.",
    "10% of the adult fare + taxes"
   ],
   [
+   "Long flight abroad, booked with points",
+   "The baby gets their own seat.",
+   "Adult points price"
+  ],
+  [
    "On your lap, flying home from Mexico or Canada",
-   "Taxes and fees on flights into the US. From Nassau about $19, Costa Rica $50, Guatemala $51, Belize $54.",
+   "Taxes and fees on flights into the US. From Nassau about $19, Costa Rica $50, Guatemala $51, Belize $54.",
    "About $18"
   ],
   [
@@ -146,7 +151,7 @@
     "If a seat is empty, your baby can use it at no charge. You can't count on one.",
     [
      "Partner airline on an Alaska booking?",
-     "Its pages disagree. The October copy says 10% of the adult fare on long flights abroad; an undated one says a full adult ticket."
+     "Its pages disagree. The October 2026 copy says 10% of the adult fare on long flights abroad; an undated one says a full adult ticket."
     ],
     "Flying abroad, a baby needs their own travel documents, such as a passport."
    ],
@@ -351,7 +356,7 @@
   {
    "id": "abroad",
    "label": "Lap baby rules",
-   "value": "Long-haul international on Alaska, Hawaiian or partner airlines: 10% of the applicable adult fare plus taxes, ticketed with the adult through Reservations; the page doesn't define long-haul. On award travel the infant needs the adult fare's points and gets their own seat",
+   "value": "Long-haul international on Alaska, Hawaiian or partner airlines: 10% of the applicable adult fare plus taxes, ticketed with the adult through Reservations; the page doesn't define long-haul. On award travel the infant needs the adult fare's points and gets their own seat (October 2026 copy)",
    "quote": "lap infants can travel for 10% of the applicable adult fare, plus taxes",
    "url": "https://www.alaskaair.com/content/partial/travel-info/policies/traveling-with-lap-infants/_lap-infants",
    "read": "2026-12-31",
@@ -548,5 +553,5 @@
    "by": "the US Department of Transportation"
   }
  ],
- "compare_note": "We haven't checked row limits on the other four airlines, so ask them too."
+ "compare_note": "We haven't checked row limits on the other airlines here, so ask them too."
 }
