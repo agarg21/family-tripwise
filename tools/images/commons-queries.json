@@ -1,22 +1,22 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
+  "note": "News lane photo search 2026-12-31 (branch only).",
   "limit": 24,
   "queries": [
     {
-      "id": "d0",
-      "q": "Sleeping Beauty Castle Disneyland 2019"
+      "id": "f0",
+      "q": "Fair Oaks Mall Fairfax Virginia"
     },
     {
-      "id": "d1",
-      "q": "Sleeping Beauty Castle Anaheim"
+      "id": "f1",
+      "q": "Children's Science Center Fair Oaks"
     },
     {
-      "id": "d2",
-      "q": "Pixar Pier Incredicoaster"
+      "id": "f2",
+      "q": "Fair Oaks Mall"
     },
     {
-      "id": "d3",
-      "q": "Disneyland California Main Street castle"
+      "id": "f3",
+      "q": "Kincora Sterling Virginia"
     }
   ]
 }
