@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=26 (+DC free-Metro a45eba6f pending Dec 31 build)
-run: {id: 2026-12-31T02:04Z, started_at: 2026-12-31T02:04Z}
-last_public_release: 86fe9db8 12-31 01Z LV Fremont NYE 21+ from its own page (G27); before: bf42f5d5 Orlando Leu hours
+today: 2026-12-30 transactions=27 (+DC free-Metro a45eba6f pending Dec 31 build)
+run: none
+last_public_release: ea61efaa 12-31 02Z LV holiday box cites CCSD winter break (G27); before: 86fe9db8 LV Fremont NYE 21+
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 02Z run (Dec 30 ET): G27 (D90) live ea61efaa: LV things-to-do + itinerary holiday box cites CCSD's own notice (break Dec 21 to Jan 1, read Dec 30) instead of a local guide; Adventuredome $ stay named-only (official page and its ticket seller post no price). Integrity PASS_WITH_P3 (both P3s fixed); live checked. NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; daily deal check; G26 Cancun; S1d.
 - 12-31 01Z run (Dec 30 ET): G27 (D90) live 86fe9db8: LV things-to-do + itinerary holiday box and LV Christmas NYE tip now cite Fremont Street Experience's own Countdown Under the Canopy page ("strictly a 21+ event", gates 7 pm, read Dec 30, no year shown) instead of Vegas Unzipped/Vegas Guide Pro; integrity PASS_WITH_P3; live checked. Clark County NYE page still last year's; RTC pages unreadable. 2 trend flags closed (not trip items). NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; daily deal check; G26 Cancun; S1d.
-- 12-31 00Z run (Dec 30 ET): G09w deal-watch now ignores live countdown timers (Club Med hourly false flag), df9862d9 tools only, integrity PASS_WITH_P3; one last Club Med removal-only flag expected (delete). 4 NYC trend flags closed (not trip items / already covered). NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; daily deal check; G26 Cancun; S1d.
