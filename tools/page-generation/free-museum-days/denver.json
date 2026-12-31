@@ -43,32 +43,32 @@
  },
  "bullets": [
   {
-   "text": "<strong>Who gets in:</strong> the zoo and Art Museum say anyone. The others post no residency rule, though some local lists say Colorado residents only.",
+   "text": "<strong>Who gets in:</strong> the Art Museum says all visitors; the zoo says \"anyone in our community\". The others post no residency rule, though some local lists say Colorado residents only.",
    "until": "2027-11-13"
   },
   {
    "until": "2027-01-07",
-   "text": "<strong>Zoo tickets are online only.</strong> January 8 tickets came out December 29; January 18 tickets come out January 8."
+   "text": "<strong>Zoo tickets are online only.</strong> For January 8: out since December 29. For January 18: from January 8."
   },
   {
    "from": "2027-01-08",
    "until": "2027-01-18",
-   "text": "<strong>Zoo tickets are online only.</strong> January 18 tickets came out January 8."
+   "text": "<strong>Zoo tickets are online only.</strong> For January 18: from January 8."
   },
   {
    "from": "2027-01-19",
    "until": "2027-02-21",
-   "text": "<strong>Zoo tickets are online only.</strong> February 21 tickets come out February 11."
+   "text": "<strong>Zoo tickets are online only.</strong> For February 21: from February 11."
   },
   {
    "from": "2027-02-22",
    "until": "2027-04-18",
-   "text": "<strong>Zoo tickets are online only.</strong> April 18 tickets come out April 8."
+   "text": "<strong>Zoo tickets are online only.</strong> For April 18: from April 8."
   },
   {
    "from": "2027-04-19",
    "until": "2027-11-13",
-   "text": "<strong>Zoo tickets are online only.</strong> November 10 tickets come out October 31, and November 13 tickets come out November 3."
+   "text": "<strong>Zoo tickets are online only.</strong> For November 10: from October 31. For November 13: from November 3."
   },
   {
    "until": "2027-11-26",
@@ -229,7 +229,7 @@
       "2027-01-08"
      ],
      "hours": "at your ticket time",
-     "tag": "online tickets from Dec 29"
+     "tag": "online tickets out since Dec 29"
     },
     {
      "who": "everyone",
@@ -393,7 +393,7 @@
      "child": 0
     },
     "fact": "dam-price",
-    "basis": "2 adults at $27, or $22 for Colorado residents, on a weekday. The museum charges more at peak times (Fridays, weekends and holidays): its higher price is $3 more each. Kids 18 and under are free every day."
+    "basis": "2 adults at $27, or $22 for Colorado residents, and $3 more each on Fridays, weekends and holidays. Kids 18 and under are free every day."
    },
    "kids": "Strollers are free to borrow. On the third Thursday of the month, October to May, Create & Play runs 10am-noon for ages 0-5.",
    "free": [
@@ -517,6 +517,7 @@
    "short": "Clyfford Still",
    "what": "Big, bold paintings, with a hands-on studio",
    "url": "https://clyffordstillmuseum.org/plan-your-visit/free-days/",
+   "dates_label": "Free days:",
    "who_text": "No residency rule on its page.",
    "price": {
     "adult": 18,
@@ -528,7 +529,7 @@
     "fact": "still-price",
     "basis": "2 adults at $18, or $15 for Colorado residents. Kids 17 and under are free every day."
    },
-   "kids": "The Open Studio lets kids of any age try out art materials. Maker Mornings are for ages 15 months to 8 years; its events calendar has the dates.",
+   "kids": "The Open Studio lets kids of any age try out art materials. Maker Mornings are for ages 15 months to 8 years.",
    "free": [
     {
      "who": "everyone",
@@ -549,51 +550,51 @@
    "when_text": [
     {
      "until": "2027-01-08",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: January 8."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: January 8)."
     },
     {
      "until": "2027-02-05",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: February 5."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: February 5)."
     },
     {
      "until": "2027-03-05",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: March 5."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: March 5)."
     },
     {
      "until": "2027-04-02",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: April 2."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: April 2)."
     },
     {
      "until": "2027-05-07",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: May 7."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: May 7)."
     },
     {
      "until": "2027-06-04",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: June 4."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: June 4)."
     },
     {
      "until": "2027-07-02",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: July 2."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: July 2)."
     },
     {
      "until": "2027-08-06",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: August 6."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: August 6)."
     },
     {
      "until": "2027-09-03",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: September 3."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: September 3)."
     },
     {
      "until": "2027-10-01",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: October 1."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: October 1)."
     },
     {
      "until": "2027-11-05",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: November 5."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: November 5)."
     },
     {
      "until": "2027-12-03",
-     "text": "Four dates in 2027. Can't wait? On Pay-What-You-Wish days an adult ticket is $1, so $2 for a family of 4. Next: December 3."
+     "text": "Pay-What-You-Wish days are nearly free too: $1 an adult, so $2 for a family of 4 (next one: December 3)."
     }
    ],
    "book": "Online booking opens about a week before each free day.",
@@ -883,7 +884,7 @@
  "unconfirmed_intro": "Kids' favorites that didn't make the list above. Costs are for 2 adults and 2 kids (5 and 8).",
  "unconfirmed": [
   {
-   "text": "<strong>Children's Museum of Denver: $79.</strong> No free museum day. Its outdoor Joy Park is free on five Friday evenings, May 21 to September 17. (Read from a saved copy of its page.) <a href=\"https://www.mychildsmuseum.org/visit\">Hours and tickets</a>",
+   "text": "<strong>Children's Museum of Denver: $79.</strong> No free museum day. Its outdoor Joy Park is free on five Friday evenings, May 21 to September 17. We could only read an older copy of its page, so check first. <a href=\"https://www.mychildsmuseum.org/visit\">Hours and tickets</a>",
    "until": "2027-09-17",
    "fact": {
     "id": "cmd",

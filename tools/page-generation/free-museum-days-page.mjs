@@ -137,7 +137,7 @@ export function freeMuseumPage(slug, today = easternDate()) {
   const card = (v) => {
     const all = listed(v), special = v.days.filter((d) => d.special);
     const shownDates = all.length > 8 ? all.slice(0, 8) : all;
-    const nextText = all.length > 1 && !special.length ? ` Next: ${compactDates(shownDates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")}${all.length > shownDates.length ? " and more below" : ""}.` : "";
+    const nextText = all.length > 1 && !special.length ? ` ${v.dates_label ?? "Next:"} ${compactDates(shownDates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")}${all.length > shownDates.length ? " and more below" : ""}.` : "";
     const who = v.who_text ?? venueWho(v).map((w) => (restricted(w) ? `${whoText(r, w)}${v.who_when?.[w] ? ` ${v.who_when[w]}` : ""}.` : v.who_when?.everyone ? `Everyone ${v.who_when.everyone}.` : "Everyone. Its page sets no residency rule.")).join(" ");
     return `          <article class="holiday-card" id="${e(v.id)}">
             <h3>${e(v.name)}</h3>
