@@ -6,8 +6,8 @@
       "source_sig": "d3df1a793506eadd",
       "status": "ok",
       "headline": "Promotions & Deals Terms and Conditions | Royal Caribbean Cruises",
-      "signal_hash": "46979a5b44cd4c6db7e60101f6912f3f",
-      "set_hash": "9df0afff6658952684c8a4796e163695",
+      "signal_hash": "4956539568b7e81ffee707ee7df47f9c",
+      "set_hash": "0d6beb4377d8f01fdfc29fe49aceaa5c",
       "signal": [
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
@@ -17,15 +17,14 @@
         "Free 3rd & 4th",
         "and provides $0 cruise fare on third and fourth guests. Taxes, fees, and port expenses are additional and apply to all guests.",
         "and provides instant savings, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of as follows: $25 USD for Interior an…",
-        "$800 OBC",
-        "and provides an onboard credit (“",
-        "”) per stateroom varying by stateroom category booked and sailing length as follows: 5 nights or less, $125 OBC for Interior and Ocean View, $200 OBC for Balco…",
+        ", and provides an instant savings per stateroom, varying by stateroom category booked, sailing length as follows: 5 nights or less, savings of $125 USD for Ins…",
         "BOGO60, Free 3rd & 4th, 2027 Sailings Kicker",
-        "are combinable with each other, as well as promotional OBCs, Next Cruise offers instant savings, restricted discounts (for example, Seniors, Residents, Militar…"
+        "are combinable with each other as well as promotional OBCs, Next Cruise offers, instant savings, restricted discounts (for example, Seniors, Residents, Militar…",
+        "BOGO60, Free 3rd & 4th, and 2027 Sailings Kicker"
       ],
-      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 23976749 16f41c89 3e647d7e 8ea67665 f75ac786 35e9c012 68abf1ad c906c2bf 76254cad bd6f2774 88c1465e 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
+      "line_hashes": "3e6590f8 93cf0bbb 2c8978ef 1a4e31ee 80488761 b8e6d519 3ca2678a 23976749 831c72e8 f75ac786 d8da8387 68abf1ad 53261a84 76254cad bd6f2774 88c1465e 3232e6c7 3394a2d9 74ac894b 9fb3fdf5 c258f2e8 1a30c8f7 b3216e06 c8acd7ce e5aa3f9a e184415f 66eba39e ad03c09d b558db64 29fc4b43 88a7ee38 5a5c4160 20111022 ff1a5c4d 945902bc 812f0bd2 d5b151d1",
       "first_seen_at": "2026-10-29T18:59:45.734Z",
-      "changed_at": "2026-12-29T13:41:20.036Z"
+      "changed_at": "2026-12-31T06:48:07.162Z"
     },
     "great-wolf-deals": {
       "url": "https://www.greatwolf.com/deals",
@@ -69,15 +68,13 @@
       "source_sig": "8f5f02519786d221",
       "status": "ok",
       "headline": "Offer Ends Soon: Up to 40% OFF*",
-      "signal_hash": "516861f3c7fc92a2a12e2de0053585d5",
-      "set_hash": "8ddc1dfb548476d6dc1f6dbfded941e2",
+      "signal_hash": "8370100bdc717d523e4ca50979d74078",
+      "set_hash": "e1e8f2350b5288d9d679387555490624",
       "signal": [
         "Alerts and promotions",
-        "Ends in: 6 days, 5 hours, 26 minutes and 14 seconds",
         "Last Chance to Save Up to 40%*",
         "The Art of Free Time",
         "Toll Free Number",
-        "Ends in: 6 days, 5 hours, 26 minutes and 13 seconds",
         "Book by January 5 , 2027 | Travel by July 2, 2027.",
         "Up to $300 Instant Savings pp/week** | Kids under 4 stay FREE** | No Single Supplement**",
         "Up to $300 Instant Air Credit when booking flight with us**",
@@ -88,11 +85,14 @@
         "20% discount applies to the standard rate based on double occupancy and available on select dates at Club Med Quebec Charlevoix, Canada.",
         "**Up to $300 Instant Savings pp/week : Get additional instant savings of up to $300 for specific dates with a check-in from November 21, 2026 and with a check-…",
         "Up to $810 Savings",
-        "Up to 50% OFF*"
+        "Up to 50% OFF*",
+        "Book Summer and save more",
+        "Up to $810 Instant Savings",
+        "Cancel/modify free 61+ days prior"
       ],
-      "line_hashes": "72e0403c e1ab01d6 4107bb22 ec53ad30 00c8d063 8b334a01 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
+      "line_hashes": "72e0403c 4107bb22 ec53ad30 00c8d063 456e8de2 3fc99a7f ba3a339b cdca5673 f996e2c5 9e3014ad e6bc7e0b 0e035fd0 7f3651ff ba18b224 cd5cf8fe fe78fc00 edf9ecd6 a9d51c95 e99b0b3b e6016283 a316d3ae 029f66f2 de17339b d59532bb dfb04a91 618bbd4d c2e27f9f 72191699",
       "first_seen_at": "2026-10-29T18:59:50.517Z",
-      "changed_at": "2026-12-30T23:45:29.271Z"
+      "changed_at": "2026-12-31T06:48:10.205Z"
     },
     "seaworld-orlando-tickets": {
       "url": "https://seaworld.com/orlando/tickets/",
@@ -429,14 +429,15 @@
       "source_sig": "29fb9b7b715840fe",
       "status": "ok",
       "headline": "BEST CRUISE DEALS AND SPECIAL OFFERS",
-      "signal_hash": "180ecf51690e554e4b3c7a27f1532ba1",
-      "set_hash": "cbf92e88cfa3971509681f701320cc16",
+      "signal_hash": "48be05a11648250a5f72742b77bcb8bc",
+      "set_hash": "6a129815e18c18bf7180eb8fcac7d2f9",
       "signal": [
         "PACK NOW, SAVE BIG WITH LAST-MINUTE DEALS",
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
         "Promo Dashboard Campaigns",
-        "Up to $800 onboard credit",
+        "Sale ends in",
+        "Up to $900 off",
         "+ Up to $150 off 2027 sailings",
         "+ 3rd and 4th guests sail free",
         "Plus up to $150 off 2027 sailings and 3rd and 4th guests sail free",
@@ -448,9 +449,9 @@
         "with kids sail free cruises and family cruise deals. Save on fares for children on select sailings while enjoying world-class dining, entertainment and activit…",
         "Discount cruise deals. Sign up for current promotions."
       ],
-      "line_hashes": "b113c89e 3e6590f8 93cf0bbb 2c8978ef 39864b75 ed9060fb 849b5c8f bb19fd95 c183f00c 10b7d00c a2118725 78ffd4dc 7730d040 de796271 e84d053a c41ee7da 63e78f03 e40ba21f 1bc124cf ac3e2fa1 812f0bd2 d5b151d1",
+      "line_hashes": "b113c89e 3e6590f8 93cf0bbb 2c8978ef 0d761e13 8a2cd772 ed9060fb 849b5c8f bb19fd95 c183f00c 10b7d00c a2118725 78ffd4dc 7730d040 de796271 e84d053a c41ee7da 63e78f03 e40ba21f 1bc124cf ac3e2fa1 812f0bd2 d5b151d1",
       "first_seen_at": "2026-12-28T11:51:39.218Z",
-      "changed_at": "2026-12-29T13:41:39.513Z"
+      "changed_at": "2026-12-31T06:48:25.079Z"
     },
     "atlantis-winter-offer": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",
