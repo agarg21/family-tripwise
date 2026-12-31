@@ -1,4 +1,21 @@
 {
+  "alaska-airlines-737-max-boston-2025": {
+    "file": "Alaska_Airlines_Boeing_737-9_MAX_N928AK_departing_Boston_June_2025_2.jpg",
+    "path": "images/alaska-airlines-737-max-boston-2025.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 32730,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Boeing_737-9_MAX_N928AK_departing_Boston_June_2025_2.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alaska_Airlines_Boeing_737-9_MAX_N928AK_departing_Boston_June_2025_2.jpg/1920px-Alaska_Airlines_Boeing_737-9_MAX_N928AK_departing_Boston_June_2025_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 7552,
+    "original_height": 4248,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "4300streetcar",
+    "credit": "Own work",
+    "observed_on": "2026-12-31"
+  },
   "alta-base-area": {
     "file": "Alta_Little_Cottonwood_Canyon.JPG",
     "path": "images/alta-base-area.webp",
@@ -1037,6 +1054,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-05"
   },
+  "lake-sammamish-state-park-lawn-2006": {
+    "file": "2006-08-0449lake-sammamish-washington.jpg",
+    "path": "images/lake-sammamish-state-park-lawn-2006.webp",
+    "width": 1400,
+    "height": 937,
+    "bytes": 187766,
+    "webp_quality": 56,
+    "source_page": "https://commons.wikimedia.org/wiki/File:2006-08-0449lake-sammamish-washington.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2006-08-0449lake-sammamish-washington.jpg/1920px-2006-08-0449lake-sammamish-washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 1936,
+    "original_height": 1296,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Mggkitsap",
+    "credit": "Own work",
+    "observed_on": "2026-12-31"
+  },
   "las-vegas-bellagio-fountains": {
     "file": "Bellagio_fountain_show_2010_las_vegas.JPG",
     "path": "images/las-vegas-bellagio-fountains.webp",
@@ -1785,6 +1819,23 @@
     "credit": "Own work (file page licence: {{self|cc-by-sa-4.0}}; Commons Quality Image)",
     "observed_on": "2026-11-08"
   },
+  "san-diego-balboa-park-carousel-2016": {
+    "file": "Balboa_Park_Carousel_DSCF1868.jpg",
+    "path": "images/san-diego-balboa-park-carousel-2016.webp",
+    "width": 1600,
+    "height": 1200,
+    "bytes": 197288,
+    "webp_quality": 50,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Balboa_Park_Carousel_DSCF1868.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Balboa_Park_Carousel_DSCF1868.jpg/1920px-Balboa_Park_Carousel_DSCF1868.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4608,
+    "original_height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mary Mark Ockerbloom",
+    "credit": "Own work",
+    "observed_on": "2026-12-31"
+  },
   "san-diego-hotel-del-coronado-2019": {
     "file": "2019_Hotel_del_Coronado_from_beach.jpg",
     "path": "images/san-diego-hotel-del-coronado-2019.webp",
@@ -2498,39 +2549,5 @@
     "artist": "DongyoungKim",
     "credit": "Own work",
     "observed_on": "2026-11-18"
-  },
-  "san-diego-balboa-park-carousel-2016": {
-    "file": "Balboa_Park_Carousel_DSCF1868.jpg",
-    "path": "images/san-diego-balboa-park-carousel-2016.webp",
-    "width": 1600,
-    "height": 1200,
-    "bytes": 197288,
-    "webp_quality": 50,
-    "source_page": "https://commons.wikimedia.org/wiki/File:Balboa_Park_Carousel_DSCF1868.jpg",
-    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Balboa_Park_Carousel_DSCF1868.jpg/1920px-Balboa_Park_Carousel_DSCF1868.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "original_width": 4608,
-    "original_height": 3456,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Mary Mark Ockerbloom",
-    "credit": "Own work",
-    "observed_on": "2026-12-31"
-  },
-  "lake-sammamish-state-park-lawn-2006": {
-    "file": "2006-08-0449lake-sammamish-washington.jpg",
-    "path": "images/lake-sammamish-state-park-lawn-2006.webp",
-    "width": 1400,
-    "height": 937,
-    "bytes": 187766,
-    "webp_quality": 56,
-    "source_page": "https://commons.wikimedia.org/wiki/File:2006-08-0449lake-sammamish-washington.jpg",
-    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2006-08-0449lake-sammamish-washington.jpg/1920px-2006-08-0449lake-sammamish-washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "original_width": 1936,
-    "original_height": 1296,
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "artist": "Mggkitsap",
-    "credit": "Own work",
-    "observed_on": "2026-12-31"
   }
 }
