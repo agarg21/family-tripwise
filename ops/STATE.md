@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=18
-run: {id: 2026-12-31T20:04:05Z, started_at: 2026-12-31T20:04:05Z}
-last_public_release: 4108bdc9 12-31 19Z DR7 ski cam "Last look" after sunset; before: 494589b6 LV itinerary casino rule
+today: 2026-12-31 transactions=20
+run: none
+last_public_release: a0a601c5 12-31 20Z LV itinerary Day 1 named dinner; before: 4108bdc9 DR7 ski cam "Last look"
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 20Z run (Dec 31 ET): LV itinerary Day 1 dinner live a0a601c5 (release verified; integrity PASS_WITH_P3, persona 4.0, design 4.0). S7: morning vs afternoon + first-lift times (docs/research/ski-morning-read-compare-2026-12-31.md); morning read moved to 9:10-9:45 ET f4470bce. S1d waits for the Jan 1 read; 1 trend flag dropped. NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, S7 first_lift, SA itinerary step 1.
 - 12-31 19Z run (Dec 31 ET): DR7 live 4108bdc9 (release verified; live cam-read.js + fixture night render 390/1280 OK): after-dark ski cam tile says "Last look at the cams" for reads after local sunset (snowcam after_sunset flag), never "daylight". Integrity PASS_WITH_P3, 3 P3s fixed; D85.1 text fix. 3 trend flags dropped. NEXT: S1d/S1c/S7 on the 18:30Z read; G26 Disney World (Jan 1); LV named Strip meals.
-- 12-31 18Z run (Dec 31 ET): LV itinerary step 1 + gap fix live 494589b6 (release verified; live 390 px clean): Day 1 Nevada under-21 casino rule (NRS 463.350), Day 2 museum snacks-only rule, 2 dated fact rows. Integrity PASS_WITH_P3, persona 4.08, design 4.0. resort-status.yml dispatched 18:30Z (Dec 31 afternoon read). NEXT: S1d/S1c/S7 on that read; G26 Disney World (Jan 1); LV named Strip meals.
