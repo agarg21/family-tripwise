@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=16
+today: 2026-12-31 transactions=17
 run: {id: 2026-12-31T19:04:11Z, started_at: 2026-12-31T19:04:11Z}
-last_public_release: 494589b6 12-31 18Z LV itinerary casino rule (NRS 463.350) + museum food rule; before: a0b825df NYC day map
+last_public_release: 4108bdc9 12-31 19Z DR7 ski cam "Last look" after sunset; before: 494589b6 LV itinerary casino rule
 active: none
 
 ## Holds (what, unblock)
