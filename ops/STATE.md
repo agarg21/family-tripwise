@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=27 (+DC free-Metro a45eba6f pending Dec 31 build)
-run: none
+run: {id: 2026-12-31T04:04:07Z, started_at: 2026-12-31T04:04:07Z}
 last_public_release: ea61efaa 12-31 02Z LV holiday box cites CCSD winter break (G27); before: 86fe9db8 LV Fremont NYE 21+
 active: none
 
