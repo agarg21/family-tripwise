@@ -2174,6 +2174,7 @@ export const itineraryPages = {
         { label: "DISCOVERY food", text: "Outside snacks and water are fine, but only in the break areas on the 1st and 2nd floors. No full meals and no eating in the exhibits. Museum guide posted February 20, 2026.", source: "https://discoverykidslv.org/blog/discovery-childrens-museum-guide/", sourceLabel: "DISCOVERY visitor guide", checked: "December 31, 2026" },
         { label: "Fremont Street light show", text: "Free. Every hour from 6 p.m. to 2 a.m., about 6 to 8 minutes.", source: "https://vegasexperience.com/viva-vision-light-show-schedule/", sourceLabel: "Viva Vision schedule", checked: "December 9, 2026" },
         { label: "Kids in casinos", text: "Nevada law: under-21s may not gamble, and may not \"loiter, or be permitted to loiter\" where licensed games are played. Our reading: walk through casino floors to where you are going, and don't stop by the games.", source: "https://www.leg.state.nv.us/nrs/nrs-463.html", sourceLabel: "Nevada law, NRS 463.350", checked: "December 31, 2026" },
+        { label: "Day 1 dinner", text: "Johnny Rockets at Flamingo Las Vegas: burgers, fries and shakes, price level \"$\", \"Open 24 Hours\". Its page names no kids' menu.", source: "https://www.caesars.com/flamingo-las-vegas/restaurants/johnny-rockets", sourceLabel: "Flamingo Las Vegas restaurant page", checked: "December 31, 2026" },
         { label: "Shark Reef Aquarium", text: "$29.99 from age 13 (our reading: the seller lists adults and ages 5 to 12 only) and $24.99 for ages 5 to 12, taxes and fees included, with a virtual reality add-on. Free at 4 and under. Open 10 a.m. to 8 p.m. daily. Price shown for a Sunday in late December; other days may differ.", source: "https://www.vegas.com/attractions/on-the-strip/mandalay-bay-shark-reef/", sourceLabel: "Vegas.com, a ticket seller" },
         { label: "Springs Preserve", text: "Thursday to Monday, 9 a.m. to 4 p.m. Its visit page, in an undated copy, gives last entry as 3 p.m. Visitors $18.95 an adult and $10.95 for ages 3 to 17; free at 2 and under." + springsPreserveOffer(" To January 31, 2027, one child gets in free with each paying adult, only at the ticket window (read December 19).") + " Closed Thanksgiving and Christmas Day.", source: "https://www.springspreserve.org/visitor-information/tickets.html", sourceLabel: "Springs Preserve tickets page" },
         { label: "Red Rock Canyon scenic drive", text: "$20 a car for the day. From October 1 to May 31 you need a timed-entry reservation to enter between 8 a.m. and 5 p.m.", source: "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon-national-conservation-area/planning-your-visit", sourceLabel: "Bureau of Land Management" },
@@ -2204,7 +2205,7 @@ export const itineraryPages = {
       ["Day 1: the Strip for free", "$0\nArriving Friday afternoon is fine.", [
         ["Afternoon", "See the flamingos, koi and turtles at the Flamingo Wildlife Habitat, usually open until 8 p.m. Then rest at the hotel."],
         ["Casino floors", "Nevada law bars anyone under 21 from gambling or loitering where games are played. Our reading: walk through to the habitat or garden; don't stop by the games."],
-        ["Early dinner", "Eat before the last stop. Coming from the East Coast, 6 p.m. feels like 9 p.m. to the kids."],
+        ["Early dinner", "Johnny Rockets at the Flamingo (burgers and shakes); its page says open 24 hours. Eat before the last stop: from the East Coast, 6 p.m. feels like 9 p.m."],
         ["Evening", "Bellagio garden, then the fountains outside: every 30 minutes from 3 p.m. on weekdays, from noon on weekends. The garden's holiday display ends January 2, 2027; after that, check it is open."]
       ], "After one fountain show. If the garden is closed, the fountains are enough."],
       ["Day 2: Downtown", `About $80\nAll for the museum. ${lasVegasHoliday.dayTwoTip}`, [
@@ -2259,6 +2260,7 @@ export const itineraryPages = {
     sources: [
       ["Flamingo Wildlife Habitat, Flamingo Las Vegas", "https://www.caesars.com/flamingo-las-vegas/things-to-do/wildlife-habitat"],
       ["Flamingo Wildlife Habitat hours, Travel Nevada", "https://travelnevada.com/animals-aquariums/flamingo-wildlife-habitat-2/"],
+      ["Johnny Rockets, Flamingo Las Vegas", "https://www.caesars.com/flamingo-las-vegas/restaurants/johnny-rockets"],
       ["Bellagio fountains (hotel page, did not load)", "https://bellagio.mgmresorts.com/en/entertainment/fountains-of-bellagio.html"],
       ["Bellagio Conservatory (hotel page, did not load)", "https://bellagio.mgmresorts.com/en/entertainment/conservatory-botanical-garden.html"],
       ["DISCOVERY Children's Museum FAQ", "https://discoverykidslv.org/about/faq/"],
