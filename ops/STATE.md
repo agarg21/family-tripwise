@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=15
+today: 2026-12-31 transactions=16
 run: {id: 2026-12-31T18:04:14Z, started_at: 2026-12-31T18:04:14Z}
-last_public_release: a0b825df 12-31 17Z NYC itinerary day map links (Google Maps walking/place, place names only); before: 2739c9fb NYC meal stops
+last_public_release: 494589b6 12-31 18Z LV itinerary casino rule (NRS 463.350) + museum food rule; before: a0b825df NYC day map
 active: none
 
 ## Holds (what, unblock)
