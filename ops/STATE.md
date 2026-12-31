@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-30 transactions=25 (+DC free-Metro a45eba6f pending Dec 31 build)
-run: {id: 2026-12-31T01:04:13Z, started_at: 2026-12-31T01:04:13Z}
-last_public_release: bf42f5d5 12-30 23Z Orlando kids Leu hours + next free day by build date; before: daf9bcd3 SC8 Targhee check Dec 30
+today: 2026-12-30 transactions=26 (+DC free-Metro a45eba6f pending Dec 31 build)
+run: none
+last_public_release: 86fe9db8 12-31 01Z LV Fremont NYE 21+ from its own page (G27); before: bf42f5d5 Orlando Leu hours
 active: none
 
 ## Holds (what, unblock)
@@ -34,5 +34,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 01Z run (Dec 30 ET): G27 (D90) live 86fe9db8: LV things-to-do + itinerary holiday box and LV Christmas NYE tip now cite Fremont Street Experience's own Countdown Under the Canopy page ("strictly a 21+ event", gates 7 pm, read Dec 30, no year shown) instead of Vegas Unzipped/Vegas Guide Pro; integrity PASS_WITH_P3; live checked. Clark County NYE page still last year's; RTC pages unreadable. 2 trend flags closed (not trip items). NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; daily deal check; G26 Cancun; S1d.
 - 12-31 00Z run (Dec 30 ET): G09w deal-watch now ignores live countdown timers (Club Med hourly false flag), df9862d9 tools only, integrity PASS_WITH_P3; one last Club Med removal-only flag expected (delete). 4 NYC trend flags closed (not trip items / already covered). NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; daily deal check; G26 Cancun; S1d.
-- 12-30 23Z run (Dec 30 ET): Orlando kids page: Leu Gardens hours and next free day now follow the build date from its own page (re-read Dec 30: Jan 4-Mar 14 9 am-5 pm, free days Jan 4, Feb 1, Mar 1, 13, 14, Apr 5, May 3, Jun 7), live bf42f5d5, integrity PASS_WITH_P3, persona 4.17. Trend flags (Orlando NYE forecast, SA fireworks ER advice) closed: not trip items. NEXT: verify a45eba6f Dec 31; G05 sweep Dec 31; G26 Cancun; S1d after 18:30Z.
