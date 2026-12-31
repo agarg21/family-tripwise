@@ -2,13 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=8
-run: {id: 2026-12-31T11:04:03Z, started_at: 2026-12-31T11:04:03Z}
-last_public_release: b11373dc 12-31 10Z SA DoSeum peak price (kids guide, itinerary, stay); before: 53f148a0 /cheapest-time/cancun.html
+today: 2026-12-31 transactions=9
+run: none
+last_public_release: 19cb491d 12-31 11Z Jan 1 post cards (G05); before: b11373dc SA DoSeum peak price
 active: none
 
 ## Holds (what, unblock)
-- FIRST (deploy blocker from Jan 1 ET 05:00Z): seo-qa warns site/ski/mount-snow-conditions.html childcare "Dec 26-31, 2026" notice ends Dec 31; drop/reword the dated span (resort-research data) before then. Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
+- Mount Snow childcare Dec 26-31 line switches itself Jan 1 (until/after in resort-conditions.json); rehearsal Jan 1 and Jan 4 clean (12-31 11Z). Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
 - GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s: ops/runs (12-26 16Z).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - At claim: if live release.json sha is newer than last_public_release with a site/ diff, record it in the claim commit (ops-only deploys don't count).
@@ -17,7 +17,7 @@ active: none
 - ROLLOVER: Dec 28 block cleared 12-18 (b2415cbe, rehearsed clean): once the Six Flags offers end Dec 27 the Black Friday page shows the Disneyland resident ticket, marked "on sale since December 1" (`later_offers` in black-friday.json), until Jan 15. From Jan 16 the page has no $ again: needs A5 (`past_season.recap_approved`, persona 3.40 vs 3.5; reviews/responses/2026-12-15) or another priced deal. If Disney ends the ticket sooner, the block returns that day. Jan 15 red: HOLDS Jan 4 G18 line. Mondays: `node tools/rollover-rehearsal.mjs 3 7 14`.
 - Muse 12-11..12-29 answered (reviews/responses/). Open asks (A7, A8 done D91; O56 no): A10 OWNER one-in-one-out (owner session); A9 Carnival-only finding (owner session); A5 (by Jan 16); A3, A4, A6 (O55 closed 12-27: OWNER stays 6 KB, owner session slims it). Unindexed list: rebuild from the newest snapshot (gsc.priority_inspection.urls, indexed false), never carry it here. Size rule: holds-due prints headroom; under 10% left → trim to ~85% in that run's ops commit (OWNER is the owner session's; while it is full, owner asks go in that day's response "Asks").
 - P3 fixes (one per run): list in ops/runs/2026-12.md (12-25 16Z).
-- G05 sweep done Dec 30 (184a187f): Dec 31 posts = Government Canyon, Anacostia (last day Jan 1), Untermyer; Gantry skipped (event page still Jan 1, 2026). Next sweep Dec 31 after 06:00 ET (Jan 1 posts). Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
+- G05 sweep done Dec 31 (19cb491d): Jan 1 posts = SWO Fun Card, Meadowlark Kids Night (Jan 2), Chinatown Lunar New Year (Feb 6); skipped Epic pass (pass $ only from news), NBM rink (age only third-party; Jan 1 line stale), JetBlue (unreviewed). Next sweep Jan 1 after 06:00 ET (Jan 2 posts). Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. All 30 hand price lists re-read Dec 26-27 (list: ops/runs 12-28 01Z); they hide Jan 26. Killington 'remains closed' is a site-wide alert, not tubing.
 - G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 11Z run (Dec 31 ET): G05 Jan 1 queue live 19cb491d (cards + reel 200): SWO Fun Card, Meadowlark Kids Night, Chinatown Lunar New Year; Epic pass and NBM rink skipped after persona FAILs (3.47, 3.87), JetBlue unreviewed. Integrity PASS_WITH_P3, persona 4.09, design 4.0. Mount Snow hold already self-switching (rehearsal +1/+4 clean). NEXT: S7 morning read 8-9:45 ET; daily deal check; G26 Disney World; S1d; LV teens Dec 31 drops Jan 1.
 - 12-31 10Z run (Dec 31 ET): HOLDS DoSeum fix live b11373dc: SA kids guide, itinerary and stay sources show the $23 peak-day price from Jan 2 (family of 4 ≈ $72, $92 peak; itinerary ≈ $52 to $286). Integrity PASS_WITH_P3 (D85.1 text fix). NEXT: Mount Snow childcare dated span (QA error Jan 1 ET); G05 sweep after 06:00 ET; S7 morning read 8-9:45 ET; S1d; LV teens Dec 31 drops Jan 1.
-- 12-31 09Z run (Dec 31 ET): G26 page 4 live 53f148a0: /cheapest-time/cancun.html (2 adults-only RIU resorts out after riu.com reads, comparison recomputed: early May/mid-June/Oct cheapest; July +31% at 9 of 10) + footer row + Dates-flexible link on the Cancun resorts page. Integrity PASS_WITH_P3, persona 4.0, design 4.0 (3 cycles). NEXT: G05 sweep after 06:00 ET; S7 morning read 8-9:45 ET; S1d; LV teens Dec 31 drops Jan 1.
