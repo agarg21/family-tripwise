@@ -201,3 +201,13 @@ test("S7 morning pilot: five Eastern resorts, own file, one row per day, morning
   for (let i = 2; i <= 20; i++) m = mergeMorning(m, { killington: read(`2027-01-${String(i).padStart(2, "0")}`, "08:31", [1, 19]) });
   assert.equal(m.resorts.killington.history.length, 14);
 });
+
+test("S7: a denial from either read parks the page for the other", async () => {
+  const { deniedOnly, readAll } = await import("./resort-status.mjs");
+  const prev = deniedOnly({ a: { kind: "denied", url: "https://a.example/" }, b: { kind: "ok", url: "https://b.example/" } });
+  assert.deepEqual(Object.keys(prev), ["a"]);
+  let fetched = 0;
+  const out = await readAll({ resorts: { a: { status_page: "https://a.example/" } }, prev, fetchImpl: async () => { fetched++; return new Response(""); } });
+  assert.equal(fetched, 0, "denied page not fetched again");
+  assert.equal(out.a.kind, "denied");
+});
