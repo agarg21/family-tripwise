@@ -149,7 +149,7 @@ test("leads with a family-of-4 ticket plan computed from dated official prices",
   assert.doesNotMatch(html, /≈ \$32\b/);
   const facts = html.match(/<section id="san-antonio-itinerary-answer-facts"[\s\S]*?<\/section>/)?.[0] || "";
   assert.equal((facts.match(/<li>/g) || []).length, 14);
-  assert.match(facts, /Day 1 lunch:<\/strong> Rainforest Cafe, 110 East Crockett[\s\S]*?for ages 10 &amp; under[\s\S]*?\(checked December 31, 2026\)/);
+  assert.match(facts, /Day 1 lunch:<\/strong> Rainforest Cafe, 110 East Crockett[\s\S]*?Sunday 8:30 a\.m\. to 9 p\.m\.[\s\S]*?for ages 10 &amp; under[\s\S]*?\(checked December 31, 2026\)/);
   // Dec 8 reads (Witte hours, GO RIO overview) and Nov 15 reads replace the July 27 'other sources' line.
   assert.match(facts, /Witte Museum:<\/strong>[\s\S]*?Tuesday to 6 p\.m\.[\s\S]*?checked December 8, 2026/);
   assert.match(facts, /GO RIO river cruise:<\/strong> The narrated cruise takes about 35 minutes[\s\S]*?checked December 8, 2026/);
