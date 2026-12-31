@@ -10,5 +10,10 @@ Demand: docs/research/scale-demand-2026-12-29.md. Search checks: free searches o
 2. **Car seats on planes** DONE 2026-12-31 (D92) (one guide, not a template): "faa approved car seat for plane" 9,900 (17), "car seat in plane" 2,900 (5), "infant car seat on plane" 1,600 (11). Results: the FAA page, product round-ups and car-seat blogs. Missing: a check of the label's exact words, then each airline's rule side by side from records we already keep. We would not recommend products.
 3. **A fifth airline if United stays unreadable:** DONE 2026-12-31 (D92). Alaska, "alaska airlines infant policy" 260 (1), "alaska airlines stroller policy" 260 (5).
 
+4. **More theme parks** (existing template; D88 names five parks). From Jan 6, if the first five pass their re-review.
+   - Universal Kids Resort, Frisco, Texas: built, held. Opened July 2026, made for ages 3 to 8. No demand figures yet (not in the table; a D8 request would settle it). Results checked 12-31: a ranking family guide lists rides and heights that aren't in Universal's safety guide; local real-estate blogs carry the closing dates.
+   - Universal Studios Hollywood: "universal studios hollywood height requirements" 1,600, a variant 480, stroller rental 320. Heights are readable in the official March 2026 guide. The official web pages came back empty 12-31, so stroller price and ticket age are missing (Universal's blog says strollers can't enter Super Nintendo World). Not built.
+   - Then by demand: Six Flags 2,400 (16; many parks, one page each), Busch Gardens Williamsburg 1,000 (8), Kings Island 1,000 (14), Legoland 880 (12) plus stroller rental 720. Search checks not done.
+
 ## Not worth a page now
 - One page per Chicago museum ("chicago museum science industry free days" 6,600, "free museum days field museum" 6,600): our Chicago page already owns the job. Look at its Search Console queries first.

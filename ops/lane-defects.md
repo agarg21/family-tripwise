@@ -4,6 +4,8 @@ Anyone may add a line: `- [news|pages] <date> <URL>: what is wrong, how to see i
 
 ## Open
 
+- [news] 2026-12-31 story lead, not a defect: Universal Kids Resort (Frisco, Texas) lists 39 closed days in January and February 2027, including every day from January 19 to February 11. Official: "closure dates" on Universal's vacation hotel page (URL in ops/pages/research-universal-kids-2026-12-31.md's record on q/pages-universal-kids, fact `closures`); confirm it the same day.
+
 
 ## Done
 
