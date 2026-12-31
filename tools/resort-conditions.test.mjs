@@ -1278,6 +1278,14 @@ test("SC4: after dark the cam tile shows the day's last look with its own time, 
   assert.doesNotMatch(card(night({ stake_inches: 4 })), /Last (daylight|clear) look/, "a live stake wins");
   assert.doesNotMatch(card(night({ fields: { snow_cover: { value: "thin", conf: 0.9 } } })), /Last (daylight|clear) look/, "a live value wins");
   assert.match(resortPage("okemo", resortData(), "2026-12-20", night(), new Date("2026-12-20T15:00:00Z")), /&quot;last_read&quot;/, "handed to the script while any value still stands");
+  // DR7 (snowcam 7b279c9): a look taken after local sunset is never called "daylight".
+  const twilight = (over = {}) => last({ snow_cover: field("good"), snowmaking: { ...field("on", "2026-12-19T21:40:00+00:00"), after_sunset: true }, ...over });
+  const tw = card(night({ last_read: { ...twilight(), read_at: "2026-12-19T21:40:00+00:00", after_sunset: true } }));
+  assert.match(tw, /Last look at the cams Sat, Dec\s19 at 4:40pm ET Snow cover, 4:22pm Good Snow guns Running Not live\. It's too dark/);
+  assert.doesNotMatch(tw, /daylight look/);
+  assert.match(card(night({ last_read: { ...last({ snow_cover: field("good") }), after_sunset: true } })), /Last look at the cams/, "the block flag counts when it is the shown read");
+  assert.match(card(night({ last_read: { ...last({ snow_cover: field("good") }), read_at: "2026-12-19T22:10:00+00:00", after_sunset: true } })), /Last daylight look/, "a block flag for a value not shown does not count");
+  assert.match(card(night({ last_read: { ...twilight(), after_sunset: true }, cams: [{ name: "Summit", no_read: "fog" }] })), /Last clear look at the cams/, "fog keeps 'clear'");
   assert.doesNotMatch(card(night({ publish: false })), /Last daylight look/, "an unpublished resort shows none");
   assert.doesNotMatch(card(feed({ last_read: all, read_at: "2026-12-20T07:20:05Z" })), /Last daylight look/, "a live read always wins");
   const html = resortPage("okemo", resortData(), "2026-12-20", night(), at);
