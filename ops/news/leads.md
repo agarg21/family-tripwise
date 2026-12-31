@@ -10,4 +10,8 @@
 - Blocked 12-29, don't retry the same page: portseattle.org parking release (rates up Jan 1), maine.gov release id=13370151 (park pass $105 to $150 per press).
 - Florida free day (live story): the list says more museums will be added; re-read oneflorida.com/day-of-learning once on Jan 2 or 3 and update the count and list.
 - Bishop Museum: December date conflict (release says "Friday, Dec. 12"); fix the Dec 10 row when the museum corrects it.
-- Nebraska parks: park-pricing page read 12-30: resident vehicle daily $7 to $8, annual $35 to $41; out-of-state daily $14 to $16, annual $70 to $82 (2027). Strong next story; check the site's Content-Signal lines in robots.txt first, and confirm the start date in the commissioners' release.
+- Nebraska parks: dropped 12-31, outdoornebraska.gov disallows ClaudeBot. Only with another official source.
+- Delaware state parks: higher fees and new rules from Jan 11, 2027 (press). destateparks.com answered 403 on 12-31, don't retry; try news.delaware.gov (robots OK), e.g. the Nov 24 release on 2027 annual passes. Strong next story.
+- Columbia Museum of Art, SC: release of Nov 23 says 17 and under free all of 2027, but the visit page read 12-31 already lists youth free (BlueCross), so "what changed" is unclear. Adults $15. Skip unless the museum says what 2026 cost.
+- Disneyland: about 9 January 2027 ride closures (press only); needs Disney's own page.
+- Balboa Park: re-read the city page after Jan 8 for the Park Boulevard meters and any new zoo lot price; update the story if either changes.
