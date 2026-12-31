@@ -170,6 +170,108 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-71a76b8f49",
+      "city": "New York City",
+      "title": "Early Addition: 2026 had some wonderful moments",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/early-addition-2026-had-some-wonderful-moments",
+          "published": "2026-12-31T14:42Z"
+        }
+      ],
+      "first_seen": "2026-12-31T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:parade"
+        ],
+        "novelty": [
+          "new",
+          "2026",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:east village"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "new",
+        "2026"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f610e18313",
+      "city": "New York City",
+      "title": "Weather influencer gives her New Year's Eve forecast",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/weather-influencer-gives-her-new-years-eve-forecast-1/",
+          "published": "2026-12-31T14:07Z"
+        }
+      ],
+      "first_seen": "2026-12-31T15:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-03dd4977a6",
+      "city": "Orlando",
+      "title": "Daily Bread Distribution Center hosting New Year's Eve food distribution",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/daily-bread-distribution-center-hosting-new-years-eve-food-distribution/UE67VBWRQNBC5PHHDIF5RMBSQQ/",
+          "published": "2026-12-31T14:30Z"
+        }
+      ],
+      "first_seen": "2026-12-31T15:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando (local outlet)",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:daily bread distribution center"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
