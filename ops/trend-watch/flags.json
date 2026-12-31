@@ -144,6 +144,11 @@
           "outlet": "Washington City Paper",
           "url": "https://washingtoncitypaper.com/article/800616/ravens-vs-bengals-prediction-market-odds-december-31-2026/",
           "published": "2026-12-31T13:52Z"
+        },
+        {
+          "outlet": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/799776/nba-predictions-today-prediction-markets/",
+          "published": "2026-12-31T15:04Z"
         }
       ],
       "first_seen": "2026-12-31T14:04Z",
@@ -169,7 +174,8 @@
         "2026"
       ],
       "score": 7,
-      "priority": "normal"
+      "priority": "normal",
+      "updated_at": "2026-12-31T16:04Z"
     },
     {
       "id": "t-71a76b8f49",
@@ -271,6 +277,112 @@
         "new"
       ],
       "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-4ffdf51388",
+      "city": "New York City",
+      "title": "25 Free and Fun Things To Do in NYC in January 2027 with Kids",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/new-york-city-kids/free-activities/30-free-things-to-do-in-nyc-with-kids-this-january",
+          "published": "2026-12-31T00:00Z"
+        }
+      ],
+      "first_seen": "2026-12-31T16:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:kids",
+          "topic:holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "families",
+        "holiday",
+        "new"
+      ],
+      "score": 9,
+      "priority": "normal"
+    },
+    {
+      "id": "t-21241f9f76",
+      "city": "Chicago",
+      "title": "More Obama Presidential Center tickets drop next month, and they won't last long",
+      "links": [
+        {
+          "outlet": "Secret Chicago",
+          "url": "https://secretchicago.com/obama-presidential-center-tickets-release-jan-13-2027/",
+          "published": "2026-12-31T16:03Z"
+        }
+      ],
+      "first_seen": "2026-12-31T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago (local outlet)",
+          "topic:museum"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:wednesday",
+          "place:more obama presidential center",
+          "price:tickets"
+        ]
+      },
+      "matched_terms": [
+        "museum",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-68e3dafe4b",
+      "city": "Orlando",
+      "title": "Orlando Science Center offers early New Year's countdowns for families",
+      "links": [
+        {
+          "outlet": "WFTV 9 (local news)",
+          "url": "https://www.wftv.com/news/local/orlando-science-center-offers-early-new-years-countdowns-families/2FRHQM44FJGN3FL5OAMFNVKI5Y/",
+          "published": "2026-12-31T15:18Z"
+        }
+      ],
+      "first_seen": "2026-12-31T16:04Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "family:families"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:dec. 31",
+          "place:orlando science center"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "family",
+        "new"
+      ],
+      "score": 8,
       "priority": "normal"
     }
   ],
