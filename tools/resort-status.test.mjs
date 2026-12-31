@@ -168,3 +168,36 @@ test("S1c parseSnow: the resort's own words that the whole mountain is open or c
   assert.equal(parseSnow(["Mount Snow will be closed today"]).today_words?.state, "closed");
   assert.equal(parseSnow(["script note: Lifts open today"]).today_words, undefined, "script values never count");
 });
+
+test("S7 read windows: morning 8:00-9:45 ET, afternoon 12:30-15:29 ET, else nothing", async () => {
+  const { readWindow } = await import("./resort-status.mjs");
+  assert.equal(readWindow("07:59"), null);
+  assert.equal(readWindow("08:00"), "morning");
+  assert.equal(readWindow("09:31"), "morning");
+  assert.equal(readWindow("09:46"), null);
+  assert.equal(readWindow("12:29"), null);
+  assert.equal(readWindow("12:30"), "afternoon");
+  assert.equal(readWindow("15:29"), "afternoon");
+  assert.equal(readWindow("15:30"), null);
+  assert.equal(readWindow("01:51"), null);
+});
+
+test("S7 morning pilot: five Eastern resorts, own file, one row per day, morning 0 kept as read", async () => {
+  const { mergeMorning, MORNING_PILOT, MORNING_OUT, OUT } = await import("./resort-status.mjs");
+  const { default: fs } = await import("node:fs");
+  assert.equal(MORNING_PILOT.length, 5);
+  assert.notEqual(MORNING_OUT, OUT, "the morning pilot never writes the file pages read");
+  const pages = JSON.parse(fs.readFileSync(new URL("./page-generation/resort-conditions.json", import.meta.url), "utf8")).resorts;
+  for (const slug of MORNING_PILOT) assert.ok(pages[slug]?.status_page, `${slug} has a status page`);
+  for (const f of ["resort-conditions-page.mjs", "ski-page.mjs"]) assert.doesNotMatch(fs.readFileSync(new URL(`./page-generation/${f}`, import.meta.url), "utf8"), /resort-status-morning/, `${f} does not read the pilot`);
+  const read = (date, time, lifts) => ({ url: "https://example.com/", read_et: { date, time }, lifts });
+  let m = mergeMorning({ resorts: {} }, { killington: read("2026-12-31", "08:31", [0, 19]) });
+  assert.deepEqual(m.resorts.killington.history, [{ date: "2026-12-31", time: "08:31", kind: "ok", lifts: [0, 19] }]);
+  m = mergeMorning(m, { killington: read("2026-12-31", "09:06", [4, 19]) });
+  assert.equal(m.resorts.killington.history.length, 1, "one row per ET day");
+  m = mergeMorning(m, { killington: read("2027-01-01", "08:31", [5, 19]) });
+  assert.deepEqual(m.resorts.killington.history.map((h) => h.date), ["2027-01-01", "2026-12-31"]);
+  assert.deepEqual(m.resorts.killington.latest.lifts, [5, 19]);
+  for (let i = 2; i <= 20; i++) m = mergeMorning(m, { killington: read(`2027-01-${String(i).padStart(2, "0")}`, "08:31", [1, 19]) });
+  assert.equal(m.resorts.killington.history.length, 14);
+});
