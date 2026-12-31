@@ -118,13 +118,17 @@ export function pageText(html) {
 
 const OFFER_RE = /(\d+\s?%|\bfree\b|\bsave\b|\bsavings\b|\b\d+\s?off\b|% off|\boff\b.*\b(stay|night|fare|ticket|package|cruise)|\bbook (by|now|between)\b|\bends?\b|\bexpires?\b|\bdeal\b|\boffer\b|\bsale\b|\bpromo|\bcredit\b|\bkids?\b.*\b(free|stay|sail|eat|ages?)\b|\$\s?\d|\bUSD\s?\d|\bfrom \$|\bper (person|night)\b|\bblack friday\b|\bcyber monday\b)/i;
 const NOISE_RE = /^(©|copyright\b|all rights reserved|cookie|privacy|terms of use|skip to|sign in|log in|menu)\b/i;
+// Live countdown timers ("Ends in: 6 days, 5 hours, 26 minutes and 14 seconds") change on every
+// fetch without the offer changing (Club Med, Dec 30), so they are not offer signal. A fixed end
+// date ("Offer ends January 5") still counts.
+const COUNTDOWN_RE = /(^(offer |sale |deal )?(ends|expires|ending) in:?\s*\d+\s*(days?|d|hours?|hrs?|h|minutes?|mins?|m)\b|\b(ends?|expires?|left|remaining)\b.*\b\d+\s*(seconds?|secs?|minutes?|mins?)\b|\b\d+\s*(seconds?|secs?|minutes?|mins?)\b.*\b(left|remaining)\b)/i;
 
 export function extractSignal(html) {
   const { title, h1, description, lines } = pageText(html);
   const seen = new Set();
   const signal = [];
   for (const l of lines) {
-    if (l.length < 8 || l.length > 400 || NOISE_RE.test(l) || !OFFER_RE.test(l)) continue;
+    if (l.length < 8 || l.length > 400 || NOISE_RE.test(l) || COUNTDOWN_RE.test(l) || !OFFER_RE.test(l)) continue;
     const t = l.length > MAX_LINE_CHARS ? l.slice(0, MAX_LINE_CHARS - 1) + "…" : l;
     const key = t.toLowerCase();
     if (seen.has(key)) continue;
