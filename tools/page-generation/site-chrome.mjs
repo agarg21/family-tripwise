@@ -317,7 +317,8 @@ export const BABY_AIRLINE_GUIDES = [
   ["flying-with-a-baby/american.html", "American"],
   ["flying-with-a-baby/delta.html", "Delta"],
   ["flying-with-a-baby/southwest.html", "Southwest"],
-  ["flying-with-a-baby/frontier.html", "Frontier"]
+  ["flying-with-a-baby/frontier.html", "Frontier"],
+  ["flying-with-a-baby/alaska.html", "Alaska"]
 ];
 
 // G26 (owner D87): cheapest-time pages; tools/cheapest-time.test.mjs keeps it equal to PLACES.

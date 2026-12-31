@@ -7,7 +7,7 @@ import { withLinkPreview } from "./link-previews.mjs";
 import { placeSitePageHero } from "./hero-photos.mjs";
 import { milesContributor } from "./contributors.mjs";
 
-export const BABY_AIRLINES = ["american", "delta", "southwest", "frontier"];
+export const BABY_AIRLINES = ["american", "delta", "southwest", "frontier", "alaska"];
 export const babyAirlinePath = (slug) => `flying-with-a-baby/${slug}.html`;
 export const babyAirlineUrls = () => BABY_AIRLINES.map((s) => `https://familytripwise.com/${babyAirlinePath(s)}`);
 const read = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), "utf8"));
@@ -33,7 +33,7 @@ export function babyAirlinePage(slug) {
   const nb = (text) => e(text).replaceAll(" ", "&nbsp;");
   const sources = (ids) => {
     const last = newest(ids), seen = new Map();
-    for (const f of ids.map(fact)) { const note = f.copy && f.copy !== f.read ? `saved copy, ${md(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
+    for (const f of ids.map(fact)) { const note = f.copy_undated ? "saved copy, no date" : f.copy && f.copy !== f.read ? `saved copy, ${md(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
     return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${e(note).replace(/ (\d+)$/, "&nbsp;$1")})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
   };
   // Every fact of the airline's own that the page states; a page we could only link to (linked_only) is not one we read.

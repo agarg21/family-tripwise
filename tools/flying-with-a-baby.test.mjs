@@ -19,6 +19,7 @@ test("every fact has a value, an https source, a quote under 15 words and a read
       assert.ok(f.quote.trim().split(/\s+/).length < 15, `${s} ${f.id}: long quote`);
       assert.match(f.url, /^https:\/\//);
       assert.match(f.read, /^202\d-\d\d-\d\d$/);
+      assert.ok(!(f.copy && f.copy_undated), `${s} ${f.id}: dated and undated`);
       if (f.copy) assert.ok(f.copy <= f.read, `${s} ${f.id}: copy newer than the read`);
     }
     // Words shown in quotation marks as the airline's are the saved sentence, never a stand-in from elsewhere on the page.
@@ -52,6 +53,7 @@ test("every fact a page rests on is cited or linked beside a rule, and old copie
     for (const f of own) assert.ok(cited.has(f.id), `${s} ${f.id}: in the record but in no source line`);
     for (const f of r.facts.filter((x) => x.linked_only)) assert.ok(!cited.has(f.id) && html.includes(f.url), `${s} ${f.id}: linked, not cited as read`);
     const last = own.map((f) => f.read).sort().at(-1), age = (iso) => (Date.parse(last) - Date.parse(iso)) / 864e5;
+    if (own.filter((f) => f.copy_undated).length > own.length / 3) assert.ok(r.byline_note && r.copies_note, `${s}: many undated copies, and the page says so`);
     if (own.every((f) => age(f.copy ?? f.read) > 30)) assert.ok(r.byline_note && r.copies_note, `${s}: every read is an old copy, and the page says so`);
   }
 });
@@ -66,13 +68,16 @@ test("no page promises that an airline will accept something, or claims a visit"
   }
 });
 
-test("Frontier, Southwest, Delta and American: the rules parents act on read as posted", () => {
+test("Frontier, Southwest, Delta, American and Alaska: the rules parents act on read as posted", () => {
   const page = Object.fromEntries(BABY_AIRLINES.map((s) => [s, visible(babyAirlinePage(s)).replace(/\s+/g, " ")]));
   assert.match(page.frontier, /From 7 days old until they turn 2/);
   assert.match(page.southwest, /Over 14 days old and under 2/);
   assert.match(page.southwest, /Photos, screenshots and immunization records don't count/);
   assert.match(page.delta, /with a \$600 adult fare, about \$60 plus taxes/);
   assert.match(page.american, /carry it on if it folds fully, is under 20 pounds and fits in the overhead bin/);
+  assert.match(page.alaska, /one lap baby per row/i);
+  assert.match(page.alaska, /10% of the adult fare \+ taxes/);
+  assert.match(page.alaska, /board in Group A, after first class/);
   assert.match(page.american, /Every other stroller goes to the ticket counter/);
 });
 

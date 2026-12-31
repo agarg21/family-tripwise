@@ -69,6 +69,7 @@ export const DESTINATIONS = {
   "delta-air-lines": { place: "a Delta plane", card: "Delta with a baby", photo: "delta-air-lines-a321neo-boston-2025" },
   "southwest-airlines": { place: "a Southwest plane", card: "Southwest with a baby", photo: "southwest-airlines-737-max-san-francisco-2026" },
   "frontier-airlines": { place: "a Frontier plane", card: "Frontier with a baby", photo: "frontier-airlines-a320neo-bwi" },
+  "alaska-airlines": { place: "an Alaska Airlines plane", card: "Alaska with a baby", photo: "alaska-airlines-737-max-boston-2025" },
   hawaii: { place: "Hawaii", photo: "waikiki-beach-diamond-head-2024" }
 };
 export function destinationOf(name) {
