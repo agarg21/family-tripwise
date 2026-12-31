@@ -69,3 +69,9 @@ The family page (united.com .../traveling-with-children.html) needs JavaScript a
 ## United, third round (Dec 30, 3pm): HOLD
 - Four more official addresses gave only the "turn on JavaScript" notice: ual/en/US/fly/travel/baggage/infant.html (two hosts), web/en-US/content/contract.aspx, hemispheres/.../flying-with-kids.html. The agency ticket guide redirects to jetstream.united.com; a search there found no infant page.
 - Only vacations.united.com has text: an infant is under 2, can ride on a lap, some destinations add taxes. Nothing on the stroller, car seat or boarding, so a page can't answer its own title. Don't retry these addresses before Jan 6.
+
+## Alaska and car seats (read Dec 31; reuse until Jan 7)
+- Alaska records: tools/page-generation/flying-with-a-baby/alaska.json. Read: lap-infants page and its partial (copy Oct 26), free-baggage partial (Oct 25), strollers-car-seats.aspx, children page, carry-on exceptions, boarding process (alaskaair.com copy names Mileage Plan; hawaiianairlines.com/en-nz copy has a 2026 footer), DOT family seating dashboard. Failed to load: strollers-car-seats without .aspx, carry-on-luggage (two addresses), family-seating commitment, contract of carriage.
+- Not used: a third-party story about an August 2026 change to Alaska's lap baby rules abroad (a competitor; D90).
+- FAA records: _car-seats-on-planes.json. AC 120-87C (2015) is listed as active on faa.gov, with no newer version (integrity reviewer, Dec 31).
+- Commons file pages don't open in the page reader; self-host-images.yml on a q/* branch fetches them.

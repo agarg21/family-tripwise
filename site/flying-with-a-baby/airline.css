@@ -13,6 +13,17 @@
 .airline-ask .holiday-figure-text { color: var(--c-ink); }
 .holiday-card .holiday-figure-text { text-wrap: balance; }
 .holiday-card ul li + li { margin-top: var(--s-1); }
+/* Car seat guide: the label's own words, set like the red print on the seat. */
+.car-seat-label p { margin: var(--s-1) 0 var(--s-2); padding: var(--s-3) var(--s-4); border: 2px solid var(--c-coral-700); border-radius: var(--r-sm); font-family: var(--font-head); font-size: var(--t-lg); font-weight: 800; line-height: 1.35; color: var(--c-coral-700); text-wrap: balance; }
+.car-seat-sources { margin-top: var(--s-2); }
+.car-seat-sources > summary { cursor: pointer; min-height: 44px; padding: var(--s-3) 0 var(--s-2); font-size: var(--t-sm); font-weight: 750; color: var(--c-teal-700); }
+.car-seat-sources > summary:focus-visible { outline: 3px solid var(--c-coral-700); outline-offset: 3px; }
+.car-seat-sources li { font-size: var(--t-sm); overflow-wrap: anywhere; }
+/* A tall photo of a whole car seat: a square crop from the top, never a wide strip. */
+.car-seat-guide .licensed-photo img { aspect-ratio: 1; width: 100%; max-width: 340px; height: auto; max-height: none; object-fit: cover; }
+@media (min-width: 1024px) { .car-seat-guide .brand-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 260px); } }
+@media (max-width: 600px) { .car-seat-guide .licensed-photo img { max-width: none; } }
+@media (min-width: 900px) { .car-seat-label p { font-size: var(--t-xl); } }
 .airline-steps { margin: 0; padding-left: var(--s-5); }
 .airline-steps li + li { margin-top: var(--s-2); }
 /* A cost in words wraps on a phone instead of pushing the table past the screen. */

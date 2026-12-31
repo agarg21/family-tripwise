@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
-import { BABY_AIRLINES, babyAirlinePage, babyAirlinePath, babyAirlineRecord } from "./page-generation/flying-with-a-baby-page.mjs";
+import { BABY_AIRLINES, CAR_SEAT_PATH, babyAirlinePage, babyAirlinePath, babyAirlineRecord, carSeatPage, carSeatRecord } from "./page-generation/flying-with-a-baby-page.mjs";
 import { BABY_AIRLINE_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const visible = (html) => stripSiteChrome(html).replace(/<head[\s\S]*?<\/head>/, "").replace(/<figcaption[\s\S]*?<\/figcaption>/g, "").replace(/<[^>]+>/g, " ").replaceAll("&#39;", "'").replaceAll("&quot;", '"').replaceAll("&amp;", "&").replaceAll("&nbsp;", " ");
@@ -90,4 +90,36 @@ test("each page compares every airline, exists, and is in the footer", () => {
     assert.ok(existsSync(new URL(`../site/${babyAirlinePath(s)}`, import.meta.url)), s);
   }
   assert.deepEqual(BABY_AIRLINE_GUIDES.map(([p]) => p), BABY_AIRLINES.map(babyAirlinePath));
+});
+
+test("car seat guide: every fact is sourced, every number is in the record, and airline rows rest on the airlines' own records", () => {
+  const r = carSeatRecord(), html = carSeatPage(), text = visible(html).replace(/\s+/g, " ");
+  assert.equal(new Set(r.facts.map((f) => f.id)).size, r.facts.length);
+  for (const f of r.facts) {
+    assert.ok(f.value && f.quote.trim().split(/\s+/).length < 15 && f.label, f.id);
+    assert.match(f.url, /^https:\/\/(www\.)?(faa\.gov|law\.cornell\.edu|usa\.gov)\//);
+    assert.match(f.read, /^202\d-\d\d-\d\d$/);
+  }
+  const value = (facts) => new Set(numbers(facts.map((f) => `${f.value} ${f.quote}`).join(" ")));
+  const cited = new Set(r.cards.flatMap((c) => c.facts));
+  for (const f of r.facts) if (!f.us) assert.ok(cited.has(f.id), `${f.id}: in the record but on no card`);
+  for (const c of r.cards) {
+    const known = value(c.facts.map((id) => { const f = r.facts.find((x) => x.id === id); assert.ok(f, id); return f; }));
+    for (const n of numbers([c.title, c.answer, ...c.points].join(" "))) assert.ok(known.has(n), `${c.id}: ${n}`);
+  }
+  const all = value(r.facts);
+  for (const n of numbers([r.title, r.h1, r.lead, r.description, r.label_small, r.glance, r.bullets, r.steps].flat(9).join(" "))) assert.ok(all.has(n), n);
+  assert.deepEqual(r.airlines.map((x) => x.slug), BABY_AIRLINES);
+  for (const x of r.airlines) {
+    const a = babyAirlineRecord(x.slug), facts = x.facts.map((id) => { const f = a.facts.find((y) => y.id === id); assert.ok(f && !f.linked_only, `${x.slug} ${id}`); return f; });
+    const known = value(facts); known.add("175");
+    for (const n of numbers([x.seat, x.where, x.booster, x.check, x.unread].join(" "))) assert.ok(known.has(n), `${x.slug}: ${n}`);
+  }
+  assert.ok(text.includes("This restraint is certified for use in motor vehicles and aircraft."));
+  // Conditions a parent acts on, never dropped (integrity review 2026-12-31).
+  for (const must of [/Read all of it: some labels say the seat is not certified/, /Use the harness, not booster mode/, /pictures of the seat and says it meets federal safety standard FMVSS No\. 213/, /only if it has its own harness, a solid back and the aircraft label/, /if the conditions are met: the right label, a parent or guardian along/, /buy CARES from its maker/]) assert.match(text, must);
+  assert.match(text, /We don't test car seats, recommend products/);
+  assert.doesNotMatch(text, /guaranteed to|will be allowed|will accept|undefined|NaN|\bnull\b/i);
+  assert.ok(existsSync(new URL(`../site/${CAR_SEAT_PATH}`, import.meta.url)));
+  for (const s of BABY_AIRLINES) assert.ok(babyAirlinePage(s).includes('href="./car-seats-on-planes.html"'), s);
 });

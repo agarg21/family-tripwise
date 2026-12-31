@@ -9,7 +9,9 @@ import { milesContributor } from "./contributors.mjs";
 
 export const BABY_AIRLINES = ["american", "delta", "southwest", "frontier", "alaska"];
 export const babyAirlinePath = (slug) => `flying-with-a-baby/${slug}.html`;
-export const babyAirlineUrls = () => BABY_AIRLINES.map((s) => `https://familytripwise.com/${babyAirlinePath(s)}`);
+// One guide beside the airline pages (OWNER D92): the car seat label, then the same airline records side by side.
+export const CAR_SEAT_PATH = "flying-with-a-baby/car-seats-on-planes.html";
+export const babyAirlineUrls = () => [CAR_SEAT_PATH, ...BABY_AIRLINES.map(babyAirlinePath)].map((p) => `https://familytripwise.com/${p}`);
 const read = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), "utf8"));
 const usRules = read("./flying-with-a-baby/_us-rules.json").facts;
 export function babyAirlineRecord(slug) {
@@ -51,7 +53,8 @@ export function babyAirlinePage(slug) {
             <ul>
 ${c.points.map((p) => `              <li>${point(p)}</li>`).join("\n")}
             </ul>
-${c.words ? `            <p class="airline-words"><span>${e(r.short)}'s words:</span> &ldquo;${e(fact(c.words).quote)}&rdquo;</p>
+${c.id === "car-seat" ? `            <p><a href="./car-seats-on-planes.html">Check your car seat's label and size</a></p>
+` : ""}${c.words ? `            <p class="airline-words"><span>${e(r.short)}'s words:</span> &ldquo;${e(fact(c.words).quote)}&rdquo;</p>
 ` : ""}            <p class="holiday-source">Source: ${sources(c.facts)}</p>
           </article>`;
   const others = BABY_AIRLINES.map((s) => [s, s === slug ? r : babyAirlineRecord(s)]);
@@ -133,6 +136,11 @@ ${compareRows}
         <p>Gate staff make the final call, and rules change, so open the linked page before you fly. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;
+  return babyDocument(r, path, url, body);
+}
+
+// The page around a body: head, chrome and the credited photo, the same for the airline pages and the car seat guide.
+function babyDocument(r, path, url, body) {
   const html = `<!doctype html>
 <html lang="en">
   <head>
@@ -160,6 +168,100 @@ ${body}
           </figure>`);
 }
 
+export function carSeatRecord() {
+  const r = read("./flying-with-a-baby/_car-seats-on-planes.json");
+  return { ...r, facts: [...r.facts, ...usRules] };
+}
+
+export function carSeatPage() {
+  const r = carSeatRecord(), path = CAR_SEAT_PATH, url = `https://familytripwise.com/${path}`;
+  const fact = (id, facts = r.facts) => { const f = facts.find((x) => x.id === id); if (!f) throw new Error(`car seats: no fact ${id}`); return f; };
+  const nb = (text) => e(text).replaceAll(" ", "&nbsp;");
+  const links = (facts) => {
+    const last = facts.map((f) => f.read).sort().at(-1), seen = new Map();
+    for (const f of facts) { const note = f.copy_undated ? "saved copy, no date" : f.copy && f.copy !== f.read ? `saved copy, ${mdy(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; if (!seen.has(f.url)) seen.set(f.url, [f, note]); }
+    return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${e(note).replace(/([A-Z][a-z]{2}) (\d+)/, "$1&nbsp;$2")})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
+  };
+  const lastRead = r.facts.map((f) => f.read).sort().at(-1);
+  const glance = r.glance.map(([term, strong, small, tone]) => `            <div><dt>${e(term)}</dt><dd><strong${tone === "watch" ? ' class="airline-not-free"' : ""}>${e(strong)}</strong><small>${e(small)}</small></dd></div>`).join("\n");
+  const card = (c) => `          <article class="holiday-card" id="${e(c.id)}">
+            <h3>${e(c.title)}</h3>
+            <p class="holiday-figure holiday-figure-text">${e(c.answer)}</p>
+            <ul>
+${c.points.map((p) => `              <li>${e(p)}</li>`).join("\n")}
+            </ul>
+${c.words ? `            <p class="airline-words"><span>The FAA's words:</span> &ldquo;${e(fact(c.words).quote).replace(/\bCRS\b/, "CRS [car seat]")}&rdquo;</p>
+` : ""}            <p class="holiday-source">Source: ${links(c.facts.map((id) => fact(id)))}</p>
+          </article>`;
+  const COLS = [["seat", "To use it on board"], ["where", "Where it can go"], ["booster", "Booster seat"], ["check", "Free to check"]];
+  const rows = r.airlines.map((x) => { const a = babyAirlineRecord(x.slug); return `              <tr><th scope="row"><a href="./${x.slug}.html#car-seat">${e(a.short)}</a></th>${x.unread ? `<td data-label="On board" colspan="3"><span>${e(x.unread)} <a href="${e(fact(x.link, a.facts).url)}">${e(fact(x.link, a.facts).label)}</a>.</span></td>` : ""}${COLS.filter(([key]) => x[key]).map(([key, head]) => `<td data-label="${e(head)}">${e(x[key])}</td>`).join("")}</tr>`; }).join("\n");
+  const airlineSources = r.airlines.map((x) => { const a = babyAirlineRecord(x.slug); return `              <li><strong>${e(a.short)}:</strong> ${links(x.facts.map((id) => fact(id, a.facts)))}</li>`; }).join("\n");
+  const body = `    <main id="main" class="holiday-page brand-hero-beside car-seat-guide">
+      <section class="page-hero">
+        <div class="container">
+          <div class="brand-hero-grid">
+          <div>
+          <p class="eyebrow">Flying with a baby or toddler</p>
+          <h1>${e(r.h1)}</h1>
+          <p>${e(r.lead)}</p>
+          <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${nb(mdy(lastRead))}</a> against FAA and airline pages</p>
+          </div>
+          <!--airline-hero-photo-->
+          </div>
+        </div>
+      </section>
+      <section id="holiday-answer" class="container answer-box airline-box" aria-label="The short answer">
+        <div class="holiday-answer-figure car-seat-label"><span>The label should say</span><p>&ldquo;${e(fact(r.label_words).quote)}&rdquo;</p><small>${e(r.label_small)}</small></div>
+        <div class="holiday-dates"><dl>
+${glance}
+        </dl></div>
+        <div class="airline-watch">
+          <p class="airline-watch-head">Good to know</p>
+          <ul>
+${r.bullets.map(([head, text]) => `            <li><strong>${e(head)}</strong> ${e(text)}</li>`).join("\n")}
+          </ul>
+        </div>
+      </section>
+      <section class="container page-section" aria-labelledby="airlines-title">
+        <h2 id="airlines-title">Car seat rules, airline by airline</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table airline-compare car-seat-airlines">
+            <caption>${e(r.airlines_caption)}</caption>
+            <thead><tr><th scope="col">Airline</th>${COLS.map(([, head]) => `<th scope="col">${e(head)}</th>`).join("")}</tr></thead>
+            <tbody>
+${rows}
+            </tbody>
+          </table>
+        </div>
+        <p class="holiday-note">${e(r.airlines_note)}</p>
+        <details class="car-seat-sources"><summary>Sources for this table</summary>
+          <ul>
+${airlineSources}
+          </ul>
+        </details>
+      </section>
+      <section class="container page-section" aria-labelledby="rules-title">
+        <h2 id="rules-title">US rules and FAA advice</h2>
+        <div class="holiday-cards">
+${r.cards.map(card).join("\n")}
+        </div>
+      </section>
+      <section class="container page-section" aria-labelledby="plan-title">
+        <h2 id="plan-title">Your car seat checklist</h2>
+        <ol class="airline-steps">
+${r.steps.map(([when, text]) => `          <li><strong>${e(when)}:</strong> ${e(text)}</li>`).join("\n")}
+        </ol>
+      </section>
+      <section class="container trust-panel" id="how-we-check" aria-label="How we check">
+        <p><strong>How we check:</strong> the US rules come from the FAA's own pages, its guide for airlines (AC 120-87C, from 2015, advice rather than law) and the federal rules (14 CFR 121.311). Airline rules come from each airline's pages, read ${nb("Dec 30")} to ${nb(mdy(lastRead))}, some as saved copies.</p>
+        <p>We don't test car seats, recommend products or judge whether a seat is safe for your child. We have not flown for this page.</p>
+        <p>The crew makes the final call, and rules change, so open the linked page before you fly. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
+      </section>
+    </main>`;
+  return babyDocument(r, path, url, body);
+}
+
 export function writeBabyAirlinePages(writeSite) {
+  writeSite(CAR_SEAT_PATH, carSeatPage());
   for (const slug of BABY_AIRLINES) writeSite(babyAirlinePath(slug), babyAirlinePage(slug));
 }
