@@ -1,6 +1,168 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-5a038b15bb",
+      "city": "New York City",
+      "title": "NYC officials detail security plan for New Year's Eve | Full press conference",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/nyc-officials-detail-security-plan-for-new-years-eve-full-press-conference/",
+          "published": "2026-12-30T16:56Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/nypd-ramping-up-security-for-new-years-eve-in-times-square/",
+          "published": "2026-12-30T17:33Z"
+        },
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/news/nyc-sets-security-preparations-ahead-of-new-years-eve-what-to-know",
+          "published": "2026-12-30T19:13Z"
+        },
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/whats-open-closed-nyc-new-years-eve-day-2027/",
+          "published": "2026-12-30T19:20Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/final-preps-underway-for-new-years-eve-in-times-square/",
+          "published": "2026-12-30T23:02Z"
+        }
+      ],
+      "first_seen": "2026-12-30T18:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [
+          "outlets:3"
+        ],
+        "actionable": [
+          "date:new year's eve",
+          "place:times square"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new"
+      ],
+      "score": 10,
+      "priority": "normal"
+    },
+    {
+      "id": "t-a0e82aa12b",
+      "city": "New York City",
+      "title": "Rose Parade postponed amid powerful Southern California storm, new date to be confirmed",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
+          "published": "2026-12-30T23:58Z"
+        }
+      ],
+      "first_seen": "2026-12-31T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City (local outlet)",
+          "topic:parade"
+        ],
+        "novelty": [
+          "new",
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:jan. 1",
+          "place:rose parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "new",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-e2781eb144",
+      "city": "New York City",
+      "title": "N.J. boy gets behind-the-scenes experience with \"Disney On Ice\" performers",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/n-j-boy-gets-behind-the-scenes-experience-with-disney-on-ice-performers/",
+          "published": "2026-12-30T23:43Z"
+        }
+      ],
+      "first_seen": "2026-12-31T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family",
+          "topic:disney,holiday"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": []
+      },
+      "matched_terms": [
+        "family",
+        "disney",
+        "holiday",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
+    },
+    {
+      "id": "t-5dcb91dc2e",
+      "city": "New York City",
+      "title": "First Alert Weather: Clear skies for New Year's Eve in New York - 12/30/26",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/first-alert-weather-clear-skies-for-new-years-eve-in-new-york-123026/",
+          "published": "2026-12-30T22:59Z"
+        }
+      ],
+      "first_seen": "2026-12-31T00:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "first",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
