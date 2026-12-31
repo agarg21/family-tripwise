@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=22
-run: {id: 2026-12-31T22:04:06Z, started_at: 2026-12-31T22:04:06Z}
-last_public_release: a0a601c5 12-31 20Z LV itinerary Day 1 named dinner; before: 4108bdc9 DR7 ski cam "Last look"
+today: 2026-12-31 transactions=24
+run: none
+last_public_release: 41a25a44 12-31 22Z SA itinerary Day 1 named lunch (+ Sunday hours P3); before: a0a601c5 LV Day 1 dinner
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 22Z run (Dec 31 ET): SA itinerary Day 1 lunch live 02891e50 (Rainforest Cafe, official page read Dec 31; integrity PASS_WITH_P3, persona 4.0, design 3.9 PASS_WITH_P3 per D85.1, imagery old); Sunday-hours P3 live 41a25a44 (integrity PASS). Trend flags (Rose Parade x2) not our cities. NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels, SA step 3.
 - 12-31 21Z run (Dec 31 ET): S7 first_lift c41cd96d (tools only; integrity FAIL->PASS_WITH_P3, Mount Snow holiday weekdays now unknown). SA itinerary step 1 gap note (named meal per day). NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels, SA itinerary step 2.
-- 12-31 20Z run (Dec 31 ET): LV itinerary Day 1 dinner live a0a601c5 (release verified; integrity PASS_WITH_P3, persona 4.0, design 4.0). S7: morning vs afternoon + first-lift times (docs/research/ski-morning-read-compare-2026-12-31.md); morning read moved to 9:10-9:45 ET f4470bce. S1d waits for the Jan 1 read; 1 trend flag dropped. NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, S7 first_lift, SA itinerary step 1.
