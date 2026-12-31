@@ -1,6 +1,42 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-0736a15ac2",
+      "city": "San Diego",
+      "title": "Free parking returns to Balboa Park on January 1 after a year of controversy",
+      "links": [
+        {
+          "outlet": "FOX 5 San Diego (local news)",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/balboa-park-parking-fees-ending-2027/",
+          "published": "2026-12-31T07:02Z"
+        }
+      ],
+      "first_seen": "2026-12-31T07:04Z",
+      "signals": {
+        "fit": [
+          "city:San Diego",
+          "topic:zoo"
+        ],
+        "novelty": [
+          "returns",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 1",
+          "place:balboa park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "zoo",
+        "returns"
+      ],
+      "score": 9,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
