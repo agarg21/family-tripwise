@@ -8,7 +8,7 @@
   "adds": "The posted closed days for January to April 2027 as a list of open days, next to a height picker built from Universal's own safety guide. A ranking family guide lists rides that aren't in that guide, and no result we saw puts closed days, heights and the age-2 ticket rule on one page.",
   "title": "Universal Kids Resort Height Requirements and Closed Days",
   "h1": "Universal Kids Resort: rides by height, and which days it's closed",
-  "description": "Universal Kids Resort in Frisco, Texas: pick your child's height to see their rides, the days the park is closed this winter, and the age when a ticket starts.",
+  "description": "Universal Kids Resort in Frisco, Texas: pick your child's height to see their rides, the days the park is closed, and the age a ticket starts.",
   "lead": "Universal's park for ages 3 to 8, near Dallas. Pick your child's height to see their rides. It doesn't open every day, so check the date before you book.",
   "lead_dated": [
     {
@@ -41,6 +41,7 @@
   ],
   "default_band": 36,
   "show_any_below": 48,
+  "one_rule": true,
   "rides": [
     {
       "name": "Barnacle Bus",
@@ -308,7 +309,7 @@
     "towels",
     "food"
   ],
-  "check_line": "heights come from Universal's safety guide, in effect since July 1, 2026, and closed days from Universal's vacation booking page. Universal's own ticket and calendar pages wouldn't load for us, so ticket ages, ticket prices and stroller prices come from Visit Frisco, the city's tourism office. All read Dec 31, 2026.",
+  "check_line": "closed days come from Universal's vacation booking page. Heights come from Universal's safety guide dated July 1, 2026. Universal's own ticket and calendar pages wouldn't load for us, so ticket ages, ticket prices and stroller prices come from Visit Frisco, the city's tourism office. All read Dec 31, 2026.",
   "links_title": "Plan the rest of the trip",
   "links": [
     [

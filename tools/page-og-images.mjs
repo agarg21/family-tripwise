@@ -34,7 +34,7 @@ export function photoCardHtml(slug) {
   const data = readFileSync(join(root, "site", photo.path)).toString("base64");
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   * { box-sizing: border-box; margin: 0; }
-  body { width: 1200px; height: 630px; overflow: hidden; font-family: "DejaVu Sans", Arial, sans-serif; background: url(data:image/webp;base64,${data}) center / cover; position: relative; }
+  body { width: 1200px; height: 630px; overflow: hidden; font-family: "DejaVu Sans", Arial, sans-serif; background: url(data:image/webp;base64,${data}) ${DESTINATIONS[photoDestination(slug)].crop ?? "center"} / cover; position: relative; }
   .brand { position: absolute; left: 0; bottom: 0; max-width: 760px; background: rgba(11,73,70,0.94); color: #fffaf2; padding: 18px 30px 16px; border-top-right-radius: 14px; }
   .place { font-size: 46px; font-weight: 800; line-height: 1.1; white-space: nowrap; }
   .site { font-size: 26px; font-weight: 800; margin-top: 6px; }

@@ -65,7 +65,7 @@ export const DESTINATIONS = {
   "universal-orlando": { place: "Universal Orlando", photo: "universal-orlando-epic-universe-entrance-2025" },
   dollywood: { place: "Dollywood", photo: "dollywood-express-wildwood-grove" },
   "cedar-point": { place: "Cedar Point", photo: "cedar-point-midway-carousel" },
-  "universal-kids-resort": { place: "Frisco, Texas", card: "Universal Kids Resort", photo: "frisco-texas-water-tower-2026" },
+  "universal-kids-resort": { place: "Frisco, Texas", card: "Universal Kids Resort", photo: "frisco-texas-water-tower-2026", crop: "50% 14%" },
   "american-airlines": { place: "an American Airlines plane", card: "American with a baby", photo: "american-airlines-a321neo-boston-2025" },
   "delta-air-lines": { place: "a Delta plane", card: "Delta with a baby", photo: "delta-air-lines-a321neo-boston-2025" },
   "southwest-airlines": { place: "a Southwest plane", card: "Southwest with a baby", photo: "southwest-airlines-737-max-san-francisco-2026" },
@@ -78,7 +78,8 @@ export function destinationOf(name) {
   return Object.keys(DESTINATIONS).find((key) => name === key || name.startsWith(`${key}-`)) ?? null;
 }
 // Hero photos whose file name does not start with their destination (Q21 step 3): the city their link-preview card names.
-export const PHOTO_DESTINATIONS = { "bronx-zoo-giraffes-2026": "new-york-city", "grand-central-concourse-2024": "new-york-city", "waikiki-beach-diamond-head-2024": "hawaii" };
+export const PHOTO_DESTINATIONS = {
+  "frisco-texas-water-tower-2026": "universal-kids-resort", "bronx-zoo-giraffes-2026": "new-york-city", "grand-central-concourse-2024": "new-york-city", "waikiki-beach-diamond-head-2024": "hawaii" };
 // Hero photos used only on a teens page: their link-preview card says "with teens", not "with kids".
 export const TEEN_PHOTOS = new Set(["grand-central-concourse-2024", "chicago-shedd-lakefront-2012", "san-antonio-natural-bridge-caverns-2013", "las-vegas-red-rock-canyon-2016", "san-diego-la-jolla-cove-2020"]);
 export function photoDestination(slug) {

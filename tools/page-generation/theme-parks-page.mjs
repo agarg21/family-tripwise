@@ -122,7 +122,8 @@ ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y,
             </div>`;
   }).join("\n");
   // The full lists name the rule itself: by park, or at a single park by where the "someone 14 or older" rule ends.
-  const ruleGroups = (xs) => r.parks.length > 1 ? r.parks.map((p) => [p, xs.filter((x) => x.park === p)])
+  // `one_rule`: every ride has the same companion rule, so the line under the table says it once.
+  const ruleGroups = (xs) => r.one_rule ? [["", xs]] : r.parks.length > 1 ? r.parks.map((p) => [p, xs.filter((x) => x.park === p)])
     : [["", xs.filter((x) => !x.with14 && !x.with14_age)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
       ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
   const heights = [...new Set(r.rides.map((x) => x.min))];
