@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=25 (+DC free-Metro a45eba6f pending Dec 31 build)
-run: none
+run: {id: 2026-12-31T01:04:13Z, started_at: 2026-12-31T01:04:13Z}
 last_public_release: bf42f5d5 12-30 23Z Orlando kids Leu hours + next free day by build date; before: daf9bcd3 SC8 Targhee check Dec 30
 active: none
 
