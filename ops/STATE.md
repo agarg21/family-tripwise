@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-30 transactions=26 (+DC free-Metro a45eba6f pending Dec 31 build)
-run: none
+run: {id: 2026-12-31T02:04Z, started_at: 2026-12-31T02:04Z}
 last_public_release: 86fe9db8 12-31 01Z LV Fremont NYE 21+ from its own page (G27); before: bf42f5d5 Orlando Leu hours
 active: none
 
