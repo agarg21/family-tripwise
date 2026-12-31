@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: started 2026-12-31 10:46 ET (Denver)
 today: 2026-12-31 pages=2
 template: 1 free museum days and 2 theme parks: first five live. 3 flying with a baby: American, Delta, Southwest, Frontier, Alaska live (first five done), plus the car seats on planes guide (D92), live 12-31. United HELD
 next: Denver free museum days (owner said yes live on 12-31, "Ok to ship - don't wait for me"; no OWNER.md row yet). Research and build it on a q/pages-denver branch now; release only after template 1 passes its Jan 5 re-review (D85.4). United: no official page has readable text (8+ addresses; don't retry before Jan 6)
