@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=16
-run: {id: 2026-12-31T18:04:14Z, started_at: 2026-12-31T18:04:14Z}
+run: none
 last_public_release: 494589b6 12-31 18Z LV itinerary casino rule (NRS 463.350) + museum food rule; before: a0b825df NYC day map
 active: none
 
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 18Z run (Dec 31 ET): LV itinerary step 1 + gap fix live 494589b6 (release verified; live 390 px clean): Day 1 Nevada under-21 casino rule (NRS 463.350), Day 2 museum snacks-only rule, 2 dated fact rows. Integrity PASS_WITH_P3, persona 4.08, design 4.0. resort-status.yml dispatched 18:30Z (Dec 31 afternoon read). NEXT: S1d/S1c/S7 on that read; G26 Disney World (Jan 1); LV named Strip meals.
 - 12-31 17Z run (Dec 31 ET): NYC itinerary day map live a0b825df (release verified; live 390 px: 10 map links, no overflow/errors): each plan card gets Google Maps walking/place links from place names only. Integrity FAIL->PASS_WITH_P3 (route label), persona 4.1, design 4.0 (D85.1). Step 3 needs no edit (city nav links it). DC betting trend flag dropped. NEXT: S1d/S1c/S7 after the 18:30Z read; G26 Disney World (Jan 1); LV itinerary step 1.
-- 12-31 16Z run (Dec 31 ET): NYC itinerary meals live 2739c9fb (release verified; live 390 px: Day 2/3 food + 4 food fact rows, no overflow/errors): D83 gap 2 from 6 official dining pages read Dec 31 (CMOM: no café, no outside food; AMNH Food Court; Bronx Zoo Dancing Crane; Intrepid; Battery kiosk; BBP). Integrity PASS (cycle 2), persona 3.92 PASS, design 3.86 PASS under D85.1 (old imagery). 11 trend flags dropped (none new to build; OSC Noon Year already on Orlando page). NEXT: S1d/S1c/S7 after the 18:30Z read; G26 Disney World (Jan 1); NYC day map.
