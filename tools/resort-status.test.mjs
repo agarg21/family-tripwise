@@ -69,6 +69,13 @@ test("a denied page stays parked and is not fetched again", async () => {
   const out = await readAll({ resorts: { a: { status_page: "https://a.example/status" } }, prev, fetchImpl, sleep: async () => {} });
   assert.equal(fetched, 0);
   assert.equal(out.a.kind, "denied");
+  // Realistic case (integrity P2): an ok read in this file, a denial in the other file: stays parked.
+  const { parkedFor } = await import("./resort-status.mjs");
+  const both = parkedFor({ a: { kind: "ok", url: "https://a.example/", lifts: [2, 9] } }, { a: { kind: "denied", url: "https://a.example/" } });
+  assert.equal(both.a.kind, "denied");
+  const out2 = await readAll({ resorts: { a: { status_page: "https://a.example/" } }, prev: both, fetchImpl: async () => { fetched++; return new Response(""); } });
+  assert.equal(fetched, 0); assert.equal(out2.a.kind, "denied");
+  assert.equal(parkedFor({ b: { kind: "ok" } }, { b: { kind: "ok", lifts: [1, 2] } }).b.lifts, undefined, "the other read's ok entries never replace this read's");
 });
 
 test("snowLines keeps short dated snow-report lines with a number or a condition word", async () => {
@@ -210,4 +217,11 @@ test("S7: a denial from either read parks the page for the other", async () => {
   const out = await readAll({ resorts: { a: { status_page: "https://a.example/" } }, prev, fetchImpl: async () => { fetched++; return new Response(""); } });
   assert.equal(fetched, 0, "denied page not fetched again");
   assert.equal(out.a.kind, "denied");
+  // Realistic case (integrity P2): an ok read in this file, a denial in the other file: stays parked.
+  const { parkedFor } = await import("./resort-status.mjs");
+  const both = parkedFor({ a: { kind: "ok", url: "https://a.example/", lifts: [2, 9] } }, { a: { kind: "denied", url: "https://a.example/" } });
+  assert.equal(both.a.kind, "denied");
+  const out2 = await readAll({ resorts: { a: { status_page: "https://a.example/" } }, prev: both, fetchImpl: async () => { fetched++; return new Response(""); } });
+  assert.equal(fetched, 0); assert.equal(out2.a.kind, "denied");
+  assert.equal(parkedFor({ b: { kind: "ok" } }, { b: { kind: "ok", lifts: [1, 2] } }).b.lifts, undefined, "the other read's ok entries never replace this read's");
 });

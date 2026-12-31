@@ -35,6 +35,9 @@ export function readWindow(time) {
 }
 // Denied reads only, so a page one read was refused is parked for the other read too.
 export const deniedOnly = (reads) => Object.fromEntries(Object.entries(reads ?? {}).filter(([, v]) => v?.kind === "denied"));
+// This read's previous entries, with the other read's denials laid over them (a denial wins over an older ok read; a
+// denied URL is never read again, so no later ok read at that URL exists).
+export const parkedFor = (own, other) => ({ ...(own ?? {}), ...deniedOnly(other) });
 // Merge a morning read into the pilot file: newest read per resort plus a short dated history (lifts, trails, time).
 // A morning 0 is kept as read; it may mean "not updated yet" (D86), so nothing here turns it into "no lifts open".
 export function mergeMorning(prev, fresh) {
@@ -354,7 +357,7 @@ async function main() {
     const dueM = Object.fromEntries(MORNING_PILOT.filter((slug) => resorts[slug]?.status_page && prevM.resorts?.[slug]?.latest?.read_et?.date !== today).map((slug) => [slug, resorts[slug]]));
     // A denial from either read stays parked for both (never retry an unchanged denial; integrity P2 12-31).
     const prevA = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")).resorts ?? {} : {};
-    const parked = { ...deniedOnly(prevA), ...Object.fromEntries(Object.entries(prevM.resorts ?? {}).map(([k, v]) => [k, v.latest])) };
+    const parked = parkedFor(Object.fromEntries(Object.entries(prevM.resorts ?? {}).map(([k, v]) => [k, v.latest])), prevA);
     const freshM = await readAll({ resorts: dueM, prev: parked, log: console.log });
     fs.writeFileSync(MORNING_OUT, JSON.stringify(mergeMorning(prevM, freshM), null, 2) + "\n");
     console.log(`morning pilot: read ${Object.keys(freshM).length} status pages`);
@@ -365,8 +368,8 @@ async function main() {
   // A dry run reads one resort (STATUS_ONLY, default vail) so testing never re-reads every page (review 11-26).
   const only = process.env.STATUS_DRY_RUN ? (process.env.STATUS_ONLY || "vail") : null;
   const due = Object.fromEntries(Object.entries(resorts).filter(([slug]) => (!only || slug === only) && prev.resorts?.[slug]?.read_et?.date !== today));
-  const morningDenied = fs.existsSync(MORNING_OUT) ? deniedOnly(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(MORNING_OUT, "utf8")).resorts ?? {}).map(([k, v]) => [k, v.latest]))) : {};
-  const fresh = await readAll({ resorts: due, prev: { ...morningDenied, ...(prev.resorts || {}) }, log: console.log });
+  const morningLatest = fs.existsSync(MORNING_OUT) ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(MORNING_OUT, "utf8")).resorts ?? {}).map(([k, v]) => [k, v.latest])) : {};
+  const fresh = await readAll({ resorts: due, prev: parkedFor(prev.resorts || {}, morningLatest), log: console.log });
   const observed = await observedBySlug();
   for (const [slug, v] of Object.entries(fresh)) if (v.read_at) crossCheckSnow(v, observed(slug));
   console.log(`NOAA check: ${Object.entries(fresh).filter(([slug, v]) => { const gap = (Date.parse(v.read_at) - Date.parse(observed(slug)?.period_end ?? "")) / 36e5; return gap >= 0 && gap <= 12; }).length} reads had a period to compare; dropped ${Object.entries(fresh).filter(([, v]) => v.snow_dropped).map(([k]) => k).join(", ") || "none"}`);
