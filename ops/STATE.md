@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=14
-run: none
+run: {id: 2026-12-31T17:04:09Z, started_at: 2026-12-31T17:04:09Z}
 last_public_release: 2739c9fb 12-31 16Z NYC itinerary meal stop per day (official dining pages read Dec 31); before: 3a003b07 NYC subway fare basis
 active: none
 
