@@ -40,12 +40,24 @@ export const deniedOnly = (reads) => Object.fromEntries(Object.entries(reads ?? 
 // This read's previous entries, with the other read's denials laid over them (a denial wins over an older ok read; a
 // denied URL is never read again, so no later ok read at that URL exists).
 export const parkedFor = (own, other) => ({ ...(own ?? {}), ...deniedOnly(other) });
+// S7 step 3: each pilot resort's first lift by date, from its own hours page (resort-first-lift.json, read 2026-12-31).
+// Returns { time, kind } or null when no quoted rule covers that date (unknown: the read goes ahead and records none).
+export const FIRST_LIFT = path.join(ROOT, "tools/page-generation/resort-first-lift.json");
+const DAY_NAMES = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+export function firstLiftOn(entry, date) {
+  if (!entry?.rules || !/^\d{4}-\d{2}-\d{2}$/.test(date ?? "")) return null;
+  const day = DAY_NAMES[new Date(`${date}T12:00:00Z`).getUTCDay()];
+  const rule = entry.rules.find((r) => (r.dates ? r.dates.includes(date) : true) && (r.from ? date >= r.from : true) && (r.to ? date <= r.to : true) && (r.days ? r.days.includes(day) : true) && (r.dates || r.from || r.to || r.days));
+  return rule && /^\d{2}:\d{2}$/.test(rule.time) ? { time: rule.time, kind: entry.kind === "resort" ? "resort" : "lift" } : null;
+}
+// The plan's "skip a resort whose lifts open later than the read": true only when a known first lift is after the read time.
+export const beforeFirstLift = (first, time) => Boolean(first && time && time < first.time);
 // Merge a morning read into the pilot file: newest read per resort plus a short dated history (lifts, trails, time).
 // A morning 0 is kept as read; it may mean "not updated yet" (D86), so nothing here turns it into "no lifts open".
 export function mergeMorning(prev, fresh) {
   const resorts = { ...(prev?.resorts ?? {}) };
   for (const [slug, v] of Object.entries(fresh)) {
-    const row = { date: v.read_et?.date, time: v.read_et?.time, kind: v.kind ?? "ok", ...(v.lifts ? { lifts: v.lifts } : {}), ...(v.trails ? { trails: v.trails } : {}), ...(v.today_words ? { today_words: v.today_words.state } : {}) };
+    const row = { date: v.read_et?.date, time: v.read_et?.time, kind: v.kind ?? "ok", ...(v.lifts ? { lifts: v.lifts } : {}), ...(v.trails ? { trails: v.trails } : {}), ...(v.today_words ? { today_words: v.today_words.state } : {}), ...(v.first_lift ? { first_lift: v.first_lift } : {}) };
     const history = [row, ...(resorts[slug]?.history ?? []).filter((h) => h.date !== row.date)].slice(0, MORNING_KEEP);
     resorts[slug] = { latest: v, history };
   }
@@ -356,11 +368,16 @@ async function main() {
   if (readKind === "morning") {
     // S7 pilot: at most one morning read per resort per ET day; pages and the afternoon file are not touched.
     const prevM = fs.existsSync(MORNING_OUT) ? JSON.parse(fs.readFileSync(MORNING_OUT, "utf8")) : { resorts: {} };
-    const dueM = Object.fromEntries(MORNING_PILOT.filter((slug) => resorts[slug]?.status_page && prevM.resorts?.[slug]?.latest?.read_et?.date !== today).map((slug) => [slug, resorts[slug]]));
+    const firsts = fs.existsSync(FIRST_LIFT) ? JSON.parse(fs.readFileSync(FIRST_LIFT, "utf8")).resorts ?? {} : {};
+    const firstOf = Object.fromEntries(MORNING_PILOT.map((slug) => [slug, firstLiftOn(firsts[slug], today)]));
+    const early = MORNING_PILOT.filter((slug) => beforeFirstLift(firstOf[slug], time));
+    if (early.length) console.log(`morning pilot: skipped before first lift: ${early.map((s) => `${s} (${firstOf[s].time})`).join(", ")}`);
+    const dueM = Object.fromEntries(MORNING_PILOT.filter((slug) => !early.includes(slug) && resorts[slug]?.status_page && prevM.resorts?.[slug]?.latest?.read_et?.date !== today).map((slug) => [slug, resorts[slug]]));
     // A denial from either read stays parked for both (never retry an unchanged denial; integrity P2 12-31).
     const prevA = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")).resorts ?? {} : {};
     const parked = parkedFor(Object.fromEntries(Object.entries(prevM.resorts ?? {}).map(([k, v]) => [k, v.latest])), prevA);
     const freshM = await readAll({ resorts: dueM, prev: parked, log: console.log });
+    for (const [slug, v] of Object.entries(freshM)) if (firstOf[slug] && v) v.first_lift = firstOf[slug];
     fs.writeFileSync(MORNING_OUT, JSON.stringify(mergeMorning(prevM, freshM), null, 2) + "\n");
     console.log(`morning pilot: read ${Object.keys(freshM).length} status pages`);
     return;
