@@ -6,7 +6,7 @@ Page and record: branch `q/pages-denver` (`tools/page-generation/free-museum-day
 **What ours adds:** one date order for eight places, savings for a family of 4, when each zoo ticket opens, and what each museum's own page says about who gets in.
 
 **Before release**
-1. Template 1 passes its Jan 5 re-review (D85.4), and `ops/OWNER.md` has a Denver row (new destination; asked again 12-31).
+1. Template 1 passes its Jan 5 re-review (D85.4). Approved by the owner 12-31 (D93).
 2. Merge main into the branch, regenerate, re-test. If a fact changed, integrity again.
 
 **Re-read from Jan 7** (or on release day if later)

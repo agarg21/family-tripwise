@@ -6,7 +6,7 @@ Page and record: branch `q/pages-universal-kids` (`tools/page-generation/theme-p
 **What ours adds:** the days the park is open, worked out from Universal's closing dates (39 closed days in January and February 2027, every day from January 19 to February 11), above a height picker from the official guide.
 
 **Before release**
-1. Template 2 passes its Jan 6 re-review (D85.4), and `ops/OWNER.md` has a row for parks beyond the first five (a new place for us; asked 12-31).
+1. Template 2 passes its Jan 6 re-review (D85.4). Approved by the owner 12-31 (D93).
 2. If it is more than a few days later: re-read the closing dates (Universal's vacation hotel page, the URL in the record) and Visit Frisco's guide for the ticket price. Update the read dates.
 3. Merge main, regenerate, re-test. If a fact changed, integrity again.
 4. After release: put "re-read closing dates before April 21" in STATE. The title promises closed days, and after that date the page only says the list ended.
