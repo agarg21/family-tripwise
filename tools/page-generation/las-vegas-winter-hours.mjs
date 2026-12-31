@@ -29,12 +29,13 @@ const sources = [
   ["Springs Preserve plan your visit (last entry)", "https://www.springspreserve.org/visitor-information/plan-your-visit.html", "Dec 19"],
   ["Springs Preserve: free child admission", "https://www.springspreserve.org/events/?id=2467&lang=en", "Dec 19"],
   ["Red Rock Canyon, Bureau of Land Management", "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon", "Dec 9"],
-  ["Vegas Daily Drop guide: school winter break dates", "https://vegasdailydrop.com/vegas-family-drop/las-vegas-winter-break-with-kids-2026/", "Dec 17"],
+  ["Clark County School District: winter break to Jan 1", "https://www.ccsd.net/article/3670051", "Dec 30"],
   ["Red Rock Canyon winter hours", "https://www.redrockcanyonlv.org/winter-hours-safety-tips/", "Dec 17"],
   ["Las Vegas tourism board: Bellagio holiday display", "https://press.lvcva.com/news-releases/las-vegas-brings-holiday-magic-to-life-with-dazzling-displays-and-festive-experiences-all-season-lon/s/4e456f81-e3a5-4b9a-9f51-a2568b211633", "Dec 11"],
   ["Travel Nevada: Bellagio fountains", "https://travelnevada.com/shows/fountains-of-bellagio/", "Dec 15"],
   ["Fremont Street light show schedule", "https://vegasexperience.com/viva-vision-light-show-schedule/", "Dec 9"]
 ];
+// Owner D90 (G27): break dates from CCSD's own notice (posted Dec 17, read Dec 30), not a local guide.
 // Owner D90 (G27): the 21+ rule now comes from Fremont Street Experience's own event page (read Dec 30), not two local guides.
 const nyeSources = [["Fremont Street Experience: Countdown Under the Canopy, 21+", "https://fremontstreetexperience.com/countdown-under-the-canopy/", "Dec 30"]];
 
@@ -78,8 +79,8 @@ function renderLasVegasHolidayHoursLinked(today) {
     notConfirmed: days.length
       ? `holiday hours at Shark Reef, the Flamingo habitat and Adventuredome (check ${and(days)}). We found only usual hours${today <= EVE[0] ? ", plus a 4 pm Shark Reef Santa dive through Dec 24 in local guides" : ""}.`
       : "holiday hours at Shark Reef, the Flamingo habitat and Adventuredome. We found only their usual hours.",
-    read: today <= NYE[0] ? "Pages read Dec 9 to 30, 2026." : "Pages read Dec 9 to 19, 2026.",
+    read: "Pages read Dec 9 to 30, 2026.",
     sources: today <= NYE[0] ? [...sources, ...nyeSources] : sources,
-    detail: `Springs Preserve is closed every Tuesday and Wednesday, and lists only Thanksgiving and Christmas as closed holidays. The children's museum says it opens Mondays in winter break; the break dates come from a local guide.${today <= XMAS[0] ? " Red Rock: the Bureau of Land Management lists 6 am to noon on Christmas Day; the canyon's winter page says last entry is noon, in a list that still shows last year's Thanksgiving date." : ""}${today <= NYE[0] ? " Fremont Street's own event page calls its Dec 31 party \u201cstrictly a 21+ event\u201d, gates 7 pm (read Dec 30; the page shows no year)." : ""}`
+    detail: `Springs Preserve is closed every Tuesday and Wednesday, and lists only Thanksgiving and Christmas as closed holidays. The children's museum says it opens Mondays in winter break; the school district's break runs to Jan 1.${today <= XMAS[0] ? " Red Rock: the Bureau of Land Management lists 6 am to noon on Christmas Day; the canyon's winter page says last entry is noon, in a list that still shows last year's Thanksgiving date." : ""}${today <= NYE[0] ? " Fremont Street's own event page calls its Dec 31 party \u201cstrictly a 21+ event\u201d, gates 7 pm (read Dec 30; the page shows no year)." : ""}`
   }).replace(/(\d) (am|pm)\b/g, "$1\u00a0$2").replace(">What's open Dec 24 and 25<", ">What's open Dec\u00a024\u00a0and\u00a025<");
 }
