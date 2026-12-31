@@ -77,6 +77,8 @@ test("Frontier, Southwest, Delta, American and Alaska: the rules parents act on 
   assert.match(page.american, /carry it on if it folds fully, is under 20 pounds and fits in the overhead bin/);
   assert.match(page.alaska, /one lap baby per row/i);
   assert.match(page.alaska, /10% of the adult fare \+ taxes/);
+  assert.match(page.alaska, /rows right in front of and behind them/);
+  assert.match(page.alaska, /10% of the adult fare on long flights abroad; an undated one says a full adult ticket/);
   assert.match(page.alaska, /board in Group A, after first class/);
   assert.match(page.american, /Every other stroller goes to the ticket counter/);
 });

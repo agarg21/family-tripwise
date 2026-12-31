@@ -3,13 +3,13 @@
  "slug": "alaska",
  "airline": "Alaska Airlines",
  "short": "Alaska",
- "adds": "One screen for lap baby, stroller, car seat, boarding and diaper bag, and two things the other results miss: most Alaska jets take only one lap baby per row, so two parents with two lap babies can't sit together, and Alaska's boarding page exists in two versions that board families at different times.",
+ "adds": "One screen for lap baby, stroller, car seat, boarding and diaper bag, and two things the other results miss: many Alaska flights take only one lap baby per row, so two parents with two lap babies can't share one, and Alaska's boarding page exists in two versions that board families at different times.",
  "title": "Alaska Airlines Lap Infant and Stroller Policy, on One Page",
- "h1": "Flying Alaska with a baby: only one lap baby per row",
+ "h1": "Flying Alaska with a baby: often only one lap baby per row",
  "description": "Alaska's lap baby, stroller, car seat and diaper bag rules in one place, including the one-baby-per-row limit and what a baby costs on flights abroad.",
- "lead": "A baby under 2 flies free on your lap inside the US, and checking a stroller and car seat is free. But most Alaska jets allow one lap baby per row, so check your seats if you have two.",
- "byline_note": "mostly from saved copies",
- "copies_note": "Most of Alaska's pages reached us as saved copies, some from October 2026 and some with no date, so check the live page. The 2026 boarding page is Alaska's own, shown on sister airline Hawaiian's site.",
+ "lead": "A baby under 2 flies free on your lap inside the US. But many Alaska flights allow one lap baby per row, even across the aisle.",
+ "byline_note": "mostly from saved copies of Alaska's pages",
+ "copies_note": "Most of Alaska's pages reached us as saved copies, some from October 2026 and some with no date, so check the live page. The newer boarding page is Alaska's own, shown on sister airline Hawaiian's site.",
  "hero": {
   "slug": "alaska-airlines-737-max-boston-2025",
   "position": "50% 50%",
@@ -35,18 +35,20 @@
   [
    "Boarding",
    "Early, but ask when",
-   "One page says before everyone, another says after first class."
+   "One page says before everyone, a newer one says after first class.",
+   "watch"
   ],
   [
    "Diaper bag",
    "Not a free extra",
-   "It counts toward your own carry-on limit."
+   "It counts toward your own carry-on limit.",
+   "watch"
   ]
  ],
  "bullets": [
   [
    "Two lap babies?",
-   "On most Alaska jets the two of you can't share a row, even across the aisle."
+   "On many flights the two of you can't share a row. Check your flight number below."
   ],
   [
    "Long flights abroad:",
@@ -66,12 +68,12 @@
   ],
   [
    "On your lap, long flight abroad",
-   "Alaska's page doesn't say which routes count as long-haul.",
+   "Alaska's page doesn't say which routes count as long-haul. Booking with points? The baby pays the adult points price and gets a seat.",
    "10% of the adult fare + taxes"
   ],
   [
    "On your lap, flying home from Mexico or Canada",
-   "Taxes and fees. From Nassau about $19, Costa Rica $50, Guatemala $51, Belize $54.",
+   "Taxes and fees on flights into the US. From Nassau about $19, Costa Rica $50, Guatemala $51, Belize $54.",
    "About $18"
   ],
   [
@@ -101,7 +103,7 @@
   {
    "id": "seats",
    "title": "Where you can sit",
-   "answer": "One lap baby per row on most Alaska jets",
+   "answer": "Often one lap baby per row",
    "points": [
     "The limit covers both sides of the aisle, so another family's lap baby counts too. Alaska says it's about where the extra oxygen masks are.",
     [
@@ -110,7 +112,7 @@
     ],
     [
      "Flights 100-199, and Hawaiian's 800-1299:",
-     "one per section of a row."
+     "one in each section of a row. An undated page says one per row on 100-199, so ask."
     ],
     [
      "Horizon, 2000-2999:",
@@ -120,12 +122,17 @@
      "SkyWest, 3300-3499:",
      "one per row, on the right side only."
     ],
-    "No lap babies in exit rows."
+    [
+     "Exit rows:",
+     "no lap babies. An undated page also rules out the rows right in front of and behind them on flights 1-1999."
+    ],
+    "Alaska lists these limits for US travel. Flying abroad? Ask."
    ],
    "words": "row-family",
    "facts": [
     "rows",
     "row-family",
+    "exit",
     "horizon"
    ]
   },
@@ -137,7 +144,10 @@
     "One lap baby per adult. Add the baby under Trips on Alaska's site, or call reservations at 1-800-252-7522.",
     "No minimum age is posted. Alaska says to check with a doctor if you're unsure.",
     "If a seat is empty, your baby can use it at no charge. You can't count on one.",
-    "Flying another airline on an Alaska booking? The baby may need a full adult ticket.",
+    [
+     "Partner airline on an Alaska booking?",
+     "Its pages disagree. The October copy says 10% of the adult fare on long flights abroad; an undated one says a full adult ticket."
+    ],
     "Flying abroad, a baby needs their own travel documents, such as a passport."
    ],
    "words": "lap",
@@ -150,6 +160,7 @@
     "phone",
     "empty",
     "partner",
+    "abroad",
     "us-docs"
    ]
   },
@@ -159,7 +170,7 @@
    "answer": "Free to check, even at the gate",
    "points": [
     "Alaska posts no size or weight limit for a normal stroller.",
-    "A stroller wagon is free only if it's made for carrying kids and folds to under 90 inches (length + width + height) and 35 pounds.",
+    "A stroller wagon is free only if it's made for carrying kids and folds to under 90 inches (length + width + height) and 35 pounds. Bring a stroller too, and the wagon pays normal bag fees.",
     "Want it in the cabin? One page says a stroller doesn't count as your carry-on, but only if there's space."
    ],
    "words": "gate",
@@ -176,7 +187,7 @@
    "answer": "Free to check, or use it on board",
    "points": [
     "A lap baby can ride in a car seat if the seat next to you is empty. Buying a seat is the only way to be sure.",
-    "It needs a label saying it's certified for aircraft.",
+    "It needs a label saying it's certified for aircraft, or a government-approval or UN label.",
     "A window seat is best. It can't go in an aisle seat, an exit row, or seat A in rows 1 to 4 of an Embraer E175.",
     "The CARES harness is for kids who weigh 22 to 44 pounds and are 40 inches or shorter.",
     "The FAA says an approved car seat is the safest place for a child under 2."
@@ -195,18 +206,18 @@
   {
    "id": "boarding",
    "title": "Boarding and sitting together",
-   "answer": "Early with a child under 2, but its pages disagree",
+   "answer": "Early with a child under 2, but its pages disagree",
    "points": [
     [
-     "The 2026 page:",
+     "The newer page:",
      "families with a child under 2 board in Group A, after first class."
     ],
     [
-     "An older copy of the same page:",
+     "An older copy:",
      "they preboard, before everyone."
     ],
     "Listen for both calls at the gate. If your family has different groups, you can all board with the earliest one.",
-    "Kids 13 and under are seated with at least one adult, with some conditions. The US government lists no extra cost on any fare."
+    "Kids 13 and under are seated with at least one adult, with some conditions. A US government list says there's no extra cost, on every fare."
    ],
    "facts": [
     "board-new",
@@ -233,15 +244,16 @@
  ],
  "ask": [
   "Do we preboard, or go with Group A?",
-  "We have two lap babies. Which seats can we pick?",
+  "Is another lap baby already in our row?",
   "Does my route count as long-haul, and what will the baby cost?",
+  "On a partner airline, does the baby pay 10% or a full ticket?",
   "My baby turns 2 during the trip. Can I book a lap one way and a seat on the way back?",
   "Does my lap baby need a boarding pass?"
  ],
  "steps": [
   [
    "Booking",
-   "add the baby to your trip, then check the row rule before you pick seats. For a long flight abroad, call."
+   "add the baby to your trip, then check the row rule before you pick seats. Two lap babies? Plan on two rows. For a long flight abroad, call."
   ],
   [
    "Packing",
@@ -257,7 +269,7 @@
   ]
  ],
  "compare": {
-  "board": "Its pages disagree: preboarding, or Group A after first class",
+  "board": "Pages disagree: before everyone, or after first class",
   "abroad": "10% of the fare + taxes on long flights",
   "gate": "Yes, to be checked there",
   "youngest": "No minimum posted; may ask for proof of age",
@@ -339,7 +351,7 @@
   {
    "id": "abroad",
    "label": "Lap baby rules",
-   "value": "Long-haul international on Alaska, Hawaiian or partner airlines: 10% of the applicable adult fare plus taxes, ticketed with the adult through Reservations; the page doesn't define long-haul",
+   "value": "Long-haul international on Alaska, Hawaiian or partner airlines: 10% of the applicable adult fare plus taxes, ticketed with the adult through Reservations; the page doesn't define long-haul. On award travel the infant needs the adult fare's points and gets their own seat",
    "quote": "lap infants can travel for 10% of the applicable adult fare, plus taxes",
    "url": "https://www.alaskaair.com/content/partial/travel-info/policies/traveling-with-lap-infants/_lap-infants",
    "read": "2026-12-31",
@@ -357,7 +369,7 @@
   {
    "id": "rows",
    "label": "Lap baby rules",
-   "value": "Alaska flights 1-99, 200-799, 1300-1999: 1 lap infant per row including both sides of the aisle; flights 100-199 and Hawaiian-operated 800-1299: 1 per aircraft section within a row; Horizon 2000-2999: 1 per side of rows 6-21; SkyWest 3300-3499: 1 per row, right side only; none in emergency exit rows",
+   "value": "Alaska flights 1-99, 200-799, 1300-1999: 1 lap infant per row including both sides of the aisle; flights 100-199 and Hawaiian-operated 800-1299: 1 per aircraft section within a row; Horizon 2000-2999: 1 per side of rows 6-21; SkyWest 3300-3499: 1 per row, right side only; none in emergency exit rows. Listed under the heading 'Domestic travel only'",
    "quote": "Because of the location of extra oxygen masks",
    "url": "https://www.alaskaair.com/content/partial/travel-info/policies/traveling-with-lap-infants/_lap-infants",
    "read": "2026-12-31",
@@ -368,6 +380,15 @@
    "label": "Alaska's lap baby page",
    "value": "An undated copy gives one lap infant per row for all flights 1-1999, including both sides of the aisle",
    "quote": "only one lap infant is permitted per row (including both sides of aisle)",
+   "url": "https://www.alaskaair.com/content/travel-info/policies/traveling-with-lap-infants",
+   "read": "2026-12-31",
+   "copy_undated": true
+  },
+  {
+   "id": "exit",
+   "label": "Alaska's lap baby page",
+   "value": "Flights 1-1999: no lap infants in emergency exit rows or in the rows immediately in front of or behind any exit row. The October copy names only the exit rows",
+   "quote": "in the rows immediately in front of or behind any exit row",
    "url": "https://www.alaskaair.com/content/travel-info/policies/traveling-with-lap-infants",
    "read": "2026-12-31",
    "copy_undated": true
@@ -402,7 +423,7 @@
   {
    "id": "wagon",
    "label": "Free baggage for kids",
-   "value": "Stroller-wagons designed and used for carrying children are free if they fold to under 90 linear inches (length + width + height) and 35 pounds; others pay bag fees",
+   "value": "Stroller-wagons designed and used for carrying children are free if they fold to under 90 linear inches (length + width + height) and 35 pounds; others pay bag fees, and so does a wagon brought in addition to a stroller",
    "quote": "collapsible to under 90 linear inches and 35 pounds",
    "url": "https://www.alaskaair.com/content/partial/travel-info/policies/children-infants-and-children/_common/_free-baggage",
    "read": "2026-12-31",
@@ -482,8 +503,8 @@
   },
   {
    "id": "board-new",
-   "label": "Alaska's boarding page, 2026",
-   "value": "Group A, after First Class: families with children under 2, active military. Page footer says 2026",
+   "label": "Alaska's boarding page (on Hawaiian's site)",
+   "value": "Group A, after First Class: families with children under 2, active military. The H1 names Alaska Airlines; the only date is the site footer, 2026",
    "quote": "Families with children under the age of 2",
    "url": "https://www.hawaiianairlines.com/en-nz/content/travel-info/flight-experience/our-boarding-process",
    "read": "2026-12-31"
@@ -526,5 +547,6 @@
    "us": true,
    "by": "the US Department of Transportation"
   }
- ]
+ ],
+ "compare_note": "We haven't checked row limits on the other four airlines, so ask them too."
 }

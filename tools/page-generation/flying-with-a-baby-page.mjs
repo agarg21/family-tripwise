@@ -33,7 +33,7 @@ export function babyAirlinePage(slug) {
   const nb = (text) => e(text).replaceAll(" ", "&nbsp;");
   const sources = (ids) => {
     const last = newest(ids), seen = new Map();
-    for (const f of ids.map(fact)) { const note = f.copy_undated ? "saved copy, no date" : f.copy && f.copy !== f.read ? `saved copy, ${md(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
+    for (const f of ids.map(fact)) { const note = f.copy_undated ? "saved copy, no date" : f.copy && f.copy !== f.read ? `saved copy, ${mdy(f.copy)}` : f.read !== last ? `read ${md(f.read)}` : ""; seen.set(`${f.url} ${note}`, [f, note]); }
     return `${[...seen.values()].map(([f, note]) => `<a href="${e(f.url)}">${e(f.label)}</a>${note ? ` (${e(note).replace(/ (\d+)$/, "&nbsp;$1")})` : ""}`).join(", ")}. Read ${nb(mdy(last))}.`;
   };
   // Every fact of the airline's own that the page states; a page we could only link to (linked_only) is not one we read.
@@ -42,8 +42,8 @@ export function babyAirlinePage(slug) {
   const firstRead = own.map((f) => f.read).sort()[0];
   const copies = own.map((f) => f.copy).filter((c) => c && c !== lastRead).sort();
   const federal = [...new Map(r.cards.flatMap((c) => c.facts).map(fact).filter((f) => f.us).map((f) => [f.url, f])).values()];
-  const point = (p) => (typeof p === "string" ? e(p) : Array.isArray(p) ? `<strong>${e(p[0])}</strong> ${e(p[1])}` : `${e(p.text)} <a href="${e(fact(p.link).url)}">${e(fact(p.link).label)}</a>.`).replace(/14 x 18 x 8 inches/g, '<span class="holiday-nowrap">14 x 18 x 8 inches</span>');
-  const glance = r.glance.map(([term, strong, small]) => `            <div><dt>${e(term)}</dt><dd><strong>${e(strong)}</strong><small>${e(small)}</small></dd></div>`).join("\n");
+  const point = (p) => (typeof p === "string" ? e(p) : Array.isArray(p) ? `<strong>${e(p[0])}</strong> ${e(p[1])}` : `${e(p.text)} <a href="${e(fact(p.link).url)}">${e(fact(p.link).label)}</a>.`).replace(/14 x 18 x 8 inches/g, '<span class="holiday-nowrap">14 x 18 x 8 inches</span>').replace(/\b\d+(?:-\d+)+\b(?![^<]*>)/g, '<span class="holiday-nowrap">$&</span>');
+  const glance = r.glance.map(([term, strong, small, tone]) => `            <div><dt>${e(term)}</dt><dd><strong${tone === "watch" ? ' class="airline-not-free"' : ""}>${e(strong)}</strong><small>${e(small)}</small></dd></div>`).join("\n");
   const costRows = r.costs.map(([item, note, cost]) => `              <tr><th scope="row">${e(item)}${note ? `<small>${e(note)}</small>` : ""}</th><td class="holiday-cost">${e(cost)}</td></tr>`).join("\n");
   const card = (c) => `          <article class="holiday-card" id="${e(c.id)}">
             <h3>${e(c.title)}</h3>
@@ -124,10 +124,12 @@ ${r.steps.map(([when, text]) => `          <li><strong>${e(when)}:</strong> ${po
 ${compareRows}
             </tbody>
           </table>
-        </div>
+        </div>${r.compare_note ? `
+        <p class="holiday-note">${e(r.compare_note)}</p>` : ""}
       </section>
       <section class="container trust-panel" id="how-we-check" aria-label="How we check">
-        <p><strong>How we check:</strong> the airline's rules come from ${e(r.short)}'s own pages, read ${firstRead === lastRead ? "" : `${nb(md(firstRead))} to `}${nb(mdy(lastRead))}.${r.copies_note ? ` ${e(r.copies_note)}` : copies.length ? ` Some reached us as saved copies, the oldest from ${nb(mdy(copies[0]))}.` : ""} US rules and safety advice come from ${federal.map((f) => e(f.by)).join(", ").replace(/, ([^,]+)$/, " and $1")}. Words in quotation marks are the airline's; the rest is our summary. We have not flown for this page.</p>
+        <p><strong>How we check:</strong> the airline's rules come from ${e(r.short)}'s own pages, read ${firstRead === lastRead ? "" : `${nb(md(firstRead))} to `}${nb(mdy(lastRead))}.${r.copies_note ? ` ${e(r.copies_note)}` : copies.length ? ` Some reached us as saved copies, the oldest from ${nb(mdy(copies[0]))}.` : ""}</p>
+        <p>US rules and safety advice come from ${federal.map((f) => e(f.by)).join(", ").replace(/, ([^,]+)$/, " and $1")}. Words in quotation marks are the airline's; the rest is our summary. We have not flown for this page.</p>
         <p>Gate staff make the final call, and rules change, so open the linked page before you fly. Corrections: <a href="mailto:hello@familytripwise.com">hello@familytripwise.com</a>. <a href="../about.html">How we work</a>.</p>
       </section>
     </main>`;
