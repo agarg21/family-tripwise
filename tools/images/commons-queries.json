@@ -1,10 +1,22 @@
 {
-  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-31: Universal Kids Resort (page lane).",
+  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
   "limit": 24,
   "queries": [
-    { "id": "u0", "q": "Universal Kids Resort Frisco" },
-    { "id": "u1", "q": "Universal Kids Resort 2026" },
-    { "id": "u2", "q": "Universal Kids Resort Texas park" },
-    { "id": "u3", "q": "Frisco Texas 2026" }
+    {
+      "id": "d0",
+      "q": "Sleeping Beauty Castle Disneyland 2019"
+    },
+    {
+      "id": "d1",
+      "q": "Sleeping Beauty Castle Anaheim"
+    },
+    {
+      "id": "d2",
+      "q": "Pixar Pier Incredicoaster"
+    },
+    {
+      "id": "d3",
+      "q": "Disneyland California Main Street castle"
+    }
   ]
 }
