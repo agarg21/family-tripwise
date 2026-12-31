@@ -2,12 +2,13 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=7
-run: {id: 2026-12-31T10:04:21Z, started_at: 2026-12-31T10:04:21Z}
-last_public_release: 53f148a0 12-31 09Z /cheapest-time/cancun.html (G26 page 4); before: a1265d8b SWSD Fun Card
+today: 2026-12-31 transactions=8
+run: none
+last_public_release: b11373dc 12-31 10Z SA DoSeum peak price (kids guide, itinerary, stay); before: 53f148a0 /cheapest-time/cancun.html
 active: none
 
 ## Holds (what, unblock)
+- FIRST (deploy blocker from Jan 1 ET 05:00Z): seo-qa warns site/ski/mount-snow-conditions.html childcare "Dec 26-31, 2026" notice ends Dec 31; drop/reword the dated span (resort-research data) before then. Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
 - GA: ga-snapshot.yml daily 11:40Z writes ops/ga-snapshots/<ET date>.md (totals only; first 12-26: Dec 25, 29 sessions). P3s: ops/runs (12-26 16Z).
 - Dated holds and re-reads: ops/HOLDS.md. Each run: `node tools/holds-due.mjs` (prints only what is due today ET).
 - At claim: if live release.json sha is newer than last_public_release with a site/ diff, record it in the claim commit (ops-only deploys don't count).
@@ -34,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 10Z run (Dec 31 ET): HOLDS DoSeum fix live b11373dc: SA kids guide, itinerary and stay sources show the $23 peak-day price from Jan 2 (family of 4 ≈ $72, $92 peak; itinerary ≈ $52 to $286). Integrity PASS_WITH_P3 (D85.1 text fix). NEXT: Mount Snow childcare dated span (QA error Jan 1 ET); G05 sweep after 06:00 ET; S7 morning read 8-9:45 ET; S1d; LV teens Dec 31 drops Jan 1.
 - 12-31 09Z run (Dec 31 ET): G26 page 4 live 53f148a0: /cheapest-time/cancun.html (2 adults-only RIU resorts out after riu.com reads, comparison recomputed: early May/mid-June/Oct cheapest; July +31% at 9 of 10) + footer row + Dates-flexible link on the Cancun resorts page. Integrity PASS_WITH_P3, persona 4.0, design 4.0 (3 cycles). NEXT: G05 sweep after 06:00 ET; S7 morning read 8-9:45 ET; S1d; LV teens Dec 31 drops Jan 1.
-- 12-31 08Z run (Dec 31 ET): G09w 3 flags closed (RC instant savings, RC cruise-deals, Club Med countdown artifact; no page change). D77 deal check: SeaWorld San Diego Fun Card re-opened a1265d8b ($104.99, may end Jan 1; 2 visits save ≈ $60/13%); persona 4.0, design 4.14, integrity PASS after 2 test fixes. NEXT: G05 sweep after 06:00 ET; S7 morning read after 8am ET; G26 Cancun; S1d; LV teens Dec 31 drops on Jan 1.
