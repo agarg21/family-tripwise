@@ -64,6 +64,7 @@ export function openDays(c, today) {
   return out;
 }
 const dayRuns = (runs) => runs.map(([a, b]) => `<span class="holiday-nowrap">${a === b ? a : `${a}-${b}`}</span>`).join(", ");
+const nth = (n) => `${n}${n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
 const dayCount = (runs) => runs.reduce((n, [a, b]) => n + b - a + 1, 0);
 
 export function themeParkPage(slug, today = easternDate()) {
@@ -76,10 +77,12 @@ export function themeParkPage(slug, today = easternDate()) {
   const OLDER = r.older ?? "With someone 14 or older";
   const live = (x) => (!x.from || today >= x.from) && (!x.until || today <= x.until);
   const anyRide = (x) => (typeof x === "string" ? { name: x } : x);
+  // The top band is open-ended ("48+"), so a rule that stops above it names where it stops.
+  const olderHead = (xs, band) => (band === r.bands.at(-1) && xs.length && xs.every((x) => x.with14 === xs[0].with14 && x.with14) ? `${OLDER} if under ${xs[0].with14} in` : OLDER);
   // One ride per line, a column per park; a single park's columns are "no companion needed" and "with someone 14 or older".
   // A top limit shows once a child is close to it (within 8 inches); the full lists below always show it.
   const lists = (byPark, band) => {
-    const byRule = (xs) => [[NO_RULE, xs.filter((x) => !needsOlder(x, band) && !(band < x.driver))], [OLDER, xs.filter((x) => needsOlder(x, band))],
+    const byRule = (xs) => [[NO_RULE, xs.filter((x) => !needsOlder(x, band) && !(band < x.driver))], [olderHead(xs.filter((x) => needsOlder(x, band)), band), xs.filter((x) => needsOlder(x, band))],
       ...[...new Set(xs.map((x) => (band < x.driver ? x.driver : 0)))].filter(Boolean).map((h) => [`With a driver ${h} in or taller`, xs.filter((x) => x.driver === h)])];
     const cols = (r.parks.length > 1 ? r.parks.map((p) => [p, byPark(p)]) : byRule(byPark(r.parks[0]))).filter(([, xs]) => xs.length);
     // One long list beside a very short one leaves a tall blank column: stack them, short one first, the long one in two columns.
@@ -181,6 +184,9 @@ ${closing.map((x) => `              <tr><th scope="row">${e(x.name)}<small>${e(x
   const months = r.park_closed ? openDays(r.park_closed, today) : [];
   const c = r.park_closed, days = (runs) => `${dayCount(runs)} day${dayCount(runs) === 1 ? "" : "s"}`;
   const cell = (runs, none) => (runs.length ? [dayRuns(runs), `<small>${days(runs)}</small>`] : [none, ""]);
+  // The list stops at its last posted date: that month always says so, or the days after it would look closed.
+  const end = c && nth(Number(c.through.slice(8))), isLast = (m) => m.key === c.through.slice(0, 7);
+  const monthNote = (m) => [m.key === today.slice(0, 7) && "from today", isLast(m) && `to the ${end}`].filter(Boolean).join(", ");
   // Closed days read "19-31" beside the month, never "closed January 19 to January 31": seo-qa reads a passed closure as stale.
   const openTable = c ? `      <section class="container page-section" aria-labelledby="park-closed-title">
         <h2 id="park-closed-title">${e(c.title)}</h2>
@@ -190,7 +196,7 @@ ${months.length ? `        ${c.pattern && today <= c.pattern.until ? `<p>${e(c.p
             <caption>${e(c.caption)}</caption>
             <thead><tr><th scope="col">${c.through.slice(0, 4)}</th><th scope="col" class="height-left">Open, as posted</th><th scope="col" class="height-left">Closed</th></tr></thead>
             <tbody>
-${months.map((m) => { const [o, on] = cell(m.open, "None"), [x, xn] = cell(m.closed, "None left"); return `              <tr><th scope="row">${m.month}${m.key === today.slice(0, 7) ? "<small>from today</small>" : m.key === c.through.slice(0, 7) ? `<small>to the ${Number(c.through.slice(8))}st</small>` : ""}</th><td><strong>${o}</strong>${on}</td><td>${x}${xn}</td></tr>`; }).join("\n")}
+${months.map((m) => { const [o, on] = cell(m.open, "None"), [x, xn] = cell(m.closed, "None left"); return `              <tr><th scope="row">${m.month}${monthNote(m) ? `<small>${monthNote(m)}</small>` : ""}</th><td><strong>${o}</strong>${on}</td><td>${x}${xn}</td></tr>`; }).join("\n")}
             </tbody>
           </table>
         </div>
@@ -200,9 +206,9 @@ ${months.map((m) => { const [o, on] = cell(m.open, "None"), [x, xn] = cell(m.clo
 ` : "";
   // The same open days at the top of the answer box, for this month and the next.
   const openTop = months.length ? `        <div class="park-days-top">
-          <p class="holiday-answer-figure"><span>Open days, as posted</span></p>
-          <ul>${months.slice(0, 2).map((m) => `<li><strong>${m.month}:</strong> ${dayRuns(m.open) || "none left"}</li>`).join("")}</ul>
-          <p class="height-all"><a href="#park-closed-title">See ${months.length > 2 ? "more months" : "closed days"}</a></p>
+          <p class="holiday-answer-figure"><span>Open days, from ${e(r.resort)}'s closing dates</span></p>
+          <ul>${months.slice(0, 2).map((m) => `<li><strong>${m.month}${isLast(m) ? ` (to the ${end})` : ""}:</strong> ${dayRuns(m.open) || (isLast(m) ? `none left; the list ends there, so check ${e(r.resort)}'s calendar` : "none left")}</li>`).join("")}</ul>
+          <p class="height-all"><a href="#park-closed-title">${months.length > 2 ? "More months, and why dates can change" : "Closed days, and why dates can change"}</a></p>
         </div>
 ` : "";
   const t = r.tickets;

@@ -139,18 +139,22 @@ test("Universal Kids Resort: heights as posted, open days follow the posted clos
   const m = openDays(c, BUILD);
   assert.deepEqual(m.map((x) => [x.month, x.open]), [["January", [[1, 5], [9, 10], [15, 18]]], ["February", [[12, 16], [20, 21], [27, 28]]], ["March", [[1, 1], [4, 31]]], ["April", [[1, 5], [8, 12], [15, 19]]]]);
   assert.equal(c.through, c.ranges.at(-1)[1], "nothing after the last posted date is called open");
-  // "Weekends, plus January 15-18 and February 12-16": every other open day from January 9 is a Saturday or Sunday.
-  for (const x of m.slice(0, 2)) for (const [a, b] of x.open) for (let d = a; d <= b; d++) {
-    const iso = `${x.key}-${String(d).padStart(2, "0")}`, weekday = new Date(`${iso}T12:00:00Z`).getUTCDay();
-    if (iso >= "2027-01-09" && !(iso >= "2027-01-15" && iso <= "2027-01-18") && !(iso >= "2027-02-12" && iso <= "2027-02-16")) assert.ok([0, 6].includes(weekday), iso);
-  }
+  // "Three weekends and two longer stretches", and "closed every day from January 19 to February 11".
+  const runs = m.slice(0, 2).flatMap((x) => x.open.map(([a, b]) => [`${x.key}-${String(a).padStart(2, "0")}`, b - a + 1])).filter(([d]) => d >= "2027-01-09");
+  assert.deepEqual(runs.filter(([d, n]) => n === 2 && new Date(`${d}T12:00:00Z`).getUTCDay() === 6).length, 3);
+  assert.deepEqual(runs.filter(([, n]) => n > 2), [["2027-01-15", 4], ["2027-02-12", 5]]);
+  assert.deepEqual([m[0].closed.at(-1), m[1].closed[0]], [[19, 31], [1, 11]]);
   const day = (d) => themeParkPage(r.slug, d);
   assert.match(day(BUILD), /park-days-top">[\s\S]*?<strong>January:<\/strong> <span class="holiday-nowrap">1-5<\/span>[\s\S]*?<strong>February:<\/strong>/);
   assert.match(day("2027-01-20"), /January<small>from today<\/small><\/th><td><strong>None<\/strong><\/td>/);
   assert.match(day("2027-02-10"), /February<small>from today<\/small><\/th><td><strong><span class="holiday-nowrap">12-16/);
   assert.doesNotMatch(day("2027-02-10"), /<th scope="row">January/);
   assert.match(day("2027-03-05"), /March<small>from today<\/small>[\s\S]*?5-31[\s\S]*?None left/);
-  assert.doesNotMatch(day("2027-03-05"), /From January 9/);
+  assert.doesNotMatch(day("2027-02-12"), /From January 9/);
+  // The last posted month says where the list stops, in the box and in the table, on every day it shows.
+  assert.match(day("2027-03-05"), /April \(to the 21st\):<\/strong>[\s\S]*?April<small>to the 21st<\/small>/);
+  assert.match(day("2027-04-21"), /April \(to the 21st\):<\/strong> none left; the list ends there[\s\S]*?April<small>from today, to the 21st<\/small>/);
+  assert.match(day(BUILD), /With someone 14 or older if under 54 in<\/p><ul><li>Mr\. DNA/);
   assert.match(day("2027-04-22"), /park-closed-title">[\s\S]*?ended on April 21, 2027/);
   assert.doesNotMatch(day("2027-04-22"), /park-days/);
   for (const d of ["2027-01-31", "2027-04-21"]) assert.doesNotMatch(day(d), /\b1 days|\b0 days/);

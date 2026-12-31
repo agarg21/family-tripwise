@@ -173,8 +173,8 @@
     ],
     "caption": "Open means not on Universal's list of closing dates. Dates can change.",
     "pattern": {
-      "until": "2027-02-28",
-      "text": "From January 9 to the end of February, the posted open days are weekends, plus two longer stretches: January 15-18 and February 12-16."
+      "until": "2027-02-11",
+      "text": "From January 9 to February 28, it is open on three weekends and two longer stretches: January 15‑18 and February 12‑16. It is closed every day from January 19 to February 11."
     },
     "over": "The closing dates we read ended on April 21, 2027. The park is seasonal, so check Universal's calendar for your date before you buy tickets or flights.",
     "note": "The list stopped at April 21 when we read it, and Universal says it may add more closed days. We couldn't read the park's hours. Check its calendar for your date before you buy tickets or flights."
@@ -193,7 +193,7 @@
   "closures_line": "Universal says a ride can close without notice.",
   "bullets": [
     "<strong>Under 36 inches:</strong> 4 of the 13 rides, or 2 if your child is under 30 inches. There are also <a href=\"#tips-title\">playgrounds and water play</a>.",
-    "<strong>Ticket from age 2:</strong> from $49.99 each, so from $199.96 for a family of 4 with both kids 2 or older. Parking is $20 plus tax.",
+    "<strong>Ticket from age 2:</strong> from $49.99 each, so from $199.96 for a family of 4 with both kids 2 or older; tax may be extra. Parking is $20 plus tax.",
     "<strong>Under 48 inches:</strong> your child needs someone 14 or older along on every ride and in every play area.",
     "<strong>Babies:</strong> every ride needs a child who can sit up without help.",
     "<strong>Stroller:</strong> bring yours, or rent a double for $15 a day."
@@ -228,7 +228,7 @@
       "parking"
     ],
     "adult": 49.99,
-    "intro": "From age 2. A 2-year-old pays.",
+    "intro": "From age 2. Visit Frisco's guide lists no lower child price.",
     "ages_caption": "Who needs a ticket.",
     "ages": [
       [
@@ -266,7 +266,7 @@
   "tips": [
     [
       "Playgrounds",
-      "No minimum height, but a child under 48 inches needs someone 14 or older there. Universal's guide gives an age range for each. Trolls Critter Crawl: ages 2-5. Shrek's Swamp Rompin' Stomp: ages 2-12. Poppy's Playland, Paddock Play and Jurassic World Lookout Tower: ages 5-12."
+      "No minimum height, but a child under 48 inches needs someone 14 or older there. Universal's guide gives an age range for each. Trolls Critter Crawl: ages 2‑5. Shrek's Swamp Rompin' Stomp: ages 2‑12. Poppy's Playland, Paddock Play and Jurassic World Lookout Tower: ages 5‑12."
     ],
     [
       "Water play",
