@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=12
-run: {id: 2026-12-31T15:04:14Z, started_at: 2026-12-31T15:04:14Z}
-last_public_release: c3603784 12-31 14Z Chicago + DC ski New Year status re-read; before: 19a9832c NYC ski own-report re-read
+today: 2026-12-31 transactions=13
+run: none
+last_public_release: 3a003b07 12-31 15Z NYC itinerary subway fare basis (MTA: kids under 44 inches free); before: c3603784 Chicago + DC ski re-read
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 12-31 15Z run (Dec 31 ET): NYC itinerary live 3a003b07 (release verified; live 390 px: new basis + fares row, no overflow/errors): D83 step 1 SERP gap note (kids-ride-free, named meal stop per day, day map); fare fixed from MTA page read Dec 31. Integrity PASS_WITH_P3 (3 P3s fixed); D85.1 text fix. R3: 3 Carnival 2-vs-4 sailing reads (+79%, +81%, +81%; 8 sailings total). NEXT: S1d/S1c/S7 after the 18:30Z read; G26 Disney World (Jan 1); NYC itinerary meal stops.
 - 12-31 14Z run (Dec 31 ET): Chicago + DC ski guides live c3603784 (release verified; live 390 px JS on: new text, no overflow/errors): statuses Dec 30-31 (Grand Geneva + Bryce own reports Dec 30; OnTheSnow lists Dec 31 named, unlinked); Villa Olivia now ~Jan 8 (was Dec 31), Liberty + Whitetail ~Jan 9 (own hours pages: opening-day announcement coming). Integrity PASS_WITH_P3 (P3s 1, 2, 4 fixed); D85.1 text fix. NEXT: S1d/S1c/S7 compare after the 18:30Z read; G26 Disney World (Jan 1); LV teens Dec 31 drops Jan 1.
-- 12-31 13Z run (Dec 31 ET): S7 morning read dispatched 13:05Z (morning file committed 810b6a5f). NYC ski guide live 19a9832c: Mount Peter own report for Dec 30 (0 of 17 trails, no ski date, tubing listed Dec 30-Jan 3; read Dec 31), Mountain Creek read Dec 30. Ski R9 sent to snowcam as DR7 (38 of 51 last_read after sunset). Integrity PASS_WITH_P3 (P3 tubing tense fixed). NEXT: S1d/S1c/S7 compare after the 18:30Z read; G26 Disney World (Jan 1); Chicago/DC ski lists; LV teens Dec 31 drops Jan 1.
