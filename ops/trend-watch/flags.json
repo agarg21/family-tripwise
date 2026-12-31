@@ -68,6 +68,51 @@
       ],
       "score": 9,
       "priority": "normal"
+    },
+    {
+      "id": "t-7816e0a857",
+      "city": "New York City",
+      "title": "How to watch New Year's Eve 2027 live from Times Square",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/live-new-years-eve-times-square-ball-drop-2027/",
+          "published": "2026-12-31T12:29Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/times-square-spectators-excited-for-new-years-eve-ball-drop-in-nyc/",
+          "published": "2026-12-31T17:36Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/cold-but-clear-new-years-eve-in-nyc-with-possibility-of-light-snow-over-weekend/",
+          "published": "2026-12-31T17:53Z"
+        }
+      ],
+      "first_seen": "2026-12-31T14:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:times square"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "snow",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
