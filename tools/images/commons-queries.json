@@ -3,20 +3,36 @@
   "limit": 24,
   "queries": [
     {
-      "id": "f0",
-      "q": "Fair Oaks Mall Fairfax Virginia"
+      "id": "g0",
+      "q": "Fair Oaks Shopping Center Virginia"
     },
     {
-      "id": "f1",
-      "q": "Children's Science Center Fair Oaks"
+      "id": "g1",
+      "q": "Fair Oaks Virginia"
     },
     {
-      "id": "f2",
-      "q": "Fair Oaks Mall"
+      "id": "g2",
+      "q": "Fairfax County Virginia shopping mall"
     },
     {
-      "id": "f3",
-      "q": "Kincora Sterling Virginia"
+      "id": "g3",
+      "q": "Virginia State Route 28 Sterling"
+    },
+    {
+      "id": "g4",
+      "q": "Broad Run Loudoun County"
+    },
+    {
+      "id": "g5",
+      "q": "children science museum hands-on exhibit"
+    },
+    {
+      "id": "g6",
+      "q": "kids science center exhibit Virginia"
+    },
+    {
+      "id": "g7",
+      "q": "child science experiment museum"
     }
   ]
 }
