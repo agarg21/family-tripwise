@@ -1,0 +1,184 @@
+{
+  "note": "S7 morning pilot (D86): read about 8:00-9:45am ET by tools/resort-status.mjs for five Eastern resorts. Not shown on pages; compare with resort-status.json (afternoon read). A morning 0 can mean the page is not updated yet.",
+  "resorts": {
+    "hunter-mountain": {
+      "latest": {
+        "url": "https://www.huntermtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "read_at": "2026-12-31T13:04:41.796Z",
+        "read_et": {
+          "date": "2026-12-31",
+          "time": "08:04"
+        },
+        "lifts": [
+          0,
+          12
+        ],
+        "evidence": {
+          "lifts": "0 / 12 Lifts Open",
+          "trails": "13 / 71 trails Open"
+        },
+        "trails": [
+          13,
+          71
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "08:04",
+          "kind": "ok",
+          "lifts": [
+            0,
+            12
+          ],
+          "trails": [
+            13,
+            71
+          ]
+        }
+      ]
+    },
+    "mount-snow": {
+      "latest": {
+        "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "read_at": "2026-12-31T13:04:44.309Z",
+        "read_et": {
+          "date": "2026-12-31",
+          "time": "08:04"
+        },
+        "lifts": [
+          5,
+          19
+        ],
+        "evidence": {
+          "lifts": "5 / 19 Lifts Open",
+          "trails": "11 / 86 trails Open"
+        },
+        "trails": [
+          11,
+          86
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "08:04",
+          "kind": "ok",
+          "lifts": [
+            5,
+            19
+          ],
+          "trails": [
+            11,
+            86
+          ]
+        }
+      ]
+    },
+    "killington": {
+      "latest": {
+        "url": "https://killington.com/mountain-report",
+        "read_at": "2026-12-31T13:04:46.027Z",
+        "read_et": {
+          "date": "2026-12-31",
+          "time": "08:04"
+        },
+        "lifts": [
+          8,
+          19
+        ],
+        "evidence": {
+          "lifts": "Open Lifts 8/19",
+          "trails": "Open Trails 54/155"
+        },
+        "trails": [
+          54,
+          155
+        ],
+        "new_24": 3,
+        "new_48": 6
+      },
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "08:04",
+          "kind": "ok",
+          "lifts": [
+            8,
+            19
+          ],
+          "trails": [
+            54,
+            155
+          ]
+        }
+      ]
+    },
+    "holiday-valley": {
+      "latest": {
+        "url": "https://www.holidayvalley.com/snow-report/",
+        "read_at": "2026-12-31T13:04:47.786Z",
+        "read_et": {
+          "date": "2026-12-31",
+          "time": "08:04"
+        },
+        "lifts": [
+          6,
+          13
+        ],
+        "evidence": {
+          "lifts": "6 of 13 OPEN LIFTS"
+        },
+        "new_24": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "08:04",
+          "kind": "ok",
+          "lifts": [
+            6,
+            13
+          ]
+        }
+      ]
+    },
+    "seven-springs": {
+      "latest": {
+        "url": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "read_at": "2026-12-31T13:04:49.646Z",
+        "read_et": {
+          "date": "2026-12-31",
+          "time": "08:04"
+        },
+        "lifts": [
+          0,
+          14
+        ],
+        "evidence": {
+          "lifts": "0 / 14 Lifts Open",
+          "trails": "4 / 47 trails Open"
+        },
+        "trails": [
+          4,
+          47
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-12-31",
+          "time": "08:04",
+          "kind": "ok",
+          "lifts": [
+            0,
+            14
+          ],
+          "trails": [
+            4,
+            47
+          ]
+        }
+      ]
+    }
+  }
+}
