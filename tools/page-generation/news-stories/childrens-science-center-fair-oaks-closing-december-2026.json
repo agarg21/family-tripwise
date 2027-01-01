@@ -1,11 +1,11 @@
 {
   "slug": "childrens-science-center-fair-oaks-closing-december-2026",
   "topic": "Washington DC",
-  "headline": "Children's Science Center at Fair Oaks Mall closes for good after Dec 31, 2026. A new one is due mid-2027",
-  "title": "Children's Science Center Fair Oaks: Last Day Is Dec 31, 2026",
-  "description": "The hands-on science lab at Fair Oaks Mall in Fairfax closes for good on January 1, 2027. What members lose and when the Sterling science center is due.",
+  "headline": "Children's Science Center at Fair Oaks Mall has closed for good. A new one is due mid-2027",
+  "title": "Children's Science Center Fair Oaks: Last Day Was Dec 31, 2026",
+  "description": "The hands-on science lab at Fair Oaks Mall in Fairfax has closed for good. What members lost and when the Sterling science center is due.",
   "published_at": "2026-12-31T11:04:00-05:00",
-  "updated_at": "2026-12-31T11:04:00-05:00",
+  "updated_at": "2027-01-01T10:52:00-05:00",
   "ends_on": "2027-06-30",
   "photo": {
     "slug": "fair-oaks-mall-entrance-2016",
@@ -17,44 +17,41 @@
     ],
     "basis": "Wikimedia Commons file page, read by the photo search 2026-12-31: 'Entrance to the Fair Oaks Mall in Fair Oaks, Fairfax County, Virginia', taken 2016-11-29"
   },
-  "what_changed": "The last day for the Children's Science Center Lab, a hands-on museum for ages 2 to 12 in Fairfax, Virginia, is Thursday, December 31, 2026. It won't reopen there.",
+  "what_changed": "The last day for the Children's Science Center Lab, a hands-on museum for ages 2 to 12 in Fairfax, Virginia, was Thursday, December 31, 2026. It won't reopen there.",
   "glance": [
     {
       "label": "Last day",
       "value": "Thu, Dec 31",
-      "note": "Sessions at 10 a.m., 1 p.m. and 3:30 p.m., 2 hours each."
+      "note": "It was $60 at the door for a family of 4, both kids 2 or older."
     },
     {
       "label": "New science center",
       "value": "Mid-2027",
-      "note": "Expected, per a July 2026 update. In Sterling, off Route 28. No exact date found."
+      "note": "Expected, per a July 2026 update. It's the Northern Virginia Science Center, in Sterling."
     },
     {
       "label": "Memberships",
-      "value": "End Dec 31",
+      "value": "Ended Dec 31",
       "note": "No longer sold or renewed."
     }
   ],
   "means": [
-    "<strong>Families near DC lose a small indoor stop.</strong> A normal 2-hour session cost a family of 4 $60 at the door or $52 online, with both kids aged 2 or older. Under 2 was free. Families on programs like SNAP, WIC or Medicaid paid $2 each.",
+    "<strong>Families near DC have lost a small indoor stop.</strong> A normal visit cost a family of 4 $60 at the door or $52 online, with both kids aged 2 or older. Under 2 was free. Income-qualified families paid $2 a person.",
     "<strong>There is a gap.</strong> If the new center opens in mid-2027 as planned, that is about six months with neither one.",
     "<strong>The new one is a different place.</strong> The Northern Virginia Science Center is a 70,000-square-foot building in Sterling with five galleries, one of them for young families. We found no ticket prices or hours for it when we checked on December 31, 2026.",
-    "<strong>School family nights pause too.</strong> The lab's Family Science Night program for schools pauses for the spring 2027 semester while staff prepare the new center."
+    "<strong>School family nights pause too.</strong> The Family Science Night program for schools pauses for the spring 2027 semester while staff prepare the new center."
   ],
   "do": [
     {
-      "text": "<strong>Going on December 31?</strong> The last sessions start at 1 p.m. and 3:30 p.m., with a New Year's countdown. Everyone needs a ticket, and tickets can't be moved or refunded. The event page doesn't list a ticket price. Gift tickets need an emailed code first. <a href=\"https://www.childsci.org/events/new-years-eve-around-the-world-5\">Check for space on the event page</a> before you drive. Full? See <a href=\"../holidays/washington-dc-christmas-with-kids.html\">other New Year's Eve events for kids near DC</a>.",
-      "until": "2026-12-31"
+      "text": "<strong>Seen January hours listed?</strong> Don't go. When we read the lab's FAQ on December 31, it still said it opens on New Year's Day. The notice on the same page says the lab is closed permanently.",
+      "until": "2027-01-31"
     },
-    {
-      "text": "<strong>Don't go on New Year's Day.</strong> The lab's FAQ still said it opens that day when we read it on December 31. The closing notice at the top of the same page says the lab is closed for good from then.",
-      "until": "2027-01-01"
-    },
+    "<strong>Want another indoor stop in Northern Virginia?</strong> The Smithsonian's <a href=\"https://www.si.edu/museums/air-and-space-museum-udvar-hazy-center\">Udvar-Hazy Center</a> in Chantilly is an air and space museum with free entry and no passes. On December 18, its page listed 10 a.m. to 5:30 p.m. daily, except December 25. Parking was $15, or free after 4 p.m.",
     {
       "text": "<strong>Need another plan for January 1 to 3?</strong> See <a href=\"../holidays/washington-dc-christmas-with-kids.html#jan-1-to-3\">what's open for kids in DC that weekend</a>, free museums included.",
       "until": "2027-01-03"
     },
-    "<strong>Member?</strong> Memberships run only to December 31, 2026. The free or cheaper entry they gave at other museums should end then too. We found nothing about credit toward the new center. Ask <a href=\"mailto:membership@childsci.org\">membership@childsci.org</a>.",
+    "<strong>Member?</strong> Memberships ran only to December 31, 2026. The free or cheaper entry they gave at other museums should have ended then too. We found nothing about credit toward the new center. Ask <a href=\"mailto:membership@childsci.org\">membership@childsci.org</a>.",
     "<strong>Holding gift tickets?</strong> The FAQ says all fees are non-refundable, and we found nothing on unused gift tickets. Ask <a href=\"mailto:tickets@childsci.org\">tickets@childsci.org</a>.",
     "<strong>Waiting for the new one?</strong> Opening news should appear on the <a href=\"https://www.novasci.org/news\">Northern Virginia Science Center's news page</a>."
   ],
@@ -71,16 +68,10 @@
   "sources": [
     {
       "id": "home",
-      "name": "Children's Science Center, closing notice",
+      "name": "Children's Science Center, closing notice (seen again January 1, 2027)",
       "url": "https://www.childsci.org/",
       "read_on": "2026-12-31",
       "primary": true
-    },
-    {
-      "id": "event",
-      "name": "Children's Science Center, New Year's Eve Around the World",
-      "url": "https://www.childsci.org/events/new-years-eve-around-the-world-5",
-      "read_on": "2026-12-31"
     },
     {
       "id": "hours",
@@ -135,6 +126,12 @@
       "name": "Northern Virginia Science Center, news and galleries",
       "url": "https://www.novasci.org/news",
       "read_on": "2026-12-31"
+    },
+    {
+      "id": "udvar",
+      "name": "Smithsonian, Steven F. Udvar-Hazy Center",
+      "url": "https://www.si.edu/museums/air-and-space-museum-udvar-hazy-center",
+      "read_on": "2026-12-18"
     }
   ],
   "facts": [
@@ -152,26 +149,6 @@
       "says": "Where",
       "quote": "located at Fair Oaks Mall in Fairfax, Virginia",
       "source": "dir"
-    },
-    {
-      "says": "Last-day sessions",
-      "quote": "Thursday, December 31st: 10am-12pm, 1pm-3pm, 3:30pm-5:30 pm",
-      "source": "event"
-    },
-    {
-      "says": "Countdown",
-      "quote": "celebrate the Ball Drop at 'Midnight' with a sparkling cider toast!",
-      "source": "event"
-    },
-    {
-      "says": "Tickets on the day",
-      "quote": "Each person attending must have a ticket",
-      "source": "event"
-    },
-    {
-      "says": "No refunds or changes",
-      "quote": "we aren't able reschedule or refund tickets",
-      "source": "event"
     },
     {
       "says": "Ages",
@@ -277,6 +254,41 @@
       "says": "Gallery for young families",
       "quote": "The Wonder gallery is a gathering place for young families",
       "source": "news"
+    },
+    {
+      "says": "Where the Smithsonian's second air and space museum is (copy of the page dated 2026-12-18)",
+      "quote": "14390 Air and Space Museum Parkway Chantilly, VA",
+      "source": "udvar"
+    },
+    {
+      "says": "Hours",
+      "quote": "10 a.m. to 5:30 p.m. daily",
+      "source": "udvar"
+    },
+    {
+      "says": "Closed day",
+      "quote": "Closed Dec. 25",
+      "source": "udvar"
+    },
+    {
+      "says": "Entry",
+      "quote": "Free, no passes needed",
+      "source": "udvar"
+    },
+    {
+      "says": "Parking price",
+      "quote": "Daily parking is available for $15",
+      "source": "udvar"
+    },
+    {
+      "says": "Free parking",
+      "quote": "free for dropoff/pickup less than 30 minutes and after 4 p.m.",
+      "source": "udvar"
+    },
+    {
+      "says": "Closing notice seen again on 2027-01-01 (copy of the page dated that day)",
+      "quote": "Closed permanently starting January 1, 2027.",
+      "source": "home"
     }
   ],
   "computed": [
@@ -302,6 +314,13 @@
     {
       "value": "6",
       "how": "January 1, 2027 to mid-2027 (end of June) is about 6 months"
+    },
+    {
+      "value": "18",
+      "how": "the day we have the Smithsonian page's hours and parking from: December 18, 2026",
+      "dates": [
+        "12-18"
+      ]
     }
   ],
   "after": "the lab has closed for good. The new center in Sterling was expected in mid-2027; check its site for opening news.",
