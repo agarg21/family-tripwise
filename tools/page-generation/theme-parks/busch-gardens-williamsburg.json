@@ -8,7 +8,7 @@
  "adds": "Pick a height and see which of 37 rides a child can do and which need someone 14 or older, plus the 15 of 19 no-minimum rides that turn away babies in arms. The ranking guides we opened give neither the baby rule, the stroller and ticket prices, nor the free pass for ages 3 to 5 next to the heights.",
  "title": "Busch Gardens Williamsburg Height Requirements for Kids",
  "h1": "Busch Gardens Williamsburg: what small kids can ride at each height",
- "description": "Pick your child's height to see the Busch Gardens Williamsburg rides they can do, which need someone 14 or older, which refuse babies, and who gets in free.",
+ "description": "Pick your child's height to see the Busch Gardens Williamsburg rides they can do, which need a companion, which refuse babies, and who gets in free.",
  "lead": "Pick your child's height to see their rides. Kids under 3 get in free, and ages 3 to 5 can too with a free pass.",
  "hero": {
   "slug": "busch-gardens-williamsburg-land-of-the-dragons",
@@ -360,7 +360,7 @@
   "station"
  ],
  "any_note": "Where a ride posts a height to ride alone and lets smaller kids on with a companion, we count it here. Babies in arms can't go on 15 of these 19 rides.",
- "closures_line": "On December 31, 2026 Busch Gardens listed <a href=\"https://buschgardens.com/williamsburg/park-info/ride-attraction-schedule/\">11 rides closed for yearly maintenance</a> with no reopening dates, including Chug-a-Tug, Bert &amp; Ernie's Loch Adventure and Le Scoot.",
+ "closures_line": "Busch Gardens had <a href=\"https://buschgardens.com/williamsburg/park-info/ride-attraction-schedule/\">11 rides shut for yearly maintenance</a> with no reopening dates, including Chug-a-Tug, Bert &amp; Ernie's Loch Adventure and Le Scoot.",
  "bullets": [
   {
    "until": "2027-01-03",
