@@ -1,0 +1,127 @@
+{
+  "note": "Our own posts' numbers from Zernio analytics (QUEUE G17). Public-safe summary: counts and watch metrics only. avg_watch_s is Reels only; skip_rate_pct is Instagram Reels only, Meta's estimate of views that left in the first 3 seconds; still_watching_3s is Facebook's share of plays still watching at 3 s. See README.md.",
+  "month": "2027-01",
+  "analytics_access": true,
+  "checked_on": "2027-01-01",
+  "posts": [
+    {
+      "entry_id": "2027-01-01-dc-meadowlark-winter-walk-2026",
+      "item_id": "dc-meadowlark-winter-walk-2026",
+      "platform": "facebook",
+      "media": "image",
+      "posted_on": "2027-01-01",
+      "url": "https://www.facebook.com/1340141542524854_122120246265528950",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "impressions": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2027-01-01T20:23:13Z",
+      "sync": "synced",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "entry_id": "2027-01-01-dc-meadowlark-winter-walk-2026",
+      "item_id": "dc-meadowlark-winter-walk-2026",
+      "platform": "threads",
+      "media": "image",
+      "posted_on": "2027-01-01",
+      "url": "https://www.threads.com/@familytripwise/post/DhqZ1d6iJWH",
+      "metrics": {
+        "views": 2,
+        "reach": 0,
+        "impressions": 2,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 50
+      },
+      "metrics_as_of": "2027-01-01T18:43:08Z",
+      "sync": "synced",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "entry_id": "2027-01-01-seaworld-orlando-2027-fun-card",
+      "item_id": "seaworld-orlando-2027-fun-card",
+      "platform": "facebook",
+      "media": "image",
+      "posted_on": "2027-01-01",
+      "url": "https://www.facebook.com/1340141542524854_122120203029528950",
+      "metrics": {
+        "views": 0,
+        "reach": 2,
+        "impressions": 5,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 0
+      },
+      "metrics_as_of": "2027-01-01T20:23:13Z",
+      "sync": "synced",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "entry_id": "2027-01-01-seaworld-orlando-2027-fun-card",
+      "item_id": "seaworld-orlando-2027-fun-card",
+      "platform": "instagram",
+      "media": "image",
+      "posted_on": "2027-01-01",
+      "url": "https://www.instagram.com/p/Dhp3pDpCM-1/",
+      "ig_type": "FEED",
+      "metrics": {
+        "views": 1,
+        "reach": 1,
+        "impressions": 1,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 100
+      },
+      "metrics_as_of": "2027-01-01T18:59:02Z",
+      "sync": "synced",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "entry_id": "2027-01-01-seaworld-orlando-2027-fun-card",
+      "item_id": "seaworld-orlando-2027-fun-card",
+      "platform": "threads",
+      "media": "image",
+      "posted_on": "2027-01-01",
+      "url": "https://www.threads.com/@familytripwise/post/Dhp3kOriAA_",
+      "metrics": {
+        "views": 6,
+        "reach": 0,
+        "impressions": 6,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "follows": 0,
+        "profile_views": 0,
+        "link_clicks": 0,
+        "engagement_rate_pct": 16.67
+      },
+      "metrics_as_of": "2027-01-01T18:43:08Z",
+      "sync": "synced",
+      "checked_on": "2027-01-01"
+    }
+  ]
+}
