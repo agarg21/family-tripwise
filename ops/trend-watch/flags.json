@@ -1,6 +1,43 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-1c9975b1da",
+      "city": "Orlando",
+      "title": "New coasters, immersive lands and attractions coming to Central Florida's theme parks in 2027",
+      "links": [
+        {
+          "outlet": "WESH 2 (local news)",
+          "url": "https://www.wesh.com/article/new-coasters-immersive-lands-disney-universal-orlando-2027/74826687",
+          "published": "2027-01-01T14:10Z"
+        }
+      ],
+      "first_seen": "2027-01-01T15:05Z",
+      "signals": {
+        "fit": [
+          "city:Orlando",
+          "topic:disney"
+        ],
+        "novelty": [
+          "new",
+          "2027",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:magic kingdom"
+        ]
+      },
+      "matched_terms": [
+        "disney",
+        "new",
+        "2027"
+      ],
+      "score": 7,
+      "priority": "normal",
+      "disney_specific": true
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",

@@ -41,18 +41,6 @@
     "gdelt-washington-dc": {"url":"https://api.gdeltproject.org/api/v2/doc/doc?query=%22Washington+DC%22+%28christmas+OR+holiday+OR+holidays+OR+thanksgiving+OR+parade+OR+lights+OR+festival%29+%28kids+OR+family+OR+families+OR+children%29+sourcecountry%3AUS+sourcelang%3Aenglish&mode=ArtList&format=json&timespan=24h&maxrecords=75&sort=DateDesc","source_sig":"be80e87ebb8edee9","status":"error","reason":"HTTP 429","since":"2026-11-05T14:57Z","ok_since":"2026-11-03T17:35Z","errors":3}
   },
   "seen": {
-    "lae218aae0a74": "2027-01-01T14:00Z",
-    "t6f99ba5ca419": "2027-01-01T14:00Z",
-    "l690666e87d89": "2027-01-01T14:00Z",
-    "tb1cba1a1f9c7": "2027-01-01T14:00Z",
-    "lac682fd50de5": "2027-01-01T14:00Z",
-    "t303a0655eb44": "2027-01-01T14:00Z",
-    "l0f8b720726dd": "2027-01-01T15:00Z",
-    "tab87eb1ef666": "2027-01-01T15:00Z",
-    "l33c1bbf2f85e": "2027-01-01T15:00Z",
-    "t33dc84e753ce": "2027-01-01T15:00Z",
-    "lca165780b68d": "2027-01-01T15:00Z",
-    "t60760dbdb788": "2027-01-01T15:00Z",
     "lbb945eae9e96": "2027-01-01T16:00Z",
     "t47452f180a0b": "2027-01-01T16:00Z",
     "le0832ef52969": "2027-01-01T16:00Z",
@@ -524,9 +512,21 @@
     "l1076b9b9bb13": "2027-01-06T11:00Z",
     "tbc555b592b04": "2027-01-06T11:00Z",
     "l439db9579544": "2027-01-06T11:00Z",
-    "te50f33481938": "2027-01-06T11:00Z"
+    "te50f33481938": "2027-01-06T11:00Z",
+    "l05d8ef227de4": "2027-01-06T15:00Z",
+    "t11753a6ff9ec": "2027-01-06T15:00Z",
+    "l5878f9da7044": "2027-01-06T15:00Z",
+    "t30926fc87265": "2027-01-06T15:00Z",
+    "l5e14b8ff9d41": "2027-01-06T15:00Z",
+    "t13446e23cc99": "2027-01-06T15:00Z",
+    "lad1a8d68995a": "2027-01-06T15:00Z",
+    "t703d8a7ecc7e": "2027-01-06T15:00Z"
   },
   "recent": [
+    {"k":"ad1a8d68995a","c":"San Antonio","o":"kens5.com","n":"KENS 5 (local news)","u":"https://www.kens5.com/article/news/local/washington-university-womens-basketball-coach-struck-car-while-crossing-street-las-vegas/63-99d6f713-97a7-426b-a25b-ef35e57b8921","h":"Washington University women's basketball coach in life-threatening condition after being struck by car in Las Vegas","p":"2027-01-01T14:25Z","fs":"2027-01-01T15:05Z","t":"2027-01-01T14:25Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:family"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"5878f9da7044","c":"Orlando","o":"wesh.com","n":"WESH 2 (local news)","u":"https://www.wesh.com/article/new-coasters-immersive-lands-disney-universal-orlando-2027/74826687","h":"New coasters, immersive lands and attractions coming to Central Florida's theme parks in 2027","p":"2027-01-01T14:10Z","fs":"2027-01-01T15:05Z","t":"2027-01-01T14:10Z","s":7,"g":{"fit":["city:Orlando","topic:disney"],"novelty":["new","2027","published<24h"],"actionable":["place:magic kingdom"]},"d":1,"e":["magic kingdom"],"f":"t-1c9975b1da","pr":"normal"},
+    {"k":"5e14b8ff9d41","c":"Orlando","o":"wftv.com","n":"WFTV 9 (local news)","u":"https://www.wftv.com/news/local/central-florida-domestic-violence-agencies-see-increased-demand-during-holidays/RPVYLCDRQRCAJPSQWGMSOXWUYI/","h":"Central Florida domestic violence agencies see increased demand during holidays","p":"2027-01-01T13:54Z","fs":"2027-01-01T15:05Z","t":"2027-01-01T13:54Z","s":4,"g":{"fit":["city:Orlando","topic:holidays"],"novelty":["published<24h"],"actionable":[]}},
+    {"k":"05d8ef227de4","c":"Chicago","o":"suntimes.com","n":"Chicago Sun-Times","u":"https://chicago.suntimes.com/letters-to-the-editor/2027/01/01/maga-parents-trump-unity-chicago-college-graduates-jobs-cuba-military-strike","h":"I want my kindhearted parents back","p":"2027-01-01T12:00Z","fs":"2027-01-01T15:05Z","t":"2027-01-01T12:00Z","s":3,"g":{"fit":["city:Chicago (local outlet)","family:parents"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"92b7925a5f93","c":"New York City","o":"gothamist.com","n":"Gothamist","u":"https://gothamist.com/arts-entertainment/where-to-go-ice-skating-in-every-borough-of-new-york-city","h":"Where to go ice skating in every borough of New York City","p":"2027-01-01T11:00Z","fs":"2027-01-01T11:04Z","t":"2027-01-01T11:00Z","s":7,"g":{"fit":["city:New York City","topic:ice skating"],"novelty":["new","published<24h"],"actionable":["place:rockefeller center"]},"e":["rockefeller center"],"f":"t-9c3ef18866","pr":"normal"},
     {"k":"439db9579544","c":"San Antonio","o":"sanantonioreport.org","n":"San Antonio Report","u":"https://sanantonioreport.org/key-dates-to-watch-in-texas-politics-for-2027/","h":"Key dates to watch in Texas politics for 2027","p":"2027-01-01T11:00Z","fs":"2027-01-01T11:04Z","t":"2027-01-01T11:00Z","s":7,"g":{"fit":["city:San Antonio","topic:thanksgiving"],"novelty":["first","2027","published<24h"],"actionable":["date:january 1"]},"f":"t-91f869a790","pr":"normal"},
     {"k":"1076b9b9bb13","c":"Orlando","o":"clickorlando.com","n":"News 6 ClickOrlando (local news)","u":"https://www.clickorlando.com/news/local/2027/01/01/health-violations-six-florida-restaurants-close-ahead-of-christmas-day/","h":"HEALTH VIOLATIONS: Six Florida restaurants close ahead of Christmas Day","p":"2027-01-01T10:00Z","fs":"2027-01-01T11:04Z","t":"2027-01-01T10:00Z","s":3,"g":{"fit":["city:Orlando (local outlet)","topic:christmas"],"novelty":["published<24h"],"actionable":[]}},
@@ -545,10 +545,6 @@
     {"k":"b76dfb80c8db","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/video/brooklyn-childrens-museum-hosts-early-new-years-eve-celebration-for-kids/","h":"Brooklyn Children's Museum hosts early New Year's Eve celebration for kids","p":"2026-12-31T23:37Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:37Z","s":10,"g":{"fit":["city:New York City","family:children's","topic:museum,new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:brooklyn children's museum"]},"e":["brooklyn children's museum"],"f":"t-42cffc05b1","pr":"normal"},
     {"k":"e89be3dffc92","c":"San Antonio","o":"ksat.com","n":"KSAT 12 (local news)","u":"https://www.ksat.com/news/local/2026/12/31/meet-the-specialist-whos-paid-to-help-kids-at-methodist-childrens-hospital-by-playing-video-games/","h":"Meet the specialist who's paid to help kids at Methodist Children's Hospital by playing video games","p":"2026-12-31T23:26Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:26Z","s":3,"g":{"fit":["city:San Antonio (local outlet)","family:kids"],"novelty":["published<24h"],"actionable":[]}},
     {"k":"ecc0772edd93","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/times-square-new-years-eve-2027/","h":"Revelers pack Times Square for New Year's Eve celebration","p":"2026-12-31T23:25Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:25Z","s":8,"g":{"fit":["city:New York City","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve","place:times square"]},"e":["times square"]},
-    {"k":"498fe5b0b17b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/new-years-eve-2027-world-celebrations-photos/","h":"New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.","p":"2026-12-31T23:23Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:23Z","s":6,"g":{"fit":["city:New York City (local outlet)","topic:new year's eve,fireworks"],"novelty":["new","2027","published<24h"],"actionable":["date:new year's eve"]}},
-    {"k":"a5e4e77c0102","c":"San Diego","o":"fox5sandiego.com","n":"FOX 5 San Diego (local news)","u":"https://fox5sandiego.com/news/local-news/san-diego-auto-show-tickets/","h":"San Diego International Auto Show returns: Tickets, prices and what to know","p":"2026-12-31T23:21Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:21Z","s":11,"g":{"fit":["city:San Diego","family:family","topic:free admission"],"novelty":["returns","published<24h"],"actionable":["date:dec. 31","place:san diego convention center","price:tickets"]},"e":["san diego convention center"],"f":"t-e3b47f6b21","pr":"normal"},
-    {"k":"34116395311a","c":"San Diego","o":"kpbs.org","n":"KPBS (Arts & Culture)","u":"https://www.kpbs.org/news/arts-culture/2026/12/31/midday-movies-dune-and-avengers-go-big-but-werwulf-delivers","h":"Midday Movies: 'Dune' and 'Doomsday' go big, but 'Werwulf' delivers","p":"2026-12-31T23:08Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:08Z","s":3,"g":{"fit":["city:San Diego (local outlet)","topic:holiday"],"novelty":["published<24h"],"actionable":[]},"b":["crowds"]},
-    {"k":"8f492f5b4234","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/new-years-eve-at-chateau-carbide/","h":"New Year's Eve at Château Carbide","p":"2026-12-31T23:00Z","fs":"2027-01-01T07:04Z","t":"2026-12-31T23:00Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}},
-    {"k":"aaf03aa90ba3","c":"Chicago","o":"choosechicago.com","n":"Choose Chicago (events)","u":"https://www.choosechicago.com/event/the-black-white-soiree-new-years-eve-at-the-mansion/","h":"The Black & White Soirée: New Year's Eve at the Mansion","p":"2026-12-31T23:00Z","fs":"2027-01-01T07:04Z","t":"2026-12-31T23:00Z","s":6,"g":{"fit":["city:Chicago (local outlet)","topic:new year's eve"],"novelty":["new","published<24h"],"actionable":["date:new year's eve"]}}
+    {"k":"498fe5b0b17b","c":"New York City","o":"cbsnews.com","n":"CBS New York","u":"https://www.cbsnews.com/newyork/news/new-years-eve-2027-world-celebrations-photos/","h":"New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.","p":"2026-12-31T23:23Z","fs":"2027-01-01T00:04Z","t":"2026-12-31T23:23Z","s":6,"g":{"fit":["city:New York City (local outlet)","topic:new year's eve,fireworks"],"novelty":["new","2027","published<24h"],"actionable":["date:new year's eve"]}}
   ]
 }
