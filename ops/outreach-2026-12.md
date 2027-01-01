@@ -22,8 +22,8 @@ Our URL for every row: findings/theme-park-passes-black-friday-prices.html. Each
 | Sent | Outlet | Target article | Angle | Reply | Placement | Link rel | In GSC Links |
 |---|---|---|---|---|---|---|---|
 | held to Nov 2027 | ThrillZing | Season pass Black Friday deals 2026 | Their FAQ says Black Friday is the cheapest time for most chains, SeaWorld included | | | | |
-| not logged as sent (Dec 31) | Deep Arrival | Sesame Place Philadelphia 2027 pass (Dec 23) | Bronze pass $103.50, then $119.25, then their $126; they already link to our LEGOLAND New York page | | | | |
-| not logged as sent (Dec 31) | Whistle While You Work | Busch Gardens Tampa from Orlando | Their Nov 10 presale price ($89.99) and what it did next: $94.99, $104.99 | | | | |
+| 2026-12-29 | Deep Arrival | Sesame Place Philadelphia 2027 pass (Dec 23) | Bronze pass $103.50, then $119.25, then their $126; they already link to our LEGOLAND New York page | | | | |
+| 2026-12-29 | Whistle While You Work | Busch Gardens Tampa from Orlando | Their Nov 10 presale price ($89.99) and what it did next: $94.99, $104.99 | | | | |
 | held to Nov 2027 | Fresh Calendars | SeaWorld Black Friday 2026 price tables | Presale, Black Friday and December reads, 31-row CSV | | | | |
 | held to Nov 2027 | ClickOrlando (WKMG) | Central Florida Black Friday deals (Nov 25) | Florida version: SeaWorld Orlando unchanged at $104.99, Busch Gardens Tampa up | | | | |
 | held to Nov 2027 | We Walk San Antonio | San Antonio Black Friday theme park deals | Local version: SeaWorld San Antonio $91.99 in presale and sale | | | | |
@@ -31,4 +31,4 @@ Our URL for every row: findings/theme-park-passes-black-friday-prices.html. Each
 
 Not drafted: Haunted Attraction Network (waiting for a reply to the Dec 27 correction); Attractions Magazine and park.fan (their pages blocked our check, so the articles weren't read); San Diego Mamas (no editorial contact found, sells these passes as an affiliate).
 
-Status 2026-12-31 (owner decision 2026-12-29, docs/plan/black-friday-pass-prices-2027-01.md): the page was corrected from 6 parks to 4 (c4d845dc), so Rhea's 7 drafts are void; don't send them. Whistle While You Work and Deep Arrival were rewritten by the owner session and wait for the owner to send; whoever sends logs the date above, then one follow-up after 7 days. The other five are held until early November 2027.
+Status 2026-12-31 (owner decision 2026-12-29, docs/plan/black-friday-pass-prices-2027-01.md): the page was corrected from 6 parks to 4 (c4d845dc), so Rhea's 7 drafts are void; don't send them. Whistle While You Work and Deep Arrival were rewritten by the owner session and sent Dec 29, 4:20 PM ET, from hello@familytripwise.com (seen in Sent on Jan 1, no bounce). One follow-up each, from Jan 5, if no reply. The other five are held until early November 2027.

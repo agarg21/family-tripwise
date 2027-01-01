@@ -88,3 +88,7 @@ Finding the next templates is part of the lane: propose them in `ops/pages/ideas
 
 ## Links from this (Rhea drafts, owner sends)
 Each Monday the news lane lists up to 5 stories about a named place, with the place's public press or news page, in `ops/news/for-rhea.md`: a short "we wrote about you, here's the page" note. No request for a link in exchange for anything, no payment, one note per place.
+
+Sitemap resubmitted in Search Console 2027-01-01 07:33 ET (owner 2027-01-01: "Yes to resubmitting"); Google read it at once: 195 pages, up from 160 (last read Dec 28). Index requests for new pages approved the same morning (D94).
+
+Index requests log (D94): 2027-01-01, 7 sent, then Google's daily limit: Florida museum day, Balboa Park, national park free days, Washington state parks, Carlos Museum, Bishop Museum, Indianapolis closure. Car seats guide was already indexed. Next: Hatteras ferry, Walt Disney World, then the rest of the unindexed list in the newest GSC snapshot.
