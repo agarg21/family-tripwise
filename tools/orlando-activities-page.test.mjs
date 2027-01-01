@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {orlandoActivityPage,writeOrlandoActivityPage,familyAdmission} from "./page-generation/orlando-activity-page.mjs";
+import {orlandoActivityPage,writeOrlandoActivityPage,familyAdmission,legoGlance} from "./page-generation/orlando-activity-page.mjs";
 import {outingRows} from "./page-generation/orlando-activity-page.mjs";
 import {moreOutings,parkDays,parkDaysOn,activityPath,activities,sources,checkedOn,sourceCheckedOn,orlandoActivityMaintenance,seaLifeTicket,admissionTariffs} from "./page-generation/orlando-activity-data.mjs";
 import { COMPETITOR_GUIDES } from "./page-generation/competitor-guides.mjs";
@@ -92,4 +92,12 @@ test("LEGOLAND's $69 online offer row switches to the observed gate price after 
   assert.match(lego("2027-01-04").note, /offer was set to end Jan 3, 2027/);
   assert.doesNotMatch(lego("2027-01-04").note, /Offer ends/);
   assert.equal(lego("2027-01-04").read, "2027-01-01");
+});
+
+test("Glance line gives LEGOLAND's gate price as a price, not a floor, after Jan 3 (fixed dates; P3 01-01)", () => {
+  const before = `4 tickets ${legoGlance(parkDaysOn("2027-01-03"))} at Disney`;
+  const after = `4 tickets ${legoGlance(parkDaysOn("2027-01-04"))} at Disney`;
+  assert.match(before, /^4 tickets start at about \$276 at LEGOLAND \(read Jan.1\) and \$501 at Disney$/);
+  assert.match(after, /^4 tickets are \$516 at LEGOLAND's gate \(read Jan.1; [^)]*\) and start at about \$501 at Disney$/);
+  assert.doesNotMatch(after, /start at about \$516/);
 });
