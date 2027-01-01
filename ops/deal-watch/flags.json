@@ -1,4 +1,35 @@
 {
   "note": "Pending deal-watch flags (QUEUE G09). The operator verifies each on the official page, then deletes the flag. A flag is a lead, not a fact.",
-  "flags": []
+  "flags": [
+    {
+      "source_id": "ncl-promotion-terms",
+      "operator": "Norwegian Cruise Line",
+      "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+      "check_id": "norwegian-free-2nd-guest-3rd-4th-free",
+      "kind": "changed",
+      "detected_at": "2027-01-01T02:51:32.598Z",
+      "previous_headline": "Terms & Conditions",
+      "headline": "Terms and Conditions",
+      "added": [
+        "Up to $700 CAD Discount per Cabin for Select Sailings (balcony & above)",
+        "Norwegian’s Free at Sea™—Get Up to 5 Offers",
+        "Free at Sea™ choice(s) must be selected at least 24 hours prior to sailing and cannot be changed on board. Bookings made within 24 hours of departure can choos…",
+        "Select choice offer(s) are based on the number of nights.",
+        "Anything consumed above the promotional benefit will be the responsibility of the guest at prevailing rates.",
+        "Guest cannot substitute or customize this offer. All guests in the stateroom must choose the same offer.",
+        "Promotion is not applicable to Traditional Group Types: CHARTERS, CMI OP EVENT, CMI OP LG EVENT, INCREG & INCLARGE.",
+        "Traditional and FS groups “Casino Group” should receive the FAS. For Traditional AUSTRALIA, they should also receive the FAS promotions."
+      ],
+      "removed": [
+        "Up to $500 Discount per Stateroom for Select Sailings (balcony & above)",
+        "Norwegian’s Free at Sea™ - Get Up To 5 Offers",
+        "Free at Sea™ choice(s) must be selected at least 24 hours prior to sailing and cannot be changed on board. Bookings made within 24 hours to departure can choos…",
+        "Select choice offer(s) are based on number of nights.",
+        "Anything consumed above the promotional benefit will be the responsibility of the guest at prevailing rates",
+        "Guest cannot substitute or customize this offer. All guests in stateroom must choose same offer."
+      ],
+      "added_count": 19,
+      "removed_count": 19
+    }
+  ]
 }
