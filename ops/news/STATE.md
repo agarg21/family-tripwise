@@ -1,5 +1,5 @@
 # News lane state (keep ≤4 KB; overwrite)
-run: none
+run: started 2027-01-01 10:25 ET (fix only: Fair Oaks story wording; no new stories, pace met)
 today: 2027-01-01 stories=3
 total_stories: 12
 pace: 3 a day to Jan 17; 5 from Jan 18 if gates hold (docs/plan/scale-tracks-2026-12-29.md)
