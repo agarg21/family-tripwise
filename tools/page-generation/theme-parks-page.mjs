@@ -77,8 +77,7 @@ const dayCount = (runs) => runs.reduce((n, [a, b]) => n + b - a + 1, 0);
 
 export function themeParkPage(slug, today = easternDate()) {
   // `after`: words that take over on a date, such as the day a free pass stops being something a new family can get.
-  const rec = themeParkRecord(slug), late = rec.after && today >= rec.after.from ? rec.after : {};
-  const r = { ...rec, ...late, tickets: { ...rec.tickets, ...late.tickets } }, path = themeParkPath(slug), url = `https://familytripwise.com/${path}`;
+  const r = (themeParkRecord(slug).after ?? []).filter((x) => today >= x.from).reduce((a, x) => ({ ...a, ...x, tickets: { ...a.tickets, ...x.tickets } }), themeParkRecord(slug)), path = themeParkPath(slug), url = `https://familytripwise.com/${path}`;
   const fact = (id) => { const f = r.facts.find((x) => x.id === id); if (!f) throw new Error(`${slug}: no fact ${id}`); return f; };
   const sources = (ids) => [...new Map(ids.map((id) => [fact(id).url, fact(id)])).values()].map((f) => `<a href="${e(f.url)}">${e(f.label)}</a>`).join(", ");
   // The oldest read behind a line, so a partial re-read never makes the rest look fresher than it is.
@@ -98,7 +97,7 @@ export function themeParkPage(slug, today = easternDate()) {
     // One long list beside a very short one leaves a tall blank column: stack them, short one first, the long one in two columns.
     const stack = r.parks.length === 1 && cols.length === 2 && Math.max(...cols.map(([, xs]) => xs.length)) > 12 && Math.min(...cols.map(([, xs]) => xs.length)) <= 3;
     if (stack) cols.sort((a, b) => a[1].length - b[1].length);
-    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small${r.count_open && v === x.closed?.text ? ' class="height-closing"' : ""}>${e(v)}</small>`).join("");
+    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `${x.under ? "under" : "up to"} ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small${r.count_open && v === x.closed?.text ? ' class="height-closing"' : ""}>${e(v)}</small>`).join("");
     return `              <div class="height-lists${stack ? " height-stack" : ""}">
 ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p><ul>${xs.map((x) => `<li>${e(x.name)}${small(x)}</li>`).join("")}</ul></div>`).join("\n")}
               </div>`;
@@ -143,7 +142,7 @@ ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y,
     : [["", xs.filter((x) => !x.with14 && !x.with14_age && !x.with14_any)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
       ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)]), [r.with14_any_head ?? OLDER, xs.filter((x) => x.with14_any)]];
   const heights = [...new Set(r.rides.map((x) => x.min))];
-  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note || x.max ? ` <small>(${e([x.note, x.max && `up to ${x.max} in`].filter(Boolean).join("; "))})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
+  const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${((notes) => (notes.length ? ` <small>(${e(notes.join("; "))})</small>` : ""))([x.note, x.max && `up to ${x.max} in`, r.table_closed && x.closed && today <= x.closed.until && r.table_closed].filter(Boolean))}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
   const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${[x.card ?? x.short, x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("")}</li>`).join("")}</ul>`;
   // Two parks: a card each. One park: a short table, because its rule differs by ride.
   const anyBlock = r.parks.length > 1 ? `        <div class="holiday-cards height-any-cards">

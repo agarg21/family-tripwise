@@ -208,11 +208,17 @@ test("Busch Gardens Williamsburg: 37 rides, heights and companions as posted, an
   assert.match(html, /Not counted: 1 small kids' ride with a top limit of 48 inches/);
   for (const [d, said] of [["2027-01-03", /Christmas Town runs/], ["2027-01-04", /Not open yet/], ["2027-02-11", /Not open yet/], ["2027-02-12", /Friday to Sunday only/], ["2027-03-07", /Friday to Sunday only/], ["2027-03-08", /Open days vary/]]) assert.match(day(d), said, d);
   // The free pass can't be promised to a new family after its May 31 deadline.
-  assert.match(day("2027-05-31"), /with a free pass/);
-  assert.doesNotMatch(day("2027-06-01"), /May 31|free pass|with the pass|143\.98|Corkscrew/);
+  assert.match(day("2027-05-31"), /with a Preschool Pass/);
+  assert.doesNotMatch(day("2027-06-01"), /May 31|free with|with the pass|143\.98|Corkscrew/);
   const shut = [...any, ...r.rides].filter((x) => x.closed).map((x) => x.name);
   assert.equal(shut.length, 11);
   for (const n of shut) assert.ok(fact("closed").includes(n), n);
+  // The marks end when the next season starts; the big table marks its eight as well.
+  assert.equal((html.match(/id="heights-title"[\s\S]*?id="any-title"/)[0].match(/shut for maintenance\)/g) ?? []).length, 8);
+  assert.match(day("2027-02-11"), /shut for maintenance/);
+  assert.doesNotMatch(day("2027-02-12"), /shut for maintenance|marked in our lists|maintenance:/i);
+  assert.match(html, /id="rides-h42">[\s\S]*?Le Catapult <small>rules conflict, ask first<\/small>[\s\S]*?id="rides-h46"/);
+  assert.doesNotMatch(day("2027-11-01"), /Preschool Pass if/);
   assert.deepEqual(r.tickets.rows.map(([, n, price]) => ticketTotal(r.tickets, n, price)), [143.98, 215.97, 287.96]);
 });
 
