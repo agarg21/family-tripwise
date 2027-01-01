@@ -1,6 +1,6 @@
 # AI assistants: who they cite, and whether it's us (baseline, 2027-01-01)
 
-Owner D95. Run by the owner session in the owner's Chrome, 18:10-18:40 ET. One run per question; answers vary between runs, so treat counts as a first reading.
+Owner D95. Run by the owner session in the owner's Chrome, about 18:10-18:35 ET. One run per question; answers vary between runs, so treat counts as a first reading.
 
 ## How
 - Google web search: 28 questions, signed in (could not test signed out). Recorded the sites linked inside the AI answer and our place in the results.

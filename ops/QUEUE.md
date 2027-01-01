@@ -19,7 +19,7 @@ open · L (S-M per page) · owner: D87 Approved (these 5 URLs) · gate: none; pa
 Spec with titles, answers and order: docs/plan/cheapest-time-pages-2027-01.md. Live: NYC, LV, Hawaii, Cancun (cheapest-time-page.mjs PLACES; P3s ops/runs 12-29..12-31). Next: Disney World (rooms + tickets from Disney's own pages, else hold). Jan 1: no readable dated theme-ticket price on Disney's pages (water-park tickets only): held; try another official Disney page from Jan 8. Data: docs/research/dataforseo-g26-cheapest-time-2026-12-29.json (`comparisons`). Guide bar (D28), all 3 reviews; monthly price refresh.
 
 ## G24 AI-assistant visibility on-page (owner D71)
-open · M · owner: D71 Approved · gate: owner session's baseline panel (sprint §4.1) names the fixes
+open · M · owner: D71 Approved · gate passed 1-1: docs/research/ai-assistant-baseline-2027-01-01.md
 Quick answers with read dates; ItemList/Dataset markup; /llms.txt; method page.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
