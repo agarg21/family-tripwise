@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2027-01-01 transactions=6
-run: none
+run: {id: 2027-01-01T11:04:18Z, started_at: 2027-01-01T11:04:18Z}
 last_public_release: dbb5d423 01-01 06Z SD itinerary zoo lunch + Birch food line; before: a970874f Chicago itinerary named lunch per day
 active: none
 
