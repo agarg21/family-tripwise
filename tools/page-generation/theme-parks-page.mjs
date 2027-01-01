@@ -8,7 +8,7 @@ import { placeSitePageHero } from "./hero-photos.mjs";
 import { milesContributor } from "./contributors.mjs";
 import { easternDate } from "./sitemap.mjs";
 
-export const THEME_PARKS = ["disneyland", "walt-disney-world", "universal-orlando", "dollywood", "cedar-point", "universal-kids-resort", "legoland-florida"];
+export const THEME_PARKS = ["disneyland", "walt-disney-world", "universal-orlando", "dollywood", "cedar-point", "universal-kids-resort", "legoland-florida", "busch-gardens-williamsburg"];
 export const themeParkPath = (slug) => `theme-parks/${slug}-with-small-kids.html`;
 export const themeParkUrls = () => THEME_PARKS.map((s) => `https://familytripwise.com/${themeParkPath(s)}`);
 export const themeParkRecord = (slug) => JSON.parse(readFileSync(new URL(`./theme-parks/${slug}.json`, import.meta.url), "utf8"));
@@ -52,8 +52,8 @@ export function bandLabel(r, i) {
 }
 /** The condition a child of `band` inches still has on a ride they are tall enough for ("two-seat swings only"). */
 export const conditionAt = (x, band) => (x.short && (!x.until || band < x.until) ? x.short : "");
-/** True while a child of `band` inches needs someone 14 or older beside them (with14: the height, with14_age: the age, where the rule ends). */
-export const needsOlder = (x, band) => Boolean(x.with14_age) || band < (x.with14 ?? 0);
+/** True while a child of `band` inches needs someone 14 or older beside them (with14: the height, with14_age: the age, where the rule ends; with14_any: no end is posted). */
+export const needsOlder = (x, band) => Boolean(x.with14_age || x.with14_any) || band < (x.with14 ?? 0);
 const NO_RULE = "No companion rule listed";
 export const ticketTotal = (t, [adults, kids], price = t.adult) => Math.round((adults * price + kids * (t.child ?? 0)) * 100) / 100;
 
@@ -112,7 +112,7 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
     const picks = (p) => o.any_height[p].map(anyRide).filter((y) => o.any_picks[p].includes(y.name));
     const shut = o.shut.filter((y) => (y.min ?? 0) <= b);
     return `            <div class="height-panel" id="rides-h${b}">
-              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} ${r.count_open ? "open rides" : "rides"}</strong><small>${x.can.length ? `${x.open} with no minimum height, plus ${x.can.length} your child is tall enough for.` : `${x.count === 2 ? "Neither" : "None of them"} has a minimum height.`}${x.outgrown ? ` Not counted: ${x.outgrown} small kids' rides with a top limit of ${b} inches or less.${r.outgrown_note ? ` ${e(r.outgrown_note)}` : ""}` : ""}</small></p>${r.panel_notes?.[b] ? `
+              <p class="holiday-answer-figure"><span>${i === 0 ? `${e(label)} inches` : `At ${e(label.replace("+", " inches and up"))}${label.endsWith("+") ? "" : " inches"}`}</span><strong>${x.count} of ${x.total} ${r.count_open ? "open rides" : "rides"}</strong><small>${x.can.length ? `${x.open} with no minimum height, plus ${x.can.length} your child is tall enough for.` : `${x.count === 2 ? "Neither" : "None of them"} has a minimum height.`}${x.outgrown ? ` Not counted: ${x.outgrown} small kids' ride${x.outgrown === 1 ? "" : "s"} with a top limit of ${b} inches or less.${r.outgrown_note ? ` ${e(r.outgrown_note)}` : ""}` : ""}</small></p>${r.panel_notes?.[b] ? `
               <p class="height-all">${r.panel_notes[b]}</p>` : ""}${r.park_table ? `
               <ul class="height-by-park" aria-label="Rides by park">${r.parks.map((p) => `<li>${e(p)} <strong>${parkCount(r, p, b).can}</strong></li>`).join("")}</ul>${closingAt(b) ? `<p class="height-all"><a href="#closed-title">${closingAt(b)} of these ${closingAt(b) === 1 ? "has" : "have"} closing dates</a></p>` : ""}` : ""}
               <div class="height-cols">
@@ -138,8 +138,8 @@ ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y,
   // The full lists name the rule itself: by park, or at a single park by where the "someone 14 or older" rule ends.
   // `one_rule`: every ride has the same companion rule, so the line under the table says it once.
   const ruleGroups = (xs) => r.one_rule ? [["", xs]] : r.parks.length > 1 ? r.parks.map((p) => [p, xs.filter((x) => x.park === p)])
-    : [["", xs.filter((x) => !x.with14 && !x.with14_age)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
-      ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)])];
+    : [["", xs.filter((x) => !x.with14 && !x.with14_age && !x.with14_any)], ...[...new Set(xs.map((x) => x.with14 ?? 0))].filter(Boolean).sort((a, b) => a - b).map((h) => [`${OLDER} if under ${h} in`, xs.filter((x) => x.with14 === h)]),
+      ...[...new Set(xs.map((x) => x.with14_age ?? 0))].filter(Boolean).map((a) => [`${OLDER} if under age ${a}`, xs.filter((x) => x.with14_age === a)]), [r.with14_any_head ?? OLDER, xs.filter((x) => x.with14_any)]];
   const heights = [...new Set(r.rides.map((x) => x.min))];
   const heightRows = heights.map((h) => `              <tr><th scope="row" class="holiday-nowrap">${h} in</th><td>${ruleGroups(r.rides.filter((x) => x.min === h)).map(([head, xs]) => { return xs.length ? `<span class="holiday-plan-step">${head ? `<strong>${e(head)}:</strong> ` : ""}${xs.map((x) => `${e(x.name)}${x.note || x.max ? ` <small>(${e([x.note, x.max && `up to ${x.max} in`].filter(Boolean).join("; "))})</small>` : ""}`).join(", ")}</span>` : ""; }).join("")}</td></tr>`).join("\n");
   const anyList = (xs) => `<ul class="height-any">${xs.map((x) => `<li>${e(x.name)}${[x.card ?? x.short, x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("")}</li>`).join("")}</ul>`;
@@ -360,7 +360,7 @@ ${body}
   const img = imageLock[r.hero.slug];
   const publicDomain = /^(CC0|Public domain)/i.test(img.license);
   const photo = (loading) => `<img src="../${e(img.path)}"${r.hero.position ? ` style="object-position:${e(r.hero.position)}"` : ""} alt="${e(r.hero.alt)}" width="${img.width}" height="${img.height}" loading="${loading}"${loading === "eager" ? ' fetchpriority="high"' : ""} decoding="async">
-          <figcaption>${e(r.hero.caption)} Photo: ${e(img.artist)} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license === "CC0" ? "CC0 public domain dedication" : img.license) : `<a class="holiday-nowrap" href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
+          <figcaption>${e(r.hero.caption)} Photo: ${e(img.artist.replace(/^myself \(User:(.+)\)$/, "$1"))} via <a href="${e(img.source_page)}">Wikimedia Commons</a>, ${publicDomain ? e(img.license === "CC0" ? "CC0 public domain dedication" : img.license) : `<a class="holiday-nowrap" href="${e(img.license_url)}">${e(img.license)}</a>`}. Resized and cropped.</figcaption>`;
   // As on the free museum day pages: beside the h1 from 1024px, a banner under the answer box below that.
   return withLinkPreview(placeSitePageHero(html, path, photo("lazy")), path).replace("<!--park-hero-photo-->", () => `<figure class="licensed-photo brand-hero-photo">
           ${photo("eager")}

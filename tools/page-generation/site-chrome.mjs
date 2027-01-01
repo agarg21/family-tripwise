@@ -311,7 +311,8 @@ export const THEME_PARK_GUIDES = [
   ["theme-parks/dollywood-with-small-kids.html", "Dollywood"],
   ["theme-parks/cedar-point-with-small-kids.html", "Cedar Point"],
   ["theme-parks/universal-kids-resort-with-small-kids.html", "Universal Kids Resort"],
-  ["theme-parks/legoland-florida-with-small-kids.html", "LEGOLAND Florida"]
+  ["theme-parks/legoland-florida-with-small-kids.html", "LEGOLAND Florida"],
+  ["theme-parks/busch-gardens-williamsburg-with-small-kids.html", "Busch Gardens Williamsburg"]
 ];
 
 // Page lane (owner D88), template 3; tools/flying-with-a-baby.test.mjs keeps it equal to the pages that exist.

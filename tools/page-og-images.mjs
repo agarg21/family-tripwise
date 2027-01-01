@@ -23,7 +23,7 @@ const logo = readFileSync(join(root, "brand/logo.svg"), "utf8").replace(/\swidth
 const FIT = `<script>document.body.dataset.fits = [...document.querySelectorAll("[data-fit]")].every((n) => n.scrollWidth <= n.clientWidth + 1 && n.scrollHeight <= n.clientHeight + 1) && document.body.scrollWidth <= 1200 ? "yes" : "no";</script>`;
 
 export function photoCreditText(photo) {
-  const author = photo.artist.split(" from ")[0].trim();
+  const author = photo.artist.split(" from ")[0].replace(/^myself \(User:(.+)\)$/, "$1").trim();
   return photo.license === "Public domain" || photo.license === "CC0"
     ? `Photo: ${author} (${photo.license})`
     : `Photo: ${author}, ${photo.license}, cropped`;

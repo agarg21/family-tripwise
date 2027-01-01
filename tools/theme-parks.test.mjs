@@ -192,6 +192,25 @@ test("LEGOLAND Florida: heights as posted, and a ride on the closed list leaves 
   assert.deepEqual(r.tickets.rows.map(([, n]) => ticketTotal(r.tickets, n)), [516, 387]);
 });
 
+test("Busch Gardens Williamsburg: 37 rides, heights and companions as posted, and the baby count matches the guide", () => {
+  const r = themeParkRecord("busch-gardens-williamsburg"), park = r.parks[0], any = r.any_height[park], fact = (id) => r.facts.find((f) => f.id === id).value, at = (h) => ridesAt(r, h);
+  const esc = (v) => v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), alone = Object.fromEntries([...r.rides, ...any].map((x) => [x.name, fact("list").match(new RegExp(`${esc(x.name)} (\\d\\d)`))?.[1]]).filter(([, h]) => h).map(([n, h]) => [n, Number(h)]));
+  // A posted minimum is the height to ride, or (with a companion rule) the height to ride alone.
+  for (const x of r.rides) { const posted = alone[x.name] ?? { "Elephant Run": 38, "Grover's Alpine Express": 41 }[x.name]; assert.ok(posted === (x.with14 ?? x.min), `${x.name}: ${posted}`); }
+  for (const x of any) if (x.name in alone) assert.equal(x.with14, alone[x.name], x.name);
+  assert.deepEqual([any.length, r.rides.length], [19, 18]);
+  assert.deepEqual(r.bands.map((b) => at(b).count), [19, 19, 21, 22, 26, 27, 31, 33, 36, 28]);
+  assert.deepEqual([at(48).outgrown, at(56).outgrown], [1, 9]);
+  const no = fact("guide").match(/not permitted on ([^:]*): 15 rides/)[1].split(", ").map((n) => n.replace("The Little Balloons", "Little Balloons"));
+  assert.deepEqual(any.filter((x) => x.babies === "no").map((x) => x.name).sort(), no.sort());
+  const day = (d) => themeParkPage(r.slug, d), html = day(BUILD), wolf = "The Big Bad Wolf: The Wolf&#39;s Revenge";
+  assert.match(html.replaceAll("'", "&#39;"), new RegExp(`With a companion \\(no height to ride alone is posted\\):</strong> ${wolf}`));
+  assert.match(html, /Not counted: 1 small kids' ride with a top limit of 48 inches/);
+  for (const [d, said] of [["2027-01-03", /Christmas Town runs/], ["2027-01-04", /Not open yet/], ["2027-02-11", /Not open yet/], ["2027-02-12", /Friday to Sunday only/], ["2027-03-07", /Friday to Sunday only/], ["2027-03-08", /before you book/]]) assert.match(day(d), said, d);
+  assert.doesNotMatch(day("2027-06-01"), /May 31/);
+  assert.deepEqual(r.tickets.rows.map(([, n, price]) => ticketTotal(r.tickets, n, price)), [143.98, 215.97, 287.96]);
+});
+
 test("every ride with its own fact in the record agrees with it", () => {
   for (const s of THEME_PARKS) {
     const r = themeParkRecord(s), all = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map((x) => (typeof x === "string" ? { name: x } : x)))];
