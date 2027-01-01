@@ -1,0 +1,370 @@
+{
+  "slug": "austin-capmetro-fare-increase-january-10-2027",
+  "topic": "Austin",
+  "headline": "Austin bus fares rise to $1.50 on Jan 10, 2027. Kids 18 and under ride free",
+  "title": "Austin CapMetro Fares Go Up Jan 10, 2027: Family Costs",
+  "description": "CapMetro bus rides in Austin go from $1.25 to $1.50 on January 10, 2027, and trains from $3.50 to $4. Kids 18 and under ride free. What a family pays.",
+  "published_at": "2027-01-01T08:06:00-05:00",
+  "updated_at": "2027-01-01T08:06:00-05:00",
+  "photo": {
+    "slug": "austin-capmetro-rail-plaza-saltillo-2025",
+    "focus": "40% 55%",
+    "alt": "A red CapMetro train pulling in to an open-air platform, next to a sign that reads Plaza Saltillo Station.",
+    "caption": "A CapMetro train at Plaza Saltillo Station in Austin, April 2025.",
+    "numbers": [
+      "2025"
+    ],
+    "basis": "Wikimedia Commons file page, read by the photo search 2027-01-01: 'The view from the platform of an approaching train at Plaza Saltillo Station', taken 2025-04-01"
+  },
+  "what_changed": "CapMetro, Austin's public bus and train system, raises adult fares on Sunday, January 10, 2027. A bus ride goes from $1.25 to $1.50 and a train ride from $3.50 to $4. Kids 18 and under ride free.",
+  "glance": [
+    {
+      "label": "Bus, all day, 2 adults",
+      "value": "$6",
+      "note": "From Jan 10, if you don't pay cash. $5 before that. Kids are free."
+    },
+    {
+      "label": "Train, all day, 2 adults",
+      "value": "$16",
+      "note": "From Jan 10, if you don't pay cash. $14 before that. Buses included."
+    },
+    {
+      "label": "New fares start",
+      "value": "Sun, Jan 10",
+      "note": "The first rise since 2015. Another comes in January 2029."
+    }
+  ],
+  "prices": {
+    "title": "What one adult pays",
+    "head": [
+      "Fare",
+      "Until Jan 9",
+      "From Jan 10"
+    ],
+    "rows": [
+      [
+        "Bus, one ride",
+        "$1.25",
+        "$1.50"
+      ],
+      [
+        "Bus, most you pay in a day",
+        "$2.50",
+        "$3"
+      ],
+      [
+        "Train or express bus, one ride",
+        "$3.50",
+        "$4"
+      ],
+      [
+        "Train and bus, most you pay in a day",
+        "$7",
+        "$8"
+      ],
+      [
+        "Child 18 or under",
+        "Free",
+        "Free"
+      ]
+    ],
+    "after": "The daily limit is two rides' worth for each adult. Cash doesn't count toward it."
+  },
+  "means": [
+    "<strong>A family of 4 pays $1 more for a day of buses:</strong> $6 instead of $5 for two adults, with both kids free. A day with the train costs $2 more, $16 instead of $14.",
+    "<strong>The airport bus stays cheap.</strong> Route 20 leaves from outside baggage claim every 15 to 30 minutes, seven days a week, and takes about 35 minutes to downtown. From January 10 it costs $3 one way for two adults and their kids.",
+    "<strong>You may not need the train.</strong> Buses reach the Capitol and Barton Springs. The train links downtown with Plaza Saltillo and Leander.",
+    "<strong>Traveling with grandparents?</strong> Riders 65 and older can pay half price, but need a Reduced Fare ID first. Their bus ride goes from $0.60 to $0.75."
+  ],
+  "do": [
+    "<strong>On buses,</strong> each adult can tap a bank card or phone. The pages we read don't say if two adults can share one card, so use one each.",
+    "<strong>On trains,</strong> bank card taps don't work. Use the Umo app, a CapMetro fare card or the ticket machine at the station. The fare card is free at the Transit Store and some H-E-B grocery stores.",
+    "<strong>Riding both?</strong> Stick to the app or the fare card all day. Each counts its own daily limit, so switching can cost you more.",
+    "<strong>Bringing a teen?</strong> Pack a school ID. CapMetro says students ride free with a valid ID. Its page doesn't limit free rides to local kids.",
+    "<strong>Bringing a stroller?</strong> Your child can stay in it in the priority area if no one in a wheelchair needs the space. If it's taken, take them out and fold it."
+  ],
+  "not_affected": [
+    "Kids 18 and under. Those 10 and younger need someone 12 or older with them.",
+    "Military personnel in uniform, who ride free."
+  ],
+  "links": [
+    [
+      "things-to-do/san-antonio-with-kids.html",
+      "Going on to San Antonio? See 13 things to do there with kids, with costs"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "rise",
+      "name": "CapMetro, fare increase in 2027 and 2029",
+      "url": "https://www.capmetro.org/fare/general-fares-overview/fare-increase",
+      "read_on": "2027-01-01",
+      "primary": true
+    },
+    {
+      "id": "fares",
+      "name": "CapMetro, fares",
+      "url": "https://www.capmetro.org/fare/general-fares-overview/fares",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "kids",
+      "name": "CapMetro, kids ride free",
+      "url": "https://www.capmetro.org/how-to-ride/riding-with-kids",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "air",
+      "name": "CapMetro, airport service",
+      "url": "https://www.capmetro.org/airport",
+      "read_on": "2027-01-01"
+    }
+  ],
+  "facts": [
+    {
+      "says": "Start date",
+      "quote": "New fares start January 10, 2027",
+      "source": "rise"
+    },
+    {
+      "says": "First rise since",
+      "quote": "This is the first system-wide fare increase since 2015.",
+      "source": "rise"
+    },
+    {
+      "says": "Next rise",
+      "quote": "A second fare increase will occur in January 2029.",
+      "source": "rise"
+    },
+    {
+      "says": "New local fare cap",
+      "quote": "the standard Local fare cap is $3.00 in a service day",
+      "source": "rise"
+    },
+    {
+      "says": "Old and new single bus fare (table: Local, Single Ride)",
+      "quote": "$1.25 | $1.50",
+      "source": "rise"
+    },
+    {
+      "says": "Old and new daily bus cap (table: Local)",
+      "quote": "$2.50 / $41.25 | $3.00 / $49.50",
+      "source": "rise"
+    },
+    {
+      "says": "Old and new single train fare (table: Commuter, Single Ride)",
+      "quote": "$3.50 | $4.00",
+      "source": "rise"
+    },
+    {
+      "says": "Old and new daily train cap (table: Commuter)",
+      "quote": "$7.00 / $96.25 | $8.00 / $110",
+      "source": "rise"
+    },
+    {
+      "says": "What local means",
+      "quote": "Local includes Bus, UT Shuttle, and Pickup.",
+      "source": "rise"
+    },
+    {
+      "says": "What commuter means",
+      "quote": "Commuter includes all Local services, Rail and Express.",
+      "source": "rise"
+    },
+    {
+      "says": "Two rides reach the cap",
+      "quote": "When you've paid for 2 rides in a day, you've met the cap",
+      "source": "rise"
+    },
+    {
+      "says": "Cash has no cap",
+      "quote": "cash payments don't earn fare capping",
+      "source": "rise"
+    },
+    {
+      "says": "Machines at stations",
+      "quote": "with one machine remaining at each Rail station",
+      "source": "rise"
+    },
+    {
+      "says": "Separate caps",
+      "quote": "each tracks its own cap",
+      "source": "rise"
+    },
+    {
+      "says": "Military in uniform",
+      "quote": "military personnel in uniform ride for free",
+      "source": "rise"
+    },
+    {
+      "says": "Tap to pay is for buses",
+      "quote": "Tap to pay is not available on other CapMetro services.",
+      "source": "fares"
+    },
+    {
+      "says": "Daily cap with tap to pay",
+      "quote": "You only get daily capping with Tap to Pay",
+      "source": "fares"
+    },
+    {
+      "says": "Kids free, fares page",
+      "quote": "Kids 18 and under & emergency or military personnel in uniform ride free!",
+      "source": "fares"
+    },
+    {
+      "says": "Kids free",
+      "quote": "Kids ages 18 and younger ride free!",
+      "source": "kids"
+    },
+    {
+      "says": "Student ID",
+      "quote": "K-12 students ride free with valid ID",
+      "source": "kids"
+    },
+    {
+      "says": "Young children",
+      "quote": "Children 10 years and younger must be accompanied by someone 12 or older.",
+      "source": "kids"
+    },
+    {
+      "says": "Strollers",
+      "quote": "Children may remain in strollers in the priority seating areas onboard",
+      "source": "kids"
+    },
+    {
+      "says": "Strollers when full",
+      "quote": "the stroller must be collapsed",
+      "source": "kids"
+    },
+    {
+      "says": "Places",
+      "quote": "Texas State Capitol",
+      "source": "kids"
+    },
+    {
+      "says": "Barton Springs",
+      "quote": "Barton Springs",
+      "source": "kids"
+    },
+    {
+      "says": "Airport bus",
+      "quote": "Route 20 can take you directly from the the airport into downtown Austin",
+      "source": "air"
+    },
+    {
+      "says": "Airport ride time",
+      "quote": "35 minute ride to Downtown",
+      "source": "air"
+    },
+    {
+      "says": "Airport fare now",
+      "quote": "$1.25 a single ride with no surge pricing",
+      "source": "air"
+    },
+    {
+      "says": "Seniors",
+      "quote": "Seniors (65 and older)",
+      "source": "rise"
+    },
+    {
+      "says": "Half price",
+      "quote": "provides a 50% discount on standard fares to qualifying riders",
+      "source": "rise"
+    },
+    {
+      "says": "Reduced bus fare (table: Local, Reduced Single Ride)",
+      "quote": "$0.60 | $0.75",
+      "source": "rise"
+    },
+    {
+      "says": "Airport bus frequency",
+      "quote": "operating every 15-30 minutes, 7 days a week",
+      "source": "air"
+    },
+    {
+      "says": "Airport stop",
+      "quote": "The stop is on the lower level just outside baggage claim",
+      "source": "air"
+    },
+    {
+      "says": "Train places",
+      "quote": "have a picnic in Leander, attend events at Plaza Saltillo or explore downtown",
+      "source": "kids"
+    },
+    {
+      "says": "Buses to the Capitol",
+      "quote": "Routes to Ride: 1, 3, 5, 7, 10, 20, 30, 801, 803",
+      "source": "kids"
+    },
+    {
+      "says": "Buses to Barton Springs",
+      "quote": "Routes to Ride: 3, 30 or 803",
+      "source": "kids"
+    },
+    {
+      "says": "Fare card is free",
+      "quote": "The card itself does not cost anything.",
+      "source": "fares"
+    },
+    {
+      "says": "Where to get it",
+      "quote": "at the Transit Store or participating HEB locations",
+      "source": "fares"
+    },
+    {
+      "says": "Priority seating",
+      "quote": "Priority seating is reserved for riders in wheelchairs or mobility devices.",
+      "source": "kids"
+    }
+  ],
+  "computed": [
+    {
+      "value": "6",
+      "how": "2 adults x $3 daily bus cap from January 10"
+    },
+    {
+      "value": "5",
+      "how": "2 adults x $2.50 daily bus cap now"
+    },
+    {
+      "value": "16",
+      "how": "2 adults x $8 daily train cap from January 10"
+    },
+    {
+      "value": "14",
+      "how": "2 adults x $7 daily train cap now"
+    },
+    {
+      "value": "1",
+      "how": "$6 - $5"
+    },
+    {
+      "value": "2",
+      "how": "$16 - $14; two adults"
+    },
+    {
+      "value": "3",
+      "how": "2 adults x $1.50 single ride from January 10"
+    },
+    {
+      "value": "4",
+      "how": "family of 4: 2 adults, 2 kids"
+    },
+    {
+      "value": "13",
+      "how": "number of picks in our San Antonio guide's title"
+    },
+    {
+      "value": "9",
+      "how": "the day before January 10 is the last day of the old fares",
+      "dates": [
+        "01-09"
+      ]
+    },
+    {
+      "value": "7",
+      "how": "seven days a week"
+    }
+  ],
+  "hub_line": "A day of buses for two adults and their kids goes from $5 to $6"
+}

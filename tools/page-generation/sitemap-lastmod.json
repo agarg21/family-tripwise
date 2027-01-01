@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "f4a584bffda903adbe680accb54a25071f368ebed30241547c9b4bbb720504d3",
+      "sha256": "01cb3bc0ce6754d89dd43b1c09acc8fce6e725e956042d0c5f79786d43cd9671",
       "lastmod": "2027-01-01"
     },
     "about.html": {
@@ -510,7 +510,11 @@
       "lastmod": "2026-12-31"
     },
     "news/index.html": {
-      "sha256": "e5bfc1ca1deb0890ba3a708c6400044eeda855ee72180b551bc2785ba522f347",
+      "sha256": "44e12a7f8f5a039ba3ff5a8e9df08f443592aae4b91f454ed2e979099185edb6",
+      "lastmod": "2027-01-01"
+    },
+    "news/austin-capmetro-fare-increase-january-10-2027.html": {
+      "sha256": "618f43fa0ff3200eab57f0b4c19ea94de0166a3c40dce12676d47b1da9bf4a55",
       "lastmod": "2027-01-01"
     },
     "news/honeyman-state-park-campground-closure-2027.html": {
@@ -546,15 +550,15 @@
       "lastmod": "2026-12-30"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "80793f9f8d191222acb107571ba68cb3db86b15b4ef72fd22c7f83e1378b4deb",
+      "sha256": "e3943786488937e2825860a7efc6aa8bb6f10cce32165f79833778821ece14b9",
       "lastmod": "2027-01-01"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "16b19ddc76d040a681846584b846dae8de9d1d9f67c77e45aa169f83fb1db223",
+      "sha256": "ec74b66a8eb174f0e99e3b53e01ba3fe85b2dc2ce52623bddfc4b891023673a7",
       "lastmod": "2027-01-01"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "31a09f12f43082b7c001a61a44e40c0c6fa22a01b51acedc56f3ddf1edbed0f4",
+      "sha256": "b78c7e9d4c53a50bdfe3bb2924cbdc6232daccd3ffa287351dd8f30dbbf778cc",
       "lastmod": "2027-01-01"
     },
     "free-museum-days/chicago.html": {
