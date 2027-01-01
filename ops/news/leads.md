@@ -16,3 +16,8 @@
 - Disneyland: about 9 January 2027 ride closures (press only); needs Disney's own page.
 - Balboa Park: re-read the city page after Jan 8 for the Park Boulevard meters and any new zoo lot price; update the story if either changes.
 - Northern Virginia Science Center (live story): expected mid-2027. Re-read novasci.org/news about once a month; update the story when a date or ticket price is posted.
+- Universal Kids Resort closed days (Jan 19 to Feb 11): checked 01-01. The closure list sits on res.vacations.universalkidsresort.com, whose robots.txt answers 403, and the park's own calendar page returns no text. Needs another official source (media.universalkidsresort.com?).
+- Houston Zoo: free Jan 5, reported closed Jan 6, 7 and 19 (press). Official: houstonzoo.org/plan-your-visit/hours (not read yet). Our Houston free-days page owns the free day; a closure story is only useful by Jan 5.
+- Discovery Park of America (Union City, TN): kids 17 and under free all January (its PR Newswire release). Its own site blocks us, so no price: dropped unless another official page has it.
+- Milwaukee museum (live story): re-read mpm.edu/future monthly for the new museum's opening day and ticket price; then write the opening story.
+- Honeyman (live story): re-read the park page about Feb 22 for a changed end date.

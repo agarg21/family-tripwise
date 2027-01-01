@@ -4,9 +4,9 @@ Anyone may add a line: `- [news|pages] <date> <URL>: what is wrong, how to see i
 
 ## Open
 
-- [news] 2026-12-31 story lead, not a defect: Universal Kids Resort (Frisco, Texas) lists 39 closed days in January and February 2027, including every day from January 19 to February 11. Official: "closure dates" on Universal's vacation hotel page (URL in ops/pages/research-universal-kids-2026-12-31.md's record on q/pages-universal-kids, fact `closures`); confirm it the same day.
 
 
 ## Done
 
+- [news] 2026-12-31 Universal Kids Resort closed-days lead: moved to ops/news/leads.md on 2027-01-01 (the page that lists the dates can't be read under our robots.txt rule).
 - [pages] 2026-12-30 https://familytripwise.com/free-museum-days/san-francisco.html: the "Kids are already free" bullet says SFMOMA is free for "17 and under"; the table, the card and the record (facts[1], facts[2]) say 18 and under. Split SFMOMA (18) from the de Young and Legion of Honor (17). Fixed 2026-12-30 in 2065903a.
