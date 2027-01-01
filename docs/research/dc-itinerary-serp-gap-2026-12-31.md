@@ -33,3 +33,7 @@ Used: one "Capitol Hill for any day" swap card (Botanic Garden free, no tickets,
 | naturalhistory.si.edu/visit (Dec 4 read, not re-read) | closest: Federal Triangle | kept with its date |
 
 Not used: nationalzoo.si.edu 2020 winter-guide article (older than the visit pages). Walking times are the venues' own words, not tested. American History's station not read (Day 3's main stop is Air and Space).
+
+## Step 3 (2027-01-01, links in plain words)
+
+Met, no edit: the DC hotel page ("3-day family itinerary", city nav "Family itinerary"), room-setup page ("Washington, DC itinerary with kids"), Christmas page ("A Washington, DC day plan with kids") and ski page (city nav) already link it. DC has no things-to-do page.
