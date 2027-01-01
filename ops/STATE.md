@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=10
-run: {id: 2027-01-01T17:03:59Z, started_at: 2027-01-01T17:03:59Z}
-last_public_release: 3820ba65 01-01 16Z P3 NBM rink primary source = Dec 31 rink page; before: 960660f5 G05 Jan 2 queue
+today: 2027-01-01 transactions=11
+run: none
+last_public_release: af39f77a 01-01 17Z P3 /this-week/ plain weekly heading from Jan 1; before: 3820ba65 NBM rink source
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 17Z run (Jan 1 ET): P3 fix live af39f77a: /this-week/ H1 no longer "Holiday ... November to February" from Jan 1 (plain weekly heading + news subline). Integrity FAIL->PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked. P3s (og card says deals; Christmas links after Jan 6) in ops/runs. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
 - 01-01 16Z run (Jan 1 ET): P3 fix live 3820ba65: /this-week/ NBM rink item and its Jan 2 post now cite the Dec 31 rink page first (Dec 21 announcement kept for waiver/exhibitions lines). Integrity PASS; tests, seo-qa, browser-check clean; live checked. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
-- 01-01 15Z run (Jan 1 ET): R4 research decision, no release: docs/research/family-reviews-sources-2027-01-01.md (LiteAPI terms limit use to delivering travel services; ask Nuitee 4 questions; drop Booking/Expedia/Tripadvisor). Owner ask A11 in reviews/responses/2026-12-31 Asks (stop hand re-sampling review themes; G18 SA re-sample held). Integrity FAIL->PASS_WITH_P3. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
