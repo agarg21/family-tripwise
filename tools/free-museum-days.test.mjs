@@ -115,3 +115,10 @@ test("each page is written, linked from the footer and, where we have a city gui
   for (const c of FREE_MUSEUM_CITIES) assert.ok(existsSync(new URL(`../site/${freeMuseumPath(c)}`, import.meta.url)), c);
   for (const p of freeMuseumLinkPages) assert.match(readFileSync(new URL(`../site/${p}`, import.meta.url), "utf8"), /class="free-museum-link"/, p);
 });
+
+test("a newer side fact (more_facts) doesn't renew the page's read date", () => {
+  const r = freeMuseumRecord("chicago"), side = new Set(r.unconfirmed.flatMap((x) => x.more_facts ?? []));
+  const [y, m, d] = facts(r).filter((f) => !side.has(f)).map((f) => f.read).sort().at(-1).split("-").map(Number);
+  const month = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1];
+  assert.ok(freeMuseumPage("chicago", "2027-01-02").includes(`last read ${month} ${d}, ${y}`));
+});

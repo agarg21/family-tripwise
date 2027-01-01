@@ -90,7 +90,7 @@
    "with14": 48,
    "closed": {
     "until": "2027-03-10",
-    "text": "closed at the end of the 2026 season"
+    "text": "closed through the end of the 2026 season"
    }
   },
   {
@@ -134,7 +134,7 @@
    "min": 42,
    "closed": {
     "until": "2027-03-10",
-    "text": "closed at the end of the 2026 season"
+    "text": "closed through the end of the 2026 season"
    }
   },
   {
@@ -248,7 +248,7 @@
   {
    "from": "2027-01-04",
    "until": "2027-03-10",
-   "text": "<strong>Planning a winter trip?</strong> Dollywood's Christmas festival ended January 3, and the 2027 season opens to everyone on <a href=\"https://www.dollywood.com/blog/whats-new-in-2027/\">March 11, 2027</a>."
+   "text": "<strong>Planning a winter trip?</strong> Dollywood's Christmas festival ended January 3, and the 2027 season opens to everyone on <a href=\"https://www.dollywood.com/blog/whats-new-in-2027/\">March 11, 2027</a>. The pages we read list no open days in between."
   },
   {
    "until": "2027-12-19",
@@ -353,7 +353,7 @@
    "section": "heights",
    "until": "2027-03-10",
    "fact": "river-closed",
-   "text": "<strong>Closed at the end of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a>. Check their pages before a 2027 trip."
+   "text": "<strong>Closed through the end of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a>. Check their pages before a 2027 trip."
   }
  ],
  "links": [
@@ -738,9 +738,17 @@
   {
    "id": "season-end",
    "label": "Christmas festival dates",
-   "value": "Smoky Mountain Christmas runs November 6, 2026 to January 3, 2027; neither this page nor the 2026 festival blog post (read the same day) lists open days between January 3 and the 2027 season",
+   "value": "Smoky Mountain Christmas runs November 6, 2026 to January 3, 2027; the page lists no open days between January 3 and the 2027 season",
    "quote": "Nov. 6, 2026 - Jan. 3, 2027",
    "url": "https://www.dollywood.com/plan-your-visit/christmas/",
+   "read": "2027-01-01"
+  },
+  {
+   "id": "season-end-blog",
+   "label": "2026 festival blog post",
+   "value": "Smoky Mountain Christmas ends January 3, 2027; the post lists no park days after that and no reopening date",
+   "quote": "running November 6, 2026 through January 3, 2027",
+   "url": "https://www.dollywood.com/blog/smoky-mountain-christmas-2026/",
    "read": "2027-01-01"
   },
   {
