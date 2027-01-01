@@ -95,9 +95,9 @@ test("Freedom Trail swap cites the official Trail and NPS pages and claims no pr
 test("Day 1 named lunch is the Museum's own Riverview Café, dated Dec 31, with no price or kids' menu claimed", () => {
   const mos = bostonVenues.find((venue) => venue.id === "museum-of-science");
   assert.deepEqual(mos.diningSource, ["https://www.mos.org/visit/food-and-beverage", "Eating at the Museum", "2026-12-31"]);
-  assert.match(html, /<h4>Lunch<\/h4><p>Riverview Café inside the Museum \(food stations from 11 a\.m\.;[^<]*no prices listed\)/);
+  assert.match(html, /<h4>Lunch<\/h4><p>Riverview Café in the Museum \([^<]*usually 11 a\.m\.–3:30 p\.m\., no holiday hours listed\)/);
   assert.match(html, /<a href="https:\/\/www\.mos\.org\/visit\/food-and-beverage">Eating at the Museum<\/a> checked December 31, 2026/);
-  assert.match(html, /No prices or kids&#39; menu listed\./);
+  assert.match(html, /No prices, kids&#39; menu or holiday hours listed\./);
   assert.doesNotMatch(html, /Riverview Café[^<]*\$\d/);
   assert.ok(bostonItineraryMaintenance("2026-12-31").official.some(({ url, checked_on }) => url.endsWith("/food-and-beverage") && checked_on === "2026-12-31"));
 });

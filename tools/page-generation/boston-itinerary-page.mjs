@@ -28,7 +28,7 @@ export const bostonVenues = [
     entry: "Exhibit Halls: adult $33, child (3–11) $28, senior (60+) $29; children under 3 free. Timed tickets are no longer required: pick your visit date. Planetarium, Omni and 4-D shows are $6 add-ons.",
     rules: [
       "Leaving and coming back is allowed: show your confirmation again or a Museum hand stamp.",
-      "Riverview Café, first floor, by the windows on the Charles River: food stations 11 a.m.–3:30 p.m. (Fridays to 4:30 p.m.) with burgers, pizza, mac and cheese, sandwiches and \"kids' favorites\". No prices or kids' menu listed. Its tables are for café buyers, 45 minutes (30 at busy times).",
+      "Riverview Café, first floor, by the windows on the Charles River: food stations 11 a.m.–3:30 p.m. (Fridays to 4:30 p.m.) with burgers, pizza, mac and cheese, sandwiches and \"kids' favorites\". No prices, kids' menu or holiday hours listed. Its tables are for café buyers, 45 minutes (30 at busy times).",
       "Food from home: the front plaza, the picnic tables behind the Museum or the Atrium; no eating in the Exhibit Halls.",
       "Strollers are available first come, first served; lockers for a small fee."
     ]
@@ -109,7 +109,7 @@ const days = [
     title: "Day 1: Museum of Science",
     blocks: [
       ["Morning", "Museum of Science from its 9 a.m. opening. No timed ticket is needed; under-3s are free. Pick one or two halls rather than the whole building."],
-      ["Lunch", "Riverview Café inside the Museum (food stations from 11 a.m.; burgers, pizza, mac and cheese; no prices listed), or your own food on the plaza, at the picnic tables out back or in the Atrium."],
+      ["Lunch", "Riverview Café in the Museum (burgers, pizza, mac and cheese; usually 11 a.m.–3:30 p.m., no holiday hours listed), or your own food on the plaza, picnic tables or Atrium."],
       ["Rest block", "Plan about two hours of rest. Leaving and coming back works with your confirmation or a hand stamp, so a room or quiet break can come between halls. Whether a room return works depends on your hotel; see the rest notes in the Boston hotels guide."],
       ["Afternoon (optional)", "Come back for a $6 Planetarium or Omni show, or stop for the day. Exhibit Halls close at 5 p.m."]
     ]
