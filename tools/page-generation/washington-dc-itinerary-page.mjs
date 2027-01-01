@@ -45,7 +45,7 @@ export const dcVenues = [
     more: "Passes, re-entry, strollers and food",
     name: "National Air and Space Museum (National Mall)",
     source: "https://airandspace.si.edu/visit/museum-dc",
-    extraSources: [["https://airandspace.si.edu/visit/museum-dc/guidelines", "Entry and guidelines", "2026-12-04"], ["https://airandspace.si.edu/newsroom/press-releases/national-air-and-space-museum-completes-seven-year-transformation-opening", "Gallery opening release", "2026-11-20"]],
+    extraSources: [["https://airandspace.si.edu/visit/museum-dc/guidelines", "Entry and guidelines", "2026-12-04"], ["https://airandspace.si.edu/visit/museum-dc/directions", "Getting here (Metro)", "2026-12-31"], ["https://airandspace.si.edu/newsroom/press-releases/national-air-and-space-museum-completes-seven-year-transformation-opening", "Gallery opening release", "2026-11-20"]],
     hours: "10:00 a.m.–5:30 p.m. daily; closed Christmas Day.",
     entry: "Free, but a free timed-entry pass is required for every visitor, regardless of age.",
     rules: [
@@ -77,7 +77,7 @@ export const dcVenues = [
     more: "Parking, strollers and food",
     name: "Smithsonian's National Zoo",
     source: "https://nationalzoo.si.edu/visit",
-    extraSources: [["https://nationalzoo.si.edu/visit/faqs", "Zoo visitor FAQs"], ["https://nationalzoo.si.edu/visit/hours", "Zoo hours page"]],
+    extraSources: [["https://nationalzoo.si.edu/visit/faqs", "Zoo visitor FAQs"], ["https://nationalzoo.si.edu/visit/hours", "Zoo hours page"], ["https://nationalzoo.si.edu/visit/parking-directions", "Parking and directions (Metro)", "2026-12-31"], ["https://nationalzoo.si.edu/visit/food", "Food page", "2026-12-31"]],
     hours: "Open every day except December 25. Winter (to March 14): grounds 8 a.m.–4 p.m. (last entry 3 p.m.), indoor exhibits from 9 a.m. The pages disagree on indoor closing: the hours page says 4 p.m. (last entry 3:30 p.m.); the visit page and FAQ say 3:30 p.m., so plan for 3:30. Summer (March 15–Sept. 14): grounds to 6 p.m., last entry 5 p.m.",
     entry: "Free, but every visitor of every age, babies included, needs their own free entry pass. Passes are released 30 days ahead, with a few more a week before, the day before and the same day; a limited number of walk-up passes are offered at entrances.",
     rules: [
@@ -125,6 +125,7 @@ const days = [
     blocks: [
       ["Morning", "Natural History from its 10 a.m. opening. No pass needed, so this is the easiest first stop. Keep bags light: its visit page mentions no lockers or bag storage."],
       { until: "2027-01-03", block: ["See first", "Dec 18 to Jan 3 only: a rare Ankylosaurus skull (an armored dinosaur) in the FossiLab, in the first-floor fossil hall."] },
+      ["Metro", "Federal Triangle is the closest station, the museum's visit page says (read December 4)."],
       ["Lunch", "The museum's Atrium Café (opens 11 a.m.) or a packed lunch eaten outside on the Mall."],
       ["Rest block", "Plan about two hours of rest: back to the room or a quiet sit. Whether a room return works depends on your hotel; see the museum-rest notes in the DC hotels guide."],
       ["Afternoon", "Washington Monument, with a ticket for everyone 2 and up: book a time on recreation.gov, or pick up free same-day tickets at the Lodge from 8:45 a.m., before the museum. No tickets or bad weather? See it from outside."]
@@ -134,7 +135,8 @@ const days = [
     title: "Day 2: National Zoo morning",
     blocks: [
       ["Morning", "Arrive near the 8 a.m. grounds opening with an entry pass for every person. Indoor exhibits open at 9 a.m."],
-      ["Midday", "Picnic is allowed. The Zoo suggests 2–3 hours and is on a hill; plan to leave before small children tire."],
+      ["Metro", "Cleveland Park or Woodley Park-Zoo/Adams Morgan, both about half a mile away. The Zoo recommends Cleveland Park for visitors with mobility issues (Woodley Park has a moderate uphill walk); the D70 bus stops at the entrance (read December 31)."],
+      ["Midday", "Bring your own food, or eat at Sbarro on Panda Plaza (opens 9 a.m.) or Elevation Burger at Mane Grill on Lion-Tiger Hill (opens 10:30 a.m.); the Zoo's food page, read December 31. The Zoo suggests 2–3 hours and is on a hill; plan to leave before small children tire."],
       ["Rest block", "Long afternoon rest. The grounds close at 4 p.m. with last entry at 3 p.m. (indoor exhibits may close at 3:30 p.m.), so the Zoo cannot be pushed into the afternoon."],
       ["Evening", "Keep it free: dinner near the hotel."]
     ]
@@ -143,6 +145,7 @@ const days = [
     title: "Day 3: Air and Space, then American History",
     blocks: [
       ["Morning", "Air and Space with timed passes for everyone, babies included; book the earliest entry time available. The renovation is finished; pick two or three galleries rather than trying to see it all."],
+      ["Metro", "L'Enfant Plaza, Exit A, is the closest station, the museum's directions page says (read December 31)."],
       ["Lunch", "Mars Café on the lower level of Air and Space (no outside food inside), or eat before moving on."],
       ["Rest block", "Short rest before the second museum, or end the day here with younger children."],
       { until: "2026-12-25", block: ["Afternoon (optional)", "American History. With children 6 and under, go Wednesday–Sunday so Wonderplace (10 a.m.–4 p.m.) is open, but not December 24 or 25."] },
@@ -248,7 +251,7 @@ ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
         </div>
 ${dcMetroHoliday(today).lines.length ? `        <p>${today <= "2026-12-30" ? "Some trains are slower to Dec 30." : "Metro rides are free from 8 p.m. on New Year's Eve, and trains run late."} <a class="text-link" href="#holiday-hours">See the Metro holiday note</a>.</p>
 ` : ""}        <ul>${dcMetro.facts.map((fact) => `<li>${e(fact)}</li>`).join("")}</ul>
-        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(dcMetro.source)}">WMATA fares</a>. Natural History names Federal Triangle as its closest station (read December 4). Use WMATA's trip planner for your exact route.</p>
+        <p class="review-label">Official fact, checked ${checkedLabel}: <a href="${e(dcMetro.source)}">WMATA fares</a>. Each day above names the station its main stop gives on its own page. Use WMATA's trip planner for your exact route.</p>
       </section>
       <section class="container page-section">
         <div class="section-heading">
