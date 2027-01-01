@@ -4,35 +4,47 @@
   "queries": [
     {
       "id": "n0",
-      "q": "Milwaukee Public Museum"
+      "q": "incategory:\"Milwaukee Public Museum\""
     },
     {
       "id": "n1",
-      "q": "Milwaukee Public Museum exterior"
+      "q": "Milwaukee Public Museum Wisconsin building"
     },
     {
       "id": "n2",
-      "q": "Streets of Old Milwaukee"
+      "q": "Milwaukee Public Museum Wells Street"
     },
     {
       "id": "n3",
-      "q": "Milwaukee Public Museum dinosaur"
+      "q": "Milwaukee museum exhibit"
     },
     {
       "id": "n4",
-      "q": "Cleawox Lake"
+      "q": "Milwaukee Public Museum Triceratops"
     },
     {
       "id": "n5",
-      "q": "Jessie M. Honeyman Memorial State Park"
+      "q": "Milwaukee Public Museum skeleton hall"
     },
     {
       "id": "n6",
-      "q": "Honeyman State Park dunes"
+      "q": "European Village Milwaukee Public Museum"
     },
     {
       "id": "n7",
-      "q": "Oregon Dunes Florence"
+      "q": "Streets Old Milwaukee museum exhibit street"
+    },
+    {
+      "id": "n8",
+      "q": "Milwaukee Wisconsin museum 2019"
+    },
+    {
+      "id": "n9",
+      "q": "deepcategory:\"Milwaukee Public Museum\""
+    },
+    {
+      "id": "n10",
+      "q": "Downtown Milwaukee museum planetarium dome"
     }
   ]
 }
