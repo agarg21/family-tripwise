@@ -4,47 +4,31 @@
   "queries": [
     {
       "id": "n0",
-      "q": "incategory:\"Milwaukee Public Museum\""
+      "q": "CapMetro Austin bus"
     },
     {
       "id": "n1",
-      "q": "Milwaukee Public Museum Wisconsin building"
+      "q": "Capital MetroRail train Austin"
     },
     {
       "id": "n2",
-      "q": "Milwaukee Public Museum Wells Street"
+      "q": "CapMetro Rapid bus"
     },
     {
       "id": "n3",
-      "q": "Milwaukee museum exhibit"
+      "q": "MetroRail Downtown Station Austin Texas"
     },
     {
       "id": "n4",
-      "q": "Milwaukee Public Museum Triceratops"
+      "q": "Austin Texas bus Congress Avenue"
     },
     {
       "id": "n5",
-      "q": "Milwaukee Public Museum skeleton hall"
+      "q": "incategory:\"Capital MetroRail\""
     },
     {
       "id": "n6",
-      "q": "European Village Milwaukee Public Museum"
-    },
-    {
-      "id": "n7",
-      "q": "Streets Old Milwaukee museum exhibit street"
-    },
-    {
-      "id": "n8",
-      "q": "Milwaukee Wisconsin museum 2019"
-    },
-    {
-      "id": "n9",
-      "q": "deepcategory:\"Milwaukee Public Museum\""
-    },
-    {
-      "id": "n10",
-      "q": "Downtown Milwaukee museum planetarium dome"
+      "q": "incategory:\"CapMetro\""
     }
   ]
 }
