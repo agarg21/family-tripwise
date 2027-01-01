@@ -2686,6 +2686,7 @@ export const itineraryPages = {
         { label: "San Diego Zoo parking", text: "$16 a car per day; same-day re-entry doesn't need a second payment. Add $0.55 if you pay by text or QR. City of San Diego residents pay $8 with advance registration.", checked: "December 31, 2026", source: "https://zoo.sandiegozoo.org/parking", sourceLabel: "San Diego Zoo parking" },
         { label: "Balboa Park parking", text: "Free from January 1, 2027: the city ends paid parking in Balboa Park that day (pay kiosks stop at 6 p.m. on December 31). A free tram runs from the Inspiration Point lot, 9 a.m. to 6 p.m. in winter and spring. The zoo's own lot still costs $16 a car.", checked: "December 31, 2026", source: "https://www.sandiego.gov/parking/balboapark", sourceLabel: "City of San Diego: Balboa Park parking" },
         { label: "Birch Aquarium", text: "Online $34.95 ages 13 and up, $29.95 ages 3 to 12; at the door $39.95 and $34.95. Some dates are cheaper online. 3 hours of free parking, limited spaces. For kids 4 and 8, ≈ $130 online.", checked: "December 4, 2026", source: "https://aquarium.ucsd.edu/plan-your-visit", sourceLabel: "Birch Aquarium plan your visit" },
+        { label: "Lunch on each day", text: "San Diego Zoo: Sandwich Co. on Front Street, breakfast 8:30 to 11 a.m., lunch from 11, kids' meals; Albert's Restaurant in Lost Forest, 11 to 7 weekdays, 10 to 7 weekends. The zoo's pages don't say whether you can bring lunch. Birch Aquarium: Blue Wave Bistro on site (no hours posted); you may bring your own snacks. No prices listed.", source: "https://zoo.sandiegozoo.org/dining", sourceLabel: "San Diego Zoo dining (Birch's page is in Sources)", checked: "January 1, 2027" },
         { label: "Mission Bay", text: "No entry fee listed. Eight designated swimming areas, playgrounds, restrooms and showers. Parking, food and rentals aren't priced here. Check beach and bay status for your exact stop.", checked: "December 8, 2026", source: "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay", sourceLabel: "City of San Diego Mission Bay" },
         { label: "La Jolla Cove", text: "No entry fee listed. Permanent lifeguard station, restrooms and showers; don't approach or touch the seals. Parking and food aren't priced here. Check current beach and water status.", checked: "December 8, 2026", source: "https://www.sandiego.gov/lifeguards/beaches/cove", sourceLabel: "City of San Diego La Jolla Cove" },
         { label: "The New Children's Museum", text: `$25 adults 18 and up, $20 children 1 and up, under 1 free. 9 a.m. to 4 p.m.; ${sanDiegoHoliday.museum}, per its calendar.`, checked: "December 17, 2026", source: "https://thinkplaycreate.org/visit/", sourceLabel: "The New Children's Museum visit page" },
@@ -2712,7 +2713,7 @@ export const itineraryPages = {
     dayPlans: [
       ["One-day first look", "Short visits and first-time families who want the zoo without crossing the city", [
         ["First", "The San Diego Zoo at opening (check the opening time for your date). Allow 4 to 6 hours including lunch (our estimate), and pick a few animals rather than every zone."],
-        ["Then", "A hotel break or shade after the zoo. Keep this even if the zoo runs long."],
+        ["Then", "Lunch at the zoo: Sandwich Co. on Front Street, near the entrance, serves lunch from 11 with kids' meals. Then a hotel break or shade, even if the zoo runs long."],
         ["Last", "A walk in Balboa Park or the hotel pool, only if everyone still has energy."]
       ], "Stop after the zoo and one easy finish. La Jolla, Coronado and a second ticket are the first things to leave out."],
       ["Two-day first trip", "Weekend families who want one big ticket day and one easy day by the water", [
@@ -2723,7 +2724,7 @@ export const itineraryPages = {
       ["Three-day balanced trip", "Families who want a light first day, one zoo day and one La Jolla day", [
         ["Day 1: Mission Bay or arrival", "If you land today, keep it to the shore or the hotel, and buy snacks. Don't make this a full sightseeing day."],
         ["Day 2: Zoo", "Follow the one-day plan. Zoo parking covers same-day re-entry, so a midday hotel break needs no second parking payment. Check the zoo's rules on coming back in with your ticket."],
-        ["Day 3: La Jolla", "Birch Aquarium for 1.5 to 2 hours (our estimate; closed Christmas and New Year's Day), then the coast nearby. Its free parking is limited to 3 hours. Or swap in the Coronado ferry, from ≈ $72 round trip for four, in place of Birch's ≈ $130."]
+        ["Day 3: La Jolla", "Birch Aquarium for 1.5 to 2 hours (our estimate; closed Christmas and New Year's Day), then the coast nearby. Food: its Blue Wave Bistro, or bring your own snacks. Free parking is limited to 3 hours. Or swap in the Coronado ferry, from ≈ $72 round trip for four, in place of Birch's ≈ $130."]
       ], "Keep one stop optional each day, and don't try La Jolla and Coronado on the same day."]
     ],
     pivotTitle: "Change the plan for age, weather, budget or your hotel",
@@ -2749,7 +2750,7 @@ export const itineraryPages = {
       ["What should families skip on a short San Diego trip?", "Avoid stacking the zoo, La Jolla, Coronado and Mission Bay into one day. Parking, hills and drive time can take over the day."],
       ["What is the easiest rainy-day San Diego itinerary with kids?", "Use Birch Aquarium or a Balboa Park museum as the main stop, keep meals nearby, and save the beach or zoo for the best weather."]
     ],
-    sourcesIntro: "Ticket prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 27, 2026; zoo and Balboa Park parking read December 31, 2026; Mission Bay, La Jolla Cove and Balboa Park FAQ pages checked December 8, 2026. Recheck hours, tickets, weather, parking and exact routes for your dates.",
+    sourcesIntro: "Ticket prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 27, 2026; zoo and Balboa Park parking read December 31, 2026; zoo and Birch food pages read January 1, 2027; Mission Bay, La Jolla Cove and Balboa Park FAQ pages checked December 8, 2026. Recheck hours, tickets, weather, parking and exact routes for your dates.",
     sources: [
       ["San Diego Zoo tickets", "https://zoo.sandiegozoo.org/tickets"],
       ["San Diego Zoo plan your visit", "https://zoo.sandiegozoo.org/plan-your-visit"],
@@ -2757,6 +2758,8 @@ export const itineraryPages = {
       ["Balboa Park FAQs (no admission fee; grounds open 24/7)", "https://balboapark.org/balboa-park-faqs/"],
       ["City of San Diego: Balboa Park parking (free from Jan 1, 2027)", "https://www.sandiego.gov/parking/balboapark"],
       ["Birch Aquarium plan your visit", "https://aquarium.ucsd.edu/plan-your-visit"],
+      ["San Diego Zoo dining (read Jan 1, 2027)", "https://zoo.sandiegozoo.org/dining"],
+      ["Birch Aquarium FAQs and rules: Blue Wave Bistro, own snacks (copy of Dec 30, read Jan 1, 2027)", "https://aquarium.ucsd.edu/plan-your-visit/faqs-and-rules"],
       ["City of San Diego Mission Bay", "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay"],
       ["City of San Diego La Jolla Cove", "https://www.sandiego.gov/lifeguards/beaches/cove"],
       ["The New Children's Museum visit", "https://thinkplaycreate.org/visit/"],
