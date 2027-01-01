@@ -297,6 +297,20 @@ export function parseCounts(text) {
   return out;
 }
 
+/** S1d: for a page with no lift count, the daily read logs (Actions log only, never a page) short lines that name
+ * lifts, chairs, trails or runs with their neighbours, so a parser can be written from the one daily read (D57)
+ * instead of a second fetch. At most 25 lines of 160 characters. */
+export function countContext(text) {
+  const L = String(text).split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const out = [];
+  L.forEach((l, i) => {
+    if (out.length >= 25 || l.length > 80 || !/\b(lifts?|chairs?|chairlifts?|quads?|trails?|runs?|slopes?)\b/i.test(l)) return;
+    const c = L.slice(Math.max(0, i - 1), i + 3).join(" | ").slice(0, 160);
+    if (!out.includes(c)) out.push(c);
+  });
+  return out;
+}
+
 export function textOf(html) {
   const t = pageText(html);
   return [t.title, t.h1, ...t.lines].join("\n");
@@ -323,7 +337,7 @@ export async function readAll({ resorts, prev = {}, fetchImpl = fetch, now = () 
     if (process.env.STATUS_CONTEXT) {
       const L = text.split("\n");
       L.forEach((l, i) => { if (/\b(lifts?|trails?|runs?)\b/i.test(l) && /open/i.test(l) && l.length < 80) log(`   ${slug} ctx: ${L.slice(Math.max(0, i - 2), i + 3).join(" | ")}`); });
-    }
+    } else if (!counts.lifts) for (const c of countContext(text)) log(`   ${slug} ctx: ${c}`);
     const lines = [...snowLines(text), ...scriptSnowPairs(res.html).map((p) => `script ${p}`)];
     out[slug] = { url: r.status_page, read_at: at.toISOString(), read_et: stamp, ...counts, ...parseSnow(lines) };
     Object.defineProperty(out[slug], "lines", { value: lines, enumerable: false });

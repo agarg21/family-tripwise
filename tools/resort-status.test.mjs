@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseCounts, textOf, readAll } from "./resort-status.mjs";
+import { parseCounts, textOf, readAll, countContext } from "./resort-status.mjs";
 
 test("reads Vail Resorts style counts", () => {
   const html = `<html><head><title>Terrain and Lift Status</title></head><body><div class="terrain-status">
@@ -257,4 +257,15 @@ test("S7: a denial from either read parks the page for the other", async () => {
   const out2 = await readAll({ resorts: { a: { status_page: "https://a.example/" } }, prev: both, fetchImpl: async () => { fetched++; return new Response(""); } });
   assert.equal(fetched, 0); assert.equal(out2.a.kind, "denied");
   assert.equal(parkedFor({ b: { kind: "ok" } }, { b: { kind: "ok", lifts: [1, 2] } }).b.lifts, undefined, "the other read's ok entries never replace this read's");
+});
+
+test("countContext keeps short lift/trail lines with neighbours, capped (S1d)", () => {
+  const text = ["Long paragraph ".repeat(10) + "lifts", "Mountain Report", "Chairlifts", "Sun Chair", "Open", "Trails", "12", ...Array.from({ length: 40 }, (_, i) => `Run ${i}`)].join("\n");
+  const c = countContext(text);
+  assert.equal(c[0], "Mountain Report | Chairlifts | Sun Chair | Open");
+  assert.ok(c.includes("Open | Trails | 12 | Run 0"));
+  assert.deepEqual(countContext("Long paragraph ".repeat(10) + "lifts"), []);
+  assert.equal(c.length, 25);
+  assert.ok(c.every((x) => x.length <= 160));
+  assert.deepEqual(countContext("no counts here"), []);
 });
