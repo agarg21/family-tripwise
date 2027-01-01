@@ -79,9 +79,9 @@
   "do": [
     "<strong>On buses,</strong> each adult can tap a bank card or phone. The pages we read don't say if two adults can share one card, so use one each.",
     "<strong>On trains,</strong> bank card taps don't work. Use the Umo app, a CapMetro fare card or the ticket machine at the station. We found no daily limit listed for machine tickets. The fare card is free at the Transit Store and some H-E-B grocery stores.",
-    "<strong>Riding both?</strong> Stick to the app or the fare card all day. Each counts its own daily limit, so switching can cost you more.",
-    "<strong>Bringing a teen?</strong> Pack a school ID. CapMetro says students ride free with a valid ID. Its page doesn't limit free rides to local kids.",
-    "<strong>Bringing a stroller?</strong> Your child can stay in it in the priority area if no one in a wheelchair needs the space. If the space is taken, lift your child out and fold the stroller."
+    "<strong>Riding both?</strong> Stick to the app or the fare card all day. Each counts its own daily limit.",
+    "<strong>Bringing a teen?</strong> Pack a school ID. Students ride free with a valid ID. CapMetro's page doesn't limit free rides to local kids.",
+    "<strong>Bringing a stroller?</strong> Your child can stay in it in the priority area if no one in a wheelchair needs the space. Otherwise, fold it."
   ],
   "not_affected": [
     "Kids 18 and under. Those 10 and younger need someone 12 or older with them.",
