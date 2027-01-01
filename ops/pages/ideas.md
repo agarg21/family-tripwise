@@ -13,7 +13,7 @@ Demand: docs/research/scale-demand-2026-12-29.md. Search checks: free searches o
 4. **More theme parks** APPROVED 2026-12-31 (D93). From Jan 6, if the first five pass their re-review.
    - Universal Kids Resort, Frisco, Texas: built, held. Opened July 2026, made for ages 3 to 8. No demand figures yet (not in the table; a D8 request would settle it). Results checked 12-31: a ranking family guide lists rides and heights that aren't in Universal's safety guide; local real-estate blogs carry the closing dates.
    - Universal Studios Hollywood: "universal studios hollywood height requirements" 1,600, a variant 480, stroller rental 320. Heights are readable in the official March 2026 guide. The official web pages came back empty 12-31, so stroller price and ticket age are missing (Universal's blog says strollers can't enter Super Nintendo World). Not built.
-   - Then by demand: Six Flags 2,400 (16; many parks, one page each), Busch Gardens Williamsburg 1,000 (8), Kings Island 1,000 (14), Legoland 880 (12) plus stroller rental 720. Search checks not done.
+   - Then by demand: Six Flags 2,400 (16; many parks, one page each), Busch Gardens Williamsburg 1,000 (8), Kings Island 1,000 (14), Legoland 880 (12) plus stroller rental 720 (Florida built 12-31, held; California and New York not checked). Busch Gardens Williamsburg: official page per ride plus a guide PDF; thrillzing and a large travel guide rank. Kings Island: two height guides rank. Six Flags not checked.
 
 ## Not worth a page now
 - One page per Chicago museum ("chicago museum science industry free days" 6,600, "free museum days field museum" 6,600): our Chicago page already owns the job. Look at its Search Console queries first.
