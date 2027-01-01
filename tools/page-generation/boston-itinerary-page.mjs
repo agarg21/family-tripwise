@@ -43,7 +43,7 @@ export const bostonVenues = [
     entry: "$24 per adult and per child aged 1–15; infants under 12 months free. Advance online tickets are highly recommended.",
     rules: [
       "Bring your own snacks and lunch: eating is allowed only in the Museum's indoor eating areas or outside on the Milk Bottle Plaza. It asks families to leave nuts and nut butters at home. No café is listed.",
-      "Its food page lists nearby places, such as Flour Bakery and Shake Shack, and some give a small extra with your Museum ticket or receipt; terms are on that page.",
+      "Its food page lists nearby places, such as Flour Bakery and Shake Shack, and some have offers for Museum ticket or receipt holders; terms are on that page.",
       "Its visit page does not state a re-entry rule, so do not plan to leave for a nap and come back on the same ticket.",
       "Its visit page suggests the Red Line or Silver Line to South Station, then a short walk.",
       "Garage parking validation at four listed garages needs a physical ticket pulled at the gate; parking apps and QR codes cannot be validated. Atlantic Wharf: enter after 10 a.m. on weekdays. Seaport South: weekends only."
@@ -121,7 +121,7 @@ const days = [
     title: "Day 2: Children's Museum or the Aquarium",
     blocks: [
       ["Morning", "Younger kids: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Older kids: New England Aquarium at your timed entry. Our pick for kids 4 and 8: the Children's Museum, or the Aquarium if Day 2 is a Tuesday."],
-      ["Lunch", "Children's Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza (no café listed; leave nuts at home), or Flour Bakery nearby, named on its food page. Aquarium: own food at the outdoor picnic tables."],
+      ["Lunch", "Children's Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza (no café listed; it asks you to skip nuts), or Flour Bakery nearby, listed on its food page. Aquarium: own food at the outdoor picnic tables."],
       ["Rest block", "Long rest. The Children's Museum page does not state a re-entry rule, so finish there before the break; the Aquarium lets you leave and come back in."],
       ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before it closes (usually 5 p.m. weekdays, 6 p.m. weekends)."]
     ]
