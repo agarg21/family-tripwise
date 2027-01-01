@@ -96,8 +96,8 @@ test("Dollywood: heights as posted, someone-14-or-older rules by height, and fre
   assert.deepEqual([needsOlder(shooting, 40), needsOlder(shooting, 42), needsOlder(fire, 42), needsOlder(fire, 48)], [true, false, true, false]);
   const html = themeParkPage("dollywood", BUILD), panel = html.match(/id="rides-h42">[\s\S]*?id="rides-h48"/)[0];
   assert.match(panel, /With a driver 48 in or taller<\/p><ul><li>Demolition Derby<\/li><\/ul>/);
-  assert.match(html, /<li>Smoky Mountain River Rampage <small>closed for the rest of the 2026 season<\/small>/);
-  assert.doesNotMatch(themeParkPage("dollywood", "2027-03-11"), /closed for the rest|2026 season:/);
+  assert.match(html, /<li>Smoky Mountain River Rampage <small>closed through the end of the 2026 season<\/small>/);
+  assert.doesNotMatch(themeParkPage("dollywood", "2027-03-11"), /end of the 2026 season|2026 season:/);
   assert.deepEqual(r.tickets.rows.map(([, n, price]) => ticketTotal(r.tickets, n, price)), [339.98, 189.98]);
 });
 
@@ -170,6 +170,14 @@ test("a dated note leaves on its own, and every page exists and is in the footer
   assert.doesNotMatch(themeParkPage("disneyland", "2027-01-21"), /Haunted Mansion:<\/strong>/);
   assert.match(themeParkPage("dollywood", BUILD), /March 11, 2027/);
   assert.doesNotMatch(themeParkPage("dollywood", "2027-03-11"), /March 11, 2027/);
+  // Between seasons the first bullet says so: the festival ends January 3 and nothing is posted before March.
+  assert.match(themeParkPage("dollywood", "2027-01-03"), /runs to January 3<\/a>/);
+  assert.match(themeParkPage("dollywood", "2027-01-04"), /festival ended January 3, and the 2027 season opens to everyone/);
+  assert.doesNotMatch(themeParkPage("dollywood", "2027-01-04"), /This season is ending/);
+  const reads = themeParkRecord("dollywood").facts.map((f) => f.read).sort(), [y, m, d] = reads[0].split("-").map(Number);
+  const oldest = `last read ${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1]} ${d}, ${y}`;
+  assert.ok(themeParkPage("dollywood", "2027-01-04").includes(oldest), "one newer fact doesn't renew the older ones");
+  assert.doesNotMatch(themeParkPage("dollywood", "2027-03-11"), /Planning a winter trip/);
   assert.deepEqual(THEME_PARK_GUIDES.map(([p]) => p), THEME_PARKS.map(themeParkPath));
   for (const s of THEME_PARKS) assert.ok(existsSync(new URL(`../site/${themeParkPath(s)}`, import.meta.url)), s);
 });

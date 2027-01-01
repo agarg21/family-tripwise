@@ -11,7 +11,8 @@
 - Florida free day (live story): the list says more museums will be added; re-read oneflorida.com/day-of-learning once on Jan 2 or 3 and update the count and list.
 - Bishop Museum: December date conflict (release says "Friday, Dec. 12"); fix the Dec 10 row when the museum corrects it.
 - Nebraska parks: dropped 12-31, outdoornebraska.gov disallows ClaudeBot. Only with another official source.
-- Delaware state parks: higher fees and new rules from Jan 11, 2027 (press). destateparks.com answered 403 on 12-31, don't retry; try news.delaware.gov (robots OK), e.g. the Nov 24 release on 2027 annual passes. Strong next story.
+- Delaware state parks: read 12-31 on news.delaware.gov (releases Dec 2 2025, Feb 24, Nov 24, Dec 29 2026). 2027 annual passes are the same price as 2026 ($50 / $100 out of state), so press "higher fees" is wrong for entry. New rules: 15 mph limit for all bikes on trails, no resale of park lodging; the release gives no effective date. Modest story; needs the final order on regulations.delaware.gov (Register, January 2027) for the date.
 - Columbia Museum of Art, SC: release of Nov 23 says 17 and under free all of 2027, but the visit page read 12-31 already lists youth free (BlueCross), so "what changed" is unclear. Adults $15. Skip unless the museum says what 2026 cost.
 - Disneyland: about 9 January 2027 ride closures (press only); needs Disney's own page.
 - Balboa Park: re-read the city page after Jan 8 for the Park Boulevard meters and any new zoo lot price; update the story if either changes.
+- Northern Virginia Science Center (live story): expected mid-2027. Re-read novasci.org/news about once a month; update the story when a date or ticket price is posted.

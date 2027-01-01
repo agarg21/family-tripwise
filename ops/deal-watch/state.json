@@ -31,11 +31,11 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "215fe553039b91ad02a4824eddff80be",
-      "set_hash": "1db2bfad1eb86048f80831ee4e6d6024",
+      "signal_hash": "fe4c53944bf6eb68725c213ac93e3357",
+      "set_hash": "d888fe6d2b1776c5acaf34778ffe87af",
       "signal": [
-        "Goodbye 2026 Sale",
-        "Save up to",
+        "Early New Year's BOGO Sale",
+        "get one free!",
         "Book your next getaway and save on your stay.",
         "View Deal",
         "Find The Best Deal For Your Pack",
@@ -52,9 +52,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "4f72e6c9 3a0fc4ac 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 99b90ca8 f565e80d 4050982d bc5b2d76",
+      "line_hashes": "c7559ffe 42e241f7 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 99b90ca8 f565e80d 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2026-12-28T11:51:23.251Z"
+      "changed_at": "2027-01-01T11:25:16.484Z"
     },
     "beaches-specials": {
       "url": "https://www.beaches.com/specials/",
@@ -208,7 +208,7 @@
       ],
       "line_hashes": "120ff0bc ea73afdb 09dffffc cb615281 669dea5a 6144e49a 8d2cb7bf b5a7a9d3 eff116c5 33b287db c84575a1 097552fe 2798c09e 75d7dd8f bd883fa2 9975f25b 1ac5b16d cf68b688 243033e8 d8112d11 5cc43fbf d7d0d258 5016e184 42544891 2595715f bd289221 b4f9b9ff 6c35acff 6a82aba4 9f83859d 760fb21b 332ed0d2 855aa89c 5aee165d d8c97310 a4f43618 384c758a 75cf5582 7d5f875d 0e99f873 0f6b1e56 8d16b67a fc230b58 93cd9605 540e0a79 86cbd52b c6814d66 84dd7816 5d41270c 2276d9cc 9fc46036 cf3dc06f db67d718 03f909d2 b84273d9 3dd0b88b 7fad488d 59f787f6 e07542ce 6f908a39",
       "first_seen_at": "2026-10-29T18:59:56.060Z",
-      "changed_at": "2026-12-28T22:41:28.701Z"
+      "changed_at": "2027-01-01T11:25:21.915Z"
     },
     "msc-deals": {
       "url": "https://www.msccruisesusa.com/deals",
@@ -249,12 +249,12 @@
       "source_sig": "51671cce7475c0cf",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "ec9d30fe9667a9072a5b8f3679e8799f",
-      "set_hash": "8badad3a8993de99a3ea75a756bea911",
+      "signal_hash": "ba4da7a41877ca12369d4381d6e34ed4",
+      "set_hash": "7354df1fefc24de405cd7305308cc6c3",
       "signal": [
         "Free Parking & Access to Dorney Park",
         "Free General Parking",
-        "RENEWAL SPECIAL! Renew 12/1-12/31 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
+        "RENEWAL SPECIAL! Renew 12/1-1/3 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $14",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -267,9 +267,9 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "c88596b1 bf54df14 a658339f 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
+      "line_hashes": "c88596b1 bf54df14 d18619af 8c428328 f060788e edc9f1ad 472785b0 8d8ffec7 c66dea1f b4b1a22b f5757b73 6d2c1cfa 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T09:30:15.459Z",
-      "changed_at": "2026-12-28T22:41:31.451Z"
+      "changed_at": "2027-01-01T11:25:24.619Z"
     },
     "six-flags-fiesta-texas-silver-pass": {
       "url": "https://www.sixflags.com/fiestatexas/special-offers",
@@ -300,12 +300,12 @@
       "source_sig": "bd1c7accdecb6e49",
       "status": "ok",
       "headline": "Special Offers",
-      "signal_hash": "0c0efe32cca8fd608dd98a16cedd26c8",
-      "set_hash": "4786b28a541b73463fb0b0a55630c172",
+      "signal_hash": "aac236d51f6d71209e65e2efdceb9854",
+      "set_hash": "7a5b9e8ff3f67a11af6c93c593fd8cfb",
       "signal": [
         "Free Parking & Access to Cedar Point",
         "Free General Parking",
-        "RENEWAL SPECIAL! Renew 12/1-12/31 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
+        "RENEWAL SPECIAL! Renew 12/1-1/3 and get a free Daily Fast Lane Ultimate to use any day through Labor Day 2027.^",
         "$20 initiation fee due today",
         "Save $10",
         "*Plus processing fee of up to $9.99 & applicable taxes.",
@@ -314,9 +314,9 @@
         "Promo Code",
         "Enter Promo Code"
       ],
-      "line_hashes": "7a48a711 bf54df14 a658339f 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
+      "line_hashes": "7a48a711 bf54df14 d18619af 8c428328 9520249b edc9f1ad b4b1a22b c5c9d62b 1a77f051 b1aa8bc3",
       "first_seen_at": "2026-11-06T17:33:41.665Z",
-      "changed_at": "2026-12-28T22:41:33.617Z"
+      "changed_at": "2027-01-01T11:25:26.997Z"
     },
     "walt-disney-world-special-offers": {
       "url": "https://disneyworld.disney.go.com/special-offers/",
@@ -429,10 +429,10 @@
       "source_sig": "29fb9b7b715840fe",
       "status": "ok",
       "headline": "BEST CRUISE DEALS AND SPECIAL OFFERS",
-      "signal_hash": "48be05a11648250a5f72742b77bcb8bc",
-      "set_hash": "6a129815e18c18bf7180eb8fcac7d2f9",
+      "signal_hash": "2c704be9705352133b0d293352944f6a",
+      "set_hash": "019fbb52a11a047a1a699d43f62f8372",
       "signal": [
-        "PACK NOW, SAVE BIG WITH LAST-MINUTE DEALS",
+        "FLASH SALE: BIG ADVENTURES, EVEN BIGGER SAVINGS",
         "Enjoy special perks and savings made just for Crown & Anchor Society members. Offers ends Jan 4, 2027.",
         "Redeem cruise credit",
         "Promo Dashboard Campaigns",
@@ -449,9 +449,9 @@
         "with kids sail free cruises and family cruise deals. Save on fares for children on select sailings while enjoying world-class dining, entertainment and activit…",
         "Discount cruise deals. Sign up for current promotions."
       ],
-      "line_hashes": "b113c89e 3e6590f8 93cf0bbb 2c8978ef 0d761e13 8a2cd772 ed9060fb 849b5c8f bb19fd95 c183f00c 10b7d00c a2118725 78ffd4dc 7730d040 de796271 e84d053a c41ee7da 63e78f03 e40ba21f 1bc124cf ac3e2fa1 812f0bd2 d5b151d1",
+      "line_hashes": "59e9013c 3e6590f8 93cf0bbb 2c8978ef 0d761e13 8a2cd772 ed9060fb 849b5c8f bb19fd95 c183f00c 10b7d00c a2118725 78ffd4dc 7730d040 de796271 e84d053a c41ee7da 63e78f03 e40ba21f 1bc124cf ac3e2fa1 812f0bd2 d5b151d1",
       "first_seen_at": "2026-12-28T11:51:39.218Z",
-      "changed_at": "2026-12-31T06:48:25.079Z"
+      "changed_at": "2027-01-01T11:25:33.560Z"
     },
     "atlantis-winter-offer": {
       "url": "https://www.atlantisbahamas.com/offers/cyber-sale",

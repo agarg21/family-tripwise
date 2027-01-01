@@ -176,10 +176,12 @@ test("S1c parseSnow: the resort's own words that the whole mountain is open or c
   assert.equal(parseSnow(["script note: Lifts open today"]).today_words, undefined, "script values never count");
 });
 
-test("S7 read windows: morning 8:00-9:45 ET, afternoon 12:30-15:29 ET, else nothing", async () => {
+test("S7 read windows: morning 9:10-9:45 ET, afternoon 12:30-15:29 ET, else nothing", async () => {
   const { readWindow } = await import("./resort-status.mjs");
   assert.equal(readWindow("07:59"), null);
-  assert.equal(readWindow("08:00"), "morning");
+  assert.equal(readWindow("08:04"), null); // before first lift at the pilot resorts (Dec 31 read)
+  assert.equal(readWindow("09:09"), null);
+  assert.equal(readWindow("09:10"), "morning");
   assert.equal(readWindow("09:31"), "morning");
   assert.equal(readWindow("09:46"), null);
   assert.equal(readWindow("12:29"), null);
@@ -196,7 +198,7 @@ test("S7 morning pilot: five Eastern resorts, own file, one row per day, morning
   assert.notEqual(MORNING_OUT, OUT, "the morning pilot never writes the file pages read");
   const pages = JSON.parse(fs.readFileSync(new URL("./page-generation/resort-conditions.json", import.meta.url), "utf8")).resorts;
   for (const slug of MORNING_PILOT) assert.ok(pages[slug]?.status_page, `${slug} has a status page`);
-  for (const f of ["resort-conditions-page.mjs", "ski-page.mjs"]) assert.doesNotMatch(fs.readFileSync(new URL(`./page-generation/${f}`, import.meta.url), "utf8"), /resort-status-morning/, `${f} does not read the pilot`);
+  for (const f of ["resort-conditions-page.mjs", "ski-page.mjs"]) assert.doesNotMatch(fs.readFileSync(new URL(`./page-generation/${f}`, import.meta.url), "utf8"), /resort-status-morning|resort-first-lift/, `${f} does not read the pilot`);
   const read = (date, time, lifts) => ({ url: "https://example.com/", read_et: { date, time }, lifts });
   let m = mergeMorning({ resorts: {} }, { killington: read("2026-12-31", "08:31", [0, 19]) });
   assert.deepEqual(m.resorts.killington.history, [{ date: "2026-12-31", time: "08:31", kind: "ok", lifts: [0, 19] }]);
@@ -207,6 +209,37 @@ test("S7 morning pilot: five Eastern resorts, own file, one row per day, morning
   assert.deepEqual(m.resorts.killington.latest.lifts, [5, 19]);
   for (let i = 2; i <= 20; i++) m = mergeMorning(m, { killington: read(`2027-01-${String(i).padStart(2, "0")}`, "08:31", [1, 19]) });
   assert.equal(m.resorts.killington.history.length, 14);
+});
+
+test("S7 first lift: quoted rules by date, unknown stays unknown, skip only before a known first lift", async () => {
+  const { firstLiftOn, beforeFirstLift, FIRST_LIFT, MORNING_PILOT, mergeMorning } = await import("./resort-status.mjs");
+  const { default: fs } = await import("node:fs");
+  const f = JSON.parse(fs.readFileSync(FIRST_LIFT, "utf8")).resorts;
+  for (const slug of MORNING_PILOT) {
+    assert.ok(f[slug]?.url?.startsWith("https://") && f[slug].quote && /^\d{4}-\d{2}-\d{2}$/.test(f[slug].read), `${slug} has a quoted, dated source`);
+    assert.ok(["lift", "resort"].includes(f[slug].kind), `${slug} says lift or resort hours`);
+  }
+  // Fixed fixture dates (the quoted rules), not today's date.
+  assert.deepEqual(firstLiftOn(f["hunter-mountain"], "2026-12-31"), { time: "09:00", kind: "lift" }, "Thursday: weekday 9am");
+  assert.deepEqual(firstLiftOn(f["hunter-mountain"], "2027-01-02"), { time: "08:30", kind: "lift" }, "Saturday 8:30");
+  assert.deepEqual(firstLiftOn(f["hunter-mountain"], "2027-01-18"), { time: "08:30", kind: "lift" }, "MLK Monday 8:30");
+  assert.deepEqual(firstLiftOn(f.killington, "2026-12-31"), { time: "08:00", kind: "lift" }, "peak day");
+  assert.equal(firstLiftOn(f["mount-snow"], "2026-12-31"), null, "Mount Snow holidays are not listed: holiday week stays unknown");
+  assert.equal(firstLiftOn(f["mount-snow"], "2027-01-18"), null);
+  assert.deepEqual(firstLiftOn(f["mount-snow"], "2027-01-05"), { time: "09:00", kind: "lift" });
+  assert.equal(firstLiftOn(f["hunter-mountain"], "2027-11-27"), null, "a Dec 31 read does not cover next season");
+  assert.equal(firstLiftOn(f.killington, "2027-01-05"), null, "Killington weekday time was not recorded: unknown");
+  assert.deepEqual(firstLiftOn(f["seven-springs"], "2027-01-02"), { time: "08:00", kind: "resort" }, "Jan 2 is the 8am exception");
+  assert.deepEqual(firstLiftOn(f["seven-springs"], "2026-12-31"), { time: "09:00", kind: "resort" });
+  assert.equal(firstLiftOn(f["seven-springs"], "2027-01-03"), null, "after the quoted week: unknown");
+  assert.equal(firstLiftOn(f["holiday-valley"], "2027-01-02"), null);
+  assert.equal(firstLiftOn({ rules: [{ time: "08:00" }] }, "2027-01-02"), null, "a rule with no date or day matches nothing");
+  assert.equal(firstLiftOn(f.killington, "bad"), null);
+  assert.equal(beforeFirstLift({ time: "09:00" }, "08:59"), true);
+  assert.equal(beforeFirstLift({ time: "09:00" }, "09:00"), false);
+  assert.equal(beforeFirstLift(null, "08:00"), false, "unknown first lift never skips");
+  const m = mergeMorning({ resorts: {} }, { killington: { url: "https://example.com/", read_et: { date: "2026-12-31", time: "09:20" }, lifts: [9, 19], first_lift: { time: "08:00", kind: "lift" } } });
+  assert.deepEqual(m.resorts.killington.history[0].first_lift, { time: "08:00", kind: "lift" }, "the row keeps that day's first lift");
 });
 
 test("S7: a denial from either read parks the page for the other", async () => {

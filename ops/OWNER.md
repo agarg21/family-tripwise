@@ -43,6 +43,7 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D88 (12-29): Approved: /news/ section and three new page types (free museum days, theme parks with small kids, flying with a baby), made by two extra scheduled runs (news lane, page lane); pace, reviews, gates: docs/plan/scale-tracks-2026-12-29.md. No resort pages (D84), no paid links.
 - D90 (12-29): Approved: no links to competing travel guides; official sources first; clean up the 23 pages that have them (docs/plan/no-competitor-links-2026-12-29.md; G27).
 - D92 (12-31): Approved (page lane): one car-seats-on-planes guide; Alaska as the fifth baby airline, in place of United (docs/plan/scale-tracks-2026-12-29.md).
+- D93 (12-31): Approved (page lane): theme parks beyond the first five; Denver free museum days. Gates unchanged (docs/plan/scale-tracks-2026-12-29.md).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).

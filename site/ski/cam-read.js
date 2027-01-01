@@ -54,7 +54,14 @@
   const grades = gradeValues(fields).filter((g) => g.value && HISTORY_GRADES.includes(g.key)).map((g) => ({ ...g, read_at: fields[g.key].read_at }))
     .filter((g) => { const mins = (now.getTime() - Date.parse(g.read_at ?? "")) / 60000; return mins >= -5 && mins <= LAST_LOOK_HIDE_MIN; });
   if (!grades.length) return null;
-  return { grades, read_at: grades.reduce((a, b) => (Date.parse(b.read_at) > Date.parse(a.read_at) ? b : a)).read_at };
+  const newest = grades.reduce((a, b) => (Date.parse(b.read_at) > Date.parse(a.read_at) ? b : a));
+  // DR7 (snowcam 7b279c9, 12-31): a value read after local sunset carries `after_sunset: true` (the block too, when its
+  // newest value does). Such a look is kept but never called "daylight". The shown newest value decides; the block's flag
+  // counts only when it is that same read.
+  const flag = fields[newest.key]?.after_sunset;
+  // Only an absent or `false` flag may read as daylight; any other value gets the neutral heading (integrity P3 12-31).
+  const after_sunset = flag === undefined ? block.after_sunset === true && Date.parse(block.read_at ?? "") === Date.parse(newest.read_at) : flag !== false;
+  return { grades, read_at: newest.read_at, after_sunset };
 }
   function stalledCams(r, today) {
   const s = r.cams_stalled;
@@ -422,14 +429,14 @@ ${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(
   const camNote = `We look at ${poss(r.name)} public webcams about once an hour in daylight and describe what the pictures show: what's visible then, so it can differ from the snow totals ${e(r.name)} reports. It's our reading, not ${poss(r.name)} own report.`;
   // After dark or in fog: the day's last clear look, headed with its own time, never as a live read (SC4).
   if (read.last) {
-    const { grades: seen, read_at: at } = read.last;
+    const { grades: seen, read_at: at, after_sunset: afterSunset } = read.last;
     const why = read.cams.map((c) => c?.no_read).filter((x) => x && x !== "not read yet");
     const dark = why.length > 0 && why.every((x) => x === "dark");
     // "now" only while the last check is 90 minutes old or less; a stalled feed names its check time instead.
     const note = read.state === "fresh" ? (dark ? "It's too dark for the cams now; we look again in daylight." : "The cams give no clear picture now; we look again about once an hour in daylight.")
       : `Our last check (${e(localTime(read.read_at, r))} ${zoneLabel(r)}) ${dark ? "was too dark" : "gave no clear picture"}; watch the live cams.`;
     const stamp = (g) => localDay(g.read_at, r) !== localDay(at, r) ? `, ${e(dayTime(g.read_at))}` : localTime(g.read_at, r) !== localTime(at, r) ? `, ${e(localTime(g.read_at, r))}` : "";
-    return wrap(`<div class="ski-tile ski-tile-cams ski-tile-last"><p class="cam-read-label">Last ${dark ? "daylight" : "clear"} look at the cams<br><strong>${e(dayTime(at)).replace(/([A-Z][a-z]{2}) (\d)/, "$1\u00a0$2")}</strong></p>
+    return wrap(`<div class="ski-tile ski-tile-cams ski-tile-last"><p class="cam-read-label">Last ${dark ? (afterSunset ? "" : "daylight ") : "clear "}look at the cams<br><strong>${e(dayTime(at)).replace(/([A-Z][a-z]{2}) (\d)/, "$1\u00a0$2")}</strong></p>
           <div class="ski-tile-big"><ul class="cam-grades">${seen.map((g) => `<li class="cam-grade-${e(g.tone)}"><span>${e(g.label)}${stamp(g)}</span> <strong>${e(g.value)}</strong></li>`).join("")}</ul></div>
           <p class="ski-tile-meta"><strong>Not live.</strong> ${note}${r.history_below ? ` <a href="#cam-history">Past\u00a0days</a>.` : ""}</p></div>`, `${camNote} When the cams are dark or unclear we show the day's last clear look with its time; snow can change after it, and the cams and NOAA's estimate can disagree.`);
   }

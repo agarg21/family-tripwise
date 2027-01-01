@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "e6eaf4311642cc8a9462f92902e2f4ac39765a957212e6b26007a23d367a9f39",
+      "sha256": "59e7459f67c9561b3bd86b886b9d1046088ec96b296d35084692944e511e3ee4",
       "lastmod": "2026-12-31"
     },
     "about.html": {
@@ -26,8 +26,8 @@
       "lastmod": "2026-11-08"
     },
     "this-week/index.html": {
-      "sha256": "37b35714256260cbcdfaff085e92d7a89a0691debabd577087327ed613980f52",
-      "lastmod": "2026-12-31"
+      "sha256": "600b63ae921e838fa93f7b12bd18db6141e84f557de1a7f28d78971d84d824ec",
+      "lastmod": "2027-01-01"
     },
     "deals/index.html": {
       "sha256": "55498f4c2b8963d77400a1d4dc113370fe29321c07cc830d1fa206dd8ac788a8",
@@ -74,404 +74,404 @@
       "lastmod": "2026-12-31"
     },
     "holidays/theme-park-christmas-events-with-kids.html": {
-      "sha256": "7ddd6ab00a21cd5c16a2bf29e27148ebb476b955ce815395543fe3c82feb400e",
-      "lastmod": "2026-12-31"
+      "sha256": "88ed5ebccf9f9a1b86646dc28ea2df0a54c9be213faea71bfa56c0dd8ad3c927",
+      "lastmod": "2027-01-01"
     },
     "holidays/san-diego-christmas-with-kids.html": {
-      "sha256": "cb15bbee8635ce5b93ebbd657e13465336820c56825fb120bbbcca5e2f4bcdf9",
-      "lastmod": "2026-12-31"
+      "sha256": "f3b59c01e536a0ec530bd3fee3161dd926ac4e7cd1980c79c185a9539179344b",
+      "lastmod": "2027-01-01"
     },
     "holidays/orlando-christmas-with-kids.html": {
-      "sha256": "c75f5ab8856418662517c1de158a47f20db4c5bb412febc2c0866f172c8745f5",
-      "lastmod": "2026-12-31"
+      "sha256": "45081a2a78368a13492dd0087a5eda75cfce6d0f4f94f8ca8452dc52c1b5359b",
+      "lastmod": "2027-01-01"
     },
     "holidays/san-antonio-christmas-with-kids.html": {
-      "sha256": "f05b0099cafde418fca77e49fad689a1d9ac2fa7892012ddb483e545c6587eae",
-      "lastmod": "2026-12-31"
+      "sha256": "46c5daa4889d7f77927957f4e2eeee9b761b6b031284483fc04754aa056f99c7",
+      "lastmod": "2027-01-01"
     },
     "holidays/washington-dc-christmas-with-kids.html": {
-      "sha256": "48306641551a21ce27a9abb6c92f1affa1ec1fa39add0064d4dc044f425595b6",
-      "lastmod": "2026-12-31"
+      "sha256": "3c7e4cf508668c2da038c6787e1274ad52c1adc6daeb8f599b9c1e4bb5f3523e",
+      "lastmod": "2027-01-01"
     },
     "holidays/new-york-city-christmas-with-kids.html": {
-      "sha256": "6265b4e6356be0c8e9ab38e71cb101f9fbaeed8094c4443a594bb8a255ca14b1",
-      "lastmod": "2026-12-31"
+      "sha256": "5f919543363538de06dc567cfc158dd3bb1bea5ccc6be31384b6d9aaacaa0b65",
+      "lastmod": "2027-01-01"
     },
     "holidays/chicago-christmas-with-kids.html": {
-      "sha256": "9eb4e1796af97576d98268e3a14f5fdfd45cf5b9339e1afbb210b1f405a38274",
-      "lastmod": "2026-12-31"
+      "sha256": "0ab9880713ae9d8c4b86df6a1ffb204e6e9825b39d7237be9fbfdb9123be258d",
+      "lastmod": "2027-01-01"
     },
     "holidays/boston-christmas-with-kids.html": {
-      "sha256": "263f2af7bd548f0784e47a0d39300cc589bd7e3db409693af9b436ca6ab54568",
-      "lastmod": "2026-12-31"
+      "sha256": "1a0dc99a0669f324670c92465202a93d6f2256d57c82d9f9c20dcd1b26bfca0e",
+      "lastmod": "2027-01-01"
     },
     "holidays/las-vegas-christmas-with-kids.html": {
-      "sha256": "ff0b9eb98d39f480fa4e486069c27ea170f0743c614d029a43af5e334b74b622",
-      "lastmod": "2026-12-31"
+      "sha256": "fdd173cc145a8c071b62a4dd6d98e35910d0cda29252bd9f13c94e03fbe79b9d",
+      "lastmod": "2027-01-01"
     },
     "ski/skiing-near-new-york-city-with-kids.html": {
-      "sha256": "846b6e249fcb9e67fd24098ac97fc56f71b50004b208f624a3da58c771c3f48f",
-      "lastmod": "2026-12-31"
+      "sha256": "de93c0673b7b09aa03109cd27b625d7aeb458502a93f7762752c2af58799c576",
+      "lastmod": "2027-01-01"
     },
     "ski/skiing-near-boston-with-kids.html": {
-      "sha256": "b7de24fb5bd985224c9d3255c32b835b11aafa7ec6aa74d2a0be5e5a6d3ce260",
-      "lastmod": "2026-12-30"
+      "sha256": "fa01a4a7d111bcee9c37e0dffcf2cf88d80d5b31854a6b931e574c86db263b6d",
+      "lastmod": "2027-01-01"
     },
     "ski/skiing-near-chicago-with-kids.html": {
-      "sha256": "9585a044e7ea217b8154512cfd77a529134f1072f95a9f28850dfff5931a0cc9",
+      "sha256": "adf6681ee8b1780f039b12d01836d1efb1e4a208c9715503cefd1d79096a0453",
       "lastmod": "2026-12-31"
     },
     "ski/skiing-near-washington-dc-with-kids.html": {
-      "sha256": "dd0da330de630faf99735656c158c8e3a3019e1b74790a4e3cf5a6a111babadf",
-      "lastmod": "2026-12-31"
+      "sha256": "e82758f68abeb9185e3d500710a10fbdada52535b3186c5910d04810b6348b77",
+      "lastmod": "2027-01-01"
     },
     "ski/skiing-near-las-vegas-with-kids.html": {
-      "sha256": "582983259b2ef0afcc94964cf083b93a70adfe93ec23e1789ab237993b278585",
-      "lastmod": "2026-12-30"
+      "sha256": "cdfb3f21781d142aba299a2d36ea452df8c916fb29ad3c0a08b4f90229990d0c",
+      "lastmod": "2026-12-31"
     },
     "ski/snow-tubing-near-new-york-city-with-kids.html": {
-      "sha256": "0ceea1fe775ab1d5b89fd60682146e0ce596fae5b2be9bed87928a09758d49c2",
-      "lastmod": "2026-12-30"
+      "sha256": "32985c98d924a5963f99f63896892090755529186240f7111a72a152c6b5bb15",
+      "lastmod": "2027-01-01"
     },
     "ski/okemo-conditions.html": {
-      "sha256": "60b76e7fbeaf8cb97f8a0be4944de8e1376ce4ff4a7a2fb96cd65ba24f6e36a5",
-      "lastmod": "2026-12-31"
+      "sha256": "7e9aa0a0f3c01bb6c2fcea4aaa98c29b44c0d8339abde98e0169062cb41d67f0",
+      "lastmod": "2027-01-01"
     },
     "ski/mount-snow-conditions.html": {
-      "sha256": "89fdf5aa4d89a81d2ac3686ece9dfeda9fb47db73003ca5936ae2a4b1303f653",
-      "lastmod": "2026-12-31"
+      "sha256": "c815753024ad7bb8cf2eb349375dde5047214793d4515f7cc115e0a4074b721a",
+      "lastmod": "2027-01-01"
     },
     "ski/hunter-mountain-conditions.html": {
-      "sha256": "9a4d46f48390cab161112c60720b6be0e32e46dbe5852c23d4d45860741f5a3f",
-      "lastmod": "2026-12-31"
+      "sha256": "adddc24d53133a714e9cadf80ca42ce52f33f9fbdd30deaa200f88f81c4f4993",
+      "lastmod": "2027-01-01"
     },
     "ski/windham-conditions.html": {
-      "sha256": "2e083be6bb60e36a3152f5bec21751829c163a7cc07ea822ae1a018d9a50eaad",
-      "lastmod": "2026-12-31"
+      "sha256": "320e824cb2e4a168892ba5565e9c7538149be9bb977ffdf009318d2a23536c4c",
+      "lastmod": "2027-01-01"
     },
     "ski/killington-conditions.html": {
-      "sha256": "9f197e5335b22e2182d28631c1a5d5f3420b704249486a27badcedb7a98569e7",
-      "lastmod": "2026-12-31"
+      "sha256": "a7b77f64fb1fa7dc4ce43d96ab1b0c570a54c1517bb463a1f3e2837ef37e3dad",
+      "lastmod": "2027-01-01"
     },
     "ski/jay-peak-conditions.html": {
-      "sha256": "cd7ee9c4e87afaae80b764342df3741d2fae62e29cfef590c34ee6b1563aba70",
-      "lastmod": "2026-12-31"
+      "sha256": "30444947901f774056c864cc474876f0df1cca174230689349ba0990c87627ee",
+      "lastmod": "2027-01-01"
     },
     "ski/stowe-conditions.html": {
-      "sha256": "0c48ea9cbf0af8076fb5b38b867b0122553eae9ec770863cb37e3b6aea3f165b",
-      "lastmod": "2026-12-31"
+      "sha256": "db8170bd2932e841f645d8371f9c9a8a7133249d8e446873461b6b24a086eb26",
+      "lastmod": "2027-01-01"
     },
     "ski/sugarbush-conditions.html": {
-      "sha256": "17802d551dfee1ea48ec4f00847fd061f1576030b36fb06efcd15528152602a6",
-      "lastmod": "2026-12-31"
+      "sha256": "9f2531b9070c19cb57209aec528d0f7bbb9e97602be0b998c1bc502b00fbd489",
+      "lastmod": "2027-01-01"
     },
     "ski/stratton-conditions.html": {
       "sha256": "7f1a19e774b6162af448aaf730f303b53bea05146aaf92a7ad8e85d91dcb793e",
       "lastmod": "2026-12-30"
     },
     "ski/seven-springs-conditions.html": {
-      "sha256": "cfb01fde41d6aae68c44baa324b02a68a2aa1ff0702c07cb733b014d8486ef40",
-      "lastmod": "2026-12-31"
+      "sha256": "5852cffca45605ab7850365d52655774323b7a7da13fcf05be312ddad93ce447",
+      "lastmod": "2027-01-01"
     },
     "ski/winter-park-conditions.html": {
-      "sha256": "30940750e0e370d37870068547bd0520ed147513c2609c42189ab6ccc1d7a6cf",
-      "lastmod": "2026-12-31"
+      "sha256": "60aab85112805e7f6894ac4ba59865366029605e7bf9e7ec0573da2803b2c34f",
+      "lastmod": "2027-01-01"
     },
     "ski/bogus-basin-conditions.html": {
-      "sha256": "f8949c5a26327de921cd7967fb3a0db4038bd78c65aff0b96150bcfe31e97a72",
-      "lastmod": "2026-12-31"
+      "sha256": "230a891e56798d80f55ed061b9dd9fbef0789d200f12e045837611f4e2c8b62f",
+      "lastmod": "2027-01-01"
     },
     "ski/breckenridge-conditions.html": {
-      "sha256": "cdf939db21c4e771b2db7347195ad8a2001af8e0942ab5188808c78bb9a3f206",
-      "lastmod": "2026-12-31"
+      "sha256": "1890f2e118e7eca11419de11c843dbb6cc60d515484e33eaf3d28602f6a75689",
+      "lastmod": "2027-01-01"
     },
     "ski/park-city-conditions.html": {
-      "sha256": "065dda7425c8f8554bd0e8e311c35c0737324bff8a70598719fb3da9f9ea67bd",
-      "lastmod": "2026-12-31"
+      "sha256": "b31a15ffe994e5fc135efae2a773843f311d065001c06e1cd6ddf0869499839d",
+      "lastmod": "2027-01-01"
     },
     "ski/vail-conditions.html": {
-      "sha256": "5e5f40904d6c7b8567c64595551294ed31d0e5f0beb9d4523e8fcfef69dc7800",
-      "lastmod": "2026-12-31"
+      "sha256": "be09ef32d21c59d9c794e10c4ba0bb20211960b63e67407dc3d5577240844d1d",
+      "lastmod": "2027-01-01"
     },
     "ski/keystone-conditions.html": {
-      "sha256": "f692b663316e6385275a1ed2825569c8bef1b934e5cc4469b829a13656c00412",
-      "lastmod": "2026-12-31"
+      "sha256": "4045275418b75617cbf77d02f2c563b5be071dcc0d52f18c0705098891aef708",
+      "lastmod": "2027-01-01"
     },
     "ski/copper-mountain-conditions.html": {
-      "sha256": "d6f1dd15ed1a572f3e4c92241b7dce8e558c5c8e49383519d1572724b528d019",
-      "lastmod": "2026-12-31"
+      "sha256": "ab1cdcde39843d682f27341f00987c1c5b35a2ff28305ff661886f45e9bb00c6",
+      "lastmod": "2027-01-01"
     },
     "ski/telluride-conditions.html": {
-      "sha256": "9db8e28eaa02889d08fe70c27f56b3fd61c5989cd914f941257d38d9bf57658c",
-      "lastmod": "2026-12-31"
+      "sha256": "6ffd8ff383e848bbc675a2a7ac60aab3c12028bbd7b8dff08041d0258384cd6e",
+      "lastmod": "2027-01-01"
     },
     "ski/crested-butte-conditions.html": {
-      "sha256": "6efe6f6dfd8b13bf4b514b87037610b360eaee0e435980db9b510d188b3746bb",
-      "lastmod": "2026-12-31"
+      "sha256": "ab61b3d650177b34aff853bc4fb396e42e5a36f8d4ec408272984f593d5fe863",
+      "lastmod": "2027-01-01"
     },
     "ski/snowbird-conditions.html": {
-      "sha256": "a7b62aa5f782d5c561c72f9eb3e4548934eb82bf481237b2aa92dbd737bda04b",
-      "lastmod": "2026-12-31"
+      "sha256": "ac9e02f9df72f6967746aff1256b01768697404bc76eb0eced92bd30634949e8",
+      "lastmod": "2027-01-01"
     },
     "ski/alta-conditions.html": {
-      "sha256": "558dccd4033a05b0954c922c532d3b4d627a68572a43840bc50a5b87a944cf4b",
-      "lastmod": "2026-12-31"
+      "sha256": "91c0bf9b65f2df627590cb4239b2159bea1ad5c76441ffdd7d25248d49fe30ba",
+      "lastmod": "2027-01-01"
     },
     "ski/jackson-hole-conditions.html": {
-      "sha256": "0808505dc0e48efefe4907407ca6bf0ef34184f83b703c85e63f3064048feb11",
-      "lastmod": "2026-12-31"
+      "sha256": "1396b26504adaf9a8dbd2e77e73c8b07a7c078e03e74979a7cf8267587bd7a08",
+      "lastmod": "2027-01-01"
     },
     "ski/mt-bachelor-conditions.html": {
-      "sha256": "6b2f7f12cd9b81545d4b12b4c0d4d423c05db8e1d918885938eccaeb1c74d58a",
-      "lastmod": "2026-12-31"
+      "sha256": "00bb9f4ecc44eb82202ca62b5c50f8266c653f11c93c8f5022f1b9a7f2360e82",
+      "lastmod": "2027-01-01"
     },
     "ski/timberline-conditions.html": {
-      "sha256": "5225589b2be65e276c980e9d658bf0d2b281fddca933e134c3cf8e1309acdeff",
-      "lastmod": "2026-12-31"
+      "sha256": "c5210774feaefea63c48aaefd44e54c4499ef302c24c69a6ea2ac818cd22ec94",
+      "lastmod": "2027-01-01"
     },
     "ski/heavenly-conditions.html": {
-      "sha256": "e1777c1698d8b94a33d3628516fe72464675ba3ffdf68388b4f45999141bb19b",
-      "lastmod": "2026-12-31"
+      "sha256": "432aa5e9b21c7d316736a62521a0b1f8a3fbe92d8e8786cafb29d4cb7d1a98e8",
+      "lastmod": "2027-01-01"
     },
     "ski/kirkwood-conditions.html": {
-      "sha256": "e5be45c9d2dae3c85cdc5753eb580178f564561978ff18d865a684e65d3147c9",
-      "lastmod": "2026-12-31"
+      "sha256": "a01be5efdabba48ed52e0b5f3df40dee1613999e1250835eb6b91d81305cec88",
+      "lastmod": "2027-01-01"
     },
     "ski/northstar-conditions.html": {
-      "sha256": "d4879ee0b390c42e1cb86d3fcd43bc3b7cce9cc2aa8bec2a57131759fe7dac68",
-      "lastmod": "2026-12-31"
+      "sha256": "06a1df937d93be146d92823f36665fe270a94b4bc641be910000c0546fdcbf67",
+      "lastmod": "2027-01-01"
     },
     "ski/stevens-pass-conditions.html": {
-      "sha256": "ba973886933775c1c0385b67df44d19f7be1bf3c22a900fd5c49d438fa4bdc32",
-      "lastmod": "2026-12-31"
+      "sha256": "9dbb028b8fed61f4e97bf68efdbe8313817a02e7905cc6bc36f02d360c46ea78",
+      "lastmod": "2027-01-01"
     },
     "ski/wolf-creek-conditions.html": {
       "sha256": "9379a8bedc5c4d0a38e14ca305602de5a8725d4cb1fe5580b562b20243e6c281",
       "lastmod": "2026-12-30"
     },
     "ski/deer-valley-conditions.html": {
-      "sha256": "a60221ad3b9246222383f38adbdd500a7ddb240ca85bf0698f7c839131e2d3b0",
-      "lastmod": "2026-12-31"
+      "sha256": "7e280897bb40ba9594eb911133714ac7fc5cae1375743066873fe74e20fe7b58",
+      "lastmod": "2027-01-01"
     },
     "ski/holiday-valley-conditions.html": {
-      "sha256": "24e4a6be2c20b54f4928d45f626ecb1782fbacce425330be7c183d7d661c797c",
-      "lastmod": "2026-12-31"
+      "sha256": "b36711f773559ad6dc92db7d09a148058322a6fa36413c775d06da58aaa0e8af",
+      "lastmod": "2027-01-01"
     },
     "ski/afton-alps-conditions.html": {
-      "sha256": "286a8aaf72f45fae4c7c8412df73946b496dc16cc795f4f5fb6dcd51ad40b0f2",
-      "lastmod": "2026-12-31"
+      "sha256": "66fe1eef15df8c7eac6feafa469ac18545ca9e835012adda2f3c4ad400fc6f80",
+      "lastmod": "2027-01-01"
     },
     "ski/arapahoe-basin-conditions.html": {
-      "sha256": "f353a4fc15782032169ef13fa9873fa6f2f7cf1c2611c7d6dc8bca89f155c796",
-      "lastmod": "2026-12-31"
+      "sha256": "eb103bf49775f77ced4a3e002bf40dbd3943fe69a3a440828e4df808265c67db",
+      "lastmod": "2027-01-01"
     },
     "ski/bear-creek-conditions.html": {
-      "sha256": "e5c348f3ed76c4038eb02746acc895a52e83c981b3fc5ecabeb92b9c429b5808",
-      "lastmod": "2026-12-31"
+      "sha256": "c4e7f35eff9602fb9ee5599e6691792cc95469d2737f11180ac4112095fd6460",
+      "lastmod": "2027-01-01"
     },
     "ski/bear-valley-conditions.html": {
-      "sha256": "c0e03645ff241e04bf9223d9d9a1268a852c95c477324d1d60a4b7276b69276f",
-      "lastmod": "2026-12-31"
+      "sha256": "b6da31ce88ed61049a56306c9faadf94ccaaf1765901cd710001beb8b6dc1f91",
+      "lastmod": "2027-01-01"
     },
     "ski/beaver-creek-conditions.html": {
-      "sha256": "a1802bf318eb27c35fb0c0bda79c80f3b80e67e1780454a8b1daa4300e93e018",
-      "lastmod": "2026-12-31"
+      "sha256": "4c33f7e0beab6e1208be7e0fe30645f343bde2d8f743557789ec681bfd008866",
+      "lastmod": "2027-01-01"
     },
     "ski/beech-mountain-conditions.html": {
-      "sha256": "63f097219dbad56427647cbecdb65bae6384c543b1d7a4e2ce2dbe8008cdae84",
-      "lastmod": "2026-12-31"
+      "sha256": "3a9717582f554ea2068816b6391fd2bee0d81d8b751fdb38c27ca343d688cb28",
+      "lastmod": "2027-01-01"
     },
     "ski/boreal-conditions.html": {
-      "sha256": "22400d8e9c2f84823959b26fec09ffb2584ab3c867abccec13b5c6844d8d8b66",
-      "lastmod": "2026-12-31"
+      "sha256": "e422dc1314eb907506ffb403959d9a59f61ed34983b9c0762660d0c0e695e741",
+      "lastmod": "2027-01-01"
     },
     "ski/boston-mills-brandywine-conditions.html": {
-      "sha256": "ffb97a9c0a4621875a73a8bfd8409f51d88689e756deacee9e03f103ee10c26e",
-      "lastmod": "2026-12-31"
+      "sha256": "720322b0608726a9f0641eb8f4e201e72b45fcb3cf9da83bdcd8b5c774bf88df",
+      "lastmod": "2027-01-01"
     },
     "ski/brian-head-conditions.html": {
-      "sha256": "42da66af2c8718a9dbbc10ff742946456a173d3425e0b8f37cb808b9359171a4",
-      "lastmod": "2026-12-31"
+      "sha256": "e1967141f005179a15a37b6146050ac17afe545f2ba34ee7afd9701accdf625f",
+      "lastmod": "2027-01-01"
     },
     "ski/bridger-bowl-conditions.html": {
-      "sha256": "74c7495edd4159f251267ba10eba7a629353a1731f406c94b8f7ec35a2d3108e",
-      "lastmod": "2026-12-31"
+      "sha256": "e0b122d82bff10c17f57887a258bcdf673cb1b1f825e6ebf7987754cfeea576b",
+      "lastmod": "2027-01-01"
     },
     "ski/bromley-conditions.html": {
-      "sha256": "d0d3cc48b83e334267065094c4684456400a1cda856cb1067223523f76ff785b",
-      "lastmod": "2026-12-31"
+      "sha256": "139e8597462ce4918aef550036584bdc90d1dd0f0dcbaf65ee4f33d93f8e52f4",
+      "lastmod": "2027-01-01"
     },
     "ski/buck-hill-conditions.html": {
-      "sha256": "6626b7e9447b8af14aaa813897162ccfd17990d34050ea918214ff892d04d703",
-      "lastmod": "2026-12-31"
+      "sha256": "97dea6409fa12bed32ff3b029dc65a9e5be9b62e9e1e8f2207b6058d8afe3a1e",
+      "lastmod": "2027-01-01"
     },
     "ski/caberfae-peaks-conditions.html": {
-      "sha256": "10edf7d9ddd292fa254e6a3a02698e0257a438e24fbe3f988374b842640e5728",
-      "lastmod": "2026-12-31"
+      "sha256": "15d7bb863d7f5f2fcc9b4c07c3022838371d47651164b43fc88b556bebb607ab",
+      "lastmod": "2027-01-01"
     },
     "ski/canaan-valley-conditions.html": {
       "sha256": "fa88c89c783fdd939291dbbf9e3b720299480c7a050d90e03e5a9b6e762d2744",
       "lastmod": "2026-12-30"
     },
     "ski/crotched-mountain-conditions.html": {
-      "sha256": "d5f7a61558f836e2e533ec98c7ecef449d3cb3a543a911d0fbf32b1fd16700bc",
-      "lastmod": "2026-12-31"
+      "sha256": "06723584b372989a918807bfcef079edd48cf4d1c5bc560b5c82f1f75c66d385",
+      "lastmod": "2027-01-01"
     },
     "ski/crystal-mountain-conditions.html": {
       "sha256": "78a77906e90097dbebc17cad92d5a3c91072abe1c9163c09604b32807fa5a8ef",
       "lastmod": "2026-12-30"
     },
     "ski/diamond-peak-conditions.html": {
-      "sha256": "5fc8017c639b23b932619f9e3b6dace128b013b874927ac896a0b9d30f13f222",
-      "lastmod": "2026-12-31"
+      "sha256": "05f1ff1b4cf7678decc67b782a54b021a81f533323261d45dafdbcceab722597",
+      "lastmod": "2027-01-01"
     },
     "ski/dodge-ridge-conditions.html": {
-      "sha256": "6d9b9c93d796663430b41c1bc4c622ef2a2b58bf8de176abed6569f343515e2c",
-      "lastmod": "2026-12-31"
+      "sha256": "04006080f38a9b325b4c60d2cf03d8e50eafbc52eddb5c45f5b84c7995cb489e",
+      "lastmod": "2027-01-01"
     },
     "ski/donner-ski-ranch-conditions.html": {
-      "sha256": "af96552396f6ca89f69a6b8d24801048dfd08d524d6c311e7d5d8d77af701dc6",
-      "lastmod": "2026-12-31"
+      "sha256": "fc74e7566b32bd8e4e613ee1b270e4af0a4cb3bb89921b014520d1d1953b2c88",
+      "lastmod": "2027-01-01"
     },
     "ski/granby-ranch-conditions.html": {
-      "sha256": "5505c777faef17d49fdb5513fb4b1b3633de63a4be874bbd11b4715f23c79eed",
-      "lastmod": "2026-12-31"
+      "sha256": "9c304b6e74c886899c96b0b355814eb413cb4cedf8136caccc65e65098ca0ddc",
+      "lastmod": "2027-01-01"
     },
     "ski/grand-targhee-conditions.html": {
-      "sha256": "ce829e53b18fdf1ef7e19d92d6959d94ccb4db02556dac5d55a9eae1803b34f9",
-      "lastmod": "2026-12-31"
+      "sha256": "448a92c1207e0e90eb298f4ffd7f2cc76124a7b61c908336fe8714a29d70fdac",
+      "lastmod": "2027-01-01"
     },
     "ski/great-divide-conditions.html": {
-      "sha256": "d668020e2e7a76c5776ca2bdbafbe5975aa6acf5c68dd927653c16e98a3fafb2",
-      "lastmod": "2026-12-31"
+      "sha256": "0291d304de84cd384593460486aa4a1ee8a5fd021a9467cc774e9371200b33ca",
+      "lastmod": "2027-01-01"
     },
     "ski/greek-peak-conditions.html": {
-      "sha256": "5ef3353b5c8c6e48b6c88a23a25a4ab859fb41bb8ccdb80862bcf06688cf2d78",
-      "lastmod": "2026-12-31"
+      "sha256": "23603a60498f20e4f106664735325bb10ec0a74b26b9e94f6c28e3dc785d5886",
+      "lastmod": "2027-01-01"
     },
     "ski/hidden-valley-pa-conditions.html": {
-      "sha256": "d9340d49024d020ba144c2a1ca28600b8b3a3761c1eacc13defb6a934ff41fd8",
-      "lastmod": "2026-12-31"
+      "sha256": "8a878fa866c3d046f2ff976fc05739fa91b6afb231bd70a160f8fc71dba2ec8a",
+      "lastmod": "2027-01-01"
     },
     "ski/jack-frost-big-boulder-conditions.html": {
-      "sha256": "a9f3ccca08366e930284c53a9f77001df66930aa285ef288a88c458d7dff03d0",
-      "lastmod": "2026-12-31"
+      "sha256": "d845614630daf1624932cc7cc37685f52e164d0ba122233ffaaf1e12dfadb62d",
+      "lastmod": "2027-01-01"
     },
     "ski/liberty-conditions.html": {
-      "sha256": "868c6477924edea1374f33b703b5da195f8395be9256b549c2f7b26d34ce152c",
-      "lastmod": "2026-12-31"
+      "sha256": "116ee2453ea9ac545da31a223e723fbe112bd688f884df6ce4381de8570d0435",
+      "lastmod": "2027-01-01"
     },
     "ski/lutsen-mountains-conditions.html": {
-      "sha256": "b5daacb7bd250d0a7ac208259dad2b94b74eefaf329c8dde9d8c4cce60502992",
-      "lastmod": "2026-12-31"
+      "sha256": "2d7d207f10a2743ff598f2c5eddc218c93b048946bf1ffa3c7114ea9ca561848",
+      "lastmod": "2027-01-01"
     },
     "ski/mad-river-mountain-conditions.html": {
-      "sha256": "6b1b687d45d868cd56a7e9496f86c0243d35bb4ab364c3da87003ae5419f2b61",
-      "lastmod": "2026-12-31"
+      "sha256": "cd3193e89543632a4850596059521dd2e62c027f5221e2034c0a3548bccd1a06",
+      "lastmod": "2027-01-01"
     },
     "ski/massanutten-conditions.html": {
-      "sha256": "efe320c035b14ef845692c8ed13a180f8f4aef969d82d13d525cf1cc8b0c34e9",
-      "lastmod": "2026-12-31"
+      "sha256": "e7fe3115f1b90181bc47bfbbf02fdb00397f7388428db6e36b5aa515de085df7",
+      "lastmod": "2027-01-01"
     },
     "ski/monarch-conditions.html": {
-      "sha256": "0f3069c0decceca18c4dfdc6be685193b5e041c8cf88a7eeeeb5e934f839b98a",
-      "lastmod": "2026-12-31"
+      "sha256": "9dbbbdbb6aa0394aa887ba16b382243efc1cbc9ad49249ea1037ce1cdc6168d3",
+      "lastmod": "2027-01-01"
     },
     "ski/mount-sunapee-conditions.html": {
-      "sha256": "6097f7c87aeebdb7915deb77f7622c252e4f2f8282617c28e9e862531e3cfd71",
-      "lastmod": "2026-12-31"
+      "sha256": "062aeec3905a6d28878e80c0d0e527f26e338cc7fbadcc9cdd7b044d66ba6af4",
+      "lastmod": "2027-01-01"
     },
     "ski/mt-ashland-conditions.html": {
-      "sha256": "2f0329ac8d95886d53a60f98a666f3c2c7d74ff0c3fb88621947c9de8234c6b0",
-      "lastmod": "2026-12-31"
+      "sha256": "1ca2aff90bac536c14e5a4f811da6b7da71ebd69dc6a868f97119b4416914512",
+      "lastmod": "2027-01-01"
     },
     "ski/mt-brighton-conditions.html": {
-      "sha256": "4a2d82267d80b96a8813e315c45f8fa1b40ec6bd969cffb8abfad6464267ac6e",
-      "lastmod": "2026-12-31"
+      "sha256": "232699f14fa0ecb486470bb15f98d708fef136ad7f82cb1eb2a9e4f377c6004c",
+      "lastmod": "2027-01-01"
     },
     "ski/powder-mountain-conditions.html": {
-      "sha256": "db51cd5a87c0425dc8f42d956b088f80af8a96d8eb3f8e7dcd047b930797ddf5",
-      "lastmod": "2026-12-31"
+      "sha256": "a059fa7ec09fa58e9eb89e06bc5373b7b4f78e03be1d3945231e42bf9d7fe9df",
+      "lastmod": "2027-01-01"
     },
     "ski/powderhorn-conditions.html": {
-      "sha256": "c3382fa9543a196dfd21c84eec90b4b676dc7972ca57cb738d38640ca1da2e17",
-      "lastmod": "2026-12-31"
+      "sha256": "0f732c13cfe48fe399c41d257a8b451f5bd4e6c604425f341341eb416135bfb8",
+      "lastmod": "2027-01-01"
     },
     "ski/schweitzer-conditions.html": {
-      "sha256": "895a844c77137ab3255a461a74155823fc3a56c4ef0b0daf1d00a645ff61cdf9",
-      "lastmod": "2026-12-31"
+      "sha256": "8cf3b62a9f4bc923dcc5c48bae24e1e1e63942a59be9a76c5479f6fd8568b2d4",
+      "lastmod": "2027-01-01"
     },
     "ski/sierra-at-tahoe-conditions.html": {
-      "sha256": "867a7be8bd9f2a6a417577f55917c127d1ef52260ff5acbc958128cb837edcc2",
-      "lastmod": "2026-12-31"
+      "sha256": "4c3c3c658c70175385dba483fb49af3cb547cd89f745f0df76c8653f0e0393ae",
+      "lastmod": "2027-01-01"
     },
     "ski/sipapu-conditions.html": {
-      "sha256": "ff5044b685d08ec3e5f01bcdad01884215f4d0b55e852f3bc5c43731b88a45dd",
-      "lastmod": "2026-12-31"
+      "sha256": "a199816f000e64e97f392ba1b59363bb8d07045058e1b8a024a743e6eaa90db4",
+      "lastmod": "2027-01-01"
     },
     "ski/ski-santa-fe-conditions.html": {
-      "sha256": "95bf0f149a8b3e7390b33230e73e8a923460769a40674a13dd1e65e7379851d6",
-      "lastmod": "2026-12-31"
+      "sha256": "307117d587beadee19657c0c0bfe67c0a7fc6db115c49133752b60b204169f5b",
+      "lastmod": "2027-01-01"
     },
     "ski/snow-trails-conditions.html": {
-      "sha256": "e8b078a7f4d172e3f65cb818e76b0b84cd04df828c3632be7769f6749e21898c",
-      "lastmod": "2026-12-31"
+      "sha256": "1d83413693b5c0d422bcf93f605c72247e764daed02f747b20b0347747a7be00",
+      "lastmod": "2027-01-01"
     },
     "ski/snowbasin-conditions.html": {
-      "sha256": "bbea1a3b3b846a6a7048e865709fbb21fb1577cf0a5c91bf893bbe374ac3d949",
-      "lastmod": "2026-12-31"
+      "sha256": "65f2037e261dfd01a6c392f906ea86a4267d99661acb9d106d7065fd13e51d2d",
+      "lastmod": "2027-01-01"
     },
     "ski/solitude-conditions.html": {
-      "sha256": "5395e9729c54cf06a0a88ec2dc786774913842a5ad592b32702320155ecc7842",
-      "lastmod": "2026-12-31"
+      "sha256": "2931ffa01487de18abbd4f64e0ca2d9f2b62d22b0e5015d17a964bddb29039d3",
+      "lastmod": "2027-01-01"
     },
     "ski/spirit-mountain-conditions.html": {
-      "sha256": "04a79abf070777b9bcfee7f3c6c30f5fba2be34a8c7f461979cb33522f152437",
-      "lastmod": "2026-12-31"
+      "sha256": "7e0d6997d301718cd02e218b3139b53528ddd0cbd0aea21cef85b6e938b5a400",
+      "lastmod": "2027-01-01"
     },
     "ski/summit-at-snoqualmie-conditions.html": {
       "sha256": "e5f9e40197e14dcf0615cb3e90bb811acc926f0cbbaf192afd0ae0014c0f7cdc",
       "lastmod": "2026-12-30"
     },
     "ski/tamarack-conditions.html": {
-      "sha256": "793b756b71254335c72d315eb77cb65f9b9f386def5433b59cc85e87627e96e1",
-      "lastmod": "2026-12-31"
+      "sha256": "b680d4dcae34a0efb1ed58de93b9f7b2630af4e3425b8ad811dd2ffb8c29ef63",
+      "lastmod": "2027-01-01"
     },
     "ski/taos-ski-valley-conditions.html": {
-      "sha256": "e603ed0c1a523df17b62b89a4ac03ac5a536cca5128cd009fd7baf4b85cb89ca",
-      "lastmod": "2026-12-31"
+      "sha256": "d0e61d1798cea554f51e34d5713a14eeb7fef6d05cef6e5b2728b4ddb544c272",
+      "lastmod": "2027-01-01"
     },
     "ski/terry-peak-conditions.html": {
-      "sha256": "82d8be88b4cd818759928722fe54e25e48899a4f1238c84d17ef20ad17a4bcb5",
-      "lastmod": "2026-12-31"
+      "sha256": "40bce5a075916c21974c646c2b3c494dfa7b681d1fb73fd8bbb32a6fb2203fec",
+      "lastmod": "2027-01-01"
     },
     "ski/white-pass-conditions.html": {
-      "sha256": "198fdc52c20a4c9336de95edcc293305f4a9d443690e2ce785d81d12e63fd803",
-      "lastmod": "2026-12-31"
+      "sha256": "f309966ff047009e343501b1c87674f810bdf4f0e21069346abcd8aa2fefad7f",
+      "lastmod": "2027-01-01"
     },
     "ski/whitefish-mountain-conditions.html": {
-      "sha256": "26d1373108f576d88599a5c62079e198fb9ac47e4a843ea319ed8c1a29d52f59",
-      "lastmod": "2026-12-31"
+      "sha256": "ae4a6d3b270a851b1982c59fa45ca6618a6b5bb21b8662426dc5c3d5f1e8e0a5",
+      "lastmod": "2027-01-01"
     },
     "ski/wildcat-conditions.html": {
-      "sha256": "78e8bfbf7dff01ca026d8eac328e29499e6030b7a09ab2901f534121c4328a4a",
-      "lastmod": "2026-12-31"
+      "sha256": "7882e6c8ae16044f3f377203426987544f7615430719cd599dde89d3d2b8ecbe",
+      "lastmod": "2027-01-01"
     },
     "ski/wilmot-conditions.html": {
-      "sha256": "7a487c8a02a2f2d20df4761f1184b7b91e0e2bbc5f798daf2a935c7d1f8d649d",
-      "lastmod": "2026-12-31"
+      "sha256": "02634a1f93917090b28c5047e4899124ecaee087e1e518caa9b3219d7ee28100",
+      "lastmod": "2027-01-01"
     },
     "ski/wintergreen-conditions.html": {
-      "sha256": "2827f669a3989913f676674244671afe3ba3dd07e8754512c54a0ef6dc3958e8",
-      "lastmod": "2026-12-31"
+      "sha256": "404838bb87e22f8fcbb7ef7c6759d9c8cbf256f552c4b43a6f6d6f7946c7f6fd",
+      "lastmod": "2027-01-01"
     },
     "ski/winterplace-conditions.html": {
-      "sha256": "e8c6e5130f1b3f00c753510f98ebbcbd471bfd3832623b841bd8bc037e7f683b",
-      "lastmod": "2026-12-31"
+      "sha256": "b1bc7e429ddff87e6e8ba3308cf0ae3d4f95a7f03438bc666bb41090627c1f26",
+      "lastmod": "2027-01-01"
     },
     "ski/wisp-conditions.html": {
-      "sha256": "ff4e07124e95118690c6b8ea8af4159c6e11c4441c928f1b45e2b072d079cd8e",
-      "lastmod": "2026-12-31"
+      "sha256": "7086ddab751fd886bb6ac844757177d1fa1dbd5fbbee0502fa4ac6f61c79a59e",
+      "lastmod": "2027-01-01"
     },
     "ski/index.html": {
       "sha256": "27a88f2cdb528b261709c2cfd815802f4dde5ba4e5d8ed3700b317fe4e0cd1ee",
@@ -510,12 +510,16 @@
       "lastmod": "2026-12-31"
     },
     "news/index.html": {
-      "sha256": "84ef875eca4c3aa3f80f3f3a921bb55366b36ff13c7a84eaba0e5539db5b6d0a",
+      "sha256": "9bef9683afb1a4e037892916b43d96e6c2ad8e621830ae1aa22ffb8d19d98d87",
       "lastmod": "2026-12-31"
     },
+    "news/childrens-science-center-fair-oaks-closing-december-2026.html": {
+      "sha256": "2852eeaa33e7c5d705ced875faeea20963ec80dbfb5c163c3e117decf544e441",
+      "lastmod": "2027-01-01"
+    },
     "news/balboa-park-free-parking-january-1-2027.html": {
-      "sha256": "6e82de7d37f6c6b0d280e0447fcfb633d4ae134036e2ec4c8acdedf8c1f19cad",
-      "lastmod": "2026-12-31"
+      "sha256": "43e739b9886c39a4b9dbdac1b06889686a0c677c55271557522fca76813612d7",
+      "lastmod": "2027-01-01"
     },
     "news/washington-state-parks-free-days-2027.html": {
       "sha256": "b6d9e585e7e3980b7ada245230b878fb2799c474d822d3639e964a5df0569aa5",
@@ -534,40 +538,40 @@
       "lastmod": "2026-12-30"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "813f6033b4b74b0783a73cd10eeceff4bbd3282f93c8c49c28a6af786038c56a",
+      "sha256": "10adf0ec5a1a2499e1d1948fc579a4f544e828d1b3f398e5e0d38ef2b3578e36",
       "lastmod": "2026-12-31"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "49fb7f6155961c62a745a48a0c2e7895d2198964ca5a37007152977520cba490",
+      "sha256": "c7ec040cb6553dfe11a32d1de8ce45570f501144929fd08b71772ac0fcdaf49a",
       "lastmod": "2026-12-31"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "984fbcc47d113c8a4bc80aa63bfe9ac7b2b0fb5a65a66263989800fc99585939",
+      "sha256": "32565b58d871431b9c718fc5a1f07c1dcd253be7cf0144efc26780c0656a1419",
       "lastmod": "2026-12-31"
     },
     "free-museum-days/chicago.html": {
-      "sha256": "39d691d7c1bb6ee745a60d3af71f413cb3f41f490196e490ef9b4818b5601e51",
-      "lastmod": "2026-12-31"
+      "sha256": "ea5cca482dee25b7dc758be97965820d098a2f8cf0ffd8ff6b21f846e9eb7c1c",
+      "lastmod": "2027-01-01"
     },
     "free-museum-days/new-york-city.html": {
-      "sha256": "90af09e64345ded63977bca50812b794018b9bd46dbd9b3ab9cedbca50c5bf84",
-      "lastmod": "2026-12-31"
+      "sha256": "bee10a511bc9d72612f8238dff43d7b97b655a1f5a985d6bc359a5259812e801",
+      "lastmod": "2027-01-01"
     },
     "free-museum-days/houston.html": {
-      "sha256": "8552d1c25b8cfdc7ba4f786788cf1710cc02ac5aa76f7e01dbd17271db692968",
-      "lastmod": "2026-12-31"
+      "sha256": "86ef3a202c92a64bbc735ab9c03eb89d8343263e09ea9ae4d899e1d4726e741b",
+      "lastmod": "2027-01-01"
     },
     "free-museum-days/san-francisco.html": {
       "sha256": "a8f2193cc0225e6abe52a96d50d0ed438043d7d11028f29b72e663875cefbba7",
-      "lastmod": "2026-12-31"
+      "lastmod": "2027-01-01"
     },
     "free-museum-days/los-angeles.html": {
-      "sha256": "2372155c61282c8231f0f5d83f7c2ceea076712b633f6f64157a20b5c6d036a1",
-      "lastmod": "2026-12-31"
+      "sha256": "3449f9e15297e473a551e88384766be8b5b4f2db3cb5ac163c7a7f49540fc02e",
+      "lastmod": "2027-01-01"
     },
     "free-museum-days/denver.html": {
       "sha256": "cb9f946446729c23a1762327e47f3a03dff93c8b283da5fd9f85084f3cc539ef",
-      "lastmod": "2026-12-31"
+      "lastmod": "2027-01-01"
     },
     "theme-parks/disneyland-with-small-kids.html": {
       "sha256": "18743ce9ab4d5f693df45a4bb028ca446b4a4db8c8818a3a5b9da99a924cac6d",
@@ -582,8 +586,8 @@
       "lastmod": "2026-12-30"
     },
     "theme-parks/dollywood-with-small-kids.html": {
-      "sha256": "ea065fd55ce23e3daa8fd23a623f34465e5408c98931cab2275e92378e1a6a56",
-      "lastmod": "2026-12-30"
+      "sha256": "add83775341e41edceb4ecc9a2e17c8d52c318b9721b4fbb2011aa9b95d55739",
+      "lastmod": "2027-01-01"
     },
     "theme-parks/cedar-point-with-small-kids.html": {
       "sha256": "bcd1be9c617b19ea777660a4fff6037a07a26738a34c36fa92fc7e3a3767417d",
@@ -598,11 +602,11 @@
       "lastmod": "2026-12-31"
     },
     "flying-with-a-baby/delta.html": {
-      "sha256": "846394eb7e7495a49a8cd5306e12240549a203cf0536cbe6f865e44a705ba808",
+      "sha256": "66e558ed8c86a51c9821383cc7d7a17e0c4480d9cc58aead235c75d7c9927f24",
       "lastmod": "2026-12-31"
     },
     "flying-with-a-baby/southwest.html": {
-      "sha256": "89165dc2512cb6edf6b43e0c5db71d57b14e7fd55cef0117757ac5b6421a174e",
+      "sha256": "f5b182e84d4c550398847324ae65376c5c108bee55f943c83844a42c04cf89b7",
       "lastmod": "2026-12-31"
     },
     "flying-with-a-baby/frontier.html": {
@@ -622,24 +626,24 @@
       "lastmod": "2026-12-27"
     },
     "things-to-do/orlando-with-kids.html": {
-      "sha256": "41390f0df0114697b3bea16f1a4b5c5471c32de797b90e58d1991677b7e01008",
-      "lastmod": "2026-12-31"
+      "sha256": "2363373727899e8156799e19f918790dfbe40bd0d8f83a9ead45f274dd4a3e74",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/washington-dc-family-hotels.html": {
       "sha256": "f07520a1cb1b0b97fae72b878f63f81d4f7c0179c4927469e526f551271b1893",
       "lastmod": "2026-12-27"
     },
     "family-itinerary/washington-dc-with-kids.html": {
-      "sha256": "6dcf50cde0d5ab8aac45188fcd5d944240ec18fdb0f6154297de7bdfa4700111",
-      "lastmod": "2026-12-31"
+      "sha256": "40fd29fdd259fff8a63c62a5d8888642e38f16e761f03ed2183345e3e0a9a9ba",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/boston-family-hotels.html": {
       "sha256": "670a2fd119312c16e29645c93796755106cc2ac5ffe72f7ad1b5843ded84622a",
       "lastmod": "2026-12-25"
     },
     "family-itinerary/boston-with-kids.html": {
-      "sha256": "ccd1b9762776517163564260274f9d2fbfcdbad956f53e7775327ad44fd9e588",
-      "lastmod": "2026-12-30"
+      "sha256": "68223afe453582cd3bb59b221a6f7604bf101ccd0ae158623dec60518e38a21c",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/puerto-vallarta-family-resorts.html": {
       "sha256": "7585980b8d22b50d2677bd9c247010e6631fbcf1993663a94d0c658f04b8be8f",
@@ -698,72 +702,72 @@
       "lastmod": "2026-12-30"
     },
     "things-to-do/chicago-with-kids.html": {
-      "sha256": "02f8415bc72e0e9b454fd92d5319e18f27cff872343fe24f8825532b6343b3aa",
-      "lastmod": "2026-12-31"
+      "sha256": "b6095171389a243e7d3ae1524bede73f3210507c81cb8bde62c0e5cf0647bcbc",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/chicago-with-kids.html": {
       "sha256": "73df6c2bb0d1741d10c282848af6479b9cda319c569b31a01546a1dd20e9e12e",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/chicago-with-kids.html": {
-      "sha256": "68d2c958f088b2f100fb183d4294141f1c291c623195fbfa27ee7bb2294ee4e3",
-      "lastmod": "2026-12-31"
+      "sha256": "fbbd91039e1f610e7e21278257a6a0d6169899b5db38333bf423b0a29f7f11ed",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/san-antonio-with-kids.html": {
-      "sha256": "3bdc2943028ed10ce2238e8e8d07b5a5490190666a34c5bde9c09cc30f6b5f4f",
-      "lastmod": "2026-12-31"
+      "sha256": "1498d75150256fddb43d72971abbee30d5eb79c7c415a0be4bbc4548d2d16802",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/san-antonio-with-kids.html": {
       "sha256": "498374910543cfc1761158bfc958a4086f1f3a2a9d3e91661c75aa97dca42e78",
       "lastmod": "2026-12-31"
     },
     "family-itinerary/san-antonio-with-kids.html": {
-      "sha256": "37d57938d5b3b9ceebd065c4a3dbd9012cc13ff401e2ef5948e407ca7f509743",
-      "lastmod": "2026-12-31"
+      "sha256": "64a2e8bd81341cd063dbc110c85d136de0a595646fee739bad567829ad41b08c",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/san-diego-with-kids.html": {
-      "sha256": "ab7c617a045188f8b9f43a76e54a2da040b8589cf0166560cae037e672b58915",
-      "lastmod": "2026-12-31"
+      "sha256": "b59ed1840faada0524339f70f0ad31b692231ba69dfb0754daafd08964353416",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/san-diego-with-kids.html": {
       "sha256": "3cbd3e0cc7d04a869f0699d00fc39ea23911af929aead2bc8f22dde63501e043",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/san-diego-with-kids.html": {
-      "sha256": "dd963ba43255ac15216fd3bb39058eaf877cb5852b36efe409890e261660f4a9",
-      "lastmod": "2026-12-31"
+      "sha256": "54e0f63f77c7b338077eb3913c27b57345939b16568aaee9ced0aecd12d50686",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/las-vegas-with-kids.html": {
-      "sha256": "0eea1bdab2f250f220f877076bef66f4fd5f47863882735256d284e86ff4cafc",
-      "lastmod": "2026-12-31"
+      "sha256": "25926fdb1ecc4091e954f3926df59be7449711200214ed97b6b20cd6d80c601a",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/las-vegas-with-kids.html": {
       "sha256": "c48211db5661b40dff2e78dd43ef22e27d100939cd025324e5374bea2f4c6f93",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/las-vegas-with-kids.html": {
-      "sha256": "cb6be810873ff172bab18e2d95db8b83b050d1a1c00334fb1f2e0b913c976bb7",
-      "lastmod": "2026-12-31"
+      "sha256": "21831d3b6a5f9713eb0174aad3e30a8b21fe4aff9a7d480dfaf046aafce236cf",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/new-york-city-with-kids.html": {
-      "sha256": "ca8126a62a69c973a4c52550ea7734640fa080c501f802eb348de44c97baeabf",
-      "lastmod": "2026-12-31"
+      "sha256": "76e08b0a2e40cbae69e37084255a5be9054a900f5541511086a0d63202add6fc",
+      "lastmod": "2027-01-01"
     },
     "where-to-stay/new-york-city-with-kids.html": {
       "sha256": "5f28a5867c0ac79b69b5a021a055dc41c9fb5062ff5a41196c71e93e44d11519",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/new-york-city-with-kids.html": {
-      "sha256": "420dbe61c22c6d245c571aede5babd6a32b197074f68d0e4f073e91988ecf1ea",
-      "lastmod": "2026-12-31"
+      "sha256": "b49a27fc8aee4c59156c78f6dc39868d4372727ef801568547506b094924c87b",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/chicago-with-teens.html": {
-      "sha256": "481cc69a3b708ede5312af50f57215b3ca7cb54498d9c58eec10dbdef563afc5",
-      "lastmod": "2026-12-30"
+      "sha256": "d648d3d9776e9f4c39d81cd8d34168c5efe53dc6ba498b8a87e6c881d6085f9e",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/las-vegas-with-teens.html": {
-      "sha256": "58351e11a89b912213c46684f77e16be47a962eddf668d43cf7577633a59ab03",
-      "lastmod": "2026-12-30"
+      "sha256": "7097bd1c45ef917d553dc62dbb352a80ee2e85d8a94742733fb3ba248ae0b158",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/new-york-city-with-teens.html": {
       "sha256": "dea987eca7c384bea3819c082300afd55872bef78083198fa147d5f4acf52974",
@@ -774,8 +778,8 @@
       "lastmod": "2026-12-30"
     },
     "things-to-do/san-diego-with-toddlers.html": {
-      "sha256": "2ccf6187ec8ea41a56728dfa0d188e2044a89f29d0c98138999c7e7607bcb97b",
-      "lastmod": "2026-12-30"
+      "sha256": "24b024c97646d7b7f2e9361660573c3f2f6156c68ff8eea048b48013d2ccfd15",
+      "lastmod": "2027-01-01"
     },
     "things-to-do/san-antonio-with-teens.html": {
       "sha256": "4b0142e6e4d4834013b87dba0b38f98f76655bb743e0411806b9221ff073e810",

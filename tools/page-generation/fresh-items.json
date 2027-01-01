@@ -2227,6 +2227,35 @@
       ]
     },
     {
+      "id": "san-diego-auto-show-2027",
+      "type": "event",
+      "city": "San Diego",
+      "title": "San Diego Auto Show: kids 12 and under free Sun, Jan 3",
+      "when": "Friday, January 1 to Sunday, January 3, 2027 at the San Diego Convention Center. Hours: Friday and Saturday 10 a.m. to 9 p.m.; Sunday, January 3 (Family Day), 10 a.m. to 6 p.m. The entrance closes one hour before closing.",
+      "cost": "Per ticket: adults 13 to 61 $18, seniors 62 and up $15, kids 7 to 12 $12, kids 6 and under free; the show says there are no extra fees for e-tickets. Two adults and two kids 7 to 12: $60 on Friday or Saturday, $36 on Sunday, January 3, when kids 12 and under get in free with an adult (the tickets page gives no limit on kids per adult): you save $24 (40%). With kids 6 and under, two adults pay $36 any day, so Sunday saves nothing. The ACE garage at the center is $25 more (not included).",
+      "booking": "Tickets are sold online only (no box office). Same-day re-entry with a hand stamp.",
+      "family": "Strollers are welcome every day. The Green Line trolley stops across Harbor Drive from the center. The show's visit page lists no food or kids activities.",
+      "official_url": "https://www.sdautoshow.com/tickets",
+      "source_label": "San Diego International Auto Show tickets page (prices and Family Day)",
+      "more_sources": [
+        {
+          "label": "plan your visit",
+          "url": "https://www.sdautoshow.com/attend"
+        }
+      ],
+      "observed_on": "2026-12-31",
+      "starts_on": "2026-12-31",
+      "sort_on": "2027-01-03",
+      "expires_on": "2027-01-03",
+      "third_party": false,
+      "post": {
+        "when": "Fri Jan 1 to Sun Jan 3, Convention Center. Sun is Family Day, 10am-6pm.",
+        "cost": "2 adults + 2 kids 7-12: $60 Fri-Sat, $36 Sun (save $24, 40%). Kids under 7: 2 adults pay $36 any day.",
+        "catch": "Sunday closes at 6pm. Tickets online only; parking $25 extra.",
+        "top_cost": "2 adults + 2 kids 7-12: $60 Fri-Sat, $36 Sun Jan 3 (save $24, 40%); parking $25 extra"
+      }
+    },
+    {
       "id": "san-diego-cabrillo-national-parks-free-days-2027",
       "type": "news",
       "city": "San Diego",
@@ -2732,71 +2761,36 @@
       "id": "dc-building-museum-roller-rink-2026",
       "type": "event",
       "city": "Washington, DC",
-      "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, open Dec 22 and 23",
-      "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m., and is adding Tuesday, December 22 and Wednesday, December 23. Closed December 25. No hours are posted for December 24 or January 1. Its notice also adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
+      "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, to Jan 10",
+      "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. No hours are posted for January 1.",
       "cost": "About $74 for 2 adults and 2 kids with skates (estimate): $15 adults, $12 youth and seniors, $5 skate rental each. Bring your own skates and it's about $54. The museum doesn't say which ages count as youth, and we saw no tax or fee details. The ticket also covers the museum's exhibitions.",
       "booking": "One 45-minute skate session per ticket. Everyone skating signs a waiver, and skate sizes and availability may vary.",
-      "family": "It's indoors, so it works in rain or cold. Kids 6 and under need a chaperone on the rink; Mommy Poppins, a local guide, lists it for ages 3 and up. A parent or guardian must come with anyone 18 or under.",
+      "family": "It's indoors, so it works in rain or cold. The museum's rink page: kids 6 and under need a chaperone on the rink with them, and anyone 18 or under must come with a parent or guardian. It gives no minimum age.",
       "official_url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
-      "source_label": "National Building Museum, holiday announcement",
+      "source_label": "National Building Museum, holiday announcement (read Dec 21)",
       "more_sources": [
         {
-          "label": "National Building Museum: roller rink (read Dec 17)",
+          "label": "National Building Museum: roller rink (read Dec 31)",
           "url": "https://nbm.org/great-hall-roller-rink/"
         },
         {
           "label": "DowntownDC listing (read Dec 17)",
           "outside": true,
           "url": "https://www.downtowndc.org/events/great-hall-roller-rink/"
-        },
-        {
-          "label": "Mommy Poppins listing (read Dec 17)",
-          "outside": true,
-          "url": "https://mommypoppins.com/washington-dc-kids/event/events/great-hall-roller-rink-at-the-national-building-museum"
         }
       ],
-      "observed_on": "2026-12-21",
+      "observed_on": "2026-12-31",
       "starts_on": "2026-12-17",
       "sort_on": "2026-12-22",
       "expires_on": "2027-01-10",
       "third_party": false,
       "post": {
-        "when": "Open Tue Dec 22 and Wed Dec 23, then usually Thu to Mon through Jan 10; closed Dec 25.",
+        "when": "Usually Thu to Mon through Jan 10. Call first about Jan 1.",
         "cost": "About $74 for 4 with skates (est.): $15 adults, $12 youth, $5 skates.",
-        "catch": "45-minute sessions. Ages 3 and up, says Mommy Poppins. A parent must come along.",
+        "catch": "45-minute sessions. Kids 6 and under need an adult on the rink; 18 and under, a parent or guardian along.",
         "chip": "It's indoors, so it works in rain or cold. The ticket covers the museum's exhibitions too."
       },
       "changes": [
-        {
-          "from_on": "2026-12-23",
-          "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, open Dec 23",
-          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m., and is also opening on Wednesday, December 23. Closed December 25. No hours are posted for December 24 or January 1. Its notice also adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
-          "post": {
-            "when": "Open Wed Dec 23, then usually Thu to Mon through Jan 10; closed Dec 25."
-          }
-        },
-        {
-          "from_on": "2026-12-24",
-          "title": "Indoor roller rink at DC's National Building Museum: about $74 for 4, to Jan 10",
-          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. Closed December 25. No hours are posted for December 24 or January 1. Its notice adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
-          "post": {
-            "when": "Usually Thu to Mon through Jan 10; closed Dec 25. Call about Dec 24, 29, 30 and Jan 1."
-          }
-        },
-        {
-          "from_on": "2026-12-26",
-          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. No hours are posted for January 1. Its notice adds \"28\" as a Tuesday and \"29\" as a Wednesday, which don't match the calendar, so call before going December 29 or 30.",
-          "post": {
-            "when": "Usually Thu to Mon through Jan 10. Call first about Dec 29, 30 and Jan 1."
-          }
-        },
-        {
-          "from_on": "2026-12-31",
-          "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m. No hours are posted for January 1.",
-          "post": {
-            "when": "Usually Thu to Mon through Jan 10. Call first about Jan 1."
-          }
-        },
         {
           "from_on": "2027-01-02",
           "when": "To Sunday, January 10, 2027, at the National Building Museum, 401 F Street NW. The museum normally opens Thursday to Monday, 10 a.m. to 5 p.m.",

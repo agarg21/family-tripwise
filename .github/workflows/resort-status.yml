@@ -11,12 +11,12 @@ on:
     - cron: "41 17 * * *"
     - cron: "31 18 * * *"
     - cron: "13 19 * * *"
-    # S7 morning pilot (owner D86): 8:31 and 9:06 am EST; 12:31 and 13:06 UTC cover EDT (from March 8). The reader reads only 8:00-9:45 ET, five Eastern resorts, into
+    # S7 morning pilot (owner D86): 9:16 and 9:31 am EST; 13:16 and 13:31 UTC cover EDT (from March 8). The reader reads only 9:10-9:45 ET (after first lift), five Eastern resorts, into
     # resort-status-morning.json (no page reads it yet), so a late run does nothing and no deploy starts.
+    - cron: "16 14 * * *"
+    - cron: "31 14 * * *"
+    - cron: "16 13 * * *"
     - cron: "31 13 * * *"
-    - cron: "6 14 * * *"
-    - cron: "31 12 * * *"
-    - cron: "6 13 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
