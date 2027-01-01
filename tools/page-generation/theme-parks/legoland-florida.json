@@ -3,7 +3,7 @@
   "slug": "legoland-florida",
   "park": "LEGOLAND Florida",
   "resort": "LEGOLAND",
-  "place": "Near Orlando, Florida",
+  "place": "Winter Haven, near Orlando",
   "read": "2026-12-31",
   "adds": "LEGOLAND's list of closed rides, with dates, taken out of the count for each height. The height guides we read list neither the January closures, nor Safari Trek's 34-inch minimum, nor the two DUPLO rides that turn away babies in arms.",
   "title": "LEGOLAND Florida Height Requirements and Closed Rides",
@@ -155,7 +155,9 @@
       "min": 40,
       "with14": 52,
       "note": "companion must be 52 in or taller",
-      "tall": 52
+      "tall": 52,
+      "short": "companion must be 52 in or taller",
+      "until": 52
     },
     {
       "name": "Coastersaurus",
@@ -248,9 +250,9 @@
   "closures_line": "More rides can close without notice.",
   "bullets": [
     "<strong>Not open every day:</strong> LEGOLAND says it <a href=\"https://florida-support.legoland.com/hc/en-us/articles/360000115251-What-are-the-LEGOLAND-Florida-Resort-Theme-Park-hours-of-operation\">closes on some Wednesdays</a>. Check its <a href=\"https://www.legoland.com/florida/plan-your-visit/planning-tools/opening-hours/\">calendar</a> before you book.",
-    "<strong>Babies in arms</strong> can't ride the DUPLO Train or DUPLO Tractor. The carousel and NINJAGO The Ride list no such rule, so ask there.",
-    "<strong>Ticket from age 2:</strong> $129 each at the gate, or $516 for a family of 4 with both kids 2 or older. <a href=\"#ticket-title\">Online cost less</a> when we checked on Dec 31, 2026.",
-    "<strong>Stroller:</strong> bring yours, or rent a double for $35 plus tax. Parking starts at $35 plus tax."
+    "<strong>Babies in arms</strong> can't ride the DUPLO Train or DUPLO Tractor. On other rides, ask first.",
+    "<strong>Ticket from age 2:</strong> $129 each at the gate, or $516 for a family of 4 with both kids 2 or older. <a href=\"#ticket-title\">Online tickets were cheaper</a> when we checked on Dec 31, 2026. Parking starts at $35 plus tax.",
+    "<strong>Stroller:</strong> bring yours, or rent a double for $35 plus tax."
   ],
   "stroller": {
     "title": "Strollers: rent or bring?",
@@ -309,7 +311,7 @@
         ]
       ]
     ],
-    "note": "Online tickets cost less than the gate when we checked on Dec 31, 2026, so compare both for your date. The ticket includes the SEA LIFE aquarium next door. Parking starts at $35 plus tax and varies by date."
+    "note": "Online tickets were cheaper than the gate when we checked on Dec 31, 2026, so compare both for your date. The ticket includes the SEA LIFE aquarium next door. Parking starts at $35 plus tax and varies by date."
   },
   "dated_notes": [
     {
@@ -545,7 +547,7 @@
       "copy": "2026-10-26"
     }
   ],
-  "older_panel": "With a companion (14 or older on most rides)",
+  "older_panel": "With a companion (usually 14+)",
   "panel_notes": {
     "29": "A baby in arms can't ride the DUPLO Train. The other two list no baby rule, so ask there."
   },

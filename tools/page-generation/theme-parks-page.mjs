@@ -130,7 +130,7 @@ ${x.next ? `              <div class="height-next">
 ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y, short: y.early, until: undefined } : y)), x.next)}
               </div>
 ` : ""}              </div>${shut.length ? `
-              <p class="height-all"><strong>On ${e(r.resort)}'s closed list, so not counted:</strong> ${shut.map((y) => e(y.name)).join(", ")}. <a href="#closed-title">See ${closing.length === 1 ? "the closure" : `all ${closing.length} closures`}</a> (list read ${e(mdy(listRead))}).</p>` : ""}${r.by_age ? `
+              <p class="height-all"><strong>On ${e(r.resort)}'s closed list, so not counted:</strong> ${shut.map((y) => e(y.name)).join(", ")}. <a href="#closed-title">See ${closing.length === 1 ? "the closure" : `all ${closing.length} closures`}</a>.</p>` : ""}${r.by_age ? `
               <p class="height-all"><strong>${e(r.by_age.head)}:</strong> ${e(r.by_age.text)}</p>` : ""}${asks.length ? `
               <p class="height-all"><strong>${e(r.ask.head)}:</strong> ${asks.map((y) => `${e(y.name)} (${y.min}&nbsp;in)`).join(", ")}. ${e(r.ask.text)}</p>` : ""}
             </div>`;
@@ -237,7 +237,7 @@ ${months.map((m) => { const [o, on] = cell(m.open, "None"), [x, xn] = cell(m.clo
           <div>
           <p class="eyebrow">${e(r.place)} · Theme park</p>
           <h1>${e(r.h1)}</h1>
-          <p>${e(r.lead)}${o.shut.length ? ` ${o.shut.length} ${o.shut.length === 1 ? "is" : "are"} closed: <a href="#closed-title">see&nbsp;which</a>.` : ""}</p>
+          <p>${e(r.lead)}${o.shut.length ? ` ${o.shut.length} ${o.shut.length === 1 ? "is" : "are"} on the closed list: <a href="#closed-title">see&nbsp;which</a>.` : ""}</p>
           <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(mdy(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
           </div>
           <!--park-hero-photo-->

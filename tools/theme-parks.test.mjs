@@ -179,9 +179,9 @@ test("LEGOLAND Florida: heights as posted, and a ride on the closed list leaves 
   assert.deepEqual(shut("2027-01-19").slice(3), ["Safari Trek", "AQUAZONE Wave Racers"]);
   assert.deepEqual(shut("2027-02-01"), shut("2026-12-31"));
   const day = (d) => themeParkPage(r.slug, d);
-  assert.match(day("2026-12-31"), /id="rides-h36">[\s\S]*?13 of 20 open rides[\s\S]*?Royal Joust <small>ages 4 to 12 only<\/small> <small class="height-closing">closes January 4–15, 2027<\/small>[\s\S]*?On LEGOLAND's closed list, so not counted:<\/strong> DUPLO Tractor, Battle of Bricksburg, Pirate River Quest\. <a href="#closed-title">See all 6 closures<\/a> \(list read Dec 31, 2026\)/);
-  assert.match(day("2026-12-31"), /3 are closed: <a href="#closed-title">/);
-  assert.match(day("2027-01-05"), /5 are closed: <a/);
+  assert.match(day("2026-12-31"), /id="rides-h36">[\s\S]*?13 of 20 open rides[\s\S]*?Royal Joust <small>ages 4 to 12 only<\/small> <small class="height-closing">closes January 4–15, 2027<\/small>[\s\S]*?On LEGOLAND's closed list, so not counted:<\/strong> DUPLO Tractor, Battle of Bricksburg, Pirate River Quest\. <a href="#closed-title">See all 6 closures<\/a>\./);
+  assert.match(day("2026-12-31"), /3 are on the closed list: <a href="#closed-title">/);
+  assert.match(day("2027-01-05"), /5 are on the closed list: <a/);
   // Where LEGOLAND sets a height for the companion, the page says it with the rule.
   const tall = [...r.any_height[park], ...r.rides].filter((x) => x.tall);
   assert.deepEqual(tall.map((x) => x.name), ["The Grand Carousel", "NINJAGO The Ride", "DUPLO Train", "Galacticoaster", "Unikitty's Disco Drop", "Masters of Flight"]);
