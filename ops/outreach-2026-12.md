@@ -1,6 +1,6 @@
 # Outreach tracker, Dec 2026 (R3, OWNER D66)
 
-Outlet and article only; no names or email addresses (public repo). Reply: none / declined / data request / placed.
+Outlet and article only; no names or email addresses (public repo). Reply: none / declined / data request / placed. From January 2027: ops/outreach-2027-01.md.
 
 | Sent | Outlet | Target article | Offer | Our URL | Reply | Placement | Link rel | In GSC Links |
 |---|---|---|---|---|---|---|---|---|
@@ -15,18 +15,20 @@ Follow-ups: 2026-12-14, no reply from either outlet; Rhea drafted one short foll
 2026-12-18: Orlando Parenting pitch (Christmas Day 2026 list, holidays/orlando-christmas-with-kids.html) drafted in the owner's Gmail Drafts; not sent. They publish their Christmas Day list on Dec 25, so it is useful only if sent before then. Sent 2026-12-22 (owner OK "go for it", sent by the owner session) after two lines were updated to the live page: meals ≈ $159-$304 for 4 with tax and tip, Gatorland 'call first'; read dates Dec 14-21. Bounced 2026-12-22 (address not found); the magazine's own masthead lists a different general inbox. Resent 2026-12-22 to the masthead's general inbox (owner OK "yes"), same text.
 Next: Little Brits Abroad, San Diego Family Magazine (each after owner OK).
 
-## Finding 1: Black Friday pass prices (D73), drafted 2026-12-28 ET, NOT SENT
+## Finding 1: Black Friday pass prices (D73), drafted 2026-12-28 ET; 2 rewritten and waiting for the owner, 5 held
 
-Our URL for every row: findings/theme-park-passes-black-friday-prices.html. Page and CSV checked live that day; each target article opened and read. Drafts emailed to hello@familytripwise.com; each needs the owner's OK. When one is sent, add the date in the first column.
+Our URL for every row: findings/theme-park-passes-black-friday-prices.html. Each target article was opened and read on Dec 28. The angles below are the Dec 28 drafts.
 
 | Sent | Outlet | Target article | Angle | Reply | Placement | Link rel | In GSC Links |
 |---|---|---|---|---|---|---|---|
-| | ThrillZing | Season pass Black Friday deals 2026 | Their FAQ says Black Friday is the cheapest time for most chains, SeaWorld included; ours: 0 of 6 cheaper than the presale | | | | |
-| | Deep Arrival | Sesame Place Philadelphia 2027 pass (Dec 23) | Bronze pass $103.50, then $119.25, then their $126; they already link to our LEGOLAND New York page | | | | |
-| | Whistle While You Work | Busch Gardens Tampa from Orlando | Their Nov 10 presale price ($89.99) and what it did next: $94.99, $104.99 | | | | |
-| | Fresh Calendars | SeaWorld Black Friday 2026 price tables | Presale, Black Friday and December reads, 31-row CSV | | | | |
-| | ClickOrlando (WKMG) | Central Florida Black Friday deals (Nov 25) | Florida version: SeaWorld Orlando unchanged at $104.99, Busch Gardens Tampa up | | | | |
-| | We Walk San Antonio | San Antonio Black Friday theme park deals | Local version: SeaWorld San Antonio $91.99 in presale and sale | | | | |
-| | Pirates & Princesses (web form) | Florida Black Friday deals (Nov 18) | SeaWorld Orlando unchanged, Busch Gardens Tampa up, LEGOLAND New York down | | | | |
+| held to Nov 2027 | ThrillZing | Season pass Black Friday deals 2026 | Their FAQ says Black Friday is the cheapest time for most chains, SeaWorld included | | | | |
+| not logged as sent (Dec 31) | Deep Arrival | Sesame Place Philadelphia 2027 pass (Dec 23) | Bronze pass $103.50, then $119.25, then their $126; they already link to our LEGOLAND New York page | | | | |
+| not logged as sent (Dec 31) | Whistle While You Work | Busch Gardens Tampa from Orlando | Their Nov 10 presale price ($89.99) and what it did next: $94.99, $104.99 | | | | |
+| held to Nov 2027 | Fresh Calendars | SeaWorld Black Friday 2026 price tables | Presale, Black Friday and December reads, 31-row CSV | | | | |
+| held to Nov 2027 | ClickOrlando (WKMG) | Central Florida Black Friday deals (Nov 25) | Florida version: SeaWorld Orlando unchanged at $104.99, Busch Gardens Tampa up | | | | |
+| held to Nov 2027 | We Walk San Antonio | San Antonio Black Friday theme park deals | Local version: SeaWorld San Antonio $91.99 in presale and sale | | | | |
+| held to Nov 2027 | Pirates & Princesses (web form) | Florida Black Friday deals (Nov 18) | SeaWorld Orlando unchanged, Busch Gardens Tampa up | | | | |
 
 Not drafted: Haunted Attraction Network (waiting for a reply to the Dec 27 correction); Attractions Magazine and park.fan (their pages blocked our check, so the articles weren't read); San Diego Mamas (no editorial contact found, sells these passes as an affiliate).
+
+Status 2026-12-31 (owner decision 2026-12-29, docs/plan/black-friday-pass-prices-2027-01.md): the page was corrected from 6 parks to 4 (c4d845dc), so Rhea's 7 drafts are void; don't send them. Whistle While You Work and Deep Arrival were rewritten by the owner session and wait for the owner to send; whoever sends logs the date above, then one follow-up after 7 days. The other five are held until early November 2027.

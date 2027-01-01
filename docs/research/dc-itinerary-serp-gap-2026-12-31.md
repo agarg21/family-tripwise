@@ -22,3 +22,18 @@ Next: DC step 2a (Capitol Hill swap), then 2b, one transaction each; no title ch
 | https://www.loc.gov/static/portals/visit/ (copy of 2026-12-15 18:50Z, read 2026-12-31) | "Free timed-entry tickets are required to enter the Library's Thomas Jefferson Building"; available 30 days ahead, same-day online at 9 a.m. ET; Monday and Sunday closed; two schedules (Tue-Sat 10-5 vs Thu to 8 p.m.): not used beyond closed days; closed "select federal holidays" (no dates); no age rule, no stroller or family text | new |
 
 Used: one "Capitol Hill for any day" swap card (Botanic Garden free, no tickets, Conservatory 10-5 daily, good for rain; Library timed tickets, closed Sun/Mon and "select federal holidays") and a dated "Capitol Hill facts" sources line. Not claimed: Capitol tours (visitthecapitol.gov not read), walking times, stroller practicality, Library hours beyond closed days, holiday dates.
+
+## Step 2b read (2026-12-31 ~23:15 ET): a Metro stop per day, Zoo-day food
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| https://nationalzoo.si.edu/visit/parking-directions (copy of 2026-12-31 10:50Z, read 2026-12-31) | Main pedestrian entrance "about halfway between the Woodley Park-Zoo/Adams Morgan and Cleveland Park stations"; both "accessible and located about a half mile away"; "a moderate uphill walk from the Woodley Park-Zoo stop"; Cleveland Park recommended "for the best accessibility"; D70 bus (formerly L2) stops at the main entrance on Connecticut Avenue. No lines named. | new on this page (page had no station line) |
+| https://nationalzoo.si.edu/visit/food (read 2026-12-31) | Elevation Burger at Mane Grill, Lion-Tiger Hill, "Opens at 10:30 a.m."; Sbarro, Panda Plaza, "Opens at 9 a.m."; Zoo Market Cafe & Deli, hours vary; food trucks vary; "Visitors are welcome to bring their own food and snacks". No winter or seasonal note. | new |
+| https://airandspace.si.edu/visit/museum-dc/directions (read 2026-12-31) | "The closest stations are L'Enfant Plaza (use Exit A)"; "From Exit A, it is about a 10 minute walk"; Blue, Yellow, Orange, Silver and Green lines nearby. | new |
+| naturalhistory.si.edu/visit (Dec 4 read, not re-read) | closest: Federal Triangle | kept with its date |
+
+Not used: nationalzoo.si.edu 2020 winter-guide article (older than the visit pages). Walking times are the venues' own words, not tested. American History's station not read (Day 3's main stop is Air and Space).
+
+## Step 3 (2027-01-01, links in plain words)
+
+Met, no edit: the DC hotel page ("3-day family itinerary", city nav "Family itinerary"), room-setup page ("Washington, DC itinerary with kids"), Christmas page ("A Washington, DC day plan with kids") and ski page (city nav) already link it. DC has no things-to-do page.

@@ -1005,10 +1005,10 @@ export const activityPages = {
         setting: "Outdoor museum with timed admission",
         timeEstimate: "60-90 min",
         familyAdmissionEstimate: "From ≈ $53-$63 for 4 in 2027",
-        costBasis: "From $21 adult, $10.50 ages 7-17, plus a ticket fee; its pages differ on whether age 6 is free. Until Dec 31, 2026: ≈ $63-$75 by day",
+        costBasis: "From $21 adult, $10.50 ages 7-17, plus a ticket fee; its pages differ on whether age 6 is free",
         inclusions: "Base admission for two adults and the age-10 child; the higher figure also counts a youth ticket at age 6.",
         exclusions: "Ticket fee, tours, parking, transport and food.",
-        currentCheck: "Open 3-11 p.m. Sept-May, last entry 10 p.m. Confirm the age-6 ticket. Daytime tickets in 2026: 3-5 p.m., last entry 4:30",
+        currentCheck: "Open 3-11 p.m. Sept-May, last entry 10 p.m. Confirm the age-6 ticket",
         evidenceClass: "Official admission page",
         confidence: "High for posted prices; medium for age 6",
         unknowns: "Age 6 ticket, ticket fee and the price for your time.",
@@ -2021,6 +2021,7 @@ export const itineraryPages = {
         { label: "Architecture boat tour", text: "Wendella's 45-minute river tour: $28 ages 13 and up, $14 ages 4 to 12, under 4 free, so ≈ $84 for 2 adults and kids 6 and 9. Any taxes and fees not stated. Heated cabin; Chicago's tourism board says Wendella sails all year. Daily times, Christmas and New Year's Day sailings not confirmed.", source: "https://wendellaboats.com/products/45-minute-chicago-river-architecture-tour", sourceLabel: "Wendella 45-minute tour", checked: "December 17, 2026" },
         { label: "Boat tour with a stroller", text: "Foldable strollers can be stored on board. Wendella's Michigan Avenue dock has 62 steps and no elevator; its West Dock is step-free. We could not confirm which one winter tours use, so ask first. Wendella has no accessible (ADA) pickups from December 1 to March 1.", source: "https://wendellaboats.com/blogs/news/chicago-architecture-tour-with-kids", sourceLabel: "Wendella tours with kids", checked: "December 18, 2026" },
         { label: "Architecture Center river cruise", text: "From $57 a person, 90 minutes. Its 2026 season is March 15 to December 20; no 2027 dates posted. Its FAQ (read November 8, 2026) advises against it under age 12.", source: "https://www.architecture.org/city-tours/river-cruise", sourceLabel: "River cruise page", checked: "December 17, 2026" },
+        { label: "Lunch on each day", text: "Children's Museum: eat in its snack spots; its dining partner is Chef Art Smith's Reunion next door on Navy Pier, 20% off food and non-alcoholic drinks with a museum ticket (gratuity included). Its page doesn't say if you can bring lunch. Lincoln Park Zoo: Park Place Café, open year-round, 11 a.m. to 3 p.m. daily; the other cafés are seasonal. Art Institute: The Café, lower level of the Rubloff Building, 11:30 to 4, closed Tuesdays, kids menu; a museum ticket is needed and outside food isn't allowed. No prices listed.", source: "https://www.lpzoo.org/visit/shopping-dining/", sourceLabel: "Zoo dining (the other two pages are in Sources)", checked: "January 1, 2027" },
         { label: "CTA trains", text: "110 of 146 CTA rail stations are accessible. Check elevator status on the day: an outage changes a stroller route.", source: "https://www.transitchicago.com/accessibility/default.aspx", sourceLabel: "CTA accessible transit", checked: "December 9, 2026" },
         { label: "Lakefront Trail", text: "Separate 18-mile bike and 18.5-mile walking trails, Ardmore Ave. to 71st St. Repairs continue as weather allows; still to finish on Nov 25: Roosevelt to Monroe, Oak St. Beach to North Ave.", source: "https://www.chicagoparkdistrict.com/lakefront-trail", sourceLabel: "Lakefront Trail page", checked: "December 8, 2026" }
       ]
@@ -2042,18 +2043,18 @@ export const itineraryPages = {
     dayPlans: [
       ["One-day first look", "Short visits, train stopovers, and families who want one easy Chicago day", [
         ["First", "Chicago Children's Museum at Navy Pier (2 to 3 hours; " + chicagoHoliday.firstStop + " use Lincoln Park Zoo, free and open every day. With kids over 9, use the Field Museum."],
-        ["Then", "Lunch, then a hotel break or nap. Keep this even if the morning runs long."],
+        ["Then", "Lunch next door at Chef Art Smith's Reunion on Navy Pier (20% off food with your museum ticket), then a hotel break or nap. Inside, eat in the museum's snack spots."],
         ["Last", "A short walk or simple dinner near your hotel. This is the first thing to drop if arrival, weather or the museum runs long."]
       ], "Stop after the main stop and an easy finish. A second museum, a cross-city detour, or a late fixed ticket is the first removal."],
       ["Two-day first trip", "Most first-time families", [
         ["Day 1: Children's Museum", "Follow the one-day plan. Keep dinner and the evening close to your hotel."],
-        ["Day 2: Lincoln Park Zoo", "Free entry, open every day from 10 a.m. Add the neighborhood if energy lasts, and leave earlier from Nov 19 to Jan 3 (gates close 3:30 p.m.). Swaps: Field or Shedd on Museum Campus, Griffin MSI in Hyde Park, or a teen's pick."],
+        ["Day 2: Lincoln Park Zoo", "Free entry, open every day from 10 a.m.; gates close 3:30 p.m. from Nov 19 to Jan 3. Lunch: Park Place Café, the zoo café open all year, 11 to 3 daily. Swaps: Field or Shedd on Museum Campus, Griffin MSI in Hyde Park, or a teen's pick."],
         ["Keep one break", "Protect one hotel return, slow meal or free block. If Day 1 runs late, drop the Day 2 evening plan before you cut food or rest."]
       ], "Stay in one part of the city on Day 2. Don't try to combine Museum Campus, Lincoln Park, Hyde Park and Navy Pier."],
       ["Three-day balanced trip", "Families with three calendar days who first count whether Day 1 is partial or all three days are full", [
         ["First: count the full days", "A late arrival means Day 1 is partial, so use the first plan below. Otherwise use the second."],
         ["If Day 1 is partial", "Day 1 is an easy arrival near your hotel. Day 2 is the Children's Museum. Day 3 is Lincoln Park Zoo. Keep the arrival part optional."],
-        ["If all three days are full", "Day 1 Children's Museum, Day 2 Lincoln Park Zoo, Day 3 the Art Institute with Millennium and Maggie Daley parks in the Loop. The Art Institute is closed Tuesdays: if Day 3 is a Tuesday, swap it with the zoo day. Optional that day: the 45-minute architecture boat tour, ≈ $84 more for four; check winter times first. Keep one main stop a day."]
+        ["If all three days are full", "Day 1 Children's Museum, Day 2 Lincoln Park Zoo, Day 3 the Art Institute with Millennium and Maggie Daley parks in the Loop. The Art Institute is closed Tuesdays: if Day 3 is a Tuesday, swap it with the zoo day. Lunch inside at The Café (kids menu, 11:30 to 4; no outside food). Optional that day: the 45-minute architecture boat tour, ≈ $84 more for four; check winter times first. Keep one main stop a day."]
       ], "Keep one stop optional each day and make only one evening a firm late plan."]
     ],
     pivotTitle: "Change the plan for age, weather, budget or your hotel",
@@ -2080,6 +2081,9 @@ export const itineraryPages = {
     sourcesIntro: "Each fact's read date is in the facts list. Choose Chicago (tourism board) and the Art Institute family page are linked for ideas only. Recheck tickets, alerts and routes for your dates. CTA maps and alerts pages, the zoo visit page and the Griffin MSI home page checked December 9, 2026.",
     sources: [
       ["Choose Chicago two-day family itinerary", "https://www.choosechicago.com/articles/families/2-days-of-chicago-family-fun-for-every-season/"],
+      ["Art Institute dining (read Jan 1, 2027)", "https://www.artic.edu/visit/dining-and-shopping"],
+      ["Children's Museum food and dining partner (copy of Dec 31, read Jan 1, 2027)", "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq"],
+      ["Lincoln Park Zoo dining (read Jan 1, 2027)", "https://www.lpzoo.org/visit/shopping-dining/"],
       ["CTA maps", "https://www.transitchicago.com/maps/"],
       ["CTA accessible transit", "https://www.transitchicago.com/accessibility/default.aspx"],
       ["CTA system and elevator alerts", "https://www.transitchicago.com/alerts/"],
@@ -2682,6 +2686,7 @@ export const itineraryPages = {
         { label: "San Diego Zoo parking", text: "$16 a car per day; same-day re-entry doesn't need a second payment. Add $0.55 if you pay by text or QR. City of San Diego residents pay $8 with advance registration.", checked: "December 31, 2026", source: "https://zoo.sandiegozoo.org/parking", sourceLabel: "San Diego Zoo parking" },
         { label: "Balboa Park parking", text: "Free from January 1, 2027: the city ends paid parking in Balboa Park that day (pay kiosks stop at 6 p.m. on December 31). A free tram runs from the Inspiration Point lot, 9 a.m. to 6 p.m. in winter and spring. The zoo's own lot still costs $16 a car.", checked: "December 31, 2026", source: "https://www.sandiego.gov/parking/balboapark", sourceLabel: "City of San Diego: Balboa Park parking" },
         { label: "Birch Aquarium", text: "Online $34.95 ages 13 and up, $29.95 ages 3 to 12; at the door $39.95 and $34.95. Some dates are cheaper online. 3 hours of free parking, limited spaces. For kids 4 and 8, ≈ $130 online.", checked: "December 4, 2026", source: "https://aquarium.ucsd.edu/plan-your-visit", sourceLabel: "Birch Aquarium plan your visit" },
+        { label: "Lunch at the zoo and aquarium", text: "San Diego Zoo: Sandwich Co. on Front Street, breakfast 8:30 to 11 a.m., lunch from 11, kids' meals; Albert's Restaurant in Lost Forest, 11 to 7 weekdays, 10 to 7 weekends. The zoo's pages don't say whether you can bring lunch. Birch Aquarium: Blue Wave Bistro on site (no hours posted); you may bring your own snacks. No prices listed.", source: "https://zoo.sandiegozoo.org/dining", sourceLabel: "San Diego Zoo dining", checked: "January 1, 2027" },
         { label: "Mission Bay", text: "No entry fee listed. Eight designated swimming areas, playgrounds, restrooms and showers. Parking, food and rentals aren't priced here. Check beach and bay status for your exact stop.", checked: "December 8, 2026", source: "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay", sourceLabel: "City of San Diego Mission Bay" },
         { label: "La Jolla Cove", text: "No entry fee listed. Permanent lifeguard station, restrooms and showers; don't approach or touch the seals. Parking and food aren't priced here. Check current beach and water status.", checked: "December 8, 2026", source: "https://www.sandiego.gov/lifeguards/beaches/cove", sourceLabel: "City of San Diego La Jolla Cove" },
         { label: "The New Children's Museum", text: `$25 adults 18 and up, $20 children 1 and up, under 1 free. 9 a.m. to 4 p.m.; ${sanDiegoHoliday.museum}, per its calendar.`, checked: "December 17, 2026", source: "https://thinkplaycreate.org/visit/", sourceLabel: "The New Children's Museum visit page" },
@@ -2708,7 +2713,7 @@ export const itineraryPages = {
     dayPlans: [
       ["One-day first look", "Short visits and first-time families who want the zoo without crossing the city", [
         ["First", "The San Diego Zoo at opening (check the opening time for your date). Allow 4 to 6 hours including lunch (our estimate), and pick a few animals rather than every zone."],
-        ["Then", "A hotel break or shade after the zoo. Keep this even if the zoo runs long."],
+        ["Then", "Lunch at the zoo: San Diego Zoo Sandwich Co. on Front Street serves lunch from 11, with kids' meals. Then a hotel break or shade, even if the zoo runs long."],
         ["Last", "A walk in Balboa Park or the hotel pool, only if everyone still has energy."]
       ], "Stop after the zoo and one easy finish. La Jolla, Coronado and a second ticket are the first things to leave out."],
       ["Two-day first trip", "Weekend families who want one big ticket day and one easy day by the water", [
@@ -2719,7 +2724,7 @@ export const itineraryPages = {
       ["Three-day balanced trip", "Families who want a light first day, one zoo day and one La Jolla day", [
         ["Day 1: Mission Bay or arrival", "If you land today, keep it to the shore or the hotel, and buy snacks. Don't make this a full sightseeing day."],
         ["Day 2: Zoo", "Follow the one-day plan. Zoo parking covers same-day re-entry, so a midday hotel break needs no second parking payment. Check the zoo's rules on coming back in with your ticket."],
-        ["Day 3: La Jolla", "Birch Aquarium for 1.5 to 2 hours (our estimate; closed Christmas and New Year's Day), then the coast nearby. Its free parking is limited to 3 hours. Or swap in the Coronado ferry, from ≈ $72 round trip for four, in place of Birch's ≈ $130."]
+        ["Day 3: La Jolla", "Birch Aquarium for 1.5 to 2 hours (our estimate; closed Christmas and New Year's Day), then the coast nearby. Food: its Blue Wave Bistro, or bring your own snacks. Free parking is limited to 3 hours. Or swap in the Coronado ferry, from ≈ $72 round trip for four, in place of Birch's ≈ $130."]
       ], "Keep one stop optional each day, and don't try La Jolla and Coronado on the same day."]
     ],
     pivotTitle: "Change the plan for age, weather, budget or your hotel",
@@ -2745,7 +2750,7 @@ export const itineraryPages = {
       ["What should families skip on a short San Diego trip?", "Avoid stacking the zoo, La Jolla, Coronado and Mission Bay into one day. Parking, hills and drive time can take over the day."],
       ["What is the easiest rainy-day San Diego itinerary with kids?", "Use Birch Aquarium or a Balboa Park museum as the main stop, keep meals nearby, and save the beach or zoo for the best weather."]
     ],
-    sourcesIntro: "Ticket prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 27, 2026; zoo and Balboa Park parking read December 31, 2026; Mission Bay, La Jolla Cove and Balboa Park FAQ pages checked December 8, 2026. Recheck hours, tickets, weather, parking and exact routes for your dates.",
+    sourcesIntro: "Ticket prices read December 4, 2026 (zoo December 1; SeaWorld November 15); zoo hours read December 27, 2026; zoo and Balboa Park parking read December 31, 2026; zoo and Birch food pages read January 1, 2027; Mission Bay, La Jolla Cove and Balboa Park FAQ pages checked December 8, 2026. Recheck hours, tickets, weather, parking and exact routes for your dates.",
     sources: [
       ["San Diego Zoo tickets", "https://zoo.sandiegozoo.org/tickets"],
       ["San Diego Zoo plan your visit", "https://zoo.sandiegozoo.org/plan-your-visit"],
@@ -2753,6 +2758,8 @@ export const itineraryPages = {
       ["Balboa Park FAQs (no admission fee; grounds open 24/7)", "https://balboapark.org/balboa-park-faqs/"],
       ["City of San Diego: Balboa Park parking (free from Jan 1, 2027)", "https://www.sandiego.gov/parking/balboapark"],
       ["Birch Aquarium plan your visit", "https://aquarium.ucsd.edu/plan-your-visit"],
+      ["San Diego Zoo dining (read Jan 1, 2027)", "https://zoo.sandiegozoo.org/dining"],
+      ["Birch Aquarium FAQs and rules: Blue Wave Bistro, own snacks (copy of Dec 30, read Jan 1, 2027)", "https://aquarium.ucsd.edu/plan-your-visit/faqs-and-rules"],
       ["City of San Diego Mission Bay", "https://www.sandiego.gov/park-and-recreation/parks/regional/missionbay"],
       ["City of San Diego La Jolla Cove", "https://www.sandiego.gov/lifeguards/beaches/cove"],
       ["The New Children's Museum visit", "https://thinkplaycreate.org/visit/"],
@@ -3074,7 +3081,7 @@ export const teenPages = {
       ["Bellagio Conservatory and fountains", "Free\nNo ticket for either", "Classic Vegas photos, day or night", "60-90 min, center Strip", "Fountains every 30 min from 3 p.m. (noon weekends, holidays), every 15 from 8 p.m. to midnight (Travel Nevada, 2025 page). Holiday display to Jan 2, 2027"],
       ["Pinball Hall of Fame", "Free entry\nGames 25¢ or 50¢ a play", "Play as long or as little as you like", "1-2 hrs, south Strip", "Its site says open 10 a.m. daily to 9 p.m., 10 p.m. Fri-Sat; Travel Nevada says 11 to 9"],
       ["Red Rock Canyon Scenic Drive", "$20 a car\nBLM daily pass; check any booking fee when you reserve", "Desert scenery and a break from the Strip", "Half day, 17 miles west of Strip", "Oct 1-May 31: reserve online for 8 a.m.-5 p.m. entry; no public transit; drive, or look for a tour (BLM)"],
-      ["Neon Museum", "From ≈ $63 for 4 in 2027\nFrom $21 adult, $10.50 ages 7-17, plus a ticket fee. Until Dec 31, 2026: ≈ $75 for 4 by day (3-5 p.m., last entry 4:30)", "Old Vegas signs and design history", "60-90 min, Downtown", "Open 3-11 p.m. Sept-May, last entry 10 p.m.; outdoors; open in most rain, closes in extreme heat (its pages say above 105 or 110°F)"],
+      ["Neon Museum", "From ≈ $63 for 4 in 2027\nFrom $21 adult, $10.50 ages 7-17, plus a ticket fee", "Old Vegas signs and design history", "60-90 min, Downtown", "Open 3-11 p.m. Sept-May, last entry 10 p.m.; outdoors; open in most rain, closes in extreme heat (its pages say above 105 or 110°F)"],
       ["High Roller observation wheel", "≈ $94-$139 for 4\n$23.50 a person by day or $34.75 anytime, on Fremont Street Experience's undated price list; fees not stated", "Skyline views without a long show", "30-minute ride (official), at the LINQ", "Price changes by date. Vegas.com lists noon opening, Visit Las Vegas 2 p.m."],
       ["Big Apple Coaster and Arcade", "≈ $103 for 4\nOne ride each, $25.64 a person with tax and fees on Travelocity; the hotel's own page would not load", "A real coaster, plus an arcade for siblings", "1-2 hrs, south Strip", "Coaster riders at least 54 inches without shoes; can stop for weather"],
       ["STRAT tower and Big Shot ride", "From ≈ $136 for 4\nTower plus one ride, from $33.95 a person; tax not stated", "A 160-foot launch on top of the tower, plus the view", "1-2 hrs, north Strip", "At least 48 inches; 15 and under with a parent or guardian. X-Scream is closed; Tue-Wed rides are unclear, so check"],
@@ -3095,7 +3102,7 @@ export const teenPages = {
     plansEyebrow: "Sample plans",
     plansTitle: "Build the trip around one stop your teen picks",
     plans: {
-      "Two easy days, from ≈ $186 for 4": "Day 1: Bellagio (free), Pinball, then the Big Apple Coaster (≈ $103). Day 2: Red Rock in the morning ($20 a car), the Neon Museum at 3 p.m. (from ≈ $63 in 2027). Games, fees, food and car extra. Before January 1: ≈ $198.",
+      "Two easy days, from ≈ $186 for 4": "Day 1: Bellagio (free), Pinball, then the Big Apple Coaster (≈ $103). Day 2: Red Rock in the morning ($20 a car), the Neon Museum at 3 p.m. (from ≈ $63 in 2027). Games, fees, food and car extra.",
       "A third day, from ≈ $136 more": "Add the STRAT tower and Big Shot after 2 p.m., any day but Tuesday or Wednesday unless the STRAT confirms. Three days: from ≈ $322 for 4.",
       "Rain or cold": "Omega Mart (from ≈ $180 for 4), Pinball, or The Wizard of Oz at Sphere.",
       "Mixed ages": "Let the teen pick the main stop. Younger siblings can use the arcade, the hotel pool if it is open, or our all-ages guide."

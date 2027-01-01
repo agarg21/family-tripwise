@@ -22,6 +22,9 @@ Why: the itinerary had no holiday-week hours; it missed that Wonderplace (ages 0
 | https://www.si.edu/hours | All DC museums on this plan 10-17:30, closed Dec 25; Zoo 8-16; Dec 24, Dec 31 and Jan 1 not named. | New cross-check. |
 | https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on | Executive Order 14444, Dec 11, 2026: executive departments and agencies closed Thu Dec 24, 2026; agency heads may keep some sites open. Does not name museums, the Zoo or the Monument. | New. |
 | https://nationalzoo.si.edu/passes/entry | Link only, not read: "Book Your Passes" in the Dec 17 search results for the zoo's domain. | New link. |
+| https://nationalzoo.si.edu/visit/parking-directions | Read 2026-12-31 (D83 step 2b): entrance halfway between Woodley Park-Zoo/Adams Morgan and Cleveland Park, both about a half mile away; moderate uphill walk from Woodley Park; Cleveland Park recommended for accessibility; D70 bus at the main entrance. Detail: docs/research/dc-itinerary-serp-gap-2026-12-31.md. | New source. |
+| https://nationalzoo.si.edu/visit/food | Read 2026-12-31: Sbarro (Panda Plaza) opens 9 a.m.; Elevation Burger at Mane Grill (Lion-Tiger Hill) opens 10:30 a.m.; own food welcome. | New source. |
+| https://airandspace.si.edu/visit/museum-dc/directions | Read 2026-12-31: closest station L'Enfant Plaza, use Exit A (walk time on the page not used). | New source. |
 
 Government funding: a stopgap to March 19, 2027 was signed Dec 11-12 (CBS News, Government Executive headlines, Dec 2026), so no shutdown closure applies to this window.
 

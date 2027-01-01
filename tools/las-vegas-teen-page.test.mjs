@@ -131,7 +131,7 @@ test("Las Vegas teen costs are the sums of the prices read Dec 9-16", () => {
   assert.match(css, /#lv-activity-comparison, #nyct-activity-comparison(?:, #chit-activity-comparison)?(?:, #orl-activity-comparison)?\) \.ds-table\.teen-ds \.comparison-table thead th/);
   const nb = (text) => text.replaceAll("≈ $", "≈\u00a0$");
   for (const [figure, basis] of [
-    [`From ≈ $${2 * 21 + 2 * 10.5} for 4 in 2027`, `From $21 adult, $10.50 ages 7-17, plus a ticket fee. Until Dec 31, 2026: ≈ $${2 * 25 + 2 * 12.5} for 4 by day (3-5 p.m., last entry 4:30)`],
+    [`From ≈ $${2 * 21 + 2 * 10.5} for 4 in 2027`, `From $21 adult, $10.50 ages 7-17, plus a ticket fee`],
     [`≈ $${four(23.5)}-$${four(34.75)} for 4`, "$23.50 a person by day or $34.75 anytime, on Fremont Street Experience's undated price list"],
     [`≈ $${four(25.64)} for 4`, "One ride each, $25.64 a person with tax and fees on Travelocity"],
     [`From ≈ $${four(33.95)} for 4`, "Tower plus one ride, from $33.95 a person; tax not stated"],
@@ -140,7 +140,7 @@ test("Las Vegas teen costs are the sums of the prices read Dec 9-16", () => {
   ]) assert.ok(html.includes(nb(`<strong class="ds-fig">${figure}</strong><br><small>${basis}`)), figure);
   const twoDays = Math.round(four(25.64) + 20 + 63);
   assert.ok(html.includes(nb(`Two easy days, from ≈ $${twoDays}`)));
-  assert.ok(html.includes(nb(`Before January 1: ≈ $${Math.round(4 * 25.64 + 20 + 75)}`)));
+  assert.ok(!html.includes("Until Dec 31, 2026") && !html.includes("Before January 1"), "2026-only Neon prices gone");
   assert.ok(html.includes(nb(`Three days: from ≈ $${twoDays + four(33.95)} for 4`)));
 });
 
