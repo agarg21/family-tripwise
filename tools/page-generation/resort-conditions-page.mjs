@@ -752,8 +752,12 @@ function readCard(r, read, today, fc = "", observed = "") {
   const noForecastTile = (() => {
     const own = snowNow ? `<strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}.<br>` : "";
     const link = (who) => r.status_label ? `<a href="${e(r.status_page)}">${e(r.status_label)}</a>` : `${who} <a href="${e(r.status_page)}">snow report</a>`;
-    const tries = [`${own}The NWS forecast loads with JavaScript; see ${link(poss(r.name))}.`, `${own}Forecast loads with JavaScript; see ${link("its")}.`, `${own}See ${link("its")}.`];
-    return tile("New snow coming?", "Forecast not loaded", tries.find((t) => tileWords(t) <= 30) ?? tries[2]);
+    // A long own report (Tamarack 01-01: summit and mid-mountain, 24 h and 48 h ran 32 words) keeps its first part
+    // (its first part, usually the 24 h figures) with the read time; with none that fits, the tile keeps only the link.
+    const first = snowNow && / · /.test(snowNow) ? snowNow.replace(/ · [^(]*?(?= \(read |$)/, "") : "";
+    const ownShort = first ? `<strong>${e(poss(r.name))} own report:</strong> ${e(first)}.<br>` : "";
+    const tries = [`${own}The NWS forecast loads with JavaScript; see ${link(poss(r.name))}.`, `${own}Forecast loads with JavaScript; see ${link("its")}.`, `${own}See ${link("its")}.`, `${ownShort}See ${link("its")}.`];
+    return tile("New snow coming?", "Forecast not loaded", tries.find((t) => tileWords(t) <= 30) ?? `See ${link("its")}.`);
   })();
   const kt = r.kid_tile;
   const kidTile = kt ? tile(e(kt.label ?? "Kid ticket"), e(kt.big), `${e(kt.sub)}${kt.href ? ` <a href="${e(kt.href)}">${e(kt.link ?? "Ticket page")}</a>.` : ""}`) : "";

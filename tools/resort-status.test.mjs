@@ -269,3 +269,18 @@ test("countContext keeps short lift/trail lines with neighbours, capped (S1d)", 
   assert.ok(c.every((x) => x.length <= 160));
   assert.deepEqual(countContext("no counts here"), []);
 });
+
+test("parseCounts: Bromley colon labels and Lutsen split label (S1d, read 2027-01-01)", () => {
+  const bromley = ["Menu", "Trails: 6", "Lifts: 2", "Buy", "Updated: Friday, January 1st, 2027 at 2:22:03 PM", "Trails Open:", "6 / 48", "Lifts Open:", "2 / 8", "Machine Groomed",
+    "Lifts", "Trails", "Lifts", "Open", "Scheduled", "Double", "Quad", "Sun Mountain Express"].join("\n");
+  assert.deepEqual(parseCounts(bromley).lifts, [2, 8]);
+  assert.deepEqual(parseCounts(bromley).trails, [6, 48]);
+  const lutsen = ["Our Webcams", "Snow & Weather", "Lifts", "Open", "5", "/10", "Trails", "Primary", "23", "/58", "Lift & Trail Status",
+    "Grab-and-go available 9:00 AM–4:30 PM.", "Lifts", "5", "/10", "Primary Trails", "23", "/58", "Sidecountry Trails", "3", "/29"].join("\n");
+  const l = parseCounts(lutsen);
+  assert.deepEqual(l.lifts, [5, 10]);
+  assert.equal(l.trails, undefined); // "Primary Trails" is not an open label
+  // Bare numbers with no total still give nothing (Tamarack, Bear Creek 01-01).
+  assert.deepEqual(parseCounts(["49", "Runs Open", "6", "Lifts Open", "1", "Parks Open"].join("\n")), {});
+  assert.deepEqual(parseCounts(["0", "Open Lifts", "0", "Updated"].join("\n")), {});
+});

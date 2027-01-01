@@ -242,6 +242,8 @@ const FRACTION = /^(\d{1,3})\s*(?:\/|of|out of)\s*(\d{1,3})$/i;
 //   Vail Resorts:   "8" | "/ 34" | "Lifts Open" | "See Lifts"   (number above the label)
 //   Windham, Jay:   "Lifts Open" | "0/12"   or  "Open Lifts" | "0 / 9"   (number below the label)
 //   Holiday Valley: "0 of 13 OPEN LIFTS"   (one line)
+//   Bromley:        "Trails Open:" | "6 / 48" | "Lifts Open:" | "2 / 8"   (label with a colon, number below)
+//   Lutsen:         "Lifts" | "Open" | "5" | "/10"   (label split over two lines)
 // When a page gives one kind several different counts (Holiday Valley counts trails per difficulty),
 // the count is ambiguous and we report none for that kind. The page then checks each total against the
 // resort's known total (lifts_total / trails_total in resort-conditions.json) before showing it.
@@ -252,14 +254,17 @@ export function parseCounts(text) {
     const [a, b, c] = [raw[i], raw[i + 1] ?? "", raw[i + 2] ?? ""];
     if (/^\d{1,3}$/.test(a) && /^\/\s*\d{1,3}$/.test(b)) { lines.push(`${a} ${b}`); i += 1; }
     else if (/^\d{1,3}$/.test(a) && b === "/" && /^\d{1,3}$/.test(c)) { lines.push(`${a} / ${c}`); i += 2; }
+    // A label split over two lines ("Lifts" | "Open" | "5" | "/10", Lutsen 01-01) is one label: "Lifts Open".
+    else if (/^(?:lifts?|trails?|runs?)$/i.test(a) && /^open$/i.test(b)) { lines.push(`${a} ${b}`); i += 1; }
     else lines.push(a);
   }
-  const isLabel = (kind, l) => new RegExp(`^(?:open\\s+${WORD[kind]}|${WORD[kind]}\\s+open)$`, "i").test(l);
+  // A trailing colon is still the label ("Lifts Open:" | "2 / 8", Bromley 01-01).
+  const isLabel = (kind, l) => new RegExp(`^(?:open\\s+${WORD[kind]}|${WORD[kind]}\\s+open):?$`, "i").test(l);
   // Which side of its label a page prints the number on, decided by labels with only one fraction next
   // to them (or Vail's "See Lifts" line below). A label with fractions on both sides follows the page.
   const votes = { above: 0, below: 0 };
   // Any count label votes, including ones we don't report ("Scheduled Lifts", "Open Terrain Parks").
-  const anyLabel = /^(?:open\s+|scheduled\s+)?(?:lifts?|trails?|runs?|terrain parks?|uphill trails?)(?:\s+open)?$/i;
+  const anyLabel = /^(?:open\s+|scheduled\s+)?(?:lifts?|trails?|runs?|terrain parks?|uphill trails?)(?:\s+open)?:?$/i;
   lines.forEach((l, i) => {
     if (!anyLabel.test(l)) return;
     const above = FRACTION.test(lines[i - 1] ?? ""), below = FRACTION.test(lines[i + 1] ?? "");
