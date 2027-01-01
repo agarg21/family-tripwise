@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2027-01-01 transactions=14
-run: {id: 2027-01-01T19:04:09Z, started_at: 2027-01-01T19:04:09Z}
+run: none
 last_public_release: b793022f 01-01 19Z Orlando kids LEGOLAND re-read + Jan 4 gate-price switch; before: 3ccc23f3 deploy fix + S1d parsers
 active: none
 
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 19Z run (Jan 1 ET): HOLDS Orlando LEGOLAND re-read (no change: $69 online to Jan 3, $129 gate); page says read Jan 1 and switches by code to the gate price from the Jan 4 build, live b793022f (integrity PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked). GA visit_app split checked (Dec 31 file: none 3 only; re-read Jan 4). S3 too long to start. NEXT: Jan 4 live check of the LEGOLAND switch; G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read.
 - 01-01 18Z run (Jan 1 ET): dispatched the afternoon status read (18:31Z; morning read never ran today, cron late). Its deploy went red (Tamarack no-JS forecast tile 32 words); fixed live 3ccc23f3 (first part of own report + read time, then link only). Same push: S1d parsers (Bromley colon labels, Lutsen split label; counts from the Jan 2 read) and d572f288 context log for no-count pages. Integrity PASS_WITH_P3 x2; tests, seo-qa clean; live checked. Tamarack, Bear Creek (bare numbers), Massanutten (script) have no parseable count: S1d done for the first 22. NEXT: check Bromley/Lutsen counts after the Jan 2 read; G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2.
-- 01-01 17Z run (Jan 1 ET): P3 /this-week/ heading live af39f77a.
