@@ -1,0 +1,11 @@
+# Busch Gardens Williamsburg with small kids: research (page lane, 2026-12-31; D93, held on q/pages-busch-gardens-williamsburg)
+
+- Demand: "busch gardens va height requirements" 1,000 a month (difficulty 8), "height requirements busch gardens williamsburg" 390 (11), "stroller rental busch gardens" 210 (docs/research/scale-demand-2026-12-29.md).
+- Results read: thrillzing's small-kids guide ranks (updated Oct 6, 2026). It has the heights, the walking rule and the 56-inch limit, but not the baby rule, closed rides, ticket age, stroller price or 2027 open days.
+- What ours adds: 37 rides by height with who needs a companion 14 or older; the 15 of 19 no-minimum rides that refuse babies in arms; the free Preschool Pass for ages 3 to 5 next to the heights; 11 rides on the maintenance list marked.
+- Official sources disagree on: Elephant Run (38 in, or smaller with a companion), Le Catapult (48, or smaller with a companion; the guide says 42), The Big Bad Wolf (42 "with a companion", no height to ride alone), Grover's (41 on four pages, 42 in one guide line). The page names the first three.
+- Saved copies served by the reader: all rides Oct 21, Le Scoot and Le Catapult Oct 17, strollers and parking Oct 9, blog tips Oct 5. The accessibility guide PDF is the November 2024 file plus an undated edition.
+- Not used: the later blocks of the 2027 schedule PDF (Mar 12 on); the reader mixed up dates, days and parks. Single-day date-based prices ($31.99 on an Oct 26 copy). The Flying Machine: in the guide only, not on the ride pages.
+- Before release (not before Jan 6): re-read (1) the Preschool Pass page: two reads on Dec 31 said 2027 sign-up is open with a May 31 deadline, a third got an Oct 25 copy saying it opens in January; (2) tickets ($71.99 sale, "from $44.99" banner); (3) the maintenance list. Read the maintenance list again just before Feb 12: the marks end Feb 11 on their own.
+- New in the generator: `after` (words that take over on a date, in order), `with14_any` (companion rule with no end posted), `under`, `table_closed`, `checked_line`; singular "1 small kids' ride"; a "myself (User:X)" photo credit now shows the name.
+- P3s left: "No companion rule listed" label; long one-column ride list on phones; ride names have no type or area; six short notes under the height table; preview-card label close to its edge.
