@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {orlandoActivityPage,writeOrlandoActivityPage,familyAdmission} from "./page-generation/orlando-activity-page.mjs";
 import {outingRows} from "./page-generation/orlando-activity-page.mjs";
-import {moreOutings,parkDays,activityPath,activities,sources,checkedOn,sourceCheckedOn,orlandoActivityMaintenance,seaLifeTicket,admissionTariffs} from "./page-generation/orlando-activity-data.mjs";
+import {moreOutings,parkDays,parkDaysOn,activityPath,activities,sources,checkedOn,sourceCheckedOn,orlandoActivityMaintenance,seaLifeTicket,admissionTariffs} from "./page-generation/orlando-activity-data.mjs";
 import { COMPETITOR_GUIDES } from "./page-generation/competitor-guides.mjs";
 import { expectedSitemapCount } from "./sitemap-inventory.mjs";
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
@@ -52,7 +52,7 @@ test("tax and fee unknowns stay on every priced venue",()=>{
 test("theme park floors are dated, sourced and name the third party for Disney",()=>{
   const html=orlandoActivityPage();
   assert.deepEqual([4*69,Math.round(4*69.99),3*129+114,3*229+224,4*297,Math.round(4*139.99),Math.round(4*124.99),4*478,Math.round(4*599.99)],[276,280,501,911,1188,560,500,1912,2400]);
-  for(const p of parkDays){const host=new URL(p.url).hostname.replace(/^www\./,"");if(COMPETITOR_GUIDES[host])assert.match(html,new RegExp(`source-named">[^<]*\\(${COMPETITOR_GUIDES[host]}\\)|source-named">[^<]*${COMPETITOR_GUIDES[host]}`),host);else assert.ok(html.includes(p.url),p.url);assert.match(p.read,/^2026-12-/);}
+  for(const p of parkDays){const host=new URL(p.url).hostname.replace(/^www\./,"");if(COMPETITOR_GUIDES[host])assert.match(html,new RegExp(`source-named">[^<]*\\(${COMPETITOR_GUIDES[host]}\\)|source-named">[^<]*${COMPETITOR_GUIDES[host]}`),host);else assert.ok(html.includes(p.url),p.url);assert.match(p.read,/^(2026-12|2027-01)-/);}
   assert.match(html,/Reported by GoParkDay on Nov 17, not read from Disney/);assert.match(html,/one day: 4 × \$124\.99/);assert.match(html,/Epic Universe starts at ≈ \$560 for 4 \(4 × \$139\.99\)/);assert.match(html,/≈ \$1,912 for 4 over Christmas 2026, per Thrill Data/);assert.doesNotMatch(html,/not yet on public sale/);assert.match(html,/\$501 at Disney \(GoParkDay, Nov 17\)/);assert.match(html,/Your date may cost more/);
 });
 test("leave-and-return answers never become guarantees",()=>{
@@ -81,4 +81,15 @@ test("maintenance keeps each page's own read date and fails closed",()=>{
 test("rendering is deterministic and the calculator has a no-JS pointer",()=>{
   const before=JSON.stringify({activities,sources});assert.equal(orlandoActivityPage(),orlandoActivityPage());assert.equal(JSON.stringify({activities,sources}),before);
   assert.match(orlandoActivityPage(),/<noscript><p>This calculator needs JavaScript\. Without it, use the <a href="#compare">comparison table above<\/a>/);
+});
+
+test("LEGOLAND's $69 online offer row switches to the observed gate price after Jan 3 (fixed dates)", () => {
+  const lego = (iso) => parkDaysOn(iso).find((p) => p.name === "LEGOLAND Florida");
+  assert.equal(lego("2027-01-03").cost, "From ≈ $276");
+  assert.match(lego("2027-01-03").note, /Offer ends Jan 3, 2027/);
+  assert.equal(4 * 129, 516);
+  assert.equal(lego("2027-01-04").cost, "≈ $516 at the gate");
+  assert.match(lego("2027-01-04").note, /offer was set to end Jan 3, 2027/);
+  assert.doesNotMatch(lego("2027-01-04").note, /Offer ends/);
+  assert.equal(lego("2027-01-04").read, "2027-01-01");
 });

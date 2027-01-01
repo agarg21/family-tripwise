@@ -129,12 +129,17 @@ export const moreOutings = [
     sources:[["Tickets","https://tickets.kennedyspacecenter.com/webstore/shop/viewitems.aspx?cg=consumer&c=admission","2026-12-16"],["Directions and parking","https://www.kennedyspacecenter.com/info/plan-your-visit/travel-information-and-parking/","2026-12-16"],["Hours by date","https://www.kennedyspacecenter.com/info/plan-your-visit/hours-of-operation/","2026-12-17"],["FAQ","https://www.kennedyspacecenter.com/info/faq","2026-12-16"],["First-timer's guide","https://www.kennedyspacecenter.com/ze/blog/a-first-timers-guide-to-kennedy-space-center-visitor-complex/","2026-12-16"]]}
 ];
 // Starting one-day ticket prices for 4 (two adults, kids 3 and 10). Dated observations, not quotes.
-export const parkDays = [
-  {name:"LEGOLAND Florida",cost:"From ≈ $276",basis:"4 × $69 online; under 2 free",note:"In Winter Haven, outside Orlando. Offer ends Jan 3, 2027; the gate price is $129 each. Tax not stated.",url:"https://www.legoland.com/florida/tickets-passes/tickets/",read:"2026-12-07"},
+export const parkDaysRaw = [
+  {name:"LEGOLAND Florida",cost:"From ≈ $276",basis:"4 × $69 online; under 2 free",note:"In Winter Haven, outside Orlando. Offer ends Jan 3, 2027; the gate price is $129 each. Tax not stated.",url:"https://www.legoland.com/florida/tickets-passes/tickets/",read:"2027-01-01",
+    // The $69 online offer ends Jan 3 (read Jan 1). From Jan 4 only the observed gate price stands until a new read.
+    until:"2027-01-03",after:{cost:"≈ $516 at the gate",basis:"4 × $129 gate price; under 2 free",note:"In Winter Haven, outside Orlando. The $69 online offer was set to end Jan 3, 2027; check the online price for your date. Tax not stated."}},
   {name:"SeaWorld Orlando",cost:"From ≈ $280",basis:"4 × $69.99; 2 and under free",note:"Taxes, fees and parking are extra.",url:"https://seaworld.com/orlando/limited-time-offers/",read:"2026-12-15"},
   {name:"Walt Disney World",cost:"≈ $501 to $911",basis:"One park, one day: $129-$229 for ages 10 and up, $114-$224 ages 3-9",note:"Reported by GoParkDay on Nov 17, not read from Disney. Tax not stated. News sites say Christmas-week prices have since gone up.",url:"https://goparkday.com/disney-world/tickets",read:"2026-12-15"},
   {name:"Universal Orlando",cost:"From ≈ $500",basis:"Universal Studios or Islands of Adventure, one day: 4 × $124.99",note:"Epic Universe starts at ≈ $560 for 4 (4 × $139.99). A 3-day ticket ran up to ≈ $1,912 for 4 over Christmas 2026, per Thrill Data on Dec 20. All before tax.",url:"https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets",read:"2026-12-21"}
 ];
+// Each row as shown on the build date: a dated offer past its end falls back to its `after` text.
+export const parkDaysOn = (iso) => parkDaysRaw.map(({until, after, ...p}) => until && iso > until ? {...p, ...after} : p);
+export const parkDays = parkDaysOn(buildDate);
 // Standard tariffs only; conditional concessions and advertised packages are separate products.
 const plusDays = (iso, days) => new Date(Date.parse(`${iso}T00:00:00Z`) + days * 864e5).toISOString().slice(0, 10);
 const band = (label, minimumAge, maximumAge, cents) => ({ label, minimumAge, maximumAge, cents });
