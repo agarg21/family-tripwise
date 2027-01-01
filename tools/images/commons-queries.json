@@ -1,22 +1,22 @@
 {
- "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-31: Busch Gardens Williamsburg (page lane).",
- "limit": 24,
- "queries": [
-  {
-   "id": "b0",
-   "q": "Land of the Dragons Busch Gardens Williamsburg"
-  },
-  {
-   "id": "b1",
-   "q": "Busch Gardens Williamsburg skyride"
-  },
-  {
-   "id": "b2",
-   "q": "Busch Gardens Williamsburg carousel"
-  },
-  {
-   "id": "b3",
-   "q": "Busch Gardens Europe Williamsburg village"
-  }
- ]
+  "note": "Commons searches for reel and page photos. Run by .github/workflows/commons-search.yml; results are an artifact, not committed. 12-18: Disneyland California resident ticket page (G05).",
+  "limit": 24,
+  "queries": [
+    {
+      "id": "d0",
+      "q": "Sleeping Beauty Castle Disneyland 2019"
+    },
+    {
+      "id": "d1",
+      "q": "Sleeping Beauty Castle Anaheim"
+    },
+    {
+      "id": "d2",
+      "q": "Pixar Pier Incredicoaster"
+    },
+    {
+      "id": "d3",
+      "q": "Disneyland California Main Street castle"
+    }
+  ]
 }
