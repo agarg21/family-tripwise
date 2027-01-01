@@ -46,3 +46,12 @@ Used: Day 2 lunch (own lunch in the indoor eating areas or Milk Bottle Plaza; Fl
 | https://ussconstitutionmuseum.org/directions-parking/ (copy of 2026-12-31 09:25Z; modified 2025-05-28) | "Charlestown offers a variety of local restaurants, delis and cafes to choose from"; a downloadable Charlestown Map helps find "the perfect lunch or dinner spot!"; no place named, no food inside the Museum stated | new |
 
 Not used yet: no named place. Next run: a named Charlestown Navy Yard place only from its own page (hours; kids' menu only if stated), or keep "Eat before or after the ship" and add the Museum's pointer.
+
+## Step 2b, Day 3 read (2026-12-31 ~22:15 ET; first read of this site)
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| https://www.pier6boston.com/ (read 2026-12-31; © 2026 Navy Yard Hospitality Group, no updated date) | "1 8th St. Charlestown, MA 02129"; Mon-Tue "Closed"; Wed-Thu "11am - 12am (Dinner until 10pm)"; Fri-Sat "11am - 1am (Dinner until 11pm)"; Sun "11am - 12am (Dinner until 10pm)"; no holiday hours (promotes a Dec 31 NYE party); no children named on this page | new |
+| https://www.pier6boston.com/menus?menu=lunch (read 2026-12-31) | menus listed: Lunch, Brunch, Dinner, Drinks, Kids; lunch "Served Wednesday through Friday from 11am to 4pm"; sandwiches and fries (prices not used) | new |
+
+Used: Day 3 lunch names Pier 6 (opens 11 a.m. Wed-Sun, the ship's open days; lists a Kids menu) and one USS Constitution card line, source linked and dated Dec 31. Not claimed: walking distance or time, prices, kids' menu items, holiday hours, family fit.

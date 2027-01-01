@@ -68,7 +68,7 @@ test("maintenance clock is dated and never renews facts", () => {
   assert.equal(after.automatic_fact_renewal, false);
   assert.ok(after.official.filter((row) => row.checked_on <= "2026-12-20").every((row) => row.freshness.state === (["2026-12-05", "2026-11-14"].includes(row.checked_on) ? "review-due" : "within-review-interval")));
   assert.ok(bostonItineraryMaintenance("2026-12-26").official.filter((row) => row.checked_on === "2026-12-25").every((row) => row.freshness.state === "within-review-interval"));
-  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25", ...Object.fromEntries(bostonTrailSources.map(([url, , on]) => [url, on])), "https://www.mos.org/visit/food-and-beverage": "2026-12-31", "https://bostonchildrensmuseum.org/visit/food-lodging/": "2026-12-31" };
+  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25", ...Object.fromEntries(bostonTrailSources.map(([url, , on]) => [url, on])), "https://www.mos.org/visit/food-and-beverage": "2026-12-31", "https://bostonchildrensmuseum.org/visit/food-lodging/": "2026-12-31", "https://www.pier6boston.com/": "2026-12-31" };
   assert.ok(after.official.every((row) => row.checked_on === (later[row.url] ?? "2026-12-05")));
   assert.ok(bostonItineraryMaintenance("2026-12-14").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
   assert.ok(bostonItineraryMaintenance("2026-12-05").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
@@ -109,4 +109,11 @@ test("Day 2 lunch uses the Children's Museum's own food page (Dec 31): own lunch
   assert.match(html, /<h4>Lunch<\/h4><p>Children&#39;s Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza/);
   assert.doesNotMatch(html, /Ask the Children&#39;s Museum about bringing lunch/);
   assert.doesNotMatch(html, /free cookie|free fries|15% off/);
+});
+
+test("Day 3 named lunch is Pier 6 from its own page, dated Dec 31, with no price, distance or holiday hours claimed", () => {
+  assert.match(html, /<h4>Lunch<\/h4><p>Pier 6 in Charlestown \(1 8th St\.\) opens at 11 a\.m\. on the ship&#39;s days|<h4>Lunch<\/h4><p>Pier 6 in Charlestown \(1 8th St\.\) opens at 11 a\.m\. on the ship(?:'|&#x27;|&apos;)s days/);
+  assert.ok(html.includes('href="https://www.pier6boston.com/">Pier 6 hours and menus</a> checked December 31, 2026'));
+  assert.doesNotMatch(html, /Pier 6[^<]*(\$\d|minute|walk|stroller)/);
+  assert.doesNotMatch(html, /Eat before or after the ship\./);
 });

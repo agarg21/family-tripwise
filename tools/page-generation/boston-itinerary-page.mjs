@@ -68,14 +68,17 @@ export const bostonVenues = [
   },
   {
     id: "uss-constitution",
-    more: "Photo ID and strollers",
+    more: "Photo ID, strollers and lunch",
     name: "USS Constitution and USS Constitution Museum",
     source: "https://ussconstitutionmuseum.org/hours-admission/",
     hours: "Museum open daily 10 a.m.–5 p.m. (closed Thanksgiving, Christmas and New Year's Day). The ship is open Wednesday–Sunday, 10 a.m.–4 p.m., and is closed Christmas Day and New Year's Day; the Museum closes at 2 p.m. on December 24.",
     entry: "Ship: free, first come, first served. Museum: suggested admission $15 per person ($25 pay-it-forward, free to $10 reduced).",
+    // Day 3 named lunch (D83 step 2b): Pier 6's own page, read Dec 31 (docs/research/boston-itinerary-serp-gap-2026-12-31.md).
+    diningSource: ["https://www.pier6boston.com/", "Pier 6 hours and menus", "2026-12-31"],
     rules: [
       "Everyone boarding the ship goes through security; adults need a federal or state photo ID, visitors under 18 do not.",
-      "Strollers are not allowed on board and must be left on the pier."
+      "Strollers are not allowed on board and must be left on the pier.",
+      "Lunch: Pier 6, 1 8th St., Charlestown, opens at 11 a.m. Wednesday–Sunday and lists a Kids menu; holiday hours aren't listed."
     ]
   },
   {
@@ -130,7 +133,7 @@ const days = [
     title: "Day 3: USS Constitution",
     blocks: [
       ["Morning", "The USS Constitution Museum and the ship both open at 10 a.m.; the ship is open Wednesday–Sunday only. Adults bring photo ID; leave the stroller on the pier."],
-      ["Lunch", "Eat before or after the ship."],
+      ["Lunch", "Pier 6 in Charlestown (1 8th St.) opens at 11 a.m. on the ship's days, Wednesday–Sunday, and lists a Kids menu. Holiday hours aren't listed."],
       ["Rest block", "Afternoon rest. The ship closes at 4 p.m., so it fits best as a morning stop."],
       ["Afternoon (optional)", "If you skipped it on Day 2, the Aquarium is the indoor option for this afternoon."]
     ]
