@@ -38,3 +38,11 @@ Used: Day 1 lunch names Riverview Café; Museum of Science card rules (café lin
 | https://bostonchildrensmuseum.org/visit/food-lodging/ "Food & Lodging" (read 2026-12-31; last modified 2026-08-31) | "Visitors are welcome to bring their own snacks and lunches to the Museum"; asks families to "consider leaving nuts and nut butters at home"; "Eating and drinking are only allowed in the Museum's designated indoor eating areas or outside on the Milk Bottle Plaza"; no on-site café listed; no re-entry rule; nearby places listed (Barking Crab, Caffè Nero, Bartaco Seaport, City Tap House, DIG, Flour Bakery, Pastoral, Shake Shack, Lifted Rooftop, Little Cocoa Bean Café, Smoke Shop BBQ, Trillium), several with offers for Museum ticket or receipt holders (terms on the page, not reproduced) | new: replaces the page's "its visit page doesn't say" lunch line (earlier reads used only /visit/) |
 
 Used: Day 2 lunch (own lunch in the indoor eating areas or Milk Bottle Plaza; Flour Bakery named from the Museum's list) and two Children's Museum card rules, source linked and dated Dec 31. Not claimed: restaurant hours, prices, kids' menus, offer terms, re-entry. Day 3 named meal: a later transaction.
+
+## Day 3 look (2026-12-31 ~20:27 ET; no page change)
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| https://ussconstitutionmuseum.org/directions-parking/ (copy of 2026-12-31 09:25Z; modified 2025-05-28) | "Charlestown offers a variety of local restaurants, delis and cafes to choose from"; a downloadable Charlestown Map helps find "the perfect lunch or dinner spot!"; no place named, no food inside the Museum stated | new |
+
+Not used yet: no named place. Next run: a named Charlestown Navy Yard place only from its own page (hours; kids' menu only if stated), or keep "Eat before or after the ship" and add the Museum's pointer.

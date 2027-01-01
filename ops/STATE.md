@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=28
-run: {id: 2027-01-01T01:04Z, started_at: 2027-01-01T01:04Z}
+run: none
 last_public_release: 87921dc9 01-01 01Z Boston itinerary Day 2 lunch (Children's Museum food page); before: c5ae6dc3 Day 1 MoS café
 active: none
 
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 01Z run (Dec 31 ET): Boston itinerary 2b Day 2 lunch from the Children's Museum food page (own lunch in its eating areas/Milk Bottle Plaza, no café, Flour Bakery from its list) live 87921dc9 (integrity PASS_WITH_P3, persona 4.25, design 4.0). Day 3: Museum names no place (directions page); needs a named Navy Yard place's own page. NEXT: G26 Disney World (Jan 1), LV teens Dec 31 lines, S1d on Jan 1 read, D86 labels, Boston Day 3.
 - 01-01 00Z run (Dec 31 ET): Boston itinerary step 2b: Day 1 lunch names the Museum of Science Riverview Café (official food page read Dec 31; Atrium added to own-food spots) live c5ae6dc3 (integrity PASS_WITH_P3, persona 3.75 guide bar, design 4.14). Trend flag BCM early NYE dropped (event over). NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels after Jan 1 morning read, LV teens Dec 31 lines, Boston Day 2/3 meal, SD auto-show flag.
-- 12-31 23Z run (Dec 31 ET): SA itinerary step 3 already met (all 6 SA pages link it). Boston itinerary step 1 gap note (Freedom Trail, named meals) and 2a live 7b2c52f4 (Freedom Trail + Junior Ranger card; integrity FAIL->PASS_WITH_P3 per-source dates, persona 4.0, design 4.14). Rose Parade flags dropped (Pasadena). NEXT: G26 Disney World (Jan 1), S1d on Jan 1 read, D86 labels after Jan 1 morning read, Boston 2b.
