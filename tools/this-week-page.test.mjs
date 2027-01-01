@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { upcomingItems, currentItems, readFreshItems, thisWeekPage, validateFreshItems, citySlug, resolveFreshItem } from "./page-generation/this-week-page.mjs";
+import { upcomingItems, currentItems, readFreshItems, thisWeekPage, holidayHeading, validateFreshItems, citySlug, resolveFreshItem } from "./page-generation/this-week-page.mjs";
 import { destinations } from "./page-generation/site-chrome.mjs";
 import { blackFridayPromoted, blackFridaySeason } from "./page-generation/deals-pages.mjs";
 import { easternDate } from "./page-generation/sitemap.mjs";
@@ -270,4 +270,14 @@ test("Dec 20 sweep: Kwanzaa week drops past days, and the noon countdowns leave 
     assert.match(on(id, "2026-12-31"), /at noon/);
     assert.equal(on(id, "2027-01-01"), "");
   }
+});
+
+test("the holiday heading shows only in November and December; January on uses the plain weekly heading", () => {
+  assert.equal(holidayHeading("2026-11-01"), true);
+  assert.equal(holidayHeading("2026-12-31"), true);
+  assert.equal(holidayHeading("2027-01-01"), false);
+  assert.equal(holidayHeading("2027-10-31"), false);
+  const h1 = committed.match(/<h1>([^<]*)<\/h1>/)[1];
+  assert.equal(h1, holidayHeading(today) ? "Family Holiday Events and Deadlines, by City" : "Family Events and Deadlines This Week, by City");
+  if (!holidayHeading(today)) assert.doesNotMatch(committed, /November to February/);
 });

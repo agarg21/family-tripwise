@@ -219,6 +219,12 @@ function citySection(destination, items) {
         </section>`;
 }
 
+// Holiday wording only in November and December (Eastern date); from January 1 the heading is the plain weekly one.
+export function holidayHeading(today) {
+  const month = Number(String(today).slice(5, 7));
+  return month === 11 || month === 12;
+}
+
 export function thisWeekPage(items, today = easternDate()) {
   const problems = validateFreshItems(items, { today });
   if (problems.length) throw new Error(`fresh-items.json is not publishable:\n${problems.join("\n")}`);
@@ -235,8 +241,9 @@ export function thisWeekPage(items, today = easternDate()) {
       <section class="page-hero">
         <div class="container">
           <p class="eyebrow">This week</p>
-          <h1>Family Holiday Events and Deadlines, by City</h1>
-          <p>November to February, with dates and costs where they are published.</p>
+          ${holidayHeading(today) ? `<h1>Family Holiday Events and Deadlines, by City</h1>
+          <p>November to February, with dates and costs where they are published.</p>` : `<h1>Family Events and Deadlines This Week, by City</h1>
+          <p>Dated events, ticket deadlines and news, with costs where they are published. Each item drops off when it ends.</p>`}
           ${contributorCredit()}
         </div>
       </section>
