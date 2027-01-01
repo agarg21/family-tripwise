@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=4
-run: {id: 2027-01-01T07:03:57Z, started_at: 2027-01-01T07:03:57Z}
+today: 2027-01-01 transactions=5
+run: none
 last_public_release: dbb5d423 01-01 06Z SD itinerary zoo lunch + Birch food line; before: a970874f Chicago itinerary named lunch per day
 active: none
 
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 07Z run (Jan 1 ET): no release. NYC ski re-read (Mountain Creek 0/9 lifts 'Updated Dec 28', Mount Peter tubing only to Jan 3): page still right, no edit (docs/research/nyc-ski-status-2027-01-01.md). SD itinerary step 3 met (all 7 SD pages link it): D83 itineraries done to step 3. 1b Jan 1: no priceable deal (Universal no 'without' price, Great Wolf booking-engine only, Sesame SD sale ends today/park closed). /deals/ live real deals drop after Jan 4 (Club Med ends): a Jan 2 1b is urgent. NEXT: G05 sweep after 06:00 ET; S1d/S1c/S7 after 18:30Z; G23 row 1 Jan 2.
 - 01-01 06Z run (Jan 1 ET): SD itinerary food live dbb5d423 (release verified; live 390 px JS on: no overflow/errors): zoo Sandwich Co. lunch, Birch Blue Wave Bistro/own snacks, fact row dated Jan 1 (D83 2a). Integrity FAIL->PASS_WITH_P3 (unsourced 'near the entrance' dropped), persona 3.92, design 4.0. Chicago step 3 met. G26 Disney held (no dated ticket prices readable). Carnival reads: 3 sailings opened, price line not captured (script), no re-read today. NEXT: S1d/S1c/S7 after the 18:30Z read; SD step 3; G23 row 1 Jan 2.
-- 01-01 05Z run (Jan 1 ET): daily refresh 80014450; LV kids+teens Neon 2026-only prices and 'Before January 1' total dropped, live f298ae7b (integrity PASS_WITH_P3, D85.1); DC itinerary step 3 met; Chicago gap note + 2a named lunch per day live a970874f (Reunion at Navy Pier, zoo Park Place Café, Art Institute The Café; integrity PASS_WITH_P3, persona 3.92, design 4.0); BGT Fun Card 'endsjan1', not relisted. NEXT: 1b deal check (none priced yet Jan 1), G26 Disney World, G05 sweep after 06:00 ET, Chicago 2b/step 3, S1d, D86 labels.
