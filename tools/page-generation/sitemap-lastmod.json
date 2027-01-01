@@ -2,8 +2,8 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "59e7459f67c9561b3bd86b886b9d1046088ec96b296d35084692944e511e3ee4",
-      "lastmod": "2026-12-31"
+      "sha256": "f4a584bffda903adbe680accb54a25071f368ebed30241547c9b4bbb720504d3",
+      "lastmod": "2027-01-01"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -510,8 +510,16 @@
       "lastmod": "2026-12-31"
     },
     "news/index.html": {
-      "sha256": "9bef9683afb1a4e037892916b43d96e6c2ad8e621830ae1aa22ffb8d19d98d87",
-      "lastmod": "2026-12-31"
+      "sha256": "e5bfc1ca1deb0890ba3a708c6400044eeda855ee72180b551bc2785ba522f347",
+      "lastmod": "2027-01-01"
+    },
+    "news/honeyman-state-park-campground-closure-2027.html": {
+      "sha256": "7185eadaeee780988327b0fff2de89015076123fb86ffdb7d5b4204dbdd61677",
+      "lastmod": "2027-01-01"
+    },
+    "news/milwaukee-public-museum-last-day-january-3-2027.html": {
+      "sha256": "ad9d2ae2883404cfc9bb02e625788e51de58eb74c8cf9b9119dd5659b3c7297a",
+      "lastmod": "2027-01-01"
     },
     "news/childrens-science-center-fair-oaks-closing-december-2026.html": {
       "sha256": "2852eeaa33e7c5d705ced875faeea20963ec80dbfb5c163c3e117decf544e441",
@@ -538,16 +546,16 @@
       "lastmod": "2026-12-30"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "10adf0ec5a1a2499e1d1948fc579a4f544e828d1b3f398e5e0d38ef2b3578e36",
-      "lastmod": "2026-12-31"
+      "sha256": "80793f9f8d191222acb107571ba68cb3db86b15b4ef72fd22c7f83e1378b4deb",
+      "lastmod": "2027-01-01"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "c7ec040cb6553dfe11a32d1de8ce45570f501144929fd08b71772ac0fcdaf49a",
-      "lastmod": "2026-12-31"
+      "sha256": "16b19ddc76d040a681846584b846dae8de9d1d9f67c77e45aa169f83fb1db223",
+      "lastmod": "2027-01-01"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "32565b58d871431b9c718fc5a1f07c1dcd253be7cf0144efc26780c0656a1419",
-      "lastmod": "2026-12-31"
+      "sha256": "31a09f12f43082b7c001a61a44e40c0c6fa22a01b51acedc56f3ddf1edbed0f4",
+      "lastmod": "2027-01-01"
     },
     "free-museum-days/chicago.html": {
       "sha256": "b542bdce5e0ff01b603bdc9e3f3b8efc3e2f470f1c191d971c3c4d6d9113019f",

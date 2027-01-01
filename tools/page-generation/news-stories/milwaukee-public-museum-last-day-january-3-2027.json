@@ -1,0 +1,379 @@
+{
+  "slug": "milwaukee-public-museum-last-day-january-3-2027",
+  "topic": "Milwaukee",
+  "headline": "Milwaukee Public Museum's last day is Sunday, Jan 3, 2027. Tickets are sold only at the door",
+  "title": "Milwaukee Public Museum Last Day: January 3, 2027",
+  "description": "Milwaukee's natural history museum leaves its building after January 3, 2027. What tickets cost at the door, when to be in line, and what opens next.",
+  "published_at": "2027-01-01T07:51:00-05:00",
+  "updated_at": "2027-01-01T07:51:00-05:00",
+  "ends_on": "2027-01-03",
+  "photo": {
+    "slug": "milwaukee-public-museum-streets-2026",
+    "focus": "50% 45%",
+    "alt": "An indoor street of old shopfronts, lit as if at night, with a glowing street lamp, a hanging clock and holiday greenery.",
+    "caption": "The Streets of Old Milwaukee exhibit at Milwaukee Public Museum, December 13, 2026.",
+    "numbers": [
+      "13",
+      "2026"
+    ],
+    "basis": "Wikimedia Commons file page, read by the photo search 2027-01-01: 'The Streets of Old Milwaukee exhibit at the Milwaukee Public Museum', taken 13 December 2026"
+  },
+  "what_changed": "The natural history museum leaves its Wells Street building after Sunday, January 3, 2027. Online tickets are gone, so you buy at the door. Its new home is due to open in spring 2027.",
+  "glance": [
+    {
+      "label": "Last three days",
+      "value": "Jan 1 to 3",
+      "note": "Friday to Sunday, 10 a.m. to 5 p.m."
+    },
+    {
+      "label": "Be in line by",
+      "value": "3:30 p.m.",
+      "note": "The museum says everyone in line by then gets in."
+    },
+    {
+      "label": "Family of 4 at the door",
+      "value": "$88",
+      "note": "2 adults, and 2 kids ages 4 to 13. Age 3 and under free."
+    }
+  ],
+  "means": [
+    "<strong>These last three days cost $25 an adult, $24 a teen (14 to 17) and $19 a child (4 to 13),</strong> with one planetarium show each. Milwaukee County residents get $2 off with a county address. Families who get SNAP pay $3 each with their EBT card, for up to four people.",
+    "<strong>Then there is a gap with no exact end date.</strong> The collection moves to the Nature &amp; Culture Museum of Wisconsin at Sixth and McKinley. The membership page says spring 2027; the new museum's questions page says early 2027. We found no opening day or ticket price.",
+    "<strong>Some favorites are already packed.</strong> The butterfly play area, the Torosaurus skeleton and the Egyptian mummies are off display. The museum says most exhibits stayed up for the final weeks."
+  ],
+  "do": [
+    {
+      "text": "<strong>Going this weekend?</strong> Expect a wait, because the museum limits how many people are inside. Get there well before 3:30 p.m. if you want time to see it. It suggests leaving large strollers at home.",
+      "until": "2027-01-03"
+    },
+    {
+      "text": "<strong>Driving?</strong> It's at 800 West Wells Street. The city's MacArthur Square garage has an indoor entrance to the museum. Members pay $5 with a validated ticket. The museum doesn't list the price for everyone else. Street meters are free on Sundays. <a href=\"https://www.mpm.edu/plan-visit/directions-parking\">See directions and parking</a>.",
+      "until": "2027-01-03"
+    },
+    {
+      "text": "<strong>Coming for one exhibit?</strong> <a href=\"https://www.mpm.edu/exhibits/deinstallations\">Check the list of what is gone</a> first. It isn't complete.",
+      "until": "2027-01-03"
+    },
+    {
+      "text": "<strong>Thinking of a membership?</strong> Bought by January 3, it covers both museums for 12 months. The family one is $135, or $47 more than the $88 at the door. On BadgerCare, FoodShare, Medicaid or WIC? It's $65. Ask if the months keep running while both are closed.",
+      "until": "2027-01-03"
+    },
+    {
+      "text": "<strong>Already a member?</strong> Pick up a free ticket at the Member Services desk unless you reserved online. Exhibit floors open to you at 9 a.m.",
+      "until": "2027-01-03"
+    },
+    "<strong>Can't make it?</strong> Watch <a href=\"https://www.mpm.edu/future\">the new museum's page</a> for an opening date before you plan a Milwaukee trip around it."
+  ],
+  "not_affected": [
+    "Anyone with months left on a membership after January 3: they carry over to the new museum."
+  ],
+  "links": [
+    [
+      "things-to-do/chicago-with-kids.html",
+      "Our nearest city guide: Chicago with kids, with costs for a family of 4"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "last",
+      "name": "Milwaukee Public Museum, plan your final visit",
+      "url": "https://www.mpm.edu/plan-your-last-visit",
+      "read_on": "2027-01-01",
+      "primary": true
+    },
+    {
+      "id": "tickets",
+      "name": "Milwaukee Public Museum, ticket prices",
+      "url": "https://www.mpm.edu/plan-visit/ticket-prices",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "hours",
+      "name": "Milwaukee Public Museum, hours",
+      "url": "https://www.mpm.edu/plan-visit/hours",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "member",
+      "name": "Milwaukee Public Museum, membership",
+      "url": "https://www.mpm.edu/nm",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "gone",
+      "name": "Milwaukee Public Museum, exhibits already removed",
+      "url": "https://www.mpm.edu/exhibits/deinstallations",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "faq",
+      "name": "Nature & Culture Museum of Wisconsin, frequently asked questions",
+      "url": "https://www.mpm.edu/future/faq",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "home",
+      "name": "Milwaukee Public Museum, home page",
+      "url": "https://www.mpm.edu/",
+      "read_on": "2027-01-01"
+    },
+    {
+      "id": "dir",
+      "name": "Milwaukee Public Museum, directions and parking",
+      "url": "https://www.mpm.edu/plan-visit/directions-parking",
+      "read_on": "2027-01-01"
+    }
+  ],
+  "facts": [
+    {
+      "says": "Last day",
+      "quote": "Our last day open in the current building is January 3, 2027.",
+      "source": "last"
+    },
+    {
+      "says": "Online tickets sold out",
+      "quote": "Preorder tickets for all days through January 3 are sold out",
+      "source": "last"
+    },
+    {
+      "says": "Door tickets still sold",
+      "quote": "but they can only be purchased in person",
+      "source": "last"
+    },
+    {
+      "says": "Line cutoff",
+      "quote": "Those in line by 3:30 p.m. are guaranteed in",
+      "source": "last"
+    },
+    {
+      "says": "Capacity limit",
+      "quote": "Please anticipate some wait time to get in due to capacity limits.",
+      "source": "last"
+    },
+    {
+      "says": "Strollers",
+      "quote": "visitors may wish to leave large strollers at home",
+      "source": "last"
+    },
+    {
+      "says": "Open January 1",
+      "quote": "The Museum is OPEN on January 1 (New Year's Day) with regular business hours.",
+      "source": "hours"
+    },
+    {
+      "says": "Regular hours",
+      "quote": "10 a.m. to 5 p.m.",
+      "source": "hours"
+    },
+    {
+      "says": "Closed only on Tuesdays in a normal week",
+      "quote": "Wednesdays through Mondays",
+      "source": "hours"
+    },
+    {
+      "says": "Address",
+      "quote": "800 West Wells Street",
+      "source": "last"
+    },
+    {
+      "says": "Adult price",
+      "quote": "Adult 18-64: $25",
+      "source": "tickets"
+    },
+    {
+      "says": "Child price",
+      "quote": "Youth 4-13: $19",
+      "source": "tickets"
+    },
+    {
+      "says": "Planetarium included",
+      "quote": "Includes one Planetarium program",
+      "source": "tickets"
+    },
+    {
+      "says": "Small children",
+      "quote": "Members and children 3 and younger are always FREE.",
+      "source": "tickets"
+    },
+    {
+      "says": "SNAP price",
+      "quote": "Cost is $3 for adult/teen/senior/youth (children 0-3 are free). Up to four per family.",
+      "source": "tickets"
+    },
+    {
+      "says": "SNAP proof",
+      "quote": "simply by presenting their EBT card",
+      "source": "tickets"
+    },
+    {
+      "says": "Prices can change",
+      "quote": "All prices subject to change without notification.",
+      "source": "tickets"
+    },
+    {
+      "says": "Family membership price",
+      "quote": "Family ($135)",
+      "source": "member"
+    },
+    {
+      "says": "Who the family membership covers",
+      "quote": "2 adults and their children/grandchildren (age 17 and under)",
+      "source": "member"
+    },
+    {
+      "says": "Months left move to the new museum",
+      "quote": "Any months left on your membership at this time will carry over",
+      "source": "member"
+    },
+    {
+      "says": "Membership length",
+      "quote": "Your 12-month membership unlocks unlimited visits",
+      "source": "member"
+    },
+    {
+      "says": "When the new museum opens",
+      "quote": "Nature & Culture Museum of Wisconsin, opening in spring 2027",
+      "source": "member"
+    },
+    {
+      "says": "Opening year on the home page",
+      "quote": "will open in 2027 in downtown Milwaukee",
+      "source": "home"
+    },
+    {
+      "says": "Natural history museum",
+      "quote": "Our new natural history museum, the Nature & Culture Museum of Wisconsin",
+      "source": "home"
+    },
+    {
+      "says": "Gap when both are closed",
+      "quote": "both Museums are closed to the public as we finish moving",
+      "source": "faq"
+    },
+    {
+      "says": "Where the new museum is",
+      "quote": "at the northeast corner of Sixth and McKinley Streets",
+      "source": "faq"
+    },
+    {
+      "says": "Torosaurus gone",
+      "quote": "Torosaurus skeleton",
+      "source": "gone"
+    },
+    {
+      "says": "Mummies gone",
+      "quote": "Ancient Egyptian mummified individuals and coffins",
+      "source": "gone"
+    },
+    {
+      "says": "Butterfly play area gone",
+      "quote": "Butterflies Alive! Play Area",
+      "source": "gone"
+    },
+    {
+      "says": "Most exhibits remain",
+      "quote": "the majority of exhibits are just as you remember them",
+      "source": "gone"
+    },
+    {
+      "says": "List incomplete",
+      "quote": "This is not an exhaustive list of every item that has been deinstalled.",
+      "source": "gone"
+    },
+    {
+      "says": "Members' entry",
+      "quote": "Exhibit floors open early at 9 a.m. for members.",
+      "source": "hours"
+    },
+    {
+      "says": "Teen price",
+      "quote": "Teen 14-17: $24",
+      "source": "tickets"
+    },
+    {
+      "says": "County discount",
+      "quote": "Residents of Milwaukee County can receive an automatic $2 discount",
+      "source": "tickets"
+    },
+    {
+      "says": "Early estimate of the opening",
+      "quote": "The new Museum is due to open in early 2027.",
+      "source": "faq"
+    },
+    {
+      "says": "Museum closes before the new one opens",
+      "quote": "before it closes in January 2027",
+      "source": "member"
+    },
+    {
+      "says": "Garage",
+      "quote": "an entrance to the Museum on the Ground level",
+      "source": "dir"
+    },
+    {
+      "says": "Garage is next door",
+      "quote": "MacArthur Square parking structure which is adjacent to the Museum",
+      "source": "dir"
+    },
+    {
+      "says": "Member parking",
+      "quote": "this $5 flat-rate is for MPM members only",
+      "source": "dir"
+    },
+    {
+      "says": "Lower-cost membership",
+      "quote": "Affordable Adventure ($65)",
+      "source": "member"
+    },
+    {
+      "says": "Who can get it",
+      "quote": "participate in BadgerCare, FoodShare, Medicaid, or WIC",
+      "source": "member"
+    },
+    {
+      "says": "Meters",
+      "quote": "Meters are free on Sundays.",
+      "source": "dir"
+    },
+    {
+      "says": "Garage is the city's",
+      "quote": "owned and operated by the City of Milwaukee",
+      "source": "last"
+    }
+  ],
+  "computed": [
+    {
+      "value": "88",
+      "how": "2 adults x $25 + 2 kids x $19 = $50 + $38"
+    },
+    {
+      "value": "47",
+      "how": "$135 family membership - $88 at the door"
+    },
+    {
+      "value": "2",
+      "how": "family of 4: 2 adults, 2 kids"
+    },
+    {
+      "value": "4",
+      "how": "family of 4"
+    },
+    {
+      "value": "1",
+      "how": "January 1 to 3, 2027 is Friday to Sunday: three open days",
+      "dates": [
+        "01-01",
+        "01-03"
+      ]
+    },
+    {
+      "value": "13",
+      "how": "photo taken December 13, 2026 (Commons file page)",
+      "dates": [
+        "12-13"
+      ]
+    }
+  ],
+  "after": "the Wells Street building has had its last day. The new Nature & Culture Museum of Wisconsin was due in spring 2027; check its page for an opening date.",
+  "hub_line": "$88 for 2 adults and 2 kids. Be in line by 3:30 p.m."
+}
