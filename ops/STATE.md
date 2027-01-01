@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=9
-run: {id: 2027-01-01T16:04:31Z, started_at: 2027-01-01T16:04:31Z}
-last_public_release: 960660f5 01-01 11Z G05 Jan 2 queue + NBM rink re-read; before: dbb5d423 SD itinerary zoo lunch
+today: 2027-01-01 transactions=10
+run: none
+last_public_release: 3820ba65 01-01 16Z P3 NBM rink primary source = Dec 31 rink page; before: 960660f5 G05 Jan 2 queue
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 16Z run (Jan 1 ET): P3 fix live 3820ba65: /this-week/ NBM rink item and its Jan 2 post now cite the Dec 31 rink page first (Dec 21 announcement kept for waiver/exhibitions lines). Integrity PASS; tests, seo-qa, browser-check clean; live checked. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
 - 01-01 15Z run (Jan 1 ET): R4 research decision, no release: docs/research/family-reviews-sources-2027-01-01.md (LiteAPI terms limit use to delivering travel services; ask Nuitee 4 questions; drop Booking/Expedia/Tripadvisor). Owner ask A11 in reviews/responses/2026-12-31 Asks (stop hand re-sampling review themes; G18 SA re-sample held). Integrity FAIL->PASS_WITH_P3. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
-- 01-01 13Z run (Jan 1 ET): Muse 12-31 answered (reviews/responses/2026-12-31-response.md; no site change needed), GSC pointer + scoreboard to the 12-31 snapshot (49 clicks, 194/223 indexed), 4 lapsed NYE HOLDS lines removed. No release. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
