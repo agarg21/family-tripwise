@@ -79,6 +79,7 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 | S5 | Swap the site-wide ski links: the /ski/ hub, city guides and the first 22 in; Breckenridge, Vail, Park City, Stowe, Alta and similar out (they stay linked from the hub). | site-wide footer/menu | D84 (same yes) | open |
 | S7 | Morning read, so "open today?" is not yesterday's answer when parents decide. Eastern and Midwest resorts only, about 8:30am ET, in addition to the ~1:30pm read. See "Morning read" below. | tools/resort-status.mjs, resort-status.yml | D86 | open, next ski item after S4 |
 | S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | done 12-31: all indexed |
+| S8 | On pages with no readable status: lead with the snow forecast, no "Is it open today?" box at the top, no such title. See "S8" below. | about 43 pages, template | D95 | open, first ski item |
 
 S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply; missing photos don't block (D85 rule 1). Photos are their own item, P1 below. Missing or wrong cam data goes to ops/data-requests.md (D62).
 
@@ -97,3 +98,13 @@ P1 (own transaction, after S3): a licensed photo of the resort, dated and credit
 
 - Jan 11 (sprint review): share of the 85 pages that answer "open today" (now 35 of 85; aim for 60), indexed pages (66 of 85), and the first 22 against the baseline.
 - Feb 2 (Rhea's ski triage): keep, merge or stop, small mountains and famous resorts judged separately. Compare the 22 with the other pages: all ski searches rise in January, so a gain only counts if it beats theirs.
+
+## S8: don't ask a question the page can't answer (owner D95, 2027-01-01: "Yes go for it")
+
+Why: 43 of 85 pages still showed "Check the resort" under "Is it open today?" on Jan 1 (46 on Dec 29, 42 on Dec 31). Reading more resorts (S1) goes on, but the page shouldn't wait for it (D85 rule 2).
+
+1. **Box, decided at each read.** Today's read has a lift or trail count, or the resort's own dated open/closed words: keep the "Is it open today?" box first, as now. Otherwise: no such box at the top. "New snow coming?" comes first, and one plain line with a link stands in for the box: "Open lifts today: see <Resort>'s snow report". Same result in the HTML and after the browser script runs (the S0 bug was a mismatch between the two).
+2. **Title and description, decided by a stable list, not daily**, so Google doesn't see them flip: a page with no count or dated status on any of its last 7 daily reads loses "Is <Resort> Open Today?" from the title, description, structured data, link preview and any FAQ. Use "<Resort> Snow Forecast, Webcams & Kids Tips" (shorter if too long). A page gets the old title back after 5 reads in 7 days with a status. Review the list on Mondays.
+3. The 22 pages in the S4 title test keep their test titles unless one still promises "open today" or "lifts open today" without a status. Note the change date in the S4 record: it changes the comparison group too.
+4. Review by D85: start with 5 pages, thin-data ones included (Winter Park, Okemo, Beech Mountain, Alta, Sugarbush), phone width, JavaScript on. This is a fix to an existing page type and removes a failing element, so the rest follow in the next run once those 5 pass live, without the one-week wait.
+5. Done when no page shows "Check the resort" under "Is it open today?", and the live recount says so.
