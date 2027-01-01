@@ -1,45 +1,6 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [
-    {
-      "id": "t-e3b47f6b21",
-      "city": "San Diego",
-      "title": "San Diego International Auto Show returns: Tickets, prices and what to know",
-      "links": [
-        {
-          "outlet": "FOX 5 San Diego (local news)",
-          "url": "https://fox5sandiego.com/news/local-news/san-diego-auto-show-tickets/",
-          "published": "2026-12-31T23:21Z"
-        }
-      ],
-      "first_seen": "2027-01-01T00:04Z",
-      "signals": {
-        "fit": [
-          "city:San Diego",
-          "family:family",
-          "topic:free admission"
-        ],
-        "novelty": [
-          "returns",
-          "published<24h"
-        ],
-        "momentum": [],
-        "actionable": [
-          "date:dec. 31",
-          "place:san diego convention center",
-          "price:tickets"
-        ]
-      },
-      "matched_terms": [
-        "family",
-        "children",
-        "free admission",
-        "returns"
-      ],
-      "score": 11,
-      "priority": "normal"
-    }
-  ],
+  "flags": [],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
