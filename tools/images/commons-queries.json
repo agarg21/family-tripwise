@@ -3,20 +3,36 @@
   "limit": 24,
   "queries": [
     {
-      "id": "d0",
-      "q": "Sleeping Beauty Castle Disneyland 2019"
+      "id": "n0",
+      "q": "Milwaukee Public Museum"
     },
     {
-      "id": "d1",
-      "q": "Sleeping Beauty Castle Anaheim"
+      "id": "n1",
+      "q": "Milwaukee Public Museum exterior"
     },
     {
-      "id": "d2",
-      "q": "Pixar Pier Incredicoaster"
+      "id": "n2",
+      "q": "Streets of Old Milwaukee"
     },
     {
-      "id": "d3",
-      "q": "Disneyland California Main Street castle"
+      "id": "n3",
+      "q": "Milwaukee Public Museum dinosaur"
+    },
+    {
+      "id": "n4",
+      "q": "Cleawox Lake"
+    },
+    {
+      "id": "n5",
+      "q": "Jessie M. Honeyman Memorial State Park"
+    },
+    {
+      "id": "n6",
+      "q": "Honeyman State Park dunes"
+    },
+    {
+      "id": "n7",
+      "q": "Oregon Dunes Florence"
     }
   ]
 }
