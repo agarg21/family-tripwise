@@ -9,12 +9,13 @@
  "title": "Busch Gardens Williamsburg Height Requirements for Kids",
  "h1": "Busch Gardens Williamsburg: what small kids can ride at each height",
  "description": "Pick your child's height to see the Busch Gardens Williamsburg rides they can do, which need a companion, which refuse babies, and who gets in free.",
- "lead": "Pick your child's height to see their rides. Kids under 3 get in free, and ages 3 to 5 can too with a free pass.",
+ "lead": "Tickets were $71.99 each on sale (seen Dec 31, 2026). Under 3 is free, and ages 3 to 5 can be with a free pass.",
  "hero": {
   "slug": "busch-gardens-williamsburg-land-of-the-dragons",
   "position": "50% 40%",
   "alt": "The tree house in Land of the Dragons at Busch Gardens Williamsburg, with families in front and a yellow coaster track behind.",
-  "caption": "Land of the Dragons, the play area for small kids, in 2008."
+  "caption": "Land of the Dragons, the play area for small kids, in 2008.",
+  "taken": "May 2008 (Wikimedia Commons file page)"
  },
  "parks": [
   "Busch Gardens Williamsburg"
@@ -72,12 +73,20 @@
   {
    "name": "Escape from Pompeii",
    "park": "Busch Gardens Williamsburg",
-   "min": 42
+   "min": 42,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "Roman Rapids",
    "park": "Busch Gardens Williamsburg",
-   "min": 42
+   "min": 42,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "The Big Bad Wolf: The Wolf's Revenge",
@@ -89,7 +98,11 @@
   {
    "name": "InvadR",
    "park": "Busch Gardens Williamsburg",
-   "min": 46
+   "min": 46,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "DarKoaster",
@@ -105,7 +118,11 @@
   {
    "name": "Loch Ness Monster",
    "park": "Busch Gardens Williamsburg",
-   "min": 48
+   "min": 48,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "The Trade Wind",
@@ -127,22 +144,38 @@
    "name": "Pantheon",
    "park": "Busch Gardens Williamsburg",
    "min": 52,
-   "max": 76
+   "max": 76,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "Alpengeist",
    "park": "Busch Gardens Williamsburg",
-   "min": 54
+   "min": 54,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "Griffon",
    "park": "Busch Gardens Williamsburg",
-   "min": 54
+   "min": 54,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   },
   {
    "name": "Tempesto",
    "park": "Busch Gardens Williamsburg",
-   "min": 54
+   "min": 54,
+   "closed": {
+    "until": "2027-12-31",
+    "text": "on the maintenance list, Dec 31"
+   }
   }
  ],
  "any_height": {
@@ -151,37 +184,47 @@
     "name": "Bug-a-Dug",
     "group": "walk",
     "babies": "no",
-    "max": 56
+    "max": 56,
+    "card": "up to 56 in"
    },
    {
     "name": "Chug-a-Tug",
     "group": "walk",
     "babies": "no",
-    "max": 56
+    "max": 56,
+    "closed": {
+     "until": "2027-12-31",
+     "text": "on the maintenance list, Dec 31"
+    },
+    "card": "up to 56 in"
    },
    {
     "name": "Der Autobahn Jr.",
     "group": "walk",
     "babies": "no",
-    "max": 48
+    "max": 48,
+    "card": "up to 48 in"
    },
    {
     "name": "Der Roto Baron",
     "group": "walk",
     "babies": "no",
-    "max": 56
+    "max": 56,
+    "card": "up to 56 in"
    },
    {
     "name": "Li'l Clydes",
     "group": "walk",
     "babies": "no",
-    "max": 56
+    "max": 56,
+    "card": "up to 56 in"
    },
    {
     "name": "Little Balloons",
     "group": "walk",
     "babies": "no",
-    "max": 56
+    "max": 56,
+    "card": "up to 56 in"
    },
    {
     "name": "Bert & Ernie's Loch Adventure",
@@ -189,7 +232,11 @@
     "babies": "no",
     "max": 56,
     "with14": 36,
-    "card": "under 36 in"
+    "card": "under 36 in; up to 56 in",
+    "closed": {
+     "until": "2027-12-31",
+     "text": "on the maintenance list, Dec 31"
+    }
    },
    {
     "name": "Flutter Sputter",
@@ -197,7 +244,7 @@
     "babies": "no",
     "max": 56,
     "with14": 36,
-    "card": "under 36 in"
+    "card": "under 36 in; up to 56 in"
    },
    {
     "name": "The Little Gliders",
@@ -205,7 +252,7 @@
     "babies": "no",
     "max": 56,
     "with14": 36,
-    "card": "under 36 in, sit-down gliders only",
+    "card": "under 36 in, sit-down gliders only; up to 56 in",
     "short": "sit-down gliders only",
     "until": 36
    },
@@ -244,7 +291,11 @@
     "group": "more",
     "babies": "no",
     "with14": 46,
-    "card": "under 46 in"
+    "card": "under 46 in",
+    "closed": {
+     "until": "2027-12-31",
+     "text": "on the maintenance list, Dec 31"
+    }
    },
    {
     "name": "Le Catapult",
@@ -339,8 +390,7 @@
  ],
  "also": "Some rides also turn away very tall guests: see the top limits beside each name.",
  "heights_notes": [
-  "<strong>Two rules we couldn't settle:</strong> Elephant Run's own page says 38 inches, but another Busch Gardens list lets smaller kids ride with a companion. The Big Bad Wolf is posted as 42 inches with a companion, with no height to ride alone. Ask at the height check station.",
-  "<strong>Coming in 2027:</strong> Busch Gardens says Corkscrew Hill will return. We found no height rule for it yet."
+  "<strong>Three rules we couldn't settle:</strong> Elephant Run's own page says 38 inches, but another Busch Gardens list lets smaller kids ride with a companion. The Big Bad Wolf is posted as 42 inches with a companion, with no height to ride alone. Le Catapult's own page says 48 inches and no companion rule, but another list lets smaller kids ride with one. Ask at the height check station."
  ],
  "any_title": "Rides with no minimum height",
  "any_facts": [
@@ -360,16 +410,17 @@
   "station"
  ],
  "any_note": "Where a ride posts a height to ride alone and lets smaller kids on with a companion, we count it here. Babies in arms can't go on 15 of these 19 rides.",
- "closures_line": "Busch Gardens had <a href=\"https://buschgardens.com/williamsburg/park-info/ride-attraction-schedule/\">11 rides shut for yearly maintenance</a> with no reopening dates, including Chug-a-Tug, Bert &amp; Ernie's Loch Adventure and Le Scoot.",
+ "checked_line": "Checked Dec 31, 2026; some pages reached us as older saved copies.",
+ "closures_line": "<a href=\"https://buschgardens.com/williamsburg/park-info/ride-attraction-schedule/\">11 were on Busch Gardens' maintenance list</a>, with no reopening dates. They're marked in our lists.",
  "bullets": [
   {
    "until": "2027-01-03",
-   "text": "<strong>Open days:</strong> Christmas Town runs on select dates to January 3, 2027. The next days posted start <a href=\"https://buschgardens.com/williamsburg/events/mardi-gras/\">February 12</a>: Friday to Sunday, plus Presidents' Day."
+   "text": "<strong>Open days:</strong> Christmas Town runs on select dates to January 3, 2027. Next: <a href=\"https://buschgardens.com/williamsburg/events/mardi-gras/\">February 12 to March 7</a>, Friday to Sunday plus Presidents' Day. Later days are on its <a href=\"https://buschgardens.com/williamsburg/park-info/theme-park-hours/\">calendar</a>."
   },
   {
    "from": "2027-01-04",
    "until": "2027-02-11",
-   "text": "<strong>Not open yet:</strong> the next open days posted start <a href=\"https://buschgardens.com/williamsburg/events/mardi-gras/\">February 12, 2027</a>: Friday to Sunday, plus Presidents' Day, through March 7."
+   "text": "<strong>Not open yet:</strong> the next open days posted start <a href=\"https://buschgardens.com/williamsburg/events/mardi-gras/\">February 12, 2027</a>: Friday to Sunday, plus Presidents' Day, through March 7. Later days are on its <a href=\"https://buschgardens.com/williamsburg/park-info/theme-park-hours/\">calendar</a>."
   },
   {
    "from": "2027-02-12",
@@ -378,24 +429,31 @@
   },
   {
    "from": "2027-03-08",
-   "text": "<strong>Not open every day:</strong> check <a href=\"https://buschgardens.com/williamsburg/park-info/theme-park-hours/\">Busch Gardens' calendar</a> before you book."
+   "text": "<strong>Open days vary:</strong> check <a href=\"https://buschgardens.com/williamsburg/park-info/theme-park-hours/\">Busch Gardens' calendar</a> before you book."
   },
   {
    "until": "2027-05-31",
-   "text": "<strong>Free for ages 3 to 5:</strong> sign up online for the <a href=\"https://buschgardens.com/williamsburg/tickets/preschool-free-admission/\">Preschool Pass</a> and visit by May 31, 2027. Numbers are limited."
+   "text": "<strong>Free for ages 3 to 5:</strong> sign up online for the <a href=\"https://buschgardens.com/williamsburg/tickets/preschool-free-admission/\">Preschool Pass</a> and visit by May 31, 2027. Sign-up was open on Dec 31, in limited numbers."
   },
-  "<strong>Under 3:</strong> free, no ticket.",
+  {
+   "until": "2027-05-31",
+   "text": "<strong>Age 6 and up:</strong> $71.99 each on sale, before tax and parking, when we checked on Dec 31, 2026 (listed at $121.99). <a href=\"#ticket-title\">What a family of 4 pays</a>."
+  },
+  {
+   "from": "2027-06-01",
+   "text": "<strong>Tickets from age 3:</strong> $71.99 each on sale, before tax and parking, when we checked on Dec 31, 2026 (listed at $121.99). <a href=\"#ticket-title\">What a family of 4 pays</a>."
+  },
   "<strong>Babies in arms</strong> can't go on 15 of the 19 rides with no minimum height.",
-  "<strong>Stroller:</strong> bring yours, or rent a double from $37. There are no singles."
+  "<strong>Stroller:</strong> bring yours, or rent a double. They were from $37 on an October 9 copy of the price page. There are no singles."
  ],
  "stroller": {
   "title": "Strollers: rent or bring?",
-  "verdict": "Bring yours if you can, and always for a baby. The rental is a double from $37, and Busch Gardens says it isn't for infants.",
+  "verdict": "Bring yours if you can, and always for a baby. The only rental is a double, and Busch Gardens says it isn't for infants.",
   "caption": "What Busch Gardens posts.",
   "rows": [
    [
     "Rent a double",
-    "From $37. Fits two toddlers"
+    "From $37 on an October 9 copy of the page. Fits two toddlers"
    ],
    [
     "Rent a single",
@@ -419,7 +477,7 @@
  },
  "tickets": {
   "adult": 71.99,
-  "intro": "From age 3, but ages 3 to 5 can get a free pass. We saw no lower price for older kids.",
+  "intro": "From age 3, but ages 3 to 5 can get a free pass. This ticket has no lower child price.",
   "ages_caption": "Who needs a ticket.",
   "ages": [
    [
@@ -466,7 +524,7 @@
     71.99
    ]
   ],
-  "note": "That is the Any Day Ticket, good for one visit within 6 months. Busch Gardens showed no end date for the sale. Parking starts at about $35 and varies by day.",
+  "note": "That is the Any Day Ticket, good for one visit within 6 months. The page showed no end date for the sale. Its banner said from $44.99 without naming the ticket. Parking was from $35 on an October 9 copy.",
   "facts": [
    "under-3",
    "preschool",
@@ -476,10 +534,16 @@
  },
  "dated_notes": [
   {
+   "section": "heights",
+   "until": "2027-05-31",
+   "fact": "corkscrew",
+   "text": "<strong>Coming in 2027:</strong> Busch Gardens says <a href=\"https://buschgardens.com/williamsburg/events/mardi-gras/\">Corkscrew Hill will return</a>. We found no height rule for it yet."
+  },
+  {
    "section": "tickets",
    "until": "2027-05-31",
    "fact": "preschool",
-   "text": "<strong>Getting the free pass:</strong> <a href=\"https://buschgardens.com/williamsburg/tickets/preschool-free-admission/\">register online and visit by May 31, 2027</a>. Bring a certified birth certificate or passport to the first visit. You don't have to live in Virginia, and adults need their own tickets."
+   "text": "<strong>Getting the free pass:</strong> <a href=\"https://buschgardens.com/williamsburg/tickets/preschool-free-admission/\">register online and visit by May 31, 2027</a>. Bring a certified birth certificate or passport to the first visit. It covers Water Country USA too, through October 31, 2027. Adults need their own tickets."
   }
  ],
  "tips_title": "For babies and toddlers",
@@ -510,11 +574,48 @@
   "under-3"
  ],
  "check_line": "heights, prices and ages come from Busch Gardens Williamsburg's own pages, read Dec 31, 2026. Some reached us as saved copies: the full ride list from Oct 21, Le Scoot and Le Catapult from Oct 17, and stroller and parking prices from Oct 9. The rules for babies come from its accessibility guide, in a file named November 2024 and an undated edition.",
+ "after": {
+  "from": "2027-06-01",
+  "lead": "Tickets were $71.99 each on sale (seen Dec 31, 2026). Kids under 3 are free.",
+  "tickets": {
+   "intro": "From age 3. This ticket has no lower child price.",
+   "ages": [
+    [
+     "Age 2 and under",
+     "Free, no ticket"
+    ],
+    [
+     "Age 3 and up",
+     "Full ticket, or the Preschool Pass if you signed up in time (ages 3 to 5)"
+    ]
+   ],
+   "rows": [
+    [
+     "2 adults, one child 3 or older, one under 3",
+     [
+      3,
+      0,
+      1
+     ],
+     71.99
+    ],
+    [
+     "2 adults, 2 kids 3 or older",
+     [
+      4,
+      0,
+      0
+     ],
+     71.99
+    ]
+   ]
+  }
+ },
  "links_title": "More family guides",
  "links": [
   [
    "../deals/busch-gardens-passes.html",
-   "Busch Gardens passes: which one is worth it?"
+   "Busch Gardens passes: what they cost for a family of 4"
   ],
   [
    "dollywood-with-small-kids.html",
@@ -532,7 +633,7 @@
  "facts": [
   {
    "id": "station",
-   "label": "Busch Gardens: height check stations",
+   "label": "Height check stations",
    "value": "Rides by height band. 36 to 37.9: Bug-a-Dug, Chug-a-Tug, Flutter Sputter, Bert & Ernie's Loch Adventure, Der Autobahn Jr., Der Roto Baron, Li'l Clydes, The Little Balloons, The Little Gliders. New at 38: Grover's Alpine Express, Elephant Run. New at 40: Der Wirbelwind. New at 42: Escape from Pompeii, Kinder Karussel, Roman Rapids, The Battering Ram, The Big Bad Wolf: The Wolf's Revenge, Oscar's Whirly Worms, Prince Elmo's Spire. New at 46: InvadR, Le Scoot. New at 48: DarKoaster, Le Catapult, Turkish Delight, Der Autobahn, Loch Ness Monster, Trade Wind, Verbolten, Finnegan's Flyer; Der Autobahn Jr. leaves the list. New at 52: Apollo's Chariot, Pantheon. New at 54: Alpengeist, Griffon, Tempesto. With a companion over 14 who meets all ride requirements: Flutter Sputter under 36, Bert & Ernie's Loch Adventure under 36, Grover's Alpine Express 38 to 41, Oscar's Whirly Worms, Prince Elmo's Spire, Der Wirbelwind 40 to 48, Elephant Run under 38 (this contradicts the 38-inch minimum), Kinder Karussel, Le Catapult under 48, Le Scoot under 46, The Battering Ram, Turkish Delight under 48, Der Autobahn 42 to 48, The Trade Wind 48 to 52. The station is in England, by the entrance",
    "quote": "visit our Height Check Station in England to see which rides",
    "url": "https://buschgardens.com/williamsburg/help/child-height-check-stations/",
@@ -540,7 +641,7 @@
   },
   {
    "id": "kids",
-   "label": "Busch Gardens: kid-friendly rides",
+   "label": "Kid-friendly rides",
    "value": "Bert & Ernie's Loch Adventure: 36 to ride alone, under 36 with a companion (closed for the season). Bug-a-Dug, Chug-a-Tug (closed for the season), Der Roto Baron, Li'l Clydes, Little Balloons: able to walk and under 56. Der Autobahn Jr.: able to walk and under 48. The Little Gliders: able to walk and under 56 to ride alone, under 36 with a companion. Flutter Sputter: under 36 with a companion. Elephant Run (shown under its Christmas name, Reindeer Run): min 38. Grover's Alpine Express: 41 alone, 38 with a companion. Kinder Karussel: min 42, family ride. Oscar's Whirly Worms and Prince Elmo's Spire: under 42 with a companion",
    "quote": "Must be able to walk and be under 56” to ride",
    "url": "https://buschgardens.com/williamsburg/kid-rides/",
@@ -548,7 +649,7 @@
   },
   {
    "id": "list",
-   "label": "Busch Gardens: all rides",
+   "label": "All rides",
    "value": "Minimum heights: Verbolten: Forbidden Turn 48, Alpengeist 54, Apollo's Chariot 52, The Big Bad Wolf: The Wolf's Revenge 42 (max 77), DarKoaster 48, Griffon 54, InvadR 46, Loch Ness Monster 48, Pantheon 52, Tempesto 54, Finnegan's Flyer 48, Der Autobahn 48, The Battering Ram 42, Turkish Delight 48, Der Wirbelwind 48, Kinder Karussel 42, Le Catapult 48, The Trade Wind 52 (48 to 52 with a companion), Roman Rapids 42, Escape from Pompeii 42, Le Scoot 46 alone (under 46 with a companion and able to walk). Aeronaut Skyride: no height requirement. Busch Gardens Railway and Rhine River Cruise: no height text",
    "quote": "Aeronaut Skyride: No height requirement",
    "url": "https://buschgardens.com/williamsburg/rides/",
@@ -557,7 +658,7 @@
   },
   {
    "id": "coasters",
-   "label": "Busch Gardens: roller coasters",
+   "label": "Roller coasters",
    "value": "Same minimums as the rides list: The Big Bad Wolf: The Wolf's Revenge 42 (max 77), Alpengeist 54, Apollo's Chariot 52, Griffon 54, InvadR 46, Loch Ness Monster 48, Pantheon 52, Tempesto 54, Verbolten: Forbidden Turn 48",
    "quote": "Min. height 42”; Max. height 77”",
    "url": "https://buschgardens.com/williamsburg/roller-coasters/",
@@ -573,7 +674,7 @@
   },
   {
    "id": "sesame",
-   "label": "Busch Gardens: Sesame Street Forest of Fun rides",
+   "label": "Sesame Street rides",
    "value": "Grover's Alpine Express 41 alone, 38 to 41 with a companion 14 or older. Prince Elmo's Spire and Oscar's Whirly Worms: 42 alone, from walking to 42 with a companion 14 or older. Bert & Ernie's Loch Adventure: 36 to 56 alone, from walking to 36 with a companion 14 or older. Play areas: Oscar's Yucky Forest (playground), Elmo's Castle (water play)",
    "quote": "walking to 42\" must be accompanied by a supervising companion ages 14 and older",
    "url": "https://buschgardens.com/williamsburg/kid-friendly/sesame-street-forest-of-fun/rides-and-attractions/",
@@ -581,7 +682,7 @@
   },
   {
    "id": "dragons",
-   "label": "Busch Gardens: Land of the Dragons",
+   "label": "Land of the Dragons",
    "value": "Flutter Sputter: 36 to 56 alone, walking but under 36 with a companion 14 or older. Bug-a-Dug and Chug-a-Tug: able to walk and under 56. Play areas with no height or age rule listed: a tree house with climbing nets, and a water play area",
    "quote": "A tree house with climbing nets and a water play area",
    "url": "https://buschgardens.com/williamsburg/kid-friendly/land-of-the-dragons/",
@@ -623,7 +724,7 @@
   {
    "id": "catapult",
    "label": "Le Catapult",
-   "value": "Minimum 48; this page lists no companion rule (the height check page does, for kids under 48)",
+   "value": "Minimum 48; this page lists no companion rule. The height check page lets kids under 48 ride with a companion, and the accessibility guide says 42 alone or with a companion",
    "quote": "Min. Rider Height 48\"",
    "url": "https://buschgardens.com/williamsburg/rides/le-catapult/",
    "read": "2026-12-31",
@@ -697,7 +798,7 @@
   },
   {
    "id": "guide",
-   "label": "Busch Gardens accessibility guide (PDF)",
+   "label": "Accessibility guide (PDF)",
    "value": "Hand-held infants not permitted on The Battering Ram, Der Autobahn Jr., Bug-a-Dug, Chug-a-Tug, Flutter Sputter, Le Catapult, Le Scoot, The Little Balloons, Li'l Clydes, The Little Gliders, Der Roto Baron, Bert & Ernie's Loch Adventure, Oscar's Whirly Worms, Prince Elmo's Spire, Turkish Delight: 15 rides. Kinder Karussel: on the benches only. Nothing stated for Aeronaut Skyride, Busch Gardens Railway and Rhine River Cruise. A hand-held infant is a child who can't walk to the ride unit alone or hold a seated posture. Der Wirbelwind: 40 to 48 accompanied, double swings only. Maximums: DarKoaster 77, Pantheon 76. File named November 2024; Oscar's Whirly Worms, Prince Elmo's Spire and Li'l Clydes infant rules are from the undated edition of the same guide (bgw-accessibility-guide.pdf). Grover's Alpine Express: 42 in one line, 41 in another",
    "quote": "Hand-held infants are permitted to ride on the benches only.",
    "url": "https://buschgardens.com/williamsburg/-/media/commercial/busch-gardens-williamsburg/files/ada/bgw_accessibility_guide_nov_24.pdf",
@@ -720,6 +821,14 @@
    "read": "2026-12-31"
   },
   {
+   "id": "corkscrew",
+   "label": "New at the park",
+   "value": "Corkscrew Hill is listed as returning in 2027; no height found",
+   "quote": "Return to Corkscrew Hill Coming 2027",
+   "url": "https://buschgardens.com/williamsburg/events/mardi-gras/",
+   "read": "2026-12-31"
+  },
+  {
    "id": "hours",
    "label": "Busch Gardens: hours",
    "value": "Christmas Town select dates to January 3, 2027; next listed event February 12 to March 7, 2027. The page's calendar loads separately and gave no daily hours to the reader",
@@ -730,14 +839,14 @@
   {
    "id": "schedule",
    "label": "Busch Gardens 2027 schedule (PDF)",
-   "value": "2027 operating days; the first block is February 12 to March 7, Friday to Sunday plus Presidents' Day. No January days after January 2. The reader scrambled the later blocks, so they are not used",
+   "value": "2027 operating days; the first block is February 12 to March 7, Friday to Sunday plus Presidents' Day. No January days after January 2. The reader scrambled the later blocks, so they are not used. The hours and ticket pages run Christmas Town to January 3",
    "quote": "FRI, SAT & SUN + PRESIDENT'S DAY FEB 12 - MAR 7",
    "url": "https://buschgardens.com/williamsburg/-/media/commercial/busch-gardens-williamsburg/files/pdfs/2027_bgw_wcusa_park-schedule-with-dates--updated-8-5-26.pdf",
    "read": "2026-12-31"
   },
   {
    "id": "under-3",
-   "label": "Busch Gardens: traveling with kids",
+   "label": "Traveling with kids",
    "value": "Under 3 free, no ticket. Double strollers only, first come, first served. Changing tables in all restrooms; no baby care centers",
    "quote": "Children under the age of 3 years old receive complimentary admission",
    "url": "https://buschgardens.com/williamsburg/faq/traveling-with-kids/",
@@ -745,7 +854,7 @@
   },
   {
    "id": "strollers-faq",
-   "label": "Busch Gardens: traveling with kids",
+   "label": "Traveling with kids",
    "value": "Double strollers only, no single strollers",
    "quote": "We do not offer any single strollers.",
    "url": "https://buschgardens.com/williamsburg/faq/traveling-with-kids/",
@@ -753,23 +862,23 @@
   },
   {
    "id": "preschool",
-   "label": "Busch Gardens: Preschool Pass",
-   "value": "Free for ages 3 to 5 at Busch Gardens and Water Country USA through October 31, 2027. 2027 registration is open, in limited numbers. Register online and visit by May 31, 2027. Age 5 or under on the first visit, with a certified birth certificate or passport. No residency rule. Adults need their own ticket; parking is extra. The page's banner still shows the 2026 end date",
+   "label": "Preschool Pass",
+   "value": "Free for ages 3 to 5 at Busch Gardens and Water Country USA through October 31, 2027. 2027 registration is open, in limited numbers. Register online and visit by May 31, 2027. Age 5 or under on the first visit, with a certified birth certificate or passport. No residency rule. Adults need their own ticket; parking is extra. The page's banner still shows the 2026 end date. A second read the same day got an October 25 copy that said 2027 registration opens in January: re-read before release",
    "quote": "2027 registration is now open",
    "url": "https://buschgardens.com/williamsburg/tickets/preschool-free-admission/",
    "read": "2026-12-31"
   },
   {
    "id": "tickets",
-   "label": "Busch Gardens: tickets",
-   "value": "Any Day Ticket, Busch Gardens only, $71.99 (crossed-out price $121.99), ages 3 and up, one visit within 6 months of purchase; taxes and parking not included; no sale end date shown",
+   "label": "Tickets",
+   "value": "Any Day Ticket, Busch Gardens only, $71.99 (crossed-out price $121.99), ages 3 and up, one visit within 6 months of purchase; taxes and parking not included; no sale end date shown. A banner says as low as $44.99 without naming a ticket",
    "quote": "Last Chance to Save",
    "url": "https://buschgardens.com/williamsburg/tickets/theme-park-tickets-b/",
    "read": "2026-12-31"
   },
   {
    "id": "rentals",
-   "label": "Busch Gardens: parking and rentals",
+   "label": "Parking and rentals",
    "value": "Stroller rental from $37, fits two toddlers, not for infants; book online at least 1 day ahead. General parking $35, varies by day",
    "quote": "Fits two toddlers comfortably, not appropriate for infants.",
    "url": "https://buschgardens.com/williamsburg/upgrades/more-addons/",
@@ -778,7 +887,7 @@
   },
   {
    "id": "tips",
-   "label": "Busch Gardens: tips for parents",
+   "label": "Tips for parents",
    "value": "Bring your own stroller or rent near the front of the park. Child Swap. Nursing rooms with sinks at both parks",
    "quote": "Nursing rooms are equipped with sinks",
    "url": "https://buschgardens.com/williamsburg/help/parent-theme-park-tips/",
@@ -787,7 +896,7 @@
   },
   {
    "id": "swap",
-   "label": "Busch Gardens blog: tips for parents",
+   "label": "2025 blog tips",
    "value": "Dated July 24, 2025. Child Swap: one parent waits with the child, then switches without lining up again. Rented strollers can be left at the Skyride and another picked up at the next station",
    "quote": "Our Child Swap program lets both adults experience world-class thrills!",
    "url": "https://buschgardens.com/williamsburg/blog/top-10-tips-for-parents-visiting-the-park/",

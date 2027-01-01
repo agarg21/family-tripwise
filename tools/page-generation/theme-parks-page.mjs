@@ -76,7 +76,9 @@ const nth = (n) => `${n}${n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd
 const dayCount = (runs) => runs.reduce((n, [a, b]) => n + b - a + 1, 0);
 
 export function themeParkPage(slug, today = easternDate()) {
-  const r = themeParkRecord(slug), path = themeParkPath(slug), url = `https://familytripwise.com/${path}`;
+  // `after`: words that take over on a date, such as the day a free pass stops being something a new family can get.
+  const rec = themeParkRecord(slug), late = rec.after && today >= rec.after.from ? rec.after : {};
+  const r = { ...rec, ...late, tickets: { ...rec.tickets, ...late.tickets } }, path = themeParkPath(slug), url = `https://familytripwise.com/${path}`;
   const fact = (id) => { const f = r.facts.find((x) => x.id === id); if (!f) throw new Error(`${slug}: no fact ${id}`); return f; };
   const sources = (ids) => [...new Map(ids.map((id) => [fact(id).url, fact(id)])).values()].map((f) => `<a href="${e(f.url)}">${e(f.label)}</a>`).join(", ");
   // The oldest read behind a line, so a partial re-read never makes the rest look fresher than it is.
@@ -256,7 +258,7 @@ ${panels}
         <div class="height-side">
           <ul>
 ${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
-${r.count_open ? "" : `            <li><strong>Closed rides:</strong> our counts include rides that may be shut for repairs. ${closing.length ? `<a href="#closed-title">${closing.length} ${closing.length === 1 ? "ride has" : "rides have"} posted dates</a>. ` : ""}${r.closures_line} All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.</li>
+${r.count_open ? "" : `            <li><strong>Closed rides:</strong> our counts include rides that may be shut for repairs. ${closing.length ? `<a href="#closed-title">${closing.length} ${closing.length === 1 ? "ride has" : "rides have"} posted dates</a>. ` : ""}${r.closures_line} ${r.checked_line ? e(r.checked_line) : `All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.`}</li>
 `}          </ul>
         </div>
       </section>
