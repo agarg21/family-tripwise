@@ -39,15 +39,15 @@ Model: room-setups-page.mjs (<city>-room-setups.json + ROOM_SETUP_FILES). Live: 
 
 ## G18 Hotel prices: weekend + holiday samples (owner D39, 11-05)
 open · M · owner: D39 Approved (all hotel pages) · gate: D8 budget
-Protocol docs/plan/hotel-price-samples.md; weekly refresh: HOLDS. Next: SA July 26 review themes (own run). P2s: ops/runs (12-29 20Z).
+Protocol docs/plan/hotel-price-samples.md; weekly refresh: HOLDS. SA July 26 review-themes re-sample held on ask A11 (R4). P2s: ops/runs (12-29 20Z).
 
 ## G17 Reach: internal links + social formats (owner D37, 11-04)
 open · M · owner: D37 Approved · gate: none; after G16
 Social: holiday-first; carousels; FB link in 1st comment. Media: ops/media/. All 3 reviews.
 
 ## R4 Family-only hotel reviews: research (owner D82, 12-28)
-open · S · owner: D82 Approved (research only) · gate: after the NOW line
-Spec docs/plan/family-reviews-research-2026-12.md: read source terms (LiteAPI, Booking, Expedia), list where today's "Review themes" came from, write docs/research/family-reviews-sources-<date>.md with a recommendation. No review pulls, no DataForSEO Tripadvisor reviews, no accounts, no page changes. Coverage test waits for the owner's LiteAPI key.
+waiting · S · owner: D82 Approved (research only) · gate: owner ask A11 (reviews/responses/2026-12-31 Asks)
+Steps 1-3 done 01-01: docs/research/family-reviews-sources-2027-01-01.md (ask Nuitee; drop Booking/Expedia/Tripadvisor). Step 4 (coverage test) only after a written Nuitee yes and the owner's LiteAPI key.
 
 ## Q21 Review system v2: fix repeat design issues once (owner 11-04)
 open · M · owner: D23/D35 · gate: none; after Black Friday, before more G16 pages

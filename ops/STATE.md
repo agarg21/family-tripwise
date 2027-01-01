@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=8
-run: {id: 2027-01-01T15:04:55Z, started_at: 2027-01-01T15:04:55Z}
+today: 2027-01-01 transactions=9
+run: none
 last_public_release: 960660f5 01-01 11Z G05 Jan 2 queue + NBM rink re-read; before: dbb5d423 SD itinerary zoo lunch
 active: none
 
@@ -20,7 +20,7 @@ active: none
 - G05 Jan 2 sweep done 960660f5 (Auto Show, Chicago free days, NBM rink; Epic skipped). Next sweep Jan 2 after 06:00 ET (Jan 3 posts). Dec 22 Sunset Walk posts: owner Ask in reviews/responses/2026-12-26 (no edit until yes). seo-qa: Windham tubing "open Dec 26" and Killington "Dec 28" (backup lines already switch). First run each ET day `node tools/this-week.mjs`, commit (deploy refreshes live). SD teens ticket $ (11-01): re-observe (kids page + itinerary done Dec 4).
 - Zernio: FB only. Skips: LEGOLAND NY unit_short "by Jan 2"; reword Air and Space, Bronx birds; Gaylord ice! (no $). SeaWorld SA queueable (11-22).
 - resort-facts.yml: Dec 26 artifact processed (44ed5633); next cron Sat Jan 2. All 30 hand price lists re-read Dec 26-27 (list: ops/runs 12-28 01Z); they hide Jan 26. Killington 'remains closed' is a site-wide alert, not tubing.
-- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review themes still to re-sample (QUEUE G18). Shared q18-basis long line on 5 city stay pages: batch needs approval.
+- G13 audit: Mondays `node tools/page-audit.mjs --write`; Dec 21 audit written (ops/page-quality/2026-12-21-audit.md): ranks 1-2, 4-6, 10 done (ops/runs; Chicago July 23 review themes need a re-sample run); rank 3 DC rooms HELD q/G13-dc-rooms (4be99c91; design 3.86 FAIL on imagery: shared rooms-template photo needs a 7-page batch approval; details ops/runs 12-26 16Z). Open re-reads: ops/runs/2026-12.md (12-25 16Z). SA July 2026 review-theme re-sample held on ask A11 (R4). Shared q18-basis long line on 5 city stay pages: batch needs approval.
 - GSC: newest snapshot 12-31 (collected 17:56Z, data to Dec 29: 49 clicks / 14,358 impr., pos 35.57; 194/223 priority indexed, 0 unknown; sitemap read Dec 28: 160; D94 resubmit is the owner session's); scoreboard refreshed 12-28 08Z (Monday). A run whose claim sees a newer snapshot updates this pointer and the scoreboard in its ops commit.
 - Dated QA checks use the Eastern day. Rehearsed clean to Dec 26 (4f721197). Jan 14-15 red: January hotel samples and the PV example stay expire (HOLDS Jan 4/Jan 8), and one page loses a quality check.
 
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 15Z run (Jan 1 ET): R4 research decision, no release: docs/research/family-reviews-sources-2027-01-01.md (LiteAPI terms limit use to delivering travel services; ask Nuitee 4 questions; drop Booking/Expedia/Tripadvisor). Owner ask A11 in reviews/responses/2026-12-31 Asks (stop hand re-sampling review themes; G18 SA re-sample held). Integrity FAIL->PASS_WITH_P3. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
 - 01-01 13Z run (Jan 1 ET): Muse 12-31 answered (reviews/responses/2026-12-31-response.md; no site change needed), GSC pointer + scoreboard to the 12-31 snapshot (49 clicks, 194/223 indexed), 4 lapsed NYE HOLDS lines removed. No release. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
-- 01-01 12Z run (Jan 1 ET): G09w only, no release. 5 deal-watch flags closed from earlier reads (Great Wolf BOGO, NCL US terms, Six Flags renewals x2, RC flash sale; docs/research/deal-watch-flags-2027-01-01-gwl-ncl-sf-rc.md); none priceable for 4. 1b leads: RC flash sale (read from Jan 5), Great Wolf BOGO (from Jan 4). NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
