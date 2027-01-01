@@ -111,6 +111,14 @@ export const dcMetro = {
   ]
 };
 
+// Capitol Hill swap (SERP gap 1, docs/research/dc-itinerary-serp-gap-2026-12-31.md): official pages,
+// each with the date of the copy actually read.
+export const dcCapitolHillSources = [
+  ["https://www.usbg.gov/visit", "U.S. Botanic Garden visit page", "2026-12-31"],
+  ["https://www.usbg.gov/visit/hours-and-location", "its hours page", "2026-12-31"],
+  ["https://www.loc.gov/static/portals/visit/", "Library of Congress visit page", "2026-12-15"]
+];
+
 const days = [
   {
     title: "Day 1: Natural History and the Monument",
@@ -150,7 +158,8 @@ const swaps = [
   ["Monday or Tuesday with a child 6 or under", "Wonderplace is closed. Put American History on another day, or use Natural History that day instead."],
   ["Only two days", "Keep Day 1 and Day 3. Drop the Zoo, which needs the most planning: passes for everyone, parking or transit, and a hill."],
   ["Babies and toddlers", "Every person needs a pass at Air and Space and the Zoo; the Monument needs a ticket from age 2. Children 4 and under ride Metro free (two per paying adult)."],
-  ["Teens", "Keep the same plan. Swap the long rest for a later museum session and give them one gallery choice each day."]
+  ["Teens", "Keep the same plan. Swap the long rest for a later museum session and give them one gallery choice each day."],
+  ["Capitol Hill for any day", "Botanic Garden: free, no tickets; indoor Conservatory 10 a.m.–5 p.m. daily, good for rain. Library of Congress: free timed tickets; closed Sundays, Mondays and some federal holidays."]
 ];
 
 // Dated lines ({ text | block, from, until }) show only inside their window; plain entries always show.
@@ -229,6 +238,7 @@ ${dcVenues.map((venue) => dcVenueCard(venue, today)).join("\n")}
       </section>
       <section class="container trust-panel" aria-label="Review status">
         <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page (linked on every card; a few older facts carry their own date).</p>
+        <p><strong>Capitol Hill facts:</strong> ${dcCapitolHillSources.map(([url, name, on]) => `<a href="${e(url)}">${e(name)}</a> (read ${e(dateLabel(on))})`).join(" · ")}. Those pages give no stroller advice, and the Library's page states no age rule for tickets.</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and passes for your dates.</p>
       </section>
       <section class="container page-section" id="dc-metro">
@@ -270,7 +280,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function dcItineraryMaintenance(today) {
-  const official = [...dcVenues.flatMap((venue) => [[venue.source, venue.sourceOn], ...(venue.extraSources || []).map(([url, , on]) => [url, on])]), [dcMetro.source]];
+  const official = [...dcVenues.flatMap((venue) => [[venue.source, venue.sourceOn], ...(venue.extraSources || []).map(([url, , on]) => [url, on])]), [dcMetro.source], ...dcCapitolHillSources.map(([url, , on]) => [url, on])];
   return {
     page_url: `https://familytripwise.com/${dcItineraryPath}`,
     model_path: "tools/page-generation/washington-dc-itinerary-page.mjs",

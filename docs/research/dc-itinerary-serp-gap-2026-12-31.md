@@ -12,3 +12,13 @@ Smaller: Day 2 (Zoo) has no named food (ours names Atrium Café and Mars Café o
 Not missing: ours already has passes and timed entry for every stop, holiday hours, Monument tickets from age 2, Zoo parking, Wonderplace days, rain, toddler and two-day swaps, and a $0 entry cost for 4; neither read result has hours or pass rules this current.
 
 Next: DC step 2a (Capitol Hill swap), then 2b, one transaction each; no title change in the same release (§6 rule 4). Also due: 2027 Monument closure days (nps.gov/wamo, HOLDS Dec 31 line).
+
+## Step 2a read (2026-12-31 ~22:30 ET)
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| https://www.usbg.gov/visit (copy of 2026-12-31 15:34Z, read 2026-12-31; © 2023) | "Admission to the U.S. Botanic Garden is free. No tickets required."; Conservatory "10 a.m. to 5 p.m. daily (closed Dec. 25)"; gated outdoor gardens 7:30 a.m.-5:00 daily (to 7 p.m. Apr 1-Sep 15); food and drink allowed, outdoor tables, pack out trash; Children's Garden named in captions only; no stroller rule | new |
+| https://www.usbg.gov/visit/hours-and-location (copy of 2026-12-31 09:03Z, read 2026-12-31) | same hours, closed Dec. 25; Metro Federal Center SW (Orange, Blue, Silver), Conservatory "about a five-minute walk" (not used: no route claims) | new |
+| https://www.loc.gov/static/portals/visit/ (copy of 2026-12-15 18:50Z, read 2026-12-31) | "Free timed-entry tickets are required to enter the Library's Thomas Jefferson Building"; available 30 days ahead, same-day online at 9 a.m. ET; Monday and Sunday closed; two schedules (Tue-Sat 10-5 vs Thu to 8 p.m.): not used beyond closed days; closed "select federal holidays" (no dates); no age rule, no stroller or family text | new |
+
+Used: one "Capitol Hill for any day" swap card (Botanic Garden free, no tickets, Conservatory 10-5 daily, good for rain; Library timed tickets, closed Sun/Mon and "select federal holidays") and a dated "Capitol Hill facts" sources line. Not claimed: Capitol tours (visitthecapitol.gov not read), walking times, stroller practicality, Library hours beyond closed days, holiday dates.
