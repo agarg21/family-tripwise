@@ -1148,6 +1148,19 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   const usedKeys = ["cams", "hours", "first-timers", "childcare", "getting-here", "mountain-info", "home", ...(r.extra_sources ?? [])].filter((k) => r.sources[k]);
   const usedSources = usedKeys.map(srcd).join(" · ");
   const readObs = (keys) => (keys.some((k) => r.sources[k]?.read && r.sources[k].read !== r.observed_on) ? `read ${obs} unless dated` : `read ${obs}`);
+  // S3 (owner D84, ski plan): on the first 22 small-mountain pages the webcams come right after today's answer and the
+  // forecast, named with what we read from each and a link to watch them live; the other pages keep "Cam by cam" low.
+  const camsUp = SMALL_MOUNTAINS.includes(slug);
+  const camsSection = camsUp ? `      <section class="container page-section" aria-labelledby="cams-title">
+        <h2 id="cams-title">${e(r.name)} webcams</h2>
+        <p>Watch them live on ${poss(r.name)} <a href="${e(r.cam_page)}">cam page</a>.</p>
+        <div id="cam-table">${camTable(r, shown, today)}</div>
+      </section>
+` : `      <section class="container page-section" aria-labelledby="cams-title">
+        <h2 id="cams-title">Cam by cam</h2>
+        <div id="cam-table">${camTable(r, shown, today)}</div>
+      </section>
+`;
   const body = `    <main id="main" class="holiday-page ski-page" data-cam-read="${e(JSON.stringify(clientConfig(slug, r, entry, read, now)))}">
       <section class="page-hero ski-hero">
         <div class="container">
@@ -1159,7 +1172,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
       </section>
       ${readCard(r, shown, today, forecastHtml(entry?.forecast, r, now), observedLine(entry?.observed_snow, r, now))}
       <div id="ski-days">${forecastHtml(entry?.forecast, r, now) ? skiDaysHtml(entry?.forecast, r, now) : ""}</div>
-${history}      <section class="container page-section" aria-labelledby="cost-title">
+${camsUp ? camsSection : ""}${history}      <section class="container page-section" aria-labelledby="cost-title">
         <h2 id="cost-title">Lift ticket prices</h2>
         ${alert ? `<p><strong>${e(alert.big)}:</strong> ${e(alert.text)} <small><a href="${e(alert.url)}">${e(r.name)} lift tickets</a>, read&nbsp;${e(short(alert.observed_on))}</small></p>${alert.note ? `
         <p class="holiday-note">${e(alert.note)}</p>` : ""}
@@ -1196,11 +1209,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
         <ul>${r.backup.map((l) => `<li>${e(l).replace(e(`${r.name}'s policies page`), r.sources.policies ? src("policies") : e(`${r.name}'s policies page`)).replace("its tubing page", r.sources.tubing ? `its ${src("tubing")} page` : "its tubing page")}</li>`).join("")}</ul>
         <p class="holiday-source">From ${(r.backup_sources ?? ["mountain-info", "hours"]).filter((k) => r.sources[k]).map(srcd).join(" and ")}, ${readObs((r.backup_sources ?? ["mountain-info", "hours"]).filter((k) => r.sources[k]))}.</p>
       </section>
-` : ""}      <section class="container page-section" aria-labelledby="cams-title">
-        <h2 id="cams-title">Cam by cam</h2>
-        <div id="cam-table">${camTable(r, shown, today)}</div>
-      </section>
-      <section class="container trust-panel" aria-label="How we read the cams">
+` : ""}${camsUp ? "" : camsSection}      <section class="container trust-panel" aria-label="How we read the cams">
         <p><strong>How we check:</strong> a program looks at ${poss(r.name)} public webcam pictures and notes only what a picture can show: fresh snow, snow cover, snowmaking, moving lifts, how busy the base looks, visibility and the snow stake. Each read shows its time; after 90 minutes it is marked older, after 6 hours it is hidden. When the cams are dark or unclear, we show the day's last clear look, marked not live, for up to 20 hours. We never say whether terrain is safe, icy, groomed or open; ${poss(r.name)} own report decides that. A forecast, when shown, is the National Weather Service's for the resort's map point, with the time it was read; with JavaScript on, it is hidden once it is 12 hours old. Snow already fallen, when shown as a NOAA estimate, comes from its National Gridded Snowfall Analysis. Kids, ticket and travel facts are copied from ${poss(r.name)} own pages, each linked with the day we read it.</p>
         <p class="holiday-source">${usedKeys.length ? `Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. ` : "Each fact above links the resort page it came from. "}We haven't skied ${e(r.name)}.</p>
       </section>

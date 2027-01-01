@@ -785,9 +785,23 @@ test("conditions pages list nearby ski conditions (own state first) and the all-
 
 test("cam by cam: sits after the planning facts, and an all-dark read is one line, not a table of No read rows", () => {
   const data = resortData();
-  const html = resortPage("hunter-mountain", data, "2026-11-15");
-  assert.ok(html.indexOf('id="plan-title"') < html.indexOf('id="cams-title"'), "plan before cam by cam");
-  assert.ok(html.indexOf('id="backup-title"') < html.indexOf('id="cams-title"'), "backup before cam by cam");
+  // Other pages keep "Cam by cam" low (S3 moves it only on the first 22).
+  const html = resortPage("okemo", data, "2026-11-15");
+  assert.match(html, /<h2 id="cams-title">Cam by cam<\/h2>/);
+  assert.ok(html.indexOf('id="kids-title"') < html.indexOf('id="cams-title"'), "kids before cam by cam");
+  assert.ok(html.indexOf('id="getting-title"') < html.indexOf('id="cams-title"'), "getting there before cam by cam");
+  // S3 (D84): on the first 22 the webcams follow today's answer and the forecast, before prices, with a live-cams link.
+  const small = resortPage("hunter-mountain", data, "2026-11-15");
+  assert.match(small, /<h2 id="cams-title">Hunter Mountain webcams<\/h2>\s*<p>Watch them live on Hunter Mountain's <a href="[^"]+">cam page<\/a>\.<\/p>/);
+  assert.ok(small.indexOf('id="ski-days"') < small.indexOf('id="cams-title"'), "forecast before webcams");
+  assert.ok(small.indexOf('id="cams-title"') < small.indexOf('id="cost-title"'), "webcams before prices");
+  assert.equal(small.split('id="cam-table"').length, 2, "one cam table");
+  // All 22 as built (research-only records are off in this file, so read the generated pages).
+  for (const slug of SMALL_MOUNTAIN_TITLES) {
+    const page = readFileSync(new URL(`../site/ski/${slug}-conditions.html`, import.meta.url), "utf8");
+    assert.ok(page.indexOf('id="ski-days"') < page.indexOf('id="cams-title"') && page.indexOf('id="cams-title"') < page.indexOf('id="cost-title"'), slug);
+    assert.equal(page.split('id="cam-table"').length, 2, slug);
+  }
   const dark = { resorts: { hunter: { publish: true, status: "No read", line: "", read_at: "2026-12-19T03:10:00Z", cams_used: 0, cams_total: 4, fields: {},
     cams: [{ name: "Summit", no_read: "dark" }, { name: "Midstation", no_read: "dark" }, { name: "Base Area", no_read: "lift closed" }] } } };
   const t = visible(drawnRead("hunter-mountain", data, "2026-12-19", dark, new Date("2026-12-19T03:30:00Z")).table);
