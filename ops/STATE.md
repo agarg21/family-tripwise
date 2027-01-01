@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=7
-run: {id: 2027-01-01T12:04:17Z, started_at: 2027-01-01T12:04:17Z}
+today: 2027-01-01 transactions=8
+run: none
 last_public_release: 960660f5 01-01 11Z G05 Jan 2 queue + NBM rink re-read; before: dbb5d423 SD itinerary zoo lunch
 active: none
 
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 12Z run (Jan 1 ET): G09w only, no release. 5 deal-watch flags closed from earlier reads (Great Wolf BOGO, NCL US terms, Six Flags renewals x2, RC flash sale; docs/research/deal-watch-flags-2027-01-01-gwl-ncl-sf-rc.md); none priceable for 4. 1b leads: RC flash sale (read from Jan 5), Great Wolf BOGO (from Jan 4). NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
 - 01-01 11Z run (Jan 1 ET): G05 Jan 2 sweep live 960660f5 (release.json verified; live 390 px: new rink text, no overflow/errors; cards + reel 200). NBM rink re-read on its own page (Dec 31 copy): prices/end date unchanged; Mommy Poppins "ages 3 and up" removed, museum chaperone rules instead. Queue: SD Auto Show, Chicago free days, NBM rink; Epic pass skipped. 3 trend flags dismissed. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
-- 01-01 08Z run (Jan 1 ET): no release. Birch re-read: the $31.95/$26.95 'Dec 17' figures are the 10+ group table; SD pages keep the dated Dec 4 $34.95/$29.95, no edit (docs/research/birch-aquarium-prices-2027-01-01.md). Nothing else unblocked before 06:00 ET. NEXT: G05 sweep after 06:00 ET; S1d/S1c/S7 after 18:30Z; G23 row 1 and Carnival re-reads Jan 2.
