@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=2
-run: {id: 2027-01-01T05:03:53Z, started_at: 2027-01-01T05:03:53Z}
-last_public_release: f298ae7b 01-01 05Z LV kids+teens Neon 2026-only lines dropped; before: 47e56b89 DC itinerary Metro + Zoo food
+today: 2027-01-01 transactions=3
+run: none
+last_public_release: a970874f 01-01 05Z Chicago itinerary named lunch per day; before: f298ae7b LV Neon 2026 lines dropped
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 05Z run (Jan 1 ET): daily refresh 80014450; LV kids+teens Neon 2026-only prices and 'Before January 1' total dropped, live f298ae7b (integrity PASS_WITH_P3, D85.1); DC itinerary step 3 met; Chicago gap note + 2a named lunch per day live a970874f (Reunion at Navy Pier, zoo Park Place Café, Art Institute The Café; integrity PASS_WITH_P3, persona 3.92, design 4.0); BGT Fun Card 'endsjan1', not relisted. NEXT: 1b deal check (none priced yet Jan 1), G26 Disney World, G05 sweep after 06:00 ET, Chicago 2b/step 3, S1d, D86 labels.
 - 01-01 04Z run (Dec 31 ET): 2 NYE trend flags dropped (Passaic NJ, Celebrate SA: too late); DC itinerary 2b live 47e56b89: Metro stop per day (Federal Triangle Dec 4; Zoo stations + uphill note + D70 bus; L'Enfant Plaza Exit A, Dec 31) and Zoo food (Sbarro 9 a.m., Mane Grill 10:30 a.m.); integrity PASS_WITH_P3, persona 3.83, design 4.14. NEXT: G26 Disney World (Jan 1), LV teens Dec 31 lines, G05 sweep after 06:00 ET, S1d, D86 labels, DC step 3.
-- 01-01 03Z run (Dec 31 ET): G09w NCL terms flag = Canadian copy (US page unchanged, no card); Boston itinerary Day 3 lunch Pier 6 live 7797c7aa (persona 4.0, design 4.0); Boston step 3 met; DC itinerary gap note + 2a Capitol Hill swap live 6dfd8224 (integrity PASS_WITH_P3, persona 3.75, design 4.14); 2 Orlando trend flags dropped. NEXT: G26 Disney World (Jan 1), LV teens Dec 31 lines (from Jan 1), G05 sweep after 06:00 ET, S1d, D86 labels, DC 2b.
