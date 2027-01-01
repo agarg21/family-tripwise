@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: started 2026-12-31 22:44 ET
 today: 2026-12-31 pages=2
 template: 1 free museum days and 2 theme parks: first five live. 3 flying with a baby: American, Delta, Southwest, Frontier, Alaska live (first five done), plus the car seats on planes guide (D92), live 12-31. United HELD
 next: three pages built, tested and reviewed, NOT released (D93). (1) Denver on q/pages-denver: needs template 1's Jan 5 re-review (D85.4). (2) Universal Kids Resort on q/pages-universal-kids and (3) LEGOLAND Florida on q/pages-legoland-florida (contains 2, so release 2 first or both by merging 3): need template 2's Jan 6 re-review. Notes: research-*-2026-12-31.md. United: no readable official page (don't retry before Jan 6)
