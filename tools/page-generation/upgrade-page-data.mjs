@@ -3130,14 +3130,14 @@ export const teenPages = {
       ["What is the teen curfew on the Las Vegas Strip?", "Under-18s without a parent, guardian or adult with legal custody may not be on the Strip from 9 p.m. to 5 a.m. on Fridays, Saturdays and legal holidays, or from 6 p.m. on New Year's Eve. Other nights it starts at 10 p.m. Source: Clark County and Las Vegas police pages, read December 16, 2026."],
       ["How should a mixed-age family use this page?", "Let the teen choose one main stop, then split up: one adult with the teen, one with younger siblings at the arcade, the hotel or a pick from our all-ages guide."]
     ],
-    sourcesIntro: "Read December 14-16, 2026: Omega Mart, STRAT, SlotZilla, Red Rock fees, Neon Museum 2027 admission and visit pages, Sphere show page, Ticketmaster show page, AREA15 passes and Code of Conduct, curfew pages, Travel Nevada's fountain page, Fremont Street Experience (High Roller price), Vegas.com (High Roller hours) and Travelocity (Big Apple Coaster). Neon daytime price and Red Rock hours read December 9; Bellagio holiday display December 11. High Roller ride length, Pinball, Sphere effects and the city curfew post read November 6. AREA15 FAQ checked October 9, 2026. Bellagio's and New York-New York's own pages did not load. Prices, hours and rules change, so check the exact ticket page near your visit.",
+    sourcesIntro: "Read December 14-16, 2026: Omega Mart, STRAT, SlotZilla, Red Rock fees, Neon Museum 2027 admission and visit pages, Sphere show page, Ticketmaster show page, AREA15 passes and Code of Conduct, curfew pages, Travel Nevada's fountain page, Fremont Street Experience (High Roller price), Vegas.com (High Roller hours) and Travelocity (Big Apple Coaster). Red Rock hours read December 9; Bellagio holiday display December 11. High Roller ride length, Pinball, Sphere effects and the city curfew post read November 6. AREA15 FAQ checked October 9, 2026. Bellagio's and New York-New York's own pages did not load. Prices, hours and rules change, so check the exact ticket page near your visit.",
     sources: [
       ["AREA15 age-policy FAQ (October 9, 2026)", teenAccess.sources[0].url],
       ["AREA15 Code of Conduct (December 16, 2026)", teenAccess.sources[1].url],
       ["AREA15 visit information (December 9, 2026)", "https://www.area15.com/visit-us"],
       ["AREA15 passes and prices (December 15, 2026)", "https://www.area15.com/experiences/pass-bundles"],
       ["Omega Mart tickets (price, December 16)", "https://meowwolf.com/visit/las-vegas/tickets"],
-      ["Neon Museum daytime admission (price, December 9)", "https://neonmuseum.org/whats-on/365-daytime-admission/"],
+      ["Neon Museum daytime admission (2026 price read December 9; no longer shown)", "https://neonmuseum.org/whats-on/365-daytime-admission/"],
       ["Neon Museum 2027 admission (price, December 14)", "https://neonmuseum.org/whats-on/all-day-admission/"],
       ["Neon Museum plan your visit (December 16)", "https://neonmuseum.org/your-visit/"],
       ["STRAT Big Shot (price and rules, December 16)", "https://thestrat.com/attractions/thrill-rides/big-shot"],
