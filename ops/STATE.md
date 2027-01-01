@@ -2,7 +2,7 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=31
+today: 2026-12-31 transactions=32
 run: {id: 2027-01-01T03:04:13Z, started_at: 2027-01-01T03:04:13Z}
 last_public_release: 7797c7aa 01-01 03Z Boston itinerary Day 3 lunch (Pier 6); before: ec608374 /this-week/ SD Auto Show card
 active: none
