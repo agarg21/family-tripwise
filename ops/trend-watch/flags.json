@@ -1,6 +1,42 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-27a6f7217a",
+      "city": "Chicago",
+      "title": "Midnight at Bottom Lounge: A New Year's Eve Party",
+      "links": [
+        {
+          "outlet": "Choose Chicago (events)",
+          "url": "https://www.choosechicago.com/event/midnight-at-bottom-lounge-a-new-years-eve-party/",
+          "published": "2027-01-01T02:30Z"
+        }
+      ],
+      "first_seen": "2027-01-01T08:05Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "2027",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "2027"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
