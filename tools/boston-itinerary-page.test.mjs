@@ -68,7 +68,7 @@ test("maintenance clock is dated and never renews facts", () => {
   assert.equal(after.automatic_fact_renewal, false);
   assert.ok(after.official.filter((row) => row.checked_on <= "2026-12-20").every((row) => row.freshness.state === (["2026-12-05", "2026-11-14"].includes(row.checked_on) ? "review-due" : "within-review-interval")));
   assert.ok(bostonItineraryMaintenance("2026-12-26").official.filter((row) => row.checked_on === "2026-12-25").every((row) => row.freshness.state === "within-review-interval"));
-  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25", ...Object.fromEntries(bostonTrailSources.map(([url, , on]) => [url, on])), "https://www.mos.org/visit/food-and-beverage": "2026-12-31" };
+  const later = { "https://www.neaq.org/visit/": "2026-12-17", "https://www.neaq.org/visit/tickets/": "2026-12-25", ...Object.fromEntries(bostonTrailSources.map(([url, , on]) => [url, on])), "https://www.mos.org/visit/food-and-beverage": "2026-12-31", "https://bostonchildrensmuseum.org/visit/food-lodging/": "2026-12-31" };
   assert.ok(after.official.every((row) => row.checked_on === (later[row.url] ?? "2026-12-05")));
   assert.ok(bostonItineraryMaintenance("2026-12-14").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
   assert.ok(bostonItineraryMaintenance("2026-12-05").official.filter((row) => row.checked_on === "2026-12-05").every((row) => row.freshness.state === "within-review-interval"));
@@ -100,4 +100,13 @@ test("Day 1 named lunch is the Museum's own Riverview Café, dated Dec 31, with 
   assert.match(html, /No prices, kids&#39; menu or holiday hours listed\./);
   assert.doesNotMatch(html, /Riverview Café[^<]*\$\d/);
   assert.ok(bostonItineraryMaintenance("2026-12-31").official.some(({ url, checked_on }) => url.endsWith("/food-and-beverage") && checked_on === "2026-12-31"));
+});
+
+test("Day 2 lunch uses the Children's Museum's own food page (Dec 31): own lunch in its eating areas, no café or deal terms claimed", () => {
+  const bcm = bostonVenues.find((venue) => venue.id === "childrens-museum");
+  assert.deepEqual(bcm.diningSource, ["https://bostonchildrensmuseum.org/visit/food-lodging/", "Food and Lodging", "2026-12-31"]);
+  const html = read("site/family-itinerary/boston-with-kids.html");
+  assert.match(html, /<h4>Lunch<\/h4><p>Children&#39;s Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza/);
+  assert.doesNotMatch(html, /Ask the Children&#39;s Museum about bringing lunch/);
+  assert.doesNotMatch(html, /free cookie|free fries|15% off/);
 });

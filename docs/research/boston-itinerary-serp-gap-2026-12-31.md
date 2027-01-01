@@ -30,3 +30,11 @@ Used: one "Add the Freedom Trail on Day 3" swap card and a sources line dated pe
 | https://www.mos.org/visit/food-and-beverage "Eating at the Museum" (read 2026-12-31; no updated date, © 1996-2026) | Riverview Café, first floor, windows on the Charles River, open 7 days; food stations Sun-Thu and Sat 11:00 am-3:30 pm, Fri 11:00 am-4:30 pm; Starbucks daily 7:30 am-4:30 pm; Chalkboard Grill (burgers, "kids' favorites"), Hearth (pizza, mac and cheese), Riverview Deli, rotating station, Grab & Go; no prices, no kids' menu; members 10% off; café tables for food-station buyers, 45-min limit (30 at peak); food from home on the front plaza, picnic tables behind the Museum, or the Atrium; none in Exhibit Halls; no holiday hours | new page; Atrium is new vs the Dec 5 FAQ read (plaza and picnic tables only) |
 
 Used: Day 1 lunch names Riverview Café; Museum of Science card rules (café line; Atrium added) with the page linked and dated Dec 31. Not claimed: prices, kids' menu, holiday café hours. Day 2 and Day 3 named meals: later transactions, one per run.
+
+## Step 2b, Day 2 read (2026-12-31 ~20:15 ET; first read of this page)
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| https://bostonchildrensmuseum.org/visit/food-lodging/ "Food & Lodging" (read 2026-12-31; last modified 2026-08-31) | "Visitors are welcome to bring their own snacks and lunches to the Museum"; asks families to "consider leaving nuts and nut butters at home"; "Eating and drinking are only allowed in the Museum's designated indoor eating areas or outside on the Milk Bottle Plaza"; no on-site café listed; no re-entry rule; nearby places listed (Barking Crab, Caffè Nero, Bartaco Seaport, City Tap House, DIG, Flour Bakery, Pastoral, Shake Shack, Lifted Rooftop, Little Cocoa Bean Café, Smoke Shop BBQ, Trillium), several with offers for Museum ticket or receipt holders (terms on the page, not reproduced) | new: replaces the page's "its visit page doesn't say" lunch line (earlier reads used only /visit/) |
+
+Used: Day 2 lunch (own lunch in the indoor eating areas or Milk Bottle Plaza; Flour Bakery named from the Museum's list) and two Children's Museum card rules, source linked and dated Dec 31. Not claimed: restaurant hours, prices, kids' menus, offer terms, re-entry. Day 3 named meal: a later transaction.
