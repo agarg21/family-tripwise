@@ -19,6 +19,6 @@ Not missing: ours has prices for 4, parking ($16 zoo, free Balboa Park from Jan 
 | https://sandiegozoowildlifealliance.org/help-center (copy of 2026-12-31 18:44Z, read 2027-01-01) | Lists "Can I bring food into the parks?" with no answer shown | new; own-food rule stays unclaimed |
 | https://aquarium.ucsd.edu/plan-your-visit/faqs-and-rules (copy of 2026-12-30 17:44Z, og:updated 2026-12-18, read 2027-01-01) | "Blue Wave Bistro", "a new tasty dining spot from Behind the Scenes Catering", no hours or location; "Guests are also welcome to bring their own snacks." | new |
 
-Used: one-day "Then" line (Sandwich Co. lunch from 11, kids' meals), three-day Day 3 food line (Blue Wave Bistro or own snacks), one "Lunch on each day" fact dated Jan 1, 2027. Not claimed: menu prices, bringing lunch into the zoo, Bistro hours, Mission Bay food.
+Used: one-day "Then" line (Sandwich Co. lunch from 11, kids' meals), three-day Day 3 food line (Blue Wave Bistro or own snacks), one "Lunch at the zoo and aquarium" fact dated Jan 1, 2027. Not claimed: menu prices, bringing lunch into the zoo, Bistro hours, Mission Bay food.
 
 Step 3 (Chicago, same run): met, no edit. Chicago hotel, room-setup, things-to-do (kids and teens), Christmas and ski pages all link the itinerary in plain words ("Family itinerary" / "Open the Chicago family itinerary").
