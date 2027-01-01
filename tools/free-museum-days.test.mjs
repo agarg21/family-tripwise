@@ -7,7 +7,7 @@ import { FREE_MUSEUM_CITIES, compactDates, familyCost, firstFullWeekend, freeMus
 import { FREE_MUSEUM_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const BUILD = "2026-12-29";
-const facts = (r) => [...r.venues.flatMap((v) => v.facts), ...r.visitors.facts, ...(r.boa ? [r.boa.fact] : []), ...r.unconfirmed.map((x) => x.fact)];
+const facts = (r) => [...r.venues.flatMap((v) => v.facts), ...r.visitors.facts, ...(r.boa ? [r.boa.fact] : []), ...r.unconfirmed.flatMap((x) => [x.fact, ...(x.more_facts ?? [])])];
 const visible = (html) => stripSiteChrome(html).replace(/<head[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ").replaceAll("&#39;", "'").replaceAll("&quot;", '"').replaceAll("&amp;", "&");
 const words = (s) => s.trim().split(/\s+/).length;
 
@@ -114,4 +114,11 @@ test("each page is written, linked from the footer and, where we have a city gui
   assert.deepEqual(FREE_MUSEUM_GUIDES.map(([p]) => p), FREE_MUSEUM_CITIES.map(freeMuseumPath));
   for (const c of FREE_MUSEUM_CITIES) assert.ok(existsSync(new URL(`../site/${freeMuseumPath(c)}`, import.meta.url)), c);
   for (const p of freeMuseumLinkPages) assert.match(readFileSync(new URL(`../site/${p}`, import.meta.url), "utf8"), /class="free-museum-link"/, p);
+});
+
+test("a newer side fact (more_facts) doesn't renew the page's read date", () => {
+  const r = freeMuseumRecord("chicago"), side = new Set(r.unconfirmed.flatMap((x) => x.more_facts ?? []));
+  const [y, m, d] = facts(r).filter((f) => !side.has(f)).map((f) => f.read).sort().at(-1).split("-").map(Number);
+  const month = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1];
+  assert.ok(freeMuseumPage("chicago", "2027-01-02").includes(`last read ${month} ${d}, ${y}`));
 });
