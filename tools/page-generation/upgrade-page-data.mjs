@@ -2021,6 +2021,7 @@ export const itineraryPages = {
         { label: "Architecture boat tour", text: "Wendella's 45-minute river tour: $28 ages 13 and up, $14 ages 4 to 12, under 4 free, so ≈ $84 for 2 adults and kids 6 and 9. Any taxes and fees not stated. Heated cabin; Chicago's tourism board says Wendella sails all year. Daily times, Christmas and New Year's Day sailings not confirmed.", source: "https://wendellaboats.com/products/45-minute-chicago-river-architecture-tour", sourceLabel: "Wendella 45-minute tour", checked: "December 17, 2026" },
         { label: "Boat tour with a stroller", text: "Foldable strollers can be stored on board. Wendella's Michigan Avenue dock has 62 steps and no elevator; its West Dock is step-free. We could not confirm which one winter tours use, so ask first. Wendella has no accessible (ADA) pickups from December 1 to March 1.", source: "https://wendellaboats.com/blogs/news/chicago-architecture-tour-with-kids", sourceLabel: "Wendella tours with kids", checked: "December 18, 2026" },
         { label: "Architecture Center river cruise", text: "From $57 a person, 90 minutes. Its 2026 season is March 15 to December 20; no 2027 dates posted. Its FAQ (read November 8, 2026) advises against it under age 12.", source: "https://www.architecture.org/city-tours/river-cruise", sourceLabel: "River cruise page", checked: "December 17, 2026" },
+        { label: "Lunch on each day", text: "Children's Museum: eat in its snack spots; its dining partner is Chef Art Smith's Reunion next door on Navy Pier, 20% off food and non-alcoholic drinks with a museum ticket (gratuity included). Its page doesn't say if you can bring lunch. Lincoln Park Zoo: Park Place Café, open year-round, 11 a.m. to 3 p.m. daily; the other cafés are seasonal. Art Institute: The Café, lower level of the Rubloff Building, 11:30 to 4, closed Tuesdays, kids menu; a museum ticket is needed and outside food isn't allowed. No prices listed.", source: "https://www.lpzoo.org/visit/shopping-dining/", sourceLabel: "Zoo dining (the other two pages are in Sources)", checked: "January 1, 2027" },
         { label: "CTA trains", text: "110 of 146 CTA rail stations are accessible. Check elevator status on the day: an outage changes a stroller route.", source: "https://www.transitchicago.com/accessibility/default.aspx", sourceLabel: "CTA accessible transit", checked: "December 9, 2026" },
         { label: "Lakefront Trail", text: "Separate 18-mile bike and 18.5-mile walking trails, Ardmore Ave. to 71st St. Repairs continue as weather allows; still to finish on Nov 25: Roosevelt to Monroe, Oak St. Beach to North Ave.", source: "https://www.chicagoparkdistrict.com/lakefront-trail", sourceLabel: "Lakefront Trail page", checked: "December 8, 2026" }
       ]
@@ -2042,18 +2043,18 @@ export const itineraryPages = {
     dayPlans: [
       ["One-day first look", "Short visits, train stopovers, and families who want one easy Chicago day", [
         ["First", "Chicago Children's Museum at Navy Pier (2 to 3 hours; " + chicagoHoliday.firstStop + " use Lincoln Park Zoo, free and open every day. With kids over 9, use the Field Museum."],
-        ["Then", "Lunch, then a hotel break or nap. Keep this even if the morning runs long."],
+        ["Then", "Lunch next door at Chef Art Smith's Reunion on Navy Pier (20% off food with your museum ticket), then a hotel break or nap. Inside, eat in the museum's snack spots."],
         ["Last", "A short walk or simple dinner near your hotel. This is the first thing to drop if arrival, weather or the museum runs long."]
       ], "Stop after the main stop and an easy finish. A second museum, a cross-city detour, or a late fixed ticket is the first removal."],
       ["Two-day first trip", "Most first-time families", [
         ["Day 1: Children's Museum", "Follow the one-day plan. Keep dinner and the evening close to your hotel."],
-        ["Day 2: Lincoln Park Zoo", "Free entry, open every day from 10 a.m. Add the neighborhood if energy lasts, and leave earlier from Nov 19 to Jan 3 (gates close 3:30 p.m.). Swaps: Field or Shedd on Museum Campus, Griffin MSI in Hyde Park, or a teen's pick."],
+        ["Day 2: Lincoln Park Zoo", "Free entry, open every day from 10 a.m.; gates close 3:30 p.m. from Nov 19 to Jan 3. Lunch: Park Place Café, the zoo café open all year, 11 to 3 daily. Swaps: Field or Shedd on Museum Campus, Griffin MSI in Hyde Park, or a teen's pick."],
         ["Keep one break", "Protect one hotel return, slow meal or free block. If Day 1 runs late, drop the Day 2 evening plan before you cut food or rest."]
       ], "Stay in one part of the city on Day 2. Don't try to combine Museum Campus, Lincoln Park, Hyde Park and Navy Pier."],
       ["Three-day balanced trip", "Families with three calendar days who first count whether Day 1 is partial or all three days are full", [
         ["First: count the full days", "A late arrival means Day 1 is partial, so use the first plan below. Otherwise use the second."],
         ["If Day 1 is partial", "Day 1 is an easy arrival near your hotel. Day 2 is the Children's Museum. Day 3 is Lincoln Park Zoo. Keep the arrival part optional."],
-        ["If all three days are full", "Day 1 Children's Museum, Day 2 Lincoln Park Zoo, Day 3 the Art Institute with Millennium and Maggie Daley parks in the Loop. The Art Institute is closed Tuesdays: if Day 3 is a Tuesday, swap it with the zoo day. Optional that day: the 45-minute architecture boat tour, ≈ $84 more for four; check winter times first. Keep one main stop a day."]
+        ["If all three days are full", "Day 1 Children's Museum, Day 2 Lincoln Park Zoo, Day 3 the Art Institute with Millennium and Maggie Daley parks in the Loop. The Art Institute is closed Tuesdays: if Day 3 is a Tuesday, swap it with the zoo day. Lunch inside at The Café (kids menu, 11:30 to 4; no outside food). Optional that day: the 45-minute architecture boat tour, ≈ $84 more for four; check winter times first. Keep one main stop a day."]
       ], "Keep one stop optional each day and make only one evening a firm late plan."]
     ],
     pivotTitle: "Change the plan for age, weather, budget or your hotel",
@@ -2080,6 +2081,9 @@ export const itineraryPages = {
     sourcesIntro: "Each fact's read date is in the facts list. Choose Chicago (tourism board) and the Art Institute family page are linked for ideas only. Recheck tickets, alerts and routes for your dates. CTA maps and alerts pages, the zoo visit page and the Griffin MSI home page checked December 9, 2026.",
     sources: [
       ["Choose Chicago two-day family itinerary", "https://www.choosechicago.com/articles/families/2-days-of-chicago-family-fun-for-every-season/"],
+      ["Art Institute dining (read Jan 1, 2027)", "https://www.artic.edu/visit/dining-and-shopping"],
+      ["Children's Museum food and dining partner (copy of Dec 31, read Jan 1, 2027)", "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq"],
+      ["Lincoln Park Zoo dining (read Jan 1, 2027)", "https://www.lpzoo.org/visit/shopping-dining/"],
       ["CTA maps", "https://www.transitchicago.com/maps/"],
       ["CTA accessible transit", "https://www.transitchicago.com/accessibility/default.aspx"],
       ["CTA system and elevator alerts", "https://www.transitchicago.com/alerts/"],
