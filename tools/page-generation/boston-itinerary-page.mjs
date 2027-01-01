@@ -121,7 +121,7 @@ const days = [
     title: "Day 2: Children's Museum or the Aquarium",
     blocks: [
       ["Morning", "Younger kids: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Older kids: New England Aquarium at your timed entry. Our pick for kids 4 and 8: the Children's Museum, or the Aquarium if Day 2 is a Tuesday."],
-      ["Lunch", "Children's Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza (no café listed; leave nuts at home), or try Flour Bakery nearby, on its list. Aquarium: own food at the outdoor picnic tables."],
+      ["Lunch", "Children's Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza (no café listed; leave nuts at home), or Flour Bakery nearby, named on its food page. Aquarium: own food at the outdoor picnic tables."],
       ["Rest block", "Long rest. The Children's Museum page does not state a re-entry rule, so finish there before the break; the Aquarium lets you leave and come back in."],
       ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before it closes (usually 5 p.m. weekdays, 6 p.m. weekends)."]
     ]
