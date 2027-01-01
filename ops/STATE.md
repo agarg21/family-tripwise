@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2027-01-01 transactions=13
-run: none
+run: {id: 2027-01-01T19:04:09Z, started_at: 2027-01-01T19:04:09Z}
 last_public_release: 3ccc23f3 01-01 19Z deploy fix (Tamarack no-JS forecast tile >30 words after the 18:34Z status read) + S1d Bromley/Lutsen parsers; before: af39f77a /this-week/ heading
 active: none
 
