@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=11
-run: {id: 2027-01-01T18:04:06Z, started_at: 2027-01-01T18:04:06Z}
-last_public_release: af39f77a 01-01 17Z P3 /this-week/ plain weekly heading from Jan 1; before: 3820ba65 NBM rink source
+today: 2027-01-01 transactions=13
+run: none
+last_public_release: 3ccc23f3 01-01 19Z deploy fix (Tamarack no-JS forecast tile >30 words after the 18:34Z status read) + S1d Bromley/Lutsen parsers; before: af39f77a /this-week/ heading
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
-- 01-01 17Z run (Jan 1 ET): P3 fix live af39f77a: /this-week/ H1 no longer "Holiday ... November to February" from Jan 1 (plain weekly heading + news subline). Integrity FAIL->PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked. P3s (og card says deals; Christmas links after Jan 6) in ops/runs. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
-- 01-01 16Z run (Jan 1 ET): P3 fix live 3820ba65: /this-week/ NBM rink item and its Jan 2 post now cite the Dec 31 rink page first (Dec 21 announcement kept for waiver/exhibitions lines). Integrity PASS; tests, seo-qa, browser-check clean; live checked. NEXT: S1c/S1d/S7 after 18:30Z; G23 row 1, Carnival re-reads, 1b deal and G05 sweep Jan 2.
+- 01-01 18Z run (Jan 1 ET): dispatched the afternoon status read (18:31Z; morning read never ran today, cron late). Its deploy went red (Tamarack no-JS forecast tile 32 words); fixed live 3ccc23f3 (first part of own report + read time, then link only). Same push: S1d parsers (Bromley colon labels, Lutsen split label; counts from the Jan 2 read) and d572f288 context log for no-count pages. Integrity PASS_WITH_P3 x2; tests, seo-qa clean; live checked. Tamarack, Bear Creek (bare numbers), Massanutten (script) have no parseable count: S1d done for the first 22. NEXT: check Bromley/Lutsen counts after the Jan 2 read; G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2.
+- 01-01 17Z run (Jan 1 ET): P3 /this-week/ heading live af39f77a.
