@@ -589,7 +589,16 @@
   },
   {
    "until": "2027-01-29",
-   "text": "<strong>Chicago Children's Museum:</strong> Kids Free Days on January 29 and May 16, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a>. A normal visit is $25 a person ages 1 and up, $21 for Illinois residents.",
+   "text": "<strong>Chicago Children's Museum:</strong> Kids Free Days on January 29 and May 16, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a>. On these days <a href=\"https://www.chicagochildrensmuseum.org/kids-free-days\">kids 17 and under get in free</a> with no booking, the museum says; its page (read January 1) doesn't mention free adult tickets and still shows its November date. A normal visit is $25 a person ages 1 and up, $21 for Illinois residents.",
+   "more_facts": [
+    {
+     "id": "ccm-kids-free",
+     "value": "Kids 17 and under free on Kids Free Day; no advance tickets or reservations needed; no residency rule and no adult price on the page; only the November 1 date shown, no year",
+     "quote": "all kids (17 years or younger) receive FREE admission!",
+     "url": "https://www.chicagochildrensmuseum.org/kids-free-days",
+     "read": "2027-01-01"
+    }
+   ],
    "fact": {
     "id": "ccm-wttw",
     "value": "Kids Free Days Jan 29 and May 16",
@@ -601,7 +610,16 @@
   {
    "from": "2027-01-30",
    "until": "2027-05-16",
-   "text": "<strong>Chicago Children's Museum:</strong> a Kids Free Day on May 16, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a>. A normal visit is $25 a person ages 1 and up, $21 for Illinois residents.",
+   "text": "<strong>Chicago Children's Museum:</strong> a Kids Free Day on May 16, per <a href=\"https://news.wttw.com/2026/12/28/2027-free-museum-days-chicago\">WTTW</a>. That day <a href=\"https://www.chicagochildrensmuseum.org/kids-free-days\">kids 17 and under get in free</a> with no booking, the museum says; its page (read January 1) doesn't mention free adult tickets and still shows its November date. A normal visit is $25 a person ages 1 and up, $21 for Illinois residents.",
+   "more_facts": [
+    {
+     "id": "ccm-kids-free-may",
+     "value": "Kids 17 and under free on Kids Free Day; no advance tickets or reservations needed; no residency rule and no adult price on the page; only the November 1 date shown, no year",
+     "quote": "all kids (17 years or younger) receive FREE admission!",
+     "url": "https://www.chicagochildrensmuseum.org/kids-free-days",
+     "read": "2027-01-01"
+    }
+   ],
    "fact": {
     "id": "ccm",
     "value": "$25; $21 Illinois residents; ages 1+",

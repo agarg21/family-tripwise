@@ -90,7 +90,7 @@
    "with14": 48,
    "closed": {
     "until": "2027-03-10",
-    "text": "closed for the rest of the 2026 season"
+    "text": "closed at the end of the 2026 season"
    }
   },
   {
@@ -134,7 +134,7 @@
    "min": 42,
    "closed": {
     "until": "2027-03-10",
-    "text": "closed for the rest of the 2026 season"
+    "text": "closed at the end of the 2026 season"
    }
   },
   {
@@ -242,14 +242,19 @@
  "closures_line": "Dollywood marks closed rides on <a href=\"https://www.dollywood.com/themepark/rides/\">its ride list</a>.",
  "bullets": [
   {
+   "until": "2027-01-03",
+   "text": "<strong>This season is ending:</strong> Dollywood's Christmas festival <a href=\"https://www.dollywood.com/plan-your-visit/christmas/\">runs to January 3</a>. The 2027 season opens to everyone on <a href=\"https://www.dollywood.com/blog/whats-new-in-2027/\">March 11, 2027</a>."
+  },
+  {
+   "from": "2027-01-04",
+   "until": "2027-03-10",
+   "text": "<strong>Planning a winter trip?</strong> Dollywood's Christmas festival ended January 3, and the 2027 season opens to everyone on <a href=\"https://www.dollywood.com/blog/whats-new-in-2027/\">March 11, 2027</a>."
+  },
+  {
    "until": "2027-12-19",
    "text": "<strong>Born in 2022 or later? Free for the 2027 season.</strong> Age 3 and under gets in free. Kids born in 2022 or 2023 need the free Pre-K season pass: register online before you go."
   },
-  "<strong>Stroller:</strong> $18 to rent a single, $20 a double.",
-  {
-   "until": "2027-03-10",
-   "text": "<strong>Next season:</strong> opens to everyone on <a href=\"https://www.dollywood.com/blog/whats-new-in-2027/\">March 11, 2027</a>."
-  }
+  "<strong>Stroller:</strong> $18 to rent a single, $20 a double."
  ],
  "stroller": {
   "title": "Stroller rental prices",
@@ -348,7 +353,7 @@
    "section": "heights",
    "until": "2027-03-10",
    "fact": "river-closed",
-   "text": "<strong>Closed for the rest of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a>."
+   "text": "<strong>Closed at the end of the 2026 season:</strong> the water rides <a href=\"https://www.dollywood.com/themepark/rides/daredevil-falls/\">Daredevil Falls</a> and <a href=\"https://www.dollywood.com/themepark/rides/smoky-mountain-river-rampage/\">Smoky Mountain River Rampage</a>. Check their pages before a 2027 trip."
   }
  ],
  "links": [
@@ -729,6 +734,14 @@
    "quote": "opens March 10 for Season Passholders and March 11 for everyone",
    "url": "https://www.dollywood.com/blog/whats-new-in-2027/",
    "read": "2026-12-29"
+  },
+  {
+   "id": "season-end",
+   "label": "Christmas festival dates",
+   "value": "Smoky Mountain Christmas runs November 6, 2026 to January 3, 2027; neither this page nor the 2026 festival blog post (read the same day) lists open days between January 3 and the 2027 season",
+   "quote": "Nov. 6, 2026 - Jan. 3, 2027",
+   "url": "https://www.dollywood.com/plan-your-visit/christmas/",
+   "read": "2027-01-01"
   },
   {
    "id": "measure",

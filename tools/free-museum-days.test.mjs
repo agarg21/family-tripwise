@@ -7,7 +7,7 @@ import { FREE_MUSEUM_CITIES, compactDates, familyCost, firstFullWeekend, freeMus
 import { FREE_MUSEUM_GUIDES, stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const BUILD = "2026-12-29";
-const facts = (r) => [...r.venues.flatMap((v) => v.facts), ...r.visitors.facts, ...(r.boa ? [r.boa.fact] : []), ...r.unconfirmed.map((x) => x.fact)];
+const facts = (r) => [...r.venues.flatMap((v) => v.facts), ...r.visitors.facts, ...(r.boa ? [r.boa.fact] : []), ...r.unconfirmed.flatMap((x) => [x.fact, ...(x.more_facts ?? [])])];
 const visible = (html) => stripSiteChrome(html).replace(/<head[\s\S]*?<\/head>/, "").replace(/<[^>]+>/g, " ").replaceAll("&#39;", "'").replaceAll("&quot;", '"').replaceAll("&amp;", "&");
 const words = (s) => s.trim().split(/\s+/).length;
 
