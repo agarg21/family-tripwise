@@ -23,11 +23,13 @@ export const bostonVenues = [
     name: "Museum of Science",
     source: "https://www.mos.org/visit/hours",
     extraSource: ["https://www.mos.org/visit/visitor-faq", "Visitor FAQs", "2026-12-05"],
+    diningSource: ["https://www.mos.org/visit/food-and-beverage", "Eating at the Museum", "2026-12-31"],
     hours: "Exhibit Halls open daily, 9 a.m.–5 p.m. Closed Thanksgiving and Christmas; closes at 2 p.m. the day before Thanksgiving and on Christmas Eve.",
     entry: "Exhibit Halls: adult $33, child (3–11) $28, senior (60+) $29; children under 3 free. Timed tickets are no longer required: pick your visit date. Planetarium, Omni and 4-D shows are $6 add-ons.",
     rules: [
       "Leaving and coming back is allowed: show your confirmation again or a Museum hand stamp.",
-      "Food from home is eaten outside, on the front plaza or at picnic tables behind the Museum; no eating in the Exhibit Halls.",
+      "Riverview Café, first floor, by the windows on the Charles River: food stations 11 a.m.–3:30 p.m. (Fridays to 4:30 p.m.) with burgers, pizza, mac and cheese, sandwiches and \"kids' favorites\". No prices or kids' menu listed. Its tables are for café buyers, 45 minutes (30 at busy times).",
+      "Food from home: the front plaza, the picnic tables behind the Museum or the Atrium; no eating in the Exhibit Halls.",
       "Strollers are available first come, first served; lockers for a small fee."
     ]
   },
@@ -107,7 +109,7 @@ const days = [
     title: "Day 1: Museum of Science",
     blocks: [
       ["Morning", "Museum of Science from its 9 a.m. opening. No timed ticket is needed; under-3s are free. Pick one or two halls rather than the whole building."],
-      ["Lunch", "Food from home goes outside on the plaza or at the picnic tables behind the Museum."],
+      ["Lunch", "Riverview Café inside the Museum (food stations from 11 a.m.; burgers, pizza, mac and cheese; no prices listed), or your own food on the plaza, at the picnic tables out back or in the Atrium."],
       ["Rest block", "Plan about two hours of rest. Leaving and coming back works with your confirmation or a hand stamp, so a room or quiet break can come between halls. Whether a room return works depends on your hotel; see the rest notes in the Boston hotels guide."],
       ["Afternoon (optional)", "Come back for a $6 Planetarium or Omni show, or stop for the day. Exhibit Halls close at 5 p.m."]
     ]
@@ -143,7 +145,7 @@ const swaps = [
 ];
 
 export function bostonVenueCard(venue) {
-  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean)];
+  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource, venue.diningSource].filter(Boolean)];
   const sameDate = sources.every(([, , on]) => on === bostonItineraryCheckedOn);
   const label = sameDate
     ? `Official fact, checked ${checkedLabel}: ${sources.map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(" · ")}`
@@ -214,7 +216,7 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
         </div>
       </section>
       <section class="container trust-panel" aria-label="Review status">
-        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17; Aquarium prices: December 25.</p>
+        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17; Aquarium prices: December 25; Museum of Science café and food rules: December 31.</p>
         <p><strong>Freedom Trail facts:</strong> the ${bostonTrailSources.slice(0, 2).map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(" and ")}, read ${dateLabel(bostonTrailSources[0][2])}; the ${bostonTrailSources.slice(2).map(([url, name, on]) => `<a href="${e(url)}">${e(name)}</a> as of ${dateLabel(on)}`).join("")}. Those pages give no walking time or stroller advice, and no handbook price.</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
       </section>
@@ -255,7 +257,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function bostonItineraryMaintenance(today) {
-  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn], ...bostonTrailSources.map(([url, , on]) => [url, on])];
+  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource, venue.diningSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn], ...bostonTrailSources.map(([url, , on]) => [url, on])];
   return {
     page_url: `https://familytripwise.com/${bostonItineraryPath}`,
     model_path: "tools/page-generation/boston-itinerary-page.mjs",

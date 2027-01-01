@@ -22,3 +22,11 @@ San Antonio step 3 (checked 2026-12-31 18:15 ET): the SA stay, hotels, things-to
 | nps.gov/bost/learn/kidsyouth/junior-ranger.htm ("Last updated: July 30, 2026"; copy of 2026-11-14, read 2026-12-31) | handbook at the Faneuil Hall or Charlestown Navy Yard visitor centers; "Complete the checklist", show a ranger at Faneuil Hall, Charlestown Navy Yard Visitor Center, Bunker Hill Monument or Bunker Hill Museum, who "will award you a Junior Park Ranger badge"; "Opportunities for all ages"; no price, no hours | new |
 
 Used: one "Add the Freedom Trail on Day 3" swap card and a sources line dated per copy (Trail pages Dec 31; NPS "as of November 14", the copy actually read; integrity P2 12-31) on /family-itinerary/boston-with-kids.html. Not claimed: walking time, stroller practicality, handbook price, visitor-center hours.
+
+## Step 2b read (2026-12-31 ~19:15 ET; first read of this page)
+
+| Source | Observed value | Change vs previous |
+|---|---|---|
+| https://www.mos.org/visit/food-and-beverage "Eating at the Museum" (read 2026-12-31; no updated date, © 1996-2026) | Riverview Café, first floor, windows on the Charles River, open 7 days; food stations Sun-Thu and Sat 11:00 am-3:30 pm, Fri 11:00 am-4:30 pm; Starbucks daily 7:30 am-4:30 pm; Chalkboard Grill (burgers, "kids' favorites"), Hearth (pizza, mac and cheese), Riverview Deli, rotating station, Grab & Go; no prices, no kids' menu; members 10% off; café tables for food-station buyers, 45-min limit (30 at peak); food from home on the front plaza, picnic tables behind the Museum, or the Atrium; none in Exhibit Halls; no holiday hours | new page; Atrium is new vs the Dec 5 FAQ read (plaza and picnic tables only) |
+
+Used: Day 1 lunch names Riverview Café; Museum of Science card rules (café line; Atrium added) with the page linked and dated Dec 31. Not claimed: prices, kids' menu, holiday café hours. Day 2 and Day 3 named meals: later transactions, one per run.
