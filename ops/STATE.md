@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=15
-run: {id: 2027-01-01T22:04:17Z, started_at: 2027-01-01T22:04:17Z}
-last_public_release: b793022f 01-01 19Z Orlando kids LEGOLAND re-read + Jan 4 gate-price switch; before: 3ccc23f3 deploy fix + S1d parsers
+today: 2027-01-01 transactions=16
+run: none
+last_public_release: ac619c8a 01-01 22Z LV teens sources intro (Neon daytime price line); before: b793022f Orlando LEGOLAND
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 22Z run (Jan 1 ET): P3 LV teens sources intro no longer says a Neon daytime price was read Dec 9 (price left the page Jan 1); source list marks that read "2026 price ... no longer shown"; live ac619c8a (integrity PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked). NEXT: G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read (Bear Creek/Massanutten counts are JS placeholders, unreadable).
 - 01-01 20Z run (Jan 1 ET): P3 Orlando kids glance line: from the Jan 4 build it gives LEGOLAND's $516 gate price as a price, not a floor (5760a1c0; today's text unchanged). Integrity PASS_WITH_P3; tests, seo-qa clean. NEXT: Jan 4 live check covers both LEGOLAND lines; G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read.
-- 01-01 19Z run (Jan 1 ET): HOLDS Orlando LEGOLAND re-read (no change: $69 online to Jan 3, $129 gate); page says read Jan 1 and switches by code to the gate price from the Jan 4 build, live b793022f (integrity PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked). GA visit_app split checked (Dec 31 file: none 3 only; re-read Jan 4). S3 too long to start. NEXT: Jan 4 live check of the LEGOLAND switch; G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read.
