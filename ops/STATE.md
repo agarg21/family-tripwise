@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2026-12-31 transactions=32
-run: {id: 2027-01-01T03:04:13Z, started_at: 2027-01-01T03:04:13Z}
-last_public_release: 7797c7aa 01-01 03Z Boston itinerary Day 3 lunch (Pier 6); before: ec608374 /this-week/ SD Auto Show card
+today: 2026-12-31 transactions=33
+run: none
+last_public_release: 6dfd8224 01-01 03Z DC itinerary Capitol Hill swap; before: 7797c7aa Boston Day 3 lunch (Pier 6)
 active: none
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 69 of 162 in 12-30 snapshot (37 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 03Z run (Dec 31 ET): G09w NCL terms flag = Canadian copy (US page unchanged, no card); Boston itinerary Day 3 lunch Pier 6 live 7797c7aa (persona 4.0, design 4.0); Boston step 3 met; DC itinerary gap note + 2a Capitol Hill swap live 6dfd8224 (integrity PASS_WITH_P3, persona 3.75, design 4.14); 2 Orlando trend flags dropped. NEXT: G26 Disney World (Jan 1), LV teens Dec 31 lines (from Jan 1), G05 sweep after 06:00 ET, S1d, D86 labels, DC 2b.
 - 01-01 02Z run (Dec 31 ET): trend flag t-e3b47f6b21 San Diego Auto Show verified on sdautoshow.com (Dec 31) -> /this-week/ card live ec608374 ($60 Fri-Sat vs $36 Sun Family Day for 2 adults + 2 kids 7-12; expires Jan 3); integrity PASS_WITH_P3, persona 4.0, design 4.14. NEXT: G26 Disney World (Jan 1), LV teens Dec 31 lines (from Jan 1), S1d on Jan 1 read, D86 labels, Boston Day 3, G05 sweep after 06:00 ET.
-- 01-01 01Z run (Dec 31 ET): Boston itinerary 2b Day 2 lunch from the Children's Museum food page (own lunch in its eating areas/Milk Bottle Plaza, no café, Flour Bakery from its list) live 87921dc9 (integrity PASS_WITH_P3, persona 4.25, design 4.0). Day 3: Museum names no place (directions page); needs a named Navy Yard place's own page. NEXT: G26 Disney World (Jan 1), LV teens Dec 31 lines, S1d on Jan 1 read, D86 labels, Boston Day 3.
