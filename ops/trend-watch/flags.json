@@ -119,6 +119,74 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-1bfd899a7f",
+      "city": "Chicago",
+      "title": "25 Free Things To Do Indoors in Chicago with Kids: Free Indoor Activities for Cold and Rainy Days",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/chicago-kids/free-activities/best-free-indoor-play-spaces-around-chicago",
+          "published": "2027-01-01T00:00Z"
+        }
+      ],
+      "first_seen": "2027-01-01T18:04Z",
+      "signals": {
+        "fit": [
+          "city:Chicago",
+          "family:kids"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "kids",
+        "parents",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-eb6b2e4fed",
+      "city": "New York City",
+      "title": "Start the New Year at Bonnet Springs Park in Lakeland, Florida for FREE Outdoor Fun",
+      "links": [
+        {
+          "outlet": "Mommy Poppins",
+          "url": "https://mommypoppins.com/orlando-kids/free-activities/bonnet-springs-park-in-lakeland-florida-offers-outdoor-adventures",
+          "published": "2027-01-01T00:00Z"
+        }
+      ],
+      "first_seen": "2027-01-01T18:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:family"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:bonnet springs park",
+          "price:free"
+        ]
+      },
+      "matched_terms": [
+        "family",
+        "new"
+      ],
+      "score": 8,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
