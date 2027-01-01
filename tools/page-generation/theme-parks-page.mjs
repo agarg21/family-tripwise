@@ -86,7 +86,7 @@ export function themeParkPage(slug, today = easternDate()) {
   const live = (x) => (!x.from || today >= x.from) && (!x.until || today <= x.until);
   const anyRide = (x) => (typeof x === "string" ? { name: x } : x);
   // The top band is open-ended ("48+"), so a rule that stops above it names where it stops.
-  const olderHead = (xs, band) => (band === r.bands.at(-1) && xs.length && xs.every((x) => x.with14 === xs[0].with14 && x.with14) ? `${OLDER} if under ${xs[0].with14} in` : OLDER);
+  const olderHead = (xs, band) => (band === r.bands.at(-1) && xs.length && xs.every((x) => x.with14 === xs[0].with14 && x.with14) ? `${OLDER} if under ${xs[0].with14} in` : r.older_panel ?? OLDER);
   // One ride per line, a column per park; a single park's columns are "no companion needed" and "with someone 14 or older".
   // A top limit shows once a child is close to it (within 8 inches); the full lists below always show it.
   const lists = (byPark, band) => {
@@ -96,7 +96,7 @@ export function themeParkPage(slug, today = easternDate()) {
     // One long list beside a very short one leaves a tall blank column: stack them, short one first, the long one in two columns.
     const stack = r.parks.length === 1 && cols.length === 2 && Math.max(...cols.map(([, xs]) => xs.length)) > 12 && Math.min(...cols.map(([, xs]) => xs.length)) <= 3;
     if (stack) cols.sort((a, b) => a[1].length - b[1].length);
-    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small>${e(v)}</small>`).join("");
+    const small = (x) => [conditionAt(x, band), x.max <= band + 8 ? `up to ${x.max} in` : "", x.closed && today <= x.closed.until ? x.closed.text : ""].filter(Boolean).map((v) => ` <small${r.count_open && v === x.closed?.text ? ' class="height-closing"' : ""}>${e(v)}</small>`).join("");
     return `              <div class="height-lists${stack ? " height-stack" : ""}">
 ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p><ul>${xs.map((x) => `<li>${e(x.name)}${small(x)}</li>`).join("")}</ul></div>`).join("\n")}
               </div>`;
@@ -105,7 +105,7 @@ ${cols.map(([p, xs]) => `                <div><p class="height-park">${e(p)}</p>
   // Rides with dated closures leave the list on their own; the counts keep them, and the box says so.
   const closing = [...r.rides, ...r.parks.flatMap((p) => r.any_height[p].map(anyRide))].filter((x) => r.closures_dated && x.closed && today <= x.closed.until).sort((a, b) => (a.closed.from ?? "").localeCompare(b.closed.from ?? ""));
   const closingAt = (b) => closing.filter((x) => (x.min ?? 0) <= b).length;
-  const o = openRecord(r, today);
+  const o = openRecord(r, today), listRead = r.count_open ? readOn(r.closures_facts) : "";
   const allShown = r.parks.every((p) => o.any_picks?.[p]?.length === o.any_height[p].length);
   const panels = r.bands.map((b, i) => {
     const x = ridesAt(o, b), label = bandLabel(r, i), small = b < r.show_any_below, asks = r.rides.filter((y) => y.ask && y.min > b);
@@ -130,7 +130,7 @@ ${x.next ? `              <div class="height-next">
 ${lists((p) => x.opens.filter((y) => y.park === p).map((y) => (y.early ? { ...y, short: y.early, until: undefined } : y)), x.next)}
               </div>
 ` : ""}              </div>${shut.length ? `
-              <p class="height-all"><strong>Closed now, so not counted:</strong> ${shut.map((y) => e(y.name)).join(", ")}. <a href="#closed-title">See closing dates</a></p>` : ""}${r.by_age ? `
+              <p class="height-all"><strong>On ${e(r.resort)}'s closed list, so not counted:</strong> ${shut.map((y) => e(y.name)).join(", ")}. <a href="#closed-title">See ${closing.length === 1 ? "the closure" : `all ${closing.length} closures`}</a> (list read ${e(mdy(listRead))}).</p>` : ""}${r.by_age ? `
               <p class="height-all"><strong>${e(r.by_age.head)}:</strong> ${e(r.by_age.text)}</p>` : ""}${asks.length ? `
               <p class="height-all"><strong>${e(r.ask.head)}:</strong> ${asks.map((y) => `${e(y.name)} (${y.min}&nbsp;in)`).join(", ")}. ${e(r.ask.text)}</p>` : ""}
             </div>`;
@@ -183,14 +183,14 @@ ${parkRows}
         <h2 id="closed-title">${r.count_open ? "Which rides are closed, and when?" : "Rides with posted closing dates"}</h2>
         <div class="holiday-table-wrap">
           <table class="holiday-table">
-            <caption>Dates can change. All checked ${e(md(readOn(r.closures_facts)))}, ${readOn(r.closures_facts).slice(0, 4)}.</caption>
+            <caption>${r.count_open ? `${e(r.resort)}'s list as of ${e(mdy(listRead))}. ${e(r.closures_line)}` : `Dates can change. All checked ${e(md(readOn(r.closures_facts)))}, ${readOn(r.closures_facts).slice(0, 4)}.`}</caption>
             <thead><tr><th scope="col">Ride</th><th scope="col" class="height-left">When it's closed</th></tr></thead>
             <tbody>
-${closing.map((x) => `              <tr><th scope="row">${e(x.name)}${r.parks.length === 1 ? "" : `<small>${e(x.park ?? r.parks.find((p) => r.any_height[p].includes(x) || r.any_height[p].some((y) => y.name === x.name)))}</small>`}</th><td>${e(x.closed.text.replace(/^closed (?=[A-Z])/, "").replace(/^./, (c) => c.toUpperCase()))}</td></tr>`).join("\n")}
+${closing.map((x) => `              <tr><th scope="row">${e(x.name)}${r.parks.length === 1 ? "" : `<small>${e(x.park ?? r.parks.find((p) => r.any_height[p].includes(x) || r.any_height[p].some((y) => y.name === x.name)))}</small>`}</th><td>${e(x.closed.text.replace(/^close[ds] (?=[A-Z])/, "").replace(/^./, (c) => c.toUpperCase()))}</td></tr>`).join("\n")}
             </tbody>
           </table>
         </div>
-        <p class="holiday-note">Source: ${sources(r.closures_facts)}.</p>
+        <p class="holiday-note">${r.closures_extra ? `${e(r.closures_extra)} ` : ""}Source: ${sources(r.closures_facts)}.</p>
       </section>
 ` : "";
   const months = r.park_closed ? openDays(r.park_closed, today) : [];
@@ -237,7 +237,7 @@ ${months.map((m) => { const [o, on] = cell(m.open, "None"), [x, xn] = cell(m.clo
           <div>
           <p class="eyebrow">${e(r.place)} · Theme park</p>
           <h1>${e(r.h1)}</h1>
-          <p>${e(r.lead)}</p>
+          <p>${e(r.lead)}${o.shut.length ? ` ${o.shut.length} ${o.shut.length === 1 ? "is" : "are"} closed: <a href="#closed-title">see&nbsp;which</a>.` : ""}</p>
           <p class="contributor-credit">By <a href="../${milesContributor.path}">${milesContributor.name}</a> (AI) · <a href="#how-we-check">checked&nbsp;${e(mdy(lastRead)).replaceAll(" ", "&nbsp;")}</a></p>
           </div>
           <!--park-hero-photo-->
@@ -256,8 +256,8 @@ ${panels}
         <div class="height-side">
           <ul>
 ${bullets.map((b) => `            <li>${b.text}</li>`).join("\n")}
-            <li><strong>Closed rides:</strong> our counts ${r.count_open ? `leave out rides on ${e(r.resort)}'s closed list today` : "include rides that may be shut for repairs"}. ${closing.length ? `<a href="#closed-title">${r.count_open ? `See the ${closing.length === 1 ? "closure" : `${closing.length} closures`}` : `${closing.length} ${closing.length === 1 ? "ride has" : "rides have"} posted dates`}</a>. ` : ""}${r.closures_line} All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.</li>
-          </ul>
+${r.count_open ? "" : `            <li><strong>Closed rides:</strong> our counts include rides that may be shut for repairs. ${closing.length ? `<a href="#closed-title">${closing.length} ${closing.length === 1 ? "ride has" : "rides have"} posted dates</a>. ` : ""}${r.closures_line} All checked ${e(md(lastRead))}, ${lastRead.slice(0, 4)}.</li>
+`}          </ul>
         </div>
       </section>
 ${openTable}${parkTable || ""}${closedTable}      <section class="container page-section" aria-labelledby="heights-title">

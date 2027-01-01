@@ -22,6 +22,7 @@
 .holiday-page .height-lists ul { list-style: none; margin: 0; padding: 0; max-width: none; }
 .height-lists li { padding: var(--s-1) 0; max-width: none; }
 .height-lists li small, .height-any li small { display: block; text-wrap: balance; font-size: var(--t-sm); color: var(--c-ink-muted); }
+#holiday-answer .height-lists li small.height-closing { color: var(--c-coral-700); }
 .height-by-park + .height-all a { display: inline-block; padding: var(--s-2) 0; }
 .height-box .height-all { max-width: none; margin: var(--s-3) 0 0; font-size: var(--t-sm); }
 .height-next { margin-top: var(--s-4); padding: var(--s-3); border-radius: var(--r-sm); background: var(--c-paper); border: 1px solid var(--c-line); }
@@ -68,7 +69,7 @@
   #holiday-answer.height-box { display: block; }
   .height-box .height-picker { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .height-box .height-picker:has(> #h52) { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-  .height-box .height-picker:has(> label:nth-of-type(9):last-of-type) { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+  .height-box .height-picker:has(> #h52):has(> label:nth-of-type(9):last-of-type) { grid-template-columns: repeat(9, minmax(0, 1fr)); }
   #holiday-answer .height-panel .height-by-park:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--s-4); }
   .height-cols > div:only-child .height-lists:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .height-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-6); align-items: start; }
