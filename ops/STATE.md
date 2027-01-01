@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=26
-run: none
+run: {id: 2027-01-01T00:04:09Z, started_at: 2027-01-01T00:04:09Z}
 last_public_release: 7b2c52f4 12-31 23Z Boston itinerary Freedom Trail swap card; before: 41a25a44 SA itinerary Day 1 lunch
 active: none
 
