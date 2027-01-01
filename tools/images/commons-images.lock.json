@@ -1360,6 +1360,23 @@
     "credit": "https://www.flickr.com/photos/ruggybear/31904519747/",
     "observed_on": "2026-12-29"
   },
+  "milwaukee-public-museum-streets-2026": {
+    "file": "Milwaukee_Public_Museum_December_2026_23_(Streets_of_Old_Milwaukee).jpg",
+    "path": "images/milwaukee-public-museum-streets-2026.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 180156,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_December_2026_23_(Streets_of_Old_Milwaukee).jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Milwaukee_Public_Museum_December_2026_23_%28Streets_of_Old_Milwaukee%29.jpg/1920px-Milwaukee_Public_Museum_December_2026_23_%28Streets_of_Old_Milwaukee%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 6000,
+    "original_height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Michael Barera",
+    "credit": "Own work",
+    "observed_on": "2027-01-01"
+  },
   "mount-snow-winter": {
     "file": "MountSnowWinter.jpg",
     "path": "images/mount-snow-winter.webp",
