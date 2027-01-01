@@ -35,6 +35,74 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-9c3ef18866",
+      "city": "New York City",
+      "title": "Where to go ice skating in every borough of New York City",
+      "links": [
+        {
+          "outlet": "Gothamist",
+          "url": "https://gothamist.com/arts-entertainment/where-to-go-ice-skating-in-every-borough-of-new-york-city",
+          "published": "2027-01-01T11:00Z"
+        }
+      ],
+      "first_seen": "2027-01-01T11:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:ice skating"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "place:rockefeller center"
+        ]
+      },
+      "matched_terms": [
+        "ice skating",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-91f869a790",
+      "city": "San Antonio",
+      "title": "Key dates to watch in Texas politics for 2027",
+      "links": [
+        {
+          "outlet": "San Antonio Report",
+          "url": "https://sanantonioreport.org/key-dates-to-watch-in-texas-politics-for-2027/",
+          "published": "2027-01-01T11:00Z"
+        }
+      ],
+      "first_seen": "2027-01-01T11:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "topic:thanksgiving"
+        ],
+        "novelty": [
+          "first",
+          "2027",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:january 1"
+        ]
+      },
+      "matched_terms": [
+        "thanksgiving",
+        "first",
+        "2027"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
