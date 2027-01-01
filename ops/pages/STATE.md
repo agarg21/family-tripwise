@@ -1,6 +1,6 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
-today: 2026-12-31 pages=2
+run: started 2027-01-01 02:46 ET
+today: 2027-01-01 pages=0
 template: 1 free museum days and 2 theme parks: first five live. 3 flying with a baby: American, Delta, Southwest, Frontier, Alaska live (first five done), plus the car seats on planes guide (D92), live 12-31. United HELD
 next: four pages built, tested and reviewed, NOT released (D93). (1) Denver, q/pages-denver: needs template 1's Jan 5 re-review (D85.4). (2) Universal Kids Resort, (3) LEGOLAND Florida, (4) Busch Gardens Williamsburg: need template 2's Jan 6 re-review. Branches stack: q/pages-busch-gardens-williamsburg contains 2, 3 and 4. Re-read the facts named in each research-*-2026-12-31.md first.
 then: Jan 5 re-review template 1; theme parks and airlines from Jan 6 and 7. Before that only defects and dated re-reads; don't stack a fifth held page (facts age while they wait). Next park after release: Kings Island or Six Flags.
