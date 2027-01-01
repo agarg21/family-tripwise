@@ -3,9 +3,9 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2027-01-01 transactions=16
-run: {id: 2027-01-01T23:04:29Z, started_at: 2027-01-01T23:04:29Z}
+run: none
 last_public_release: ac619c8a 01-01 22Z LV teens sources intro (Neon daytime price line); before: b793022f Orlando LEGOLAND
-active: none
+active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
 
 ## Holds (what, unblock)
 - Mount Snow childcare Dec 26-31 line switches itself Jan 1 (until/after in resort-conditions.json); rehearsal Jan 1 and Jan 4 clean (12-31 11Z). Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
@@ -35,5 +35,5 @@ active: none
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-01 23Z run (Jan 1 ET): S3 webcams-up built on q/S3 (22 pages), not released: persona FAIL (thin-data pages answer "Check the resort": clarity 2, D85.2) + P2 night repetition. S7 D86 labels wait for the first 09:10-09:45 morning read (none Jan 1: cron late, no run in window). NEXT: G05/G23 row 1/Carnival/1b Jan 2; S7 dispatch 9:10-9:45 ET; S3 re-review.
 - 01-01 22Z run (Jan 1 ET): P3 LV teens sources intro no longer says a Neon daytime price was read Dec 9 (price left the page Jan 1); source list marks that read "2026 price ... no longer shown"; live ac619c8a (integrity PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked). NEXT: G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read (Bear Creek/Massanutten counts are JS placeholders, unreadable).
-- 01-01 20Z run (Jan 1 ET): P3 Orlando kids glance line: from the Jan 4 build it gives LEGOLAND's $516 gate price as a price, not a floor (5760a1c0; today's text unchanged). Integrity PASS_WITH_P3; tests, seo-qa clean. NEXT: Jan 4 live check covers both LEGOLAND lines; G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read.
