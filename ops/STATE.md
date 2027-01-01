@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2026-12-31 transactions=28
-run: none
+run: {id: 2027-01-01T02:04:17Z, started_at: 2027-01-01T02:04:17Z}
 last_public_release: 87921dc9 01-01 01Z Boston itinerary Day 2 lunch (Children's Museum food page); before: c5ae6dc3 Day 1 MoS café
 active: none
 
