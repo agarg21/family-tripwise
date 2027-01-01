@@ -76,7 +76,7 @@
    "min": 42,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -85,7 +85,7 @@
    "min": 42,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -101,7 +101,7 @@
    "min": 46,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -121,7 +121,7 @@
    "min": 48,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -147,7 +147,7 @@
    "max": 76,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -156,7 +156,7 @@
    "min": 54,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -165,7 +165,7 @@
    "min": 54,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   },
   {
@@ -174,7 +174,7 @@
    "min": 54,
    "closed": {
     "until": "2027-02-11",
-    "text": "shut for maintenance when checked Dec 31, 2026"
+    "text": "shut for maintenance"
    }
   }
  ],
@@ -195,7 +195,7 @@
     "max": 56,
     "closed": {
      "until": "2027-02-11",
-     "text": "shut for maintenance when checked Dec 31, 2026"
+     "text": "shut for maintenance"
     },
     "under": true,
     "card": "must be under 56 in"
@@ -241,7 +241,7 @@
     "card": "companion if under 36 in; must be under 56 in",
     "closed": {
      "until": "2027-02-11",
-     "text": "shut for maintenance when checked Dec 31, 2026"
+     "text": "shut for maintenance"
     },
     "under": true
    },
@@ -270,21 +270,21 @@
     "group": "small",
     "babies": "no",
     "with14": 42,
-    "card": "under 42 in"
+    "card": "companion if under 42 in"
    },
    {
     "name": "Prince Elmo's Spire",
     "group": "small",
     "babies": "no",
     "with14": 42,
-    "card": "under 42 in"
+    "card": "companion if under 42 in"
    },
    {
     "name": "Kinder Karussel",
     "group": "small",
     "babies": "benches only",
     "with14": 42,
-    "card": "under 42 in; babies on the benches only",
+    "card": "companion if under 42 in; babies on the benches only",
     "short": "babies on benches only",
     "until": 36
    },
@@ -293,17 +293,17 @@
     "group": "small",
     "babies": "no",
     "with14": 42,
-    "card": "under 42 in"
+    "card": "companion if under 42 in"
    },
    {
     "name": "Le Scoot",
     "group": "more",
     "babies": "no",
     "with14": 46,
-    "card": "under 46 in",
+    "card": "companion if under 46 in",
     "closed": {
      "until": "2027-02-11",
-     "text": "shut for maintenance when checked Dec 31, 2026"
+     "text": "shut for maintenance"
     }
    },
    {
@@ -311,7 +311,7 @@
     "group": "more",
     "babies": "no",
     "with14": 48,
-    "card": "under 48 in; rules conflict, so ask first",
+    "card": "companion if under 48 in; rules conflict, so ask first",
     "short": "rules conflict, ask first",
     "until": 48
    },
@@ -320,21 +320,21 @@
     "group": "more",
     "babies": "no",
     "with14": 48,
-    "card": "under 48 in"
+    "card": "companion if under 48 in"
    },
    {
     "name": "Aeronaut Skyride",
     "group": "more",
     "babies": "not stated",
     "with14": 56,
-    "card": "under 56 in"
+    "card": "companion if under 56 in"
    },
    {
     "name": "Rhine River Cruise",
     "group": "more",
     "babies": "not stated",
     "with14_age": 14,
-    "card": "under age 14"
+    "card": "companion if under age 14"
    },
    {
     "name": "Busch Gardens Railway",
