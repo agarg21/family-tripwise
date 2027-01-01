@@ -1,6 +1,80 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-848f5feab9",
+      "city": "New York City",
+      "title": "Passaic community celebrates New Year's Eve with annual piñata drop",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/passaic-community-celebrates-new-years-eve-with-annual-pinata-drop/",
+          "published": "2027-01-01T03:14Z"
+        }
+      ],
+      "first_seen": "2027-01-01T03:45Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "2027",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "new year's eve",
+        "new",
+        "2027"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-8a353537b8",
+      "city": "San Antonio",
+      "title": "Families ring in 2027 at San Antonio's annual Celebrate SA",
+      "links": [
+        {
+          "outlet": "KSAT 12 (local news)",
+          "url": "https://www.ksat.com/news/local/2027/01/01/families-ring-in-2027-at-san-antonios-annual-celebrate-sa/",
+          "published": "2027-01-01T03:43Z"
+        }
+      ],
+      "first_seen": "2027-01-01T03:45Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio",
+          "family:families",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "new",
+          "2027",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve",
+          "place:hemisfair park"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "new year's eve",
+        "new",
+        "2027"
+      ],
+      "score": 10,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
