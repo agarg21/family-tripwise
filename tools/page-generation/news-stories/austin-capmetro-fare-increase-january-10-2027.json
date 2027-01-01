@@ -4,8 +4,8 @@
   "headline": "Austin bus fares rise to $1.50 on Jan 10, 2027. Kids 18 and under ride free",
   "title": "Austin CapMetro Fares Go Up Jan 10, 2027: Family Costs",
   "description": "CapMetro bus rides in Austin go from $1.25 to $1.50 on January 10, 2027, and trains from $3.50 to $4. Kids 18 and under ride free. What a family pays.",
-  "published_at": "2027-01-01T08:06:00-05:00",
-  "updated_at": "2027-01-01T08:06:00-05:00",
+  "published_at": "2027-01-01T08:13:00-05:00",
+  "updated_at": "2027-01-01T08:13:00-05:00",
   "photo": {
     "slug": "austin-capmetro-rail-plaza-saltillo-2025",
     "focus": "40% 55%",
@@ -26,7 +26,7 @@
     {
       "label": "Train, all day, 2 adults",
       "value": "$16",
-      "note": "From Jan 10, if you don't pay cash. $14 before that. Buses included."
+      "note": "From Jan 10, with the app or fare card. $14 before that. Buses included."
     },
     {
       "label": "New fares start",
@@ -73,15 +73,15 @@
   "means": [
     "<strong>A family of 4 pays $1 more for a day of buses:</strong> $6 instead of $5 for two adults, with both kids free. A day with the train costs $2 more, $16 instead of $14.",
     "<strong>The airport bus stays cheap.</strong> Route 20 leaves from outside baggage claim every 15 to 30 minutes, seven days a week, and takes about 35 minutes to downtown. From January 10 it costs $3 one way for two adults and their kids.",
-    "<strong>You may not need the train.</strong> Buses reach the Capitol and Barton Springs. The train links downtown with Plaza Saltillo and Leander.",
+    "<strong>You may not need the train.</strong> <a href=\"https://www.capmetro.org/how-to-ride/riding-with-kids\">Buses reach the Capitol and Barton Springs</a>. The train links downtown with Plaza Saltillo and Leander.",
     "<strong>Traveling with grandparents?</strong> Riders 65 and older can pay half price, but need a Reduced Fare ID first. Their bus ride goes from $0.60 to $0.75."
   ],
   "do": [
     "<strong>On buses,</strong> each adult can tap a bank card or phone. The pages we read don't say if two adults can share one card, so use one each.",
-    "<strong>On trains,</strong> bank card taps don't work. Use the Umo app, a CapMetro fare card or the ticket machine at the station. The fare card is free at the Transit Store and some H-E-B grocery stores.",
+    "<strong>On trains,</strong> bank card taps don't work. Use the Umo app, a CapMetro fare card or the ticket machine at the station. We found no daily limit listed for machine tickets. The fare card is free at the Transit Store and some H-E-B grocery stores.",
     "<strong>Riding both?</strong> Stick to the app or the fare card all day. Each counts its own daily limit, so switching can cost you more.",
     "<strong>Bringing a teen?</strong> Pack a school ID. CapMetro says students ride free with a valid ID. Its page doesn't limit free rides to local kids.",
-    "<strong>Bringing a stroller?</strong> Your child can stay in it in the priority area if no one in a wheelchair needs the space. If it's taken, take them out and fold it."
+    "<strong>Bringing a stroller?</strong> Your child can stay in it in the priority area if no one in a wheelchair needs the space. If the space is taken, lift your child out and fold the stroller."
   ],
   "not_affected": [
     "Kids 18 and under. Those 10 and younger need someone 12 or older with them.",
