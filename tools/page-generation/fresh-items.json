@@ -2227,6 +2227,35 @@
       ]
     },
     {
+      "id": "san-diego-auto-show-2027",
+      "type": "event",
+      "city": "San Diego",
+      "title": "San Diego Auto Show: kids 12 and under free Sun, Jan 3",
+      "when": "Friday, January 1 to Sunday, January 3, 2027 at the San Diego Convention Center. Hours: Friday and Saturday 10 a.m. to 9 p.m.; Sunday, January 3 (Family Day), 10 a.m. to 6 p.m. The entrance closes one hour before closing.",
+      "cost": "Per ticket: adults 13 to 61 $18, seniors 62 and up $15, kids 7 to 12 $12, kids 6 and under free; the show says there are no extra fees for e-tickets. Two adults and two kids 7 to 12: $60 on Friday or Saturday, $36 on Sunday, January 3, when kids 12 and under get in free with an adult (the tickets page gives no limit on kids per adult): you save $24 (40%). With kids 6 and under, two adults pay $36 any day, so Sunday saves nothing. The ACE garage at the center is $25 more (not included).",
+      "booking": "Tickets are sold online only (no box office). Same-day re-entry with a hand stamp.",
+      "family": "Strollers are welcome every day. The Green Line trolley stops across Harbor Drive from the center. The show's visit page lists no food or kids activities.",
+      "official_url": "https://www.sdautoshow.com/tickets",
+      "source_label": "San Diego International Auto Show tickets page (prices and Family Day)",
+      "more_sources": [
+        {
+          "label": "plan your visit",
+          "url": "https://www.sdautoshow.com/attend"
+        }
+      ],
+      "observed_on": "2026-12-31",
+      "starts_on": "2026-12-31",
+      "sort_on": "2027-01-03",
+      "expires_on": "2027-01-03",
+      "third_party": false,
+      "post": {
+        "when": "Fri Jan 1 to Sun Jan 3, Convention Center. Sun is Family Day, 10am-6pm.",
+        "cost": "2 adults + 2 kids 7-12: $60 Fri-Sat, $36 Sun (save $24, 40%). Kids under 7: 2 adults pay $36 any day.",
+        "catch": "Sunday closes at 6pm. Tickets online only; parking $25 extra.",
+        "top_cost": "2 adults + 2 kids 7-12: $60 Fri-Sat, $36 Sun Jan 3 (save $24, 40%); parking $25 extra"
+      }
+    },
+    {
       "id": "san-diego-cabrillo-national-parks-free-days-2027",
       "type": "news",
       "city": "San Diego",

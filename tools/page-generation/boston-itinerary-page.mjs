@@ -23,22 +23,27 @@ export const bostonVenues = [
     name: "Museum of Science",
     source: "https://www.mos.org/visit/hours",
     extraSource: ["https://www.mos.org/visit/visitor-faq", "Visitor FAQs", "2026-12-05"],
+    diningSource: ["https://www.mos.org/visit/food-and-beverage", "Eating at the Museum", "2026-12-31"],
     hours: "Exhibit Halls open daily, 9 a.m.–5 p.m. Closed Thanksgiving and Christmas; closes at 2 p.m. the day before Thanksgiving and on Christmas Eve.",
     entry: "Exhibit Halls: adult $33, child (3–11) $28, senior (60+) $29; children under 3 free. Timed tickets are no longer required: pick your visit date. Planetarium, Omni and 4-D shows are $6 add-ons.",
     rules: [
       "Leaving and coming back is allowed: show your confirmation again or a Museum hand stamp.",
-      "Food from home is eaten outside, on the front plaza or at picnic tables behind the Museum; no eating in the Exhibit Halls.",
+      "Riverview Café, first floor, by the windows on the Charles River: food stations 11 a.m.–3:30 p.m. (Fridays to 4:30 p.m.) with burgers, pizza, mac and cheese, sandwiches and \"kids' favorites\". No prices, kids' menu or holiday hours listed. Its tables are for café buyers, 45 minutes (30 at busy times).",
+      "Food from home: the front plaza, the picnic tables behind the Museum or the Atrium; no eating in the Exhibit Halls.",
       "Strollers are available first come, first served; lockers for a small fee."
     ]
   },
   {
     id: "childrens-museum",
-    more: "Re-entry, transit and parking",
+    more: "Food, re-entry, transit and parking",
     name: "Boston Children's Museum",
     source: "https://bostonchildrensmuseum.org/visit/",
+    diningSource: ["https://bostonchildrensmuseum.org/visit/food-lodging/", "Food and Lodging", "2026-12-31"],
     hours: "Wednesday–Monday 9 a.m.–4 p.m.; closed Tuesdays. Opens at 10 a.m. on the first Saturday of each month.",
     entry: "$24 per adult and per child aged 1–15; infants under 12 months free. Advance online tickets are highly recommended.",
     rules: [
+      "Bring your own snacks and lunch: eating is allowed only in the Museum's indoor eating areas or outside on the Milk Bottle Plaza. It asks families to leave nuts and nut butters at home. No café is listed.",
+      "Its food page lists nearby places, such as Flour Bakery and Shake Shack, and some have offers for Museum ticket or receipt holders; terms are on that page.",
       "Its visit page does not state a re-entry rule, so do not plan to leave for a nap and come back on the same ticket.",
       "Its visit page suggests the Red Line or Silver Line to South Station, then a short walk.",
       "Garage parking validation at four listed garages needs a physical ticket pulled at the gate; parking apps and QR codes cannot be validated. Atlantic Wharf: enter after 10 a.m. on weekdays. Seaport South: weekends only."
@@ -63,14 +68,17 @@ export const bostonVenues = [
   },
   {
     id: "uss-constitution",
-    more: "Photo ID and strollers",
+    more: "Photo ID, strollers and lunch",
     name: "USS Constitution and USS Constitution Museum",
     source: "https://ussconstitutionmuseum.org/hours-admission/",
     hours: "Museum open daily 10 a.m.–5 p.m. (closed Thanksgiving, Christmas and New Year's Day). The ship is open Wednesday–Sunday, 10 a.m.–4 p.m., and is closed Christmas Day and New Year's Day; the Museum closes at 2 p.m. on December 24.",
     entry: "Ship: free, first come, first served. Museum: suggested admission $15 per person ($25 pay-it-forward, free to $10 reduced).",
+    // Day 3 named lunch (D83 step 2b): Pier 6's own page, read Dec 31 (docs/research/boston-itinerary-serp-gap-2026-12-31.md).
+    diningSource: ["https://www.pier6boston.com/", "Pier 6 hours and menus", "2026-12-31"],
     rules: [
       "Everyone boarding the ship goes through security; adults need a federal or state photo ID, visitors under 18 do not.",
-      "Strollers are not allowed on board and must be left on the pier."
+      "Strollers are not allowed on board and must be left on the pier.",
+      "Lunch: Pier 6, 1 8th St., Charlestown, opens at 11 a.m. Wednesday–Sunday and lists a Kids menu; holiday hours aren't listed."
     ]
   },
   {
@@ -107,7 +115,7 @@ const days = [
     title: "Day 1: Museum of Science",
     blocks: [
       ["Morning", "Museum of Science from its 9 a.m. opening. No timed ticket is needed; under-3s are free. Pick one or two halls rather than the whole building."],
-      ["Lunch", "Food from home goes outside on the plaza or at the picnic tables behind the Museum."],
+      ["Lunch", "Riverview Café in the Museum (burgers, pizza, mac and cheese; usually 11 a.m.–3:30 p.m., no holiday hours listed), or your own food on the plaza, picnic tables or Atrium."],
       ["Rest block", "Plan about two hours of rest. Leaving and coming back works with your confirmation or a hand stamp, so a room or quiet break can come between halls. Whether a room return works depends on your hotel; see the rest notes in the Boston hotels guide."],
       ["Afternoon (optional)", "Come back for a $6 Planetarium or Omni show, or stop for the day. Exhibit Halls close at 5 p.m."]
     ]
@@ -116,7 +124,7 @@ const days = [
     title: "Day 2: Children's Museum or the Aquarium",
     blocks: [
       ["Morning", "Younger kids: Boston Children's Museum from 9 a.m. (closed Tuesdays; 10 a.m. on the first Saturday of the month). Older kids: New England Aquarium at your timed entry. Our pick for kids 4 and 8: the Children's Museum, or the Aquarium if Day 2 is a Tuesday."],
-      ["Lunch", "At the Aquarium, own food is eaten at the outdoor picnic tables. Ask the Children's Museum about bringing lunch; its visit page doesn't say."],
+      ["Lunch", "Children's Museum: bring lunch to its indoor eating areas or the Milk Bottle Plaza (no café listed; it asks you to skip nuts), or Flour Bakery nearby, listed on its food page. Aquarium: own food at the outdoor picnic tables."],
       ["Rest block", "Long rest. The Children's Museum page does not state a re-entry rule, so finish there before the break; the Aquarium lets you leave and come back in."],
       ["Late afternoon (optional)", "If you started at the Aquarium, the afternoon can return there before it closes (usually 5 p.m. weekdays, 6 p.m. weekends)."]
     ]
@@ -125,7 +133,7 @@ const days = [
     title: "Day 3: USS Constitution",
     blocks: [
       ["Morning", "The USS Constitution Museum and the ship both open at 10 a.m.; the ship is open Wednesday–Sunday only. Adults bring photo ID; leave the stroller on the pier."],
-      ["Lunch", "Eat before or after the ship."],
+      ["Lunch", "Pier 6 in Charlestown (1 8th St.) opens at 11 a.m. on the ship's days, Wednesday–Sunday, and lists a Kids menu. Holiday hours aren't listed."],
       ["Rest block", "Afternoon rest. The ship closes at 4 p.m., so it fits best as a morning stop."],
       ["Afternoon (optional)", "If you skipped it on Day 2, the Aquarium is the indoor option for this afternoon."]
     ]
@@ -143,7 +151,7 @@ const swaps = [
 ];
 
 export function bostonVenueCard(venue) {
-  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean)];
+  const sources = [[venue.source, "Official visitor page", venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource, venue.diningSource].filter(Boolean)];
   const sameDate = sources.every(([, , on]) => on === bostonItineraryCheckedOn);
   const label = sameDate
     ? `Official fact, checked ${checkedLabel}: ${sources.map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(" · ")}`
@@ -214,7 +222,7 @@ ${bostonVenues.map(bostonVenueCard).join("\n")}
         </div>
       </section>
       <section class="container trust-panel" aria-label="Review status">
-        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17; Aquarium prices: December 25.</p>
+        <p><strong>Venue facts checked:</strong> ${checkedLabel}, on each venue's official page and, for the Museum of Science and Aquarium, their visitor FAQs (linked on every card). Aquarium hours: December 17; Aquarium prices: December 25; Museum of Science café and food rules: December 31.</p>
         <p><strong>Freedom Trail facts:</strong> the ${bostonTrailSources.slice(0, 2).map(([url, name]) => `<a href="${e(url)}">${e(name)}</a>`).join(" and ")}, read ${dateLabel(bostonTrailSources[0][2])}; the ${bostonTrailSources.slice(2).map(([url, name, on]) => `<a href="${e(url)}">${e(name)}</a> as of ${dateLabel(on)}`).join("")}. Those pages give no walking time or stroller advice, and no handbook price.</p>
         <p>Day shapes and rest blocks are Family Tripwise planning estimates. We have not tested walking times, stroller routes or queues. Check hours and tickets for your dates.</p>
       </section>
@@ -255,7 +263,7 @@ ${body}
 
 // Maintenance clock for site-maintenance.mjs: official facts age 14 days; nothing renews automatically.
 export function bostonItineraryMaintenance(today) {
-  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn], ...bostonTrailSources.map(([url, , on]) => [url, on])];
+  const official = [...bostonVenues.flatMap((venue) => [[venue.source, venue.checkedOn ?? bostonItineraryCheckedOn], ...[venue.extraSource, venue.priceSource, venue.diningSource].filter(Boolean).map(([url, , on]) => [url, on])]), [bostonTransit.source, bostonItineraryCheckedOn], ...bostonTrailSources.map(([url, , on]) => [url, on])];
   return {
     page_url: `https://familytripwise.com/${bostonItineraryPath}`,
     model_path: "tools/page-generation/boston-itinerary-page.mjs",

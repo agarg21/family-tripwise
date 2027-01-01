@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { dcItineraryPath, dcItineraryCheckedOn, dcOlderFacts, dcVenues, dcMetro, washingtonDcItineraryPage, dcItineraryMaintenance } from "./page-generation/washington-dc-itinerary-page.mjs";
+import { dcItineraryPath, dcItineraryCheckedOn, dcOlderFacts, dcVenues, dcMetro, washingtonDcItineraryPage, dcItineraryMaintenance, dcCapitolHillSources } from "./page-generation/washington-dc-itinerary-page.mjs";
 import { stripSiteChrome } from "./page-generation/site-chrome.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
@@ -53,7 +53,7 @@ test("maintenance clock is dated and never renews facts", () => {
   assert.equal(before.evidence_state, "not-yet-observed-at-report-date");
   const after = dcItineraryMaintenance("2027-01-01");
   assert.equal(after.automatic_fact_renewal, false);
-  assert.ok(after.official.every((row) => row.freshness.state === "review-due"));
+  assert.ok(after.official.filter((row) => row.checked_on <= "2026-12-17").every((row) => row.freshness.state === "review-due"));
   const fresh = dcItineraryMaintenance("2026-12-18").official;
   assert.ok(fresh.filter((row) => row.checked_on === "2026-12-17").length >= 8);
   assert.ok(fresh.filter((row) => row.checked_on === "2026-12-17").every((row) => row.freshness.state === "within-review-interval"));
@@ -98,4 +98,16 @@ test("Natural History cafés and the Ankylosaurus skull (read Dec 17) follow the
   assert.doesNotMatch(after, /Ankylosaurus|Dec 26 to Jan 3/);
   assert.match(after, /Ocean Terrace \(first floor\) is closed until March 1, 2027/);
   assert.doesNotMatch(on("2027-03-01"), /closed until March 1/);
+});
+
+test("Capitol Hill swap comes only from dated official pages and claims no route, stroller or age rule", () => {
+  const gap = readFileSync("docs/research/dc-itinerary-serp-gap-2026-12-31.md", "utf8");
+  for (const [url, name, on] of dcCapitolHillSources) {
+    assert.ok(gap.includes(url), url);
+    assert.match(on, /^2026-12-(15|31)$/);
+    assert.ok(html.includes(`href="${url}">${name}</a> (read `), url);
+  }
+  assert.match(html, /<span>Capitol Hill for any day<\/span><p>Botanic Garden: free, no tickets; indoor Conservatory 10 a\.m\.–5 p\.m\. daily/);
+  assert.match(html, /Library of Congress: free timed tickets; closed Sundays, Mondays and some federal holidays\./);
+  assert.doesNotMatch(html, /Capitol Hill[^<]*(minute|walk|stroller[- ]friendly)/);
 });
