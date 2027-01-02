@@ -124,7 +124,7 @@ test("a resort's own sold-out notice leads the ticket tile and section until its
 
 test("a research-only resort's own 'not open yet' words give a dated chip for 7 days (Snow Trails); a posted date leads (Caberfae)", async () => {
   const { resortPage } = await import("./page-generation/resort-conditions-page.mjs");
-  const tile = (slug, day) => visible(resortPage(slug, undefined, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} })).match(/Is it open[\s\S]*?New snow coming/)[0];
+  const tile = (slug, day) => visible(resortPage(slug, undefined, day, null, new Date(`${day}T18:00:00Z`), { resorts: {} }).split('<section id="ski-answer"')[1]).match(/^[\s\S]*?New snow coming/)[0];
   // Dec 26 re-read: Snow Trails set opening day for Dec 27, so its Dec 19 "not open" note was dropped (never carried past its page).
   assert.doesNotMatch(tile("snow-trails", "2026-12-26"), /Not open when|until after Christmas/);
   assert.match(tile("caberfae-peaks", "2026-12-20"), /Not open yet\s+Opens Sat, Dec 26/);

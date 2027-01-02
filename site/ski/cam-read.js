@@ -409,7 +409,7 @@ ${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(
       return tile("Is it open today?", "Check the resort", tileWords(line()) <= 30 ? line() : line(true));
     })()
   // S8: the line that stands in for the box (same in the HTML and after the script runs).
-  const openLine = openTile ? "" : `<p class="ski-open-line">${(r.status_label ? `<strong>Open lifts today:</strong> see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `<strong>Open lifts today:</strong> see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`)}${seasonLine(r, today)}</p>
+  const openLine = openTile ? "" : `<p class="ski-open-line">${(r.status_label ? `<strong>Open lifts today:</strong> see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `<strong>Open lifts today:</strong> see ${poss(r.name)} <a href="${e(r.status_page)}">snow\u00a0report</a>.`)}${seasonLine(r, today)}</p>
         `
   // No-JS forecast fallback, ≤30 words (G13 12-13 audit: Jay Peak/Killington tiles ran 34 words above the fold).
   const noForecastTile = (() => {

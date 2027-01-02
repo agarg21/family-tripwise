@@ -18,8 +18,11 @@ export const statusData = () => {
 };
 
 // S8 (owner D95, 2027-01-01; ski-small-mountains-2027-01.md "S8"): a page must not ask a question it can't answer.
-// Pilot pages first (D85 rule 4: Winter Park, Okemo, Beech Mountain, Alta, Sugarbush); the rest follow once these pass live.
+// Pilot pages first (D85 rule 4: Winter Park, Okemo, Beech Mountain, Alta, Sugarbush; live 59e96220, 01-02); every page
+// from the next run (plan step 4: a fix that removes a failing element, no one-week wait).
 export const S8_PAGES = ["winter-park", "okemo", "beech-mountain", "alta", "sugarbush"];
+/** S8 is on for every ski page (the pilot list stays for the record and its tests). */
+export const isS8 = () => true;
 // Stable title list (S8 step 2): pages with no count or dated status on any of their last 7 daily reads, written by
 // tools/ski-status-list.mjs (reviewed Mondays), so titles don't flip day to day.
 export const noStatusList = () => {
@@ -788,7 +791,7 @@ function readCard(r, read, today, fc = "", observed = "") {
       return tile("Is it open today?", "Check the resort", tileWords(line()) <= 30 ? line() : line(true));
     })()
   // S8: the line that stands in for the box (same in the HTML and after the script runs).
-  const openLine = openTile ? "" : `<p class="ski-open-line">${(r.status_label ? `<strong>Open lifts today:</strong> see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `<strong>Open lifts today:</strong> see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`)}${seasonLine(r, today)}</p>
+  const openLine = openTile ? "" : `<p class="ski-open-line">${(r.status_label ? `<strong>Open lifts today:</strong> see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `<strong>Open lifts today:</strong> see ${poss(r.name)} <a href="${e(r.status_page)}">snow\u00a0report</a>.`)}${seasonLine(r, today)}</p>
         `
   // No-JS forecast fallback, ≤30 words (G13 12-13 audit: Jay Peak/Killington tiles ran 34 words above the fold).
   const noForecastTile = (() => {
@@ -1130,7 +1133,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   if (!hand && !rec) throw new Error(`no record for ${slug}`);
   const base = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
   base.kid_tile = kidTileFor(base, hand, rec, today);
-  if (S8_PAGES.includes(slug)) base.s8 = true;
+  if (isS8(slug)) base.s8 = true;
   const so = seasonOpenFor(base, rec);
   if (so) base.season_open = so;
   const history = camHistory(base, feed?.history?.[base.feed_key ?? slug], now);
@@ -1248,8 +1251,8 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
         <p class="holiday-source">${usedKeys.length ? `Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. ` : "Each fact above links the resort page it came from. "}We haven't skied ${e(r.name)}.</p>
       </section>
     </main>`;
-  // S8 step 2: on the stable no-status list (pilot pages only for now).
-  const quiet = S8_PAGES.includes(slug) && noStatusList().slugs.includes(slug);
+  // S8 step 2: on the stable no-status list.
+  const quiet = isS8(slug) && noStatusList().slugs.includes(slug);
   const kidsBits = facts.some((f) => f.field === "lesson_ages") || (r.plan ?? []).some((p) => p.label === "Lessons") ? "kids' lesson ages, " : "";
   const html = `<!doctype html>
 <html lang="en">
@@ -1257,7 +1260,7 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${e(SMALL_MOUNTAIN_TITLES.includes(slug) ? smallMountainTitle(r.name, titleFacts(r, today)) : quiet ? noStatusTitle(r.name) : conditionsTitle(r.name))}</title>
-    <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : quiet ? noStatusMeta(r.name, kidsBits, ticketSnippet(body)) : conditionsMeta(r.name, kidsBits, ticketSnippet(body)))}">
+    <meta name="description" content="${e(r.meta_description && !(quiet && /open today/i.test(r.meta_description)) ? capMeta(r.meta_description) : quiet ? noStatusMeta(r.name, kidsBits, ticketSnippet(body)) : conditionsMeta(r.name, kidsBits, ticketSnippet(body)))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>
@@ -1297,7 +1300,7 @@ function clientConfig(slug, r, entry, read, now = new Date()) {
 export function drawnRead(slug, data, today, feed, now = new Date(), status = statusData()) {
   const r = { ...withZone(data.resorts[slug]), live: status.resorts?.[slug] };
   r.kid_tile = kidTileFor(r, data.resorts[slug], researchFor(slug), today);
-  if (S8_PAGES.includes(slug)) r.s8 = true;
+  if (isS8(slug)) r.s8 = true;
   const so = seasonOpenFor(r, researchFor(slug));
   if (so) r.season_open = so;
   const entry = feedEntry(slug, r, feed);
