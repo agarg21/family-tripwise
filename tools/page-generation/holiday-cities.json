@@ -5418,7 +5418,7 @@
           "name": "Asian Lantern Festival: Into the Wild",
           "place": "Central Florida Zoo, Sanford",
           "dates": [
-            "Select nights to Feb 14, 2027 once the zoo reopens; 6 to 10 p.m., with tickets for 6, 7 or 8 p.m."
+            "Select nights Sat Jan 2 to Feb 14, 2027 (the zoo, shut by flooding, said on Dec 28 that the festival is back Jan 2); 6 to 10 p.m., with tickets for 6, 7 or 8 p.m."
           ],
           "start_on": "2026-11-13",
           "end_on": "2027-02-14",
@@ -5440,13 +5440,18 @@
           "cost_note": "Tickets are online only, ahead of time, with no refunds or date changes.",
           "watch": "The gate stops admitting at 9:15 p.m. Animals aren't visible at night. Jan 5, 21, 28 and Feb 11 are adults-only. Tickets for a canceled date: the zoo emails buyers about a new date or a refund. No stroller rules found.",
           "observed_on": "2026-12-15",
+          "price_observed_on": "2027-01-02",
           "sources": [
             {
-              "label": "Central Florida Zoo festival page (read Dec 15)",
+              "label": "Zoo home page: festival back Jan 2 (modified Dec 28, read Dec 29)",
+              "url": "https://www.centralfloridazoo.org/"
+            },
+            {
+              "label": "Central Florida Zoo festival page (read Dec 29)",
               "url": "https://www.centralfloridazoo.org/lanterns/"
             },
             {
-              "label": "Zoo ticket store (read Dec 15)",
+              "label": "Zoo ticket store: $89.96 4-pack, $27.99 each (read Jan 2)",
               "url": "https://shop.centralfloridazoo.org/webstore/shop/viewItems.aspx?cg=events&c=asianlanternfestival"
             },
             {
@@ -5472,12 +5477,13 @@
           ],
           "cost_low": 90,
           "cost_high": 90,
-          "cost_basis": "$89.96 Family 4-Pack, all for one date and time, or $27.99 each; 2 and under free",
-          "cost_read": "price checked Dec 15",
+          "cost_basis": "$89.96 4-pack (4 tickets, one date and time), or $27.99 each age 3 and up; 2 and under free",
+          "cost_read": "price checked Jan 2",
           "extra_label": "Getting there",
           "paused": {
             "from": "2026-12-15",
-            "reason": "Zoo home page (modified Dec 28, read Dec 29): guests back Thu Dec 31, festival 'back on Saturday, January 2'; restore the card from Jan 2 after re-reading the ticket store ($ read Dec 15) and the night list. Earlier: zoo closed by flooding since Nov 23; flood FAQ (updated Dec 21, read Dec 22): reopening hoped for around the beginning of the new year, not certain; festival nights canceled through Dec 27, 4-5 days notice of further cancellations; home page (modified Dec 17) still lists select nights to Feb 14 and a Dec 31 event. Re-read the zoo's notice, dates and ticket page before removing. If it reopens before Christmas, restore: closed Dec 24 and 25 (dates and christmas_days), Santa photo nights Dec 20-23, Dec 31 family countdowns (git history, b027b228)."
+            "until": "2027-01-01",
+            "reason": "Zoo closed by flooding Nov 23; zoo home page (modified Dec 28, read Dec 29): guests back Thu Dec 31, festival back Sat Jan 2. Ticket store re-read Jan 2 ($89.96 4-pack, $27.99 each, 2 and under free; no calendar dates readable). Card back from Jan 2."
           }
         },
         {
@@ -6287,7 +6293,7 @@
           "from": "2026-12-15",
           "until": "2027-01-03",
           "name": "Asian Lantern Festival: back Sat Jan 2",
-          "text": "the Central Florida Zoo in Sanford, shut by flooding since Nov 23, reopens Thu Dec 31; lantern nights resume Sat Jan 2 (zoo home page, Dec 28).",
+          "text": "the Central Florida Zoo in Sanford, shut by flooding since Nov 23, said it would welcome guests back Dec 31 and lantern nights from Sat Jan 2 (zoo home page, Dec 28).",
           "href": "https://www.centralfloridazoo.org/"
         },
         {

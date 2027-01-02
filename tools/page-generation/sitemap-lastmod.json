@@ -78,7 +78,7 @@
       "lastmod": "2027-01-02"
     },
     "holidays/orlando-christmas-with-kids.html": {
-      "sha256": "6271b1571968c5b7034a5a8faaee80a514db1d4a8aaea4ec2f136cc60a778692",
+      "sha256": "3ca079d9f445e6f82459245c4b0c1a104d8cfa4f9a5bdbfc17843a5bcec3d4ab",
       "lastmod": "2027-01-02"
     },
     "holidays/san-antonio-christmas-with-kids.html": {
@@ -570,8 +570,8 @@
       "lastmod": "2027-01-01"
     },
     "free-museum-days/san-francisco.html": {
-      "sha256": "f68dcca82cc28ef9ed4a52bd71b1a8b8d36437a6d68117d061f447e2f681f500",
-      "lastmod": "2026-12-30"
+      "sha256": "6fec7767ee556095250414b775aa4e4ad79ae7f35d6a80e7ab8ef8f5724fe1ee",
+      "lastmod": "2027-01-02"
     },
     "free-museum-days/los-angeles.html": {
       "sha256": "a3173eaa7a6891676cbce7b8d29be4e403a4b65e5e65a80824ef9dea65773dc2",
@@ -630,8 +630,8 @@
       "lastmod": "2026-12-27"
     },
     "things-to-do/orlando-with-kids.html": {
-      "sha256": "6c29aede78976ff59c6e9787765d1737432fdad8015a9009819d14757962287f",
-      "lastmod": "2027-01-01"
+      "sha256": "83f79b194bf96024f5b599ad776e5da7eddf04197cecf38645ff5d25345970aa",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/washington-dc-family-hotels.html": {
       "sha256": "f07520a1cb1b0b97fae72b878f63f81d4f7c0179c4927469e526f551271b1893",
@@ -646,8 +646,8 @@
       "lastmod": "2026-12-25"
     },
     "family-itinerary/boston-with-kids.html": {
-      "sha256": "68223afe453582cd3bb59b221a6f7604bf101ccd0ae158623dec60518e38a21c",
-      "lastmod": "2027-01-01"
+      "sha256": "8b36dfbac9402d2c9f2ac603caff78ca63a113571a25ce9ff84676eb7cdc97be",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/puerto-vallarta-family-resorts.html": {
       "sha256": "7585980b8d22b50d2677bd9c247010e6631fbcf1993663a94d0c658f04b8be8f",
@@ -706,68 +706,68 @@
       "lastmod": "2026-12-30"
     },
     "things-to-do/chicago-with-kids.html": {
-      "sha256": "b6095171389a243e7d3ae1524bede73f3210507c81cb8bde62c0e5cf0647bcbc",
-      "lastmod": "2027-01-01"
+      "sha256": "08123f2b1101f2e3e55a336fbc537ad3cece4bfeb13d8f3a882eb697a71de47e",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/chicago-with-kids.html": {
       "sha256": "73df6c2bb0d1741d10c282848af6479b9cda319c569b31a01546a1dd20e9e12e",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/chicago-with-kids.html": {
-      "sha256": "fbbd91039e1f610e7e21278257a6a0d6169899b5db38333bf423b0a29f7f11ed",
-      "lastmod": "2027-01-01"
+      "sha256": "97e24786d704e5e7d936392f039eb3c749be6568c11463b18c1c3ed55ad3e95d",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/san-antonio-with-kids.html": {
-      "sha256": "1498d75150256fddb43d72971abbee30d5eb79c7c415a0be4bbc4548d2d16802",
-      "lastmod": "2027-01-01"
+      "sha256": "2049da87a3c1a8bc5734a8e5e85b14da2448fcabcbad0a11aed81c5915bebc06",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/san-antonio-with-kids.html": {
       "sha256": "498374910543cfc1761158bfc958a4086f1f3a2a9d3e91661c75aa97dca42e78",
       "lastmod": "2026-12-31"
     },
     "family-itinerary/san-antonio-with-kids.html": {
-      "sha256": "64a2e8bd81341cd063dbc110c85d136de0a595646fee739bad567829ad41b08c",
-      "lastmod": "2027-01-01"
+      "sha256": "2b7bcbf7d112faa895160f3984ecb75d2b29ee3e7a1307ae6feaebfc82a502a1",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/san-diego-with-kids.html": {
-      "sha256": "b59ed1840faada0524339f70f0ad31b692231ba69dfb0754daafd08964353416",
-      "lastmod": "2027-01-01"
+      "sha256": "38abe3ac300c35a1cae5e2bad548e0c925fb175760bfc65a4a5b27b65b701d32",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/san-diego-with-kids.html": {
       "sha256": "3cbd3e0cc7d04a869f0699d00fc39ea23911af929aead2bc8f22dde63501e043",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/san-diego-with-kids.html": {
-      "sha256": "54e0f63f77c7b338077eb3913c27b57345939b16568aaee9ced0aecd12d50686",
-      "lastmod": "2027-01-01"
+      "sha256": "026262c5afdd49a57d1770c1d6a886d34193587df5481ffbaefa9971e99334cf",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/las-vegas-with-kids.html": {
-      "sha256": "25926fdb1ecc4091e954f3926df59be7449711200214ed97b6b20cd6d80c601a",
-      "lastmod": "2027-01-01"
+      "sha256": "93f5242edffca7ba43d83f9150f84c7d8c6aa39c17e7ee0754f303947ec02a79",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/las-vegas-with-kids.html": {
       "sha256": "c48211db5661b40dff2e78dd43ef22e27d100939cd025324e5374bea2f4c6f93",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/las-vegas-with-kids.html": {
-      "sha256": "21831d3b6a5f9713eb0174aad3e30a8b21fe4aff9a7d480dfaf046aafce236cf",
-      "lastmod": "2027-01-01"
+      "sha256": "c3b93d1a46b91d121d801c164d92d0290bcdcd284ad1c5c64176f7169c39ab67",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/new-york-city-with-kids.html": {
-      "sha256": "76e08b0a2e40cbae69e37084255a5be9054a900f5541511086a0d63202add6fc",
-      "lastmod": "2027-01-01"
+      "sha256": "b6295cb23964c1d79d26e9d112d1045a9937bc65bb1257ece8d4943edcb020f8",
+      "lastmod": "2027-01-02"
     },
     "where-to-stay/new-york-city-with-kids.html": {
       "sha256": "5f28a5867c0ac79b69b5a021a055dc41c9fb5062ff5a41196c71e93e44d11519",
       "lastmod": "2026-12-30"
     },
     "family-itinerary/new-york-city-with-kids.html": {
-      "sha256": "b49a27fc8aee4c59156c78f6dc39868d4372727ef801568547506b094924c87b",
-      "lastmod": "2027-01-01"
+      "sha256": "1bad32e0011fc2da6dc21bfd06ca447086c55873331ca4cb52fd1cdf8d903d01",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/chicago-with-teens.html": {
-      "sha256": "d648d3d9776e9f4c39d81cd8d34168c5efe53dc6ba498b8a87e6c881d6085f9e",
-      "lastmod": "2027-01-01"
+      "sha256": "a46001d9b486d0056d442977a8c59e2aea9ac261de2f1e00af1dd0fe4186778b",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/las-vegas-with-teens.html": {
       "sha256": "edb4b84887b3d46af54ef5d87d643b33a7552c7da0511fce9dddf91cc4f1a77c",
@@ -782,8 +782,8 @@
       "lastmod": "2026-12-30"
     },
     "things-to-do/san-diego-with-toddlers.html": {
-      "sha256": "24b024c97646d7b7f2e9361660573c3f2f6156c68ff8eea048b48013d2ccfd15",
-      "lastmod": "2027-01-01"
+      "sha256": "a33c694a75df08d3db1136315cdbfbad43c5e0572d7254d53d76265ed4548221",
+      "lastmod": "2027-01-02"
     },
     "things-to-do/san-antonio-with-teens.html": {
       "sha256": "4b0142e6e4d4834013b87dba0b38f98f76655bb743e0411806b9221ff073e810",

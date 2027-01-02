@@ -72,6 +72,7 @@ export function validateHolidayCity(city) {
     // A dated-part list must not run dry before the event ends (an empty When line or Ticket line).
     for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
     if (ev.paused && (!ISO.test(ev.paused.from ?? "") || !ev.paused.reason)) errors.push(`${ev.id}: paused needs an ISO from and a reason`);
+    if (ev.paused?.until && (!ISO.test(ev.paused.until) || ev.paused.until < ev.paused.from)) errors.push(`${ev.id}: paused until must be an ISO date on or after from`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);
     // cost_steps: later price steps from the same read (value days ending, peak pricing starting); each needs an ISO from inside the run, in order.
@@ -157,7 +158,8 @@ const soldOut = (ev, today) => Boolean(ev.sold_out && today >= ev.sold_out.from)
 const paidCard = (ev, today) => priced(ev) && fresh(ev, today) && !soldOut(ev, today);
 // paused: { from, reason }: the venue is shut with no reopening date (Central Florida Zoo flood, Dec 2026). The outing leaves the
 // page from that day until an operator re-reads the venue's notice and removes the field; a dated news line says why.
-const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from);
+// until (optional): the last paused day; the card is back the next day (the venue reopened and was re-read).
+const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from && (!ev.paused.until || today <= ev.paused.until));
 export const openEvents = (city, today = easternDate()) => {
   // rank: an event-level override (4 = with the "Check live" outings), for a label that holds a big multi-day price.
   const rank = (ev) => (soldOut(ev, today) ? 5 : ev.rank ?? (ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4));

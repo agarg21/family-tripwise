@@ -103,12 +103,12 @@ test("Orlando: family ranges follow their published prices and stale reads hide 
   assert.match(wek, /\$5 admission fee but doesn&#39;t say if it is per person or per car/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-12-22"), /wekiva/);
   assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2026-12-30").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,808", "$1,912,", "$10", "$10,", "$102", "$107", "$11.25", "$11.99", "$112", "$114", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$164", "$165", "$168", "$174", "$19", "$19,", "$19.99", "$192", "$199.", "$20", "$200", "$204", "$208", "$214", "$22.22", "$24", "$266,", "$276", "$280", "$288", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$35", "$35,", "$36.22", "$360", "$38", "$38.99", "$40.95", "$40.95,", "$43.95", "$44", "$45", "$45,", "$46.22", "$47.95", "$49", "$49.99", "$5", "$50", "$51", "$51.95", "$516", "$55", "$6", "$64.99", "$67", "$67.", "$680", "$69", "$69.99", "$7", "$720", "$77", "$77,", "$806", "$806.", "$846", "$85", "$89.99", "$920"]);
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,808", "$1,912", "$1,912,", "$10,", "$102", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$165", "$19", "$19,", "$19.99", "$208", "$22.22", "$24", "$266,", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$34.95", "$35", "$35,", "$36.22", "$38", "$38.99", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$64.99", "$69", "$69.99"]);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-03").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$1,808", "$1,912", "$1,912,", "$10,", "$102", "$107", "$11.25", "$124", "$128", "$129", "$136", "$140", "$15", "$15,", "$165", "$19", "$19,", "$19.99", "$208", "$22.22", "$24", "$266,", "$27.99", "$276", "$280", "$297", "$3", "$30.99", "$31.22", "$33", "$33.", "$34.95", "$35", "$35,", "$36.22", "$38", "$38.99", "$44", "$46.22", "$49", "$50", "$51", "$516", "$55", "$6", "$64.99", "$69", "$69.99", "$89.96", "$90"]);
   // Jan 4 (SeaWorld's last event day): SeaWorld (tickets Dec 15, Dinner with Santa Dec 13).
-  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$280", "$44", "$69.99"]);
-  // Jan 5 on: no priced outing is open (the lantern festival is paused while the zoo is shut by flooding).
-  assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-05").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
-  assert.doesNotMatch(holidayCityPage("orlando", data, "2027-01-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
+  assert.deepEqual([...new Set(holidayCityPage("orlando", data, "2027-01-04").match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$128", "$19.99", "$27.99", "$280", "$44", "$69.99", "$89.96", "$90"]);
+  // Jan 5 to Feb 14: only the lantern festival is open (back Jan 2 after the flood; tickets re-read Jan 2). After Feb 14: no priced outing.
+  for (const d of ["2027-01-05", "2027-01-15"]) assert.deepEqual([...new Set(holidayCityPage("orlando", data, d).match(/<main[\s\S]*<\/main>/)[0].match(/\$[\d.,]+/g))].sort(), ["$27.99", "$89.96", "$90"]);
+  assert.doesNotMatch(holidayCityPage("orlando", data, "2027-02-15").match(/<main[\s\S]*<\/main>/)[0], /\$\d/);
   assert.doesNotMatch(holidayCityPage("orlando", data, "2026-11-10"), /id="[^"]*san-diego/);
 });
 
@@ -116,13 +116,17 @@ test("a paused outing (venue shut, no reopening date) leaves the page from its d
   const orl = data.cities.orlando;
   const ids = (d) => openEvents(orl, d).map((ev) => ev.id);
   assert.ok(ids("2026-12-14").includes("asian-lantern"));
-  for (const d of ["2026-12-15", "2026-12-31", "2027-02-01"]) {
+  for (const d of ["2027-01-02", "2027-02-01"]) assert.ok(ids(d).includes("asian-lantern"), `${d}: back after paused.until`);
+  assert.match(holidayCityPage("orlando", data, "2027-01-02"), /id="asian-lantern"[\s\S]*?price checked Jan 2/);
+  for (const d of ["2026-12-15", "2026-12-31", "2027-01-01"]) {
     assert.ok(!ids(d).includes("asian-lantern"));
     assert.doesNotMatch(holidayCityPage("orlando", data, d), /#asian-lantern|id="asian-lantern"|Lantern night/);
   }
-  assert.match(holidayCityPage("orlando", data, "2026-12-15"), /Asian Lantern Festival: back Sat Jan 2<\/a>: the Central Florida Zoo in Sanford, shut by flooding since Nov 23, reopens Thu Dec 31/);
+  assert.match(holidayCityPage("orlando", data, "2026-12-15"), /Asian Lantern Festival: back Sat Jan 2<\/a>: the Central Florida Zoo in Sanford, shut by flooding since Nov 23, said it would welcome guests back Dec 31 and lantern nights from Sat Jan 2/);
   const bad = { ...orl, events: orl.events.map((ev) => (ev.id === "asian-lantern" ? { ...ev, paused: { from: "soon" } } : ev)) };
   assert.ok(validateHolidayCity(bad).some((x) => /paused needs/.test(x)));
+  const badUntil = { ...orl, events: orl.events.map((ev) => (ev.id === "asian-lantern" ? { ...ev, paused: { ...ev.paused, until: "2026-12-01" } } : ev)) };
+  assert.ok(validateHolidayCity(badUntil).some((x) => /paused until/.test(x)));
 });
 
 test("San Antonio: family ranges follow their published prices and stale reads hide dollars", () => {
@@ -856,7 +860,7 @@ test("Orlando: cards fold to one row each; two dated, credited holiday photos (d
   assert.match(figures[1], /lake-eola-christmas-tree\.webp[\s\S]*December 2017, an older photo[\s\S]*Michael Rivera[\s\S]*CC BY-SA 4\.0/);
   assert.match(figures[0], /seneff-arts-plaza-christmas\.webp[\s\S]*January 2025[\s\S]*Farragutful[\s\S]*CC BY-SA 4\.0/);
   for (const d of ["2026-12-15", "2026-12-28", "2027-01-03", "2027-01-04"]) assert.match(holidayCityPage("orlando", undefined, d), /holiday-answer-figure">[\s\S]*?<small>estimate; /, `${d}: the cost keeps its estimate label`);
-  assert.equal((onePerWidth(holidayCityPage("orlando", undefined, "2027-01-07")).match(/<figure/g) ?? []).length, 1, "no outing-section photo once the season is over");
+  assert.equal((onePerWidth(holidayCityPage("orlando", undefined, "2027-02-15")).match(/<figure/g) ?? []).length, 1, "no outing-section photo once the season is over");
 });
 
 test("San Antonio SeaWorld sale price (read Nov 29, Cyber Monday, no end stated) shows to Nov 30 and hides after", () => {
