@@ -2,8 +2,8 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "01cb3bc0ce6754d89dd43b1c09acc8fce6e725e956042d0c5f79786d43cd9671",
-      "lastmod": "2027-01-01"
+      "sha256": "214a99d2ed4deadab8be922592fd3dccf5a01cb5f605616ed92dcd6c15478ef2",
+      "lastmod": "2027-01-02"
     },
     "about.html": {
       "sha256": "1abd2b04020353945b351079828a5104c4e11fb9393e11bdf36269ae16f21e18",
@@ -506,8 +506,16 @@
       "lastmod": "2026-12-31"
     },
     "news/index.html": {
-      "sha256": "c932abbbc4a394f6465d2307077f48c3a729db3c27ae71819a83c192d6b54634",
-      "lastmod": "2027-01-01"
+      "sha256": "1f8df97e554be28e72d63b65f15dcf239eac5f08adf1d78b3dda734702c35709",
+      "lastmod": "2027-01-02"
+    },
+    "news/baltimore-discovery-days-aquarium-zoo-january-2027.html": {
+      "sha256": "c67e97bf18f0451fecfab7865834c0d47adb17a96e92242e5de0101b839b1954",
+      "lastmod": "2027-01-02"
+    },
+    "news/oregon-state-parks-hang-tag-price-2027.html": {
+      "sha256": "c4d1eebaa00e63cbf5df1db66658de5c04ea026340a71c58c305f4046f937dcd",
+      "lastmod": "2027-01-02"
     },
     "news/austin-capmetro-fare-increase-january-10-2027.html": {
       "sha256": "1ee1f3737eea5c8083a23ed0478d9f20a9f98d8a42f652fdd1de6c5544b729f5",
@@ -530,32 +538,32 @@
       "lastmod": "2027-01-01"
     },
     "news/washington-state-parks-free-days-2027.html": {
-      "sha256": "8cd3e32067f5d4a6bd0b178b70e64f5a1cf267928fae4101ea2dec5a5c5e0984",
+      "sha256": "5aa6e5ddbda85bfab804e5f0381a9ae43774479a6f8cdb71a82652e388cfc006",
       "lastmod": "2027-01-02"
     },
     "news/bishop-museum-honolulu-free-friday-nights-2027.html": {
-      "sha256": "67623eab987c9aab2e2879495a8b8b86aed04ec5d0d0deec56d0cf074314950f",
-      "lastmod": "2026-12-30"
+      "sha256": "23f0efd87bf77f1e7e234a65292e2a36c0038ae223115a3b124e1aef669859b7",
+      "lastmod": "2027-01-02"
     },
     "news/carlos-museum-atlanta-free-admission-2027.html": {
-      "sha256": "e8b13f95580f7e7ebb047d652cde1e43fb23b9985789bc0905e6ad03a874b890",
-      "lastmod": "2026-12-30"
+      "sha256": "e762cedcd70e00f4978621dfae3ff87657715fd3b0ac9f00b04ff77117c0ad94",
+      "lastmod": "2027-01-02"
     },
     "news/florida-free-museum-day-january-4-2027.html": {
-      "sha256": "647be74d5c4bf6955701a5546e1484b0f50299f5cea7484b51a74eb7045c206d",
-      "lastmod": "2026-12-30"
+      "sha256": "f8c9e450e4a115991676cc78c0504441761bd162f518d4fd98955d49efe312e7",
+      "lastmod": "2027-01-02"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "e3943786488937e2825860a7efc6aa8bb6f10cce32165f79833778821ece14b9",
-      "lastmod": "2027-01-01"
+      "sha256": "7afe724401a7006e011dfa4cdfc45935566bbf9de938dad3c7db6ce4ceaf445a",
+      "lastmod": "2027-01-02"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "ec74b66a8eb174f0e99e3b53e01ba3fe85b2dc2ce52623bddfc4b891023673a7",
-      "lastmod": "2027-01-01"
+      "sha256": "05e6d5dde9de2bf3ea92bf961ebc6cf24ff7e4651b0744eca34302388b171b30",
+      "lastmod": "2027-01-02"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "b78c7e9d4c53a50bdfe3bb2924cbdc6232daccd3ffa287351dd8f30dbbf778cc",
-      "lastmod": "2027-01-01"
+      "sha256": "944725eb7999f0999025308d5c5e13bc4bdd68088053fa99b4d61f72b43a9b0b",
+      "lastmod": "2027-01-02"
     },
     "free-museum-days/chicago.html": {
       "sha256": "b542bdce5e0ff01b603bdc9e3f3b8efc3e2f470f1c191d971c3c4d6d9113019f",

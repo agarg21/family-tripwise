@@ -748,6 +748,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-05"
   },
+  "ecola-state-park-cannon-beach-2015": {
+    "file": "Cannon_Beach_Photographed_From_Ecola_State_Park_Or_(137311457).jpeg",
+    "path": "images/ecola-state-park-cannon-beach-2015.webp",
+    "width": 1600,
+    "height": 1062,
+    "bytes": 181104,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cannon_Beach_Photographed_From_Ecola_State_Park_Or_(137311457).jpeg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cannon_Beach_Photographed_From_Ecola_State_Park_Or_%28137311457%29.jpeg/1920px-Cannon_Beach_Photographed_From_Ecola_State_Park_Or_%28137311457%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 2048,
+    "original_height": 1360,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Steve Jones",
+    "credit": "Imported from 500px (archived version) by the Archive Team. (detail page)",
+    "observed_on": "2027-01-02"
+  },
   "fair-oaks-mall-entrance-2016": {
     "file": "2016-11-29_13_12_47_Entrance_to_the_Fair_Oaks_Mall_in_Fair_Oaks,_Fairfax_County,_Virginia.jpg",
     "path": "images/fair-oaks-mall-entrance-2016.webp",
@@ -1427,6 +1444,23 @@
     "artist": "K50 Dude",
     "credit": "Own work (Original text: I created this work entirely by myself.)",
     "observed_on": "2026-11-17"
+  },
+  "national-aquarium-baltimore-2015": {
+    "file": "National_Aquarium_Baltimore_by_Don_Ramey_Logan.jpg",
+    "path": "images/national-aquarium-baltimore-2015.webp",
+    "width": 1600,
+    "height": 681,
+    "bytes": 136986,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:National_Aquarium_Baltimore_by_Don_Ramey_Logan.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/National_Aquarium_Baltimore_by_Don_Ramey_Logan.jpg/1920px-National_Aquarium_Baltimore_by_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 3092,
+    "original_height": 1316,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Don Ramey Logan",
+    "credit": "Own work",
+    "observed_on": "2027-01-02"
   },
   "new-york-city-amnh-blue-whale-2012": {
     "file": "Marine_Life_Hall,_American_Museum_of_Natural_History_(7356570628).jpg",
