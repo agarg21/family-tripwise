@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { loadRoomSetups, allRoomSetups, roomSetupsPage, roomSetupPrice, validateRoomSetups, roomSetupsUrls, datedText, ROOM_SETUP_FILES } from "./page-generation/room-setups-page.mjs";
+import { holidayNudgeOn } from "./page-generation/site-chrome.mjs";
 
 const data = loadRoomSetups("nyc-room-setups.json");
 const roomSetupsPath = data.path;
@@ -48,7 +49,8 @@ test("page: one section per setup, one card per hotel, plain labels and no stale
 test("committed page matches the generator", () => {
   const committed = readFileSync(`site/${roomSetupsPath}`, "utf8");
   assert.match(committed, /<h1>NYC hotel rooms that fit a family<\/h1>/);
-  assert.match(committed, /class="holiday-nudge"/);
+  if (holidayNudgeOn()) assert.match(committed, /class="holiday-nudge"/);
+  else assert.doesNotMatch(committed, /class="holiday-nudge"/);
 });
 
 test("every city file validates, has its own URL and is listed once", () => {

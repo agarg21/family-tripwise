@@ -281,3 +281,11 @@ test("the holiday heading shows only in November and December; January on uses t
   assert.equal(h1, holidayHeading(today) ? "Family Holiday Events and Deadlines, by City" : "Family Events and Deadlines This Week, by City");
   if (!holidayHeading(today)) assert.doesNotMatch(committed, /November to February/);
 });
+
+test("the Christmas guides line leaves after CHRISTMAS_UNTIL; the hotel-price study stays linked", () => {
+  const during = thisWeekPage([], "2027-01-03");
+  const after = thisWeekPage([], "2027-01-04");
+  assert.match(during, /<strong>Christmas guides:<\/strong>/);
+  assert.doesNotMatch(after, /Christmas guides/);
+  for (const html of [during, after]) assert.match(html, /href="\.\.\/holidays\/holiday-hotel-prices-family-of-4\.html"/);
+});
