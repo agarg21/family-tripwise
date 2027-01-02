@@ -17,6 +17,33 @@ export const statusData = () => {
   try { return JSON.parse(readFileSync(new URL("./resort-status.json", import.meta.url), "utf8")); } catch { return { resorts: {} }; }
 };
 
+// S8 (owner D95, 2027-01-01; ski-small-mountains-2027-01.md "S8"): a page must not ask a question it can't answer.
+// Pilot pages first (D85 rule 4: Winter Park, Okemo, Beech Mountain, Alta, Sugarbush); the rest follow once these pass live.
+export const S8_PAGES = ["winter-park", "okemo", "beech-mountain", "alta", "sugarbush"];
+// Stable title list (S8 step 2): pages with no count or dated status on any of their last 7 daily reads, written by
+// tools/ski-status-list.mjs (reviewed Mondays), so titles don't flip day to day.
+export const noStatusList = () => {
+  try { return JSON.parse(readFileSync(new URL("./resort-no-status.json", import.meta.url), "utf8")); } catch { return { slugs: [] }; }
+};
+/** S8 step 2 title for a page on the no-status list: no "open today" promise. ≤60 characters. */
+export function noStatusTitle(name) {
+  const options = [`${name} Snow Forecast, Webcams & Kids Tips`, `${name} Snow Forecast & Webcams`, `${name} Snow Forecast`];
+  return options.find((o) => [...o].length <= TITLE_MAX) ?? options.at(-1);
+}
+/** S8 step 2 description for a page on the no-status list (the open question only where the page can answer it). */
+export function noStatusMeta(name, kidsBits, ticketPricesShown = true) {
+  const kids = kidsBits ? "kids' lesson ages, " : "";
+  const what = ticketPricesShown === "partial" ? "the lift ticket prices it lists" : "adult and kid lift ticket prices";
+  const options = ticketPricesShown ? [
+    `${name} snow forecast from the National Weather Service, our dated webcam read, ${kids}${what}, and links to its own cams and snow report.`,
+    `${name} snow forecast, our dated webcam read, ${kids}${what} and links to its cams and snow report.`
+  ] : [
+    `${name} snow forecast from the National Weather Service, our dated webcam read, ${kids}and links to its own cams, snow report and ticket page.`,
+    `${name} snow forecast, our dated webcam read, ${kids}and links to its cams, snow report and ticket page.`
+  ];
+  return options.find((o) => [...o].length <= META_MAX) ?? capMeta(options.at(-1));
+}
+
 // Ski R7 (D84): each resort page links back to the city ski guide for its nearest guide city. A resort a guide
 // lists by name (its conditions_links) says "More hills near <city>"; the rest of a state's resorts get the guide
 // as "Closer hills for a day trip". Liberty says it is one hour from the Baltimore and Washington beltways, so it
@@ -505,6 +532,16 @@ function liveStatus(r, today) {
     open: trails[0] > 0, today: true, text: `Checked ${when} on ${page}.` };
 }
 
+/** S8 step 2: did this daily read give the page a count or the resort's own dated open/closed words, on the read's own day? */
+export function readHasStatus(slug, live, data = resortData()) {
+  if (!live?.read_et?.date) return false;
+  const day = live.read_et.date;
+  const rec = researchFor(slug);
+  const hand = currentHand(data.resorts[slug], day);
+  if (!hand && !rec) return false;
+  return Boolean(liveStatus({ ...withZone(hand ?? researchRecord(rec)), live }, day));
+}
+
 /** The resort's own snow numbers from today's or yesterday's status read (D63): "Its page reports 0 in. of new
  * snow in 24 hours, 5 in. in 48 hours; base 12–36 in." Read by code, dated with the read. */
 function siteSnow(r, today, observed = "") {
@@ -746,8 +783,13 @@ function readCard(r, read, today, fc = "", observed = "") {
         const src = (brief) => `From ${brief ? "its" : poss(r.name)} <a href="${e(ph.url)}">hours page</a> (read\u00a0${short(ph.read).replace(" ", "\u00a0")}): a schedule, not a live check. ${lead} ${reader}`;
         return tile("Is it open today?", `Lift hours posted for today: ${e(ph.hours)}`, tileWords(src(false)) <= 30 ? src(false) : src(true));
       }
+      // S8 (D95): with no count, no dated words and no posted hours, no "Is it open today?" box; one plain line below the tiles.
+      if (r.s8) return "";
       return tile("Is it open today?", "Check the resort", tileWords(line()) <= 30 ? line() : line(true));
     })()
+  // S8: the line that stands in for the box (same in the HTML and after the script runs).
+  const openLine = openTile ? "" : `<p class="ski-open-line">${(r.status_label ? `<strong>Open lifts today:</strong> see <a href="${e(r.status_page)}">${e(r.status_label)}</a>.` : `<strong>Open lifts today:</strong> see ${poss(r.name)} <a href="${e(r.status_page)}">snow report</a>.`)}${seasonLine(r, today)}</p>
+        `
   // No-JS forecast fallback, ≤30 words (G13 12-13 audit: Jay Peak/Killington tiles ran 34 words above the fold).
   const noForecastTile = (() => {
     const own = snowNow ? `<strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}.<br>` : "";
@@ -766,7 +808,7 @@ function readCard(r, read, today, fc = "", observed = "") {
   const wrap = (camTile, camNote, extra = "") => `<section id="ski-answer" class="container answer-box cam-read" aria-label="${e(r.name)} today">
         <div class="ski-tiles">${openTile}${fc ? (snowNow || (fell && !headed) ? fcShown.replace(/<\/div>\s*$/, `${fell && !headed ? `<p class="ski-tile-meta">${fell}</p>` : ""}${snowNow ? `<p class="ski-tile-meta"><strong>${e(poss(r.name))} own report:</strong> ${e(snowNow)}</p>` : ""}</div>
         `) : fcShown) : noForecastTile}${camTile}${kidTile}</div>
-        ${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
+        ${openLine}${preOpen ? `<p class="holiday-note">${e(r.name)} isn't open yet, so white on its cams may be early or man-made snow rather than fresh snowfall; early cover is often thin and on only some trails.</p>
         ` : ""}${extra}${howTo(camNote)}
         <p>${camLink}</p>
       </section>`;
@@ -1088,6 +1130,7 @@ export function resortPage(slug, data = resortData(), today = easternDate(), fee
   if (!hand && !rec) throw new Error(`no record for ${slug}`);
   const base = { ...withZone(hand ?? researchRecord(rec)), live: status.resorts?.[slug] };
   base.kid_tile = kidTileFor(base, hand, rec, today);
+  if (S8_PAGES.includes(slug)) base.s8 = true;
   const so = seasonOpenFor(base, rec);
   if (so) base.season_open = so;
   const history = camHistory(base, feed?.history?.[base.feed_key ?? slug], now);
@@ -1205,14 +1248,16 @@ ${(r.backup ?? []).length ? `      <section class="container page-section" aria-
         <p class="holiday-source">${usedKeys.length ? `Sources: ${usedSources}${readObs(usedKeys) === `read ${obs}` ? ` (read ${obs})` : `. Read ${obs} unless dated`}. ` : "Each fact above links the resort page it came from. "}We haven't skied ${e(r.name)}.</p>
       </section>
     </main>`;
+  // S8 step 2: on the stable no-status list (pilot pages only for now).
+  const quiet = S8_PAGES.includes(slug) && noStatusList().slugs.includes(slug);
   const kidsBits = facts.some((f) => f.field === "lesson_ages") || (r.plan ?? []).some((p) => p.label === "Lessons") ? "kids' lesson ages, " : "";
   const html = `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>${e(SMALL_MOUNTAIN_TITLES.includes(slug) ? smallMountainTitle(r.name, titleFacts(r, today)) : conditionsTitle(r.name))}</title>
-    <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : conditionsMeta(r.name, kidsBits, ticketSnippet(body)))}">
+    <title>${e(SMALL_MOUNTAIN_TITLES.includes(slug) ? smallMountainTitle(r.name, titleFacts(r, today)) : quiet ? noStatusTitle(r.name) : conditionsTitle(r.name))}</title>
+    <meta name="description" content="${e(r.meta_description ? capMeta(r.meta_description) : quiet ? noStatusMeta(r.name, kidsBits, ticketSnippet(body)) : conditionsMeta(r.name, kidsBits, ticketSnippet(body)))}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
   </head>
@@ -1239,7 +1284,7 @@ const DAY_KEYS = ["date", "temp_high_f", "temp_low_f", "wind_chill_low_f", "gust
 const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
 const slimForecast = (f) => ({ ...pick(f, ["snow_next24_in", "snow_next72_in", "precip_chance_next24_pct", "fetched_at", "source_url", "elev_ft"]), ...(Array.isArray(f.days) ? { days: f.days.map((d) => pick(d ?? {}, DAY_KEYS)) } : {}) });
 function clientConfig(slug, r, entry, read, now = new Date()) {
-  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "cams_stalled", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open", "research_only", "posted_hours"];
+  const keep = ["kid_tile", "name", "observed_on", "cam_page", "status_page", "status_note", "status_read", "status_lifts_open", "status_not_open", "status_chip", "opening", "cams_note", "cams_stalled", "tz", "tz_label", "status_label", "history_below", "live", "lifts_total", "trails_total", "lift_hours", "season_open", "research_only", "posted_hours", "s8"];
   return { ...Object.fromEntries(keep.filter((k) => r[k] !== undefined).map((k) => [k, r[k]])), feed_key: r.feed_key ?? slug,
     ...(entry?.forecast && forecastHtml(entry.forecast, r, now) ? { forecast: slimForecast(entry.forecast) } : {}),
     ...(entry?.observed_snow && observedLine(entry.observed_snow, r, now) ? { observed: entry.observed_snow } : {}),
@@ -1252,6 +1297,7 @@ function clientConfig(slug, r, entry, read, now = new Date()) {
 export function drawnRead(slug, data, today, feed, now = new Date(), status = statusData()) {
   const r = { ...withZone(data.resorts[slug]), live: status.resorts?.[slug] };
   r.kid_tile = kidTileFor(r, data.resorts[slug], researchFor(slug), today);
+  if (S8_PAGES.includes(slug)) r.s8 = true;
   const so = seasonOpenFor(r, researchFor(slug));
   if (so) r.season_open = so;
   const entry = feedEntry(slug, r, feed);

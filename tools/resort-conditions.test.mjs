@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, FEED_URL_2, FEED_URLS, newerFeed, clientScript, conditionsTitle, TITLE_MAX, SMALL_MOUNTAIN_TITLES } from "./page-generation/resort-conditions-page.mjs";
+import { resortData, resortPage, validateResort, camRead, drawnRead, FEED_URL, FEED_URL_2, FEED_URLS, newerFeed, clientScript, conditionsTitle, TITLE_MAX, SMALL_MOUNTAIN_TITLES, S8_PAGES, noStatusList, noStatusTitle } from "./page-generation/resort-conditions-page.mjs";
 // These tests pin the hand-kept records; the D64 sprint facts have their own tests (tools/resort-research.test.mjs).
 process.env.NO_RESORT_RESEARCH = "1";
 
@@ -40,7 +40,8 @@ test("a published fresh read shows labelled fields, drops low-confidence ones, a
   assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*snow cover/, "unknown grades are named in one line (persona P1 11-29)");
   assert.doesNotMatch(html, /Snow looks good on cams/, "the grade pills replace the status chip");
   assert.match(html, /What our webcam check shows/);
-  assert.match(html, /Is it open today\?/);
+  // S8 (D95): Okemo is a pilot page; with no count today the open question becomes one line with the resort's link.
+  assert.match(html, /Is it open today\?|Open lifts today:\s+see Okemo/);
   assert.match(html, /Snow stake\s+4\.5 in\./);
   assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*visibility/, "conf under 0.6 is left out");
   assert.match(html, /What our webcam check shows · Sat, Dec 19 at 10:10am ET/);
@@ -1040,7 +1041,9 @@ test("conditions titles ask 'Is <Resort> Open Today?' within 60 characters (pick
     const t = readFileSync(new URL(f, dir), "utf8").match(/<title>([^<]*)<\/title>/)[1].replace(/&amp;/g, "&").replace(/&#39;/g, "'");
     // S4 (D84): the first 22 small mountains test webcam titles instead.
     const s4 = SMALL_MOUNTAIN_TITLES.includes(f.replace("-conditions.html", ""));
-    assert.ok([...t].length <= TITLE_MAX && (s4 ? /^.+ Webcam(s| Links)[ ,]/.test(t) && !/Open Today\?/.test(t) : /^Is .+ Open Today\?/.test(t)), `${f}: ${t}`);
+    // S8 (D95): pilot pages on the stable no-status list drop the open-today promise.
+    const s8 = S8_PAGES.includes(f.replace("-conditions.html", "")) && noStatusList().slugs.includes(f.replace("-conditions.html", ""));
+    assert.ok([...t].length <= TITLE_MAX && (s4 ? /^.+ Webcam(s| Links)[ ,]/.test(t) && !/Open Today\?/.test(t) : s8 ? /^.+ Snow Forecast/.test(t) && !/Open Today/i.test(t) : /^Is .+ Open Today\?/.test(t)), `${f}: ${t}`);
   }
 });
 
@@ -1049,17 +1052,18 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   const st = (date, at) => ({ resorts: { okemo: { url: "https://www.okemo.com/", read_at: at, read_et: { date, time: "13:41" } } } });
   const card = (html) => visible(html.match(/<section id="ski-answer"[\s\S]*?<\/section>/)[0]);
   const today = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
-  assert.match(today, /Is it open today\?\s+Check the resort/);
-  assert.match(today, /No count we could read \(1:41pm ET Dec 7\)/);
+  // S8 (D95, pilot page): no "Is it open today? Check the resort" box; the forecast leads and one line links the report.
+  assert.doesNotMatch(today, /Check the resort|Is it open today\?/);
+  assert.match(today, /^\s*New snow coming\?/);
+  assert.match(today, /Open lifts today:\s+see Okemo(&#39;|')s\s+snow report\s*\./);
   assert.doesNotMatch(today, /showed no lift count|No recent lift count|Lift count not read yet/);
   // Dec 7 is 16 days past Okemo's posted Nov 21: no season line (7-day window, persona P2 12-13).
   assert.doesNotMatch(today, /Posted opening|Was set to open/);
   // The tile stays under the 30-word first-screen paragraph limit (G13 audit 12-12).
-  assert.ok(today.match(/Check the resort\s+([\s\S]*?)(?:New snow coming|$)/)[1].trim().split(/\s+/).length <= 30);
-  const next = card(resortPage("okemo", data, "2026-12-08", null, new Date("2026-12-08T14:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
-  assert.match(next, /\(yesterday, 1:41pm ET Dec 7\)/, "a read from yesterday says so");
+  assert.ok(today.match(/Open lifts today:([^.]*\.)/)[1].trim().split(/\s+/).length <= 30);
   const never = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), { resorts: {} }));
-  assert.match(never, /Check the resort[\s\S]*No count read from its site yet/);
+  assert.match(never, /Open lifts today:\s+see Okemo/);
+  assert.doesNotMatch(never, /Check the resort/);
   // Before the posted date the page leads with "Not open yet", never a season line.
   const before = card(resortPage("okemo", data, "2026-11-20", null, new Date("2026-11-20T19:00:00Z"), { resorts: {} }));
   assert.doesNotMatch(before, /Posted opening|Was set to open/);
@@ -1068,7 +1072,11 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   assert.match(week, /Was set to open Sat, Nov\s21 \(Okemo&#39;s site, read\s+Nov\s14\)\./);
   const later = card(resortPage("okemo", data, "2026-11-29", null, new Date("2026-11-29T19:00:00Z"), st("2026-11-29", "2026-11-29T18:41:00Z")));
   assert.doesNotMatch(later, /Posted opening|Was set to open/);
-  assert.match(later, /Check the resort[\s\S]*No count we could read/);
+  assert.match(later, /Open lifts today:\s+see Okemo/);
+  // The resort's own dated words (or a count) today bring the box back (the box is decided at each read; only the title waits for the 7-day list).
+  const counted = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), { resorts: { okemo: { ...st("2026-12-07", "2026-12-07T18:41:00Z").resorts.okemo, today_words: { quote: "Lifts open today at 9 AM.", state: "open" } } } }));
+  assert.match(counted, /^\s*Is it open\?\s+Open today/);
+  assert.doesNotMatch(counted, /Open lifts today:/);
 });
 
 test("no-JS forecast tile stays ≤30 words on every built conditions page (G13 audit 12-13)", () => {
@@ -1555,4 +1563,19 @@ test("R8: far neighbours are not called nearby", async () => {
     assert.match(sec, l[0].mi > 60 ? /<h2 id="nearby-title">Closest other hills we cover<\/h2>/ : /<h2 id="nearby-title">Other hills nearby<\/h2>/, s);
   }
   assert.equal(m.nearbySection("liberty", {}, data, "2026-12-30", { resorts: {} }).includes("Other hills nearby"), false);
+});
+
+test("S8 (D95): stable no-status list joins after 7 of 7 quiet reads, leaves after 5 of 7 with status; quiet titles stay short", async () => {
+  const { decide, readsByDay } = await import("./ski-status-list.mjs");
+  const day = (d, st) => [d, { a: { st }, b: { st: !st } }];
+  const days = (flags) => flags.map((f, i) => day(`2026-12-${String(20 - i).padStart(2, "0")}`, f));
+  const has = (slug, live) => live.st;
+  assert.deepEqual(decide(["a"], days([false, false, false, false, false, false, false]), has), ["a"]);
+  assert.deepEqual(decide(["a"], days([true, false, false, false, false, false, false]), has), [], "one read with status keeps it off");
+  assert.deepEqual(decide(["a"], days([true, true, true, true, false, false, false]), has, ["a"]), ["a"], "4 of 7 keeps it on");
+  assert.deepEqual(decide(["a"], days([true, true, true, true, true, false, false]), has, ["a"]), [], "5 of 7 takes it off");
+  assert.deepEqual(decide(["a"], days([false, false, false]), has), [], "fewer than 7 days: no change");
+  const r = readsByDay([{ resorts: { x: { read_at: "2026-12-01T15:00:00Z", read_et: { date: "2026-12-01" } } } }, { resorts: { x: { read_at: "2026-12-01T18:00:00Z", read_et: { date: "2026-12-01" } } } }]);
+  assert.equal(r[0][1].x.read_at, "2026-12-01T18:00:00Z", "the day's latest read");
+  for (const n of ["Alta", "Beech Mountain", "Whitefish Mountain Resort Big Mountain"]) assert.ok([...noStatusTitle(n)].length <= TITLE_MAX && !/Open Today/.test(noStatusTitle(n)));
 });
