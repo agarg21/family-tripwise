@@ -4,8 +4,8 @@
   "headline": "Baltimore's zoo is $10 for anyone Jan 22 to 25, 2027. The aquarium is $10 for Marylanders Jan 22 to 31",
   "title": "Baltimore Discovery Days 2027: $10 Aquarium and Zoo",
   "description": "$10 tickets in 2027 at Baltimore's zoo (January 22 to 25) and aquarium (Maryland residents, January 22 to 31). What a family of 4 saves.",
-  "published_at": "2027-01-02T07:31:00-05:00",
-  "updated_at": "2027-01-02T07:31:00-05:00",
+  "published_at": "2027-01-02T07:43:00-05:00",
+  "updated_at": "2027-01-02T07:43:00-05:00",
   "ends_on": "2027-01-31",
   "photo": {
     "slug": "national-aquarium-baltimore-2015",
@@ -32,13 +32,13 @@
     "after": "For 2 adults and 2 kids aged 6 to 17. Kids 4 and under are free at the aquarium. Kids 5 and under are always free at the Museum of Industry, which is closed Monday, January 25."
   },
   "means": [
-    "<strong>The aquarium is the big saving:</strong> $139.80 for a Maryland family of 4. Parking is extra: $18 at its partner garages if you book online or get your ticket validated inside.",
+    "<strong>The aquarium is the big saving:</strong> $139.80 for a Maryland family of 4. Parking is extra: $18 at its partner garages if you reserve a spot ahead or get your parking ticket validated inside the aquarium.",
     "<strong>The zoo saves you $60, and parking is free.</strong> The train and carousel are included when the weather lets them run.",
     "<strong>It's the zoo in winter.</strong> You can see giraffes and chimps indoors, though the giraffe house may close early on very cold days. Grizzly bears are out of sight until spring, and elephants usually stay in below 45 degrees.",
     "<strong>Not from Maryland?</strong> The aquarium is $24.95 each after 5 p.m. every Friday. That is $99.80 for four, $80 less than usual."
   ],
   "do": [
-    {"text": "<strong>Want the aquarium?</strong> Booking opens Monday, January 11, about 3 p.m. on its <a href=\"https://aqua.org/visit/special-events/2027-downtown-discovery-days\">Discovery Days page</a>. Tickets are for a set entry time. Each booking covers up to six people, including kids under 5. None are sold at the door.", "until": "2027-01-31"},
+    {"text": "<strong>Want the aquarium?</strong> Booking opens Monday, January 11, about 3 p.m. on its <a href=\"https://aqua.org/visit/special-events/2027-downtown-discovery-days\">Discovery Days page</a>. Tickets are for a set entry time. Each booking covers up to six people, including kids under 5. No $10 tickets are sold at the door.", "until": "2027-01-31"},
     {"text": "<strong>Bring proof that you live in Maryland.</strong> The aquarium checks when you arrive.", "until": "2027-01-31"},
     {"text": "<strong>For the zoo, just turn up.</strong> Pay at the Main Gate between 10 a.m. and 3:30 p.m. The zoo is closed Tuesday to Thursday in January and February.", "until": "2027-01-25"},
     {"text": "<strong>Want the children's museum?</strong> Port Discovery is $10 each on January 22, 25, 28 and 29 only.", "until": "2027-01-29"},

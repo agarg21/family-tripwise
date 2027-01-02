@@ -5,7 +5,7 @@
   "title": "Florida Free Museum Day, Jan 4, 2027: Who Gets In Free",
   "description": "42 Florida museums plan free entry for Floridians on Monday, January 4, 2027. Who gets in, and what a family of 4 saves at 5 kid-friendly ones.",
   "published_at": "2026-12-30T07:53:00-05:00",
-  "updated_at": "2027-01-02T07:31:00-05:00",
+  "updated_at": "2027-01-02T07:43:00-05:00",
   "ends_on": "2027-01-04",
   "photo": {
     "slug": "florida-museum-shark-jaws-2024",
@@ -17,12 +17,12 @@
     ],
     "basis": "Wikimedia Commons date read by the photo search 2026-12-30: 2024-03-13"
   },
-  "what_changed": "Monday, January 4, 2027 is the One Florida Day of Learning, part of the new governor's inauguration. Its official list now has 42 free museums and gardens, up from 30 on December 30. The organizers say it is for Floridians. A few places are free for only part of the family.",
+  "what_changed": "Monday, January 4, 2027 is the One Florida Day of Learning, part of the new governor's inauguration. Its official list has 42 museums and gardens, up from 30 on December 30. The organizers say it is for Floridians. A few places are free for only part of the family.",
   "glance": [
     {
       "label": "Free day",
       "value": "Mon, Jan 4",
-      "note": "42 places listed as of January 2. The organizers say more will be added."
+      "note": "42 places listed as of January 2."
     },
     {
       "label": "Florida family of 4 saves",
@@ -69,7 +69,7 @@
         "$50.50"
       ]
     ],
-    "after": "For 2 adults and 2 kids aged 4 to 12. Fort Lauderdale prices are for booking online and include an IMAX film, which the free day may not. The $93 is for South Florida residents, and families in counties near Naples pay $72 there."
+    "after": "For 2 adults and 2 kids aged 4 to 12. Fort Lauderdale prices are for booking online and include an IMAX film, which the free day may not. The $93 is for South Florida residents, and Naples is $72 if you live in a nearby county."
   },
   "places": {
     "title": "All 42 places by area",
@@ -139,6 +139,7 @@
     }
   ],
   "not_affected": [
+    "Visitors from other states: the list is for Floridians.",
     "Theme parks: none is on the list."
   ],
   "links": [
