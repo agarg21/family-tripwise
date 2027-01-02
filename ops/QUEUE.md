@@ -20,7 +20,7 @@ Spec with titles, answers and order: docs/plan/cheapest-time-pages-2027-01.md. L
 
 ## G24 AI-assistant visibility on-page (owner D71)
 open · M · owner: D71 Approved · gate passed 1-1: docs/research/ai-assistant-baseline-2027-01-01.md
-Quick answers with read dates; ItemList/Dataset markup; /llms.txt; method page. Baseline order: rooms-for-5 answer (`page.rooms_for_5`): Chicago b1dcaf82, Orlando 340a7d9f, LV 3e5a5714 (fee column, fold over 5), SD 925ba301 live; next Boston, DC (one per release); SeaWorld Orlando pass price history.
+Quick answers with read dates; ItemList/Dataset markup; /llms.txt; method page. Baseline order: rooms-for-5 answer (`page.rooms_for_5`): Chicago b1dcaf82, Orlando 340a7d9f, LV 3e5a5714 (fee column, fold over 5), SD 925ba301, Boston 7a85f9fa live; next DC (one per release); SeaWorld Orlando pass price history.
 
 ## R3 Authority (owner D66, 12-02; owner session; operator: D67 and D72 builds)
 Plans: docs/plan/authority-2026-12.md, link-building-30-day-2026-12.md, sprint-2027-01.md §2 (L1-L5). Pitches need per-message owner OK. Live: L1 befbac30, /findings/ 7211c9ca, D73 pass prices c5dc6100 (pitch: Rhea drafts, owner sends); findings-section-2027-01.md bar and curiosity check apply. New findings and publicity: docs/plan/findings-routine-2027-01.md (owner D78).
