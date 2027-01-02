@@ -1,5 +1,5 @@
 # Page lane state (keep ≤4 KB; overwrite)
-run: none
+run: 2027-01-02 06:47 ET
 today: 2027-01-02 pages=0
 template: first five live for 1 free museum days, 2 theme parks and 3 flying with a baby, plus the car seats guide (D92). United HELD
 next: four pages built, tested and reviewed, NOT released (D93). (1) Denver, q/pages-denver: needs template 1's Jan 5 re-review (D85.4). (2) Universal Kids Resort, (3) LEGOLAND Florida, (4) Busch Gardens Williamsburg: need template 2's Jan 6 re-review. Branches stack: q/pages-busch-gardens-williamsburg contains 2, 3 and 4. Re-read the facts named in each research-*-2026-12-31.md first.
