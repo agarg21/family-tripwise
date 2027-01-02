@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { buildDay } from "./page-generation/holiday-hours-box.mjs";
-import { newYorkHolidayVenues, newYorkHolidayWording, renderNewYorkHolidayHours } from "./page-generation/new-york-city-winter-hours.mjs";
+import { newYorkHolidayVenues, newYorkHolidayWording, newYorkMlkVenues, renderNewYorkHolidayHours } from "./page-generation/new-york-city-winter-hours.mjs";
 
 const pages = ["things-to-do/new-york-city-with-kids.html", "family-itinerary/new-york-city-with-kids.html"];
 const read = (path) => readFileSync(new URL(`../site/${path}`, import.meta.url), "utf8");
@@ -51,10 +51,33 @@ test("passed days drop and the box leaves after January 3", () => {
   assert.doesNotMatch(renderNewYorkHolidayHours("2026-12-26"), /Christmas Day|Dec 2[0-5]\b/);
   assert.doesNotMatch(renderNewYorkHolidayHours("2027-01-02"), /New Year's Day|Dec 2\d|Dec 3\d/);
   assert.equal(row("2027-01-03", "Natural History").note, "");
-  assert.equal(renderNewYorkHolidayHours("2027-01-04"), "");
+  assert.doesNotMatch(renderNewYorkHolidayHours("2027-01-04"), /holiday hours, |Jan\u00a03/);
   assert.match(newYorkHolidayWording("2026-12-17").museum, /including Dec 21 and 28/);
   assert.match(newYorkHolidayWording("2026-12-22").museum, /including Dec 28/);
   assert.doesNotMatch(newYorkHolidayWording("2026-12-29").museum, /Dec/);
-  assert.equal(newYorkHolidayWording("2027-01-04").zoo, "");
-  assert.equal(newYorkHolidayWording("2027-01-04").glance, "");
+  assert.equal(newYorkHolidayWording("2027-01-19").zoo, "");
+  assert.equal(newYorkHolidayWording("2027-01-19").glance, "");
+});
+
+test("MLK weekend box shows Jan 4 to Jan 18 from its dated record, then leaves", () => {
+  assert.equal(renderNewYorkHolidayHours("2027-01-03").includes("MLK"), false);
+  const box = renderNewYorkHolidayHours("2027-01-04");
+  assert.match(box, /MLK weekend hours, Jan\u00a016 to 18/);
+  assert.match(box, /Venue pages read Jan 2, 2027\./);
+  const mlk = (day, name) => newYorkMlkVenues(day).find((item) => item.venue.includes(name));
+  assert.equal(mlk("2027-01-04", "Bronx Zoo").closed, "Closed Mon Jan 18 (MLK Day).");
+  assert.equal(mlk("2027-01-04", "Transit").closed, "Closed Mon Jan 18.");
+  assert.equal(mlk("2027-01-04", "Children's Museum").closed, "");
+  assert.equal(mlk("2027-01-04", "Hall of Science").closed, "");
+  assert.match(mlk("2027-01-16", "Natural History").note, /till 8 on Sat Jan 16/);
+  assert.equal(mlk("2027-01-17", "Natural History").note, "");
+  assert.match(newYorkHolidayWording("2027-01-10").zoo, /closed Mon Jan 18/);
+  assert.match(newYorkHolidayWording("2027-01-18").glance, /MLK weekend hours/);
+  assert.match(newYorkHolidayWording("2027-01-10").museum, /open Mon Jan 18/);
+  assert.doesNotMatch(newYorkHolidayWording("2027-01-19").museum, /Jan 18/);
+  assert.equal(renderNewYorkHolidayHours("2027-01-19"), "");
+  for (let time = Date.parse("2027-01-04"); time <= Date.parse("2027-01-18"); time += 864e5) {
+    const html = renderNewYorkHolidayHours(new Date(time).toISOString().slice(0, 10));
+    assert.doesNotMatch(html, /undefined|NaN|, ,| on :|Closed \./);
+  }
 });
