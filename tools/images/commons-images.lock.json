@@ -748,6 +748,23 @@
     "credit": "Own work",
     "observed_on": "2026-11-05"
   },
+  "ecola-state-park-cannon-beach-2015": {
+    "file": "Cannon_Beach_Photographed_From_Ecola_State_Park_Or_(137311457).jpeg",
+    "path": "images/ecola-state-park-cannon-beach-2015.webp",
+    "width": 1600,
+    "height": 1062,
+    "bytes": 181104,
+    "webp_quality": 80,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cannon_Beach_Photographed_From_Ecola_State_Park_Or_(137311457).jpeg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cannon_Beach_Photographed_From_Ecola_State_Park_Or_%28137311457%29.jpeg/1920px-Cannon_Beach_Photographed_From_Ecola_State_Park_Or_%28137311457%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 2048,
+    "original_height": 1360,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Steve Jones",
+    "credit": "Imported from 500px (archived version) by the Archive Team. (detail page)",
+    "observed_on": "2027-01-02"
+  },
   "fair-oaks-mall-entrance-2016": {
     "file": "2016-11-29_13_12_47_Entrance_to_the_Fair_Oaks_Mall_in_Fair_Oaks,_Fairfax_County,_Virginia.jpg",
     "path": "images/fair-oaks-mall-entrance-2016.webp",
@@ -1665,6 +1682,23 @@
     "artist": "InSapphoWeTrust from Los Angeles, California, USA",
     "credit": "Park City Ski Resort",
     "observed_on": "2026-11-17"
+  },
+  "port-discovery-baltimore-front": {
+    "file": "Port-Discovery_0083.jpg",
+    "path": "images/port-discovery-baltimore-front.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 190974,
+    "webp_quality": 56,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Port-Discovery_0083.jpg",
+    "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Port-Discovery_0083.jpg/1920px-Port-Discovery_0083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "original_width": 4368,
+    "original_height": 2912,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Port Discovery",
+    "credit": "Tracy Brown Photography",
+    "observed_on": "2027-01-02"
   },
   "puerto-vallarta-panorama": {
     "file": "Panorama_Puerto_Vallarte,_meksičkoga_grada_na_pacifičkoj_obali.jpg",
