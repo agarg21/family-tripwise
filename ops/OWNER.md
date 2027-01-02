@@ -36,14 +36,13 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D81 (12-28): Approved: all Family Tripwise email goes from a @familytripwise.com address (owner's for people, hello@ for general), never his personal one (AGENTS Outreach).
 - D83 (12-28): Approved: improve the 7 itinerary pages this sprint, after deals and findings (docs/plan/sprint-2027-01.md §6).
 - D84 (12-28): Approved: no new resort pages (ends D64 there); improve the 85, smaller mountains first (docs/plan/ski-small-mountains-2027-01.md): S1-S3, new titles on 22 small-mountain pages (replaces D68 there), site-wide ski links to small mountains, index requests.
-- D86 (12-29): Approved: ski morning read (S7).
 - D87 (12-29): Approved: 5 cheapest-time pages (docs/plan/cheapest-time-pages-2027-01.md; G26).
 - D88 (12-29): Approved: /news/ section and three new page types (free museum days, theme parks with small kids, flying with a baby), made by two extra scheduled runs (news lane, page lane); pace, reviews, gates: docs/plan/scale-tracks-2026-12-29.md. No resort pages (D84), no paid links.
 - D90 (12-29): Approved: no links to competing travel guides; official sources first; clean up the 23 pages that have them (docs/plan/no-competitor-links-2026-12-29.md; G27).
 - D93 (12-31): Approved (page lane): theme parks beyond the first five; Denver free museum days. Gates unchanged (docs/plan/scale-tracks-2026-12-29.md).
-- D94 (1-1): Approved: index requests for new pages as they ship (owner session; log in scale-tracks).
 - D95 (1-1): Approved: S8, ski pages with no readable status lead with the forecast, no "open today?" box or title; AI baseline (done).
 - D96 (1-2): Approved: release S8 to all ski pages with design 3.86 against 4.0 (no photos; clarity 4).
+- D97 (1-2): Approved: page portfolio; new ideas start in the top 5 cities, winners scale (docs/plan/portfolio.md).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).
