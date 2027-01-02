@@ -8,7 +8,6 @@
 - Montana state parks: 2027 camping and day-use fees. Official: fwp.mt.gov/stateparks/fees-and-general-information.
 - NC ferries follow-up: update the story when NCDOT posts prices for longer vehicles, walkers and bikes, or opens online tickets (ncdot.gov ferry-tolls and ticket-prices pages, from Jan 5).
 - Blocked 12-29, don't retry the same page: portseattle.org parking release (rates up Jan 1), maine.gov release id=13370151 (park pass $105 to $150 per press).
-- Florida free day (live story): the list says more museums will be added; re-read oneflorida.com/day-of-learning once on Jan 2 or 3 and update the count and list.
 - Bishop Museum: December date conflict (release says "Friday, Dec. 12"); fix the Dec 10 row when the museum corrects it.
 - Nebraska parks: dropped 12-31, outdoornebraska.gov disallows ClaudeBot. Only with another official source.
 - Delaware state parks: read 12-31 on news.delaware.gov (releases Dec 2 2025, Feb 24, Nov 24, Dec 29 2026). 2027 annual passes are the same price as 2026 ($50 / $100 out of state), so press "higher fees" is wrong for entry. New rules: 15 mph limit for all bikes on trails, no resale of park lodging; the release gives no effective date. Modest story; needs the final order on regulations.delaware.gov (Register, January 2027) for the date.
@@ -21,3 +20,7 @@
 - Discovery Park of America (Union City, TN): kids 17 and under free all January (its PR Newswire release). Its own site blocks us, so no price: dropped unless another official page has it.
 - Milwaukee museum (live story): re-read mpm.edu/future monthly for the new museum's opening day and ticket price; then write the opening story.
 - Honeyman (live story): re-read the park page about Feb 22 for a changed end date.
+- Maryland Zoo winter ($25, closed Tue to Thu to Feb 28): covered inside the Baltimore Discovery Days story 01-02; no separate story.
+- Baltimore Discovery Days (live story): two museums had no offer posted on 01-02 (Great Blacks in Wax, Maryland Center for History and Culture). portdiscovery.org blocks us (challenge page). Re-read godowntownbaltimore.com/discovery-days about Jan 11, the day aquarium booking opens.
+- Littleton Aquarium (CO): press release says a February 2027 opening at Southwest Plaza (littletonaquarium.org/press-releases/southwest-plaza-opening, not read). New family place: needs a date and a ticket price.
+- Jacksonville JTA: press says fares rose Jan 1; jtafla.com/fares read 01-02 still shows $2 bus, $5 day pass and no change notice. Re-read from Jan 9.
