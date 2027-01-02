@@ -2,11 +2,10 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-02 transactions=9
-run: {id: 2027-01-02T13:04:16Z, started_at: 2027-01-02T13:04:16Z}
-last_public_release: 28f00752 01-02 11Z G05 Jan 3 sweep (posts, reel name fix, JetBlue line); before: 831ef908 Boston ski statuses
+today: 2027-01-02 transactions=10
+run: none
+last_public_release: 50d80b89 01-02 13Z S8 on all 85 ski pages (no "Check the resort" box without a read; day-old own-report line dated); before: 28f00752 G05 Jan 3 sweep
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
-  S8 rest: branch q/S8 (f482cb0b; all 85 pages; tests/QA/browser-check 84 pages clean; integrity PASS_WITH_P3 (cycle 2, P2 hand descriptions fixed); persona 3.83 PASS, all clarity 4). NO LONGER HELD: owner said yes naming 3.86 on 01-02 06:12 ET (D96). Merge main, regenerate, test, release FIRST in the next run.
 
 ## Holds (what, unblock)
 - Mount Snow childcare Dec 26-31 line switches itself Jan 1 (until/after in resort-conditions.json); rehearsal Jan 1 and Jan 4 clean (12-31 11Z). Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
@@ -36,5 +35,5 @@ active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check c
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-02 13Z run (Jan 2 ET): S8 released to all 85 ski pages (D96, design 3.86 named), live 50d80b89: no "Is it open today? Check the resort" box where no read exists, "Open lifts today: see <Resort>'s snow report" instead; day-old own-report line now dated ("read yesterday 11:33am MT Jan 1", Tamarack dated_sources). Integrity PASS_WITH_P3, persona 4.1 PASS (clarity all 4+). NEXT: S7 9:10-9:45 ET; G23 row 2 ski weekend hours; S3 re-review after 18:30Z read; 1b deal.
 - 01-02 12Z run (Jan 2 ET): trend flags triaged (7 dropped: NYE over, weather, babies, off-city, competitor list; Orlando 2027 openings kept as a lead). G23 row 1 merged 87dadf58: Christmas city pages keep a dated 2026 record ("What Ran in 2026", cost for 4 with read dates, "may still be open" for no-end-date outings) from Jan 4 (Boston, SD, DC first); integrity PASS_WITH_P3, persona 3.83 (guide bar), design 4.0. NEXT: S7 9:10-9:45 ET; G23 row 2 ski weekend hours; Jan 4 live check; owner answer on S8 (3.86).
-- 01-02 11Z run (Jan 2 ET): G05 Jan 3 sweep live 28f00752: Disneyland SoCal resident deal (+ reel) and NYC Chinatown parade posts; reel names no longer cut on a joining word ("Is the Disneyland for deal worth it?" fixed, test); JetBlue /this-week/ When line "through Jan 18", its post skipped (persona 3.80 pulled the day to 3.98). Final: integrity PASS_WITH_P3, persona 4.07, design 4.07. NEXT: S7 9:10-9:45 ET; 1b deal; trend flags triage (7 normal); G23 ski weekend hours; owner answer on S8 (3.86).
