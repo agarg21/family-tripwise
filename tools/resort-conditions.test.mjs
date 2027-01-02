@@ -41,7 +41,8 @@ test("a published fresh read shows labelled fields, drops low-confidence ones, a
   assert.doesNotMatch(html, /Snow looks good on cams/, "the grade pills replace the status chip");
   assert.match(html, /What our webcam check shows/);
   // S8 (D95): Okemo is a pilot page; with no count today the open question becomes one line with the resort's link.
-  assert.match(html, /Is it open today\?|Open lifts today:\s+see Okemo/);
+  assert.match(html, /Open lifts today:\s+see Okemo/);
+  assert.doesNotMatch(html, /Check the resort/);
   assert.match(html, /Snow stake\s+4\.5 in\./);
   assert.match(html, /Couldn(&#39;|')t tell from the cams: [^<]*visibility/, "conf under 0.6 is left out");
   assert.match(html, /What our webcam check shows · Sat, Dec 19 at 10:10am ET/);
@@ -1054,7 +1055,7 @@ test("no lift count today: one label, honest reader line, dated season-opening l
   const today = card(resortPage("okemo", data, "2026-12-07", null, new Date("2026-12-07T19:00:00Z"), st("2026-12-07", "2026-12-07T18:41:00Z")));
   // S8 (D95, pilot page): no "Is it open today? Check the resort" box; the forecast leads and one line links the report.
   assert.doesNotMatch(today, /Check the resort|Is it open today\?/);
-  assert.match(today, /^\s*New snow coming\?/);
+  assert.match(today, /^\s*Open lifts today:[^?]*?\s+New snow coming\?/, "the line stands where the box was, then the forecast");
   assert.match(today, /Open lifts today:\s+see Okemo(&#39;|')s\s+snow report\s*\./);
   assert.doesNotMatch(today, /showed no lift count|No recent lift count|Lift count not read yet/);
   // Dec 7 is 16 days past Okemo's posted Nov 21: no season line (7-day window, persona P2 12-13).

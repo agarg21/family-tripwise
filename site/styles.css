@@ -3664,6 +3664,9 @@ details.detail-card.hotel-card:not([open]) { row-gap: 0; }
 }
 .ski-how { margin-top: var(--s-3); }
 .ski-tiles + .holiday-note { margin-top: var(--s-3); }
+/* S8 (D95): the line that stands in for the open box, above the tiles; an odd last tile spans the row. */
+.ski-open-line { margin: 0 0 var(--s-3); }
+.ski-tiles-s8 > .ski-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .cam-read .ski-how + p { margin-top: var(--s-4); }
 .ski-kids-details { margin-top: var(--s-3); }
 .holiday-table.ski-kids-table th, .holiday-table.ski-kids-table td { text-align: left; }
