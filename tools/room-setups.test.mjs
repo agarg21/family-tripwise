@@ -190,8 +190,8 @@ test("Chicago rooms page answers rooms for 5 before the full table, with the pri
     assert.doesNotMatch(sec, /Four Seasons|Langham/, "hotels without a 5+ room stay out");
     if (day === "2027-01-20") assert.doesNotMatch(sec, /\$\d/, "no price once the sample leaves the page");
   }
-  const boston = allRoomSetups().find((d) => d.path.includes("boston"));
-  assert.doesNotMatch(roomSetupsPage(boston, "2027-01-02"), /id="rooms-for-5"/, "only cities with page.rooms_for_5 get the section");
+  const nyc = allRoomSetups().find((d) => d.path.includes("new-york") || d.path.includes("nyc"));
+  assert.doesNotMatch(roomSetupsPage(nyc, "2027-01-02"), /id="rooms-for-5"/, "only cities with page.rooms_for_5 get the section");
 });
 test("Chicago: the Sleeps 5+ chip points at the rooms-for-5 answer and the list is not repeated", () => {
   const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("chicago")), "2027-01-02");
@@ -248,4 +248,16 @@ test("San Diego all-hotels intro says 8 don't list a room for 5 (not that they h
   const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("san-diego")), "2027-01-02");
   assert.match(html, /including the 8 that don't list a room for 5\./);
   assert.doesNotMatch(html, /without a room for 5/);
+});
+test("Boston rooms page answers rooms for 5 (G24, 2027-01-02): 2 hotels, no fold, no fee column", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("boston")), "2027-01-02");
+  const at = html.indexOf('id="rooms-for-5"'), sec = html.slice(at, html.indexOf("</section>", at));
+  assert.ok(at > 0 && at < html.indexOf('id="compare"'));
+  assert.match(sec, /2 of these 14 hotels list one room or suite for 5/);
+  assert.doesNotMatch(sec, /<details|Hotel fee/);
+  assert.doesNotMatch(html, /id="sleeps5"|that don't list a room for 5/);
+  assert.match(sec, /3 more \(.*Residence Inn Boston Back Bay\/Fenway.*\) give only a hotel-wide limit \(up to 8 a room\), not by room type\. Ask which room fits 5\./);
+  assert.match(sec, /<td data-label="Room">Two Bedroom Suite<\/td><td data-label="Most guests">6 \(Two Bedroom Suite, hotel\)<\/td>/);
+  assert.match(html, /href="#rooms-for-5"/);
+  assert.ok(html.indexOf('>Sleeps 5+<') < html.indexOf('>Kitchen<'), "Sleeps 5+ chip sits second, on the first phone screen");
 });
