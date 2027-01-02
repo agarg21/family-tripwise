@@ -198,3 +198,10 @@ test("Chicago: the Sleeps 5+ chip points at the rooms-for-5 answer and the list 
   assert.match(html, /href="#rooms-for-5">5 hotels/);
   assert.doesNotMatch(html, /id="sleeps5"/);
 });
+test("Orlando rooms page also answers rooms for 5 (G24, 2027-01-01)", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("orlando")), "2027-01-02");
+  const at = html.indexOf('id="rooms-for-5"');
+  assert.ok(at > 0 && at < html.indexOf('id="compare"'));
+  assert.match(html, /href="#rooms-for-5">5 hotels/);
+  assert.doesNotMatch(html, /id="sleeps5"/);
+});
