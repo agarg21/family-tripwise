@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { buildDay } from "./page-generation/holiday-hours-box.mjs";
 import { renderSanAntonioHolidayHours, sanAntonioHolidayVenues, sanAntonioHolidayWording } from "./page-generation/san-antonio-winter-hours.mjs";
-import { bostonHolidayVenues, renderBostonHolidayHours } from "./page-generation/boston-winter-hours.mjs";
+import { bostonHolidayVenues, bostonMlkVenues, renderBostonHolidayHours } from "./page-generation/boston-winter-hours.mjs";
 
 const pages = {
   "things-to-do/san-antonio-with-kids.html": renderSanAntonioHolidayHours,
@@ -64,6 +64,25 @@ test("Boston hours follow each official page and drop by day", () => {
 test("both boxes leave after January 3", () => {
   assert.notEqual(renderBostonHolidayHours("2027-01-03"), "");
   assert.notEqual(renderSanAntonioHolidayHours("2027-01-03"), "");
-  assert.equal(renderBostonHolidayHours("2027-01-04"), "");
+  assert.doesNotMatch(renderBostonHolidayHours("2027-01-04"), /holiday hours|Jan\u00a03/);
   assert.equal(renderSanAntonioHolidayHours("2027-01-04"), "");
+});
+
+test("Boston MLK weekend box shows Jan 4 to Jan 18 from its dated record, then leaves", () => {
+  assert.equal(renderBostonHolidayHours("2027-01-03").includes("MLK"), false);
+  const box = renderBostonHolidayHours("2027-01-04");
+  assert.match(box, /Boston MLK weekend hours, Jan\u00a016 to 18/);
+  assert.match(box, /Official pages read Jan 2, 2027/);
+  const lead = box.slice(0, box.indexOf("<ul>"));
+  assert.match(lead, /Aquarium and the Children&#39;s Museum haven&#39;t posted|Aquarium and the Children's Museum haven't posted/);
+  const mlk = (day, name) => bostonMlkVenues(day).find((item) => item.venue === name);
+  assert.equal(mlk("2027-01-04", "USS Constitution ship").closed, "Closed Mon Jan 18 (MLK Day).");
+  assert.equal(mlk("2027-01-04", "USS Constitution Museum").closed, "");
+  assert.equal(mlk("2027-01-18", "Museum of Science").closed, "");
+  assert.equal(new Date("2027-01-18T12:00Z").getUTCDay(), 1);
+  assert.equal(renderBostonHolidayHours("2027-01-19"), "");
+  for (let time = Date.parse("2027-01-04"); time <= Date.parse("2027-01-18"); time += 864e5) {
+    const html = renderBostonHolidayHours(new Date(time).toISOString().slice(0, 10));
+    assert.doesNotMatch(html, /undefined|NaN|, ,| on :|Closed \./);
+  }
 });

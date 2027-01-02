@@ -1,6 +1,6 @@
 // Holiday-week hours for the Chicago guides (things to do, itinerary, teens), from one dated record.
 // Evidence: docs/research/chicago-winter-break-hours-2026-12-17.md. Passed days drop on every build;
-// after Jan 3, 2027 the box goes away and the guides return to their usual wording.
+// after Jan 3, 2027 the MLK weekend box (Jan 4 to 18) takes over on the kids guide and itinerary; gone from Jan 19.
 import { ahead, buildDay, closedText, renderHoursBox } from "./holiday-hours-box.mjs";
 
 export { buildDay };
@@ -62,6 +62,7 @@ export function holidayDays(today = buildDay()) {
 }
 
 export function renderChicagoHolidayHours(today = buildDay()) {
+  if (today > LAST_DAY) return renderChicagoMlkHours(today);
   const later = [["2026-12-24", "Christmas Eve"], ["2026-12-31", "New Year's Eve"], ["2027-01-01", "New Year's Day"]].filter(([day]) => today <= day).map(([, label]) => label);
   const special = later.length > 1 ? `${later.slice(0, -1).join(", ")} or ${later.at(-1)}` : later[0];
   return renderHoursBox({
@@ -71,6 +72,44 @@ export function renderChicagoHolidayHours(today = buildDay()) {
     read: "From official pages read November 2 to December 17, 2026.",
     sources,
     detail: "Shedd's calendar says 9 to 5 but shows no dates. Garfield Park posts no holiday hours."
+  });
+}
+
+// MLK weekend, Sat Jan 16 to Mon Jan 18, 2027. Shown Jan 4 to Jan 18, then gone.
+// Evidence: docs/research/chicago-mlk-weekend-hours-2027-01-02.md (official pages, stored copies of Jan 1 and 2).
+const MLK_FROM = "2027-01-04";
+const MLK_LAST = "2027-01-18";
+export const chicagoMlkShown = (today) => today >= MLK_FROM && today <= MLK_LAST;
+const mlkVenues = [
+  { venue: "Children's Museum", hours: "Sat\u2013Sun 10 to 5", note: "Mondays usually 10 to 2; no 2027 MLK Day hours posted. Closed Tuesdays.", closed: "" },
+  { venue: "Griffin science museum", hours: "9:30 to 4", note: "Daily from Jan 4. The Coal Mine is closed until spring.", closed: "" },
+  { venue: "Field Museum", hours: "9 to 5", note: "Daily, last entry 4.", closed: "" },
+  { venue: "Shedd Aquarium", hours: "9 to 5", note: "Days not listed; MLK Day hours not posted.", closed: "" },
+  { venue: "Lincoln Park Zoo", hours: "10 to 5", note: "Free, open every day; buildings close 4:30.", closed: "" }
+];
+const mlkSources = [
+  ["Children's Museum hours", "https://www.chicagochildrensmuseum.org/hours-tickets-and-faq", "Jan 1"],
+  ["Children's Museum MLK Day 2026 page", "https://www.chicagochildrensmuseum.org/mlk-day-celebration", "Jan 2"],
+  ["Griffin MSI hours", "https://www.griffinmsi.org/hours", "Jan 1"],
+  ["Field Museum", "https://www.fieldmuseum.org/", "Jan 1"],
+  ["Shedd plan a visit", "https://www.sheddaquarium.org/plan-a-visit/", "Jan 2"],
+  ["Lincoln Park Zoo hours", "https://www.lpzoo.org/visit/hours-location/", "Jan 2"]
+];
+
+export function chicagoMlkVenues(today = buildDay()) {
+  if (!chicagoMlkShown(today)) return [];
+  return mlkVenues.map((row) => ({ ...row }));
+}
+
+export function renderChicagoMlkHours(today = buildDay()) {
+  return renderHoursBox({
+    title: "Chicago MLK weekend hours, Jan\u00a016 to 18",
+    first: [["Mon Jan 18 (MLK Day):", "the Griffin museum, the Field and Lincoln Park Zoo list daily hours. The Children's Museum hasn't posted MLK Day hours, so go Sat or Sun, or check first."]],
+    rows: chicagoMlkVenues(today),
+    notConfirmed: "the Children's Museum's and Shedd's hours on Mon Jan 18. Check their pages first.",
+    read: "Official pages read Jan 1 and 2, 2027.",
+    sources: mlkSources,
+    detail: "No stop lists an MLK Day closure. The Children's Museum listed 10 to 5 for MLK Day 2026 (Jan 19, its event page); it lists no 2027 event. Shedd's page says 9 to 5 with no days. The zoo page lists gates 10 to 5 \"starting January 4\" with no year; its page was updated Dec 28, 2026."
   });
 }
 

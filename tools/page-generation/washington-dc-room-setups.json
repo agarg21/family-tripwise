@@ -1,6 +1,7 @@
 {
  "path": "where-to-stay/washington-dc-family-hotel-rooms.html",
  "page": {
+  "rooms_for_5": true,
   "city": "Washington, DC",
   "short": "DC",
   "title": "Washington DC Family Hotel Rooms: 2 Bedrooms & Kitchens",
@@ -65,6 +66,10 @@
    "title": "2-bedroom suites",
    "short": "2 bedrooms"
   },
+  "sleeps5": {
+   "title": "Rooms for 5 or more",
+   "short": "Sleeps 5+"
+  },
   "kitchen": {
    "title": "Kitchen or kitchenette",
    "short": "Kitchen"
@@ -76,10 +81,6 @@
   "connecting": {
    "title": "Connecting rooms",
    "short": "Connecting"
-  },
-  "sleeps5": {
-   "title": "Rooms for 5 or more",
-   "short": "Sleeps 5+"
   },
   "two-beds": {
    "title": "Two beds in one room",
@@ -130,7 +131,8 @@
     "connecting": "Some king rooms and suites connect",
     "sleeps5": "Two Bedroom Suite: up to 5, no more than 4 adults",
     "two-beds": "Queen Queen room: \"Two queen-size beds\", \"Maximum 4 persons\""
-   }
+   },
+   "sleeps5": "5, no more than 4 adults (hotel)"
   },
   {
    "id": "aka-white-house",

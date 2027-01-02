@@ -8,6 +8,7 @@
   "schema_name": "Orlando family hotel rooms by setup",
   "eyebrow": "Orlando · family hotel rooms",
   "h1": "Orlando hotel rooms that fit a family",
+  "rooms_for_5": true,
   "lead": "{n} hotels near Disney, Universal and SeaWorld sorted by the room you need: 2 bedrooms, a kitchen, a separate bedroom, bunk beds, two queens or free breakfast.",
   "catch": "in Orlando, \"kitchenette\" often means a fridge, microwave and sink, and some resorts set bed types at check-in. Check both before you book.",
   "hero": {

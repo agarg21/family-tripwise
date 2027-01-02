@@ -42,7 +42,8 @@ Approved. Rules in force only. Finished or replaced rows: docs/plan/owner-decisi
 - D90 (12-29): Approved: no links to competing travel guides; official sources first; clean up the 23 pages that have them (docs/plan/no-competitor-links-2026-12-29.md; G27).
 - D93 (12-31): Approved (page lane): theme parks beyond the first five; Denver free museum days. Gates unchanged (docs/plan/scale-tracks-2026-12-29.md).
 - D94 (1-1): Approved: index requests for new pages as they ship (owner session; log in scale-tracks).
-- D95 (1-1): Approved: ski pages with no readable status lead with the forecast, no "open today?" box or title (S8, about 43 pages); AI-assistant baseline in his Chrome.
+- D95 (1-1): Approved: S8, ski pages with no readable status lead with the forecast, no "open today?" box or title; AI baseline (done).
+- D96 (1-2): Approved: release S8 to all ski pages with design 3.86 against 4.0 (no photos; clarity 4).
 
 ## Owner tasks
 - T5: cron token renewed 12-09 (to Mar 9, 2027).

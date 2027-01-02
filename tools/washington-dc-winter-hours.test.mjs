@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { buildDay } from "./page-generation/holiday-hours-box.mjs";
-import { dcHolidayVenues, renderDcHolidayHours } from "./page-generation/washington-dc-winter-hours.mjs";
+import { dcHolidayVenues, dcMlkVenues, renderDcHolidayHours } from "./page-generation/washington-dc-winter-hours.mjs";
 import { holidayCityPage } from "./page-generation/holiday-city-page.mjs";
 import { washingtonDcItineraryPage } from "./page-generation/washington-dc-itinerary-page.mjs";
 
@@ -31,7 +31,7 @@ test("every stop is closed Dec 25 and nothing about Christmas is left on Dec 26"
 
 test("the box and the dated Wonderplace wording leave on time", () => {
   assert.notEqual(renderDcHolidayHours("2027-01-03"), "");
-  assert.equal(renderDcHolidayHours("2027-01-04"), "");
+  assert.doesNotMatch(renderDcHolidayHours("2027-01-04"), /holiday hours|Jan\u00a03/);
   assert.match(washingtonDcItineraryPage("2026-12-24"), /Wonderplace is closed December 24 too/);
   assert.doesNotMatch(washingtonDcItineraryPage("2026-12-26"), /December 24/);
 });
@@ -60,4 +60,22 @@ test("DC Christmas page: Metro news lines step down and leave on time", () => {
   assert.doesNotMatch(on("2026-12-31"), /Slower Metro/);
   assert.match(on("2026-12-31"), /Metro home:[\s\S]*free from 8 p\.m\.[\s\S]*5 a\.m\. to 2 a\.m\./);
   assert.doesNotMatch(on("2027-01-01"), /Metro home|WUSA9/);
+});
+
+test("MLK weekend box shows Jan 4 to Jan 18 from its dated record, then leaves", () => {
+  assert.equal(renderDcHolidayHours("2027-01-03").includes("MLK"), false);
+  const box = renderDcHolidayHours("2027-01-04");
+  assert.match(box, /MLK weekend hours, Jan\u00a016 to 18/);
+  assert.match(box, /read on the official pages Jan 2, 2027/);
+  assert.match(box, /maintenance closing day for January 2027/);
+  const mlk = (day, name) => dcMlkVenues(day).find((item) => item.venue.startsWith(name));
+  assert.equal(mlk("2027-01-04", "Wonderplace").closed, "Closed Mon Jan 18.");
+  assert.equal(mlk("2027-01-18", "Natural History").closed, "");
+  assert.equal(new Date("2027-01-18T12:00Z").getUTCDay(), 1);
+  assert.equal(renderDcHolidayHours("2027-01-19"), "");
+  for (let time = Date.parse("2027-01-04"); time <= Date.parse("2027-01-18"); time += 864e5) {
+    const html = renderDcHolidayHours(new Date(time).toISOString().slice(0, 10));
+    assert.doesNotMatch(html, /undefined|NaN|, ,| on :|Closed \./);
+  }
+  assert.match(washingtonDcItineraryPage("2027-01-10"), /MLK weekend hours/);
 });

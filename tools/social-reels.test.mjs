@@ -11,7 +11,7 @@ import {
   reelContent, reelFrames, frameHtml, frameCredit, captionCredit, clipFor, clipMatches, reelHash, reelPaths, reelSeconds,
   pickReelEntry, reelEligible, reelForPost, readReelConfig, readClips, MIN_SECONDS, MAX_SECONDS, ALLOWED_LICENCES, CONFIG_PATH,
   reelPhoto, readReelPhotos, photoFrameCredit, photoCaptionCredit, shortArtist, dateChip, isFree, dealName, pruneReels, SAFE, W,
-  reelPhotos, shotIndex, sayLine, familyPrice, musicFor, musicMood, beatSeconds, readMusic, mediaCaptionCredit, musicCredit, MAX_SHOTS,
+  reelPhotos, shotIndex, sayLine, sayName, shortName, familyPrice, musicFor, musicMood, beatSeconds, readMusic, mediaCaptionCredit, musicCredit, MAX_SHOTS,
 } from "./social-reels.mjs";
 import { DirStore, defaultReels, simulatedFetch, zernioBody } from "./social-post.mjs";
 import { APPROVED, SITE, queue as fixtureQueue, at, zgo } from "./social-post-fixtures.mjs";
@@ -570,4 +570,17 @@ test("A framed lead photo: the recorded reel (lead + full-first shots) is the on
   const p = reelPaths(e, event, { photo: lead, photos: shots, music: null });
   e.reel = { path: p.mp4, url: p.url, seconds: 7.5, clip: null, photo: lead.slug, photos: shots.map((x) => x.slug), music: null };
   assert.ok(reelForPost({ entry: e, record: event, clips: [], exists: () => true, platform: "instagram", config: ON, photoFor: () => lead, photosFor: () => shots, musicPick: () => null }));
+});
+
+test("shortened deal names never end on a joining word (Disneyland for Southern California residents, Jan 3 reel)", () => {
+  assert.equal(sayName("Disneyland for Southern California residents"), "Disneyland");
+  assert.equal(shortName("Disneyland for Southern California residents"), "Disneyland");
+  assert.equal(sayName("Beaches (Jamaica, Turks & Caicos)"), "Beaches");
+  assert.equal(sayName("Sesame Place Philadelphia"), "Sesame Place Philadelphia");
+  assert.equal(shortName("Six Flags Great Adventure"), "Six Flags");
+  assert.equal(sayName("MSC Cruises up to 35% off with kids sailing free"), "MSC Cruises");
+  for (const n of ["Kalahari in the Poconos with kids", "Club Med at Punta Cana resort", "Great Wolf and the Lodge Resorts"]) {
+    assert.doesNotMatch(sayName(n), /\s(?:for|in|at|of|and|the|with)$/i);
+    assert.doesNotMatch(shortName(n), /\s(?:for|in|at|of|and|the|with)$/i);
+  }
 });

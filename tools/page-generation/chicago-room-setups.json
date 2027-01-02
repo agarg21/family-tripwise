@@ -8,6 +8,7 @@
   "schema_name": "Chicago family hotel rooms by setup",
   "eyebrow": "Chicago · family hotel rooms",
   "h1": "Chicago hotel rooms that fit a family",
+  "rooms_for_5": true,
   "lead": "{n} hotels sorted by the room you need: a separate bedroom, a kitchen, 2 bedrooms, two queens, connecting rooms or free breakfast.",
   "catch": "many Chicago suite \"two beds\" are two doubles, and a \"2-bedroom\" listing may be one bedroom plus a living room. Check both before you book.",
   "hero": {

@@ -72,6 +72,7 @@ export function validateHolidayCity(city) {
     // A dated-part list must not run dry before the event ends (an empty When line or Ticket line).
     for (const key of ["dates", "cost_note", "extra", "watch", "table_when", "answer_when"]) if (Array.isArray(ev[key]) && (!ev[key].length || (ev[key].every((x) => typeof x !== "string") && ev[key].reduce((m, x) => (x.until > m ? x.until : m), "") < ev.end_on && ["dates", "cost_note", "extra", "table_when"].includes(key)))) errors.push(`${ev.id}: ${key} parts end before end_on`);
     if (ev.paused && (!ISO.test(ev.paused.from ?? "") || !ev.paused.reason)) errors.push(`${ev.id}: paused needs an ISO from and a reason`);
+    if (ev.paused?.until && (!ISO.test(ev.paused.until) || ev.paused.until < ev.paused.from)) errors.push(`${ev.id}: paused until must be an ISO date on or after from`);
     if (ev.extra_observed_on && !ISO.test(ev.extra_observed_on)) errors.push(`${ev.id}: bad extra_observed_on`);
     if (ev.price_until && !ISO.test(ev.price_until)) errors.push(`${ev.id}: bad price_until`);
     // cost_steps: later price steps from the same read (value days ending, peak pricing starting); each needs an ISO from inside the run, in order.
@@ -157,7 +158,8 @@ const soldOut = (ev, today) => Boolean(ev.sold_out && today >= ev.sold_out.from)
 const paidCard = (ev, today) => priced(ev) && fresh(ev, today) && !soldOut(ev, today);
 // paused: { from, reason }: the venue is shut with no reopening date (Central Florida Zoo flood, Dec 2026). The outing leaves the
 // page from that day until an operator re-reads the venue's notice and removes the field; a dated news line says why.
-const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from);
+// until (optional): the last paused day; the card is back the next day (the venue reopened and was re-read).
+const isPaused = (ev, today) => Boolean(ev.paused && today >= ev.paused.from && (!ev.paused.until || today <= ev.paused.until));
 export const openEvents = (city, today = easternDate()) => {
   // rank: an event-level override (4 = with the "Check live" outings), for a label that holds a big multi-day price.
   const rank = (ev) => (soldOut(ev, today) ? 5 : ev.rank ?? (ev.free ? 0 : ev.free_with ? 1 : ev.rank_after_free ? 2.5 : ev.cost_label ? 2 : paidCard(ev, today) ? 3 : 4));
@@ -171,6 +173,56 @@ export const openEvents = (city, today = easternDate()) => {
 const whenText = (ev, today = easternDate()) => ev.table_when ? e(dated(ev.table_when, today)) : `${ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`}${ev.table_note ? `, ${e(ev.table_note)}` : ""}`;
 const nb = (v) => e(v).replaceAll(" ", "&nbsp;");
 const range = (ev) => (ev.cost_low === ev.cost_high ? `${ev.cost_from ? "From " : ""}≈ $${ev.cost_low}` : `≈ $${ev.cost_low} to $${ev.cost_high}`);
+// Past season (G23 row 1): each outing at its last price step, free first, then priced low to high, then the rest. Prices stay the
+// dated reads they were (never renewed); the basis line says so. Sources are the card's own first source.
+export function pastSeason(city) {
+  // end_unconfirmed: end_on is only our listing window, so those outings are never called over; they get their own "may still be open" line.
+  const all = city.events.map((ev) => stepped(ev, ev.end_on));
+  const evs = all.filter((ev) => !ev.end_unconfirmed), maybeOpen = all.filter((ev) => ev.end_unconfirmed);
+  if (!evs.length) return null;
+  const order = (ev) => (ev.free ? 0 : ev.free_with ? 1 : ev.cost_label ? 2 : priced(ev) ? 3 : 4);
+  const list = evs.slice().sort((a, b) => order(a) - order(b) || (order(a) === 3 ? a.cost_low - b.cost_low : 0) || a.start_on.localeCompare(b.start_on));
+  const paid = evs.filter((ev) => !ev.free && !ev.free_with && !ev.cost_label && priced(ev));
+  const reads = paid.map(priceReadOn).filter(Boolean).sort();
+  const starts = evs.map((ev) => ev.start_on).sort(), ends = evs.map((ev) => ev.end_on).sort();
+  return { list, paid, maybeOpen, unpriced: evs.filter((ev) => !ev.free && !ev.free_with && !ev.cost_label && !priced(ev)).length, total: evs.length, free: evs.filter((ev) => ev.free).length, year: starts[0].slice(0, 4), first: starts[0], last: ends.at(-1), readFirst: reads[0], readLast: reads.at(-1),
+    low: paid.length ? Math.min(...paid.map((ev) => ev.cost_low)) : null, high: paid.length ? Math.max(...paid.map((ev) => ev.cost_high)) : null };
+}
+const recapWhen = (ev) => (ev.start_on === ev.end_on ? nb(short(ev.start_on)) : `${nb(short(ev.start_on))} to ${nb(short(ev.end_on))}`);
+const recapCost = (ev) => {
+  if (ev.free) return "Free";
+  if (ev.free_with) return e(ev.free_with);
+  if (ev.cost_label) return e(ev.cost_label);
+  return priced(ev) ? `<span class="holiday-nowrap">${range(ev)}</span><small>read ${nb(short(priceReadOn(ev)))}</small>` : "No price read";
+};
+function recapSection(city, r, slug) {
+  const rows = r.list.map((ev) => {
+    const src = (ev.sources ?? []).find((s) => s.url);
+    const name = src ? `<a href="${e(src.url)}">${e(ev.table_name ?? ev.name)}</a>` : e(ev.table_name ?? ev.name);
+    return `              <tr><th scope="row">${name}<small>${e(ev.table_place ?? ev.place)}</small><small class="holiday-when-inline">${recapWhen(ev)}</small></th><td class="holiday-when">${recapWhen(ev)}</td><td class="holiday-cost">${recapCost(ev)}</td></tr>`;
+  }).join("\n");
+  return `      <section id="holiday-answer" class="container answer-box" aria-label="The short answer" data-past-season>
+        ${r.paid.length ? `<p class="holiday-answer-figure"><span>${r.year} paid outings: tickets for 4, per outing</span><strong>≈ $${r.low}${r.high > r.low ? ` to $${r.high}` : ""}</strong><small>estimate from ${r.paid.length} official prices, read ${nb(short(r.readFirst))} to ${nb(short(r.readLast))}, ${r.readLast.slice(0, 4)}.${r.unpriced ? ` ${r.unpriced} more had no price, so the top may be higher.` : ""} Tax, parking, food extra.</small></p>` : ""}
+        <ul>
+          <li><strong>What ran:</strong> ${r.total} outings, ${nb(short(r.first))} to ${nb(short(r.last))}; ${r.free} free. <a href="#holiday-past-title">See the list</a></li>
+          <li><strong>Next December:</strong> we add new dates here once organizers post them.</li>
+${r.maybeOpen.length ? `          <li><strong>May still be open:</strong> ${r.maybeOpen.map((ev) => { const src = (ev.sources ?? []).find((x) => x.url); return src ? `<a href="${e(src.url)}">${e(ev.table_name ?? ev.name)}</a>` : e(ev.table_name ?? ev.name); }).join("; ")}. No end date was posted when we read ${r.maybeOpen.length === 1 ? "it" : "them"}; check before you go.</li>\n` : ""}          <li><strong>This winter instead:</strong> <a href="${e(city.things_href ?? `../things-to-do/${slug}-with-kids.html`)}">${e(city.things_label ?? `Things to do in ${city.place} with kids`)}</a>, all year</li>
+        </ul>
+      </section>
+      <section class="container page-section" aria-labelledby="holiday-past-title" data-past-season>
+        <h2 id="holiday-past-title">What ran in ${r.year}, free first</h2>
+        <div class="holiday-table-wrap">
+          <table class="holiday-table holiday-table-city${city.table_wide_names ? " holiday-table-names" : ""}">
+            <caption><span>Family of 4: ${e(city.party)}. Past prices as we read them on the date shown, not quotes for next year. Travel and food not counted.</span></caption>
+            <thead><tr><th scope="col">Outing</th><th scope="col">Dates</th><th scope="col">Tickets for 4</th></tr></thead>
+            <tbody>
+${rows}
+            </tbody>
+          </table>
+        </div>
+      </section>
+`;
+}
 function costCell(ev, today) {
   // free_note: a short caveat that must travel with "Free" (for example sold out ahead).
   if (soldOut(ev, today)) return `Sold out<small>${e(ev.sold_out.note)}</small>`;
@@ -708,8 +760,11 @@ export function holidayCityPage(slug, data = holidayCitiesData(), today = easter
   const sensoryOpen = events.some((ev) => ev.sensory_until && today <= ev.sensory_until);
   // end_unconfirmed: end_on is only our listing window, so never say the event is over.
   const november = events.filter((ev) => !ev.end_unconfirmed && ["10", "11"].includes(ev.end_on.slice(5, 7)));
-  const h1 = events.length ? `Christmas in ${place} With Kids: ${count}${paidMode ? " and What They Cost a Family of 4" : ""}` : `Christmas in ${place} With Kids`;
-  const lead = !events.length ? "This season's events have ended. We update this page when organizers publish their next dates."
+  // G23 row 1 (seasonal calendar lifecycle): once every outing has ended, the page keeps the season as a dated record (what ran, when,
+  // and the ticket cost for 4 as last read) instead of an empty page; no next-season dates until organizers post them.
+  const recap = events.length ? null : pastSeason(city);
+  const h1 = events.length ? `Christmas in ${place} With Kids: ${count}${paidMode ? " and What They Cost a Family of 4" : ""}` : recap ? `Christmas in ${place} With Kids: What Ran in ${recap.year} and What It Cost` : `Christmas in ${place} With Kids`;
+  const lead = !events.length ? (recap ? `The ${recap.year} season is over${recap.maybeOpen.length ? " for most outings" : ""}. Every outing we tracked, its dates and its ticket cost for 4, as we read it. Use it to plan next December.` : "This season's events have ended. We update this page when organizers publish their next dates.")
     : (paidMode ? "Dates, what's free and ticket costs for 2 adults and 2 kids." : "Dates and what's free. Check each organizer's page for current ticket prices.");
   const shownHighlights = new Set(city.answer_free_skip_highlights ? (city.highlights ?? []).filter((h) => highlightOn(h, today)).map((h) => h.id) : []);
   // answer_free_first (city): outings the Free line names first. answer_skip_on (event): days it is closed, so never named then.
@@ -877,7 +932,7 @@ ${also.length ? `      <section class="container page-section" aria-labelledby="
         <h2 id="holiday-also-title">More to look up</h2>
         <p>${also.some((i) => i.source_url) ? "Unless a line names its own source, dates" : "Dates"} from the <a href="${e(city.also.source_url)}">${e(city.also.source_label)}</a>, ${e(city.also.source_note)}, read ${short(city.also.observed_on)}. It lists no prices for these, and we haven't checked ${also.some((i) => i.source_url) ? "those lines" : "them"} further.</p>
         <ul class="holiday-picks">${also.map((i) => `<li>${e(i.text)}${i.source_url ? ` (<a href="${e(i.source_url)}">${e(i.source_label)}</a>, read ${short(i.observed_on)})` : ""}</li>`).join("")}</ul>
-      </section>\n` : ""}` : ""}      <section class="container page-section" aria-labelledby="holiday-more-title">
+      </section>\n` : ""}` : recap ? recapSection(city, recap, slug) : ""}      <section class="container page-section" aria-labelledby="holiday-more-title">
         <h2 id="holiday-more-title">Planning the rest of the trip</h2>
         <ul class="holiday-picks">
           <li><a href="${e(city.things_href ?? `../things-to-do/${slug}-with-kids.html`)}">${e(city.things_label ?? `Things to do in ${city.place} with kids`)}</a>, all year</li>
@@ -894,8 +949,8 @@ ${[...(city.snow_links ?? []), ...(city.related_links ?? [])].map(([href, label,
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>${paidMode && city.seo_title ? e(city.seo_title) : paidMode ? `${e(city.short)} Christmas With Kids: Events and Family of 4 Cost` : events.length ? `${e(city.short)} Christmas With Kids: Dates and What's Free` : `${e(city.short)} Christmas With Kids | Family Tripwise`}</title>
-    <meta name="description" content="${events.length ? `Christmas events in ${e(city.place)} with kids: dates, what's free${paidMode ? ", ticket cost for a family of 4" : ""}, ages${sensoryOpen ? " and sensory sessions" : ""}, from pages we read and date.` : `Christmas in ${e(city.place)} with kids. This season has ended; we update this page when organizers publish their next dates.`}">
+    <title>${paidMode && city.seo_title ? e(city.seo_title) : paidMode ? `${e(city.short)} Christmas With Kids: Events and Family of 4 Cost` : events.length ? `${e(city.short)} Christmas With Kids: Dates and What's Free` : recap ? `${e(city.short)} Christmas With Kids: ${recap.year} Dates and Costs for 4` : `${e(city.short)} Christmas With Kids | Family Tripwise`}</title>
+    <meta name="description" content="${events.length ? `Christmas events in ${e(city.place)} with kids: dates, what's free${paidMode ? ", ticket cost for a family of 4" : ""}, ages${sensoryOpen ? " and sensory sessions" : ""}, from pages we read and date.` : recap ? `Christmas in ${e(city.place)} with kids: the ${recap.total} outings of the ${recap.year} season, their dates, what was free and the ticket cost for a family of 4 as we read it.` : `Christmas in ${e(city.place)} with kids. This season has ended; we update this page when organizers publish their next dates.`}">
     <link rel="canonical" href="${url}">
     <link rel="stylesheet" href="../styles.css">
 ${markupEvents(city, today).map((ev) => `    ${jsonLdScript(eventJsonLd(ev, url))}\n`).join("")}  </head>

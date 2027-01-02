@@ -285,9 +285,9 @@ ${[rain.likely.length ? `<strong>Rain likely:</strong> ${e(list(rain.likely.map(
     : [amount("new_24") ? `${amount("new_24")} past 24 h` : "", amount("new_48") ? `${amount("new_48")} past 48 h` : "", baseText].filter(Boolean);
   if (!parts.length) return "";
   // A day-old read says so, like the open tile (persona P3 12-29).
-  // (The tile keeps ≤30 words: "yesterday" replaces the date.)
+  // "yesterday" plus the date: with S8 the open tile and its date are gone, so this is the tile's only dated read (site-quality dated_sources, Tamarack 01-02).
   const day = ageDays(live.read_et.date, today) === 1 ? "yesterday" : short(live.read_et.date);
-  return `${parts.join(" · ")} (read ${day === "yesterday" ? `yesterday ${localTime(live.read_at, r)} ${zoneLabel(r)}` : `${localTime(live.read_at, r)} ${zoneLabel(r)} ${day}`})`;
+  return `${parts.join(" · ")} (read ${day === "yesterday" ? `yesterday ${localTime(live.read_at, r)} ${zoneLabel(r)} ${short(live.read_et.date)}` : `${localTime(live.read_at, r)} ${zoneLabel(r)} ${day}`})`;
 }
   function resortStatus(r, today) {
   const nb = (iso) => short(iso).replace(" ", "\u00a0");

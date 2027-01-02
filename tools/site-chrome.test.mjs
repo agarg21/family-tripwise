@@ -117,7 +117,8 @@ test("shared chrome styles outrank page stylesheets' h2/ul/li rules and align wi
 });
 
 test("G17: every guide page of a holiday city links its holiday guide right under the first photo", async () => {
-  const { destinations, holidayGuides, NO_HOLIDAY_NUDGE } = await import("./page-generation/site-chrome.mjs");
+  const { destinations, holidayGuides, NO_HOLIDAY_NUDGE, holidayNudgeOn } = await import("./page-generation/site-chrome.mjs");
+  const on = holidayNudgeOn();
   const { readFileSync, existsSync } = await import("node:fs");
   const cities = holidayGuides.filter((g) => g[2]);
   assert.equal(cities.length, 8);
@@ -128,6 +129,7 @@ test("G17: every guide page of a holiday city links its holiday guide right unde
     for (const [guide] of city.guides) {
       if (NO_HOLIDAY_NUDGE.has(guide)) { assert.ok(!readFileSync(new URL(`../site/${guide}`, import.meta.url), "utf8").includes("holiday-nudge"), guide); continue; }
       const html = readFileSync(new URL(`../site/${guide}`, import.meta.url), "utf8");
+      if (!on) { assert.ok(!html.includes("holiday-nudge"), guide); continue; }
       assert.match(html, new RegExp(`</figure><p class="holiday-nudge">Coming for the holidays\\? <a href="\\.\\./${path}">`), guide);
     }
   }
@@ -186,4 +188,15 @@ test("D64 sprint resort pages link up to 12 nearby resorts and the all-resorts h
     assert.ok((related.match(/<li>/g) ?? []).length <= 12, path);
     assert.ok(all.includes(`href="./${path.replace("ski/", "")}"`), `hub misses ${path}`);
   }
+});
+
+test("the holiday line shows through CHRISTMAS_UNTIL and is removed after it, even from pages that already carry it", async () => {
+  const { addHolidayLink, CHRISTMAS_UNTIL, destinations, holidayGuides, NO_HOLIDAY_NUDGE } = await import("./page-generation/site-chrome.mjs");
+  const city = destinations.find((d) => d.name === holidayGuides.find((g) => g[2])[2]);
+  const path = city.guides.map(([p]) => p).find((p) => !NO_HOLIDAY_NUDGE.has(p));
+  const page = '<main id="main"><figure><img alt=""></figure><p>Body</p></main>';
+  const during = addHolidayLink(page, path, CHRISTMAS_UNTIL);
+  assert.match(during, /<\/figure><p class="holiday-nudge">Coming for the holidays\?/);
+  assert.equal(addHolidayLink(page, path, "2027-01-04"), page);
+  assert.equal(addHolidayLink(during, path, "2027-01-04"), page);
 });

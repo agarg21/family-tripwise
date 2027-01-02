@@ -70,7 +70,8 @@ test("sources: one primary, https, read before publishing, linked on the page wi
       assert.ok(x.read_on <= easternDate(new Date(s.updated_at)), `${s.slug}: ${x.id} read after the update time`);
       assert.ok(html.includes(`href="${x.url.replaceAll("&", "&amp;")}"`), `${s.slug}: ${x.id} not linked`);
     }
-    assert.equal(s.sources.find((x) => x.primary).read_on, easternDate(new Date(s.published_at)), `${s.slug}: the primary page is read the day the story is published`);
+    // A later update that re-reads the primary page carries the new read date.
+    assert.ok([s.published_at, s.updated_at].some((at) => s.sources.find((x) => x.primary).read_on === easternDate(new Date(at))), `${s.slug}: the primary page is read the day the story is published or updated`);
   }
 });
 

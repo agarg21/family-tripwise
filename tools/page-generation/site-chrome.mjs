@@ -186,7 +186,12 @@ export const NO_HOLIDAY_NUDGE = new Set(["ski/seven-springs-conditions.html", "s
 // D64 (persona and design reviews 11-29): every conditions page, eastern ones too, drops the NYC holiday line and lists ski pages, not city guides.
 
 // One quiet line directly under the page's first photo, on the guide pages of a city with a holiday guide.
-export function addHolidayLink(html, path) {
+// After the holiday weekend (CHRISTMAS_UNTIL) the line leaves every page, including static pages that already carry it
+// (HOLDS 01-02: "Coming for the holidays? Christmas..." read as stale in January). FT_BUILD_DATE previews a later day.
+export const buildDay = () => process.env.FT_BUILD_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+export const holidayNudgeOn = (today = buildDay()) => today <= CHRISTMAS_UNTIL;
+export function addHolidayLink(html, path, today = buildDay()) {
+  if (!holidayNudgeOn(today)) return html.replace(/<p class="holiday-nudge">.*?<\/p>/, "");
   if (NO_HOLIDAY_NUDGE.has(path)) return html;
   const city = destinationFor(path);
   const guide = city && holidayGuides.find(([, , name]) => name === city.name);

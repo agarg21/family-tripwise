@@ -31,10 +31,10 @@
       "source_sig": "760b3cb707bfd131",
       "status": "ok",
       "headline": "Find The Best Deals For Your Pack",
-      "signal_hash": "fe4c53944bf6eb68725c213ac93e3357",
-      "set_hash": "d888fe6d2b1776c5acaf34778ffe87af",
+      "signal_hash": "943078d5d37fe6bd040cc72b07e8530a",
+      "set_hash": "44a0311a703ec843d5238022a09b077c",
       "signal": [
-        "Early New Year's BOGO Sale",
+        "New Year's BOGO Sale",
         "get one free!",
         "Book your next getaway and save on your stay.",
         "View Deal",
@@ -52,9 +52,9 @@
         "Flexible installments as low as 0% APR",
         "Always Free. Always Fun."
       ],
-      "line_hashes": "c7559ffe 42e241f7 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 99b90ca8 f565e80d 4050982d bc5b2d76",
+      "line_hashes": "3ef42c15 42e241f7 3c7d8c60 e65c0479 6196e3c2 42420030 d2e4bd0b a912d000 533e7ff8 169b8fe4 fdf55a91 1c9ab0c6 75ffb9bb 99b90ca8 f565e80d 4050982d bc5b2d76",
       "first_seen_at": "2026-10-29T18:59:48.008Z",
-      "changed_at": "2027-01-01T11:25:16.484Z"
+      "changed_at": "2027-01-02T07:50:26.349Z"
     },
     "beaches-specials": {
       "url": "https://www.beaches.com/specials/",

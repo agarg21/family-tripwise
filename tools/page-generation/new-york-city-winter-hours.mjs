@@ -44,9 +44,9 @@ export function newYorkHolidayWording(today = buildDay()) {
   const closed = ahead([XMAS, NEW_YEAR], today).join(" and ");
   const when = mondays.length === 2 ? "Dec 21 and 28" : mondays.length ? "Dec 28" : "";
   return {
-    museum: `The Children's Museum is closed most Mondays${when ? `, including ${when}` : ""}. Strollers stay at its free check.${closed ? ` The museum and the Bronx Zoo are closed ${closed}.` : ""}`,
-    glance: today <= LAST_DAY ? " Coming by Jan 3? See the holiday hours below first." : "",
-    zoo: today <= LAST_DAY ? " On most days through Jan 3, go into the zoo by noon." : ""
+    museum: `The Children's Museum is closed most Mondays${when ? `, including ${when}` : ""}${mlkShown(today) ? " (open Mon Jan 18, MLK Day)" : ""}. Strollers stay at its free check.${closed ? ` The museum and the Bronx Zoo are closed ${closed}.` : ""}`,
+    glance: today <= LAST_DAY ? " Coming by Jan 3? See the holiday hours below first." : mlkShown(today) ? " Coming Jan 16 to 18? See the MLK weekend hours below first." : "",
+    zoo: today <= LAST_DAY ? " On most days through Jan 3, go into the zoo by noon." : mlkShown(today) ? " The zoo is closed Mon Jan 18 (MLK Day)." : ""
   };
 }
 
@@ -56,6 +56,7 @@ export function newYorkHolidayVenues(today = buildDay()) {
 }
 
 export function renderNewYorkHolidayHours(today = buildDay()) {
+  if (today > LAST_DAY) return renderNewYorkMlkHours(today);
   const unclear = ahead([["2026-12-24", "Dec 24"], ["2026-12-31", "Dec 31"]], today);
   return renderHoursBox({
     title: `New York City holiday hours, ${today < "2026-12-19" ? "Dec\u00a019 " : ""}to Jan\u00a03`,
@@ -70,5 +71,45 @@ export function renderNewYorkHolidayHours(today = buildDay()) {
     read: "Official pages read Dec 8 to 17, 2026.",
     sources,
     detail: `The Children's Museum and the Hall of Science post dates that match this year's weekdays but show no year.${today <= "2026-12-25" ? " The Hall of Science lists the holidays it opens, and Dec 25 isn't among them." : ""} Top of the Rock lists 8 a.m. to midnight daily. Monday and Tuesday closings come from each place's usual week.`
+  });
+}
+
+// MLK weekend, Sat Jan 16 to Mon Jan 18, 2027 (NYC public schools closed Jan 18). Shown Jan 4 to Jan 18, then gone.
+// Evidence: docs/research/new-york-city-mlk-weekend-hours-2027-01-02.md.
+const MLK_FROM = "2027-01-04";
+const MLK_LAST = "2027-01-18";
+const mlkShown = (today) => today >= MLK_FROM && today <= MLK_LAST;
+const mlkVenues = [
+  { venue: "Museum of Natural History", hours: "10 to 5:30", note: (today) => today <= "2027-01-16" ? "Open till 8 on Sat Jan 16." : "", closed: "" },
+  { venue: "Children's Museum of Manhattan", hours: "10 to 5", note: () => "Open Mon Jan 18: it opens on federal holiday Mondays.", closed: "" },
+  { venue: "Intrepid Museum", hours: "10 to 5", note: () => "Last entry at 4. Open every day in winter, holidays too.", closed: "" },
+  { venue: "New York Hall of Science, Queens", hours: "10 to 5", note: () => "Last entry at 4. Open Mon Jan 18, one of the school holidays it lists.", closed: "" },
+  { venue: "Bronx Zoo", hours: "10 to 4:30", note: () => "Open Sat and Sun.", closed: "Closed Mon Jan 18 (MLK Day)." },
+  { venue: "Transit Museum, Brooklyn", hours: "10 to 4", note: () => "Open Wednesday to Sunday.", closed: "Closed Mon Jan 18." }
+];
+const mlkSources = [
+  ["Children's Museum visitor guidelines", "https://cmom.org/visit/visitor-guidelines/", "Jan 2"],
+  ["Museum of Natural History hours", "https://www.amnh.org/plan-your-visit/hours", "Jan 2"],
+  ["Intrepid visitor information", "https://intrepidmuseum.org/plan-your-visit/visitor-information", "Jan 2"],
+  ["New York Hall of Science visit page", "https://nysci.org/visit", "Jan 2"],
+  ["Bronx Zoo hours and rates", "https://bronxzoo.com/plan-your-visit/hours-and-rates", "Jan 2"],
+  ["Transit Museum: know before you visit", "https://www.nytransitmuseum.org/know-before-you-visit/", "Jan 2"],
+  ["NYC public schools 2026-27 calendar (PDF)", "https://www.schools.nyc.gov/docs/default-source/sections/calendar/2026-27-school-year-calendar.pdf", "Dec 27"]
+];
+
+export function newYorkMlkVenues(today = buildDay()) {
+  if (!mlkShown(today)) return [];
+  return mlkVenues.map(({ venue, hours, note, closed }) => ({ venue, hours, note: note(today), closed }));
+}
+
+export function renderNewYorkMlkHours(today = buildDay()) {
+  return renderHoursBox({
+    title: "New York City MLK weekend hours, Jan\u00a016 to 18",
+    first: [["Mon Jan 18 (MLK Day, no school):", "pick Natural History, the Children's Museum or the Hall of Science. The Intrepid is open too; we'd pick it for ages 6 and up. The Bronx Zoo and the Transit Museum are closed."]],
+    rows: newYorkMlkVenues(today),
+    notConfirmed: "MLK weekend hours for the Statue of Liberty ferry and Top of the Rock; we haven't checked them. Check their pages first.",
+    read: "Venue pages read Jan 2, 2027.",
+    sources: mlkSources,
+    detail: "The Natural History and Hall of Science pages print these dates without a year; the weekdays match 2027. The Transit Museum lists no MLK Day opening, so Monday follows its usual week."
   });
 }

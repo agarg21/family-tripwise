@@ -1,11 +1,11 @@
 {
   "slug": "florida-free-museum-day-january-4-2027",
   "topic": "Florida",
-  "headline": "30 Florida museums plan free entry for Floridians on Monday, Jan 4, 2027",
+  "headline": "42 Florida museums plan free entry for Floridians on Monday, Jan 4, 2027",
   "title": "Florida Free Museum Day, Jan 4, 2027: Who Gets In Free",
-  "description": "30 Florida museums plan free entry for Floridians on Monday, January 4, 2027. Who gets in, and what a family of 4 saves at 5 kid-friendly ones.",
+  "description": "42 Florida museums plan free entry for Floridians on Monday, January 4, 2027. Who gets in, and what a family of 4 saves at 5 kid-friendly ones.",
   "published_at": "2026-12-30T07:53:00-05:00",
-  "updated_at": "2026-12-30T07:53:00-05:00",
+  "updated_at": "2027-01-02T07:43:00-05:00",
   "ends_on": "2027-01-04",
   "photo": {
     "slug": "florida-museum-shark-jaws-2024",
@@ -17,12 +17,12 @@
     ],
     "basis": "Wikimedia Commons date read by the photo search 2026-12-30: 2024-03-13"
   },
-  "what_changed": "30 museums and gardens are on the official list for a free day on Monday, January 4, 2027. The organizers say it is for Floridians. A few places are free for only part of the family.",
+  "what_changed": "Monday, January 4, 2027 is the One Florida Day of Learning, part of the new governor's inauguration. Its official list has 42 museums and gardens, up from 30 on December 30. The organizers say it is for Floridians. A few places are free for only part of the family.",
   "glance": [
     {
       "label": "Free day",
       "value": "Mon, Jan 4",
-      "note": "30 places listed as of December 30. The organizers say more will be added."
+      "note": "42 places listed as of January 2."
     },
     {
       "label": "Florida family of 4 saves",
@@ -32,7 +32,7 @@
     {
       "label": "Extra limits at",
       "value": "4 places",
-      "note": "Florida Aquarium and Tampa Bay History Center: 1 adult and 1 child. IMAG: kids only. Edison and Ford: Lee County residents."
+      "note": "Florida Aquarium and Tampa Bay History Center: 1 adult and 1 child. IMAG science center, Fort Myers: kids only. Edison and Ford: Lee County residents."
     }
   ],
   "prices": {
@@ -69,15 +69,15 @@
         "$50.50"
       ]
     ],
-    "after": "For 2 adults and 2 kids aged 4 to 12. Fort Lauderdale prices are for booking online and include an IMAX film, which the free day may not. The $93 is for South Florida residents, and families in counties near Naples pay $72 there."
+    "after": "For 2 adults and 2 kids aged 4 to 12. Fort Lauderdale prices are for booking online and include an IMAX film, which the free day may not. The $93 is for South Florida residents, and Naples is $72 if you live in a nearby county."
   },
   "places": {
-    "title": "All 30 places by area",
-    "intro": "They run from Pensacola to Key West, with 10 around Tampa Bay, 3 in the Orlando area and 3 from Miami to West Palm Beach.",
+    "title": "All 42 places by area",
+    "intro": "They run from Pensacola to Key West, with 11 around Tampa Bay.",
     "rows": [
       [
-        "St. Petersburg and Dunedin",
-        "The Dalí (Florida residents), Florida Holocaust Museum, The James Museum, St. Petersburg Museum of History, Woodson African American Museum, Dunedin Fine Art Center"
+        "St. Petersburg, Clearwater and Dunedin",
+        "The Dalí (Florida residents), Florida Holocaust Museum, The James Museum, St. Petersburg Museum of History, Woodson African American Museum, Curtis Elementary School History Museum (new), Dunedin Fine Art Center"
       ],
       [
         "Tampa and Apollo Beach",
@@ -88,8 +88,8 @@
         "Ringling Museum of Art, Marie Selby Botanical Gardens"
       ],
       [
-        "Fort Myers and Naples",
-        "Edison and Ford Winter Estates (Lee County residents), IMAG (kids only), Golisano Children's Museum (Florida residents)"
+        "Fort Myers, Naples and Punta Gorda",
+        "Edison and Ford Winter Estates (Lee County residents), IMAG (kids only), Golisano Children's Museum (Florida residents), Blanchard House Museum (new)"
       ],
       [
         "Orlando area",
@@ -97,32 +97,32 @@
       ],
       [
         "Miami to West Palm Beach",
-        "Haitian Heritage Museum (with a tour), Museum of Discovery and Science, Johnson Palm Beach County History Museum"
+        "Haitian Heritage Museum (with a tour), Museum of Discovery and Science, Samuel F. Morrison Research Library in Fort Lauderdale (new), Spady Cultural Heritage Museum in Delray Beach (new), Johnson Palm Beach County History Museum"
       ],
       [
         "Key West",
         "Mel Fisher Maritime Museum, Key West Museum of Art and History"
       ],
       [
-        "Northeast coast",
-        "MOSH in Jacksonville (planetarium shows at a library branch), Amelia Island Museum of History, ACCORD museum in St. Augustine, Ormond Memorial Art Museum"
+        "East coast, Jacksonville to Vero Beach",
+        "MOSH in Jacksonville (planetarium shows at a library branch), Amelia Island Museum of History, ACCORD museum and Lincolnville African American Museum (new) in St. Augustine, Ormond Memorial Art Museum, Howard Thurman Historic Home in Daytona Beach (new), Mary S. Harrell Black Heritage Museum in New Smyrna Beach (new), Harry T. and Harriette V. Moore Cultural Center in Mims (new), Gifford Historical Museum in Vero Beach (new)"
       ],
       [
         "Gainesville, Tallahassee, Pensacola",
-        "Florida Museum of Natural History, Tallahassee Museum, National Naval Aviation Museum (always free)"
+        "Florida Museum of Natural History, Cotton Club Museum (new), Tallahassee Museum, National Naval Aviation Museum (always free), Ella Jordan Museum (new), Chappie James Museum (new)"
       ]
     ]
   },
   "means": [
     "<strong>Visiting from another state?</strong> Most listings give no residency rule, but the list as a whole is for Floridians. The Dalí and the Naples children's museum say Florida residents only. Call before you go.",
+    "<strong>12 places are new since December 30,</strong> marked in the list above. Each is open 10 a.m. to 3 p.m. Several are African American history museums.",
     "<strong>Glazer Children's Museum is open on January 4,</strong> though it closes most school-year Mondays.",
-    "<strong>The Florida Aquarium is only half free.</strong> It covers 1 adult and 1 child per family, so the other 2 people need tickets, and parking is extra. Tampa Bay History Center's listing sets the same limit. At IMAG in Fort Myers, only kids are free.",
-    "<strong>Some are free anyway.</strong> The National Naval Aviation Museum always is, and Dunedin Fine Art Center is free every Monday.",
-    "<strong>Why this day?</strong> It is one of the events for the new Florida governor's inauguration. If the list and a museum disagree, go by the museum."
+    "<strong>The Florida Aquarium is only half free.</strong> It covers 1 adult and 1 child per family. The other 2 people need tickets, and parking is extra. Tampa Bay History Center sets the same limit.",
+    "<strong>Some are free anyway.</strong> The National Naval Aviation Museum always is, and Dunedin Fine Art Center is free every Monday."
   ],
   "do": [
     {
-      "text": "<strong>Check the hours</strong> on the <a href=\"https://oneflorida.com/day-of-learning/\">official list</a> (we read it December 30). Some places open for only 2 to 4 hours.",
+      "text": "<strong>Check the hours</strong> on the <a href=\"https://oneflorida.com/day-of-learning/\">official list</a> (we read it January 2). Some places open for only 2 to 4 hours. If a museum says something different, go by the museum.",
       "until": "2027-01-04"
     },
     {
@@ -139,8 +139,8 @@
     }
   ],
   "not_affected": [
-    "Theme parks: none is on the list.",
-    "Any other day: each museum's usual prices apply."
+    "Visitors from other states: the list is for Floridians.",
+    "Theme parks: none is on the list."
   ],
   "links": [
     [
@@ -153,7 +153,7 @@
       "id": "list",
       "name": "One Florida Day of Learning, official list",
       "url": "https://oneflorida.com/day-of-learning/",
-      "read_on": "2026-12-30",
+      "read_on": "2027-01-02",
       "primary": true
     },
     {
@@ -194,6 +194,21 @@
     }
   ],
   "facts": [
+    {
+      "says": "Added places, hours (Pensacola ones in Central time)",
+      "quote": "10 a.m.–3 p.m. ET",
+      "source": "list"
+    },
+    {
+      "says": "Added place: African American history",
+      "quote": "Lincolnville African American Museum",
+      "source": "list"
+    },
+    {
+      "says": "Added place: African American history",
+      "quote": "Mary S. Harrell Black Heritage Museum",
+      "source": "list"
+    },
     {
       "says": "The day",
       "quote": "On Monday, January 4, 2027, celebrate the One Florida Inauguration",
@@ -432,11 +447,22 @@
   ],
   "computed": [
     {
+      "value": "42",
+      "how": "museum listings counted on the official page, January 2, 2027",
+      "dates": [
+        "01-02"
+      ]
+    },
+    {
       "value": "30",
-      "how": "museum listings counted on the official page, December 30, 2026",
+      "how": "museum listings counted on the same page, December 30, 2026",
       "dates": [
         "12-30"
       ]
+    },
+    {
+      "value": "11",
+      "how": "places in St. Petersburg (5), Clearwater (1), Dunedin (1), Tampa (3) and Apollo Beach (1) = 11"
     },
     {
       "value": "111.80",
@@ -464,7 +490,7 @@
     },
     {
       "value": "10",
-      "how": "places in St. Petersburg (5), Dunedin (1), Tampa (3) and Apollo Beach (1)"
+      "how": "opening time of the 12 added places, 10 a.m. to 3 p.m."
     },
     {
       "value": "100",
@@ -484,11 +510,11 @@
     },
     {
       "value": "3",
-      "how": "places in the Orlando area (Orlando, Apopka, Tavares); places from Miami to West Palm Beach"
+      "how": "places in the Orlando area (Orlando, Apopka, Tavares)"
     },
     {
       "value": "5",
-      "how": "rows in the table"
+      "how": "rows in the table; places from Miami to West Palm Beach (Miami 1, Fort Lauderdale 2, Delray Beach 1, West Palm Beach 1)"
     },
     {
       "value": "2",
@@ -500,7 +526,7 @@
     },
     {
       "value": "12",
-      "how": "kids aged 4 to 12, the ages that fit every price in the table"
+      "how": "kids aged 4 to 12, the ages that fit every price in the table; 42 - 30 = 12 places added"
     }
   ],
   "after": "this free day was January 4, 2027. Check each museum's site for its next one.",
