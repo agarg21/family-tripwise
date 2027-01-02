@@ -89,3 +89,5 @@ Moved out of `ops/OWNER.md` on 2026-12-27 at the owner's request ("lets archive,
 - D92 (12-31): Approved (page lane): one car-seats-on-planes guide; Alaska as the fifth baby airline, in place of United (docs/plan/scale-tracks-2026-12-29.md). (both live 12-31)
 - D82 (12-28): Approved: research only on family-only hotel reviews (docs/plan/family-reviews-research-2026-12.md; R4). (research done 1-1, docs/research/family-reviews-sources-2027-01-01.md)
 - D85 (12-28): Approved: 5 review rules (AGENTS). (still in force; text in AGENTS.md)
+- D86 (12-29): Approved: ski morning read (S7). (still in force; in AGENTS.md)
+- D94 (1-1): Approved: index requests for new pages as they ship (owner session; log in scale-tracks). (still in force; owner session only)

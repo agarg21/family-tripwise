@@ -6,7 +6,7 @@ today: 2027-01-02 transactions=9
 run: {id: 2027-01-02T13:04:16Z, started_at: 2027-01-02T13:04:16Z}
 last_public_release: 28f00752 01-02 11Z G05 Jan 3 sweep (posts, reel name fix, JetBlue line); before: 831ef908 Boston ski statuses
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
-  S8 rest: branch q/S8 (f482cb0b; all 85 pages; tests/QA/browser-check 84 pages clean; integrity PASS_WITH_P3 (cycle 2, P2 hand descriptions fixed); persona 3.83 PASS, all clarity 4). HELD: design 3.86 < 4.0 on the average only (imagery 3 = template has no photos, old; pilot scored 4.0). Owner ask in ops/runs 01-02 01Z. Release on owner yes naming 3.86 (D85.4) or after photos.
+  S8 rest: branch q/S8 (f482cb0b; all 85 pages; tests/QA/browser-check 84 pages clean; integrity PASS_WITH_P3 (cycle 2, P2 hand descriptions fixed); persona 3.83 PASS, all clarity 4). NO LONGER HELD: owner said yes naming 3.86 on 01-02 06:12 ET (D96). Merge main, regenerate, test, release FIRST in the next run.
 
 ## Holds (what, unblock)
 - Mount Snow childcare Dec 26-31 line switches itself Jan 1 (until/after in resort-conditions.json); rehearsal Jan 1 and Jan 4 clean (12-31 11Z). Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.

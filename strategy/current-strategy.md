@@ -1,5 +1,7 @@
 # Family Tripwise Current Strategy (2026-10-27 → 2026-11-13)
 
+> From 2027-01-02 (owner D97), what each page category is for, its current call and the running experiments are in `docs/plan/portfolio.md`. It wins over the priorities below where they differ.
+
 The previous long-form strategy is frozen at `archive/2026-10/strategy/current-strategy.md`; `strategy/seo-doctrine.md` and `strategy/content-principles.md` still apply.
 
 ## Goal for this cycle
