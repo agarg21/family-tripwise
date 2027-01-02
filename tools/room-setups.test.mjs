@@ -230,8 +230,22 @@ test("Las Vegas rooms-for-5: 4 cheapest shown, the other 6 folded (list over 5)"
 });
 test("Las Vegas: all-hotels table says how it differs from the rooms-for-5 table; Chicago does not change", () => {
   const lv = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("las-vegas")), "2027-01-02");
-  assert.match(lv, /Every hotel, with its family room, including the 2 without a room for 5\./);
+  assert.match(lv, /Every hotel, with its family room, including the 2 that don't list a room for 5\./);
   assert.match(lv, /One-night prices come last\.<\/caption>/);
   const chi = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("chicago")), "2027-01-02");
   assert.doesNotMatch(chi, /Every hotel, with its family room|One-night prices come last\.<\/caption>/);
+});
+test("San Diego rooms page answers rooms for 5 (G24, 2027-01-02): 7 hotels, 4 shown, 3 folded, no fee column", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("san-diego")), "2027-01-02");
+  const at = html.indexOf('id="rooms-for-5"'), sec = html.slice(at, html.indexOf("</section>", at));
+  assert.ok(at > 0 && at < html.indexOf('id="compare"'));
+  assert.match(html, /href="#rooms-for-5">7 hotels/);
+  assert.match(sec, /<summary>3 more San Diego hotels with a room for 5<\/summary>/);
+  assert.doesNotMatch(sec, /Hotel fee/);
+  assert.doesNotMatch(html, /id="sleeps5"/);
+});
+test("San Diego all-hotels intro says 8 don't list a room for 5 (not that they have none)", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("san-diego")), "2027-01-02");
+  assert.match(html, /including the 8 that don't list a room for 5\./);
+  assert.doesNotMatch(html, /without a room for 5/);
 });
