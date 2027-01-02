@@ -3,9 +3,10 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2027-01-01 transactions=17
-run: {id: 2027-01-02T01:04:08Z, started_at: 2027-01-02T01:04:08Z}
+run: none
 last_public_release: 59e96220 01-02 00Z S8 pilot (5 ski pages: no "Check the resort" box; no-status titles); before: ac619c8a LV teens sources
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
+  S8 rest: branch q/S8 (f482cb0b; all 85 pages; tests/QA/browser-check 84 pages clean; integrity PASS_WITH_P3 (cycle 2, P2 hand descriptions fixed); persona 3.83 PASS, all clarity 4). HELD: design 3.86 < 4.0 on the average only (imagery 3 = template has no photos, old; pilot scored 4.0). Owner ask in ops/runs 01-02 01Z. Release on owner yes naming 3.86 (D85.4) or after photos.
 
 ## Holds (what, unblock)
 - Mount Snow childcare Dec 26-31 line switches itself Jan 1 (until/after in resort-conditions.json); rehearsal Jan 1 and Jan 4 clean (12-31 11Z). Same week: LV Tahiti Village pool "back Jan 4" (3 pages), NYC Christmas Met Jan 6.
@@ -35,5 +36,5 @@ active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check c
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-02 01Z run (Jan 1 ET): S8 widened to every ski page on q/S8 (f482cb0b), not released: design average 3.86 (imagery 3, old no-photo template) under 4.0; integrity PASS_WITH_P3, persona 3.83 PASS. Owner ask: release anyway? NEXT: owner answer; G05/G23 row 1/Carnival/1b Jan 2; S7 9:10-9:45 ET; S3 re-review.
 - 01-02 00Z run (Jan 1 ET): S8 pilot live 59e96220 (Winter Park, Okemo, Beech Mountain, Alta, Sugarbush): with no count/status today the "Check the resort" box is gone, an "Open lifts today: see <Resort>'s snow report" line leads the answer box; 4 on the 7-day no-status list (44 pages) lost "Open Today" from title/description. Integrity PASS_WITH_P3, persona 3.92 PASS (cycle 2), design 4.0 PASS_WITH_P3 (cycle 2). NEXT: S8 rest; G05/G23 row 1/Carnival/1b Jan 2; S7 9:10-9:45 ET; S3 re-review.
-- 01-01 23Z run (Jan 1 ET): S3 webcams-up built on q/S3 (22 pages), not released: persona FAIL (thin-data pages answer "Check the resort": clarity 2, D85.2) + P2 night repetition. S7 D86 labels wait for the first 09:10-09:45 morning read (none Jan 1: cron late, no run in window). NEXT: G05/G23 row 1/Carnival/1b Jan 2; S7 dispatch 9:10-9:45 ET; S3 re-review.
