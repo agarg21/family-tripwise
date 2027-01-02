@@ -261,3 +261,15 @@ test("Boston rooms page answers rooms for 5 (G24, 2027-01-02): 2 hotels, no fold
   assert.match(html, /href="#rooms-for-5"/);
   assert.ok(html.indexOf('>Sleeps 5+<') < html.indexOf('>Kitchen<'), "Sleeps 5+ chip sits second, on the first phone screen");
 });
+test("Washington DC rooms page answers rooms for 5 (G24, 2027-01-02): 3 hotels, no fold, no fee column", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("washington-dc")), "2027-01-02");
+  const at = html.indexOf('id="rooms-for-5"'), sec = html.slice(at, html.indexOf("</section>", at));
+  assert.ok(at > 0 && at < html.indexOf('id="compare"'));
+  assert.match(sec, /Which DC hotels have one room for 5\?/);
+  assert.match(sec, /3 of these 14 hotels list one room or suite for 5/);
+  assert.doesNotMatch(sec, /<details|Hotel fee|AKA White House|Watergate/);
+  assert.match(sec, /<td data-label="Most guests">5, no more than 4 adults \(hotel\)<\/td>/);
+  assert.match(html, /href="#rooms-for-5">3 hotels/);
+  assert.doesNotMatch(html, /id="sleeps5"/);
+  assert.ok(html.indexOf('>Sleeps 5+<') < html.indexOf('>Kitchen<'), "Sleeps 5+ chip sits second");
+});
