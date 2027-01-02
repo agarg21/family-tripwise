@@ -56,6 +56,11 @@
           "outlet": "Gothamist",
           "url": "https://gothamist.com/news/andy-cohen-and-bill-de-blasio-hug-it-out-in-times-square-5-years-after-tv-rant",
           "published": "2027-01-01T16:44Z"
+        },
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/man-found-with-ammunition-near-times-square-guns-found-in-car/",
+          "published": "2027-01-02T04:27Z"
         }
       ],
       "first_seen": "2027-01-01T00:04Z",
@@ -82,7 +87,8 @@
         "2027"
       ],
       "score": 10,
-      "priority": "normal"
+      "priority": "normal",
+      "updated_at": "2027-01-02T05:04Z"
     },
     {
       "id": "t-1deb520f6e",
