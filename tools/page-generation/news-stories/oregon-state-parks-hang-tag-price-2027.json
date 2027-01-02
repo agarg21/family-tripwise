@@ -1,9 +1,9 @@
 {
   "slug": "oregon-state-parks-hang-tag-price-2027",
   "topic": "Oregon",
-  "headline": "Oregon state park hang tags rise $10 to $70 from Jan 1, 2027. The digital pass is still $60",
+  "headline": "Oregon's state park hang tag is $70 from Jan 1, 2027, up $10. The digital pass is still $60",
   "title": "Oregon State Park Pass 2027: Hang Tag $70, Digital $60",
-  "description": "Oregon's 12-month state park hang tag costs $10 more from January 1, 2027. The digital pass and day permits cost the same. Which one a family should buy.",
+  "description": "Oregon's 12-month state park hang tag costs $10 more from January 1, 2027. The digital pass and day permits didn't go up. Which one a family should buy.",
   "published_at": "2027-01-02T07:31:00-05:00",
   "updated_at": "2027-01-02T07:31:00-05:00",
   "photo": {
@@ -35,16 +35,16 @@
   },
   "means": [
     "<strong>Go digital and your cost doesn't change.</strong> You register up to two license plates, and both cars are covered for 365 days.",
-    "<strong>What the extra $10 buys:</strong> a hang tag can move to any car, such as a grandparent's.",
-    "<strong>A digital pass beats day permits on your 7th park day,</strong> for residents and visitors alike. A hang tag takes until the 8th. Visitors would pay $84 for seven day permits, or $75 for the digital pass.",
+    "<strong>The extra $10 covers printing and mailing.</strong> A hang tag moves from car to car, such as a grandparent's, with nothing to update. With the digital pass, you change the license plates in your online account.",
+    "<strong>Going 7 days or more in a year? Buy the digital pass.</strong> For fewer days, one-day permits cost the same or less. The hang tag pays off from day 8.",
     "<strong>A national parks pass won't cover you here.</strong> Neither will a Northwest Forest Pass or a Sno-Park permit."
   ],
   "do": [
-    "<strong>Only a few park days?</strong> Buy one-day permits. One is good all day at every Oregon state park that charges, such as Ecola, Silver Falls and Smith Rock.",
-    "<strong>Renting a car?</strong> Wait until you have the license plate number, then <a href=\"https://stateparks.oregon.gov/index.cfm?do=visit.parking\">buy the digital pass online</a>. It works at once.",
-    "<strong>Want the hang tag?</strong> Order it online or call <a href=\"tel:+18004525687\">800-452-5687</a>. Parks and stores no longer sell them. Online buyers get a temporary permit to print, and the tag arrives by mail within 30 days.",
-    "<strong>Seeing the old price?</strong> The state's main parking page still listed $60 hang tags and in-person sales when we read it on January 2. The state's two notices about 2027 give the new ones.",
-    "<strong>Live in Oregon?</strong> Ask your library. The state gave 82 of them permits you can borrow for free."
+    "<strong>One-day permits</strong> are good all day at every Oregon state park that charges, such as Ecola, Silver Falls and Smith Rock.",
+    "<strong>Renting a car for a week or more of park days?</strong> Wait until you have the license plate number, then <a href=\"https://stateparks.oregon.gov/index.cfm?do=visit.parking\">buy the digital pass online</a>. It works at once.",
+    "<strong>Want the hang tag?</strong> Order it online or call <a href=\"tel:+18004525687\">800-452-5687</a>. Parks and stores no longer sell them. The state's parking page says online buyers get a temporary permit to print, and the tag arrives by mail within 30 days.",
+    "<strong>Seeing the old price?</strong> That same page still listed $60 hang tags and in-person sales when we read it on January 2. The state's two notices about 2027 give the new price.",
+    "<strong>Live in Oregon?</strong> Ask your library. 82 of them lend free parking permits from the state."
   ],
   "not_affected": [
     "Families who already have a hang tag. It works until it expires.",
@@ -52,7 +52,7 @@
     "Trips to the more than 150 state parks where parking is free, or anyone who arrives on foot, by bike or by bus."
   ],
   "links": [
-    ["news/honeyman-state-park-campground-closure-2027.html", "Going to the coast? Honeyman State Park's campground is shut until Feb 28"],
+    ["news/honeyman-state-park-campground-closure-2027.html", "Going to the coast? Honeyman State Park's campground is shut Jan 1 to Feb 28, 2027"],
     ["news/washington-state-parks-free-days-2027.html", "Crossing into Washington? Its state parks have 12 free parking days in 2027"]
   ],
   "sources": [
@@ -71,6 +71,8 @@
     {"says": "Not sold in stores", "quote": "Why are sales only online and not at local stores?", "source": "art"},
     {"says": "Day permits unchanged", "quote": "not changing in price: $10 for residents and $12 for non-residents", "source": "art"},
     {"says": "Digital: two plates, at once", "quote": "up to two license plates and those cars are immediately ready", "source": "art"},
+    {"says": "Plates can be changed", "quote": "You can change the license plates anytime from your online account.", "source": "art"},
+    {"says": "What the $10 is for", "quote": "The additional $10 will cover printing and mailing costs.", "source": "art"},
     {"says": "Digital price in 2027", "quote": "will still cost $60 for Oregon residents and $75 for non-residents", "source": "rel"},
     {"says": "Release on the hang tag", "quote": "will cost $10 more to account for printing and handling fees", "source": "rel"},
     {"says": "Hang tag cost the same as digital before", "quote": "For the same price as a physical parking permit – $60 for in-state residents", "source": "dig"},
@@ -101,7 +103,6 @@
     {"value": "12", "how": "12-month permit; $12 day permit; free parking days in our Washington state parks story (its own record)"},
     {"value": "7", "how": "digital: resident $60 = 6 x $10, so day 7 is cheaper; visitor 6 x $12 = $72 is under $75, 7 x $12 = $84 is over"},
     {"value": "8", "how": "hang tag: resident 7 x $10 = $70, equal, so day 8 is cheaper; visitor 7 x $12 = $84 is under $85, 8 x $12 = $96 is over"},
-    {"value": "84", "how": "7 x $12 = $84"},
     {"value": "31", "how": "the day before January 1 is the last day of the old price", "dates": ["12-31"]},
     {"value": "2", "how": "day we read the parking page; two notices about 2027 (Nov 9 and Nov 18)", "dates": ["01-02"]},
     {"value": "28", "how": "end of the Honeyman campground closure, from our own story's record", "dates": ["02-28"]}

@@ -2,7 +2,7 @@
   "note": "sitemap <lastmod> ledger: lastmod changes only when the inner HTML of a page's <main> changes (shared chrome and <head> excluded since 2026-10-27; hashes were migrated from the same committed pages, keeping each lastmod) (set to that day, America/New_York). Seeded 2026-10-27: pages changed after the 2026-10-15 repo import use that commit date (observed). Pages unchanged since the import use an estimate, not an observed change date: the page's own Last updated/dateModified date when no later dated content appears on the page, else 2026-10-13 (last public release before the import; an upper bound, since earlier history is not in this repo).",
   "pages": {
     "index.html": {
-      "sha256": "214a99d2ed4deadab8be922592fd3dccf5a01cb5f605616ed92dcd6c15478ef2",
+      "sha256": "127db2b32b67f7871d01a2249299319153ef2c539e8dce7368a6f847732a30db",
       "lastmod": "2027-01-02"
     },
     "about.html": {
@@ -506,15 +506,15 @@
       "lastmod": "2026-12-31"
     },
     "news/index.html": {
-      "sha256": "1f8df97e554be28e72d63b65f15dcf239eac5f08adf1d78b3dda734702c35709",
+      "sha256": "2fbfc157bd29ed36a9f2050d87b5a50212597a4286a8dc6d893496dbb138874f",
       "lastmod": "2027-01-02"
     },
     "news/baltimore-discovery-days-aquarium-zoo-january-2027.html": {
-      "sha256": "205a2a6e938e69a5c9baf550b62e978cab1db55b1b73fe29f673852b0b29a90f",
+      "sha256": "7e41e285678f6169038db13fde00abea39475dd838805b01e3228f63ade4d6dd",
       "lastmod": "2027-01-02"
     },
     "news/oregon-state-parks-hang-tag-price-2027.html": {
-      "sha256": "26734af1c2955cad6357ab36b7caea26feb4f6b0f66f39420b092d069d400c37",
+      "sha256": "9c097c80eae6a19f88a1aba1bb57fef9856c2ab4ee57dfb5407eb059fa830906",
       "lastmod": "2027-01-02"
     },
     "news/austin-capmetro-fare-increase-january-10-2027.html": {
@@ -550,19 +550,19 @@
       "lastmod": "2027-01-02"
     },
     "news/florida-free-museum-day-january-4-2027.html": {
-      "sha256": "d10520a2bdc482e03a39eac7d171168c6bc12216849dfd51ac6fd87f670f1302",
+      "sha256": "f249058506c486c6fffaa8182fed6b4be7d674e7df9d8fd070be93b05e0f9e10",
       "lastmod": "2027-01-02"
     },
     "news/hatteras-ocracoke-ferry-toll-2027.html": {
-      "sha256": "7afe724401a7006e011dfa4cdfc45935566bbf9de938dad3c7db6ce4ceaf445a",
+      "sha256": "48091b9af3c32ceadae5f8d78c36ac2c04c2faba93eb40e8b2b04b84e45ededc",
       "lastmod": "2027-01-02"
     },
     "news/national-park-free-days-2027.html": {
-      "sha256": "05e6d5dde9de2bf3ea92bf961ebc6cf24ff7e4651b0744eca34302388b171b30",
+      "sha256": "bb7b4f177bf1d31068e6a43f3d2acf8adcaf5035e51d5519e95792a7601bb6dd",
       "lastmod": "2027-01-02"
     },
     "news/indianapolis-childrens-museum-closure-january-2027.html": {
-      "sha256": "944725eb7999f0999025308d5c5e13bc4bdd68088053fa99b4d61f72b43a9b0b",
+      "sha256": "0993716618e9f798cc5f267d4b66af182fe27496797b1b27e5badf95bb47ac15",
       "lastmod": "2027-01-02"
     },
     "free-museum-days/chicago.html": {
