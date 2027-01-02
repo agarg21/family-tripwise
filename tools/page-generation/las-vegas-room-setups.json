@@ -3,6 +3,7 @@
  "page": {
   "city": "Las Vegas",
   "short": "Las Vegas",
+  "rooms_for_5": true,
   "title": "Las Vegas Family Suites & Rooms: 2 Bedrooms, Kitchens, Bunks",
   "description": "{n} Las Vegas hotels with family suites and rooms by type: 2-bedroom suites and villas, kitchens, separate bedrooms, bunks, two queens, free breakfast.",
   "schema_name": "Las Vegas family hotel rooms by setup",

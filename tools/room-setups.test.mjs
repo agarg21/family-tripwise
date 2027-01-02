@@ -205,3 +205,33 @@ test("Orlando rooms page also answers rooms for 5 (G24, 2027-01-01)", () => {
   assert.match(html, /href="#rooms-for-5">5 hotels/);
   assert.doesNotMatch(html, /id="sleeps5"/);
 });
+test("Las Vegas rooms page answers rooms for 5 with the hotel fee beside each price (G24, 2027-01-02)", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("las-vegas")), "2027-01-02");
+  const at = html.indexOf('id="rooms-for-5"'), end = html.indexOf("</section>", at);
+  assert.ok(at > 0 && at < html.indexOf('id="compare"'));
+  const sec = html.slice(at, end);
+  assert.match(sec, /<th scope="col">Hotel fee \+ parking<\/th>/);
+  assert.match(sec, /hotel fee and parking in the table may be extra/);
+  assert.match(html, /href="#rooms-for-5">10 hotels/);
+  assert.doesNotMatch(html, /id="sleeps5"/);
+});
+test("Chicago and Orlando rooms-for-5 tables have no fee column (no fee data)", () => {
+  for (const c of ["chicago", "orlando"]) {
+    const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes(c)), "2027-01-02");
+    const at = html.indexOf('id="rooms-for-5"');
+    assert.doesNotMatch(html.slice(at, html.indexOf("</section>", at)), /Hotel fee/);
+  }
+});
+test("Las Vegas rooms-for-5: 4 cheapest shown, the other 6 folded (list over 5)", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("las-vegas")), "2027-01-02");
+  const at = html.indexOf('id="rooms-for-5"'), sec = html.slice(at, html.indexOf("</section>", at));
+  assert.match(sec, /<summary>6 more Las Vegas hotels with a room for 5<\/summary>/);
+  assert.equal((sec.match(/<tr><th scope="row">/g) ?? []).length, 10);
+});
+test("Las Vegas: all-hotels table says how it differs from the rooms-for-5 table; Chicago does not change", () => {
+  const lv = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("las-vegas")), "2027-01-02");
+  assert.match(lv, /Every hotel, with its family room, including the 2 without a room for 5\./);
+  assert.match(lv, /One-night prices come last\.<\/caption>/);
+  const chi = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("chicago")), "2027-01-02");
+  assert.doesNotMatch(chi, /Every hotel, with its family room|One-night prices come last\.<\/caption>/);
+});
