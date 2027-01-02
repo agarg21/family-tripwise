@@ -27,11 +27,17 @@ Not cited: general "best hotels in <city>" (NYC, Chicago, Orlando, DC, Las Vegas
 ## What it says
 We are cited when we hold numbers nobody else has put together: dated pass prices across parks, and which single rooms take five people and what they cost. We are not cited for general advice or for facts one official page already gives.
 
+## Correction: the same six questions again, about 20:10 ET
+Three of six cited us again. Held: Google and Gemini on the LEGOLAND New York 2027 pass price (Gemini used our page for its opening price both times); ChatGPT on Black Friday vs presale (names us as the source of its table). Not held: ChatGPT on the plain Black Friday question (not cited), ChatGPT on NYC rooms for 5 (not visible, "+3" sources hidden), Gemini on NYC rooms for 5 (not cited).
+Google's AI answer was personalized to the owner's account, which visits our site, so its count may be too high.
+Questions were chosen by hand from our own page list, not from search data. Two (Black Friday vs presale; NYC two queen beds for 5) closely match our pages.
+So: dated pass prices are the steady strength. Rooms for 5 is a maybe, not proven.
+
 ## What to do (QUEUE G24)
-1. Rooms pages for the other cities: answer "which hotels have one room for 5, and what does it cost" in the first lines, in a plain sentence plus a small table (hotel, room, beds, most guests, price basis, read date). Start with Chicago: the page exists, was not cited, and the sources used instead were poor. Then Orlando, Las Vegas, San Diego, Boston, Washington DC.
-2. Keep the pass price record going and give each park page the dated history (presale, Black Friday, now). SeaWorld Orlando first: asked often, we have the reads, not cited.
+1. Keep the pass price record going and give each park page the dated history (presale, Black Friday, now). SeaWorld Orlando first: asked often, we have the reads, not cited.
+2. Rooms pages for the other cities: answer "which hotels have one room for 5, and what does it cost" in the first lines, in a plain sentence plus a small table (hotel, room, beds, most guests, price basis, read date). Start with Chicago: the page exists, was not cited, and the sources used instead were poor. Then Orlando, Las Vegas, San Diego, Boston, Washington DC.
 3. Each new /findings/ page: one sentence with the finding, the count and the dates at the very top. ChatGPT quoted exactly that.
 4. Don't add pages that restate one official page for the sake of AI citations.
 
 ## Re-run
-Ten tracked questions, weekly from Jan 11 (ChatGPT and Google): LEGOLAND NY pass price; Black Friday and passes; NYC rooms for 5; Chicago rooms for 5; SeaWorld Orlando Fun Card; Chicago free museum days; car seat label; Disney World at 38 inches; cheapest time for Hawaii; Las Vegas 3-day itinerary with kids.
+Ten tracked questions, weekly from Jan 11. Choose them from real searches (our Search Console queries, kept out of this public repo, plus popular family-travel searches from the keyword receipts), and keep three of today's: LEGOLAND NY pass price, Black Friday and passes, NYC rooms for 5. Same wording in every assistant, each asked three times, Google with personalization off. Save the full answers.
