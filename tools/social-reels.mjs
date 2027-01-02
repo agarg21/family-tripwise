@@ -272,9 +272,21 @@ export function dealName(title) {
   const name = splitTitle(title)[0].replace(/\s+(?:20\d\d\b|season pass|annual pass|fun card|hotel stays?\b).*$/i, "");
   return { name, offer: title.slice(name.length).replace(/^[:\s]+/, "") || null };
 }
-const shortName = (n) => (n.length > 20 ? n.split(" ").slice(0, 2).join(" ") : n);
+// Shorten a name over `max` characters to its brand: drop a trailing "for/in/at/with ..." phrase
+// first, then keep at most 2 words and never end on a joining word
+// ("Disneyland for Southern California residents" -> "Disneyland", not "Disneyland for").
+const JOINER = /^(?:for|in|at|of|on|to|with|the|a|an|and|&|from|near|by|-|·)$/i;
+export function cutName(n, max) {
+  if (n.length <= max) return n;
+  const base = n.replace(/\s+(?:for|in|at|with|near|from|up to)\s.*$/i, "").replace(/\s+\d+%.*$/, "").trim() || n;
+  if (base.length <= max) return base;
+  const words = base.split(" ").slice(0, 2);
+  while (words.length > 1 && JOINER.test(words[words.length - 1])) words.pop();
+  return words.join(" ");
+}
+export const shortName = (n) => cutName(n, 20);
 // The brand alone for the spoken opener: "Beaches (Jamaica, Turks & Caicos)" -> "Beaches".
-const sayName = (n) => { const b = n.replace(/\s*\(.*?\)\s*/g, " ").trim(); return b.length > 25 ? b.split(" ").slice(0, 2).join(" ") : b; };
+export const sayName = (n) => cutName(n.replace(/\s*\(.*?\)\s*/g, " ").trim(), 25);
 // A family-of-4 figure the Cost line itself states: "(family of 4: $736-$896 before tax, est.)",
 // "(family of 4, kids 3+: about $40, est.)". Shown big on the opening frame with its own qualifiers.
 const FAMILY_RE = /\(family of 4(?:, ([^:)]+))?: (?:about )?(\$[\d,]+(?:-\$[\d,]+)?)(?: (before tax))?, est\.\)/;
