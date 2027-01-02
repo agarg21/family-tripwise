@@ -1,6 +1,40 @@
 {
   "note": "Pending trend-watch leads (QUEUE G16, docs/plan/trend-fast-lane.md). A flag is a lead, never a fact: verify on the primary source, build per section 3, then delete the flag in the same commit. source_alerts: feeds that went dark (blocked or unreachable).",
-  "flags": [],
+  "flags": [
+    {
+      "id": "t-5327532d6b",
+      "city": "New York City",
+      "title": "This snowy rail journey from NYC takes you to one of the world's largest winter festivals — with 3 ice bars, frozen river canoe races, & $20 passes",
+      "links": [
+        {
+          "outlet": "Secret NYC",
+          "url": "https://secretnyc.co/train-from-nyc-to-carnaval-de-quebec-one-of-worlds-largest-winter-festivals/",
+          "published": "2027-01-02T12:04Z"
+        }
+      ],
+      "first_seen": "2027-01-02T13:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:festival"
+        ],
+        "novelty": [
+          "first",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "price:$2"
+        ]
+      },
+      "matched_terms": [
+        "festival",
+        "first"
+      ],
+      "score": 7,
+      "priority": "normal"
+    }
+  ],
   "source_alerts": [
     {
       "source_id": "gdelt-new-york-city",
