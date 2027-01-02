@@ -2,7 +2,7 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-02 transactions=1
+today: 2027-01-02 transactions=2
 run: {id: 2027-01-02T08:04:20Z, started_at: 2027-01-02T08:04:20Z}
 last_public_release: 6cb61409 01-02 05Z G16 Orlando lantern card back; before: 8aceae49 DC rooms-for-5
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot

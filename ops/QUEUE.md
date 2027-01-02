@@ -12,7 +12,7 @@ docs/plan/no-competitor-links-2026-12-29.md. Live through b9de0e2e (ops/runs 12-
 
 ## G23 Seasonal calendar Jan-May 2027 (owner D71, 12-27; takes over from G16 on Jan 1)
 open · L · owner: D71 Approved · gate: none
-docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one per run, same rules and reviews as G16. Row 2 (MLK): NYC box merged 293384ac (live Jan 4 via the daily deploy); next DC, Boston, Chicago MLK hours (same holiday-hours box where the city has one), then ski weekend hours. Row 1 from Jan 4. Sprint (docs/plan/sprint-2027-01.md) wants rows 1, 2 and 5 by Jan 10. Seasonal URLs stay live with dated results (lifecycle section).
+docs/plan/seasonal-calendar-2027.md: earliest open row past its watch-from, one per run, same rules and reviews as G16. Row 2 (MLK): NYC box merged 293384ac, DC itinerary box c73ba3d7 (both live Jan 4 via the daily deploy); next Boston, Chicago MLK hours (same holiday-hours box where the city has one), then ski weekend hours. Row 1 from Jan 4. Sprint (docs/plan/sprint-2027-01.md) wants rows 1, 2 and 5 by Jan 10. Seasonal URLs stay live with dated results (lifecycle section).
 
 ## G26 Cheapest-time pages (owner D87, 12-29)
 open · L (S-M per page) · owner: D87 Approved (these 5 URLs) · gate: none; page 5 needs Disney's own prices
