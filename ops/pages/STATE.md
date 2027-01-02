@@ -1,6 +1,6 @@
 # Page lane state (keep ≤4 KB; overwrite)
 run: none
-today: 2027-01-01 pages=0 (2 live fixes)
+today: 2027-01-02 pages=0
 template: first five live for 1 free museum days, 2 theme parks and 3 flying with a baby, plus the car seats guide (D92). United HELD
 next: four pages built, tested and reviewed, NOT released (D93). (1) Denver, q/pages-denver: needs template 1's Jan 5 re-review (D85.4). (2) Universal Kids Resort, (3) LEGOLAND Florida, (4) Busch Gardens Williamsburg: need template 2's Jan 6 re-review. Branches stack: q/pages-busch-gardens-williamsburg contains 2, 3 and 4. Re-read the facts named in each research-*-2026-12-31.md first.
 then: Jan 5 re-review template 1; theme parks and airlines from Jan 6 and 7. Until then only defects and dated re-reads; no fifth held page. Next park after release: Kings Island or Six Flags.
@@ -20,4 +20,4 @@ re-reads (dated, or the page goes stale):
 - By Mar 1: Dollywood 2027 one-day prices, ride closures and Pre-K deadline. By Jan 20: Haunted Mansion classic return date (note drops itself after Jan 20).
 - By Jan 27: Universal ride closures (write ranges as "January 15 – February 15, 2027", one year at the end; save a short quote for each of the other three rides; rows drop on their dates; new ones may be posted) and its $297 offer (note drops Jan 29). By May: Disney's 3-day offer and Carousel of Progress.
 - By Apr 15: Cedar Point stroller price, 2027 ticket prices, calendar, and the 40 ride pages read from saved copies (park opens May 1; the winter line drops itself then).
-last_run: 01-01 10:45-10:54 ET, nothing released. No open defect or due re-read. 16 live pages load clean; rollover rehearsal clean to Jan 6. Until Jan 5: with no open defect or due re-read, stop after a live check. Generated site/ conflicts: take theirs, regenerate, re-test.
+last_run: 01-02 02:44-02:56 ET, nothing released. No open defect or due re-read. 16 live pages load clean; lane pages built for Jan 3-7 clean (pass the date to freeMuseumPage: FT_BUILD_DATE doesn't reach them). Until Jan 5: with no open defect or due re-read, stop after a live check. Generated site/ conflicts: take theirs, regenerate.
