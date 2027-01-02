@@ -74,7 +74,7 @@ test("G13 (12-13): the top answer figure stays at 30 words or fewer (DC 45, Chic
   const day = "2026-12-14";
   // Boston (40 before) and Las Vegas (54 before) joined on 12-13 (second release).
   for (const slug of ["chicago", "washington-dc", "boston", "las-vegas"]) {
-    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-31" : slug === "chicago" ? "2026-12-31" : slug === "boston" ? "2026-12-30" : slug === "las-vegas" ? "2026-12-27" : day));
+    const n = words(skiPage(slug, skiData(), slug === "washington-dc" ? "2026-12-31" : slug === "chicago" ? "2026-12-31" : slug === "boston" ? "2027-01-02" : slug === "las-vegas" ? "2026-12-27" : day));
     assert.ok(n > 0 && n <= 30, `${slug}: ${n} words`);
   }
   // Chicago's everyday answer returns after Dec 27.
@@ -107,7 +107,7 @@ test("Rhea picks 12-14 row 2: NYC kids' lessons table shows dated lesson prices 
 test("G16 row 12: Boston family-of-4 totals match the posted ticket prices and hide after 30 days", () => {
   const data = skiData();
   // 12-28 re-read: Pats Peak read Dec 28, Blue Hills and Wachusett Dec 27, Nashoba kept from Dec 14 (its ticket page lists no prices now).
-  const on = visible(skiPage("boston", data, "2026-12-30"));
+  const on = visible(skiPage("boston", data, "2027-01-02"));
   const totals = { "Blue Hills": 3 * 62 + 30, Nashoba: 3 * 80 + 39, Wachusett: 2 * 75 + 70 + 25, "Wachusett twilight": 2 * 58 + 52 + 25, "Pats Peak": 2 * 105 + 95 + 24, "Pats Peak Mon–Thu": 2 * 76 + 66 };
   for (const [hill, sum] of Object.entries(totals)) assert.ok(on.includes(`$${sum}`), `${hill}: $${sum}`);
   assert.doesNotMatch(on, /not posted yet/);
@@ -355,27 +355,35 @@ test("G16 (12-22): Boston Christmas week leads with open hills, then the everyda
   // Build day Dec 28 (12-28 price re-read; Pats Peak and Wachusett paused skiing that day for rain).
   // 12-30 (G27, D90): Pats Peak's status is now its own snow report (read Dec 29), so the build day is Dec 29; the
   // Dec 28 rain-pause notes can no longer render and are checked as gone.
-  const dec26 = skiPage("boston", skiData(), "2026-12-29");
-  // Pats Peak leads with its holiday all-day price through Jan 1, then the everyday answer returns.
-  assert.match(dec26, /Holiday prices to Jan 1: Pats Peak, NH, all day for 4/);
-  assert.match(skiPage("boston", skiData(), "2027-01-02"), /Cheapest daytime Saturday for 4[\s\S]{0,400}check it has opened/);
-  // 12-27 re-read (Dec 26 state): Wachusett reopened (its own snow report), Pats Peak open (OnTheSnow), Blue Hills and Nashoba with no date.
-  const flat26 = visible(dec26).replace(/\s+/g, " ");
-  // The Dec 28 pause notes dropped the next day.
-  assert.match(flat26, /Open, checked Dec 26–29: Wachusett Mountain and Pats Peak/);
-  assert.doesNotMatch(flat26, /no skiing Mon Dec 28|skiing paused Mon Dec 28/);
-  assert.match(flat26, /Open, checked Dec 29\. Its snow report: day and night skiing all through holiday vacation week/);
-  assert.match(flat26, /Not open yet, checked Dec 26: Blue Hills Ski Area and Nashoba Valley Ski Area/);
-  assert.match(flat26, /Open, checked Dec 26 by its own snow report\. Reopened Dec 26 after closing Dec 24 and 25 for rain: 3 of 8 lifts and 3 of 27 trails open/);
-  assert.doesNotMatch(flat26, /Closed for now|planned to reopen Dec 26|was expected about Dec 26/);
-  // Open hills lead the table.
-  const table = dec26.slice(dec26.indexOf("ski-table-title"), dec26.indexOf("</table>"));
-  assert.ok(table.indexOf("#pats-peak") < table.indexOf("#blue-hills") && table.indexOf("#pats-peak") < table.indexOf("#nashoba"));
-  assert.ok(table.indexOf("#wachusett") < table.indexOf("#blue-hills"));
-  assert.doesNotMatch(dec26, /to Dec 24: Pats Peak/);
-  assert.match(dec26, /school-break days: 8 a.m. to 9:30/);
-  assert.doesNotMatch(dec26, /Christmas Day: 4 p\.m\./);
-  assert.match(dec26, /charge Saturday prices every day Dec 26 to Jan 1/);
+  // 01-02 re-read (Jan 1 copies): Blue Hills' home page lists opening day Sat Jan 2, Wachusett 4 of 8 lifts,
+  // Nashoba's own report still 0 of 12; the build day moves to Jan 1.
+  const jan1 = skiPage("boston", skiData(), "2027-01-01");
+  // Pats Peak's holiday lead ended Jan 1 (replaced 01-02); Blue Hills' opening days (Jan 2-3, beginner area only)
+  // get their own line under the everyday answer, which returns from Jan 4.
+  assert.doesNotMatch(jan1, /Open this weekend/);
+  assert.match(skiPage("boston", skiData(), "2027-01-02"), /Open this weekend, Saturday morning for 4: Wachusett[\s\S]{0,300}\$245[\s\S]{0,300}Blue Hills plans beginner-area-only opening days Jan 2–3/);
+  assert.match(skiPage("boston", skiData(), "2027-01-04"), /Cheapest daytime Saturday for 4[\s\S]{0,400}check it has opened/);
+  const flatJan1 = visible(jan1).replace(/\s+/g, " ");
+  assert.match(flatJan1, /Open, checked Dec 29–Jan 1: Wachusett Mountain \(vacation-week hours 8 a\.m\. to 9:30 p\.m\.\) and Pats Peak/);
+  assert.doesNotMatch(flatJan1, /no skiing Mon Dec 28|skiing paused Mon Dec 28|OnTheSnow lists/);
+  assert.match(flatJan1, /Open, checked Dec 29\. Its snow report: day and night skiing all through holiday vacation week/);
+  assert.match(flatJan1, /Not open yet, checked Jan 1: Blue Hills Ski Area and Nashoba Valley Ski Area/);
+  assert.match(flatJan1, /Open, checked Jan 1 by its own snow report\. 4 of 8 lifts and 5 of 27 trails open/);
+  assert.match(flatJan1, /Opening Jan 2 \(planned\), checked Jan 1 by its home page\. Its home page plans opening day for Sat Jan 2: beginner area only/);
+  assert.doesNotMatch(flatJan1, /Closed for now|planned to reopen Dec 26|was expected about/);
+  // Open hills lead the table; Blue Hills (planned opening) and Nashoba follow.
+  const table = jan1.slice(jan1.indexOf("ski-table-title"), jan1.indexOf("</table>"));
+  assert.ok(["#pats-peak", "#wachusett"].every((id) => table.indexOf(id) > 0 && table.indexOf(id) < table.indexOf("#blue-hills") && table.indexOf(id) < table.indexOf("#nashoba")));
+  assert.doesNotMatch(flatJan1, /Open from Jan 2/);
+  // The opening-day note leaves after Jan 3; the status stays a week after the Jan 1 read.
+  const jan4 = visible(skiPage("boston", skiData(), "2027-01-04")).replace(/\s+/g, " ");
+  assert.doesNotMatch(jan4, /planned opening day Sat Jan 2|vacation-week hours|Open this weekend/);
+  assert.match(jan4, /Opening Jan 2 \(planned\)/);
+  assert.doesNotMatch(visible(skiPage("boston", skiData(), "2027-01-09")), /Opening Jan 2|checked Jan 1/);
+  assert.doesNotMatch(jan1, /to Dec 24: Pats Peak/);
+  assert.match(jan1, /school-break days: 8 a.m. to 9:30/);
+  assert.doesNotMatch(jan1, /Christmas Day: 4 p\.m\./);
+  assert.match(jan1, /charge Saturday prices every day Dec 26 to Jan 1/);
   // Hand reads age out after a week, so nothing claims a hill is open on stale reads.
   assert.doesNotMatch(skiPage("boston", skiData(), "2027-01-03"), /Open, checked Dec 2[0156]/);
 });

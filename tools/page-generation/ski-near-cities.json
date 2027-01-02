@@ -916,9 +916,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Boston",
-              "url": "https://www.onthesnow.com/boston/skireport",
-              "read": "2026-12-26",
+              "label": "Blue Hills home page (opening day)",
+              "url": "https://bluehillsboston.com/",
+              "read": "2027-01-01",
               "status": true
             }
           ],
@@ -928,9 +928,14 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-26",
-            "by": "OnTheSnow",
-            "note": "OnTheSnow lists 0 of 4 lifts and no opening date"
+            "word": "Opening Jan 2 (planned)",
+            "read": "2027-01-01",
+            "by": "its home page",
+            "note": "Its home page plans opening day for Sat Jan 2: beginner area only, 9 a.m.–3 p.m., the same Jan 3; regular hours from Jan 4",
+            "alert": {
+              "until": "2027-01-03",
+              "text": "planned opening day Sat Jan 2, beginner area only, 9 a.m.–3 p.m., the same Jan 3"
+            }
           },
           "dated": [
             {
@@ -1016,9 +1021,9 @@
               "status": true
             },
             {
-              "label": "OnTheSnow, Boston",
-              "url": "https://www.onthesnow.com/boston/skireport",
-              "read": "2026-12-26",
+              "label": "Snow report",
+              "url": "https://skinashoba.com/snow_report/",
+              "read": "2027-01-01",
               "status": true
             }
           ],
@@ -1028,9 +1033,9 @@
           },
           "status": {
             "open": false,
-            "read": "2026-12-26",
-            "by": "OnTheSnow",
-            "note": "OnTheSnow lists 0 of 10 lifts and no opening date"
+            "read": "2027-01-01",
+            "by": "its own snow report",
+            "note": "Its snow report (last updated Dec 23, still the same Jan 1): 0 of 12 lifts, no opening day yet"
           },
           "dated": [
             {
@@ -1094,7 +1099,7 @@
             {
               "label": "Snow report",
               "url": "https://www.wachusett.com/the-mountain/your-visit/snow-report/",
-              "read": "2026-12-26",
+              "read": "2027-01-01",
               "status": true
             },
             {
@@ -1144,12 +1149,12 @@
           ],
           "status": {
             "open": true,
-            "read": "2026-12-26",
+            "read": "2027-01-01",
             "by": "its own snow report",
-            "note": "Reopened Dec 26 after closing Dec 24 and 25 for rain: 3 of 8 lifts and 3 of 27 trails open",
+            "note": "4 of 8 lifts and 5 of 27 trails open",
             "alert": {
-              "until": "2026-12-28",
-              "text": "no skiing Mon Dec 28 because of rain; it plans to reopen Tue Dec 29"
+              "until": "2027-01-03",
+              "text": "vacation-week hours 8 a.m. to 9:30 p.m."
             }
           },
           "dated": [
@@ -1375,11 +1380,13 @@
       },
       "open_first": true,
       "answer_now": {
-        "until": "2027-01-01",
-        "label": "Holiday prices to Jan 1: Pats Peak, NH, all day for 4",
-        "figure": "$329",
-        "basis": "$105 per adult, $95 age 8, $24 age 5. Estimate, rentals extra, read Dec 28.",
-        "hill": "pats-peak"
+        "from": "2027-01-02",
+        "until": "2027-01-03",
+        "label": "Open this weekend, Saturday morning for 4: Wachusett",
+        "figure": "$245",
+        "basis": "$75 per adult, $70 age 8, $25 age 5. Estimate; rentals extra. Blue Hills plans beginner-area-only opening days Jan 2–3.",
+        "hill": "wachusett",
+        "read": "2026-12-27"
       },
       "table_note_holiday": {
         "until": "2027-01-01",
