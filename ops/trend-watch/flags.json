@@ -187,6 +187,80 @@
       ],
       "score": 8,
       "priority": "normal"
+    },
+    {
+      "id": "t-8dc88f2531",
+      "city": "New York City",
+      "title": "First Alert Weather: Rain/snow mix early Saturday in New York - 1/1/27",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/first-alert-weather-rainsnow-mix-early-saturday-in-new-york-1127/",
+          "published": "2027-01-02T00:09Z"
+        }
+      ],
+      "first_seen": "2027-01-02T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "topic:snow"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday"
+        ]
+      },
+      "matched_terms": [
+        "snow",
+        "first",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
+    },
+    {
+      "id": "t-f642cf1a56",
+      "city": "New York City",
+      "title": "Meet the first babies born in New York and New Jersey in 2027",
+      "links": [
+        {
+          "outlet": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/video/meet-the-first-babies-born-in-new-york-and-new-jersey-in-2027/",
+          "published": "2027-01-02T00:03Z"
+        }
+      ],
+      "first_seen": "2027-01-02T01:04Z",
+      "signals": {
+        "fit": [
+          "city:New York City",
+          "family:families",
+          "topic:new year's eve"
+        ],
+        "novelty": [
+          "first",
+          "new",
+          "2027",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:new year's eve"
+        ]
+      },
+      "matched_terms": [
+        "families",
+        "new year's eve",
+        "first",
+        "new",
+        "2027"
+      ],
+      "score": 9,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
