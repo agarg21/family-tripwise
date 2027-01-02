@@ -2,9 +2,9 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-01 transactions=16
-run: {id: 2027-01-02T00:04:29Z, started_at: 2027-01-02T00:04:29Z}
-last_public_release: ac619c8a 01-01 22Z LV teens sources intro (Neon daytime price line); before: b793022f Orlando LEGOLAND
+today: 2027-01-01 transactions=17
+run: none
+last_public_release: 59e96220 01-02 00Z S8 pilot (5 ski pages: no "Check the resort" box; no-status titles); before: ac619c8a LV teens sources
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
 
 ## Holds (what, unblock)
@@ -35,5 +35,5 @@ active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check c
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-02 00Z run (Jan 1 ET): S8 pilot live 59e96220 (Winter Park, Okemo, Beech Mountain, Alta, Sugarbush): with no count/status today the "Check the resort" box is gone, an "Open lifts today: see <Resort>'s snow report" line leads the answer box; 4 on the 7-day no-status list (44 pages) lost "Open Today" from title/description. Integrity PASS_WITH_P3, persona 3.92 PASS (cycle 2), design 4.0 PASS_WITH_P3 (cycle 2). NEXT: S8 rest; G05/G23 row 1/Carnival/1b Jan 2; S7 9:10-9:45 ET; S3 re-review.
 - 01-01 23Z run (Jan 1 ET): S3 webcams-up built on q/S3 (22 pages), not released: persona FAIL (thin-data pages answer "Check the resort": clarity 2, D85.2) + P2 night repetition. S7 D86 labels wait for the first 09:10-09:45 morning read (none Jan 1: cron late, no run in window). NEXT: G05/G23 row 1/Carnival/1b Jan 2; S7 dispatch 9:10-9:45 ET; S3 re-review.
-- 01-01 22Z run (Jan 1 ET): P3 LV teens sources intro no longer says a Neon daytime price was read Dec 9 (price left the page Jan 1); source list marks that read "2026 price ... no longer shown"; live ac619c8a (integrity PASS_WITH_P3; tests, seo-qa, browser-check clean; live checked). NEXT: G05 sweep, G23 row 1, Carnival re-reads, 1b Jan 2; Bromley/Lutsen counts after the Jan 2 read (Bear Creek/Massanutten counts are JS placeholders, unreadable).
