@@ -175,3 +175,26 @@ test("San Diego: Homewood Bayside's room types are not copied to other hotels, a
   assert.match(html, /no Google price for 4 at the LEGOLAND Hotel\. Castle Hotel prices are in our San Diego hotel list/);
   assert.doesNotMatch(html, /left blank rather than filled/);
 });
+
+// G24 (2027-01-01): Chicago answers "which hotels have one room for 5" near the top; prices stay the cheapest room for 4.
+test("Chicago rooms page answers rooms for 5 before the full table, with the price basis", () => {
+  const chicago = allRoomSetups().find((d) => d.path.includes("chicago"));
+  for (const day of ["2027-01-02", "2027-01-20"]) {
+    const html = roomSetupsPage(chicago, day);
+    const at = html.indexOf('id="rooms-for-5"');
+    assert.ok(at > 0 && at < html.indexOf('id="compare"'), "rooms-for-5 section sits before the comparison table");
+    const sec = html.slice(at, html.indexOf("</section>", at));
+    assert.match(sec, /Which Chicago hotels have one room for 5\?/);
+    if (day === "2027-01-02") assert.match(sec, /not this room or 5 people/);
+    assert.match(sec, /Room facts read [A-Z][a-z]+ \d+, \d{4}/);
+    assert.doesNotMatch(sec, /Four Seasons|Langham/, "hotels without a 5+ room stay out");
+    if (day === "2027-01-20") assert.doesNotMatch(sec, /\$\d/, "no price once the sample leaves the page");
+  }
+  const boston = allRoomSetups().find((d) => d.path.includes("boston"));
+  assert.doesNotMatch(roomSetupsPage(boston, "2027-01-02"), /id="rooms-for-5"/, "only cities with page.rooms_for_5 get the section");
+});
+test("Chicago: the Sleeps 5+ chip points at the rooms-for-5 answer and the list is not repeated", () => {
+  const html = roomSetupsPage(allRoomSetups().find((d) => d.path.includes("chicago")), "2027-01-02");
+  assert.match(html, /href="#rooms-for-5">5 hotels/);
+  assert.doesNotMatch(html, /id="sleeps5"/);
+});
