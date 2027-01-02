@@ -80,6 +80,7 @@ S1 is too big for one 45-minute run, so take it in slices, each its own transact
 | S7 | Morning read, so "open today?" is not yesterday's answer when parents decide. Eastern and Midwest resorts only, about 8:30am ET, in addition to the ~1:30pm read. See "Morning read" below. | tools/resort-status.mjs, resort-status.yml | D86 | open, next ski item after S4 |
 | S6 | Ask Google to read the pages that are not indexed (Search Console, first the small mountains, after S1 and S2 are live). | 19 pages | D84 (same yes); owner session does it once S0-S2 are live | done 12-31: all indexed |
 | S8 | On pages with no readable status: lead with the snow forecast, no "Is it open today?" box at the top, no such title. See "S8" below. | about 43 pages, template | D95 | open, first ski item |
+| S9 | No empty sections: ticket-price and kids blocks with nothing to say become one line each. See "S9" below. | all 85, template | D84; AGENTS Content Standard ("Never render 'not observed' placeholders as sections") | open, after S8 and S7 |
 
 S1 and S2 can be one release if tests and reviews pass; don't hold S1 for S2. Usual QA and the three reviews apply; missing photos don't block (D85 rule 1). Photos are their own item, P1 below. Missing or wrong cam data goes to ops/data-requests.md (D62).
 
@@ -108,3 +109,13 @@ Why: 43 of 85 pages still showed "Check the resort" under "Is it open today?" on
 3. The 22 pages in the S4 title test keep their test titles unless one still promises "open today" or "lifts open today" without a status. Note the change date in the S4 record: it changes the comparison group too.
 4. Review by D85: start with 5 pages, thin-data ones included (Winter Park, Okemo, Beech Mountain, Alta, Sugarbush), phone width, JavaScript on. This is a fix to an existing page type and removes a failing element, so the rest follow in the next run once those 5 pass live, without the one-week wait.
 5. Done when no page shows "Check the resort" under "Is it open today?", and the live recount says so.
+
+## S9: no empty sections (owner session read, 2027-01-02 06:10 ET, all 85 live, 390 px, JavaScript on)
+
+Found: 73 of 85 pages have a "Lift ticket prices" section whose answer is "Day prices not listed". 48 of 82 "with kids" tables have no price at all (rows say "Not listed"). Pages average 9 phone screens. 37 pages lead with "open yesterday" in the early morning (S7 is the fix).
+
+1. No day price: drop the section and box. Keep one line near the top links: "Lift tickets: <Resort> sets prices by date; check its ticket page", plus any kid-free or kid-ticket fact we do have.
+2. Kids: list only what we have, as short lines ("Lessons: ages 3 to 14", "5 and under ski free with a ticketed adult"). Never a "Not listed" cell.
+3. Put the kids facts right after the forecast. They are what a resort's own report and OnTheSnow don't lead with.
+4. Then price reads, small mountains first: only from the resort's own pages that robots.txt allows, at the usual weekly rate. Where it isn't readable, say nothing more than line 1.
+5. Check: no "not listed" on any page; average length down by at least 2 screens; start with 5 pages, thin ones included.
