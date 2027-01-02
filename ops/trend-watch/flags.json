@@ -33,6 +33,40 @@
       ],
       "score": 7,
       "priority": "normal"
+    },
+    {
+      "id": "t-1c2c94668d",
+      "city": "San Antonio",
+      "title": "Wake Forest marching band not participating in Rose Parade after Rose Bowl postponement",
+      "links": [
+        {
+          "outlet": "KENS 5 (local news)",
+          "url": "https://www.kens5.com/article/news/local/wake-forest-marching-band-not-participating-rose-parade-rose-bowl-postponement/83-40807a0f-8ae0-4e0f-adbb-ae3d111bd1d9",
+          "published": "2027-01-02T13:17Z"
+        }
+      ],
+      "first_seen": "2027-01-02T14:04Z",
+      "signals": {
+        "fit": [
+          "city:San Antonio (local outlet)",
+          "topic:parade"
+        ],
+        "novelty": [
+          "new",
+          "published<24h"
+        ],
+        "momentum": [],
+        "actionable": [
+          "date:saturday",
+          "place:rose parade"
+        ]
+      },
+      "matched_terms": [
+        "parade",
+        "new"
+      ],
+      "score": 7,
+      "priority": "normal"
     }
   ],
   "source_alerts": [
