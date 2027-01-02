@@ -2,8 +2,8 @@
 
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
-today: 2027-01-02 transactions=2
-run: {id: 2027-01-02T08:04:20Z, started_at: 2027-01-02T08:04:20Z}
+today: 2027-01-02 transactions=3
+run: none
 last_public_release: 6cb61409 01-02 05Z G16 Orlando lantern card back; before: 8aceae49 DC rooms-for-5
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
   S8 rest: branch q/S8 (f482cb0b; all 85 pages; tests/QA/browser-check 84 pages clean; integrity PASS_WITH_P3 (cycle 2, P2 hand descriptions fixed); persona 3.83 PASS, all clarity 4). HELD: design 3.86 < 4.0 on the average only (imagery 3 = template has no photos, old; pilot scored 4.0). Owner ask in ops/runs 01-02 01Z. Release on owner yes naming 3.86 (D85.4) or after photos.
@@ -36,5 +36,5 @@ active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check c
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-02 08Z run (Jan 2 ET): G09w Great Wolf New Year's BOGO flag: lead only (hub read Dec 28). G23 row 2 MLK weekend hours boxes merged, no site diff today, live with the Jan 4 05:17Z deploy (HOLDS Jan 4): DC itinerary c73ba3d7 (Wonderplace closed Mon; Monument Jan maintenance day unknown; persona 4.33, design 4.14) and Boston itinerary 135fbf68 (ship closed MLK Day; Aquarium/Children's Museum MLK hours not posted; persona 4.25, design 4.14). NEXT: G05 sweep after 06:00 ET; S7 9:10-9:45 ET; Chicago MLK; owner answer on S8 (3.86).
 - 01-02 07Z run (Jan 2 ET): G23 row 2 NYC MLK weekend hours box (both NYC guides, Jan 4-18; Bronx Zoo and Transit Museum closed Mon Jan 18; CMOM, AMNH, NYSCI, Intrepid open) merged 293384ac, no site diff today: goes live with the Jan 4 05:17Z deploy (HOLDS Jan 4). Integrity PASS_WITH_P3, persona 4.17, design 4.1. NEXT: G05 sweep after 06:00 ET; S7 9:10-9:45 ET; MLK DC/Boston/Chicago; owner answer on S8 (3.86).
-- 01-02 06Z run (Jan 2 ET): no release. 1b: Six Flags GA Gold-at-Silver extended to Jan 3 and Hersheypark pass savings end Jan 3: both skipped (one-day reach; docs/research/deal-leads-2027-01-02.md). Carnival R3 reads opened but prices not captured (pattern miss; no same-day re-read). NEXT: G05 sweep after 06:00 ET; S7 9:10-9:45 ET; 1b retry; S3 re-review; owner answer on S8 (3.86).
