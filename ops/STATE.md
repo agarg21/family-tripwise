@@ -3,7 +3,7 @@
 authority: owner-directed cloud scheduled task; hourly (owner 2026-12-09: keep hourly); no end date (owner 2026-12-27: "We will keep running")
 caps: transactions back to back for up to ~45 min per run (owner D76, 12-27); daily_cap=none (owner 2026-10-27: no daily limit; the run cadence and the 90-minute lock are the only throttle)
 today: 2027-01-02 transactions=1
-run: {id: 2027-01-02T06:04:06Z, started_at: 2027-01-02T06:04:06Z}
+run: none
 last_public_release: 6cb61409 01-02 05Z G16 Orlando lantern card back; before: 8aceae49 DC rooms-for-5
 active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check clean; integrity PASS after test fix, design 4.14 PASS_WITH_P3). HELD: persona clarity 2 on thin pages (Bromley "Check the resort", D85.2, old S1 gap) + P2 night repeat (3 links to one cam page). Next: after Jan 2 read, fix P2, re-review Bromley/Hunter + a day shot
   S8 rest: branch q/S8 (f482cb0b; all 85 pages; tests/QA/browser-check 84 pages clean; integrity PASS_WITH_P3 (cycle 2, P2 hand descriptions fixed); persona 3.83 PASS, all clarity 4). HELD: design 3.86 < 4.0 on the average only (imagery 3 = template has no photos, old; pilot scored 4.0). Owner ask in ops/runs 01-02 01Z. Release on owner yes naming 3.86 (D85.4) or after photos.
@@ -36,5 +36,5 @@ active: S3 branch q/S3 (3f6ac972; webcams up on the 22; tests/QA/browser-check c
 | Pages avg pos ≤20, ≥20 impr. | 5; 68 of 162 in 12-31 snapshot (34 with ≥20 impr.) | ≥7 |
 
 ## Last run (keep newest 2; older in ops/runs)
+- 01-02 06Z run (Jan 2 ET): no release. 1b: Six Flags GA Gold-at-Silver extended to Jan 3 and Hersheypark pass savings end Jan 3: both skipped (one-day reach; docs/research/deal-leads-2027-01-02.md). Carnival R3 reads opened but prices not captured (pattern miss; no same-day re-read). NEXT: G05 sweep after 06:00 ET; S7 9:10-9:45 ET; 1b retry; S3 re-review; owner answer on S8 (3.86).
 - 01-02 05Z run (Jan 2 ET): this-week daily refresh; G16 Orlando Asian Lantern card back from Jan 2 (paused.until; ticket store re-read Jan 2: $89.96 4-pack, $27.99 each) live 6cb61409; integrity PASS_WITH_P3, persona 3.67 (clarity 4, P2 news-line tense fixed), design 4.0. QUEUE trimmed to ~86%. NEXT: 1b deal check Jan 2; G05 sweep after 06:00 ET; S7 9:10-9:45 ET; owner answer on S8 (3.86); S3 re-review; G24 SeaWorld history.
-- 01-02 04Z run (Jan 1 ET): G24 rooms-for-5 on DC 8aceae49 (3 of 14 hotels; Sleeps 5+ chip second); integrity PASS_WITH_P3, persona 3.92 (clarity 4), design 4.0; live-checked at 390 px. All 7 rooms pages now answer rooms for 5. Stopped before G24 to-do 1 (SeaWorld Orlando pass price history, M: too big for the time left). NEXT: owner answer on S8 (3.86); G05/G23 row 1/Carnival/1b Jan 2; S7 9:10-9:45 ET; S3 re-review; G24 SeaWorld Orlando history.
